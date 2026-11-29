@@ -392,6 +392,7 @@ export default function ImmoGR() {
       const extractedByUrl = new Map(extracted.map((item: DiscoveryLead) => [item.url, item]));
       setLeads(discoveredLeads.map((lead) => ({ ...lead, ...(extractedByUrl.get(lead.url) || {}) })).concat(extracted.filter((item: DiscoveryLead) => !discoveredLeads.some((lead) => lead.url === item.url))));
       setSearchDiagnostics({ httpStatus: response.status, runId: body.runId, status: body.status, discovered: body.discovered, staleRechecks: body.staleRechecks, attempted: body.attempted, fetched: body.fetched, failed: body.failed, publicIndexOnly: body.publicIndexOnly, candidateCount: body.candidateCount, stage: 'complete' });
+      setSearching(false);
       await saveUiSnapshot(String(body.runId || runId), requestBody);
       fetch('/api/immogr/source-scorecard', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setSourceScorecard(Array.isArray(data?.sources) ? data.sources : [])).catch(() => {});
       fetch('/api/immogr/runs', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setRecentRuns(Array.isArray(data?.runs) ? data.runs : [])).catch(() => {});

@@ -330,6 +330,8 @@ test('ImmoGR stores a bounded, authenticated tablet layout snapshot for each com
   assert.ok(routes.includes('serialized.length > 48 * 1024'));
   assert.ok(routes.includes('ON CONFLICT (run_id) DO UPDATE'));
   assert.ok(ui.includes('saveUiSnapshot(String(body.runId || runId), requestBody)'));
+  const snapshotCall = ui.indexOf('await saveUiSnapshot(String(body.runId || runId), requestBody)');
+  assert.ok(ui.lastIndexOf('setSearching(false)', snapshotCall) >= 0, 'capture must follow the completed-search UI state');
   assert.ok(capture.includes('getBoundingClientRect()'));
   assert.ok(capture.includes('visualViewport'));
   assert.ok(capture.includes('devicePixelRatio'));
