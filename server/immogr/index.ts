@@ -7,7 +7,7 @@ import { getPool } from '../database.ts';
 import { recordApplicationLog } from '../projectDiagnostics.ts';
 import { fetchSerperDigestMulti, fetchWebSearchDigest, type SearchClientLike } from '../webSearch.ts';
 import { IMMOGR_LOCALITIES, isImmoGRGroupMode, localitiesForMode } from './localities.ts';
-import { isDiscoveryUrlInScope, resolveDiscoverySourceScope, pageMentionsSelectedLocality } from './discovery-scope.ts';
+import { isDiscoveryUrlInScope, resolveDiscoverySourceScope, pageMentionsSelectedLocality, extractImmoGRSitemapUrls } from './discovery-scope.ts';
 import { buildImmoGRListingPrompt, normalizeImmoGRListingAnalysis, parseImmoGRModelJson } from './listing-analysis.ts';
 import { fetchImmoGRPage } from './page-fetcher.ts';
 import { parseImmoGRHtml, extractImmoGRPublicationDate } from './page-parser.ts';
@@ -360,7 +360,12 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         let host = '';
         try { host = new URL(source.homepageUrl || '').hostname.toLowerCase().replace(/^www\\./, ''); }
         catch { directPollOutcomes.push({sourceId:source.id,status:'invalid_homepage'}); continue; }
-        const queue: Array<{url:string;depth:number}> = [{url:source.homepageUrl!,depth:0}], visited = new Set<string>();
+        const homepage = new URL(source.homepageUrl!);
+        const queue: Array<{url:string;depth:number}> = [
+          {url:source.homepageUrl!,depth:0},
+          {url:new URL('/sitemap.xml',homepage).toString(),depth:1},
+          {url:new URL('/sitemap_index.xml',homepage).toString(),depth:1},
+        ], visited = new Set<string>();
         let pagesVisited = 0, matchingPages = 0, linksQueued = 0;
         let firstHttpStatus: number | undefined, failureReason: string | undefined;
         while (queue.length && pagesVisited < 5000) {
@@ -379,6 +384,17 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             const fetched = await fetchImmoGRPage(key, { allowedHosts: [host] });
             if (fetched.ok === false) { failureReason ||= fetched.code; continue; }
             pagesVisited++; firstHttpStatus ||= fetched.page.statusCode;
+            if (/xml/i.test(fetched.page.contentType) || /<(?:urlset|sitemapindex)\\b/i.test(fetched.page.html)) {
+              const sitemapUrls = extractImmoGRSitemapUrls(fetched.page.html, host, 20000);
+              for (const sitemapUrl of sitemapUrls) {
+                if (queue.length >= 20000) break;
+                if (!visited.has(sitemapUrl) && !queue.some((entry) => entry.url === sitemapUrl)) {
+                  queue.push({url:sitemapUrl,depth:item.depth+1});
+                  linksQueued++;
+                }
+              }
+              continue;
+            }
             const parsed = parseImmoGRHtml(fetched.page.html, fetched.page.finalUrl);
             // No listing-relevance filters in temporary test mode: a locality mention is the only content criterion.
             const pageBlocks = parsed.contentBlocks?.length ? parsed.contentBlocks : [parsed.text];
