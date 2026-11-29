@@ -857,7 +857,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             );
           }
           await pool.query("UPDATE immogr_listings SET published_at=COALESCE($2::timestamptz,published_at),listing_title=COALESCE(NULLIF($3,''),listing_title) WHERE id=$1",[saved.rows[0].id,publishedAt,String(candidate.title || '').slice(0,180)]);
-          candidates.push({ ...candidate, sourceId: source.id, sourceName: source.name, sourcePageId: sourcePage.rows[0].id, listingId: saved.rows[0].id, model: modelUsed, deduplicated, lastCheckedAt: new Date().toISOString(), availabilityState, freshness: 'fresh' });
+          candidates.push({ ...candidate, publishedAt, sourceId: source.id, sourceName: source.name, sourcePageId: sourcePage.rows[0].id, listingId: saved.rows[0].id, model: modelUsed, deduplicated, lastCheckedAt: new Date().toISOString(), availabilityState, freshness: 'fresh' });
           await emitRunEvent(deduplicated ? 'listing_merged' : 'listing_saved',{sourceId:source.id,localityId:candidate.localityId,qualification,priceAmount:candidate.priceAmount,currency:candidate.currency,pricePeriod:candidate.pricePeriod,evidenceCount:candidate.evidence.length,extractionMethod:candidate.extractionMethod||'llm_interpretation',deduplicated,availabilityState},saved.rows[0].id);
         }
         pageResults.push({ url: lead.url, finalUrl: page.finalUrl, status: 'analyzed', title: parsedPage.title, pageType: analysis.pageType, candidateCount: analysis.candidates.length, rejectedCandidateCount: analysis.rejectedCandidateCount });
