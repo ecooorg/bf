@@ -363,7 +363,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const queue: Array<{url:string;depth:number}> = [{url:source.homepageUrl!,depth:0}], visited = new Set<string>();
         let pagesVisited = 0, matchingPages = 0, linksQueued = 0;
         let firstHttpStatus: number | undefined, failureReason: string | undefined;
-        while (queue.length && pagesVisited < 5000 && directLeads.length < 10000) {
+        while (queue.length && pagesVisited < 5000) {
           const item = queue.shift()!;
           let pageUrl: URL;
           try {
@@ -386,7 +386,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             const titleMatches = !parsed.contentBlocks?.length && pageMentionsSelectedLocality(parsed.title + ' ' + parsed.description, localityNames);
             if (matchingBlocks.length || titleMatches) {
               const resultUrl = new URL(fetched.page.finalUrl); resultUrl.hash = '';
-              if (!directLeads.some((lead) => lead.url === resultUrl.toString())) {
+              if (directLeads.length < 10000 && !directLeads.some((lead) => lead.url === resultUrl.toString())) {
                 const matchedText = matchingBlocks.slice(0, 8).join('\n\n');
                 directLeads.push({title:String(matchingBlocks[0]?.slice(0,180) || parsed.title || source.name).slice(0,180),url:resultUrl.toString(),host,snippet:String(matchedText || parsed.title + ' ' + parsed.description).slice(0,900),sourceId:source.id,sourceName:source.name});
                 matchingPages++;
