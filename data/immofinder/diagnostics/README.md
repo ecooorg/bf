@@ -1,14 +1,5 @@
-> **Property-search status — owner decision 2026-11-27:** ImmoFinder is permanently retired and must not be run, developed, or used. Any ImmoFinder material below is historical archive only: it is not a current requirement, roadmap, technical instruction, or source of decisions. ImmoGR is the sole active property-search project; its current authority is the docs/IMMOGR_*.md document set.
-
-# ImmoFinder post-run diagnostics
-
-After every finished search the worker writes:
-
-- `latest.json` — last completed run (redacted pack for assistants)
-- `runs/<runId>.json` — same pack per run
-
-Also stored in Postgres (`GET /api/immofinder/diagnostics/latest`) and, when GitHub write is configured, committed here with `[skip render]`.
-
-See `server/immofinderPostRunBundle.ts` and `docs/OPERATIONS_AND_RELEASES.md` § post-run diagnostic bundle.
-
-Production live acceptance is opt-in via commit message tag `[immofinder-live]` (Core CI job `immofinder-live-acceptance` against `https://bf-3tqo.onrender.com`).
+> **READ-ONLY ARCHIVE — ImmoFinder retired 2026-11-27.**
+>
+> Files in this directory are historical diagnostics only. No worker, scheduler, endpoint, GitHub publisher, or CI acceptance job is supported for ImmoFinder. Do not generate new runs here, restore the encrypted listings snapshot, or use these records as ImmoGR fixtures or quality labels.
+>
+> Current ImmoGR diagnostics belong under `data/immogr/` and must follow the privacy, redaction, and provider-budget rules in `docs/IMMOGR_*.md`. The Owner has authorized exploring a provider-free, redacted ImmoGR diagnostics workflow using the existing GitHub integration; it is not yet configured or activated.

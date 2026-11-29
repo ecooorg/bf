@@ -19,4 +19,4 @@ Machine schemas and generated inventories are data for tools, not competing pros
 
 ## Property-search product status
 
-ImmoFinder was permanently retired on 2026-11-27. All prior ImmoFinder implementation and documents are preserved as a read-only archive and are not current instructions. ImmoGR is the only active property-search project. Its complete current specifications and WP roadmap are in the docs/IMMOGR_*.md documents.
+ImmoFinder was permanently retired on 2026-11-27. Its runtime, publisher, encrypted listings snapshot, and scheduled runs are not supported. Historical reports and logs are read-only archive material. ImmoGR is the only active property-search project; its specifications, acceptance criteria, and roadmap are in the `docs/IMMOGR_*.md` documents.

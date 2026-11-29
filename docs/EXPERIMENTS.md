@@ -1,7 +1,7 @@
 ## Experiment authority reset (2026-11-27)
 All ImmoFinder experiments and their results are closed historical records. Do not extend or repeat them. New property-search hypotheses, baselines, and outcomes belong to the ImmoGR programme and must use independent real-page evaluation.
 
-> **Property-search status — owner decision 2026-11-27:** ImmoFinder is permanently retired and must not be run, developed, or used. Any ImmoFinder material below is historical archive only: it is not a current requirement, roadmap, technical instruction, or source of decisions. ImmoGR is the sole active property-search project; its current authority is the docs/IMMOGR_*.md document set.
+> **Archive boundary:** ImmoFinder experiments below are historical records only and must not be repeated or treated as current requirements. ImmoGR experiments are separately identified and governed by `docs/IMMOGR_*.md`.
 
 ## ImmoGR broad candidate discovery experiment (2026-11-27)
 
