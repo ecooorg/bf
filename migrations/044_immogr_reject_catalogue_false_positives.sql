@@ -7,5 +7,5 @@ WHERE
   OR canonical_url ~* '^https?://(www\\.)?homegate\\.ch/mieten/wohnung/ort-[^/]+(/trefferliste)?/?$'
   OR canonical_url ~* '^https?://(www\\.)?immoscout24\\.ch/de/(wohnung/mieten/ort-[^/]+|immobilien/mieten/ort-[^/]+|wohnung/mieten/land-[^/]+)/?$'
   OR canonical_url ~* '^https?://(www\\.)?flatli\\.ch/en/rent/[^/]+/?$'
-  OR canonical_url ~* '^https?://(www\\.)?lookmove\\.ch/en/properties/rent/[^/]+/?$'
+  OR canonical_url ~* '^https?://(www\\.)?lookmove\\.ch/en/properties/rent/[^/]+(/[^/]+)?/?$'
   OR canonical_url ~* '^https?://(www\\.)?chur\\.graubuenden\\.ch/de/buchen/unterkuenfte/langzeitvermieter/?$';
