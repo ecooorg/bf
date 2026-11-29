@@ -349,7 +349,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const userQuery = typeof req.body?.query === 'string' ? req.body.query.trim().slice(0, 240) : '';
     // Temporary source-testing mode includes every selected source, including manual/feed-labelled sources.
     const searchableSources = sourceScope.sources;
-    const directPollStartedAt = Date.now();
+    const directPollStartedAt = Number(req.body?.__searchStartedAt) || Date.now();
     const searchDeadlineAt = directPollStartedAt + IMMOGR_SEARCH_TOTAL_BUDGET_MS;
     const firstStageDeadlineAt = directPollStartedAt + IMMOGR_FIRST_STAGE_BUDGET_MS;
     const sourceTimeoutMs = IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS;
@@ -468,7 +468,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     // Only sources that actually timed out are eligible for the 120-second retry stage.
     const timedOutSources=directPollSources.filter((entry)=>directPollOutcomes.find((item)=>item.sourceId===entry.scope.id)?.status==='timeout');
     if(timedOutSources.length&&Date.now()<searchDeadlineAt){
-      const retryDeadlineAt=Math.min(searchDeadlineAt,directPollStartedAt+IMMOGR_FIRST_STAGE_BUDGET_MS+IMMOGR_RETRY_STAGE_BUDGET_MS);
+      const retryDeadlineAt=Math.min(searchDeadlineAt-500,directPollStartedAt+IMMOGR_FIRST_STAGE_BUDGET_MS+IMMOGR_RETRY_STAGE_BUDGET_MS);
       let retryCursor=0;
       const retryWorker=async()=>{
         while(retryCursor<timedOutSources.length&&Date.now()<retryDeadlineAt){
@@ -509,7 +509,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const selectedSourceInstructions = searchableSources.map((source) => source.name + ' (' + source.host + ')').join('; ');
     const userText = 'TESTING MODE: find ANY publicly indexed page on selected source domains that mentions a selected locality: ' + localityNames.join(', ') + '. Do not filter by rental wording, property type, offer segment, price, ownership, page type or availability. Segment: ' + intent + '. User terms: ' + userQuery + '. Selected domains: ' + selectedSourceInstructions + '. Return matching page URLs and snippets, up to 500. Never invent URLs.';
     // Retrieval order: direct source polling first, Serper second, Gemini Google Search last.
-    if (!result && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() > 1000) {
+    if (!result && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
       serperPrimaryAttempted = true;
       const localityTerms = localityNames.join(' OR ');
       const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' (' + localityTerms + ')');
@@ -691,6 +691,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
 
   app.post('/api/immogr/search', async (req, res) => {
     if (!requireOwner(req, res)) return;
+    const requestStartedAt=Date.now();
+    const requestDeadlineAt=requestStartedAt+IMMOGR_SEARCH_TOTAL_BUDGET_MS;
+    const acquisitionAbortController=new AbortController();
+    let deadlinePartialPayload:any=null;
+    const hardDeadlineTimer=setTimeout(()=>{
+      acquisitionAbortController.abort();
+      if(!res.headersSent)res.status(200).json(deadlinePartialPayload||{success:true,status:'partial',code:'SEARCH_DEADLINE_REACHED',runId:null,discovered:0,fetched:0,failed:0,candidateCount:0,candidates:[],pages:[],generatedAt:new Date().toISOString()});
+    },Math.max(0,requestDeadlineAt-Date.now()));
     let runId: string | null = null;
     let pool: any = null;
     let emitRunEvent: (eventType: string, payload?: Record<string, unknown>, listingId?: string | null) => Promise<void> = async () => {};
@@ -723,18 +731,22 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       });
       mockResponse.payload = { success: true, status: 'discovery_only', leads: safeLeads };
     } else {
-      await discoveryHandler({ body: req.body || {} }, mockResponse);
+      await discoveryHandler({ body: { ...(req.body || {}), __searchStartedAt: requestStartedAt } }, mockResponse);
     }
     if (mockResponse.statusCode >= 400 || !mockResponse.payload?.success) {
       return res.status(mockResponse.statusCode || 502).json(mockResponse.payload || { success: false, code: 'DISCOVERY_FAILED' });
     }
     const allDiscoveryLeads = (mockResponse.payload.leads || []).slice(0, 10000);
+    deadlinePartialPayload={success:true,status:'partial',code:'SEARCH_DEADLINE_REACHED',runId:null,discovered:allDiscoveryLeads.length,discoveryDiagnostics:mockResponse.payload.diagnostics||null,fetched:0,failed:0,candidateCount:0,candidates:[],pages:[],generatedAt:new Date().toISOString()};
+    if(res.headersSent)return;
     const discoveryLeadCount = allDiscoveryLeads.length;
     let leads = allDiscoveryLeads.slice(0, maxPages);
     const requestedRunId = typeof req.body?.runId === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(req.body.runId) ? req.body.runId : null;
     runId = requestedRunId || randomUUID();
     const startedAt = new Date();
+    if(Date.now()>=requestDeadlineAt)return res.status(200).json(deadlinePartialPayload);
     pool = await getPool();
+    if(res.headersSent)return;
     emitRunEvent = async (eventType, payload = {}, listingId = null) => {
       try { await pool.query('INSERT INTO immogr_events (run_id,listing_id,event_type,payload) VALUES ($1,$2,$3,$4::jsonb)',[runId,listingId,eventType,JSON.stringify(payload)]); }
       catch (error) { console.warn('[ImmoGR] event journal write failed',eventType,String((error as Error)?.message || error).slice(0,100)); }
@@ -765,6 +777,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     // Persist accepted discovery URLs immediately, even if the page cannot be fetched or parsed.
     let discoverySavedCount = 0;
     for (const lead of allDiscoveryLeads) {
+      if(Date.now()>=requestDeadlineAt||acquisitionAbortController.signal.aborted)break;
       let parsed: URL;
       try { parsed = new URL(lead.url); } catch { continue; }
       const host = parsed.hostname.toLowerCase().replace(/^www\./, '');
@@ -796,6 +809,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     }
     const candidates: any[] = [];
     const pageResults: any[] = [];
+    deadlinePartialPayload={...deadlinePartialPayload,runId,discoverySaved:discoverySavedCount,candidates,pages:pageResults};
     let detailLinksDiscovered = 0;
     const queuedLeadUrls = new Set(leads.map((lead: any) => { try { const url = new URL(lead.url); url.hash = ''; return url.toString(); } catch { return lead.url; } }));
     let publicIndexOnlyCount = 0;
@@ -804,7 +818,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const pause = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
     let cursor = 0;
     const worker = async () => {
-      while (cursor < leads.length) {
+      while (cursor < leads.length && Date.now()<requestDeadlineAt && !acquisitionAbortController.signal.aborted) {
         const lead = leads[cursor++];
         const source = selectedSources.find((item) => { try { const host = new URL(lead.url).hostname.toLowerCase().replace(/^www\./,''); const base = new URL(item.homepageUrl || '').hostname.toLowerCase().replace(/^www\./,''); return host === base || host.endsWith('.' + base); } catch { return false; } });
         if (!source) { pageResults.push({ url: lead.url, status: 'skipped', reason: 'source_not_found' }); await emitRunEvent('page_skipped',{reason:'source_not_found'}); continue; }
@@ -819,7 +833,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const sinceLast = Date.now() - (hostLastStarted.get(requestedHost) || 0);
         if (sinceLast < 500) await pause(500 - sinceLast);
         hostLastStarted.set(requestedHost, Date.now());
-        const fetched = await fetchImmoGRPage(lead.url, { allowedHosts: [new URL(source.homepageUrl || '').hostname] });
+        if(Date.now()>=requestDeadlineAt||acquisitionAbortController.signal.aborted){releaseHost();pageResults.push({url:lead.url,status:'timeout',reason:'search_deadline'});continue;}
+        const fetched = await fetchImmoGRPage(lead.url, { allowedHosts: [new URL(source.homepageUrl || '').hostname], signal:acquisitionAbortController.signal, timeoutMs:Math.max(1000,Math.min(12000,requestDeadlineAt-Date.now())) });
         releaseHost();
         if (fetched.ok === false) {
           await pool.query(
@@ -886,8 +901,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           const prompt = buildImmoGRListingPrompt({ pageUrl: page.finalUrl, pageTitle: parsedPage.title, category, localityNames: selectedLocalityNames, pageText, links: parsedPage.links });
           let modelAnalysis: any = null;
           for (const model of searchModels.slice(0, 2)) {
+            if(Date.now()>=requestDeadlineAt||acquisitionAbortController.signal.aborted)break;
             const controller = new AbortController();
-            const modelTimer = setTimeout(() => controller.abort(), 30000);
+            const abortModel=()=>controller.abort();
+            if(acquisitionAbortController.signal.aborted)controller.abort();else acquisitionAbortController.signal.addEventListener('abort',abortModel,{once:true});
+            const modelTimer = setTimeout(() => controller.abort(), Math.max(1,Math.min(30000,requestDeadlineAt-Date.now())));
             try {
               const response = await searchClient.models.generateContent({ model, contents: prompt, config: { responseMimeType: 'application/json', temperature: 0.1, abortSignal: controller.signal } });
               let output = '';
@@ -903,7 +921,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
               modelUsed = model;
               break;
             } catch (error) { console.warn('[ImmoGR] optional model interpretation failed', source.id, String((error as Error)?.message || error).slice(0,120)); }
-            finally { clearTimeout(modelTimer); }
+            finally { clearTimeout(modelTimer); acquisitionAbortController.signal.removeEventListener('abort',abortModel); }
           }
           if (modelAnalysis?.candidates?.length) {
             const merged = new Map<string, any>();
@@ -917,6 +935,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         }
         await emitRunEvent('extraction_completed',{sourceId:source.id,methodCounts:{deterministic:analysis.candidates.filter((item:any)=>item.extractionMethod!=='llm_interpretation').length,llm:analysis.candidates.filter((item:any)=>item.extractionMethod==='llm_interpretation').length},candidateCount:analysis.candidates.length});
         for (const candidate of analysis.candidates) {
+          if(Date.now()>=requestDeadlineAt||acquisitionAbortController.signal.aborted)break;
           const monthlyRent = candidate.pricePeriod === 'month' && candidate.currency === 'CHF' ? candidate.priceAmount : null;
           const qualification = candidate.qualification === 'qualified_candidate' ? 'qualified' : candidate.qualification === 'rejected' ? 'rejected' : 'needs_review';
           const dedupKey = buildImmoGRDedupKey(candidate);
@@ -936,6 +955,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             );
           const deduplicated = Boolean(existingListing.rows.length && existingListing.rows[0].canonical_url !== candidate.url);
           for (const evidence of candidate.evidence) {
+            if(Date.now()>=requestDeadlineAt||acquisitionAbortController.signal.aborted)break;
             const value = (candidate as any)[evidence.field];
             if (value === null || value === undefined || value === '') continue;
             await pool.query(
@@ -951,12 +971,15 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       }
     };
     await Promise.all(Array.from({ length: Math.min(3, Math.max(1, leads.length)) }, () => worker()));
+    for(const lead of leads)if(!pageResults.some((item)=>item.url===lead.url))pageResults.push({url:lead.url,status:'timeout',reason:'search_deadline'});
     const fetchedCount = pageResults.filter((item) => ['analyzed','retrieved_unparsed','catalog_expanded','catalog_without_detail_links'].includes(item.status)).length;
     const failedCount = pageResults.filter((item) => item.status === 'failed').length;
     const finalStatus = failedCount === 0 ? 'succeeded' : fetchedCount > 0 ? 'partial' : 'failed';
     await pool.query("UPDATE immogr_runs SET status=$2,finished_at=now(),counters=$3::jsonb WHERE id=$1", [runId, finalStatus, JSON.stringify({ discovered: discoveryLeadCount + detailLinksDiscovered, discoverySaved: discoverySavedCount, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, publicIndexOnly: publicIndexOnlyCount, analyzed: pageResults.filter((item) => item.status === 'analyzed').length, candidates: candidates.length })]);
     await emitRunEvent(finalStatus === 'failed' ? 'run_failed' : 'run_completed',{status:finalStatus,discovered:discoveryLeadCount + detailLinksDiscovered,detailLinksDiscovered,staleRechecks:staleRecheckCount,attempted:leads.length,fetched:fetchedCount,failed:failedCount,publicIndexOnly:publicIndexOnlyCount,candidateCount:candidates.length});
     void recordApplicationLog({ level: finalStatus === 'failed' ? 'error' : 'info', component: 'immogr', event: 'search_pipeline_completed', message: 'ImmoGR discovery, acquisition and extraction pipeline completed', details: { runId, status: finalStatus, discovered: discoveryLeadCount + detailLinksDiscovered, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, candidates: candidates.length, durationMs: Date.now() - startedAt.getTime() } }).catch(() => {});
+    deadlinePartialPayload={success:finalStatus!=='failed',runId,status:finalStatus,discovered:discoveryLeadCount+detailLinksDiscovered,detailLinksDiscovered,staleRechecks:staleRecheckCount,attempted:leads.length,fetched:fetchedCount,failed:failedCount,publicIndexOnly:publicIndexOnlyCount,candidateCount:candidates.length,discoverySaved:discoverySavedCount,candidates,pages:pageResults,generatedAt:new Date().toISOString()};
+    if(res.headersSent)return;
     return res.json({ success: finalStatus !== 'failed', runId, status: finalStatus, discovered: discoveryLeadCount + detailLinksDiscovered, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, publicIndexOnly: publicIndexOnlyCount, candidateCount: candidates.length, discoverySaved: discoverySavedCount, candidates, pages: pageResults, generatedAt: new Date().toISOString() });
     } catch (error) {
       if (runId && pool) {
@@ -966,8 +989,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         } catch { /* preserve the original pipeline error */ }
       }
       console.error('[ImmoGR] search pipeline failed', runId || 'before_run_creation', String((error as Error)?.message || error).slice(0,240));
-      return res.status(500).json({ success: false, code: 'SEARCH_PIPELINE_FAILED', runId, error: 'ImmoGR search pipeline failed. Inspect run history and application diagnostics.' });
-    }
+      if(!res.headersSent)return res.status(500).json({ success: false, code: 'SEARCH_PIPELINE_FAILED', runId, error: 'ImmoGR search pipeline failed. Inspect run history and application diagnostics.' });
+      return;
+    } finally { clearTimeout(hardDeadlineTimer); acquisitionAbortController.abort(); }
   });
 
 
