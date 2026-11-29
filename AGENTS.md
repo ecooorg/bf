@@ -114,6 +114,24 @@ Before delivering a change that alters agent **entry**, **mounting**, **routing*
 
 **MUST NOT** ship “behavior fixed, e2e later” for that class of change.
 
+### IMMOGR SEARCH PROVIDER ORDER — OWNER HARD RULE (2026-11-29)
+
+This is a binding, fail-closed execution rule. It supersedes any conflicting implementation note, provider convenience, previous assistant suggestion, or historical design:
+
+1. **FIRST — simple/direct search:** poll eligible selected public sources and their configured public listing/search/feed entry points directly, respecting robots.txt and access restrictions. This is the primary retrieval method and must be attempted before any external search provider.
+2. **SECOND — Serper:** invoke Serper only if the direct stage completed and produced zero usable candidate URLs. If direct search produced one or more candidate URLs, retain and show them; do not invoke Serper merely to supplement or replace them.
+3. **THIRD AND LAST — Google Search via Gemini:** invoke Google Search grounding only if both the direct stage and Serper completed and produced zero usable candidate URLs. Google is the final fallback, never the primary or second method.
+
+**Execution constraints:**
+- Stages are strictly sequential. No parallel, speculative, eager, background, or prefetch invocation of Serper or Google while an earlier stage is pending or has usable leads.
+- A provider error, quota exhaustion, timeout, or unavailable provider is recorded as a failed stage; it does not authorize skipping ahead while an earlier stage has not completed. Continue only to the next stage after the preceding stage has conclusively produced no usable candidate URLs or failed within its bounded timeout.
+- Preserve every candidate URL from every stage; later stages must never overwrite, suppress, or downgrade earlier leads. Deduplicate without discarding provenance.
+- Do not weaken locality, rent, property-type, public-access, robots, or evidence gates to manufacture results.
+- Any code change that changes provider order or makes Google/Serper run earlier requires a new explicit Owner decision. No assistant may infer such permission from zero-result searches, provider availability, quotas, or convenience.
+- Tests MUST assert the order and fallback conditions, including that Google is not called when direct search or Serper returns any usable URL.
+
+This rule is higher priority than provider-order descriptions elsewhere in the repository. All ImmoGR docs and runtime orchestration must remain consistent with it.
+
 ### G5 — Evidence honesty
 
 **MANDATORY SEARCH-RECENCY GATE — ImmoGR (Owner decision 2026-11-29)**
