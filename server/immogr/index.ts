@@ -604,7 +604,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     let staleRecheckCount = 0;
     if (recheckLimit > 0 && localityIds.length && recheckSources.length) {
       const stale = await pool.query(
-        "SELECT listing_id,source_id,url FROM (SELECT DISTINCT ON (l.id,sp.source_id) l.id AS listing_id,sp.source_id,COALESCE(sp.final_url,sp.requested_url) AS url,l.last_checked_at FROM immogr_listings l JOIN immogr_evidence e ON e.listing_id=l.id JOIN immogr_source_pages sp ON sp.id=e.source_page_id WHERE l.locality_id=ANY($1::text[]) AND sp.source_id=ANY($2::text[]) AND (l.last_checked_at IS NULL OR l.last_checked_at < now()-interval '7 days') AND l.availability_state <> 'unavailable' AND sp.retrieval_status='retrieved' AND COALESCE(sp.final_url,sp.requested_url) IS NOT NULL ORDER BY l.id,sp.source_id,sp.created_at DESC) stale ORDER BY last_checked_at NULLS FIRST LIMIT $3",
+        "SELECT listing_id,source_id,url FROM (SELECT DISTINCT ON (l.id,sp.source_id) l.id AS listing_id,sp.source_id,COALESCE(sp.final_url,sp.requested_url) AS url,l.last_checked_at FROM immogr_listings l JOIN immogr_evidence e ON e.listing_id=l.id JOIN immogr_source_pages sp ON sp.id=e.source_page_id WHERE l.locality_id=ANY($1::text[]) AND sp.source_id=ANY($2::text[]) AND (l.last_checked_at IS NULL OR l.last_checked_at < now()-interval '7 days') AND l.availability_state <> 'unavailable' AND sp.retrieval_status='retrieved' AND COALESCE(sp.final_url,sp.requested_url) IS NOT NULL ORDER BY l.id,sp.source_id,sp.observed_at DESC) stale ORDER BY last_checked_at NULLS FIRST LIMIT $3",
         [localityIds,recheckSources.map((source)=>source.id),recheckLimit],
       );
       const knownUrls=new Set(leads.map((lead:any)=>lead.url));
