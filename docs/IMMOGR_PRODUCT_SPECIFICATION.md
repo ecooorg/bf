@@ -5,7 +5,7 @@
 **Status:** working search engine implementation · **Owner-approved:** 2026-11-27 · **Product:** independent replacement for retired ImmoFinder.
 
 ## Purpose
-ImmoGR discovers useful housing opportunities and private-owner prospects in the target communes of Graubünden. It is an evidence-first product, not a broad web scraper and not a continuation of ImmoFinder.
+ImmoGR directly searches every Owner-selected source across its publicly linked catalogue, search, category and feed sections for the 45 target localities in Graubünden. It is an evidence-first property discovery and review product, not a continuation of ImmoFinder.
 
 ## Result categories
 
@@ -18,7 +18,7 @@ A specific seasonal or holiday apartment/house in a target commune. Admission re
 ## Internal discovery and manual research stages
 Live discovery may return current search-engine URLs as unverified leads. This is an intermediate queue, not a third admitted result category. Titles and snippets are not listing evidence.
 
-The search engine discovers candidate URLs, retrieves bounded pages, parses structured and unstructured content, and extracts evidence-backed property candidates. Manual observations remain available as a separate owner-reviewed path and retain source URL and reviewer/timestamp provenance.
+The search engine polls every selected source, retrieves publicly accessible pages, parses structured and unstructured content, and extracts evidence-backed property candidates. On feed pages it matches individual article/card/post/list-item blocks against the selected locality and never combines unrelated feed entries. Source checkboxes are the sole owner control for whether a source is polled. Manual observations remain available as a separate owner-reviewed path and retain source URL and reviewer/timestamp provenance.
 
 ## Non-goals
 - Reusing or repairing ImmoFinder.
