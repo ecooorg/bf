@@ -8,7 +8,7 @@ export function classifyImmoGRPage(input:{page:ParsedHtmlPage;pageUrl:string;loc
  if(/log in|sign in|login|anmelden|connexion|accedi|you must log in|must be logged in|register to continue/i.test(text.slice(0,5000)))return 'login_gate';
  if(/\/(?:profile|user|users|member|members|account|login)(?:\/|$)/i.test(path))return 'profile';
  if(path==='/'||path==='')return 'homepage';
- if(isImmoGRCatalogPageUrl(input.pageUrl)||/(?:suchergebnisse|trefferliste|search results|immobilien mieten in)/i.test(input.page.title))return 'catalog';
+ if(isImmoGRCatalogPageUrl(input.pageUrl)||/^\\/graubuenden\\/?$/.test(path)||/(?:suchergebnisse|trefferliste|search results|immobilien mieten in)/i.test(input.page.title))return 'catalog';
  const hasLocality=input.localityNames.some(name=>name.length>2&&normalize(text).includes(normalize(name)));
  const json=JSON.stringify(input.page.jsonLd||[]).toLowerCase();
  const structured=/realestatelisting|apartment|singlefamilyresidence|residence|accommodation|lodgingbusiness/.test(json);
