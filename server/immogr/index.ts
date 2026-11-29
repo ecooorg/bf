@@ -13,8 +13,9 @@ import { fetchImmoGRPage } from './page-fetcher.ts';
 import { IMMOGR_FIRST_STAGE_BUDGET_MS, IMMOGR_RETRY_STAGE_BUDGET_MS, IMMOGR_SEARCH_TOTAL_BUDGET_MS, IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS, sourcePollConcurrency } from './source-poll-budget.ts';
 import { parseImmoGRHtml, extractImmoGRPublicationDate } from './page-parser.ts';
 import { extractImmoGRDeterministicCandidates, extractImmoGRDetailLinks, isImmoGRCatalogPageUrl } from './deterministic-extractor.ts';
+import { classifyImmoGRPage } from './page-classifier.ts';
 type ImmoGRDependencies = { searchClient?: SearchClientLike | null; searchModels?: string[]; appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; pilotEnabled?: boolean };
-type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; manualReview?: Record<string, unknown> };
+type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; manualReview?: Record<string, unknown> };
 const sourceRegistry = JSON.parse(readFileSync(path.resolve(process.cwd(), 'config/immogr/sources.json'), 'utf8')) as { sources: ManualSource[] };
 const validOwnerClasses = new Set(['private_owner', 'agency', 'management_company', 'tour_operator', 'intermediary', 'unknown']);
 const validPricePeriods = new Set(['month', 'week', 'night', 'season', 'unknown']);
@@ -349,6 +350,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const userQuery = typeof req.body?.query === 'string' ? req.body.query.trim().slice(0, 240) : '';
     // Temporary source-testing mode includes every selected source, including manual/feed-labelled sources.
     const searchableSources = sourceScope.sources;
+    const requestId = String(req.body?.__resumeSessionId || randomUUID());
     const directPollStartedAt = Number(req.body?.__searchStartedAt) || Date.now();
     const searchDeadlineAt = directPollStartedAt + IMMOGR_SEARCH_TOTAL_BUDGET_MS;
     const firstStageDeadlineAt = directPollStartedAt + IMMOGR_FIRST_STAGE_BUDGET_MS;
@@ -374,14 +376,21 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const budget=Math.min(sourceTimeoutMs,remaining);
       if(budget<=0) { activeSourceControllers.delete(controller); return {sourceId:scope.id,status:'timeout',reason:'stage_deadline',pagesVisited:0,matchingPages:0,linksQueued:0,durationMs:Date.now()-started}; }
       const timer=setTimeout(()=>controller.abort(),budget);
-      let pagesVisited=0,matchingPages=0,linksQueued=0,firstHttpStatus:number|undefined,failureReason:string|undefined;
+      let matchingPages=0,linksQueued=0,firstHttpStatus:number|undefined,failureReason:string|undefined;
       const homepage=new URL(source.homepageUrl);
-      const queue:Array<{url:string;depth:number}>=[
-        {url:source.homepageUrl,depth:0},
-        {url:new URL('/sitemap.xml',homepage).toString(),depth:1},
-        {url:new URL('/sitemap_index.xml',homepage).toString(),depth:1},
-      ];
-      const visited=new Set<string>();
+      let queue:Array<{url:string;depth:number}>=[];
+      let visited=new Set<string>();
+      let pagesVisited=0;
+      try {
+        const statePool=await getPool();
+        const saved=await statePool.query('SELECT queue,visited,pages_visited FROM immogr_source_crawl_state WHERE session_id=$1 AND source_id=$2',[requestId,scope.id]);
+        if(saved.rows.length){queue=Array.isArray(saved.rows[0].queue)?saved.rows[0].queue:[];visited=new Set(Array.isArray(saved.rows[0].visited)?saved.rows[0].visited:[]);pagesVisited=Number(saved.rows[0].pages_visited)||0;}
+      } catch(error) { console.warn('[ImmoGR] crawl checkpoint read failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
+      if(!queue.length&&pagesVisited===0){
+        const slug=(name:string)=>name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+        const seeds=(source.searchUrlTemplates||[]).flatMap(template=>localityNames.map(name=>template.replaceAll('{slug}',slug(name))));
+        queue=[{url:source.homepageUrl,depth:0},...seeds.map(url=>({url,depth:1})),{url:new URL('/sitemap.xml',homepage).toString(),depth:1},{url:new URL('/sitemap_index.xml',homepage).toString(),depth:1}];
+      }
       const crawl=async()=>{
         while(queue.length&&pagesVisited<5000&&!controller.signal.aborted&&Date.now()<hardDeadlineAt){
           const item=queue.shift()!;
@@ -394,11 +403,10 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           }catch{continue;}
           const key=pageUrl.toString();
           if(visited.has(key))continue;
-          visited.add(key);
           try{
             const fetched=await fetchImmoGRPage(key,{allowedHosts:[host],signal:controller.signal,timeoutMs:Math.min(12_000,Math.max(1000,hardDeadlineAt-Date.now()))});
-            if(fetched.ok===false){failureReason ||= fetched.code;if(controller.signal.aborted)break;continue;}
-            pagesVisited++;firstHttpStatus ||= fetched.page.statusCode;
+            if(fetched.ok===false){if(!controller.signal.aborted)visited.add(key);failureReason ||= fetched.code;if(controller.signal.aborted)break;continue;}
+            visited.add(key);pagesVisited++;firstHttpStatus ||= fetched.page.statusCode;
             if(/xml/i.test(fetched.page.contentType)||/<(?:urlset|sitemapindex)\b/i.test(fetched.page.html)){
               const sitemapUrls=extractImmoGRSitemapUrls(fetched.page.html,host,20000);
               for(const sitemapUrl of sitemapUrls){
@@ -419,7 +427,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
                 directLeads.push({title:String(matchingBlocks[0]?.slice(0,180)||parsed.title||source.name).slice(0,180),url:resultUrl.toString(),host,snippet:String(matchedText||parsed.title+' '+parsed.description).slice(0,900),sourceId:source.id,sourceName:source.name});
               }
             }
-            if(item.depth<10)for(const link of parsed.links){
+            if(item.depth<10)for(const link of parsed.links.sort((a,b)=>{const score=(u:string,t:string)=>/mieten|rent|rental|immobilien|search|suchen|graubuenden|ort-|location|treffer/i.test(u+' '+t)?1:0;return score(b.url,b.text)-score(a.url,a.text);})) {
               if(queue.length>=20000||controller.signal.aborted)break;
               try{
                 const next=new URL(link.url,fetched.page.finalUrl),nextHost=next.hostname.toLowerCase().replace(/^www\./,'');
@@ -440,6 +448,13 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       }finally{
         clearTimeout(timer);activeSourceControllers.delete(controller);
       }
+      try {
+        const statePool=await getPool();
+        await statePool.query(`INSERT INTO immogr_source_crawl_state(session_id,source_id,locality_ids,queue,visited,pages_visited,status,last_polled_at)
+          VALUES($1,$2,$3::text[],$4::jsonb,$5::jsonb,$6,$7,now())
+          ON CONFLICT(session_id,source_id) DO UPDATE SET queue=EXCLUDED.queue,visited=EXCLUDED.visited,pages_visited=EXCLUDED.pages_visited,status=EXCLUDED.status,last_polled_at=now(),updated_at=now()`,
+          [requestId,scope.id,localityIds,JSON.stringify(queue),JSON.stringify([...visited]),pagesVisited,queue.length?'active':'complete']);
+      } catch(error) { console.warn('[ImmoGR] crawl checkpoint write failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
       const timedOut=controller.signal.aborted||Date.now()>=hardDeadlineAt;
       return {sourceId:scope.id,status:timedOut?'timeout':matchingPages?'retrieved_with_locality_mentions':pagesVisited?'retrieved_no_locality_mentions':'failed',reason:timedOut?'source_timeout':failureReason,httpStatus:firstHttpStatus,pagesVisited,matchingPages,linksQueued,durationMs:Date.now()-started,attempt};
     };
@@ -491,7 +506,6 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     }
     for(const controller of activeSourceControllers)controller.abort();
     const directPollDurationMs = Date.now() - directPollStartedAt;
-    const requestId = randomUUID();
     const startedAt = Date.now();
     const attemptedModels: string[] = [];
     const today = new Date().toISOString().slice(0, 10);
@@ -511,7 +525,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const selectedSourceInstructions = searchableSources.map((source) => source.name + ' (' + source.host + ')').join('; ');
     const userText = 'TESTING MODE: find ANY publicly indexed page on selected source domains that mentions a selected locality: ' + localityNames.join(', ') + '. Do not filter by rental wording, property type, offer segment, price, ownership, page type or availability. Segment: ' + intent + '. User terms: ' + userQuery + '. Selected domains: ' + selectedSourceInstructions + '. Return matching page URLs and snippets, up to 500. Never invent URLs.';
     // Retrieval order: direct source polling first, Serper second, Gemini Google Search last.
-    if (!result && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
+    if (!req.body?.__backgroundResume && !result && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
       serperPrimaryAttempted = true;
       const localityTerms = localityNames.join(' OR ');
       const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' (' + localityTerms + ')');
@@ -526,7 +540,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       if (primary.status === 'used') result = primary;
     }
 
-    if ((!result || result.status !== 'used' || !result.sources?.length) && searchClient && searchModels.length && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
+    if (!req.body?.__backgroundResume && (!result || result.status !== 'used' || !result.sources?.length) && searchClient && searchModels.length && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
       serperFallbackAttempted = serperPrimaryAttempted;
       provider = 'gemini_google_search';
       result = await fetchWebSearchDigest({
@@ -869,8 +883,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           continue;
         }        await emitRunEvent('page_retrieved',{sourceId:source.id,httpStatus:page.statusCode,bytes:page.bytes,redirectCount:page.redirectCount});
         const parsedPage = parseImmoGRHtml(page.html, page.finalUrl);
+        const selectedLocalityNames = localityIds.map((id: string) => IMMOGR_LOCALITIES.find((item) => item.id === id)?.name).filter(Boolean) as string[];
+        const pageType = classifyImmoGRPage({page:parsedPage,pageUrl:page.finalUrl,localityNames:selectedLocalityNames});
         const publishedAt = extractImmoGRPublicationDate(parsedPage);
-        await emitRunEvent('page_parsed',{sourceId:source.id,titlePresent:Boolean(parsedPage.title),jsonLdCount:parsedPage.jsonLd.length,linkCount:parsedPage.links.length,textChars:parsedPage.text.length});
+        await emitRunEvent('page_parsed',{sourceId:source.id,pageType,titlePresent:Boolean(parsedPage.title),jsonLdCount:parsedPage.jsonLd.length,linkCount:parsedPage.links.length,textChars:parsedPage.text.length});
+        if(['login_gate','profile','homepage','other'].includes(pageType)){pageResults.push({url:lead.url,finalUrl:page.finalUrl,status:'non_listing_page',pageType,sourceId:source.id});await emitRunEvent('page_rejected_non_listing',{sourceId:source.id,pageType});continue;}
         const sourceHost = new URL(page.finalUrl).hostname.toLowerCase().replace(/^www\./,'');
         const detailLinks = extractImmoGRDetailLinks({page:parsedPage,pageUrl:page.finalUrl,sourceHost,localities:localityIds.map((id:string)=>IMMOGR_LOCALITIES.find((item)=>item.id===id)?.name||'').filter(Boolean),maxLinks:Math.max(0,maxPages-leads.length)});
         let queuedFromCatalog=0;
@@ -886,7 +903,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           await emitRunEvent('detail_links_discovered',{sourceId:source.id,catalogueUrl:page.finalUrl,count:queuedFromCatalog,queuedTotal:leads.length});
           continue;
         }
-        if(isImmoGRCatalogPageUrl(page.finalUrl)){
+        const hasStructuredListingData=parsedPage.jsonLd.some((item:any)=>/RealEstateListing|Apartment|House|Accommodation|ItemList/i.test(JSON.stringify(item)));
+        if(isImmoGRCatalogPageUrl(page.finalUrl)&&!hasStructuredListingData){
           pageResults.push({url:lead.url,finalUrl:page.finalUrl,status:'catalog_without_detail_links',sourceId:source.id,detailLinksDiscovered:0});
           await emitRunEvent('catalog_skipped',{sourceId:source.id,reason:'no_locality_matched_detail_links',url:page.finalUrl});
           continue;
@@ -896,7 +914,6 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           [source.id, runId, page.requestedUrl, page.finalUrl, page.statusCode, page.contentType, page.contentFingerprint, JSON.stringify({ bytes: page.bytes, redirectCount: page.redirectCount, title: parsedPage.title, description: parsedPage.description, linkCount: parsedPage.links.length, jsonLdCount: parsedPage.jsonLd.length })],
         );
         const pageText = [parsedPage.title, parsedPage.description, parsedPage.text, ...(parsedPage.metadata || []).map((item) => item.quote), ...(parsedPage.microdata || []).map((item) => item.quote), 'STRUCTURED DATA JSON-LD:', JSON.stringify(parsedPage.jsonLd).slice(0,12000)].filter(Boolean).join('\\n').slice(0,30000);
-        const selectedLocalityNames = localityIds.map((id: string) => IMMOGR_LOCALITIES.find((item) => item.id === id)?.name).filter(Boolean) as string[];
         const deterministicRaw = extractImmoGRDeterministicCandidates({ page: parsedPage, pageUrl: page.finalUrl, localities: selectedLocalityNames, allowedLinks: parsedPage.links.map((item) => item.url), sourceId: source.id, sourceHost });
         let analysis: any = normalizeImmoGRListingAnalysis(deterministicRaw, {
           pageUrl: page.finalUrl, sourceHost, pageText, category,
@@ -947,6 +964,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         await emitRunEvent('extraction_completed',{sourceId:source.id,methodCounts:{deterministic:analysis.candidates.filter((item:any)=>item.extractionMethod!=='llm_interpretation').length,llm:analysis.candidates.filter((item:any)=>item.extractionMethod==='llm_interpretation').length},candidateCount:analysis.candidates.length});
         for (const candidate of analysis.candidates) {
           if(Date.now()>=requestDeadlineAt||acquisitionAbortController.signal.aborted)break;
+          if(!candidate.localityId||!localityIds.includes(candidate.localityId)){pageResults.push({url:lead.url,status:'candidate_rejected',reason:'locality_not_in_selected_scope'});continue;}
           const monthlyRent = candidate.pricePeriod === 'month' && candidate.currency === 'CHF' ? candidate.priceAmount : null;
           const qualification = candidate.qualification === 'qualified_candidate' ? 'qualified' : candidate.qualification === 'rejected' ? 'rejected' : 'needs_review';
           const dedupKey = buildImmoGRDedupKey(candidate);
