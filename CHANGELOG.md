@@ -1,3 +1,7 @@
+## 2026-11-29 — Unified locality selection and per-commit Core CI (P131.24)
+- Removed group labels from the locality controls; all 45 targets remain available in one collapsed checkbox list.
+- Added provider-free Core CI on every `main` push; preserved KeepAlive and Render Auto-Deploy.
+
 ## 2026-11-29 — Add a regression guard for manual-only automation (P131.23b)
 - **CHANGE:** Added a category-suite assertion that every GitHub Actions workflow has only the `workflow_dispatch` trigger; scheduled, push, PR and other automatic workflow events are rejected.
 - **OBSERVED:** Current repository contains four workflow YAML files; all expose manual dispatch only. Dependabot's weekly dependency-update schedule is separate from Actions workflows and does not run provider search jobs.
