@@ -3,15 +3,15 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { buildImmoGRListingPrompt, normalizeImmoGRListingAnalysis, parseImmoGRModelJson } from '../server/immogr/listing-analysis.ts';
 const pageUrl = 'https://portal.example.ch/listing/123';
-const pageText = "2.5 Zimmer Wohnung in Chur. Nettomiete CHF 1'850 pro Monat. Frei ab 1. Dezember 2026. 2.5 Zimmer, 64 m².";
+const pageText = "2.5 Zimmer Wohnung in Chur. Nettomiete CHF 1'850 pro Monat. Frei ab 1. Dezember 2026. 2.5 Zimmer, 64 m². von privat. Kontaktformular.";
 const localities = [{ id: 'chur', name: 'Chur' }];
 const good = { pageType: 'listing_detail', pageTitle: '2.5 Zimmer Wohnung in Chur', candidates: [{
- title: '2.5 Zimmer Wohnung in Chur', url: pageUrl, locality: 'Chur', propertyType: 'apartment', priceAmount: 1850, currency: 'CHF', pricePeriod: 'month', rooms: 2.5, areaSqm: 64, availability: 'Frei ab 1. Dezember 2026', ownerClass: 'unknown', directContact: 'unknown',
+ title: '2.5 Zimmer Wohnung in Chur', url: pageUrl, locality: 'Chur', propertyType: 'apartment', priceAmount: 1850, currency: 'CHF', pricePeriod: 'month', rooms: 2.5, areaSqm: 64, availability: 'Frei ab 1. Dezember 2026', ownerClass: 'private_owner', directContact: 'contact_form',
  evidence: [
   { field: 'title', quote: '2.5 Zimmer Wohnung in Chur' }, { field: 'locality', quote: 'Wohnung in Chur' }, { field: 'propertyType', quote: 'Wohnung' },
   { field: 'priceAmount', quote: "Nettomiete CHF 1'850 pro Monat" }, { field: 'currency', quote: "CHF 1'850" },
   { field: 'pricePeriod', quote: 'pro Monat' }, { field: 'rooms', quote: '2.5 Zimmer' },
-  { field: 'areaSqm', quote: '64 m²' }, { field: 'availability', quote: 'Frei ab 1. Dezember 2026' }
+  { field: 'areaSqm', quote: '64 m²' }, { field: 'availability', quote: 'Frei ab 1. Dezember 2026' }, { field: 'ownerClass', quote: 'von privat' }, { field: 'directContact', quote: 'Kontaktformular' }
  ]}], notes: [] };
 test('Gemini JSON parser accepts plain JSON and rejects malformed shapes', () => {
  assert.deepEqual(parseImmoGRModelJson('{"pageType":"catalog"}'), { pageType: 'catalog' });
@@ -131,4 +131,11 @@ test('search UI publishes discovery leads before starting page acquisition', () 
  assert.match(ui, /discoveryLeads: discoveredLeads/);
  const server = readFileSync(new URL('../server/immogr/index.ts', import.meta.url), 'utf8');
  assert.match(server, /Array\.isArray\(req\.body\?\.discoveryLeads\)/);
+});
+
+test('direct rental cards cannot qualify without explicit private-owner and contact evidence',()=>{
+ const candidate={...good.candidates[0],ownerClass:'unknown',directContact:'unknown',evidence:good.candidates[0].evidence.filter((item)=>!['ownerClass','directContact'].includes(item.field))};
+ const result=normalizeImmoGRListingAnalysis({...good,candidates:[candidate]},{pageUrl,sourceHost:'portal.example.ch',pageText,category:'direct_rental',localities,allowedLinks:[]});
+ assert.equal(result.candidates[0].qualification,'needs_review');
+ assert.ok(result.candidates[0].reasons.some((reason)=>reason.includes('Private-owner status')));
 });

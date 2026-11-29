@@ -32,6 +32,7 @@ export default function ImmoGR() {
   const [searching, setSearching] = useState(false);
   const [searchError, setSearchError] = useState('');
   const [searchDiagnostics, setSearchDiagnostics] = useState<Record<string, unknown> | null>(null);
+  const [liveRunEvents, setLiveRunEvents] = useState<Array<{ id?: number; eventType: string; payload?: Record<string, unknown>; createdAt?: string; message?: string }>>([]);
   const [diagnosticsDownloading, setDiagnosticsDownloading] = useState(false);
   const [searched, setSearched] = useState(false);
   const [sources, setSources] = useState<ManualSource[]>([]);
@@ -311,7 +312,8 @@ export default function ImmoGR() {
     finally { setDiagnosticsDownloading(false); }
   }
   async function discover() {
-    setSearching(true); setSearchError(''); setSearchDiagnostics(null); setLeads([]); setSearched(false);
+    let eventStream: EventSource | null = null;
+    setSearching(true); setSearchError(''); setSearchDiagnostics(null); setLeads([]); setSearched(false); setLiveRunEvents([]);
     try {
       if (!selectedSourceIds.length) throw new Error('Select at least one source.');
       if (!selectedLocalityIds.length) throw new Error('Select at least one locality.');
@@ -327,7 +329,11 @@ export default function ImmoGR() {
       setLeads(discoveredLeads);
       setSearched(true);
       setSearchDiagnostics({ requestId: discovery.requestId, status: 'discovery_complete', provider: discovery.diagnostics?.provider, discovered: discoveredLeads.length, stage: 'page_acquisition_pending' });
-      const response = await fetch('/api/immogr/search', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...requestBody, discoveryLeads: discoveredLeads, maxPages: 10 }) });
+      const runId = crypto.randomUUID();
+      eventStream = new EventSource('/api/immogr/runs/' + runId + '/events/stream');
+      eventStream.onmessage = (event) => { try { const item = JSON.parse(event.data); setLiveRunEvents((current) => [...current, item].slice(-100)); if (item.eventType === 'run_completed' || item.eventType === 'run_failed') eventStream?.close(); } catch { /* Ignore malformed journal frames. */ } };
+      eventStream.onerror = () => { /* Search response remains authoritative if SSE is unavailable. */ };
+      const response = await fetch('/api/immogr/search', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...requestBody, discoveryLeads: discoveredLeads, maxPages: 10, runId }) });
       const body = await response.json().catch(() => ({}));
       if (!response.ok) {
         const diagnostics = body.diagnostics && typeof body.diagnostics === 'object' ? body.diagnostics : { requestId: body.requestId || response.headers.get('X-Request-Id') || null, httpStatus: response.status, code: body.code || null, providerStatus: body.providerStatus || null, reason: body.reason || null };
@@ -340,7 +346,7 @@ export default function ImmoGR() {
       fetch('/api/immogr/source-scorecard', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setSourceScorecard(Array.isArray(data?.sources) ? data.sources : [])).catch(() => {});
       fetch('/api/immogr/runs', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setRecentRuns(Array.isArray(data?.runs) ? data.runs : [])).catch(() => {});
     } catch (reason) { setSearchError(reason instanceof Error ? reason.message : 'Discovery failed'); }
-    finally { setSearching(false); }
+    finally { setSearching(false); if (eventStream) window.setTimeout(() => eventStream?.close(), 2500); }
   }  return <main className="shell immogr-shell" data-testid="immogr-root" style={{ maxWidth: 1440, width: '100%', margin: '0 auto', padding: 'clamp(12px, 2.5vw, 28px)' }}>
     <style>{`
       .immogr-shell { box-sizing: border-box; color: #eef4ff; }
@@ -424,7 +430,8 @@ export default function ImmoGR() {
         <button type="button" onClick={() => void discover()} disabled={!status?.liveDiscoveryEnabled || searching || !selectedSourceIds.length || !selectedLocalityIds.length}>{searching ? 'Searching…' : 'Search'}</button>
       </div>
       {searchError && <p role="alert">{searchError}</p>}
-      {searched && <p role="status">{leads.length} property candidates extracted from retrieved pages. Review evidence before relying on any result.</p>}
+      {searched && <p role="status">{searching ? leads.length + ' source URLs found. Details are still being retrieved and checked.' : leads.length + ' candidate cards available. Review evidence before relying on any result.'}</p>}
+      {liveRunEvents.length > 0 && <details open style={{ margin: '12px 0', border: '1px solid #40536b', borderRadius: 10, padding: 12 }} data-testid="immogr-live-event-journal"><summary>Live search journal · {liveRunEvents.length} events</summary><ol style={{ marginBottom: 0, paddingLeft: 22 }}>{liveRunEvents.map((event, index) => <li key={event.id || index} style={{ margin: '6px 0', color: '#c7d5e8' }}><strong>{event.eventType.replaceAll('_',' ')}</strong>{event.payload?.sourceName ? ' · ' + String(event.payload.sourceName) : ''}{event.payload?.reason ? ' · ' + String(event.payload.reason) : ''}{event.payload?.candidateCount != null ? ' · ' + String(event.payload.candidateCount) + ' candidates' : ''}{event.payload?.qualification ? ' · ' + String(event.payload.qualification) : ''}</li>)}</ol></details>}
       {leads.length > 0 && <div className="immogr-lead-list" data-testid="immogr-candidate-cards">{leads.map((lead) => <article className="immogr-lead-card" key={lead.url}><span className="immogr-card-badge">{lead.qualification === 'qualified_candidate' ? 'Qualified candidate' : 'Needs review'}</span><h3 style={{ margin: '4px 0 8px' }}><a href={lead.url} target="_blank" rel="noopener noreferrer">{lead.title || lead.host}</a></h3><p className="immogr-card-meta">{lead.sourceName || lead.host} · {lead.locality || 'Locality unknown'}</p><p>{lead.propertyType || 'Property type unknown'}{lead.priceAmount != null ? ' · ' + lead.priceAmount + ' ' + (lead.currency || '') + ' / ' + (lead.pricePeriod || 'period unknown') : ' · Price unknown'} · {lead.ownerClass || 'Owner unknown'}</p><p className="immogr-card-meta">Evidence confidence: {lead.confidence || 'low'} · {lead.evidence?.length || 0} evidence quotes</p>{lead.evidence?.slice(0,3).map((item,index) => <blockquote key={index} className="immogr-card-meta">{item.field}: “{item.quote}”</blockquote>)}</article>)}</div>}
     </section>
     <details className="immogr-advanced">

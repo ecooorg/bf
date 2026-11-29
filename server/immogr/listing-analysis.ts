@@ -30,12 +30,12 @@ function quoteSupports(field: string, value: unknown, quote: string): boolean {
   case 'priceAmount': return /chf|eur|€|fr\.?\s*\d/i.test(quote) && numberMatches(value);
   case 'currency': return value === 'CHF' ? /\bchf\b/i.test(quote) : value === 'EUR' && /\beur\b|€/i.test(quote);
   case 'pricePeriod':
-   if (value === 'month') return /monat|monthly|per month|pro monat|mois|mese|\/mt\.?|\/monat/.test(q);
+   if (value === 'month') return /monat|monthly|per month|pro monat|mois|mese|month|p1m|\/mt\.?|\/monat/.test(q);
    if (value === 'week') return /woche|weekly|per week|pro woche|semaine|\/week/.test(q);
    if (value === 'night') return /nacht|nightly|per night|pro nacht|nuit|\/night/.test(q);
    return value === 'season' && /saison|season|stagione/.test(q);
   case 'rooms': return /zimmer|räume|rooms?|pieces?/.test(q) && numberMatches(value);
-  case 'areaSqm': return /(m²|m2|qm|quadr(at)?meter)/.test(q) && numberMatches(value);
+  case 'areaSqm': return /(m²|m2|qm|quadr(at)?meter|mtk)/.test(q) && numberMatches(value);
   case 'availability': return q.includes(v) || v.includes(q);
   case 'ownerClass':
    if (value === 'private_owner') return /von privat|privatvermieter|private owner|private landlord|privater vermieter/.test(q);
@@ -152,12 +152,14 @@ export function normalizeImmoGRListingAnalysis(raw: Record<string, unknown>, con
    if (priceAmount === null || !currency || pricePeriod === 'unknown') reasons.push('Rent amount, currency or billing period is not fully evidenced.');
    else if (currency !== 'CHF' || pricePeriod !== 'month' || priceAmount > 2000) { reasons.push('Does not meet the CHF 2,000/month Direct Rental ceiling.'); qualification = 'rejected'; }
    if (!availability) reasons.push('Current availability is not explicitly evidenced.');
-   if (qualification !== 'rejected' && title && url && locality && priceAmount !== null && currency === 'CHF' && pricePeriod === 'month' && priceAmount <= 2000 && availability && (pageType === 'listing_detail' || url !== context.pageUrl)) qualification = 'qualified_candidate';
+   if (ownerClass !== 'private_owner') reasons.push('Private-owner status is not explicitly evidenced; agency and intermediary offers are not admitted.');
+   if (ownerClass === 'private_owner' && (directContact === 'unknown' || directContact === 'none')) reasons.push('A direct owner contact route is not explicitly evidenced.');
+   if (qualification !== 'rejected' && title && url && locality && priceAmount !== null && currency === 'CHF' && pricePeriod === 'month' && priceAmount <= 2000 && availability && ownerClass === 'private_owner' && directContact !== 'unknown' && directContact !== 'none' && (pageType === 'listing_detail' || url !== context.pageUrl)) qualification = 'qualified_candidate';
   } else {
    if (ownerClass !== 'private_owner') reasons.push('Private ownership is not explicitly evidenced.');
    if (directContact === 'unknown' || directContact === 'none') reasons.push('A direct contact route is not explicitly evidenced.');
-   if (minTermYears === null || minTermYears < 3) reasons.push('A three-year rental horizon is not explicitly evidenced; owner willingness must not be inferred.');
-   if (title && url && locality && (pageType === 'listing_detail' || url !== context.pageUrl) && ownerClass === 'private_owner' && directContact !== 'unknown' && directContact !== 'none' && minTermYears !== null && minTermYears >= 3) qualification = 'qualified_candidate';
+   if (minTermYears === null || minTermYears < 3) reasons.push('Long-term rental of three years or more is a discussion point, not an evidenced owner commitment.');
+   if (title && url && locality && (pageType === 'listing_detail' || url !== context.pageUrl) && ownerClass === 'private_owner' && directContact !== 'unknown' && directContact !== 'none') qualification = 'qualified_candidate';
   }
   if (!evidence.length) { qualification = 'needs_review'; reasons.push('No source quotations survived evidence validation.'); }
   const confidence: ImmoGRListingCandidate['confidence'] = evidence.length >= 6 && locality && title && url ? 'high' : evidence.length >= 3 ? 'medium' : 'low';

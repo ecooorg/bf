@@ -10,6 +10,7 @@ import { isDiscoveryUrlInScope, resolveDiscoverySourceScope } from './discovery-
 import { buildImmoGRListingPrompt, normalizeImmoGRListingAnalysis, parseImmoGRModelJson } from './listing-analysis.ts';
 import { fetchImmoGRPage } from './page-fetcher.ts';
 import { parseImmoGRHtml } from './page-parser.ts';
+import { extractImmoGRDeterministicCandidates } from './deterministic-extractor.ts';
 type ImmoGRDependencies = { searchClient?: SearchClientLike | null; searchModels?: string[]; appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; pilotEnabled?: boolean };
 type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; manualReview?: Record<string, unknown> };
 const sourceRegistry = JSON.parse(readFileSync(path.resolve(process.cwd(), 'config/immogr/sources.json'), 'utf8')) as { sources: ManualSource[] };
@@ -465,10 +466,49 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   };
   app.post('/api/immogr/discovery', (req, res) => { if (!requireOwner(req, res)) return; return discoveryHandler(req, res); });
 
+  app.get('/api/immogr/runs/:runId/events/stream', async (req, res) => {
+    if (!requireOwner(req, res)) return;
+    const requestedRunId = String(req.params.runId || '');
+    if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(requestedRunId)) return res.status(400).json({ error: 'Invalid run ID.' });
+    let pool: any;
+    try { pool = await getPool(); } catch { return res.status(503).json({ error: 'ImmoGR event journal database unavailable.' }); }
+    res.status(200);
+    res.setHeader('Content-Type','text/event-stream; charset=utf-8');
+    res.setHeader('Cache-Control','no-cache, no-transform');
+    res.setHeader('Connection','keep-alive');
+    res.setHeader('X-Accel-Buffering','no');
+    res.flushHeaders?.();
+    res.write('data: ' + JSON.stringify({ eventType:'connected', runId:requestedRunId }) + '\n\n');
+    let lastId = Math.max(0, Number(req.query.afterId) || 0);
+    let closed = false, busy = false;
+    const started = Date.now();
+    let timer: ReturnType<typeof setTimeout> | null = null;
+    const finish = () => { if (closed) return; closed = true; if (timer) clearTimeout(timer); res.end(); };
+    const poll = async () => {
+      if (closed || busy) return;
+      if (Date.now() - started > 15 * 60_000) return finish();
+      busy = true;
+      try {
+        const result = await pool.query('SELECT id,event_type,payload,created_at FROM immogr_events WHERE run_id=$1 AND id>$2 ORDER BY id ASC LIMIT 100',[requestedRunId,lastId]);
+        for (const row of result.rows) {
+          lastId = Number(row.id);
+          res.write('data: ' + JSON.stringify({ id:lastId,eventType:row.event_type,payload:row.payload,createdAt:row.created_at }) + '\n\n');
+          if (row.event_type === 'run_completed' || row.event_type === 'run_failed') { busy = false; return finish(); }
+        }
+      } catch {
+        res.write('data: ' + JSON.stringify({ eventType:'journal_error',message:'Could not read the event journal.' }) + '\n\n');
+      } finally { busy = false; }
+      if (!closed) timer = setTimeout(poll,1000);
+    };
+    res.on('close',finish);
+    void poll();
+  });
+
   app.post('/api/immogr/search', async (req, res) => {
     if (!requireOwner(req, res)) return;
     let runId: string | null = null;
     let pool: any = null;
+    let emitRunEvent: (eventType: string, payload?: Record<string, unknown>, listingId?: string | null) => Promise<void> = async () => {};
     try {
     if (!Array.isArray(req.body?.discoveryLeads) && (!searchClient || !searchModels.length) && !serperEnabled) {
       return res.status(503).json({ success: false, code: 'SEARCH_PROVIDER_UNAVAILABLE', error: 'Configure Gemini Google Search or Serper to start ImmoGR search.' });
@@ -504,9 +544,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       return res.status(mockResponse.statusCode || 502).json(mockResponse.payload || { success: false, code: 'DISCOVERY_FAILED' });
     }
     const leads = (mockResponse.payload.leads || []).slice(0, maxPages);
-    runId = randomUUID();
+    const requestedRunId = typeof req.body?.runId === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(req.body.runId) ? req.body.runId : null;
+    runId = requestedRunId || randomUUID();
     const startedAt = new Date();
     pool = await getPool();
+    emitRunEvent = async (eventType, payload = {}, listingId = null) => {
+      try { await pool.query('INSERT INTO immogr_events (run_id,listing_id,event_type,payload) VALUES ($1,$2,$3,$4::jsonb)',[runId,listingId,eventType,JSON.stringify(payload)]); }
+      catch (error) { console.warn('[ImmoGR] event journal write failed',eventType,String((error as Error)?.message || error).slice(0,100)); }
+    };
     const category = req.body?.category === 'private_owner_prospect' ? 'private_owner_prospect' : 'direct_rental';
     const localityIds = Array.isArray(req.body?.localityIds) ? req.body.localityIds.map(String) : [];
     const selectedSources = sourceRegistry.sources.filter((source) => (req.body?.sourceIds || []).includes(source.id));
@@ -514,6 +559,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       "INSERT INTO immogr_runs (id,mode,category,status,config_snapshot,counters) VALUES ($1,'source_acquisition',$2,'running',$3::jsonb,$4::jsonb)",
       [runId, category, JSON.stringify({ localityIds, sourceIds: selectedSources.map((source) => source.id), maxPages }), JSON.stringify({ discovered: leads.length })],
     );
+    await emitRunEvent('run_started',{ category, localityCount:localityIds.length, sourceCount:selectedSources.length, discovered:leads.length });
     for (const source of selectedSources) {
       let domain = '';
       try { domain = new URL(source.homepageUrl || '').hostname.toLowerCase().replace(/^www\./, ''); } catch {}
@@ -532,7 +578,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       while (cursor < leads.length) {
         const lead = leads[cursor++];
         const source = selectedSources.find((item) => { try { const host = new URL(lead.url).hostname.toLowerCase().replace(/^www\./,''); const base = new URL(item.homepageUrl || '').hostname.toLowerCase().replace(/^www\./,''); return host === base || host.endsWith('.' + base); } catch { return false; } });
-        if (!source) { pageResults.push({ url: lead.url, status: 'skipped', reason: 'source_not_found' }); continue; }
+        if (!source) { pageResults.push({ url: lead.url, status: 'skipped', reason: 'source_not_found' }); await emitRunEvent('page_skipped',{reason:'source_not_found'}); continue; }
+        await emitRunEvent('page_fetch_started',{sourceId:source.id,sourceName:source.name});
         const requestedHost = new URL(lead.url).hostname.toLowerCase().replace(/^www\./,'');
         const previous = hostQueues.get(requestedHost) || Promise.resolve();
         let releaseHost!: () => void;
@@ -550,6 +597,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             [source.id, runId, lead.url, fetched.statusCode || null, JSON.stringify({ code: fetched.code, detail: fetched.detail || null })],
           );
           pageResults.push({ url: lead.url, status: 'failed', reason: fetched.code });
+          await emitRunEvent('page_fetch_failed',{sourceId:source.id,reason:fetched.code,httpStatus:fetched.statusCode||null});
           continue;
         }
         const page = fetched.page;
@@ -560,43 +608,61 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           pageResults.push({ url: lead.url, status: 'failed', reason: 'redirected_outside_source_domain' });
           continue;
         }
+        await emitRunEvent('page_retrieved',{sourceId:source.id,httpStatus:page.statusCode,bytes:page.bytes,redirectCount:page.redirectCount});
         const parsedPage = parseImmoGRHtml(page.html, page.finalUrl);
+        await emitRunEvent('page_parsed',{sourceId:source.id,titlePresent:Boolean(parsedPage.title),jsonLdCount:parsedPage.jsonLd.length,linkCount:parsedPage.links.length,textChars:parsedPage.text.length});
         const sourceHost = new URL(page.finalUrl).hostname.toLowerCase().replace(/^www\./,'');
         const sourcePage = await pool.query(
           "INSERT INTO immogr_source_pages (source_id,run_id,requested_url,final_url,http_status,content_type,content_fingerprint,retrieval_status,parser_version,metadata) VALUES ($1,$2,$3,$4,$5,$6,$7,'retrieved','immogr-html-v1',$8::jsonb) RETURNING id",
           [source.id, runId, page.requestedUrl, page.finalUrl, page.statusCode, page.contentType, page.contentFingerprint, JSON.stringify({ bytes: page.bytes, redirectCount: page.redirectCount, title: parsedPage.title, description: parsedPage.description, linkCount: parsedPage.links.length, jsonLdCount: parsedPage.jsonLd.length })],
         );
-        const pageText = [parsedPage.text, 'STRUCTURED DATA JSON-LD:', JSON.stringify(parsedPage.jsonLd).slice(0,12000)].join('\n').slice(0,30000);
-        const prompt = buildImmoGRListingPrompt({
-          pageUrl: page.finalUrl, pageTitle: parsedPage.title, category,
-          localityNames: (req.body?.localityIds || []).map((id: string) => IMMOGR_LOCALITIES.find((item) => item.id === id)?.name).filter(Boolean),
-          pageText, links: parsedPage.links,
+        const pageText = [parsedPage.title, parsedPage.description, parsedPage.text, 'STRUCTURED DATA JSON-LD:', JSON.stringify(parsedPage.jsonLd).slice(0,12000)].filter(Boolean).join('\\n').slice(0,30000);
+        const selectedLocalityNames = localityIds.map((id: string) => IMMOGR_LOCALITIES.find((item) => item.id === id)?.name).filter(Boolean) as string[];
+        const deterministicRaw = extractImmoGRDeterministicCandidates({ page: parsedPage, pageUrl: page.finalUrl, localities: selectedLocalityNames, allowedLinks: parsedPage.links.map((item) => item.url) });
+        let analysis: any = normalizeImmoGRListingAnalysis(deterministicRaw, {
+          pageUrl: page.finalUrl, sourceHost, pageText, category,
+          localities: IMMOGR_LOCALITIES.filter((item) => localityIds.includes(item.id)).map((item) => ({ id: item.id, name: item.name })),
+          allowedLinks: parsedPage.links.map((item) => item.url),
         });
-        let analysis: any = null, modelUsed = '';
-        for (const model of searchModels.slice(0, 2)) {
-          const controller = new AbortController();
-          const modelTimer = setTimeout(() => controller.abort(), 30000);
-          try {
-            const response = await searchClient!.models.generateContent({ model, contents: prompt, config: { responseMimeType: 'application/json', temperature: 0.1, abortSignal: controller.signal } });
-            let output = '';
-            try { if (typeof response?.text === 'string') output = response.text; } catch {}
-            if (!output) output = (response?.candidates?.[0]?.content?.parts || []).map((part: any) => typeof part?.text === 'string' ? part.text : '').join('');
-            const raw = parseImmoGRModelJson(output);
-            if (!raw) continue;
-            analysis = normalizeImmoGRListingAnalysis(raw, {
-              pageUrl: page.finalUrl, sourceHost, pageText, category,
-              localities: IMMOGR_LOCALITIES.filter((item) => localityIds.includes(item.id)).map((item) => ({ id: item.id, name: item.name })),
-              allowedLinks: parsedPage.links.map((item) => item.url),
-            });
-            modelUsed = model;
-            break;
-          } catch (error) { console.warn('[ImmoGR] page interpretation failed', source.id, String((error as Error)?.message || error).slice(0,120)); }
-          finally { clearTimeout(modelTimer); }
+        let modelUsed = '';
+        const methodByUrl = new Map<string, string>((deterministicRaw.candidates as any[] || []).map((item) => [String(item.url || page.finalUrl), String(item.extractionMethod || 'deterministic_parser')]));
+        analysis.candidates = analysis.candidates.map((item: any) => ({ ...item, extractionMethod: methodByUrl.get(item.url) || 'deterministic_parser' }));
+        const deterministicHasQualified = analysis.candidates.some((item: any) => item.qualification === 'qualified_candidate');
+        const deterministicNeedsInterpretation = analysis.candidates.length === 0 || analysis.candidates.some((item: any) => item.qualification === 'needs_review');
+        if (!deterministicHasQualified && deterministicNeedsInterpretation && searchClient && searchModels.length) {
+          const prompt = buildImmoGRListingPrompt({ pageUrl: page.finalUrl, pageTitle: parsedPage.title, category, localityNames: selectedLocalityNames, pageText, links: parsedPage.links });
+          let modelAnalysis: any = null;
+          for (const model of searchModels.slice(0, 2)) {
+            const controller = new AbortController();
+            const modelTimer = setTimeout(() => controller.abort(), 30000);
+            try {
+              const response = await searchClient.models.generateContent({ model, contents: prompt, config: { responseMimeType: 'application/json', temperature: 0.1, abortSignal: controller.signal } });
+              let output = '';
+              try { if (typeof response?.text === 'string') output = response.text; } catch {}
+              if (!output) output = (response?.candidates?.[0]?.content?.parts || []).map((part: any) => typeof part?.text === 'string' ? part.text : '').join('');
+              const raw = parseImmoGRModelJson(output);
+              if (!raw) continue;
+              modelAnalysis = normalizeImmoGRListingAnalysis(raw, {
+                pageUrl: page.finalUrl, sourceHost, pageText, category,
+                localities: IMMOGR_LOCALITIES.filter((item) => localityIds.includes(item.id)).map((item) => ({ id: item.id, name: item.name })),
+                allowedLinks: parsedPage.links.map((item) => item.url),
+              });
+              modelUsed = model;
+              break;
+            } catch (error) { console.warn('[ImmoGR] optional model interpretation failed', source.id, String((error as Error)?.message || error).slice(0,120)); }
+            finally { clearTimeout(modelTimer); }
+          }
+          if (modelAnalysis?.candidates?.length) {
+            const merged = new Map<string, any>();
+            for (const item of [...analysis.candidates, ...modelAnalysis.candidates.map((candidate: any) => ({ ...candidate, extractionMethod: 'llm_interpretation' }))]) {
+              const key = item.url || item.title;
+              const existing = merged.get(key);
+              if (!existing || item.evidence.length > existing.evidence.length) merged.set(key, item);
+            }
+            analysis = { ...modelAnalysis, candidates: [...merged.values()].slice(0,15) };
+          }
         }
-        if (!analysis) {
-          pageResults.push({ url: lead.url, status: 'retrieved_unparsed', title: parsedPage.title, sourcePageId: sourcePage.rows[0].id });
-          continue;
-        }
+        await emitRunEvent('extraction_completed',{sourceId:source.id,methodCounts:{deterministic:analysis.candidates.filter((item:any)=>item.extractionMethod!=='llm_interpretation').length,llm:analysis.candidates.filter((item:any)=>item.extractionMethod==='llm_interpretation').length},candidateCount:analysis.candidates.length});
         for (const candidate of analysis.candidates) {
           const monthlyRent = candidate.pricePeriod === 'month' && candidate.currency === 'CHF' ? candidate.priceAmount : null;
           const qualification = candidate.qualification === 'qualified_candidate' ? 'qualified' : candidate.qualification === 'rejected' ? 'rejected' : 'needs_review';
@@ -608,11 +674,12 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             const value = (candidate as any)[evidence.field];
             if (value === null || value === undefined || value === '') continue;
             await pool.query(
-              "INSERT INTO immogr_evidence (listing_id,source_page_id,field_name,field_value,quote,source_url,page_block,extraction_method,confidence) VALUES ($1,$2,$3,$4,$5,$6,'primary_listing','llm_interpretation',$7)",
-              [saved.rows[0].id, sourcePage.rows[0].id, evidence.field, String(value).slice(0,500), evidence.quote, page.finalUrl, candidate.confidence === 'high' ? 0.9 : candidate.confidence === 'medium' ? 0.65 : 0.4],
+              "INSERT INTO immogr_evidence (listing_id,source_page_id,field_name,field_value,quote,source_url,page_block,extraction_method,confidence) VALUES ($1,$2,$3,$4,$5,$6,'primary_listing',$8,$7)",
+              [saved.rows[0].id, sourcePage.rows[0].id, evidence.field, String(value).slice(0,500), evidence.quote, page.finalUrl, candidate.confidence === 'high' ? 0.9 : candidate.confidence === 'medium' ? 0.65 : 0.4, candidate.extractionMethod || 'llm_interpretation'],
             );
           }
           candidates.push({ ...candidate, sourceId: source.id, sourceName: source.name, sourcePageId: sourcePage.rows[0].id, listingId: saved.rows[0].id, model: modelUsed });
+          await emitRunEvent('listing_saved',{sourceId:source.id,localityId:candidate.localityId,qualification,priceAmount:candidate.priceAmount,currency:candidate.currency,pricePeriod:candidate.pricePeriod,evidenceCount:candidate.evidence.length,extractionMethod:candidate.extractionMethod||'llm_interpretation'},saved.rows[0].id);
         }
         pageResults.push({ url: lead.url, finalUrl: page.finalUrl, status: 'analyzed', title: parsedPage.title, pageType: analysis.pageType, candidateCount: analysis.candidates.length, rejectedCandidateCount: analysis.rejectedCandidateCount });
       }
@@ -622,12 +689,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const failedCount = pageResults.filter((item) => item.status === 'failed').length;
     const finalStatus = failedCount === 0 && fetchedCount > 0 ? 'succeeded' : fetchedCount > 0 ? 'partial' : 'failed';
     await pool.query("UPDATE immogr_runs SET status=$2,finished_at=now(),counters=$3::jsonb WHERE id=$1", [runId, finalStatus, JSON.stringify({ discovered: leads.length, fetched: fetchedCount, failed: failedCount, analyzed: pageResults.filter((item) => item.status === 'analyzed').length, candidates: candidates.length })]);
+    await emitRunEvent(finalStatus === 'failed' ? 'run_failed' : 'run_completed',{status:finalStatus,discovered:leads.length,fetched:fetchedCount,failed:failedCount,candidateCount:candidates.length});
     void recordApplicationLog({ level: finalStatus === 'failed' ? 'error' : 'info', component: 'immogr', event: 'search_pipeline_completed', message: 'ImmoGR discovery, acquisition and extraction pipeline completed', details: { runId, status: finalStatus, discovered: leads.length, fetched: fetchedCount, failed: failedCount, candidates: candidates.length, durationMs: Date.now() - startedAt.getTime() } }).catch(() => {});
     return res.json({ success: finalStatus !== 'failed', runId, status: finalStatus, discovered: mockResponse.payload.leads.length, fetched: fetchedCount, failed: failedCount, candidateCount: candidates.length, candidates, pages: pageResults, generatedAt: new Date().toISOString() });
     } catch (error) {
       if (runId && pool) {
         try {
           await pool.query("UPDATE immogr_runs SET status='failed',finished_at=now(),error_code='pipeline_exception' WHERE id=$1 AND status='running'", [runId]);
+          await emitRunEvent('run_failed',{reason:'pipeline_exception'});
         } catch { /* preserve the original pipeline error */ }
       }
       console.error('[ImmoGR] search pipeline failed', runId || 'before_run_creation', String((error as Error)?.message || error).slice(0,240));
