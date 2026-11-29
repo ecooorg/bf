@@ -10,7 +10,7 @@ import { IMMOGR_LOCALITIES, isImmoGRGroupMode, localitiesForMode } from './local
 import { isDiscoveryUrlInScope, resolveDiscoverySourceScope } from './discovery-scope.ts';
 import { buildImmoGRListingPrompt, normalizeImmoGRListingAnalysis, parseImmoGRModelJson } from './listing-analysis.ts';
 import { fetchImmoGRPage } from './page-fetcher.ts';
-import { parseImmoGRHtml } from './page-parser.ts';
+import { parseImmoGRHtml, extractImmoGRPublicationDate } from './page-parser.ts';
 import { extractImmoGRDeterministicCandidates, extractImmoGRDetailLinks, isImmoGRCatalogPageUrl } from './deterministic-extractor.ts';
 type ImmoGRDependencies = { searchClient?: SearchClientLike | null; searchModels?: string[]; appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; pilotEnabled?: boolean };
 type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchMode?: 'search_index' | 'public_index_only' | 'manual_or_feed'; manualReview?: Record<string, unknown> };
@@ -756,6 +756,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         }
         await emitRunEvent('page_retrieved',{sourceId:source.id,httpStatus:page.statusCode,bytes:page.bytes,redirectCount:page.redirectCount});
         const parsedPage = parseImmoGRHtml(page.html, page.finalUrl);
+        const publishedAt = extractImmoGRPublicationDate(parsedPage);
         await emitRunEvent('page_parsed',{sourceId:source.id,titlePresent:Boolean(parsedPage.title),jsonLdCount:parsedPage.jsonLd.length,linkCount:parsedPage.links.length,textChars:parsedPage.text.length});
         const sourceHost = new URL(page.finalUrl).hostname.toLowerCase().replace(/^www\\./,'');
         const detailLinks = extractImmoGRDetailLinks({page:parsedPage,pageUrl:page.finalUrl,sourceHost,localities:localityIds.map((id:string)=>IMMOGR_LOCALITIES.find((item)=>item.id===id)?.name||'').filter(Boolean),maxLinks:Math.max(0,maxPages-leads.length)});
@@ -855,6 +856,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
               [saved.rows[0].id, sourcePage.rows[0].id, evidence.field, String(value).slice(0,500), evidence.quote, page.finalUrl, candidate.confidence === 'high' ? 0.9 : candidate.confidence === 'medium' ? 0.65 : 0.4, candidate.extractionMethod || 'llm_interpretation'],
             );
           }
+          await pool.query("UPDATE immogr_listings SET published_at=COALESCE($2::timestamptz,published_at),listing_title=COALESCE(NULLIF($3,''),listing_title) WHERE id=$1",[saved.rows[0].id,publishedAt,String(candidate.title || '').slice(0,180)]);
           candidates.push({ ...candidate, sourceId: source.id, sourceName: source.name, sourcePageId: sourcePage.rows[0].id, listingId: saved.rows[0].id, model: modelUsed, deduplicated, lastCheckedAt: new Date().toISOString(), availabilityState, freshness: 'fresh' });
           await emitRunEvent(deduplicated ? 'listing_merged' : 'listing_saved',{sourceId:source.id,localityId:candidate.localityId,qualification,priceAmount:candidate.priceAmount,currency:candidate.currency,pricePeriod:candidate.pricePeriod,evidenceCount:candidate.evidence.length,extractionMethod:candidate.extractionMethod||'llm_interpretation',deduplicated,availabilityState},saved.rows[0].id);
         }
