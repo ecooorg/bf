@@ -379,7 +379,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           visited.add(key);
           try {
             const fetched = await fetchImmoGRPage(key, { allowedHosts: [host] });
-            if (!fetched.ok) { failureReason ||= fetched.code; continue; }
+            if (fetched.ok === false) { failureReason ||= fetched.code; continue; }
             pagesVisited++; firstHttpStatus ||= fetched.page.statusCode;
             const parsed = parseImmoGRHtml(fetched.page.html, fetched.page.finalUrl);
             // No listing-relevance filters in temporary test mode: a locality mention is the only content criterion.
