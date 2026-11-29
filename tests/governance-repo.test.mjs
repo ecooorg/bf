@@ -83,8 +83,8 @@ test('docs layout: only allowlisted prose and machine JSON under docs/', () => {
   assert.deepEqual(badProse, [], `docs/ prose not on allowlist: ${badProse.join(', ')}`);
   const cycleLike = prose.filter((n) => /^C\d{3}_/i.test(n) || /AUDIT-REPORT|DIAGNOSTIC_REPORT|REMEDIATION|web-search-analysis/i.test(n));
   assert.deepEqual(cycleLike, [], `cycle/audit report markdown forbidden under docs/: ${cycleLike.join(', ')}`);
-  const other = names.filter((n) => !n.endsWith('.md') && !n.endsWith('.json'));
-  assert.deepEqual(other, [], `docs/ only .md and .json allowed: ${other.join(', ')}`);
+  const other = names.filter((n) => !n.endsWith('.md') && !n.endsWith('.json') && n !== 'dialogue.zip');
+  assert.deepEqual(other, [], `docs/ only .md, .json and the owner-supplied dialogue.zip archive allowed: ${other.join(', ')}`);
   for (const req of ['ARCHITECTURE.md', 'TEST_MAP.md', 'MODEL_REGISTRY.md', 'DECISIONS.md']) {
     assert.ok(prose.includes(req), `missing canonical prose ${req}`);
   }

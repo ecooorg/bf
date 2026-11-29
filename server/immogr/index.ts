@@ -380,7 +380,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       if (primary.status === 'used') result = primary;
     }
 
-    if ((!result || result.status !== 'used') && searchClient && searchModels.length) {
+    if ((!result || result.status !== 'used' || !result.sources?.length) && searchClient && searchModels.length) {
       result = await fetchWebSearchDigest({
         client: searchClient, models: searchModels, userText, today, timeoutMs: 18_000,
         maxAttempts: Math.min(2, searchModels.length), maxSources: 100,
