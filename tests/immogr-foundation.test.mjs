@@ -376,3 +376,13 @@ test('ImmoGR persists discovery URLs before page fetch and sorts by publication 
   assert.match(ui, /setLeads\\(\\(current\\) =>/);
   assert.match(ui, /publishedAt \\|\\| b\\.firstSeenAt/);
 });
+
+test('ImmoGR migration backfills historical rental cards from UI snapshots without sale results', () => {
+  const migration = read('migrations/043_immogr_backfill_previous_search_cards.sql').toLowerCase();
+  assert.match(migration, /jsonb_array_elements/);
+  assert.match(migration, /visiblecards/);
+  assert.match(migration, /listing_title/);
+  assert.match(migration, /rent\|mieten\|location\|affitto/);
+  assert.match(migration, /buy\|kaufen\|acheter\|vendita/);
+  assert.match(migration, /on conflict \(canonical_url\)/);
+});
