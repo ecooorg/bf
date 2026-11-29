@@ -150,7 +150,7 @@ export async function fetchImmoGRPage(value: string, options: FetcherOptions = {
       await assertPublicTarget(current, resolver);
       const response = await fetchImpl(current, {
         method: 'GET', redirect: 'manual', signal: controller.signal,
-        headers: { 'user-agent': options.userAgent || 'ImmoGR/1.0 (+personal property research)', accept: 'text/html,application/xhtml+xml;q=0.9,application/ld+json;q=0.8' },
+        headers: { 'user-agent': options.userAgent || 'ImmoGR/1.0 (+personal property research)', accept: 'text/html,application/xhtml+xml,application/xml,text/xml;q=0.9,application/ld+json;q=0.8' },
       });
       if ([301,302,303,307,308].includes(response.status)) {
         const location = response.headers.get('location');
