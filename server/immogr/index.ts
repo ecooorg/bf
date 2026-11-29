@@ -457,7 +457,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         await statePool.query(`INSERT INTO immogr_source_crawl_state(session_id,source_id,locality_ids,queue,visited,pages_visited,status,last_polled_at)
           VALUES($1,$2,$3::text[],$4::jsonb,$5::jsonb,$6,$7,now())
           ON CONFLICT(session_id,source_id) DO UPDATE SET queue=EXCLUDED.queue,visited=EXCLUDED.visited,pages_visited=EXCLUDED.pages_visited,status=EXCLUDED.status,last_polled_at=now(),updated_at=now()`,
-          [requestId,scope.id,localityIds,JSON.stringify(queue),JSON.stringify([...visited]),pagesVisited,queue.length?'active':'complete']);
+          [requestId,scope.id,localityIds,JSON.stringify(queue),JSON.stringify([...visited]),pagesVisited,(queue.length&&pagesVisited<5000)?'active':'complete']);
       } catch(error) { console.warn('[ImmoGR] crawl checkpoint write failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
       const timedOut=controller.signal.aborted||Date.now()>=hardDeadlineAt;
       const blocked=!timedOut&&!pagesVisited&&/robots|403|access_denied|forbidden/i.test(failureReason||'');
