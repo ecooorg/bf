@@ -179,7 +179,7 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     const property = asRecord(item.itemOffered) || item;
     const propertyType = (Array.isArray(property['@type']) ? property['@type'] : [property['@type'] ?? item['@type'] ?? property.propertyType ?? item.propertyType]).map(asText).join(' ').toLowerCase();
     if (!/(apartment|house|residence|accommodation|lodgingbusiness|singlefamily|chalet)/i.test(propertyType) && !(property.offers || item.offers || property.price || item.price)) continue;
-    const name = asText(property.name ?? item.name ?? input.page.title);
+    const name = asText(property.name ?? property.title ?? property.headline ?? item.name ?? item.title ?? item.headline ?? input.page.title);
     if (!name) continue;
     const address = asRecord(property.address) || asRecord(item.address) || asRecord(property.location) || asRecord(item.location);
     const locality = asText(first(address?.addressLocality,address?.city,address?.name,property.addressLocality,item.addressLocality));
