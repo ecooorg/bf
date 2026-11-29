@@ -312,12 +312,14 @@ test('ImmoGR discovery and local research render separate, category-aware candid
   assert.doesNotMatch(migration, /immofinder_|DROP TABLE|TRUNCATE/i);
 });
 
-test('source registry declares only accessible discovery modes',()=>{
+test('every registered source is eligible for owner-selected direct polling',()=>{
  const registry=JSON.parse(read('config/immogr/sources.json'));
- const byId=new Map(registry.sources.map(source=>[source.id,source]));
- for(const id of ['facebook_public','tutti','homegate','immoscout24'])assert.equal(byId.get(id)?.searchMode,'public_index_only');
- for(const id of ['lookmove_api','discover_swiss','stnet_openbooking','edomizil','alpine_market_api'])assert.equal(byId.get(id)?.searchMode,'manual_or_feed');
  assert.equal(registry.sources.length,32);
+ assert.ok(registry.sources.every(source=>source.homepageUrl));
+ assert.ok(registry.sources.every(source=>!Object.hasOwn(source,'searchMode')));
+ const routes=read('server/immogr/index.ts');
+ assert.match(routes,/const directPollSources = sourceScope\.sources\.map/);
+ assert.doesNotMatch(routes,/source\.searchMode/);
 });
 
 test('public-page smoke checks are robots-compliant and never call paid search providers',()=>{
