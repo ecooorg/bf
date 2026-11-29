@@ -165,7 +165,7 @@ export function isImmoGRCatalogPageUrl(value: string): boolean {
 export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPage; pageUrl: string; localities: string[]; allowedLinks?: string[]; sourceId?: string; sourceHost?: string }): Record<string, unknown> {
   const profile=resolveImmoGRSourceAdapter(input.sourceId||'',input.sourceHost||'');
   const pageContent=[input.page.title,input.page.description,input.page.text].join(' ');
-  const catalogPage=isImmoGRCatalogPageUrl(input.pageUrl);
+  const catalogPage=isImmoGRCatalogPageUrl(input.pageUrl)||(input.page.jsonLd||[]).some((item)=>/ItemList/i.test(JSON.stringify(item)))||/(?:search results|suchergebnisse|trefferliste|immobilien mieten in)/i.test(input.page.title);
   if(profile==='public_social_only' && /log in|sign in|log into facebook|you must log in|connect to facebook|see more on facebook/i.test(pageContent)) return {pageType:'login_gate',pageTitle:input.page.title,candidates:[],notes:['Public Facebook page is login-gated; automated access is not attempted.']};
   const objects: Record<string, unknown>[] = [];
   for (const item of input.page.jsonLd || []) flatten(item,objects);
