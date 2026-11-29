@@ -53,3 +53,12 @@ The Owner authorizes repurposing the existing `biforge-control` integration for 
 ## D-IMMOGR-021 — Final 45-locality scope confirmed (2026-11-29)
 
 The Owner confirms the target scope is exactly 45 localities, with Chur included as one of the 45 in the same unified locality selector. This supersedes any older prose referring to 44 targets plus a separate Chur mode. Keep the existing 45 canonical runtime entries and seed data aligned; do not reopen the count decision.
+
+
+## D-IMMOGR-022 — Deterministic-first admission and private-owner gates (2026-11-29)
+
+The engine must extract JSON-LD and visible page facts deterministically before invoking a model. Gemini is an optional interpreter for incomplete or ambiguous pages, never the mandatory parser for every listing. Direct Rental qualification requires explicit private-owner evidence and an actionable direct contact route. Private Owner Prospects may include seasonal offers; a three-year lease is a suitability discussion, not an owner commitment or admission prerequisite.
+
+## D-IMMOGR-023 — Expand the active source inventory (2026-11-29)
+
+The active source registry includes ImmoScout24, Ron Orp and Facebook Marketplace/public groups alongside the existing classified and property portals. Facebook retrieval is limited to public pages accessible without authentication. No private-group, login, CAPTCHA, paywall or other access-control bypass is permitted.

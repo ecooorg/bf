@@ -2,7 +2,7 @@
 
 # ImmoGR — Product Specification
 
-**Status:** WP1 foundation · **Owner-approved:** 2026-11-27 · **Product:** independent replacement for retired ImmoFinder.
+**Status:** working search engine implementation · **Owner-approved:** 2026-11-27 · **Product:** independent replacement for retired ImmoFinder.
 
 ## Purpose
 ImmoGR discovers useful housing opportunities and private-owner prospects in the target communes of Graubünden. It is an evidence-first product, not a broad web scraper and not a continuation of ImmoFinder.

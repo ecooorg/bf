@@ -95,7 +95,7 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(routes, /req\.body\?\.localityIds/);
   assert.match(routes, /selectedLocalities/);
   assert.match(routes, /localityNames\.join/);
-  assert.match(routes, /maxQueries: Math\.min\(29, sourceScope\.sources\.length\)/);
+  assert.match(routes, /maxQueries: Math\.min\(45, sourceScope\.sources\.length\)/);
   assert.match(routes, /maxSources: 100/);
   assert.match(routes, /fetchPages: false/);
   assert.match(routes, /isDiscoveryUrlInScope\(source\.url, sourceScope\.sources\)/);
@@ -154,9 +154,9 @@ test('ImmoGR personal notebook exposes all sources and validates owner-submitted
   assert.match(ui, /Image OCR is not available yet/);
   assert.match(ui, /new DOMParser\(\)/);
   assert.match(ui, /file itself was not uploaded|original file was not uploaded/);
-  assert.equal(registry.sources.length, 29);
+  assert.equal(registry.sources.length, 32);
   assert.ok(registry.sources.every((source) => source.manualReview?.personalNotebookCaptureStatus === 'enabled'));
-  assert.equal(registry.sources.filter((source) => source.homepageUrl).length, 29);
+  assert.equal(registry.sources.filter((source) => source.homepageUrl).length, 32);
   assert.ok(registry.sources.every((source) => source.homepageUrl && new URL(source.homepageUrl).protocol === 'https:'));
   assert.match(migration, /CREATE TABLE IF NOT EXISTS immogr_manual_reviews/);
   assert.match(migration, /REFERENCES immogr_localities/);
@@ -250,7 +250,7 @@ test('ImmoGR tablet page viewer keeps photo loading opt-in and source selection 
 test('ImmoGR discovery is bounded to 100 candidate URLs and strictly filters selected domains', () => {
   const routes = read('server/immogr/index.ts');
   const search = read('server/webSearch.ts');
-  assert.match(routes, /maxQueries: Math\.min\(29, sourceScope\.sources\.length\)/);
+  assert.match(routes, /maxQueries: Math\.min\(45, sourceScope\.sources\.length\)/);
   assert.match(routes, /maxSources: 100/);
   assert.match(routes, /acceptedCandidates\.slice\(0, 100\)/);
   assert.match(routes, /outsideSelectedHostCount/);

@@ -403,7 +403,7 @@ export default function ImmoGR() {
     </header>
     <section className="immogr-panel" style={{ ...panel, marginBottom: 18 }} data-testid="immogr-search">
       <details className="immogr-selection-block">
-        <summary><span>Sources</span><span>{selectedSourceIds.length} / {sources.length || 29} selected</span></summary>
+        <summary><span>Sources</span><span>{selectedSourceIds.length} / {sources.length || 32} selected</span></summary>
         <div className="immogr-selection-actions">
           <button type="button" onClick={() => setSelectedSourceIds(sources.map((source) => source.id))}>Select all</button>
           <button type="button" onClick={() => setSelectedSourceIds([])}>Clear</button>
@@ -437,7 +437,7 @@ export default function ImmoGR() {
     <details className="immogr-advanced">
       <summary>Personal notebook and research tools</summary>
     <section className="immogr-panel" style={{ ...panel, marginBottom: 18 }} data-testid="immogr-manual-research">
-      <h2 style={{ marginTop: 0 }}>Personal manual research notebook · {sources.length || 29} sources</h2>
+      <h2 style={{ marginTop: 0 }}>Personal manual research notebook · {sources.length || 32} sources</h2>
       <p style={{ color: '#9aadc5' }}>Select a source, open its page, and save your observations. Choose a source to inspect or include in search.</p>
       {sourceScorecard.length > 0 && <details style={{ margin: '12px 0' }}><summary>Source performance · {sourceScorecard.length} sources</summary><div style={{ overflowX: 'auto', marginTop: 10 }}><table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13 }}><thead><tr><th align="left">Source</th><th align="right">Pages</th><th align="right">Failures</th><th align="right">Listings</th></tr></thead><tbody>{sourceScorecard.map((item) => <tr key={item.sourceId}><td>{item.sourceName || item.domain}</td><td align="right">{item.retrieved_pages}</td><td align="right">{item.failed_pages}</td><td align="right">{item.extracted_listings}</td></tr>)}</tbody></table></div></details>}
       {recentRuns.length > 0 && <details style={{ margin: '12px 0' }}><summary>Recent search runs · {recentRuns.length}</summary><div style={{ display: 'grid', gap: 6, marginTop: 8 }}>{recentRuns.slice(0,10).map((run) => <div key={run.id} className="immogr-card-meta">{new Date(run.started_at).toLocaleString()} · {run.status} · {run.counters?.discovered || 0} discovered · {run.counters?.fetched || 0} fetched · {run.counters?.candidates || 0} candidates</div>)}</div></details>}

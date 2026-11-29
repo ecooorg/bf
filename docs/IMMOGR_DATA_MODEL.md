@@ -24,7 +24,7 @@
 | immogr_events | Append-only run/listing state transitions and operator actions. |
 | immogr_reviews | Human review decisions, correction labels, reviewer notes, and timestamps. |
 
-The active search scope is exactly 44 owner-selected localities in `config/immogr/localities.csv`: 22 important (group 1) and 22 secondary (group 2). The UI supports group 1, group 2, or both. All unlisted localities are out of scope. Municipalities are not a proxy for localities: one municipality may contain several advertised localities. Listings therefore use `locality_id`; the historical `commune_id` field remains only for schema compatibility and must not broaden search scope.
+The active search scope is exactly 45 owner-selected targets in `config/immogr/localities.csv`: 44 named localities (22 important in group 1 and 22 secondary in group 2) plus Chur as the 45th target. The single search selector includes all 45; the optional priority groups do not exclude Chur from the full scope. All unlisted localities are out of scope. Municipalities are not a proxy for localities: one municipality may contain several advertised localities. Listings therefore use `locality_id`; the historical `commune_id` field remains only for schema compatibility and must not broaden search scope.
 
 ## Keys and deduplication
 Use a stable canonical listing key built from canonical detail URL and verified property identity. Additional match signals may include normalized address, coordinates, property name, image fingerprints, owner identity, and source cross-links. Never merge solely on a common owner name, postcode, or similar title. Keep duplicate candidates linked to the canonical record with provenance.

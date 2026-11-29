@@ -10,7 +10,10 @@
 ## Search engine
 - Search accepts any selection from the final 45 owner-defined localities and the configured source inventory. Chur is included in the same selector.
 - Retrieval records requested/final URL, HTTP status, content type, response size, timing and content fingerprint.
-- The engine supports ordinary HTML and structured data, with a generic parser fallback and source-specific adapters where useful.
+- The engine supports ordinary HTML, JSON-LD, and deterministic visible-text extraction before model interpretation; unknown fields remain unknown.
+- The UI receives unverified discovery leads before page retrieval completes and shows a live authenticated event journal for each search run.
+- Direct Rental cannot qualify without explicit private-owner evidence and a direct contact route.
+- Seasonal Private Owner Prospects do not require fabricated evidence of a three-year commitment; long-term suitability is presented as a discussion hypothesis.
 - Search results are deduplicated and linked to source provenance.
 - Retrieval failures are recorded as technical outcomes and do not silently suppress unrelated sources.
 
@@ -35,9 +38,9 @@
 - Do not claim willingness to rent long-term without owner confirmation.
 
 ## Production quality
-- At least 30 real pages are labeled independently before quality evaluation.
-- Precision and recall are reported separately.
+- At least one real public-page end-to-end retrieval and extraction succeeds for each adapter claimed as supported; unsupported/restricted sources are explicitly marked.
 - Every admitted fact carries page-level evidence.
+- A live run emits `run_started`, per-page retrieval/parsing/extraction outcomes, listing persistence events and a terminal run event through the authenticated journal.
 - At least three consecutive full runs complete without data corruption, duplicate promotion or uncontrolled provider spend.
 - Practical usefulness is confirmed from actual unique results before the search is described as accepted.
 

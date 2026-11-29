@@ -23,7 +23,7 @@ If any other note, chat summary, or prior assistant message conflicts with this 
 - The Owner requires the Render KeepAlive process at its existing 11–13 minute interval to prevent service sleep; do not remove, disable, or change its interval without explicit authorization.
 - Render Auto-Deploy on `main` is Owner-authorized and must remain enabled during development. Do not disable it as a routine safeguard; enforce safety in code, tests, and bounded operations.
 - Approved ImmoGR namespaces: src/immogr/, server/immogr/, config/immogr/, data/immogr/, and tests/immogr/. Keep docs/ flat.
-- Locality scope remains the owner-supplied 45 targets: 44 named localities plus Chur as the standalone target, represented consistently in runtime, configuration, and database seed data.
+- Locality scope is exactly 45 owner-supplied targets, including Chur as one target in the unified user-facing selector. Keep the canonical runtime, configuration and database seed data aligned; group metadata must not split Chur into a separate search mode.
 - Preserve historical reports and logs, but do not retain executable source, configuration, test, script, migration, or restore artifacts from the retired system.
 
 ## Owner-approved rule-conflict escalation (binding)

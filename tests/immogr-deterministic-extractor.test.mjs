@@ -1,6 +1,5 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { extractImmoGRDeterministicCandidates } from '../server/immogr/deterministic-extractor.ts';
 import { normalizeImmoGRListingAnalysis } from '../server/immogr/listing-analysis.ts';
 
@@ -69,4 +68,20 @@ test('search pipeline runs deterministic extraction and exposes an authenticated
  assert.match(server,/events\/stream/);
  assert.match(server,/INSERT INTO immogr_events/);
  assert.match(server,/run_completed/);
+});
+
+test('French and Italian public listings retain local price and owner evidence',()=>{
+ const french={title:'Appartement à Chur',description:'',canonicalUrl:pageUrl,text:'Appartement à Chur. CHF 1’750 par mois. Disponible dès maintenant. Propriétaire privé. Formulaire de contact.',links:[],jsonLd:[]};
+ const frenchRaw=extractImmoGRDeterministicCandidates({page:french,pageUrl,localities:['Chur']});
+ const frenchResult=normalizeImmoGRListingAnalysis(frenchRaw,{pageUrl,sourceHost:'flatfox.ch',pageText:[french.title,french.text].join(' '),category:'direct_rental',localities,allowedLinks:[]});
+ assert.equal(frenchResult.candidates[0].priceAmount,1750);
+ assert.equal(frenchResult.candidates[0].pricePeriod,'month');
+ assert.equal(frenchResult.candidates[0].propertyType,'apartment');
+ assert.equal(frenchResult.candidates[0].qualification,'qualified_candidate');
+ const italian={...french,title:'Appartamento a Chur',text:'Appartamento a Chur. CHF 1.750 al mese. Disponibile dal 1 dicembre. Da privato. Contatta il venditore.'};
+ const italianRaw=extractImmoGRDeterministicCandidates({page:italian,pageUrl,localities:['Chur']});
+ const italianResult=normalizeImmoGRListingAnalysis(italianRaw,{pageUrl,sourceHost:'flatfox.ch',pageText:[italian.title,italian.text].join(' '),category:'direct_rental',localities,allowedLinks:[]});
+ assert.equal(italianResult.candidates[0].priceAmount,1750);
+ assert.equal(italianResult.candidates[0].pricePeriod,'month');
+ assert.equal(italianResult.candidates[0].qualification,'qualified_candidate');
 });

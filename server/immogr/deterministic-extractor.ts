@@ -42,11 +42,11 @@ function textCandidate(page: ParsedHtmlPage, pageUrl: string, localities: string
   const body = [page.title,page.description,page.text].filter(Boolean).join(' ');
   const locality = localities.find((name) => normalized(body).includes(normalized(name)));
   const localityAt = locality ? normalized(body).indexOf(normalized(locality)) : -1;
-  const rent = /(?:CHF|Fr\.?|EUR|€)\s*([0-9][0-9'’.,\s]{0,12})\s*(?:\/\s*|pro\s+|per\s+)?(monat(?:lich)?|month(?:ly)?|mois|mese|woche|week|nacht|night|saison|season)\b/iu.exec(body);
-  const property = /(wohnung|apartment|flat|haus|house|chalet|zimmer|room)\b/iu.exec(body);
-  const availability = /(frei\s+ab|verfügbar\s+ab|available\s+from|ab\s+sofort|sofort\s+verfügbar|disponible\s+dès|libero\s+da)[^.!?]{0,90}/iu.exec(body);
-  const privateOwner = /(von\s+privat|privatvermieter|private\s+owner|private\s+landlord|privater\s+vermieter)/iu.exec(body);
-  const contact = /(kontaktformular|contact\s+form|nachricht\s+senden|message\s+seller)/iu.exec(body);
+  const rent = /(?:CHF|Fr\.?|EUR|€)\s*([0-9][0-9'’.,\s]{0,12})\s*(?:\/\s*|pro\s+|per\s+|par\s+|al\s+)?(monat(?:lich)?|month(?:ly)?|mois|mese|mensile|woche|week|semaine|settimana|nacht|night|nuit|notte|saison|season)\b/iu.exec(body);
+  const property = /(wohnung|apartment|flat|appartement|appartamento|haus|house|maison|casa|chalet|zimmer|room|camera)\b/iu.exec(body);
+  const availability = /(frei\s+ab|verfügbar\s+ab|available\s+from|ab\s+sofort|sofort\s+verfügbar|disponible\s+dès|libre\s+dès|disponibile\s+dal|libero\s+da)[^.!?]{0,90}/iu.exec(body);
+  const privateOwner = /(von\s+privat|privatvermieter|private\s+owner|private\s+landlord|privater\s+vermieter|propriétaire\s+privé|proprietario\s+privato|da\s+privato|directement\s+du\s+propriétaire)/iu.exec(body);
+  const contact = /(kontaktformular|contact\s+form|nachricht\s+senden|message\s+seller|formulaire\s+de\s+contact|contatta|contacter|scrivi\s+al\s+venditore)/iu.exec(body);
   const title = page.title || (property ? snippetAround(body,property.index,property[0].length) : '');
   if (!locality && !rent && !property) return null;
   const evidence: Evidence[] = [];
@@ -57,7 +57,7 @@ function textCandidate(page: ParsedHtmlPage, pageUrl: string, localities: string
   let amount: number | null = null, currency: string | null = null, period = 'unknown';
   if (rent) {
     amount = normalizeNumber(rent[1]); currency = /EUR|€/i.test(rent[0]) ? 'EUR' : 'CHF';
-    period = /monat|month|mois|mese/i.test(rent[2]) ? 'month' : /woche|week/i.test(rent[2]) ? 'week' : /nacht|night/i.test(rent[2]) ? 'night' : 'season';
+    period = /monat|month|mois|mese|mensile/i.test(rent[2]) ? 'month' : /woche|week|semaine|settimana/i.test(rent[2]) ? 'week' : /nacht|night|nuit|notte/i.test(rent[2]) ? 'night' : 'season';
     if (amount !== null) { add('priceAmount',rent[0]); add('currency',rent[0]); add('pricePeriod',rent[0]); }
   }
   if (availability) add('availability',availability[0]);
@@ -67,8 +67,8 @@ function textCandidate(page: ParsedHtmlPage, pageUrl: string, localities: string
   if (room) add('rooms',snippetAround(body,room.index,room[0].length));
   const area = /\b([0-9]+(?:[.,][0-9]+)?)\s*(?:m²|m2|qm)\b/iu.exec(body);
   if (area) add('areaSqm',snippetAround(body,area.index,area[0].length));
-  const propertyType = property ? (/wohnung|apartment|flat/i.test(property[0]) ? 'apartment' : /haus|house/i.test(property[0]) ? 'house' : /chalet/i.test(property[0]) ? 'chalet' : 'room') : 'unknown';
-  return { pageType:'listing_detail',pageTitle:page.title,candidates:[{title,url:pageUrl,locality:locality||null,propertyType,priceAmount:amount,currency,pricePeriod:period,rooms:room?normalizeNumber(room[1]):null,areaSqm:area?normalizeNumber(area[1]):null,availability:availability?.[0]||null,ownerClass:privateOwner?'private_owner':'unknown',directContact:contact?'contact_form':'unknown',minTermYears:null,evidence,extractionMethod:'source_adapter'}],notes:['Deterministic visible-text extraction; unknown fields remain unknown.']};
+  const propertyType = property ? (/wohnung|apartment|flat|appartement|appartamento/i.test(property[0]) ? 'apartment' : /haus|house|maison|casa/i.test(property[0]) ? 'house' : /chalet/i.test(property[0]) ? 'chalet' : 'room') : 'unknown';
+  return { pageType:'listing_detail',pageTitle:page.title,candidates:[{title,url:pageUrl,locality:locality||null,propertyType,priceAmount:amount,currency,pricePeriod:period,rooms:room?normalizeNumber(room[1]):null,areaSqm:area?normalizeNumber(area[1]):null,availability:availability?.[0]||null,ownerClass:privateOwner?'private_owner':'unknown',directContact:contact?(/kontaktformular|contact\\s+form|formulaire\\s+de\\s+contact/i.test(contact[0])?'contact_form':'platform_message'):'unknown',minTermYears:null,evidence,extractionMethod:'source_adapter'}],notes:['Deterministic visible-text extraction; unknown fields remain unknown.']};
 }
 
 /** Extract conservative listing facts from public JSON-LD and visible page text without an LLM. */
@@ -92,7 +92,7 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     const amount = normalizeNumber(first(offer?.price,priceSpec.price,property.price,item.price));
     const currency = asText(first(offer?.priceCurrency,priceSpec.priceCurrency,property.priceCurrency,item.priceCurrency)).toUpperCase();
     const unit = asText(first(priceSpec.unitText,priceSpec.unitCode,priceSpec.billingDuration,offer?.unitText,property.rentalPeriod));
-    const period = /month|monthly|monat|mois|mese|p1m/i.test(unit) ? 'month' : /week|weekly|woche|semaine|p1w/i.test(unit) ? 'week' : /night|nightly|nacht|nuit|p1n/i.test(unit) ? 'night' : /season|saison/i.test(unit) ? 'season' : 'unknown';
+    const period = /month|monthly|monat|mois|mese|mensile|p1m/i.test(unit) ? 'month' : /week|weekly|woche|semaine|settimana|p1w/i.test(unit) ? 'week' : /night|nightly|nacht|nuit|notte|p1n/i.test(unit) ? 'night' : /season|saison/i.test(unit) ? 'season' : 'unknown';
     const availability = asText(first(offer?.availabilityStarts,offer?.availability,offer?.validFrom,property.availabilityStarts));
     const rooms = normalizeNumber(first(property.numberOfRooms,property.numberOfBedrooms,item.numberOfRooms));
     const floor = asRecord(property.floorSize) || asRecord(property.floorArea);
@@ -126,7 +126,7 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     const key = candidateUrl.replace(/[?#].*$/,'');
     if(seen.has(key)) continue;
     seen.add(key);
-    candidates.push({title:name,url:candidateUrl,locality:locality||null,propertyType:/apartment|flat/i.test(propertyType)?'apartment':/house|singlefamily/i.test(propertyType)?'house':/chalet/i.test(propertyType)?'chalet':'unknown',priceAmount:amount,currency:currency==='CHF'||currency==='EUR'?currency:null,pricePeriod:period,rooms,areaSqm:area,availability:availability||null,ownerClass:ownerMatch?'private_owner':'unknown',directContact:contactMatch?/kontaktformular/i.test(contactMatch[0])?'contact_form':'platform_message':'unknown',minTermYears:null,evidence,extractionMethod:'structured_data'});
+    candidates.push({title:name,url:candidateUrl,locality:locality||null,propertyType:/apartment|flat|appartement|appartamento/i.test(propertyType)?'apartment':/house|singlefamily|maison|casa/i.test(propertyType)?'house':/chalet/i.test(propertyType)?'chalet':'unknown',priceAmount:amount,currency:currency==='CHF'||currency==='EUR'?currency:null,pricePeriod:period,rooms,areaSqm:area,availability:availability||null,ownerClass:ownerMatch?'private_owner':'unknown',directContact:contactMatch?/kontaktformular|formulaire\\s+de\\s+contact/i.test(contactMatch[0])?'contact_form':'platform_message':'unknown',minTermYears:null,evidence,extractionMethod:'structured_data'});
     if(candidates.length>=15) break;
   }
   if(candidates.length) return {pageType:'listing_detail',pageTitle:input.page.title,candidates,notes:['Structured-data extraction; fields without direct evidence were left unknown.']};

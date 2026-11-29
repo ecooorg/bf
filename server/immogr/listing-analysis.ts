@@ -22,30 +22,30 @@ function quoteSupports(field: string, value: unknown, quote: string): boolean {
   case 'title': return q.includes(v) || v.includes(q);
   case 'locality': return q.includes(v);
   case 'propertyType':
-   if (value === 'apartment') return /wohnung|apartment|flat/.test(q);
-   if (value === 'house') return /haus|house/.test(q);
+   if (value === 'apartment') return /wohnung|apartment|flat|appartement|appartamento/.test(q);
+   if (value === 'house') return /haus|house|maison|casa/.test(q);
    if (value === 'chalet') return /chalet/.test(q);
-   if (value === 'room') return /zimmer|room|einzelzimmer/.test(q);
+   if (value === 'room') return /zimmer|room|einzelzimmer|camera|pieces?/.test(q);
    return value === 'other' && /immobilie|property|objekt/.test(q);
   case 'priceAmount': return /chf|eur|€|fr\.?\s*\d/i.test(quote) && numberMatches(value);
   case 'currency': return value === 'CHF' ? /\bchf\b/i.test(quote) : value === 'EUR' && /\beur\b|€/i.test(quote);
   case 'pricePeriod':
    if (value === 'month') return /monat|monthly|per month|pro monat|mois|mese|month|p1m|\/mt\.?|\/monat/.test(q);
-   if (value === 'week') return /woche|weekly|per week|pro woche|semaine|\/week/.test(q);
-   if (value === 'night') return /nacht|nightly|per night|pro nacht|nuit|\/night/.test(q);
+   if (value === 'week') return /woche|weekly|per week|pro woche|semaine|settimana|\/week/.test(q);
+   if (value === 'night') return /nacht|nightly|per night|pro nacht|nuit|notte|\/night/.test(q);
    return value === 'season' && /saison|season|stagione/.test(q);
   case 'rooms': return /zimmer|räume|rooms?|pieces?/.test(q) && numberMatches(value);
   case 'areaSqm': return /(m²|m2|qm|quadr(at)?meter|mtk)/.test(q) && numberMatches(value);
   case 'availability': return q.includes(v) || v.includes(q);
   case 'ownerClass':
-   if (value === 'private_owner') return /von privat|privatvermieter|private owner|private landlord|privater vermieter/.test(q);
+   if (value === 'private_owner') return /von privat|privatvermieter|private owner|private landlord|privater vermieter|propriétaire privé|proprietario privato|da privato|directement du propriétaire/.test(q);
    if (value === 'agency') return /agentur|makler|agency|real estate agent/.test(q);
    if (value === 'management_company') return /verwaltung|management company|property management/.test(q);
    if (value === 'tour_operator') return /reiseveranstalter|tour operator|ferienanbieter/.test(q);
    return value === 'intermediary' && /nachmieter|current tenant|mieter sucht/.test(q);
   case 'directContact':
-   if (value === 'contact_form') return /kontaktformular|contact form/.test(q);
-   if (value === 'platform_message') return /nachricht senden|message seller|plattformnachricht/.test(q);
+   if (value === 'contact_form') return /kontaktformular|contact form|formulaire de contact/.test(q);
+   if (value === 'platform_message') return /nachricht senden|message seller|plattformnachricht|contatta|contacter|scrivi al venditore/.test(q);
    if (value === 'phone') return /telefon|phone|anrufen/.test(q);
    if (value === 'email') return /e-?mail/.test(q);
    if (value === 'website') return /website|webseite|homepage/.test(q);

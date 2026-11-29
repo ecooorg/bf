@@ -84,6 +84,48 @@
       "homepageUrl": "https://www.anibis.ch/"
     },
     {
+      "id": "immoscout24",
+      "name": "ImmoScout24",
+      "category": "property_portal",
+      "ownerSignal": "Mixed private and professional listings; private-owner status must be evidenced per listing.",
+      "manualReview": {
+        "status": "not_started",
+        "inspectedPageCount": 0,
+        "lastReviewedAt": null,
+        "notes": "Manual research observations are stored separately.",
+        "personalNotebookCaptureStatus": "enabled"
+      },
+      "homepageUrl": "https://www.immoscout24.ch/"
+    },
+    {
+      "id": "facebook_public",
+      "name": "Facebook Marketplace and public groups",
+      "category": "public_social_marketplace",
+      "ownerSignal": "User-generated offers; only public, unauthenticated pages are eligible for automated retrieval. Private groups and login-gated pages require owner-initiated manual capture.",
+      "manualReview": {
+        "status": "not_started",
+        "inspectedPageCount": 0,
+        "lastReviewedAt": null,
+        "notes": "Manual research observations are stored separately.",
+        "personalNotebookCaptureStatus": "enabled"
+      },
+      "homepageUrl": "https://www.facebook.com/marketplace/"
+    },
+    {
+      "id": "ronorp",
+      "name": "Ron Orp",
+      "category": "local_classified_marketplace",
+      "ownerSignal": "Community classifieds; advertiser type and direct-owner status must be evidenced on each offer.",
+      "manualReview": {
+        "status": "not_started",
+        "inspectedPageCount": 0,
+        "lastReviewedAt": null,
+        "notes": "Manual research observations are stored separately.",
+        "personalNotebookCaptureStatus": "enabled"
+      },
+      "homepageUrl": "https://www.ronorp.ch/"
+    },
+    {
       "id": "homegate",
       "name": "Homegate",
       "category": "property_portal",
@@ -422,7 +464,7 @@
   ],
   "manualResearch": {
     "scope": "all_registered_sources",
-    "sourceCount": 29,
+    "sourceCount": 32,
     "initialStatus": "not_started",
     "requiredInitialOutcome": true,
     "targetSamplePerSourceWithRelevantInventory": 5,
