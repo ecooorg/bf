@@ -1,3 +1,6 @@
+## P131.29 — 2026-11-29
+- Backfill rental cards from earlier saved ImmoGR UI snapshots during migration, excluding sale-result pages.
+
 ## P131.28 — 2026-11-29
 - Persist every accepted discovery URL immediately, including public-index-only results and pages that cannot be fetched.
 - Restore up to 100 saved results after restart and keep prior cards visible when a new search returns fewer results.
