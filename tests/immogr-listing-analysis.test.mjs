@@ -163,7 +163,7 @@ test('short-term weekly and nightly prospects are admitted only when monthly equ
 });
 
 
-test('discovery snippets remain unverified leads and are not inserted as listing rows',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/INSERT INTO immogr_discovery_leads/);assert.match(s,/snippet_quote/);assert.match(s,/candidate_rejected/);assert.equal(s.includes("INSERT INTO immogr_listings (canonical_url,category,locality_id,property_type,owner_class,price_period,qualification_state,last_checked_at,availability_state,first_seen_at,last_seen_at,listing_title,discovery_snippet"),false);});
+test('discovery snippets remain unverified leads and are not inserted as listing rows',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/INSERT INTO immogr_discovery_leads/);assert.match(s,/INSERT INTO immogr_discovery_evidence/);assert.match(s,/snippet_quote/);assert.match(s,/verification_state/);assert.match(s,/candidate_rejected/);assert.equal(s.includes("INSERT INTO immogr_listings (canonical_url,category,locality_id,property_type,owner_class,price_period,qualification_state,last_checked_at,availability_state,first_seen_at,last_seen_at,listing_title,discovery_snippet"),false);});
 test('page classifier rejects login gates and non-locality pages',async()=>{const {classifyImmoGRPage}=await import('../server/immogr/page-classifier.ts');const page={title:'',description:'',canonicalUrl:null,text:'',contentBlocks:[],links:[],jsonLd:[]};const base={page,pageUrl:'https://portal.example/listing/123',localityNames:['Tschiertschen']};assert.equal(classifyImmoGRPage({...base,page:{...page,text:'Please log in to continue'}}),'login_gate');assert.equal(classifyImmoGRPage({...base,page:{...page,text:'Apartment in Zurich CHF 1800 per month'}}),'other');assert.equal(classifyImmoGRPage({...base,page:{...page,text:'Apartment in Tschiertschen CHF 1800 per month'}}),'listing_detail');});
 
 
@@ -184,3 +184,6 @@ test('sanitized Newhome __NEXT_DATA__ sample is parsed into independent locality
  const result=extractImmoGRDeterministicCandidates({page,pageUrl:'https://www.newhome.ch/de/mieten/suchen/haus-wohnung/kanton-graubuenden/liste',localities:['Tschiertschen'],allowedLinks:page.links.map(link=>link.url),sourceId:'newhome',sourceHost:'newhome.ch'});
  assert.equal(result.candidates.length,1);assert.equal(result.candidates[0].locality,'Tschiertschen');assert.equal(result.candidates[0].priceAmount,1750);assert.equal(result.candidates[0].currency,'CHF');
 });
+
+
+test('discovery snippet evidence stays explicitly unverified and separate from listing evidence',()=>{const sql=readFileSync(new URL('../migrations/048_immogr_discovery_evidence.sql',import.meta.url),'utf8');assert.match(sql,/verification_state text NOT NULL DEFAULT 'unverified'/);assert.match(sql,/REFERENCES immogr_discovery_leads/);assert.doesNotMatch(sql,/REFERENCES immogr_listings/);});
