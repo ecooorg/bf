@@ -417,15 +417,18 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
               continue;
             }
             const parsed=parseImmoGRHtml(fetched.page.html,fetched.page.finalUrl);
-            const pageBlocks=parsed.contentBlocks?.length?parsed.contentBlocks:[parsed.text];
+            const pageBlocks=parsed.contentBlocks?.length?parsed.contentBlocks:[parsed.title+' '+parsed.description+' '+parsed.text];
             const matchingBlocks=pageBlocks.filter((block:string)=>pageMentionsSelectedLocality(block,localityNames));
             const titleMatches=!parsed.contentBlocks?.length&&pageMentionsSelectedLocality(parsed.title+' '+parsed.description,localityNames);
-            if(matchingBlocks.length||titleMatches){
+            const structuredRoots=(parsed.jsonLd||[]).flatMap((root:any)=>Array.isArray(root)?root:[root]);
+            const structuredBlocks=structuredRoots.flatMap((root:any)=>root&&Array.isArray(root['@graph'])?root['@graph']:[root]).map((item:any)=>JSON.stringify(item)).filter((block:string)=>pageMentionsSelectedLocality(block,localityNames));
+            const relevantBlocks=matchingBlocks.length?matchingBlocks:structuredBlocks;
+            if(matchingBlocks.length||titleMatches||structuredBlocks.length){
               matchingPages++;
               const resultUrl=new URL(fetched.page.finalUrl);resultUrl.hash='';
               if(directLeads.length<10000&&!directLeads.some((lead)=>lead.url===resultUrl.toString())){
-                const matchedText=matchingBlocks.slice(0,8).join('\n\n');
-                directLeads.push({title:String(matchingBlocks[0]?.slice(0,180)||parsed.title||source.name).slice(0,180),url:resultUrl.toString(),host,snippet:String(matchedText||parsed.title+' '+parsed.description).slice(0,900),sourceId:source.id,sourceName:source.name});
+                const matchedText=relevantBlocks.slice(0,8).join('\n\n');
+                directLeads.push({title:String(relevantBlocks[0]?.slice(0,180)||parsed.title||source.name).slice(0,180),url:resultUrl.toString(),host,snippet:String(matchedText||parsed.title+' '+parsed.description).slice(0,900),sourceId:source.id,sourceName:source.name});
               }
             }
             if(item.depth<10)for(const link of parsed.links.sort((a,b)=>{const score=(u:string,t:string)=>/mieten|rent|rental|immobilien|search|suchen|graubuenden|ort-|location|treffer/i.test(u+' '+t)?1:0;return score(b.url,b.text)-score(a.url,a.text);})) {
@@ -457,7 +460,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           [requestId,scope.id,localityIds,JSON.stringify(queue),JSON.stringify([...visited]),pagesVisited,queue.length?'active':'complete']);
       } catch(error) { console.warn('[ImmoGR] crawl checkpoint write failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
       const timedOut=controller.signal.aborted||Date.now()>=hardDeadlineAt;
-      return {sourceId:scope.id,status:timedOut?'timeout':matchingPages?'retrieved_with_locality_mentions':pagesVisited?'retrieved_no_locality_mentions':'failed',reason:timedOut?'source_timeout':failureReason,httpStatus:firstHttpStatus,pagesVisited,matchingPages,linksQueued,durationMs:Date.now()-started,attempt};
+      const blocked=!timedOut&&!pagesVisited&&/robots|403|access_denied|forbidden/i.test(failureReason||'');
+      return {sourceId:scope.id,status:timedOut?'timeout':blocked?'blocked':matchingPages?'retrieved_with_locality_mentions':pagesVisited?'retrieved_no_locality_mentions':'failed',reason:timedOut?'source_timeout':failureReason,httpStatus:firstHttpStatus,pagesVisited,matchingPages,linksQueued,durationMs:Date.now()-started,attempt};
     };
     const runSourceBatch=async(entries:typeof directPollSources,concurrency:number,deadlineAt:number,target:Array<any>)=>{
       let cursor=0;
