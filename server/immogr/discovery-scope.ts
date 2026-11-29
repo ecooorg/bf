@@ -53,13 +53,13 @@ export function pageMentionsSelectedLocality(pageText: string, localityNames: re
 
 /** Extract same-source HTTPS URLs from a public XML sitemap or sitemap index. */
 export function extractImmoGRSitemapUrls(xml: string, sourceHost: string, maxUrls = 20000): string[] {
-  const baseHost = sourceHost.toLowerCase().replace(/^www\\./, '');
+  const baseHost = sourceHost.toLowerCase().replace(/^www\./, '');
   const found = new Set<string>();
-  for (const match of xml.matchAll(/<loc\\b[^>]*>([\\s\\S]*?)<\\/loc>/gi)) {
+  for (const match of xml.matchAll(/<loc\b[^>]*>([\s\S]*?)<\/loc>/gi)) {
     const raw = match[1].trim().replace(/&amp;/gi, '&').replace(/&lt;/gi, '<').replace(/&gt;/gi, '>');
     try {
       const url = new URL(raw);
-      const host = url.hostname.toLowerCase().replace(/^www\\./, '');
+      const host = url.hostname.toLowerCase().replace(/^www\./, '');
       if (url.protocol !== 'https:' || url.username || url.password || !(host === baseHost || host.endsWith('.' + baseHost))) continue;
       url.hash = '';
       found.add(url.toString());
