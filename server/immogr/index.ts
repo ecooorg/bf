@@ -149,7 +149,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
               WHERE listing_id=l.id ORDER BY observed_at DESC LIMIT 12
             ) evidence), '[]'::json) AS evidence
          FROM immogr_listings l LEFT JOIN immogr_localities loc ON loc.locality_id=l.locality_id
-         WHERE ($1='' OR l.category=$1) AND ($2='' OR l.locality_id=$2)
+         WHERE ($1='' OR l.category=$1) AND ($2='' OR l.locality_id=$2) AND l.qualification_state <> 'rejected'
          ORDER BY COALESCE(l.published_at,l.first_seen_at) DESC, l.first_seen_at DESC, l.last_seen_at DESC LIMIT $3`,
         [category, localityId, limit],
       );
