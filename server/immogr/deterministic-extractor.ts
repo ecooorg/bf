@@ -157,6 +157,8 @@ export function isImmoGRCatalogPageUrl(value: string): boolean {
    || /\\/properties\\/(?:rent|rental)\\//.test(path)
    || /\\/(?:de\\/)?mieten\\/(?:kanton-[^/]+|\\d{4}-[^/]+)(?:\\/(?:wohnung|haus|zimmer))?$/.test(path)
    || /\\/(?:de\\/)?mieten\\/[^/]+\\/(?:wohnung|haus|zimmer)$/.test(path)
+   || /\\/mieten\\/(?:wohnung\\/)?ort-[^/]+$/.test(path)
+   || /\\/(?:de\\/)?wohnung\\/mieten\\/ort-[^/]+$/.test(path)
    || (/\\/immobilien\\/(?:rent|mieten)\\//.test(path)&&/trefferliste|suchergebnis|ort-/i.test(path));
  } catch { return false; }
 }
