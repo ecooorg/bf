@@ -1,3 +1,6 @@
+## P131.30 — 2026-11-29
+- Extract publication dates from listing metadata and structured data; use first-seen date only when no publication date is provided.
+
 ## P131.29 — 2026-11-29
 - Backfill rental cards from earlier saved ImmoGR UI snapshots during migration, excluding sale-result pages.
 
