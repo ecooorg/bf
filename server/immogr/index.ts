@@ -836,10 +836,16 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         if (sinceLast < 500) await pause(500 - sinceLast);
         hostLastStarted.set(requestedHost, Date.now());
         if(Date.now()>=requestDeadlineAt||acquisitionAbortController.signal.aborted){releaseHost();pageResults.push({url:lead.url,status:'timeout',reason:'search_deadline'});continue;}
+        let abortFetchListener:(()=>void)|null=null;
+        const abortFetchPromise=new Promise<any>((resolve)=>{
+          abortFetchListener=()=>resolve({ok:false,requestedUrl:lead.url,code:'timeout'});
+          acquisitionAbortController.signal.addEventListener('abort',abortFetchListener,{once:true});
+        });
         const fetched = await Promise.race([
           fetchImmoGRPage(lead.url, { allowedHosts: [new URL(source.homepageUrl || '').hostname], signal:acquisitionAbortController.signal, timeoutMs:Math.max(1000,Math.min(12000,requestDeadlineAt-Date.now())) }),
-          new Promise<any>((resolve)=>acquisitionAbortController.signal.addEventListener('abort',()=>resolve({ok:false,requestedUrl:lead.url,code:'timeout'}),{once:true})),
+          abortFetchPromise,
         ]);
+        if(abortFetchListener)acquisitionAbortController.signal.removeEventListener('abort',abortFetchListener);
         releaseHost();
         if (fetched.ok === false) {
           await pool.query(
