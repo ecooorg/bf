@@ -117,6 +117,44 @@ export function resolveImmoGRSourceAdapter(sourceId:string,host=''):ImmoGRAdapte
  return 'generic_public_page';
 }
 
+
+export type ImmoGRDetailLink = { title: string; url: string; snippet: string };
+
+/** Extract individual same-host detail links from a locality-specific rental catalogue. */
+export function extractImmoGRDetailLinks(input: { page: ParsedHtmlPage; pageUrl: string; sourceHost: string; localities: string[]; maxLinks?: number }): ImmoGRDetailLink[] {
+ const baseHost=input.sourceHost.toLowerCase().replace(/^www\\./,'');
+ const rentalContext=/(?:\\brent\\b|\\bmieten\\b|\\bwohnung\\b|\\bapartment\\b|\\bvermietung\\b|\\blocation\\b|\\blouer\\b)/i.test([input.page.title,input.page.description,input.pageUrl].join(' '));
+ if(!rentalContext)return [];
+ const localityTokens=input.localities.map(normalized).filter(Boolean),seen=new Set<string>(),result:ImmoGRDetailLink[]=[];
+ const limit=Math.max(1,Math.min(30,Math.floor(input.maxLinks||20)));
+ for(const link of input.page.links||[]){
+  let url:URL;try{url=new URL(link.url,input.pageUrl);}catch{continue;}
+  const host=url.hostname.toLowerCase().replace(/^www\\./,'');
+  if(url.protocol!=='https:'||(host!==baseHost&&!host.endsWith('.'+baseHost))||url.username||url.password)continue;
+  const path=url.pathname.toLowerCase();
+  if(/(?:trefferliste|search|results|result-list|suchergebnis|filter|\\/rent\\/[^/]+\\/?$|\\/mieten\\/[^/]+\\/?$)/i.test(path))continue;
+  const detail=/\\/(?:listing|detail|property|object|objekt|annonce|annunci)\\/[a-z0-9][a-z0-9._~-]{2,}/i.test(path)
+   || /\\/(?:immobilien|immobilier)\\/(?:rent|mieten|location)\\/.+\\/(?:[a-z0-9-]*\\d{5,}|\\d{5,})\\/?$/i.test(path);
+  if(!detail)continue;
+  const searchable=normalized(String(link.text||'')+' '+url.pathname);
+  if(localityTokens.length&&!localityTokens.some((token)=>searchable.includes(token)))continue;
+  url.hash='';for(const key of [...url.searchParams.keys()])if(/^utm_/i.test(key)||['gclid','fbclid','mc_cid','mc_eid'].includes(key.toLowerCase()))url.searchParams.delete(key);
+  const canonical=url.toString();if(seen.has(canonical))continue;seen.add(canonical);
+  result.push({title:String(link.text||input.page.title||'Property listing').replace(/\\s+/g,' ').trim().slice(0,180),url:canonical,snippet:String(link.text||'').slice(0,500)});
+  if(result.length>=limit)break;
+ }
+ return result;
+}
+
+/** A catalogue URL is never itself a property listing detail page. */
+export function isImmoGRCatalogPageUrl(value: string): boolean {
+ try { const path=new URL(value).pathname.toLowerCase();
+  return /\\/(?:rent|rental|mieten|search|results|trefferliste)(?:\\/[^/]+)?\\/?$/.test(path)
+   || /\\/properties\\/(?:rent|rental)\\//.test(path)
+   || (/\\/immobilien\\/(?:rent|mieten)\\//.test(path)&&/trefferliste|suchergebnis|ort-/i.test(path));
+ } catch { return false; }
+}
+
 export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPage; pageUrl: string; localities: string[]; allowedLinks?: string[]; sourceId?: string; sourceHost?: string }): Record<string, unknown> {
   const profile=resolveImmoGRSourceAdapter(input.sourceId||'',input.sourceHost||'');
   const pageContent=[input.page.title,input.page.description,input.page.text].join(' ');

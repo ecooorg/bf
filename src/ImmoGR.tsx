@@ -382,7 +382,7 @@ export default function ImmoGR() {
       eventStream = new EventSource('/api/immogr/runs/' + runId + '/events/stream');
       eventStream.onmessage = (event) => { try { const item = JSON.parse(event.data); setLiveRunEvents((current) => [...current, item].slice(-100)); if (item.eventType === 'run_completed' || item.eventType === 'run_failed') eventStream?.close(); } catch { /* Ignore malformed journal frames. */ } };
       eventStream.onerror = () => { /* Search response remains authoritative if SSE is unavailable. */ };
-      const response = await fetch('/api/immogr/search', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...requestBody, discoveryLeads: discoveredLeads, maxPages: 10, runId }) });
+      const response = await fetch('/api/immogr/search', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...requestBody, discoveryLeads: discoveredLeads, maxPages: 20, runId }) });
       const body = await response.json().catch(() => ({}));
       if (!response.ok) {
         const diagnostics = body.diagnostics && typeof body.diagnostics === 'object' ? body.diagnostics : { requestId: body.requestId || response.headers.get('X-Request-Id') || null, httpStatus: response.status, code: body.code || null, providerStatus: body.providerStatus || null, reason: body.reason || null };
@@ -480,7 +480,7 @@ export default function ImmoGR() {
       .immogr-search-actions button:last-child { background: #2473ad; border-color: #2473ad; font-weight: 700; min-width: 130px; }
       .immogr-advanced { margin-top: 16px; }
       .immogr-advanced > summary { cursor: pointer; color: #9aadc5; padding: 12px 0; }
-      .immogr-lead-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; padding: 0; list-style: none; }
+      .immogr-lead-list { display: grid; grid-template-columns: minmax(0, 1fr) !important; gap: 12px; padding: 0; list-style: none; width: 100%; }
       .immogr-lead-card, .immogr-research-card { min-width: 0; border: 1px solid #40536b; border-radius: 11px; padding: 14px; background: #101f33; overflow-wrap: anywhere; }
       .immogr-lead-card p, .immogr-research-card p { margin: 7px 0; }
       .immogr-card-meta { color: #9aadc5; font-size: 12px; }

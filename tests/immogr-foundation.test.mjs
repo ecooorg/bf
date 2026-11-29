@@ -348,3 +348,15 @@ test('ImmoGR stores a bounded, authenticated tablet layout snapshot for each com
   assert.ok(capture.includes('screenshot: { captured: false'));
   assert.doesNotMatch(capture, /outerHTML|innerHTML/);
 });
+
+test('ImmoGR catalogue pages expand to detail fetches and result cards stay in one column',()=>{
+ const routes=read('server/immogr/index.ts'),extractor=read('server/immogr/deterministic-extractor.ts'),ui=read('src/ImmoGR.tsx');
+ assert.match(extractor,/export function extractImmoGRDetailLinks/);
+ assert.match(extractor,/export function isImmoGRCatalogPageUrl/);
+ assert.match(routes,/extractImmoGRDetailLinks\\(/);
+ assert.match(routes,/status:'catalog_expanded'/);
+ assert.match(routes,/catalog_without_detail_links/);
+ assert.match(routes,/detailLinksDiscovered/);
+ assert.match(ui,/grid-template-columns: minmax\\(0, 1fr\\) !important/);
+ assert.match(ui,/discoveryLeads: discoveredLeads, maxPages: 20/);
+});

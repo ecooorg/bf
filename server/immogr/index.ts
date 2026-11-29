@@ -11,7 +11,7 @@ import { isDiscoveryUrlInScope, resolveDiscoverySourceScope } from './discovery-
 import { buildImmoGRListingPrompt, normalizeImmoGRListingAnalysis, parseImmoGRModelJson } from './listing-analysis.ts';
 import { fetchImmoGRPage } from './page-fetcher.ts';
 import { parseImmoGRHtml } from './page-parser.ts';
-import { extractImmoGRDeterministicCandidates } from './deterministic-extractor.ts';
+import { extractImmoGRDeterministicCandidates, extractImmoGRDetailLinks, isImmoGRCatalogPageUrl } from './deterministic-extractor.ts';
 type ImmoGRDependencies = { searchClient?: SearchClientLike | null; searchModels?: string[]; appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; pilotEnabled?: boolean };
 type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchMode?: 'search_index' | 'public_index_only' | 'manual_or_feed'; manualReview?: Record<string, unknown> };
 const sourceRegistry = JSON.parse(readFileSync(path.resolve(process.cwd(), 'config/immogr/sources.json'), 'utf8')) as { sources: ManualSource[] };
@@ -682,6 +682,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     }
     const candidates: any[] = [];
     const pageResults: any[] = [];
+    let detailLinksDiscovered = 0;
+    const queuedLeadUrls = new Set(leads.map((lead: any) => { try { const url = new URL(lead.url); url.hash = ''; return url.toString(); } catch { return lead.url; } }));
     let publicIndexOnlyCount = 0;
     const hostQueues = new Map<string, Promise<void>>();
     const hostLastStarted = new Map<string, number>();
@@ -729,6 +731,26 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         await emitRunEvent('page_retrieved',{sourceId:source.id,httpStatus:page.statusCode,bytes:page.bytes,redirectCount:page.redirectCount});
         const parsedPage = parseImmoGRHtml(page.html, page.finalUrl);
         await emitRunEvent('page_parsed',{sourceId:source.id,titlePresent:Boolean(parsedPage.title),jsonLdCount:parsedPage.jsonLd.length,linkCount:parsedPage.links.length,textChars:parsedPage.text.length});
+        const sourceHost = new URL(page.finalUrl).hostname.toLowerCase().replace(/^www\\./,'');
+        const detailLinks = extractImmoGRDetailLinks({page:parsedPage,pageUrl:page.finalUrl,sourceHost,localities:localityIds.map((id:string)=>IMMOGR_LOCALITIES.find((item)=>item.id===id)?.name||'').filter(Boolean),maxLinks:Math.max(0,maxPages-leads.length)});
+        let queuedFromCatalog=0;
+        for(const detail of detailLinks){
+          if(leads.length>=maxPages)break;
+          if(queuedLeadUrls.has(detail.url))continue;
+          queuedLeadUrls.add(detail.url);
+          leads.push({title:detail.title||parsedPage.title||source.name,url:detail.url,host:sourceHost,snippet:detail.snippet||'Individual listing discovered from source catalogue.',sourceId:source.id,sourceName:source.name,verification:'unverified',discoveredFrom:page.finalUrl});
+          queuedFromCatalog++;detailLinksDiscovered++;
+        }
+        if(queuedFromCatalog){
+          pageResults.push({url:lead.url,finalUrl:page.finalUrl,status:'catalog_expanded',sourceId:source.id,detailLinksDiscovered:queuedFromCatalog});
+          await emitRunEvent('detail_links_discovered',{sourceId:source.id,catalogueUrl:page.finalUrl,count:queuedFromCatalog,queuedTotal:leads.length});
+          continue;
+        }
+        if(isImmoGRCatalogPageUrl(page.finalUrl)){
+          pageResults.push({url:lead.url,finalUrl:page.finalUrl,status:'catalog_without_detail_links',sourceId:source.id,detailLinksDiscovered:0});
+          await emitRunEvent('catalog_skipped',{sourceId:source.id,reason:'no_locality_matched_detail_links',url:page.finalUrl});
+          continue;
+        }
         const sourceHost = new URL(page.finalUrl).hostname.toLowerCase().replace(/^www\./,'');
         const sourcePage = await pool.query(
           "INSERT INTO immogr_source_pages (source_id,run_id,requested_url,final_url,http_status,content_type,content_fingerprint,retrieval_status,parser_version,metadata) VALUES ($1,$2,$3,$4,$5,$6,$7,'retrieved','immogr-html-v1',$8::jsonb) RETURNING id",
@@ -815,13 +837,13 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       }
     };
     await Promise.all(Array.from({ length: Math.min(3, Math.max(1, leads.length)) }, () => worker()));
-    const fetchedCount = pageResults.filter((item) => ['analyzed','retrieved_unparsed'].includes(item.status)).length;
+    const fetchedCount = pageResults.filter((item) => ['analyzed','retrieved_unparsed','catalog_expanded','catalog_without_detail_links'].includes(item.status)).length;
     const failedCount = pageResults.filter((item) => item.status === 'failed').length;
     const finalStatus = failedCount === 0 ? 'succeeded' : fetchedCount > 0 ? 'partial' : 'failed';
-    await pool.query("UPDATE immogr_runs SET status=$2,finished_at=now(),counters=$3::jsonb WHERE id=$1", [runId, finalStatus, JSON.stringify({ discovered: discoveryLeadCount, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, publicIndexOnly: publicIndexOnlyCount, analyzed: pageResults.filter((item) => item.status === 'analyzed').length, candidates: candidates.length })]);
-    await emitRunEvent(finalStatus === 'failed' ? 'run_failed' : 'run_completed',{status:finalStatus,discovered:discoveryLeadCount,staleRechecks:staleRecheckCount,attempted:leads.length,fetched:fetchedCount,failed:failedCount,publicIndexOnly:publicIndexOnlyCount,candidateCount:candidates.length});
-    void recordApplicationLog({ level: finalStatus === 'failed' ? 'error' : 'info', component: 'immogr', event: 'search_pipeline_completed', message: 'ImmoGR discovery, acquisition and extraction pipeline completed', details: { runId, status: finalStatus, discovered: discoveryLeadCount, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, candidates: candidates.length, durationMs: Date.now() - startedAt.getTime() } }).catch(() => {});
-    return res.json({ success: finalStatus !== 'failed', runId, status: finalStatus, discovered: discoveryLeadCount, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, publicIndexOnly: publicIndexOnlyCount, candidateCount: candidates.length, candidates, pages: pageResults, generatedAt: new Date().toISOString() });
+    await pool.query("UPDATE immogr_runs SET status=$2,finished_at=now(),counters=$3::jsonb WHERE id=$1", [runId, finalStatus, JSON.stringify({ discovered: discoveryLeadCount + detailLinksDiscovered, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, publicIndexOnly: publicIndexOnlyCount, analyzed: pageResults.filter((item) => item.status === 'analyzed').length, candidates: candidates.length })]);
+    await emitRunEvent(finalStatus === 'failed' ? 'run_failed' : 'run_completed',{status:finalStatus,discovered:discoveryLeadCount + detailLinksDiscovered,detailLinksDiscovered,staleRechecks:staleRecheckCount,attempted:leads.length,fetched:fetchedCount,failed:failedCount,publicIndexOnly:publicIndexOnlyCount,candidateCount:candidates.length});
+    void recordApplicationLog({ level: finalStatus === 'failed' ? 'error' : 'info', component: 'immogr', event: 'search_pipeline_completed', message: 'ImmoGR discovery, acquisition and extraction pipeline completed', details: { runId, status: finalStatus, discovered: discoveryLeadCount + detailLinksDiscovered, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, candidates: candidates.length, durationMs: Date.now() - startedAt.getTime() } }).catch(() => {});
+    return res.json({ success: finalStatus !== 'failed', runId, status: finalStatus, discovered: discoveryLeadCount + detailLinksDiscovered, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, publicIndexOnly: publicIndexOnlyCount, candidateCount: candidates.length, candidates, pages: pageResults, generatedAt: new Date().toISOString() });
     } catch (error) {
       if (runId && pool) {
         try {

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { extractImmoGRDeterministicCandidates, resolveImmoGRSourceAdapter } from '../server/immogr/deterministic-extractor.ts';
+import { extractImmoGRDeterministicCandidates, extractImmoGRDetailLinks, isImmoGRCatalogPageUrl, resolveImmoGRSourceAdapter } from '../server/immogr/deterministic-extractor.ts';
 import { normalizeImmoGRListingAnalysis } from '../server/immogr/listing-analysis.ts';
 
 const localities = [{id:'chur',name:'Chur'}];
@@ -155,4 +155,24 @@ test('French and Italian room-count labels are extracted deterministically',()=>
   const result=extractImmoGRDeterministicCandidates({page,pageUrl,localities:['Chur']});
   assert.equal(result.candidates[0].rooms,sample.rooms);
  }
+});
+
+test('catalog expansion returns only same-host detail URLs matching the selected locality',()=>{
+ const page={title:'Apartment for rent in Chur | flatli.ch',description:'Find apartments for rent in Chur',text:'Apartment for rent in Chur',links:[
+  {text:'Calvenweg 4, 7000 Chur',url:'https://flatli.ch/en/listing/flatfox-86588799/calvenweg-4-chur?utm_source=search'},
+  {text:'Calandastrasse 62B, 7000 Chur',url:'https://flatli.ch/en/listing/flatfox-86584521/calandastrasse-62b-chur'},
+  {text:'Apartments for rent in Chur',url:'https://flatli.ch/en/rent/chur'},
+  {text:'Apartment in Davos',url:'https://flatli.ch/en/listing/flatfox-12345678/davos'},
+  {text:'Calvenweg 4, 7000 Chur',url:'https://other.example/en/listing/12345678/chur'}
+ ]};
+ const links=extractImmoGRDetailLinks({page,pageUrl:'https://flatli.ch/en/rent/chur',sourceHost:'flatli.ch',localities:['Chur']});
+ assert.equal(links.length,2);
+ assert.equal(links[0].url,'https://flatli.ch/en/listing/flatfox-86588799/calvenweg-4-chur');
+ assert.equal(links[1].title,'Calandastrasse 62B, 7000 Chur');
+ assert.equal(isImmoGRCatalogPageUrl('https://flatli.ch/en/rent/chur'),true);
+ assert.equal(isImmoGRCatalogPageUrl('https://flatli.ch/en/listing/flatfox-86588799/calvenweg-4-chur'),false);
+});
+test('catalog link expansion rejects pages without rental context',()=>{
+ const page={title:'Buy properties',description:'Properties for sale',text:'Buy properties in Chur',links:[{text:'Apartment in Chur',url:'https://flatli.ch/en/listing/flatfox-12345678/chur'}]};
+ assert.deepEqual(extractImmoGRDetailLinks({page,pageUrl:'https://flatli.ch/en/buy/chur',sourceHost:'flatli.ch',localities:['Chur']}),[]);
 });
