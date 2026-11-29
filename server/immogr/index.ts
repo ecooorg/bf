@@ -414,19 +414,6 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       : 'specific seasonal or holiday apartment or chalet in a target locality, evidence of private ownership, direct property contact, potentially suitable for a long-term rental of three years or more; do not imply owner willingness';
     const selectedSourceInstructions = searchableSources.map((source) => source.name + ' (' + source.host + ')').join('; ');
     const userText = 'Find current rental listing candidates matching this user search: ' + (userQuery || 'apartment or house for rent') + '. Search intent: ' + intent + '. Target Graubünden localities: ' + localityNames.join(', ') + '. Search ONLY on these owner-selected source domains: ' + selectedSourceInstructions + '. Prefer individual listing pages, but retain useful result URLs and their snippets. Do not invent URLs or claim that a result is verified. Return as many distinct candidate URLs as the search grounding provides, up to 100 total.';
-    const requestId = randomUUID();
-    const startedAt = Date.now();
-    const attemptedModels: string[] = [];
-    const today = new Date().toISOString().slice(0, 10);
-    let result: Awaited<ReturnType<typeof fetchWebSearchDigest>> | null = null;
-    let geminiStatus = searchClient && searchModels.length ? 'not_needed' : 'not_configured';
-    let geminiReason: string | null = null;
-    let provider = serperEnabled ? 'serper' : 'gemini_google_search';
-    let serperPrimaryAttempted = false;
-    let serperFallbackAttempted = false;
-    let serperStatus = serperEnabled ? 'not_attempted' : 'not_configured';
-    let serperReason: string | null = null;
-
     // Retrieval order: direct source polling first, Serper second, Gemini Google Search last.
     if (!result && serperEnabled && searchableSources.length) {
       serperPrimaryAttempted = true;
