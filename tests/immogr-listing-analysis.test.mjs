@@ -36,7 +36,7 @@ test('weekly prices and rents above CHF 2,000 are rejected', () => {
   assert.equal(result.candidates[0].qualification, 'rejected');
  }
 });
-test('private-owner prospects require ownership, contact and three-year evidence', () => {
+test('private-owner prospects require ownership and contact but not an evidenced three-year commitment', () => {
  const candidate = { ...good.candidates[0], ownerClass: 'private_owner', directContact: 'contact_form', minTermYears: 3, evidence: [...good.candidates[0].evidence, { field: 'ownerClass', quote: 'von privat' }, { field: 'directContact', quote: 'Kontaktformular' }, { field: 'minTermYears', quote: 'Mindestmietdauer 3 Jahre' }] };
  const text = pageText + ' von privat Kontaktformular Mindestmietdauer 3 Jahre';
  const result = normalizeImmoGRListingAnalysis({ pageType: 'listing_detail', candidates: [candidate] }, { pageUrl, sourceHost: 'portal.example.ch', pageText: text, category: 'private_owner_prospect', localities, allowedLinks: [] });
@@ -138,4 +138,24 @@ test('direct rental cards cannot qualify without explicit private-owner and cont
  const result=normalizeImmoGRListingAnalysis({...good,candidates:[candidate]},{pageUrl,sourceHost:'portal.example.ch',pageText,category:'direct_rental',localities,allowedLinks:[]});
  assert.equal(result.candidates[0].qualification,'needs_review');
  assert.ok(result.candidates[0].reasons.some((reason)=>reason.includes('Private-owner status')));
+});
+
+test('short-term private-owner offers remain qualified prospects with explicit term uncertainty',()=>{
+ for(const minTermYears of [null,1]){
+  const candidate={...good.candidates[0],ownerClass:'private_owner',directContact:'contact_form',minTermYears,evidence:good.candidates[0].evidence.filter(item=>item.field!=='minTermYears')};
+  const text=pageText+' von privat Kontaktformular';
+  const result=normalizeImmoGRListingAnalysis({pageType:'listing_detail',candidates:[candidate]},{pageUrl,sourceHost:'portal.example.ch',pageText:text,category:'private_owner_prospect',localities,allowedLinks:[]});
+  assert.equal(result.candidates[0].qualification,'qualified_candidate');
+  assert.ok(result.candidates[0].reasons.some(reason=>reason.includes('three-year')||reason.includes('shorter than three years')));
+ }
+});
+
+test('short-term weekly and nightly prospects are admitted only when monthly equivalent fits CHF 2,000',()=>{
+ for(const [priceAmount,pricePeriod,expected] of [[400,'week','qualified_candidate'],[500,'week','rejected'],[60,'night','qualified_candidate'],[70,'night','rejected']]){
+  const quote=pricePeriod==='week'?'CHF '+priceAmount+' per week':'CHF '+priceAmount+' per night';
+  const candidate={...good.candidates[0],priceAmount,pricePeriod,minTermYears:null,evidence:[...good.candidates[0].evidence.filter(item=>!['priceAmount','pricePeriod','minTermYears'].includes(item.field)),{field:'priceAmount',quote},{field:'pricePeriod',quote}]};
+  const text=pageText+' '+quote+' von privat Kontaktformular';
+  const result=normalizeImmoGRListingAnalysis({pageType:'listing_detail',candidates:[candidate]},{pageUrl,sourceHost:'portal.example.ch',pageText:text,category:'private_owner_prospect',localities,allowedLinks:[]});
+  assert.equal(result.candidates[0].qualification,expected,quote);
+ }
 });

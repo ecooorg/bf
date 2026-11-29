@@ -95,10 +95,12 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(routes, /req\.body\?\.localityIds/);
   assert.match(routes, /selectedLocalities/);
   assert.match(routes, /localityNames\.join/);
-  assert.match(routes, /maxQueries: Math\.min\(45, sourceScope\.sources\.length\)/);
+  assert.match(routes, /maxQueries: Math\.min\(45, searchableSources\.length\)/);
+  assert.match(routes, /searchMode !== 'manual_or_feed'/);
+  assert.match(routes, /manualOnlySourceIds/);
   assert.match(routes, /maxSources: 100/);
   assert.match(routes, /fetchPages: false/);
-  assert.match(routes, /isDiscoveryUrlInScope\(source\.url, sourceScope\.sources\)/);
+  assert.match(routes, /isDiscoveryUrlInScope\(source\.url, searchableSources\)/);
   assert.match(routes, /acceptedCandidates\.slice\(0, 100\)/);
   assert.match(ui, /fetch\('\/api\/immogr\/localities\?groupMode=/);
   assert.match(ui, /localityIds: selectedLocalityIds/);
@@ -250,11 +252,11 @@ test('ImmoGR tablet page viewer keeps photo loading opt-in and source selection 
 test('ImmoGR discovery is bounded to 100 candidate URLs and strictly filters selected domains', () => {
   const routes = read('server/immogr/index.ts');
   const search = read('server/webSearch.ts');
-  assert.match(routes, /maxQueries: Math\.min\(45, sourceScope\.sources\.length\)/);
+  assert.match(routes, /maxQueries: Math\.min\(45, searchableSources\.length\)/);
   assert.match(routes, /maxSources: 100/);
   assert.match(routes, /acceptedCandidates\.slice\(0, 100\)/);
   assert.match(routes, /outsideSelectedHostCount/);
-  assert.match(routes, /isDiscoveryUrlInScope\(source\.url, sourceScope\.sources\)/);
+  assert.match(routes, /isDiscoveryUrlInScope\(source\.url, searchableSources\)/);
   assert.match(routes, /discovery_candidate_journal/);
   assert.match(routes, /rejectedOutsideSelectedHostCount/);
   assert.match(routes, /site:' \+ source\.host/);

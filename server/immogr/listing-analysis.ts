@@ -27,10 +27,10 @@ function quoteSupports(field: string, value: unknown, quote: string): boolean {
    if (value === 'chalet') return /chalet/.test(q);
    if (value === 'room') return /zimmer|room|einzelzimmer|camera|pieces?/.test(q);
    return value === 'other' && /immobilie|property|objekt/.test(q);
-  case 'priceAmount': return /chf|eur|€|fr\.?\s*\d/i.test(quote) && numberMatches(value);
+  case 'priceAmount': return numberMatches(value);
   case 'currency': return value === 'CHF' ? /\bchf\b/i.test(quote) : value === 'EUR' && /\beur\b|€/i.test(quote);
   case 'pricePeriod':
-   if (value === 'month') return /monat|monthly|per month|pro monat|mois|mese|month|p1m|\/mt\.?|\/monat/.test(q);
+   if (value === 'month') return /monat|monthly|per month|pro monat|mois|mese|mensile|month|p1m|\/mt\.?|\/monat/.test(q);
    if (value === 'week') return /woche|weekly|per week|pro woche|semaine|settimana|\/week/.test(q);
    if (value === 'night') return /nacht|nightly|per night|pro nacht|nuit|notte|\/night/.test(q);
    return value === 'season' && /saison|season|stagione/.test(q);
@@ -156,10 +156,20 @@ export function normalizeImmoGRListingAnalysis(raw: Record<string, unknown>, con
    if (ownerClass === 'private_owner' && (directContact === 'unknown' || directContact === 'none')) reasons.push('A direct owner contact route is not explicitly evidenced.');
    if (qualification !== 'rejected' && title && url && locality && priceAmount !== null && currency === 'CHF' && pricePeriod === 'month' && priceAmount <= 2000 && availability && ownerClass === 'private_owner' && directContact !== 'unknown' && directContact !== 'none' && (pageType === 'listing_detail' || url !== context.pageUrl)) qualification = 'qualified_candidate';
   } else {
+   let monthlyEquivalent: number | null = null;
+   if (priceAmount !== null && currency === 'CHF') {
+    if (pricePeriod === 'month') monthlyEquivalent = priceAmount;
+    else if (pricePeriod === 'week') monthlyEquivalent = priceAmount * 4.345;
+    else if (pricePeriod === 'night') monthlyEquivalent = priceAmount * 30.4375;
+   }
+   const budgetConfirmed = monthlyEquivalent !== null && monthlyEquivalent <= 2000;
+   if (monthlyEquivalent !== null && monthlyEquivalent > 2000) { reasons.push('Estimated monthly equivalent exceeds the CHF 2,000 budget.'); qualification = 'rejected'; }
+   else if (!budgetConfirmed) reasons.push('CHF 2,000/month budget equivalence is not confirmed from the price and period evidence.');
    if (ownerClass !== 'private_owner') reasons.push('Private ownership is not explicitly evidenced.');
    if (directContact === 'unknown' || directContact === 'none') reasons.push('A direct contact route is not explicitly evidenced.');
-   if (minTermYears === null || minTermYears < 3) reasons.push('Long-term rental of three years or more is a discussion point, not an evidenced owner commitment.');
-   if (title && url && locality && (pageType === 'listing_detail' || url !== context.pageUrl) && ownerClass === 'private_owner' && directContact !== 'unknown' && directContact !== 'none') qualification = 'qualified_candidate';
+   if (minTermYears === null) reasons.push('A three-year term is not stated; this remains a discussion prospect, not an owner commitment.');
+   else if (minTermYears < 3) reasons.push('The advertised term is shorter than three years; long-term conversion requires owner confirmation.');
+   if (qualification !== 'rejected' && budgetConfirmed && title && url && locality && (pageType === 'listing_detail' || url !== context.pageUrl) && ownerClass === 'private_owner' && directContact !== 'unknown' && directContact !== 'none') qualification = 'qualified_candidate';
   }
   if (!evidence.length) { qualification = 'needs_review'; reasons.push('No source quotations survived evidence validation.'); }
   const confidence: ImmoGRListingCandidate['confidence'] = evidence.length >= 6 && locality && title && url ? 'high' : evidence.length >= 3 ? 'medium' : 'low';

@@ -22,22 +22,25 @@ type FetcherOptions = {
   maxRedirects?: number;
   userAgent?: string;
   allowedHosts?: string[];
+  respectRobots?: boolean;
 };
 function isPrivateAddress(value: string): boolean {
   const ip = value.toLowerCase().split('%')[0];
   const family = isIP(ip);
   if (family === 4) {
-    const [a,b] = ip.split('.').map(Number);
+    const [a,b,c] = ip.split('.').map(Number);
     return a === 0 || a === 10 || a === 127 || a >= 224 ||
       (a === 100 && b >= 64 && b <= 127) || (a === 169 && b === 254) ||
       (a === 172 && b >= 16 && b <= 31) || (a === 192 && b === 168) ||
-      (a === 192 && b === 0) || (a === 198 && (b === 18 || b === 19)) ||
+      (a === 192 && b === 0) || (a === 192 && b === 88 && c === 99) || (a === 198 && (b === 18 || b === 19)) ||
       (a === 198 && b === 51) || (a === 203 && b === 0);
   }
   if (family === 6) {
     if (ip === '::' || ip === '::1') return true;
-    if (ip.startsWith('fc') || ip.startsWith('fd') || ip.startsWith('fe8') || ip.startsWith('fe9') || ip.startsWith('fea') || ip.startsWith('feb')) return true;
     if (ip.startsWith('::ffff:')) return isPrivateAddress(ip.slice(7));
+    if (ip.startsWith('fc') || ip.startsWith('fd') || ip.startsWith('fe8') || ip.startsWith('fe9') || ip.startsWith('fea') || ip.startsWith('feb')) return true;
+    if (!/^[23]/.test(ip)) return true;
+    if (/^(2001:0:|2001:db8:|2001:10:|2001:20:|2002:|3fff:)/.test(ip)) return true;
     return false;
   }
   return true;
@@ -71,6 +74,57 @@ async function readBounded(response: Response, maxBytes: number): Promise<{ text
   for (const chunk of chunks) { merged.set(chunk, offset); offset += chunk.byteLength; }
   return { text: new TextDecoder('utf-8', { fatal: false }).decode(merged), bytes };
 }
+
+type RobotsRule={allow:boolean;path:string};
+const robotsCache=new Map<string,{checkedAt:number;rules:RobotsRule[];blockedCode:string|null}>();
+function robotsRulesFor(text:string,userAgent:string):RobotsRule[]{
+ const groups:Array<{agents:string[];rules:RobotsRule[]}>=[];let agents:string[]=[],rules:RobotsRule[]=[];
+ const flush=()=>{if(agents.length)groups.push({agents,rules});agents=[];rules=[];};
+ for(const raw of text.split(/\r?\n/)){
+  const line=raw.split('#',1)[0].trim();if(!line)continue;
+  const match=line.match(/^([a-z-]+)\s*:\s*(.*)$/i);if(!match)continue;
+  const key=match[1].toLowerCase(),value=match[2].trim();
+  if(key==='user-agent'){if(agents.length&&rules.length)flush();agents.push(value.toLowerCase());continue;}
+  if((key==='allow'||key==='disallow')&&agents.length&&value)rules.push({allow:key==='allow',path:value});
+ }
+ flush();
+ const agent=userAgent.toLowerCase();
+ const exact=groups.filter(group=>group.agents.some(name=>name!=='*'&&agent.startsWith(name)));
+ const selected=exact.length?exact:groups.filter(group=>group.agents.includes('*'));
+ return selected.flatMap(group=>group.rules);
+}
+function robotsAllows(path:string,rules:RobotsRule[]):boolean{
+ const matching=rules.filter(rule=>{
+  const anchored=rule.path.endsWith('$'),raw=anchored?rule.path.slice(0,-1):rule.path;
+  const escaped=raw.replace(/[.+?^{}()|[\]\\]/g,(char)=>'\\'+char).replace(/\*/g,'.*');
+  try{return new RegExp('^'+escaped+(anchored?'$':'')).test(path);}catch{return false;}
+ }).sort((a,b)=>b.path.replace(/[*$]/g,'').length-a.path.replace(/[*$]/g,'').length||Number(b.allow)-Number(a.allow));
+ return matching.length?matching[0].allow:true;
+}
+async function checkRobots(url:URL,options:FetcherOptions,fetchImpl:typeof fetch,resolver:typeof lookup,timeoutMs:number):Promise<{allowed:boolean;code:string|null}>{
+ const origin=url.origin,now=Date.now(),cached=robotsCache.get(origin);
+ if(cached&&now-cached.checkedAt<15*60_000)return {allowed:!cached.blockedCode&&robotsAllows(url.pathname+url.search,cached.rules),code:cached.blockedCode||(!robotsAllows(url.pathname+url.search,cached.rules)?'robots_disallowed':null)};
+ const robotsUrl=new URL('/robots.txt',origin),controller=new AbortController(),timer=setTimeout(()=>controller.abort(),Math.min(timeoutMs,5000));
+ try{
+  await assertPublicTarget(robotsUrl,resolver);
+  const response=await fetchImpl(robotsUrl,{method:'GET',redirect:'manual',signal:controller.signal,headers:{'user-agent':options.userAgent||'ImmoGR/1.0 (+personal property research)',accept:'text/plain,*/*;q=0.1'}});
+  if(response.status===404){robotsCache.set(origin,{checkedAt:now,rules:[],blockedCode:null});return {allowed:true,code:null};}
+  if(response.status>=300&&response.status<400){robotsCache.set(origin,{checkedAt:now,rules:[],blockedCode:'robots_redirect_blocked'});return {allowed:false,code:'robots_redirect_blocked'};}
+  if(!response.ok){const code=response.status===401||response.status===403?'robots_access_denied':'robots_unavailable';robotsCache.set(origin,{checkedAt:now,rules:[],blockedCode:code});return {allowed:false,code};}
+  const robotsType=response.headers.get('content-type')||'';
+  if(robotsType&&!/text[/]plain/i.test(robotsType)){robotsCache.set(origin,{checkedAt:now,rules:[],blockedCode:'robots_unexpected_content_type'});return {allowed:false,code:'robots_unexpected_content_type'};}
+  const body=await readBounded(response,128_000);
+  const rules=robotsRulesFor(body.text,options.userAgent||'ImmoGR');
+  const allowed=robotsAllows(url.pathname+url.search,rules);
+  robotsCache.set(origin,{checkedAt:now,rules,blockedCode:null});
+  return {allowed,code:allowed?null:'robots_disallowed'};
+ }catch(error){
+  const code=controller.signal.aborted?'robots_timeout':'robots_unavailable';
+  robotsCache.set(origin,{checkedAt:now,rules:[],blockedCode:code});
+  return {allowed:false,code};
+ }finally{clearTimeout(timer);}
+}
+
 export async function fetchImmoGRPage(value: string, options: FetcherOptions = {}): Promise<PageFetchResult> {
   const fetchImpl = options.fetchImpl || fetch;
   const resolver = options.lookupImpl || lookup;
@@ -88,6 +142,10 @@ export async function fetchImmoGRPage(value: string, options: FetcherOptions = {
         const host = current.hostname.toLowerCase().replace(/^www\./, '');
         const allowed = options.allowedHosts.some((value) => { const base = value.toLowerCase().replace(/^www\./, ''); return host === base || host.endsWith('.' + base); });
         if (!allowed) return { ok: false, requestedUrl, code: 'redirect_outside_selected_source' };
+      }
+      if (options.respectRobots !== false) {
+        const robots = await checkRobots(current, options, fetchImpl, resolver, timeoutMs);
+        if (!robots.allowed) return { ok: false, requestedUrl, code: robots.code || 'robots_disallowed' };
       }
       await assertPublicTarget(current, resolver);
       const response = await fetchImpl(current, {

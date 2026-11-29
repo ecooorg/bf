@@ -1,46 +1,52 @@
 export type ParsedHtmlPage = {
-  title: string;
-  description: string;
-  canonicalUrl: string | null;
-  text: string;
-  links: Array<{ text: string; url: string }>;
-  jsonLd: unknown[];
+  title: string; description: string; canonicalUrl: string | null; text: string;
+  links: Array<{ text: string; url: string }>; jsonLd: unknown[];
+  metadata?: Array<{ property: string; value: string; quote: string }>;
+  microdata?: Array<{ property: string; value: string; quote: string }>;
 };
 function decodeEntities(value: string): string {
-  return value.replace(/&nbsp;|&#160;/gi, ' ').replace(/&amp;/gi, '&').replace(/&quot;/gi, '"').replace(/&#39;|&apos;/gi, "'").replace(/&lt;/gi, '<').replace(/&gt;/gi, '>')
-    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Math.min(0x10ffff, Number(n))))
-    .replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCodePoint(Math.min(0x10ffff, parseInt(n,16))));
+ return value.replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'").replace(/&lt;/gi,'<').replace(/&gt;/gi,'>')
+ .replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Math.min(0x10ffff,Number(n)))).replace(/&#x([\da-f]+);/gi,(_,n)=>String.fromCodePoint(Math.min(0x10ffff,parseInt(n,16))));
 }
-function stripMarkup(value: string): string {
-  return decodeEntities(value.replace(/<!--([\s\S]*?)-->/g,' ').replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ')
-    .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,' ').replace(/<noscript\b[^>]*>[\s\S]*?<\/noscript>/gi,' ')
-    .replace(/<svg\b[^>]*>[\s\S]*?<\/svg>/gi,' ').replace(/<[^>]+>/g,' ').replace(/[\u0000-\u001f\s]+/g,' ').trim());
+function stripMarkup(value:string):string{
+ return decodeEntities(value.replace(/<!--([\s\S]*?)-->/g,' ').replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,' ').replace(/<noscript\b[^>]*>[\s\S]*?<\/noscript>/gi,' ').replace(/<svg\b[^>]*>[\s\S]*?<\/svg>/gi,' ').replace(/<[^>]+>/g,' ').replace(/[\u0000-\u001f\s]+/g,' ').trim());
 }
-function attr(tag: string, name: string): string {
-  const escaped=name.replace(/[.*+?^{}()|[\]\\]/g,'\\$&');
-  const match=tag.match(new RegExp(`\\b${escaped}\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))`,'i'));
-  return decodeEntities(match?.[1] ?? match?.[2] ?? match?.[3] ?? '');
+function attr(tag:string,name:string):string{
+ const escaped=name.replace(/[.*+?^{}()|[\]\\]/g,'\\$&');
+ const match=tag.match(new RegExp('\\b'+escaped+'\\s*=\\s*(?:"([^"]*)"|\\x27([^\\x27]*)\\x27|([^\\s>]+))','i'));
+ return decodeEntities(match?.[1]??match?.[2]??match?.[3]??'');
 }
-export function parseImmoGRHtml(html: string, pageUrl: string): ParsedHtmlPage {
-  const titleMatch=html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i);
-  const meta=[...html.matchAll(/<meta\b[^>]*>/gi)].map(m=>m[0]);
-  const descriptionTag=meta.find(tag=>/\bname\s*=\s*["']description["']/i.test(tag));
-  const description=descriptionTag?attr(descriptionTag,'content'):'';
-  const canonicalTag=[...html.matchAll(/<link\b[^>]*>/gi)].map(m=>m[0]).find(tag=>/\brel\s*=\s*["']canonical["']/i.test(tag));
-  let canonicalUrl:string|null=null;
-  try{canonicalUrl=canonicalTag?new URL(attr(canonicalTag,'href'),pageUrl).toString():null;}catch{}
-  const links:Array<{text:string;url:string}>=[];
-  for(const m of html.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)){
-    const href=attr(m[0],'href'); if(!href)continue;
-    try{const url=new URL(href,pageUrl);if(['http:','https:'].includes(url.protocol)&&!url.username&&!url.password)links.push({text:stripMarkup(m[1]).slice(0,180),url:url.toString()});}catch{}
-    if(links.length>=200)break;
-  }
-  const jsonLd:unknown[]=[];
-  for(const m of html.matchAll(/<script\b[^>]*type\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){
-    try{jsonLd.push(JSON.parse(m[1].trim()));}catch{}
-    if(jsonLd.length>=30)break;
-  }
-  const bodyMatch=html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i);
-  const text=stripMarkup(bodyMatch?.[1]||html).slice(0,30000);
-  return {title:stripMarkup(titleMatch?.[1]||'').slice(0,300),description:description.slice(0,1000),canonicalUrl,text,links,jsonLd};
+export function parseImmoGRHtml(html:string,pageUrl:string):ParsedHtmlPage{
+ const titleMatch=html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i);
+ const metaTags=[...html.matchAll(/<meta\b[^>]*>/gi)].map(match=>match[0]);
+ const metadata:Array<{property:string;value:string;quote:string}>=[];
+ for(const tag of metaTags){const property=(attr(tag,'property')||attr(tag,'name')||attr(tag,'itemprop')).toLowerCase(),value=attr(tag,'content');if(property&&value)metadata.push({property,value:value.slice(0,1000),quote:tag.slice(0,230)});}
+ const metaValue=(...keys:string[])=>metadata.find(item=>keys.includes(item.property))?.value||'';
+ const descriptionTag=metaTags.find(tag=>/\bname\s*=\s*["']description["']/i.test(tag));
+ const description=(descriptionTag?attr(descriptionTag,'content'):'')||metaValue('og:description','twitter:description');
+ const canonicalTag=[...html.matchAll(/<link\b[^>]*>/gi)].map(match=>match[0]).find(tag=>/\brel\s*=\s*["']canonical["']/i.test(tag));
+ let canonicalUrl:string|null=null;try{canonicalUrl=canonicalTag?new URL(attr(canonicalTag,'href'),pageUrl).toString():metaValue('og:url')?new URL(metaValue('og:url'),pageUrl).toString():null;}catch{}
+ const links:Array<{text:string;url:string}>=[];
+ for(const match of html.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)){const href=attr(match[0],'href');if(!href)continue;try{const url=new URL(href,pageUrl);if(['http:','https:'].includes(url.protocol)&&!url.username&&!url.password)links.push({text:stripMarkup(match[1]).slice(0,180),url:url.toString()});}catch{}if(links.length>=200)break;}
+ const microdata:Array<{property:string;value:string;quote:string}>=[];
+ for(const match of html.matchAll(/<([a-z][\w:-]*)\b[^>]*>/gi)){
+  const tag=match[0],tagName=match[1].toLowerCase(),index=match.index||0,itemprop=attr(tag,'itemprop'),itemtype=attr(tag,'itemtype');
+  if(itemtype)microdata.push({property:'@type',value:itemtype,quote:tag.slice(0,230)});
+  if(!itemprop)continue;
+  let value=attr(tag,'content')||attr(tag,'datetime')||attr(tag,'value')||attr(tag,'href')||attr(tag,'src'),quote=tag;
+  if(!value){const contentStart=index+tag.length,closeAt=html.toLowerCase().indexOf('</'+tagName,contentStart);if(closeAt>contentStart&&closeAt-contentStart<=1000){value=stripMarkup(html.slice(contentStart,closeAt));const closeEnd=html.indexOf('>',closeAt);if(closeEnd>0)quote=html.slice(index,Math.min(closeEnd+1,index+230));}}
+  if(value)for(const property of itemprop.split(/\s+/).filter(Boolean))microdata.push({property,value:value.slice(0,500),quote:quote.slice(0,230)});
+  if(microdata.length>=120)break;
+ }
+ const jsonLd:unknown[]=[];
+ for(const match of html.matchAll(/<script\b[^>]*type\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){try{jsonLd.push(JSON.parse(match[1].trim()));}catch{}if(jsonLd.length>=30)break;}
+ for(const match of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){
+  const tag='<script'+match[1]+'>',isJson=/\btype\s*=\s*["']application\/json["']/i.test(tag),isAppState=/\bid\s*=\s*["']__NEXT_DATA__["']/i.test(tag);
+  if(!isJson&&!isAppState)continue;
+  const raw=match[2].trim();if(!raw||raw.length>250000||jsonLd.length>=30)continue;
+  try{jsonLd.push(JSON.parse(decodeEntities(raw)));}catch{}
+ }
+ const bodyMatch=html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i),text=stripMarkup(bodyMatch?.[1]||html).slice(0,30000);
+ const title=stripMarkup(titleMatch?.[1]||'').slice(0,300)||metaValue('og:title','twitter:title').slice(0,300);
+ return {title,description:description.slice(0,1000),canonicalUrl,text,links,jsonLd,metadata,microdata};
 }

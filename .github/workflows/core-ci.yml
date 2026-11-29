@@ -26,5 +26,8 @@ jobs:
         run: npm ci --no-audit --no-fund
       - name: Core tests
         run: npm run test:core
+      - name: Public listing page smoke (no search-provider calls)
+        run: npm run smoke:immogr:public
+        continue-on-error: true
       - name: Production build
         run: npm run build

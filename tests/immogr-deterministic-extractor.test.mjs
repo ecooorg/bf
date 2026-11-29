@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { extractImmoGRDeterministicCandidates } from '../server/immogr/deterministic-extractor.ts';
+import { readFileSync } from 'node:fs';
+import { extractImmoGRDeterministicCandidates, resolveImmoGRSourceAdapter } from '../server/immogr/deterministic-extractor.ts';
 import { normalizeImmoGRListingAnalysis } from '../server/immogr/listing-analysis.ts';
 
 const localities = [{id:'chur',name:'Chur'}];
@@ -65,9 +66,14 @@ test('search pipeline runs deterministic extraction and exposes an authenticated
  const server=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
  assert.match(server,/extractImmoGRDeterministicCandidates/);
  assert.match(server,/deterministicHasQualified/);
- assert.match(server,/events\/stream/);
+ assert.ok(server.includes('events/stream'));
  assert.match(server,/INSERT INTO immogr_events/);
  assert.match(server,/run_completed/);
+ assert.ok(server.includes('no_search_adapter'));
+ const ui=readFileSync(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
+ assert.ok(ui.includes('no_search_adapter'));
+ assert.ok(ui.includes('Page check:'));
+ assert.ok(ui.includes('staleRechecks'));
 });
 
 test('French and Italian public listings retain local price and owner evidence',()=>{
@@ -84,4 +90,50 @@ test('French and Italian public listings retain local price and owner evidence',
  assert.equal(italianResult.candidates[0].priceAmount,1750);
  assert.equal(italianResult.candidates[0].pricePeriod,'month');
  assert.equal(italianResult.candidates[0].qualification,'qualified_candidate');
+});
+
+test('French and Italian public listings retain localized rent and private-owner evidence',()=>{
+ const french={title:'Appartement à Chur',description:'',canonicalUrl:pageUrl,text:'Appartement à Chur. CHF 1’750 par mois. Disponible dès maintenant. Propriétaire privé. Formulaire de contact.',links:[],jsonLd:[]};
+ const frenchRaw=extractImmoGRDeterministicCandidates({page:french,pageUrl,localities:['Chur']});
+ const frenchResult=normalizeImmoGRListingAnalysis(frenchRaw,{pageUrl,sourceHost:'flatfox.ch',pageText:[french.title,french.text].join(' '),category:'direct_rental',localities,allowedLinks:[]});
+ assert.equal(frenchResult.candidates[0].priceAmount,1750);
+ assert.equal(frenchResult.candidates[0].pricePeriod,'month');
+ assert.equal(frenchResult.candidates[0].propertyType,'apartment');
+ assert.equal(frenchResult.candidates[0].qualification,'qualified_candidate');
+ const italian={...french,title:'Appartamento a Chur',text:'Appartamento a Chur. CHF 1.750 al mese. Disponibile dal 1 dicembre. Da privato. Contatta il venditore.'};
+ const italianRaw=extractImmoGRDeterministicCandidates({page:italian,pageUrl,localities:['Chur']});
+ const italianResult=normalizeImmoGRListingAnalysis(italianRaw,{pageUrl,sourceHost:'flatfox.ch',pageText:[italian.title,italian.text].join(' '),category:'direct_rental',localities,allowedLinks:[]});
+ assert.equal(italianResult.candidates[0].priceAmount,1750);
+ assert.equal(italianResult.candidates[0].pricePeriod,'month');
+ assert.equal(italianResult.candidates[0].qualification,'qualified_candidate');
+});
+test('microdata adapter extracts a private rental from a page without JSON-LD',async()=>{
+ const html='<html><head><meta property="og:title" content="Appartement à Chur"><meta property="og:description" content="Private rental"><meta property="product:price:amount" content="1850"><meta property="product:price:currency" content="CHF"></head><body><div itemscope itemtype="https://schema.org/Apartment"><span itemprop="name">2.5 Zimmer Wohnung in Chur</span><span itemprop="addressLocality">Chur</span><meta itemprop="price" content="1850"><meta itemprop="priceCurrency" content="CHF"><meta itemprop="unitText" content="month"><time itemprop="availabilityStarts" datetime="2026-12-01"></time><span itemprop="numberOfRooms">2.5</span><span itemprop="floorSize">64 m²</span><p>von privat. Kontaktformular.</p></div></body></html>';
+ const {parseImmoGRHtml}=await import('../server/immogr/page-parser.ts');
+ const page=parseImmoGRHtml(html,pageUrl);
+ const raw=extractImmoGRDeterministicCandidates({page,pageUrl,localities:['Chur'],allowedLinks:[],sourceId:'flatfox',sourceHost:'flatfox.ch'});
+ assert.equal(raw.candidates[0].extractionMethod,'microdata');
+ const pageText=[page.title,page.description,page.text,...page.metadata.map(x=>x.quote),...page.microdata.map(x=>x.quote)].join(' ');
+ const result=normalizeImmoGRListingAnalysis(raw,{pageUrl,sourceHost:'flatfox.ch',pageText,category:'direct_rental',localities,allowedLinks:[]});
+ assert.equal(result.candidates[0].priceAmount,1850);
+ assert.equal(result.candidates[0].currency,'CHF');
+ assert.equal(result.candidates[0].qualification,'qualified_candidate');
+});
+test('login-gated Facebook public pages are not interpreted or bypassed',()=>{
+ const page={title:'Log in to Facebook',description:'',text:'You must log in to see more on Facebook',links:[],jsonLd:[]};
+ const result=extractImmoGRDeterministicCandidates({page,pageUrl:'https://www.facebook.com/marketplace/',localities:['Chur'],sourceId:'facebook_public',sourceHost:'facebook.com'});
+ assert.equal(result.pageType,'login_gate'); assert.equal(result.candidates.length,0);
+});
+test('source adapter profiles are selected for classified, community and public-social sources',()=>{
+ assert.equal(resolveImmoGRSourceAdapter('tutti','tutti.ch'),'classified_visible_text');
+ assert.equal(resolveImmoGRSourceAdapter('ronorp','ronorp.ch'),'community_visible_text');
+ assert.equal(resolveImmoGRSourceAdapter('facebook_public','facebook.com'),'public_social_only');
+});
+test('pipeline keeps deterministic extraction and live event journal contracts',()=>{
+ const server=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
+ assert.match(server,/extractImmoGRDeterministicCandidates/);
+ assert.match(server,/deterministicNeedsInterpretation/);
+ assert.ok(server.includes('events/stream'));
+ assert.match(server,/INSERT INTO immogr_events/);
+ assert.match(server,/run_completed/);
 });

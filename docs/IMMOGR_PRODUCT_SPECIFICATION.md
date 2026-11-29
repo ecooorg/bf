@@ -41,3 +41,8 @@ The final owner-approved scope is exactly 45 target localities in Graubünden, i
 
 ## User outcomes
 The user can review concrete rental opportunities and credible private-owner prospects, understand why each result passed, inspect original evidence, and decide independently whether to contact the owner.
+
+
+### Short-term private-owner prospects
+
+Seasonal, weekly and nightly offers may appear in the separate Private Owner Prospect category when the advertiser is explicitly evidenced as a private owner and a direct contact route exists. A three-year commitment is not required or implied; the UI must state that long-term conversion requires owner confirmation. The budget gate uses a conservative monthly equivalent for CHF prices (weekly × 4.345, nightly × 30.4375) and admits only values at or below CHF 2,000/month. Unknown currency, period or price remains review-only.

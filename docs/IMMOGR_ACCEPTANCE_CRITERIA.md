@@ -46,3 +46,13 @@
 
 - Serper is attempted before Gemini when its key is configured; provider failure is isolated and surfaced with an explicit reason.
 - A discovery/provider failure must not erase leads already discovered or successful page results from other sources.
+
+- HTML parser extracts Open Graph, JSON-LD, embedded application/json and microdata while retaining source quotes for evidence validation.
+- Page retrieval honors robots.txt for each origin and redirect; denied, unavailable or malformed robots policy fails closed.
+- Reserved/private IPv4 and IPv6 targets are rejected before network retrieval.
+- Cross-source duplicates merge only with evidenced identity anchors; all source URLs/evidence remain linked.
+- Saved listings show last successful check and freshness; stale listings are rechecked in bounded batches on later searches.
+- HTTP 404/410 marks a single-source listing unavailable; HTTP 403/429 and robots denial never mark a listing unavailable.
+- Search-only/feed-only sources are explicitly distinguished; no fake search requests are sent to API documentation or unconfigured feeds.
+- Private Owner Prospect does not require proof of a three-year commitment; short-term CHF weekly/nightly offers qualify only when the monthly equivalent is <= CHF 2,000. Unknown price/currency/period remains review-only.
+- Public-page smoke checks use no Serper/Gemini calls and do not persist raw page content.

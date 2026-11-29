@@ -11,3 +11,10 @@ The source inventory is not the search engine itself. It supplies source identit
 The registry currently contains 32 source entries, including ImmoScout24, Ron Orp and Facebook Marketplace/public groups. Facebook automation is restricted to public, unauthenticated pages returned by ordinary discovery. Private groups, login-gated listings and other restricted content are never bypassed; owner-initiated local capture remains available.
 
 Generic deterministic JSON-LD and visible-text extraction is the baseline for every registered source. Source-specific selectors/adapters are added only for observed page structures and remain isolated by source ID. A registry entry is not evidence that the site is reachable or that it contains suitable inventory; every run records its actual retrieval and extraction outcome.
+
+
+## Automated search eligibility
+
+Every source declares `searchMode` in `config/immogr/sources.json`: `search_index` participates in Serper-first scoped public discovery; `public_index_only` is restricted to public search results (Facebook); `manual_or_feed` is excluded from generic `site:` discovery until a real feed/API adapter is configured. These sources are reported explicitly instead of generating empty search queries.
+
+The CI public-page smoke test makes a small number of direct, robots-compliant HTTP requests to public listing/search pages. It does not call Serper or Gemini and does not persist page contents.

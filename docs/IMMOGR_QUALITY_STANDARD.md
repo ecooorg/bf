@@ -38,3 +38,10 @@ The UI must expose the evidence behind every mandatory fact, show unresolved con
 ## Manual observation evidence class
 
 Manual research observations must be explicitly labelled `human_observed` and include the original URL, reviewer, timestamp, capture method and concise supporting notes. Do not label user-entered facts as server-fetched or machine-verified. Record unknowns as unknown; separate direct page statements from reviewer interpretation. Manual research evidence is sufficient to compare source value and prioritize follow-up, but any final Direct Rental admission must still meet its specific page-level evidence and source-access requirements.
+
+
+## Retrieval and freshness controls
+
+The remote page fetcher checks robots.txt before each origin, including redirect targets, and fails closed on denied or unavailable policy. It rejects private, reserved and non-global IPv6 targets. A successful detail-page fetch updates `last_checked_at`; a stale listing is eligible for a bounded recheck on later searches. Only explicit page removal (404/410) changes availability to unavailable. Rate limits, robots denial and access-control responses remain distinct failure reasons.
+
+Cross-source deduplication requires evidenced identity anchors and preserves all source-page/evidence provenance. If anchors are insufficient or conflict, keep records separate rather than risk merging different homes.

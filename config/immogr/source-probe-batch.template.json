@@ -175,6 +175,24 @@
       "urls": [
         "https://alpinemarket.ch/developers"
       ]
+    },
+    {
+      "sourceId": "immoscout24",
+      "urls": [
+        "https://www.immoscout24.ch/"
+      ]
+    },
+    {
+      "sourceId": "facebook_public",
+      "urls": [
+        "https://www.facebook.com/marketplace/"
+      ]
+    },
+    {
+      "sourceId": "ronorp",
+      "urls": [
+        "https://www.ronorp.ch/"
+      ]
     }
   ]
 }
