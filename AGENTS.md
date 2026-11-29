@@ -26,17 +26,15 @@ If any other note, chat summary, or prior assistant message conflicts with this 
 - Locality scope is exactly 45 owner-supplied targets, including Chur as one target in the unified user-facing selector. Keep the canonical runtime, configuration and database seed data aligned; group metadata must not split Chur into a separate search mode.
 - Preserve historical reports and logs, but do not retain executable source, configuration, test, script, migration, or restore artifacts from the retired system.
 
-## Owner-approved rule-conflict escalation (binding)
+## OWNER TASK PRECEDENCE — NEWEST EXPLICIT TASK WINS (binding)
 
-Existing repository rules are safeguards for the product, not an end in themselves. If an Assistant or contributor identifies an AGENTS.md rule, legacy instruction, technical constraint, or documentation rule that materially blocks or undermines the Owner's stated product goal or an Owner-approved ImmoGR decision:
+When the Owner gives a new, specific task, that task immediately supersedes every older Owner instruction, project decision, AGENTS.md rule, documentation requirement, technical preference, and prior assistant commitment that conflicts with it. The newest explicit task is the governing project requirement for the conflicting scope.
 
-1. **Stop and disclose:** describe the exact conflicting rule, the product outcome it blocks, and the smallest proposed change in the chat before bypassing or editing the rule.
-2. **Obtain Owner confirmation:** do not silently ignore, weaken, or rewrite the rule. Ask the Owner to confirm the proposed change.
-3. **Apply the confirmed change:** after confirmation, amend AGENTS.md and every affected authoritative document, configuration contract, and test in the same delivery where practical. Preserve historical records and make the new precedence explicit.
-4. **No redundant confirmation:** an explicit approval in the Owner's current message that identifies the rule change or superseding decision counts as confirmation; still disclose material safety, security, privacy, or third-party access concerns.
-5. **Do not treat stale rules as immutable:** when a confirmed product decision supersedes an earlier rule, the superseding decision governs the affected scope. Unrelated hard gates remain in force.
-
-This rule does not authorize secret handling violations, unsafe access-control bypass, unlawful collection, unapproved spending, destructive operations, or production actions that require separate authorization.
+- Do not preserve a stale rule merely because it was previously labelled hard, immutable, or binding.
+- Do not ask the Owner to repeat or separately confirm a conflict already made explicit in the current task.
+- Identify the conflicting older rule, implement the smallest coherent change that best fulfils the new task, and update AGENTS.md plus every affected authoritative document, configuration contract, implementation and regression test in the same delivery where practical.
+- Preserve unrelated rules and historical records; mark superseded decisions clearly so they cannot be mistaken for current requirements.
+- This precedence applies to project and product rules only. It does not authorize unlawful collection, bypassing authentication, paywalls, CAPTCHA, robots or other technical access controls, unsafe access, privacy violations, secret exposure, unapproved paid usage, destructive operations, or production actions requiring separate authorization. Disclose and resolve such boundaries safely.
 
 ### ImmoGR single-source-of-truth
 
@@ -44,7 +42,7 @@ This rule does not authorize secret handling violations, unsafe access-control b
 |---|---|
 | Product purpose and result categories | docs/IMMOGR_PRODUCT_SPECIFICATION.md |
 | New engine and isolation | docs/IMMOGR_ARCHITECTURE.md |
-| Source eligibility and access research | docs/IMMOGR_SOURCE_REGISTRY.md |
+| Source inventory and retrieval observations | docs/IMMOGR_SOURCE_REGISTRY.md |
 | Persistence | docs/IMMOGR_DATA_MODEL.md |
 | Quality and evidence | docs/IMMOGR_QUALITY_STANDARD.md |
 | Acceptance | docs/IMMOGR_ACCEPTANCE_CRITERIA.md |
@@ -118,7 +116,7 @@ Before delivering a change that alters agent **entry**, **mounting**, **routing*
 
 This is a binding, fail-closed execution rule. It supersedes any conflicting implementation note, provider convenience, previous assistant suggestion, or historical design:
 
-1. **FIRST — simple/direct search:** poll eligible selected public sources and their configured public listing/search/feed entry points directly, respecting robots.txt and access restrictions. This is the primary retrieval method and must be attempted before any external search provider.
+1. **FIRST — simple/direct search:** poll every Owner-selected source directly, beginning at its homepage and publicly linked catalogue, search, category and feed sections; source-mode labels must never exclude a selected source. This is the primary retrieval method and must be attempted before any external search provider.
 2. **SECOND — Serper:** invoke Serper only if the direct stage completed and produced zero usable candidate URLs. If direct search produced one or more candidate URLs, retain and show them; do not invoke Serper merely to supplement or replace them.
 3. **THIRD AND LAST — Google Search via Gemini:** invoke Google Search grounding only if both the direct stage and Serper completed and produced zero usable candidate URLs. Google is the final fallback, never the primary or second method.
 
@@ -126,7 +124,7 @@ This is a binding, fail-closed execution rule. It supersedes any conflicting imp
 - Stages are strictly sequential. No parallel, speculative, eager, background, or prefetch invocation of Serper or Google while an earlier stage is pending or has usable leads.
 - A provider error, quota exhaustion, timeout, or unavailable provider is recorded as a failed stage; it does not authorize skipping ahead while an earlier stage has not completed. Continue only to the next stage after the preceding stage has conclusively produced no usable candidate URLs or failed within its bounded timeout.
 - Preserve every candidate URL from every stage; later stages must never overwrite, suppress, or downgrade earlier leads. Deduplicate without discarding provenance.
-- Do not weaken locality, rent, property-type, public-access, robots, or evidence gates to manufacture results.
+- In the Owner-approved discovery test mode, a selected-locality mention in an individual page/feed block is the only content relevance filter. Rental, property type, offer segment, price, owner, availability and listing-page qualification are separate later stages, not discovery exclusions. Keep public-access, robots, URL-safety and evidence boundaries; never bypass authentication, paywalls, CAPTCHA or technical access controls.
 - Any code change that changes provider order or makes Google/Serper run earlier requires a new explicit Owner decision. No assistant may infer such permission from zero-result searches, provider availability, quotas, or convenience.
 - Tests MUST assert the order and fallback conditions, including that Google is not called when direct search or Serper returns any usable URL.
 
@@ -134,7 +132,7 @@ This rule is higher priority than provider-order descriptions elsewhere in the r
 
 ### ImmoGR TEMPORARY OWNER-APPROVED DISCOVERY TEST MODE (2026-11-29)
 
-For the current source-testing period, direct discovery must crawl publicly accessible pages reachable from every selected source homepage/entry point and show every retrieved page whose content mentions a selected locality. Do not filter test leads by rental wording, property type, offer segment, price, owner identity, page type or availability. Keep source-domain scope, locality mention, URL safety, robots.txt, public-access and bounded-resource restrictions. Results are unverified test leads, never admitted listings. Temporary defaults: Tschiertschen, all sources and both offer segments. Do not end this mode or restore strict filters/defaults until the Owner explicitly says so.
+For the current source-testing period, direct discovery must poll every selected source, with no searchMode/eligibility exclusion. Start from each selected source homepage and traverse its public catalogue, category, search and feed links. Current operational crawl ceiling: depth 10 and 5,000 fetched pages per selected source; the queue may hold 20,000 URLs per source. Every selected source is processed even if earlier sources produced many leads. Return pages only when an individual semantic content block mentions a selected locality; for feeds, retain only matching article/card/list-item blocks and never combine text from unrelated blocks. Discovery ignores rental wording, property type, offer segment, price, owner, availability and listing qualification. Public access, robots, URL safety, same-source boundaries and bounded resource protection remain mandatory; no authentication/paywall/CAPTCHA/access-control bypass. Results are unverified leads, never admitted listings. Defaults: Tschiertschen, all sources and both offer segments. Do not end this mode or restore strict filters/defaults until the Owner explicitly says so.
 
 ### G5 — Evidence honesty
 
