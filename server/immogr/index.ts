@@ -508,13 +508,13 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const selectedSourceInstructions = searchableSources.map((source) => source.name + ' (' + source.host + ')').join('; ');
     const userText = 'TESTING MODE: find ANY publicly indexed page on selected source domains that mentions a selected locality: ' + localityNames.join(', ') + '. Do not filter by rental wording, property type, offer segment, price, ownership, page type or availability. Segment: ' + intent + '. User terms: ' + userQuery + '. Selected domains: ' + selectedSourceInstructions + '. Return matching page URLs and snippets, up to 500. Never invent URLs.';
     // Retrieval order: direct source polling first, Serper second, Gemini Google Search last.
-    if (!result && serperEnabled && searchableSources.length) {
+    if (!result && serperEnabled && searchableSources.length && Date.now() < searchDeadlineAt) {
       serperPrimaryAttempted = true;
       const localityTerms = localityNames.join(' OR ');
       const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' (' + localityTerms + ')');
       const primary = await fetchSerperDigestMulti({
         apiKey: process.env.SERPER_API_KEY as string,
-        userText, today, timeoutMs: 25_000, num: 10,
+        userText, today, timeoutMs: Math.max(1000, Math.min(25_000, searchDeadlineAt - Date.now())), num: 10,
         fetchPages: false, maxPages: 1, extraQueries,
         maxQueries: Math.min(45, searchableSources.length), maxSources: 500, extraQueriesFirst: true,
       });
@@ -523,11 +523,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       if (primary.status === 'used') result = primary;
     }
 
-    if ((!result || result.status !== 'used' || !result.sources?.length) && searchClient && searchModels.length && searchableSources.length) {
+    if ((!result || result.status !== 'used' || !result.sources?.length) && searchClient && searchModels.length && searchableSources.length && Date.now() < searchDeadlineAt) {
       serperFallbackAttempted = serperPrimaryAttempted;
       provider = 'gemini_google_search';
       result = await fetchWebSearchDigest({
-        client: searchClient, models: searchModels, userText, today, timeoutMs: 18_000,
+        client: searchClient, models: searchModels, userText, today, timeoutMs: Math.max(1000, Math.min(18_000, searchDeadlineAt - Date.now())),
         maxAttempts: Math.min(2, searchModels.length), maxSources: 500,
         onAttempt: (model) => attemptedModels.push(model),
       });
@@ -573,7 +573,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       provider, attemptedModels, successfulModel: result?.model || null,
       providerStatus: result?.status || 'failed', directPollStatus: directLeads.length ? 'used' : directPollOutcomes.some((item)=>item.status.startsWith('retrieved')) ? 'no_matching_links' : 'failed',
       directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 5000, directPollDepthLimit: 10, directPollDurationMs, directPollOutcomes, directPollRetryOutcomes, directPollBudgetMs:300000, directPollFirstStageBudgetMs:180000, directPollRetryBudgetMs:120000, directPollPerSourceTimeoutMs:15000,
-      geminiStatus, geminiReason, serperPrimaryAttempted, serperFallbackAttempted, serperStatus, serperReason,
+      geminiStatus: geminiStatus === 'not_attempted' && Date.now() >= searchDeadlineAt ? 'skipped_search_deadline' : geminiStatus, geminiReason: geminiReason || (Date.now() >= searchDeadlineAt ? 'The five-minute search deadline was reached.' : null), serperPrimaryAttempted, serperFallbackAttempted, serperStatus: serperStatus === 'not_attempted' && Date.now() >= searchDeadlineAt ? 'skipped_search_deadline' : serperStatus, serperReason: serperReason || (Date.now() >= searchDeadlineAt ? 'The five-minute search deadline was reached.' : null),
       reason: String(result?.reason || '').slice(0, 240), queryCount: result?.queries.length || 0,
       groundedSourceCount: candidateSources.length, acceptedCandidateCount: acceptedCandidates.length,
       rejectedOutsideSelectedHostCount: candidateDecisions.filter((item) => item.reason === 'outside_selected_source_domains').length,
