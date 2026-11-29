@@ -401,7 +401,7 @@ export default function ImmoGR() {
         </label>)}</div>
       </details>
       <details className="immogr-selection-block">
-        <summary><span>Localities</span><span>{selectedLocalityIds.length} / {manualLocalities.length || 45} selected</span></summary>
+        <summary><span>Target localities</span><span>{selectedLocalityIds.length} / {manualLocalities.length || 45} selected</span></summary>
         <div className="immogr-selection-actions">
           <button type="button" onClick={() => setSelectedLocalityIds(manualLocalities.map((item) => item.id))}>Select all</button>
           <button type="button" onClick={() => setSelectedLocalityIds([])}>Clear</button>
@@ -486,7 +486,7 @@ export default function ImmoGR() {
           </div>
         </div>}
         <label>Research category<select data-testid="immogr-manual-category" value={manualDraft.resultCategory} onChange={(e) => setManualDraft({ ...manualDraft, resultCategory: e.target.value as 'direct_rental' | 'private_owner_prospect' })} style={field}><option value="direct_rental">Direct Rental</option><option value="private_owner_prospect">Private Owner Prospect</option></select></label>
-        <label>Locality<select required value={manualDraft.localityId} onChange={(e) => setManualDraft({ ...manualDraft, localityId: e.target.value })} style={field}><option value="">Select locality</option>{manualLocalities.map((item) => <option key={item.id} value={item.id}>{item.name} · Group {item.group}</option>)}</select></label>
+        <label>Locality<select required value={manualDraft.localityId} onChange={(e) => setManualDraft({ ...manualDraft, localityId: e.target.value })} style={field}><option value="">Select locality</option>{manualLocalities.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}</select></label>
         <label>Page / property title<input value={manualDraft.pageTitle} onChange={(e) => setManualDraft({ ...manualDraft, pageTitle: e.target.value })} maxLength={300} style={field} /></label>
         <label>Property type<select value={manualDraft.propertyType} onChange={(e) => setManualDraft({ ...manualDraft, propertyType: e.target.value })} style={field}><option value="unknown">Unknown</option><option value="apartment">Apartment</option><option value="house">House</option><option value="chalet">Chalet</option><option value="room">Room</option><option value="other">Other</option></select></label>
         <label>Price<input type="number" min="0" max="1000000" step="0.01" value={manualDraft.priceAmount} onChange={(e) => setManualDraft({ ...manualDraft, priceAmount: e.target.value })} style={field} /></label>
