@@ -69,6 +69,36 @@ export function parseImmoGRHtml(html:string,pageUrl:string):ParsedHtmlPage{
  return {title,description:description.slice(0,1000),canonicalUrl,text,contentBlocks:contentBlocks.slice(0,1000),links,jsonLd,metadata,microdata};
 }
 
+/** Return individual structured listing objects mentioning selected localities without merging unrelated feed cards. */
+export function extractImmoGRStructuredLocalityBlocks(values: unknown[], localities: string[], maxBlocks = 100): string[] {
+  const normalize = (value: string) => value.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();
+  const needles = localities.map(normalize).filter((value) => value.length > 2);
+  const output: string[] = [];
+  const seen = new Set<object>();
+  const visit = (value: unknown, depth = 0): void => {
+    if (depth > 16 || output.length >= maxBlocks || value == null) return;
+    if (Array.isArray(value)) { for (const item of value) visit(item, depth + 1); return; }
+    if (typeof value !== 'object') return;
+    const item = value as Record<string, unknown>;
+    if (seen.has(item)) return;
+    seen.add(item);
+    const serialized = JSON.stringify(item);
+    const normalizedJson = normalize(serialized);
+    const localMatch = needles.some((needle) => normalizedJson.includes(needle));
+    const types = (Array.isArray(item['@type']) ? item['@type'] : [item['@type']]).map((entry) => String(entry || '')).join(' ');
+    const listingType = /apartment|house|residence|accommodation|lodgingbusiness|singlefamily|chalet|realestatelisting/i.test(types);
+    const title = String(item.name || item.title || item.headline || '');
+    const hasPrice = Object.keys(item).some((key) => /price|rent|amount|offers|cost/i.test(key));
+    if (localMatch && (listingType || (title.length > 2 && hasPrice))) {
+      output.push(serialized.slice(0, 12000));
+      return;
+    }
+    for (const child of Object.values(item)) if (child && typeof child === 'object') visit(child, depth + 1);
+  };
+  for (const value of values) visit(value);
+  return output;
+}
+
 /** Prefer the original publication timestamp over a later modification timestamp. */
 export function extractImmoGRPublicationDate(page: ParsedHtmlPage): string | null {
   const preferredKeys = new Set(['dateposted','datepublished','article:published_time','published_time','publishdate','uploaddate','datecreated']);
