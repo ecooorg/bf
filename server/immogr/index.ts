@@ -384,7 +384,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             const fetched = await fetchImmoGRPage(key, { allowedHosts: [host] });
             if (fetched.ok === false) { failureReason ||= fetched.code; continue; }
             pagesVisited++; firstHttpStatus ||= fetched.page.statusCode;
-            if (/xml/i.test(fetched.page.contentType) || /<(?:urlset|sitemapindex)\\b/i.test(fetched.page.html)) {
+            if (/xml/i.test(fetched.page.contentType) || /<(?:urlset|sitemapindex)\b/i.test(fetched.page.html)) {
               const sitemapUrls = extractImmoGRSitemapUrls(fetched.page.html, host, 20000);
               for (const sitemapUrl of sitemapUrls) {
                 if (queue.length >= 20000) break;
