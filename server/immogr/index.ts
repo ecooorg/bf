@@ -469,7 +469,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     // Only sources that actually timed out are eligible for the 120-second retry stage.
     const timedOutSources=directPollSources.filter((entry)=>directPollOutcomes.find((item)=>item.sourceId===entry.scope.id)?.status==='timeout');
     if(timedOutSources.length&&Date.now()<searchDeadlineAt){
-      const retryDeadlineAt=Math.min(searchDeadlineAt-500,directPollStartedAt+IMMOGR_FIRST_STAGE_BUDGET_MS+IMMOGR_RETRY_STAGE_BUDGET_MS);
+      const retryDeadlineAt=Math.min(searchDeadlineAt-500,Date.now()+IMMOGR_RETRY_STAGE_BUDGET_MS);
       let retryCursor=0;
       const retryWorker=async()=>{
         while(retryCursor<timedOutSources.length&&Date.now()<retryDeadlineAt){
