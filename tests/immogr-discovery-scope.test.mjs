@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isDiscoveryUrlInScope, resolveDiscoverySourceScope } from '../server/immogr/discovery-scope.ts';
+import { extractImmoGRSitemapUrls, isDiscoveryUrlInScope, resolveDiscoverySourceScope } from '../server/immogr/discovery-scope.ts';
 
 const registry = [
   { id: 'one', name: 'One', homepageUrl: 'https://www.one.example/' },
@@ -53,4 +53,12 @@ test('feed extraction keeps locality-matched cards separate instead of mixing fe
  assert.equal(matched.length,1);
  assert.match(matched[0],/Tschiertschen/);
  assert.doesNotMatch(matched[0],/Chur/);
+});
+
+test('public sitemap traversal extracts only selected-source HTTPS URLs', () => {
+ const xml = '<urlset><url><loc>https://www.one.example/en/rent?town=Chur&amp;page=2</loc></url><url><loc>https://catalog.one.example/feed</loc></url><url><loc>https://other.example/listings</loc></url><url><loc>http://one.example/insecure</loc></url></urlset>';
+ assert.deepEqual(extractImmoGRSitemapUrls(xml,'one.example'),[
+  'https://www.one.example/en/rent?town=Chur&page=2',
+  'https://catalog.one.example/feed'
+ ]);
 });
