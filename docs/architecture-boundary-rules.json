@@ -67,11 +67,6 @@
       "reason": "Support contacts / distress markers; listed in tsconfig.server.json include"
     },
     {
-      "from": "server/immofinderDelivery.ts",
-      "to": "src/immoCard.ts",
-      "reason": "One pure listing-card model so the ImmoFinder screen and the Drive Sheet/Doc export cannot drift; no DOM or Node APIs; listed in tsconfig.server.json include"
-    },
-    {
       "from": "src/config.ts",
       "to": "package.json",
       "reason": "Single source of truth for APP_VERSION and APP_PATCH per AGENTS.md; Vite plugin injects only these fields into the client bundle"

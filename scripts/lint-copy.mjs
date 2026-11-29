@@ -134,7 +134,7 @@ for (const p of walk(ROOT)) {
 }
 // Repository language policy: maintained copy/docs/scripts are English by default.
 // User-language fixtures and bilingual parsing/response modules are explicitly allowlisted.
-// Runtime diagnostic dumps (ImmoFinder runs) may contain scraped listing titles in any script.
+// Historical diagnostic reports may contain source-language listing excerpts.
 for (const rel of walkRepo()) {
   if (rel.startsWith('tests/') || rel.startsWith('data/immofinder/diagnostics/') || LANGUAGE_ALLOWLIST.has(rel)) continue;
   const text = fs.readFileSync(rel, 'utf8');

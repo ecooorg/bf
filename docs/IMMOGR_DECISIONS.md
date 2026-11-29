@@ -9,11 +9,12 @@ ImmoFinder is permanently stopped and archived. ImmoGR is a new product with ind
 Direct Rental and Private Owner Prospect have separate mandatory facts, price semantics, and acceptance gates. A seasonal property with unknown long-term price is not a Direct Rental. A prospect score is not a rental offer.
 
 ## D-IMMOGR-003 — Preserve legacy archive; no cross-read (2026-11-27)
-Keep ImmoFinder source, migrations, tables, snapshots, and diagnostics as historical evidence. ImmoGR must not read or mutate them. No legacy data migration is approved.
+Keep only historical reports, logs, and diagnostic evidence in Git. Executable source, configuration, migrations, tests, snapshots, and restore fragments are removed. Existing database tables remain untouched and are not accessed by ImmoGR.
 
-## D-IMMOGR-007 — Quarantine legacy runtime and migrations (2026-11-27)
+## D-IMMOGR-007 — Remove retired executable implementation (2026-11-29)
 
-ImmoFinder server modules and the legacy `src/immoCard.ts` helper are excluded from the production server build. Historical migrations 020–030 remain in Git but are excluded before the active migration runner reads migration contents or checks their versions. Existing legacy schema and rows remain preserved unchanged.
+The Owner directed removal of all retired executable property-search code, UI, configuration, scripts, tests, migrations, and restore artifacts. Only historical reports and diagnostic evidence remain in Git. Existing database tables are left untouched.
+
 
 ## D-IMMOGR-008 — Manual owner signals are not long-term offers (2026-11-27)
 

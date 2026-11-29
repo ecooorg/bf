@@ -117,18 +117,6 @@
       "fileCount": 1
     },
     {
-      "name": "DATABASE_URL",
-      "files": [
-        "server.ts",
-        "server/database.ts",
-        "server/immofinderRoutes.ts",
-        "server/opsRoutes.ts",
-        "server/projectDiagnostics.ts",
-        "server/projectRoutes.ts"
-      ],
-      "fileCount": 6
-    },
-    {
       "name": "DIAGNOSTIC_APPLICATION_LINES",
       "files": [
         "server/projectDiagnostics.ts"
@@ -254,13 +242,6 @@
       "fileCount": 1
     },
     {
-      "name": "GOOGLE_SERVICE_ACCOUNT_JSON",
-      "files": [
-        "server/immofinderDelivery.ts"
-      ],
-      "fileCount": 1
-    },
-    {
       "name": "GROQ_API_KEY",
       "files": [
         "server.ts",
@@ -296,34 +277,6 @@
       "name": "GROUNDED_NUMBER_CHECK",
       "files": [
         "server.ts"
-      ],
-      "fileCount": 1
-    },
-    {
-      "name": "IMMOFINDER_DISABLE_INTERNAL_SCHEDULE",
-      "files": [
-        "server/immofinderRoutes.ts"
-      ],
-      "fileCount": 1
-    },
-    {
-      "name": "IMMOFINDER_DRIVE_FOLDER_ID",
-      "files": [
-        "server/immofinderRoutes.ts"
-      ],
-      "fileCount": 1
-    },
-    {
-      "name": "IMMOFINDER_EMAIL_FROM",
-      "files": [
-        "server/immofinderDelivery.ts"
-      ],
-      "fileCount": 1
-    },
-    {
-      "name": "IMMOFINDER_RUN_SECRET",
-      "files": [
-        "server/immofinderRoutes.ts"
       ],
       "fileCount": 1
     },
@@ -412,23 +365,6 @@
       "fileCount": 1
     },
     {
-      "name": "NODE_ENV",
-      "files": [
-        "server.ts",
-        "server/immofinderRoutes.ts",
-        "server/projectDiagnostics.ts",
-        "server/securityHeaders.ts"
-      ],
-      "fileCount": 4
-    },
-    {
-      "name": "NODE_TEST_CONTEXT",
-      "files": [
-        "server/immofinderRoutes.ts"
-      ],
-      "fileCount": 1
-    },
-    {
       "name": "OPS_RSS_LIMIT_MB",
       "files": [
         "server/opsMetrics.ts",
@@ -497,28 +433,11 @@
       "fileCount": 1
     },
     {
-      "name": "RESEND_API_KEY",
-      "files": [
-        "server/immofinderDelivery.ts"
-      ],
-      "fileCount": 1
-    },
-    {
       "name": "SERP2_API_KEY",
       "files": [
         "server.ts"
       ],
       "fileCount": 1
-    },
-    {
-      "name": "SERPER_API_KEY",
-      "files": [
-        "server.ts",
-        "server/immofinderDiscovery.ts",
-        "server/immofinderRoutes.ts",
-        "server/projectDiagnostics.ts"
-      ],
-      "fileCount": 4
     },
     {
       "name": "SERVICE_URL",
@@ -538,20 +457,6 @@
       "name": "SKIP_DIST_HEALTHCHECK",
       "files": [
         "server.ts"
-      ],
-      "fileCount": 1
-    },
-    {
-      "name": "TELEGRAM_BOT_TOKEN",
-      "files": [
-        "server/immofinderDelivery.ts"
-      ],
-      "fileCount": 1
-    },
-    {
-      "name": "TELEGRAM_CHAT_ID",
-      "files": [
-        "server/immofinderDelivery.ts"
       ],
       "fileCount": 1
     },

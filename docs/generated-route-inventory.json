@@ -6,7 +6,6 @@
     "server/authRoutes.ts",
     "server/compatibilityRoutes.ts",
     "server/healthRoutes.ts",
-    "server/immofinderRoutes.ts",
     "server/opsRoutes.ts",
     "server/projectRoutes.ts"
   ],
@@ -86,116 +85,6 @@
       "method": "GET",
       "path": "/api/health",
       "file": "server/healthRoutes.ts"
-    },
-    {
-      "method": "POST",
-      "path": "/api/immofinder/cleanup",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "POST",
-      "path": "/api/immofinder/enrich-existing",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "GET",
-      "path": "/api/immofinder/enrich-status",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "GET",
-      "path": "/api/immofinder/export-snapshot",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "GET",
-      "path": "/api/immofinder/listings",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "DELETE",
-      "path": "/api/immofinder/listings/:id",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "PATCH",
-      "path": "/api/immofinder/listings/:id",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "POST",
-      "path": "/api/immofinder/recheck",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "POST",
-      "path": "/api/immofinder/recheck-list",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "GET",
-      "path": "/api/immofinder/recheck-list-status",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "POST",
-      "path": "/api/immofinder/repair/apply",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "POST",
-      "path": "/api/immofinder/repair/audit",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "POST",
-      "path": "/api/immofinder/repair/preview",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "POST",
-      "path": "/api/immofinder/reset",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "POST",
-      "path": "/api/immofinder/run",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "GET",
-      "path": "/api/immofinder/runs/latest",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "GET",
-      "path": "/api/immofinder/schedule-status",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "GET",
-      "path": "/api/immofinder/settings",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "PUT",
-      "path": "/api/immofinder/settings",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "POST",
-      "path": "/api/immofinder/settings/reset",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "POST",
-      "path": "/api/immofinder/settings/test",
-      "file": "server/immofinderRoutes.ts"
-    },
-    {
-      "method": "POST",
-      "path": "/api/immofinder/stop",
-      "file": "server/immofinderRoutes.ts"
     },
     {
       "method": "POST",

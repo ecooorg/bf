@@ -535,6 +535,5 @@ export default function ImmoGR() {
       </article>)}</div>
     </section>}
     </details>
-    <p style={{ marginTop: 24, color: '#8fa6c2', fontSize: 13 }}>ImmoFinder is permanently retired. ImmoGR has separate code, configuration, data, search runs, and quality checks.</p>
   </main>;
 }

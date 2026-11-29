@@ -1,3 +1,9 @@
+## 2026-11-29 — Retired property-search cleanup and workflow shutdown
+- **CHANGE:** Removed legacy executable property-search files and database migration files 020–030; preserved historical diagnostic run reports and the archived log ZIP. Removed stale runtime/UI/API references and refreshed generated inventories.
+- **CHANGE:** GitHub workflows are manual-dispatch only; no push, pull-request, or schedule triggers remain in the workflow definitions.
+- **DATABASE:** Existing legacy tables were not queried, changed, or dropped.
+- **NOT_RUN:** Local tests/build, hosted CI, production deploy, and Render auto-deploy disablement. Render service metadata still reported `autoDeploy=yes` at inspection time.
+
 ## 2026-11-27 — ImmoGR candidate and local research cards
 - **CHANGE:** Discovery now renders category-aware unverified candidate cards; locally imported pages preview editable human-observed facts and saved notes render as research cards. Added category persistence migration 036.
 - **NOT_RUN:** CI, migration 036 on production PostgreSQL, browser/mobile smoke, live user-value validation and production deploy.

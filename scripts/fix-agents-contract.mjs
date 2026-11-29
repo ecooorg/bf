@@ -54,5 +54,3 @@ function fixRecheckAssertion(relPath, restoreSha, minLen) {
 
 // agents-contract: known good SHA with P129.23a
 fixRecheckAssertion('tests/agents-contract.test.mjs', '28fdc70c4f0677dce552f5b687967c6e7df679e2', 1000);
-// quality: restore from last good main before accidental stub (cd50d1e)
-fixRecheckAssertion('tests/immofinder-quality.test.mjs', 'cd50d1e0453b587f02b1bd6f267e427cbff3ce8e', 10000);

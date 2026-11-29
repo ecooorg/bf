@@ -14,20 +14,7 @@ on:
         description: 'Optional place for live weather smoke'
         type: string
         default: ''
-  pull_request:
-    paths:
-      - 'server/**'
-      - 'server.ts'
-      - 'config/**'
-      - 'config/connectors.yaml'
-      - 'tests/*.test.mjs'
-      - 'scripts/carousel-*.mjs'
-      - 'scripts/workflow-preflight.mjs'
-      - 'scripts/diagnostics-summary.mjs'
-      - 'package.json'
-      - '.github/workflows/answer-quality-verify.yml'
-  schedule:
-    - cron: '17 5 * * 1'
+
 
 permissions:
   contents: read

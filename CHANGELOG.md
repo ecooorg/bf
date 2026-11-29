@@ -1,3 +1,9 @@
+## 2026-11-29 — Remove retired property-search implementation; disable automatic workflows (P131.23a)
+- Removed legacy executable code, UI, configuration, scripts, tests, migrations, and restore fragments; retained historical diagnostic reports only.
+- Made repository workflows manual-dispatch only; removed scheduled and push/PR triggers.
+- Removed stale runtime guards, migration exclusions, generated inventories and documentation references; preserved existing database tables unchanged.
+- Render auto-deploy state remains a separate platform setting and must be verified independently.
+
 ## 2026-11-27 — ImmoGR evidence validation hardening (P131.22)
 - Require a listing-detail URL for qualified private-owner prospects.
 - Remove personal phone numbers, email addresses and person-addressed contact lines from evidence quotations.

@@ -1,11 +1,7 @@
 ## Property-search API status (2026-11-27)
-All /api/immofinder/* endpoints are retired and return HTTP 410. No ImmoFinder cron/diagnostic secret bypass remains. ImmoGR uses the separate /api/immogr/* namespace; its current API design is in IMMOGR_ARCHITECTURE.md.
-
-> **Property-search status — owner decision 2026-11-27:** ImmoFinder is permanently retired and must not be run, developed, or used. Any ImmoFinder material below is historical archive only: it is not a current requirement, roadmap, technical instruction, or source of decisions. ImmoGR is the sole active property-search project; its current authority is the docs/IMMOGR_*.md document set.
 
 
 ### C131 secret-authorized manual automation
-- `POST /api/immofinder/run` with `X-Immofinder-Secret` is treated as a schedule tick by default. Automation that explicitly requests a manual production run must send `{ "wave": "full", "manualRun": true }`; the same configured secret is required. This bypasses only the schedule-due check, not run concurrency, PostgreSQL queueing, R1–R14 admission gates, or owner-review requirements. `manualRun` does not enable the scheduler.
 
 # API Contracts
 
@@ -60,28 +56,6 @@ The table below is generated from `docs/generated-route-inventory.json`. It prev
 | `POST` | `/api/export-document` | `server.ts` | Source inventory only; detailed request/response schema pending |
 | `POST` | `/api/forecast-wording` | `server.ts` | Source inventory only; detailed request/response schema pending |
 | `GET` | `/api/health` | `server/healthRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `POST` | `/api/immofinder/cleanup` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `POST` | `/api/immofinder/enrich-existing` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `GET` | `/api/immofinder/enrich-status` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `GET` | `/api/immofinder/export-snapshot` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `GET` | `/api/immofinder/listings` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `DELETE` | `/api/immofinder/listings/:id` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `PATCH` | `/api/immofinder/listings/:id` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `POST` | `/api/immofinder/recheck` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `POST` | `/api/immofinder/recheck-list` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `GET` | `/api/immofinder/recheck-list-status` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `POST` | `/api/immofinder/repair/apply` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `POST` | `/api/immofinder/repair/audit` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `POST` | `/api/immofinder/repair/preview` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `POST` | `/api/immofinder/reset` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `POST` | `/api/immofinder/run` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `GET` | `/api/immofinder/runs/latest` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `GET` | `/api/immofinder/schedule-status` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `GET` | `/api/immofinder/settings` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `PUT` | `/api/immofinder/settings` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `POST` | `/api/immofinder/settings/reset` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `POST` | `/api/immofinder/settings/test` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
-| `POST` | `/api/immofinder/stop` | `server/immofinderRoutes.ts` | Source inventory only; detailed request/response schema pending |
 | `POST` | `/api/knowledge-map` | `server.ts` | Source inventory only; detailed request/response schema pending |
 | `POST` | `/api/login` | `server/authRoutes.ts` | Source inventory only; detailed request/response schema pending |
 | `POST` | `/api/logout` | `server/authRoutes.ts` | Source inventory only; detailed request/response schema pending |
@@ -163,29 +137,3 @@ The table below is generated from `docs/generated-route-inventory.json`. It prev
 | `GET` | `/ops` | `server/opsRoutes.ts` | Source inventory only; detailed request/response schema pending |
 | `GET` | `/ready` | `server/healthRoutes.ts` | Source inventory only; detailed request/response schema pending |
 <!-- END GENERATED ROUTE INDEX -->
-
-## ImmoFinder current runtime (C131, inspected 2026-11-26)
-
-- **Search execution:** `POST /api/immofinder/run` validates a session + same-origin request or a timing-safe `X-Immofinder-Secret` (configured `IMMOFINDER_RUN_SECRET`, at least 16 characters), requires PostgreSQL, queues a durable run and returns `202 {success, runId, dryRun, wave}`; an active run returns `409 RUN_IN_PROGRESS`, missing DB returns `503 DATABASE_UNAVAILABLE`. Product waves are `full` and `carousel`; legacy `priority`/`extended` values are mapped for compatibility. Test mode requires the secret and `dryRun=true`.
-- **Diagnostics:** `GET /api/immofinder/diagnostics/latest` and `GET /api/immofinder/github/probe` are read-only secret-protected polling routes; they do not start the repair bootstrap. Run diagnostics are stored in PostgreSQL, with a bounded latest-100 history; GitHub runtime writes are disabled.
-- **Session boundary:** ordinary module routes use the application session gate; mutating requests require same-origin. The run secret bypass is limited to the explicitly recognized automation calls. Do not expose provider credentials or the run secret in settings/diagnostics.
-- **Runtime/data:** the route uses `server/immofinder/live.ts` for source-first search and the PostgreSQL-backed worker/lease for execution. PostgreSQL is the source of truth; Drive, Telegram and email are server-side delivery adapters, not automatic letter-sending. Current schedule/delivery settings are documented as off pending owner acceptance.
-- The generated route index is an inventory, not a full schema. Detailed payload/error contracts for listings, settings, recheck, repair, export and enrichment endpoints remain source-inspected / schema-pending; do not infer fields from the historical P128 examples below.
-
-
-## ImmoFinder route history (P128 baseline; superseded by the C131 runtime section above)
-
-Historical P128 planning notes retained for traceability; current implementation and auth boundary are described in the C131 section above.
-
-- `GET /api/immofinder/listings?status=&municipality=` → cards (German fields, Russian translation fields, contact status, source URLs, photo URLs); `scope=hidden` returns only hidden rows, `scope=all` current and hidden together (default: current only). Publication date of the ad, when the page states it, is `raw.listed_at`.
-- `PATCH /api/immofinder/listings/:id` → manual `status` change only.
-- `POST /api/immofinder/run` → enqueue a run (`dryRun` optional); accepts app session or `X-Immofinder-Secret` for cron; returns run id.
-- `GET /api/immofinder/runs/latest` → counts, filtered-by-reason, errors, estimated cost, Drive link.
-
-Implemented in 128.1: all four routes above. Cron may call `POST /api/immofinder/run` with header `X-Immofinder-Secret` (timing-safe compare with `IMMOFINDER_RUN_SECRET`, min 16 chars); session calls need same-origin. Responses: 202 `{runId}`, 409 `RUN_IN_PROGRESS`, 401, 403 `CSRF_ORIGIN`, 503 `DATABASE_UNAVAILABLE`.
-
-Settings (128.5), same auth and same-origin rules: `GET /api/immofinder/settings` → `{settings, channels:{telegram,email,drive}, communes, timezone}` (booleans only, no secrets); `PUT /api/immofinder/settings` → validated and saved settings (invalid fields fall back to defaults); `POST /api/immofinder/settings/test` body `{channel:'telegram'|'email'}` → `{result}`. A cron call to `POST /api/immofinder/run` returns 200 `{skipped:'manual_only'|'not_due'}` when no search is due.
-
-128.6: `GET /api/immofinder/settings` also returns `channels.driveAccount` (service account address, not a secret); `POST /api/immofinder/settings/test` accepts `channel:'drive'` (read-only readiness check). Settings gain `delivery.emailContent` (`new`|`all`) and `delivery.driveFolderId` (URL or ID, stored as ID).
-
-128.8: `POST /api/immofinder/cleanup` → `{hidden:n}` (hides saved rows that fail the current filters); `GET /api/immofinder/listings` also returns `hidden` (count) and each listing has `listing_type` (`holiday_owner`|`long_term_offer`).

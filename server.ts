@@ -400,7 +400,6 @@ function hasValidImmoGRPilotToken(req: any): boolean {
 app.use((req, res, next) => {
   if (!req.path.startsWith('/api/')) return next();
   if (req.path === '/api/health' || req.path === '/api/session' || req.path === '/api/login' || req.path === '/api/logout') return next();
-  if (req.path === '/api/immofinder' || req.path.startsWith('/api/immofinder/')) return res.status(410).json({ success: false, error: 'ImmoFinder is permanently retired. Use ImmoGR.', code: 'IMMOFINDER_RETIRED' });
   if (hasValidImmoGRPilotToken(req)) return next();
   if (!authenticated(req)) {
     return res.status(401).json({ success: false, error: 'Authentication required', code: 'UNAUTHORIZED' });
@@ -455,7 +454,7 @@ registerProjectRoutes(app, {
   codeRouterState,
 });
 
-// ImmoGR is an independent property-search module; no ImmoFinder code is imported.
+// ImmoGR property-search routes.
 registerImmoGRRoutes(app, { searchClient: pooledGeminiClient(), searchModels: registryForGeminiCascade('LIGHT').map((entry) => entry.modelId), appAuthEnabled: APP_AUTH_ENABLED, authenticated, pilotEnabled: Boolean(IMMOGR_PILOT_TOKEN) });
 
 

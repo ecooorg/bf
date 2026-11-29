@@ -1,13 +1,5 @@
 name: Core CI — Full Project Verification
 on:
-  push:
-    branches: [main]
-    # Snapshot/diagnostics-only commits must not burn a full verification DAG.
-    paths-ignore:
-  pull_request:
-    branches: [main]
-    paths-ignore:
-      - 'data/immofinder/**'
   workflow_dispatch:
 
 permissions:

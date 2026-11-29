@@ -10,12 +10,6 @@ import { verifyArtifact } from './artifactRepository.ts';
 // Real server console output, credential-redacted and bounded.
 const consoleLines: string[] = [];
 const MAX_LINES = Math.max(500, Math.min(5000, Number(process.env.DIAGNOSTIC_CONSOLE_LINES) || 2000));
-const immoFinderTraceEvents: Record<string, unknown>[] = [];
-const MAX_IMMOFINDER_TRACE_EVENTS = 20000;
-/** Full in-process trace buffer consumed immediately after each search completes. */
-export function capturedImmoFinderTrace(limit = MAX_IMMOFINDER_TRACE_EVENTS): Record<string, unknown>[] {
-  return immoFinderTraceEvents.slice(-Math.max(1, Math.min(MAX_IMMOFINDER_TRACE_EVENTS, Math.trunc(limit))));
-}
 const applicationLines: Record<string, unknown>[] = [];
 const MAX_APPLICATION_LINES = Math.max(500, Math.min(10000, Number(process.env.DIAGNOSTIC_APPLICATION_LINES) || 3000));
 let dbLogUnavailableUntil = 0;
@@ -71,7 +65,6 @@ export function requestDiagnosticsMiddleware(req: any, res: any, next: () => voi
   const started = Date.now(); res.setHeader('x-request-id', requestId);
   res.on('finish', () => {
     const details = { method: String(req.method || '').slice(0, 12), path: String(req.path || '/').split('?')[0].slice(0, 180), statusCode: Number(res.statusCode) || 0, durationMs: Math.max(0, Date.now() - started), responseBytes: Number(res.getHeader('content-length')) || undefined };
-    if (details.method === 'GET' && details.statusCode < 400 && /^\/api\/immofinder\/(runs\/latest|listings)$/.test(details.path)) return; // UI polling during a search would flood the log
     const level = details.statusCode >= 500 ? 'error' : details.statusCode >= 400 ? 'warn' : 'info';
     const entry = { timestamp: new Date().toISOString(), level, component: 'http', event: 'request_complete', requestId, details };
     applicationLines.push(entry); if (applicationLines.length > MAX_APPLICATION_LINES) applicationLines.splice(0, applicationLines.length - MAX_APPLICATION_LINES);
@@ -87,18 +80,7 @@ export function installLogCapture(): void {
     console[level] = (...args: unknown[]) => {
       try {
         const text = args.map((a) => typeof a === 'string' ? a : (() => { try { return JSON.stringify(a); } catch { return String(a); } })()).join(' ');
-        // Preserve complete structured ImmoFinder trace events for the end-of-run GitHub report.
-        // Other console lines stay short so the application log ring buffer remains bounded.
-        const safeText = sanitizeLogText(text, text.includes('"type":"immofinder_trace"') ? 20000 : 1200);
-        if (safeText.includes('"type":"immofinder_trace"')) {
-          try {
-            const trace = JSON.parse(safeText);
-            if (trace?.type === 'immofinder_trace') {
-              immoFinderTraceEvents.push(trace);
-              if (immoFinderTraceEvents.length > MAX_IMMOFINDER_TRACE_EVENTS) immoFinderTraceEvents.splice(0, immoFinderTraceEvents.length - MAX_IMMOFINDER_TRACE_EVENTS);
-            }
-          } catch { /* malformed console output must not break capture */ }
-        }
+        const safeText = sanitizeLogText(text, 1200);
         consoleLines.push(`${new Date().toISOString()} [${level}] ${safeText}`);
         if (consoleLines.length > MAX_LINES) consoleLines.splice(0, consoleLines.length - MAX_LINES);
         const structured = { timestamp: new Date().toISOString(), level: level === 'error' || level === 'warn' ? level : 'info', component: 'console', event: 'console_output', message: safeText };
@@ -212,16 +194,13 @@ export async function systemDiagnostics() {
       const applied = (await pool.query('SELECT version FROM schema_migrations ORDER BY version')).rows.map((r: any) => r.version as string);
       const dir = path.resolve(process.cwd(), 'migrations');
       const onDisk = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => /^\d+_[a-z0-9_-]+\.sql$/.test(f)).sort() : [];
-      // Match scripts/migrate.mjs: archived ImmoFinder migrations are preserved but inactive.
-      const isRetiredImmoFinderMigration = (file: string) => /^0(?:2[0-9]|30)_immofinder/.test(file);
-      const activeOnDisk = onDisk.filter((file) => !isRetiredImmoFinderMigration(file));
-      const retiredCount = onDisk.length - activeOnDisk.length;
+      const activeOnDisk = onDisk;
       const pending = activeOnDisk.filter((file) => !applied.includes(file) && !applied.includes(file.replace(/\.sql$/, '')));
       const activeAppliedCount = activeOnDisk.length - pending.length;
       checks.push({
         name: 'migrations',
         status: activeOnDisk.length === 0 ? 'WARN' : pending.length ? 'FAIL' : 'PASS',
-        evidence: `${activeAppliedCount} applied, ${activeOnDisk.length} active on disk${retiredCount ? `, ${retiredCount} archived ImmoFinder excluded` : ''}${pending.length ? `; pending: ${pending.join(', ')}` : ''}`,
+        evidence: `${activeAppliedCount} applied, ${activeOnDisk.length} migration files on disk${pending.length ? `; pending: ${pending.join(', ')}` : ''}`,
       });
     } catch (e) { checks.push({ name: 'migrations', status: 'FAIL', evidence: `schema_migrations query failed: ${String((e as Error).message).slice(0, 120)}` }); }
     try {

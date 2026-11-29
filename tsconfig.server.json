@@ -30,8 +30,5 @@
     "src/config.ts"
   ],
   "exclude": [
-    "server/immofinder/**",
-    "server/immofinder*.ts",
-    "src/immoCard.ts"
   ]
 }

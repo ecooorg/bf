@@ -9,23 +9,20 @@ If any other note, chat summary, or prior assistant message conflicts with this 
 
 ---
 
-## 0.1 Owner decision — ImmoFinder permanently retired; ImmoGR is the only active property-search product
+## 0.1 Owner decision — ImmoGR is the sole active property-search product
 
-**Effective 2026-11-27. This section overrides every earlier ImmoFinder instruction in this file and every prior ImmoFinder roadmap, specification, report, experiment, decision, issue, workflow, test plan, or assistant summary.**
+**Effective 2026-11-29.** The Owner has directed a clean ImmoGR-only working repository.
 
-- **ImmoFinder is permanently stopped and archived.** No manual or scheduled searches, background workers, delivery, enrichment, diagnostics polling, health automation, route restoration, or other ImmoFinder operation may run. Its UI is removed from the active product, its API returns HTTP 410, and all ImmoFinder GitHub Actions automations are retired.
-- **No further ImmoFinder development.** Do not repair, optimize, extend, port, or revive its implementation. Do not use old ImmoFinder roadmaps, technical reports, specifications, experiments, decisions, or historical assistant plans to choose tasks or define requirements. Their only status is read-only historical archive.
-- **ImmoGR is the sole authority for all future property-search work.** Use only the current docs/IMMOGR_*.md specifications, architecture, source registry, data model, quality standard, acceptance criteria, decisions, knowledge extraction, and roadmap. If an old document conflicts with ImmoGR, ImmoGR wins.
-- **Approved ImmoGR directory exception.** The general flat-layout rule has exactly these owner-approved nested namespaces: src/immogr/, server/immogr/, config/immogr/, data/immogr/, and tests/immogr/. Keep docs/ flat. The historical server/immofinder/_restore_parts/ path is preserved as archive only; do not add or use further legacy subdirectories.
-- **Locality scope authority.** ImmoGR retains the exact 44 owner-supplied localities in `server/immogr/localities.ts`, `migrations/033_immogr_localities.sql`, and `config/immogr/localities.csv`: 22 group 1 and 22 group 2. Chur is an additional standalone target (`group=0`) selected separately; it is not part of either group. Settings may enable group 1, group 2, both, or Chur. All other localities are excluded. Advertised locality is the geographic key; municipality membership must never broaden search or be substituted for the locality. Keep exact names, stable IDs, and group assignments synchronized across runtime, SQL seed, and CSV.
-- **Strict implementation isolation.** New business logic, adapters, configuration, data, migrations, runs, diagnostics, and tests belong in src/immogr/, server/immogr/, config/immogr/, data/immogr/, and the new immogr_ database namespace. ImmoGR MUST NOT import, call, copy, or depend on server/immofinder*, src/ImmoFinder*, config/immofinder.json, immofinder_* database tables, or ImmoFinder scripts. Shared BiForge platform infrastructure (authentication, Express host, database connection, generic logging, and provider transport) may be used; no legacy property-search business logic may be reused.
-- **Archive preservation.** Keep legacy source, configuration, migrations, database rows, encrypted snapshots, and diagnostic records intact as historical material. They are read-only and MUST NOT be queried or mutated by ImmoGR. Do not drop legacy tables or delete historical evidence as part of this reset.
-- **Migration quarantine.** Historical migrations `020_immofinder` through `030_immofinder_c131_run_defaults` remain in Git for audit, but the active migration runner and production build MUST exclude ImmoFinder migrations and server modules. Existing tables remain untouched; do not inspect, apply, alter, or drop them.
-- **Documentation scope.** Every maintained Markdown document carries this retirement notice. Historical text below the notice remains for audit only. The old ROADMAP.md, TECHNICAL_REPORT.md, TECHNICAL_SPECIFICATION.md, CHANGELOG.md, and C131/C127 notes MUST NOT be treated as an ImmoGR plan or requirement source.
-- **WP1 exception.** The owner explicitly approved a documentation-heavy ImmoGR foundation, historical knowledge extraction, source research, and direct-main delivery. Earlier cycle-specific ImmoFinder gates and documentation-percentage limits do not block this initial WP1. General security, secret handling, evidence honesty, CI, and production verification gates remain in force.
-- **Reactivation is forbidden without a new explicit owner decision.** Do not restore old workflows, routes, UI, cron triggers, or code even if old secrets or database tables remain configured.
-
-
+- ImmoGR is the only active property-search product. Current implementation, configuration, UI, tests, and runtime data belong to the ImmoGR namespaces and current ImmoGR documentation.
+- The retired implementation has been removed from the working tree: no legacy routes, workers, schedulers, UI, scripts, tests, configuration, executable migrations, or restore fragments may remain.
+- Historical material may remain only as read-only historical reports, logs, and archived diagnostic evidence. It is not executable, not a source of requirements, and must never be loaded by the application, migration runner, CI, or ImmoGR.
+- Existing legacy database tables are left untouched. Do not query, mutate, migrate, restore, or drop them as part of ImmoGR work.
+- ImmoGR must not import or depend on legacy property-search code, schemas, or archived data.
+- No automatic workflow, scheduled job, or background automation that can consume provider credits or trigger paid work may run. Repository workflows are manual-dispatch only unless the Owner explicitly authorizes a specific automated trigger.
+- Render deployment automation must remain disabled during development unless the Owner explicitly authorizes it. Verify the actual Render service setting; do not infer it from repository configuration.
+- Approved ImmoGR namespaces: src/immogr/, server/immogr/, config/immogr/, data/immogr/, and tests/immogr/. Keep docs/ flat.
+- Locality scope remains the owner-supplied 45 targets: 44 named localities plus Chur as the standalone target, represented consistently in runtime, configuration, and database seed data.
+- Preserve historical reports and logs, but do not retain executable source, configuration, test, script, migration, or restore artifacts from the retired system.
 
 ## Owner-approved rule-conflict escalation (binding)
 

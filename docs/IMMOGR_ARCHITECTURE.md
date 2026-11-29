@@ -37,9 +37,10 @@ The authenticated search endpoint runs a complete bounded pipeline: source-scope
 
 The first implementation is intentionally bounded to a small number of pages per run and low concurrency. Increase volume only after real-page tests establish extraction quality and service stability. A scheduler is a later stage.
 
-### Legacy runtime and migration quarantine
+### Historical material
 
-ImmoFinder server modules and the legacy `src/immoCard.ts` helper are excluded from the production server build. Historical migrations 020–030 remain in the repository but are excluded before the active migration runner reads migration contents or checks their versions. The existing legacy schema and rows are preserved unchanged.
+Only read-only historical reports and diagnostic records from the retired property-search project may remain in the repository. Executable source, configuration, migrations, tests, restore fragments, and automation have been removed. ImmoGR does not read archived material.
+
 
 ## Manual research observations
 Manual observations remain available as a separate owner-reviewed workflow. They preserve the source URL, locality, capture time and reviewer provenance, and remain distinct from automated page retrieval records.

@@ -1,14 +1,9 @@
-## Property-search operations status (2026-11-27)
-ImmoFinder scheduled workflows, diagnostics polling, health checks, route restoration, and production live-acceptance job are retired. Do not use their secrets or endpoints. ImmoGR release verification must bind exact main commit, CI result, Render deploy identity, and live ImmoGR search evidence.
-
-> **Property-search status — owner decision 2026-11-27:** ImmoFinder is permanently retired and must not be run, developed, or used. Any ImmoFinder material below is historical archive only: it is not a current requirement, roadmap, technical instruction, or source of decisions. ImmoGR is the sole active property-search project; its current authority is the docs/IMMOGR_*.md document set.
 
 # Operations and Releases
 
 ## Quick orientation
 
 - **Primary deploy: Render** (live URL historically `https://biforge.onrender.com/`) — reconfirm before ops work. `railway.toml` / `nixpacks.toml` are secondary/legacy, not the production contract.
-- **ImmoFinder live acceptance host:** `https://bf-3tqo.onrender.com` (Core CI job `immofinder-live-acceptance`, opt-in via commit message `[immofinder-live]`).
 - Non-secret Render settings: table in **Render environment contract** below; secrets never in docs or logs.
 - Artifact download = SUCCESS only after validators + verified archive; PARTIAL/FAILED must be honest.
 - Production deploy, DB mutation, destructive restore require explicit owner authorization.
@@ -76,21 +71,6 @@ A future patch that changes a supported variable or its semantics must update th
 | `WEB_SEARCH_TIMEOUT_MS` | `15000` |
 | `WORKER_POLL_MS` | `5000` |
 
-## GitHub Actions platform-log collection
-
-The `ImmoFinder diagnostics poll` workflow collects the previous three hours of Render service logs and up to eight recent completed GitHub Actions run logs. The `platform-logs-<run-id>` artifact is retained for 30 days; raw platform logs are not committed to the repository. The workflow also runs once on `main` when its own workflow file or the collector script changes, ensuring an immediate artifact after those operational updates; diagnostic archive commits do not trigger a loop.
-
-Configure in **GitHub → Settings → Secrets and variables → Actions**:
-
-| Name | Kind | Purpose |
-|---|---|---|
-| `RENDER_API_KEY` | Secret | Read-only Render API key with Logs access |
-| `RENDER_OWNER_ID` | Variable | Render workspace ID |
-| `RENDER_SERVICE_ID` | Variable | Render Web Service resource ID |
-| `RENDER_POSTGRES_ID` | Variable, optional | Render Postgres resource ID, if applicable |
-
-`NEON_POSTGRES_ID` is not a Render resource ID and is intentionally not sent to Render. Neon-hosted database logs require a separate Neon integration. HTTP request logs are available only when supported by the Render workspace plan. Treat artifacts as operationally sensitive even after automated redaction.
-
 ## Release evidence
 
 A release record must bind the exact commit/build to: version/patch, hosted CI conclusion, deployed `/health` identity where available, live workflow result, artifact/download checks, and unresolved items. Separate source presence, local tests, hosted CI, deployed behavior, and user outcomes. `NOT_RUN` is not PASS.
@@ -113,27 +93,3 @@ Operational scripts are the executable source for the checks they perform. Histo
 ## Procedures
 
 Use the existing package scripts and `.github/workflows/` definitions as the current executable procedures. Inspect the current scripts before following historical command text. Keep evidence and logs downloadable where possible, with secrets redacted.
-
-## G6 — Connector push integrity (2026-11-26)
-
-**MUST** treat any GitHub connector write of a repository file as fail-closed:
-
-1. After every `push_files` / `create_or_update_file`, **verify** remote size and a content fingerprint match the intended local content.
-2. **MUST NOT** commit placeholder, truncated, or stub bodies.
-3. Files larger than ~15 KB: prefer extracting changed logic into a **new small module** and a minimal import edit, rather than rewriting the whole large file in one connector call.
-4. If verification fails, **restore** the last known-good blob (by SHA) before any further feature work.
-5. Avoid literal HTML entity tokens in source pushed via connector — they can be decoded in transit; use string concatenation (`'&' + 'amp;'`) when needed.
-
-`server/immofinder/liveFilters.ts` holds locality pre-filter and HTTP 410 demotion helpers so `server/immofinder/live.ts` edits stay small and push-safe.
-
-## ImmoFinder post-run diagnostic bundle (P131.9c)
-
-After **every** finished search (manual or scheduled) the durable worker builds a redacted pack via `server/immofinderPostRunBundle.ts` and:
-
-1. **Postgres** — `immofinder_run_diagnostics` (API: `GET /api/immofinder/diagnostics/latest`)
-2. **Local disk** — `data/immofinder/diagnostics/latest.json` and `data/immofinder/diagnostics/runs/<runId>.json` (ephemeral on Render free tier)
-3. **GitHub** — same paths on the configured `IMMOFINDER_GITHUB_REPOSITORY` branch when token/app is set (commit message includes `[skip render]`)
-
-The pack includes: counts/filters/sourceStats/preview, assistantHints, settings+config summary (no secrets), DB snapshot, runtime (commit, KeepAlive flags), application-log slice for the runId, console tail, and quality/completeness when listings exist.
-
-Assistants should always start from `data/immofinder/diagnostics/latest.json` after a user reports a bad/zero search.
