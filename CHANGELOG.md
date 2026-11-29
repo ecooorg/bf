@@ -1,3 +1,6 @@
+## 2026-11-29 — ImmoGR detail-link expansion and single-column results (P131.27)
+- Expand locality rental catalogues into bounded same-host detail-page fetches; prevent catalogue content from supplying listing facts. Force results into a vertical one-column list.
+
 ## 2026-11-29 — Direct-first ImmoGR discovery (P131.26)
 - Added robots-compliant direct source polling before Serper and Gemini; partial candidate URLs remain visible, and empty discovery is recorded instead of aborting.
 

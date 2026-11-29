@@ -1,3 +1,7 @@
+## 2026-11-29 — ImmoGR detail-page extraction and vertical result list (P131.27)
+- **CHANGE:** Catalogues enqueue locality-matched same-host detail URLs within the run page budget; catalogue pages are not extracted as listings. Result cards use one column.
+- **NOT_RUN:** Core CI, production build, Render deployment and live search.
+
 ## 2026-11-29 — ImmoGR direct-first discovery (P131.26)
 - **CHANGE:** Added bounded direct polling of selected source homepages before Serper and Gemini; preserved partial leads and returned diagnosable empty results.
 - **NOT_RUN:** Core CI, production build, hosted deployment, and live search result verification.
