@@ -315,26 +315,33 @@ export default function ImmoGR() {
     try {
       if (!selectedSourceIds.length) throw new Error('Select at least one source.');
       if (!selectedLocalityIds.length) throw new Error('Select at least one locality.');
-      const response = await fetch('/api/immogr/search', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ localityIds: selectedLocalityIds, category, sourceIds: selectedSourceIds, maxPages: 10 }) });
+      const requestBody = { localityIds: selectedLocalityIds, category, sourceIds: selectedSourceIds };
+      const discoveryResponse = await fetch('/api/immogr/discovery', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(requestBody) });
+      const discovery = await discoveryResponse.json().catch(() => ({}));
+      if (!discoveryResponse.ok || !discovery.success) {
+        const diagnostics = discovery.diagnostics && typeof discovery.diagnostics === 'object' ? discovery.diagnostics : { httpStatus: discoveryResponse.status, code: discovery.code || null, providerStatus: discovery.providerStatus || null, reason: discovery.reason || null };
+        setSearchDiagnostics(diagnostics);
+        throw new Error(discovery.error || ('Discovery failed (' + discoveryResponse.status + ')'));
+      }
+      const discoveredLeads = Array.isArray(discovery.leads) ? discovery.leads.map((item: any) => ({ ...item, host: (() => { try { return new URL(item.url).hostname; } catch { return ''; } })(), verification: 'unverified' })) : [];
+      setLeads(discoveredLeads);
+      setSearched(true);
+      setSearchDiagnostics({ requestId: discovery.requestId, status: 'discovery_complete', provider: discovery.diagnostics?.provider, discovered: discoveredLeads.length, stage: 'page_acquisition_pending' });
+      const response = await fetch('/api/immogr/search', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...requestBody, discoveryLeads: discoveredLeads, maxPages: 10 }) });
       const body = await response.json().catch(() => ({}));
       if (!response.ok) {
-        const diagnostics = body.diagnostics && typeof body.diagnostics === 'object' ? body.diagnostics : {
-          requestId: body.requestId || response.headers.get('X-Request-Id') || null,
-          httpStatus: response.status, code: body.code || null, providerStatus: body.providerStatus || null,
-          reason: body.reason || null,
-        };
+        const diagnostics = body.diagnostics && typeof body.diagnostics === 'object' ? body.diagnostics : { requestId: body.requestId || response.headers.get('X-Request-Id') || null, httpStatus: response.status, code: body.code || null, providerStatus: body.providerStatus || null, reason: body.reason || null };
         setSearchDiagnostics(diagnostics);
-        const detail = body.reason ? ' · ' + String(body.reason).slice(0, 180) : '';
-        throw new Error((body.error || ('Discovery failed (' + response.status + ')')) + detail);
+        throw new Error(body.error || ('Page acquisition failed (' + response.status + ')'));
       }
-      setSearchDiagnostics({ httpStatus: response.status, runId: body.runId, status: body.status, discovered: body.discovered, fetched: body.fetched, failed: body.failed, candidateCount: body.candidateCount });
-      setLeads(Array.isArray(body.candidates) ? body.candidates.map((item: any) => ({ ...item, host: (() => { try { return new URL(item.url).hostname; } catch { return ''; } })(), verification: item.qualification || 'needs_review' })) : []); setSearched(true);
+      const extracted = Array.isArray(body.candidates) ? body.candidates.map((item: any) => ({ ...item, host: (() => { try { return new URL(item.url).hostname; } catch { return ''; } })(), verification: item.qualification || 'needs_review' })) : [];
+      setLeads(extracted.length ? extracted : discoveredLeads);
+      setSearchDiagnostics({ httpStatus: response.status, runId: body.runId, status: body.status, discovered: body.discovered, fetched: body.fetched, failed: body.failed, candidateCount: body.candidateCount, stage: 'complete' });
       fetch('/api/immogr/source-scorecard', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setSourceScorecard(Array.isArray(data?.sources) ? data.sources : [])).catch(() => {});
       fetch('/api/immogr/runs', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setRecentRuns(Array.isArray(data?.runs) ? data.runs : [])).catch(() => {});
     } catch (reason) { setSearchError(reason instanceof Error ? reason.message : 'Discovery failed'); }
     finally { setSearching(false); }
-  }
-  return <main className="shell immogr-shell" data-testid="immogr-root" style={{ maxWidth: 1440, width: '100%', margin: '0 auto', padding: 'clamp(12px, 2.5vw, 28px)' }}>
+  }  return <main className="shell immogr-shell" data-testid="immogr-root" style={{ maxWidth: 1440, width: '100%', margin: '0 auto', padding: 'clamp(12px, 2.5vw, 28px)' }}>
     <style>{`
       .immogr-shell { box-sizing: border-box; color: #eef4ff; }
       .immogr-shell * { box-sizing: border-box; }

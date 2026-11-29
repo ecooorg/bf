@@ -120,3 +120,15 @@ test('evidence quote matching is case-insensitive and whitespace-normalized', ()
  assert.ok(result.candidates[0].evidence.length >= 7);
  assert.equal(result.candidates[0].priceAmount, 1850);
 });
+
+
+test('search UI publishes discovery leads before starting page acquisition', () => {
+ const ui = readFileSync(new URL('../src/ImmoGR.tsx', import.meta.url), 'utf8');
+ const discovery = ui.indexOf("fetch('/api/immogr/discovery'");
+ const publish = ui.indexOf('setLeads(discoveredLeads)', discovery);
+ const acquire = ui.indexOf("fetch('/api/immogr/search'", publish);
+ assert.ok(discovery >= 0 && publish > discovery && acquire > publish);
+ assert.match(ui, /discoveryLeads: discoveredLeads/);
+ const server = readFileSync(new URL('../server/immogr/index.ts', import.meta.url), 'utf8');
+ assert.match(server, /Array\.isArray\(req\.body\?\.discoveryLeads\)/);
+});

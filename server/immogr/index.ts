@@ -463,14 +463,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       disclaimer: 'Broad search-engine candidate URLs only, capped at 100. Results are unverified and are restricted to the selected source domains. No source listing pages were fetched or parsed; review candidate relevance and evidence before treating it as a listing.',
     });
   };
-  app.post('/api/immogr/discovery', discoveryHandler);
+  app.post('/api/immogr/discovery', (req, res) => { if (!requireOwner(req, res)) return; return discoveryHandler(req, res); });
 
   app.post('/api/immogr/search', async (req, res) => {
     if (!requireOwner(req, res)) return;
     let runId: string | null = null;
     let pool: any = null;
     try {
-    if ((!searchClient || !searchModels.length) && !serperEnabled) {
+    if (!Array.isArray(req.body?.discoveryLeads) && (!searchClient || !searchModels.length) && !serperEnabled) {
       return res.status(503).json({ success: false, code: 'SEARCH_PROVIDER_UNAVAILABLE', error: 'Configure Gemini Google Search or Serper to start ImmoGR search.' });
     }
     const maxPages = Math.max(1, Math.min(20, Number.isFinite(Number(req.body?.maxPages)) ? Math.floor(Number(req.body.maxPages)) : 10));
@@ -480,7 +480,26 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       status(code: number) { this.statusCode = code; return this; },
       json(payload: unknown) { this.payload = payload; return this; },
     };
-    await discoveryHandler({ body: req.body || {} }, mockResponse);
+    if (Array.isArray(req.body?.discoveryLeads)) {
+      const scope = resolveDiscoverySourceScope(req.body?.sourceIds, sourceRegistry.sources);
+      const localityIds = Array.isArray(req.body?.localityIds) ? req.body.localityIds : [];
+      const selectedLocalities = localityIds.map((id: unknown) => IMMOGR_LOCALITIES.find((item) => item.id === String(id)));
+      if ('error' in scope || !localityIds.length || selectedLocalities.some((item: any) => !item)) {
+        return res.status(400).json({ success: false, code: 'INVALID_DISCOVERY_INPUT', error: 'Invalid source or locality scope for discovered leads.' });
+      }
+      const safeLeads = req.body.discoveryLeads.slice(0, 100).flatMap((item: any) => {
+        const url = typeof item?.url === 'string' ? item.url : '';
+        if (!isDiscoveryUrlInScope(url, scope.sources)) return [];
+        try {
+          const parsed = new URL(url);
+          parsed.hash = '';
+          return [{ title: String(item.title || '').slice(0, 180), url: parsed.toString() }];
+        } catch { return []; }
+      });
+      mockResponse.payload = { success: true, status: 'discovery_only', leads: safeLeads };
+    } else {
+      await discoveryHandler({ body: req.body || {} }, mockResponse);
+    }
     if (mockResponse.statusCode >= 400 || !mockResponse.payload?.success) {
       return res.status(mockResponse.statusCode || 502).json(mockResponse.payload || { success: false, code: 'DISCOVERY_FAILED' });
     }
