@@ -368,9 +368,12 @@
         "personalNotebookCaptureStatus": "enabled"
       },
       "homepageUrl": "https://realadvisor.ch/en",
-      "searchUrlTemplates": [
-        "https://realadvisor.ch/de/mieten/7064-tschiertschen"
-      ]
+      "searchUrlTemplates": [],
+      "searchUrlTemplatesByLocality": {
+        "tschiertschen": [
+          "https://realadvisor.ch/de/mieten/7064-tschiertschen"
+        ]
+      }
     },
     {
       "id": "homematch",
