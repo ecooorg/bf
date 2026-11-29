@@ -257,8 +257,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           title: String(item?.title || '').slice(0, 240),
           url: pageUrl!.toString(),
           locality: String(item?.locality || '').slice(0, 100),
-          propertyType: String(item?.propertyType || 'unknown').slice(0, 40),
-          priceAmount: item?.priceAmount != null && item.priceAmount !== '' && Number.isFinite(Number(item.priceAmount)) ? Number(item.priceAmount) : null,
+          propertyType: String(item?.propertyType || 'unknown').slice(0, 40),          priceAmount: item?.priceAmount != null && item.priceAmount !== '' && Number.isFinite(Number(item.priceAmount)) ? Number(item.priceAmount) : null,
           currency: ['CHF', 'EUR'].includes(String(item?.currency)) ? String(item.currency) : null,
           pricePeriod: String(item?.pricePeriod || 'unknown').slice(0, 20),
           rooms: item?.rooms != null && item.rooms !== '' && Number.isFinite(Number(item.rooms)) ? Number(item.rooms) : null,
@@ -350,80 +349,144 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     // Temporary source-testing mode includes every selected source, including manual/feed-labelled sources.
     const searchableSources = sourceScope.sources;
     const directPollStartedAt = Date.now();
-    const directPollSources = sourceScope.sources.map((scope) => sourceRegistry.sources.find((source) => source.id === scope.id)).filter((source): source is ManualSource => Boolean(source?.homepageUrl));
+    const searchDeadlineAt = directPollStartedAt + 300_000;
+    const firstStageDeadlineAt = directPollStartedAt + 180_000;
+    const sourceTimeoutMs = 15_000;
+    const directPollSources = sourceScope.sources.map((scope) => ({
+      scope,
+      source: sourceRegistry.sources.find((source) => source.id === scope.id) || null,
+    }));
     const directLeads: Array<{title:string;url:string;host:string;snippet:string;sourceId:string;sourceName:string}> = [];
-    const directPollOutcomes: Array<{sourceId:string;status:string;httpStatus?:number;reason?:string;pagesVisited?:number;matchingPages?:number;linksQueued?:number}> = [];
-    let directCursor = 0;
-    const directWorker = async () => {
-      while (directCursor < directPollSources.length) {
-        const source = directPollSources[directCursor++];
-        let host = '';
-        try { host = new URL(source.homepageUrl || '').hostname.toLowerCase().replace(/^www\./, ''); }
-        catch { directPollOutcomes.push({sourceId:source.id,status:'invalid_homepage'}); continue; }
-        const homepage = new URL(source.homepageUrl!);
-        const queue: Array<{url:string;depth:number}> = [
-          {url:source.homepageUrl!,depth:0},
-          {url:new URL('/sitemap.xml',homepage).toString(),depth:1},
-          {url:new URL('/sitemap_index.xml',homepage).toString(),depth:1},
-        ], visited = new Set<string>();
-        let pagesVisited = 0, matchingPages = 0, linksQueued = 0;
-        let firstHttpStatus: number | undefined, failureReason: string | undefined;
-        while (queue.length && pagesVisited < 5000) {
-          const item = queue.shift()!;
-          let pageUrl: URL;
-          try {
-            pageUrl = new URL(item.url);
-            const pageHost = pageUrl.hostname.toLowerCase().replace(/^www\./, '');
-            if (pageUrl.protocol !== 'https:' || pageUrl.username || pageUrl.password || !(pageHost === host || pageHost.endsWith('.' + host))) continue;
-            pageUrl.hash = '';
-          } catch { continue; }
-          const key = pageUrl.toString();
-          if (visited.has(key)) continue;
+    const directPollOutcomes: Array<{sourceId:string;status:string;httpStatus?:number;reason?:string;pagesVisited?:number;matchingPages?:number;linksQueued?:number;durationMs?:number}> = [];
+    const directPollRetryOutcomes: Array<{sourceId:string;status:string;reason?:string;pagesVisited?:number;matchingPages?:number;linksQueued?:number;durationMs?:number}> = [];
+    const activeSourceControllers = new Set<AbortController>();
+    const pollOneSource = async (entry: typeof directPollSources[number], attempt: 'initial'|'retry', hardDeadlineAt: number) => {
+      const {scope,source}=entry;
+      const started=Date.now();
+      if(!source?.homepageUrl) return {sourceId:scope.id,status:'failed',reason:'missing_homepage',pagesVisited:0,matchingPages:0,linksQueued:0,durationMs:Date.now()-started};
+      let host='';
+      try { host=new URL(source.homepageUrl).hostname.toLowerCase().replace(/^www\./,''); }
+      catch { return {sourceId:scope.id,status:'failed',reason:'invalid_homepage',pagesVisited:0,matchingPages:0,linksQueued:0,durationMs:Date.now()-started}; }
+      const controller=new AbortController();
+      activeSourceControllers.add(controller);
+      const remaining=Math.max(0,hardDeadlineAt-Date.now());
+      const budget=Math.min(sourceTimeoutMs,remaining);
+      if(budget<=0) { activeSourceControllers.delete(controller); return {sourceId:scope.id,status:'timeout',reason:'stage_deadline',pagesVisited:0,matchingPages:0,linksQueued:0,durationMs:Date.now()-started}; }
+      const timer=setTimeout(()=>controller.abort(),budget);
+      let pagesVisited=0,matchingPages=0,linksQueued=0,firstHttpStatus:number|undefined,failureReason:string|undefined;
+      const homepage=new URL(source.homepageUrl);
+      const queue:Array<{url:string;depth:number}>=[
+        {url:source.homepageUrl,depth:0},
+        {url:new URL('/sitemap.xml',homepage).toString(),depth:1},
+        {url:new URL('/sitemap_index.xml',homepage).toString(),depth:1},
+      ];
+      const visited=new Set<string>();
+      const crawl=async()=>{
+        while(queue.length&&pagesVisited<5000&&!controller.signal.aborted&&Date.now()<hardDeadlineAt){
+          const item=queue.shift()!;
+          let pageUrl:URL;
+          try{
+            pageUrl=new URL(item.url);
+            const pageHost=pageUrl.hostname.toLowerCase().replace(/^www\./,'');
+            if(pageUrl.protocol!=='https:'||pageUrl.username||pageUrl.password||!(pageHost===host||pageHost.endsWith('.'+host)))continue;
+            pageUrl.hash='';
+          }catch{continue;}
+          const key=pageUrl.toString();
+          if(visited.has(key))continue;
           visited.add(key);
-          try {
-            const fetched = await fetchImmoGRPage(key, { allowedHosts: [host] });
-            if (fetched.ok === false) { failureReason ||= fetched.code; continue; }
-            pagesVisited++; firstHttpStatus ||= fetched.page.statusCode;
-            if (/xml/i.test(fetched.page.contentType) || /<(?:urlset|sitemapindex)\b/i.test(fetched.page.html)) {
-              const sitemapUrls = extractImmoGRSitemapUrls(fetched.page.html, host, 20000);
-              for (const sitemapUrl of sitemapUrls) {
-                if (queue.length >= 20000) break;
-                if (!visited.has(sitemapUrl) && !queue.some((entry) => entry.url === sitemapUrl)) {
-                  queue.push({url:sitemapUrl,depth:item.depth+1});
-                  linksQueued++;
-                }
+          try{
+            const fetched=await fetchImmoGRPage(key,{allowedHosts:[host],signal:controller.signal,timeoutMs:Math.min(12_000,Math.max(1000,hardDeadlineAt-Date.now()))});
+            if(fetched.ok===false){failureReason ||= fetched.code;if(controller.signal.aborted)break;continue;}
+            pagesVisited++;firstHttpStatus ||= fetched.page.statusCode;
+            if(/xml/i.test(fetched.page.contentType)||/<(?:urlset|sitemapindex)\b/i.test(fetched.page.html)){
+              const sitemapUrls=extractImmoGRSitemapUrls(fetched.page.html,host,20000);
+              for(const sitemapUrl of sitemapUrls){
+                if(queue.length>=20000)break;
+                if(!visited.has(sitemapUrl)&&!queue.some((entry)=>entry.url===sitemapUrl)){queue.push({url:sitemapUrl,depth:item.depth+1});linksQueued++;}
               }
               continue;
             }
-            const parsed = parseImmoGRHtml(fetched.page.html, fetched.page.finalUrl);
-            // No listing-relevance filters in temporary test mode: a locality mention is the only content criterion.
-            const pageBlocks = parsed.contentBlocks?.length ? parsed.contentBlocks : [parsed.text];
-            const matchingBlocks = pageBlocks.filter((block: string) => pageMentionsSelectedLocality(block, localityNames));
-            const titleMatches = !parsed.contentBlocks?.length && pageMentionsSelectedLocality(parsed.title + ' ' + parsed.description, localityNames);
-            if (matchingBlocks.length || titleMatches) {
+            const parsed=parseImmoGRHtml(fetched.page.html,fetched.page.finalUrl);
+            const pageBlocks=parsed.contentBlocks?.length?parsed.contentBlocks:[parsed.text];
+            const matchingBlocks=pageBlocks.filter((block:string)=>pageMentionsSelectedLocality(block,localityNames));
+            const titleMatches=!parsed.contentBlocks?.length&&pageMentionsSelectedLocality(parsed.title+' '+parsed.description,localityNames);
+            if(matchingBlocks.length||titleMatches){
               matchingPages++;
-              const resultUrl = new URL(fetched.page.finalUrl); resultUrl.hash = '';
-              if (directLeads.length < 10000 && !directLeads.some((lead) => lead.url === resultUrl.toString())) {
-                const matchedText = matchingBlocks.slice(0, 8).join('\n\n');
-                directLeads.push({title:String(matchingBlocks[0]?.slice(0,180) || parsed.title || source.name).slice(0,180),url:resultUrl.toString(),host,snippet:String(matchedText || parsed.title + ' ' + parsed.description).slice(0,900),sourceId:source.id,sourceName:source.name});
+              const resultUrl=new URL(fetched.page.finalUrl);resultUrl.hash='';
+              if(directLeads.length<10000&&!directLeads.some((lead)=>lead.url===resultUrl.toString())){
+                const matchedText=matchingBlocks.slice(0,8).join('\n\n');
+                directLeads.push({title:String(matchingBlocks[0]?.slice(0,180)||parsed.title||source.name).slice(0,180),url:resultUrl.toString(),host,snippet:String(matchedText||parsed.title+' '+parsed.description).slice(0,900),sourceId:source.id,sourceName:source.name});
               }
             }
-            if (item.depth < 10) for (const link of parsed.links) {
-              if (queue.length >= 20000) break;
-              try {
-                const next = new URL(link.url, fetched.page.finalUrl), nextHost = next.hostname.toLowerCase().replace(/^www\./, '');
-                if (next.protocol !== 'https:' || next.username || next.password || !(nextHost === host || nextHost.endsWith('.' + host))) continue;
-                next.hash = '';
-                const nextUrl = next.toString();
-                if (!visited.has(nextUrl) && !queue.some((entry) => entry.url === nextUrl)) { queue.push({url:nextUrl,depth:item.depth+1}); linksQueued++; }
-              } catch { /* Ignore malformed or out-of-scope links. */ }
+            if(item.depth<10)for(const link of parsed.links){
+              if(queue.length>=20000||controller.signal.aborted)break;
+              try{
+                const next=new URL(link.url,fetched.page.finalUrl),nextHost=next.hostname.toLowerCase().replace(/^www\./,'');
+                if(next.protocol!=='https:'||next.username||next.password||!(nextHost===host||nextHost.endsWith('.'+host)))continue;
+                next.hash='';
+                const nextUrl=next.toString();
+                if(!visited.has(nextUrl)&&!queue.some((entry)=>entry.url===nextUrl)){queue.push({url:nextUrl,depth:item.depth+1});linksQueued++;}
+              }catch{/* Ignore malformed or out-of-scope links. */}
             }
-          } catch (error) { failureReason ||= String((error as Error)?.message || error).slice(0,120); }
+          }catch(error){failureReason ||= String((error as Error)?.message||error).slice(0,120);}
         }
-        directPollOutcomes.push({sourceId:source.id,status:matchingPages?'retrieved_with_locality_mentions':pagesVisited?'retrieved_no_locality_mentions':'failed',httpStatus:firstHttpStatus,reason:failureReason,pagesVisited,matchingPages,linksQueued});
+      };
+      try{
+        await Promise.race([
+          crawl(),
+          new Promise<void>((resolve)=>controller.signal.addEventListener('abort',()=>resolve(),{once:true})),
+        ]);
+      }finally{
+        clearTimeout(timer);activeSourceControllers.delete(controller);
+      }
+      const timedOut=controller.signal.aborted||Date.now()>=hardDeadlineAt;
+      return {sourceId:scope.id,status:timedOut?'timeout':matchingPages?'retrieved_with_locality_mentions':pagesVisited?'retrieved_no_locality_mentions':'failed',reason:timedOut?'source_timeout':failureReason,httpStatus:firstHttpStatus,pagesVisited,matchingPages,linksQueued,durationMs:Date.now()-started,attempt};
+    };
+    const runSourceBatch=async(entries:typeof directPollSources,concurrency:number,deadlineAt:number,target:Array<any>)=>{
+      let cursor=0;
+      const worker=async()=>{
+        while(cursor<entries.length&&Date.now()<deadlineAt){
+          const entry=entries[cursor++];
+          target.push(await pollOneSource(entry,'initial',deadlineAt));
+        }
+      };
+      const workerCount=Math.min(entries.length,Math.max(1,concurrency));
+      const workers=Array.from({length:workerCount},()=>worker());
+      let stageTimer:ReturnType<typeof setTimeout>|null=null;
+      const deadlinePromise=new Promise<void>((resolve)=>{stageTimer=setTimeout(resolve,Math.max(0,deadlineAt-Date.now()));});
+      await Promise.race([Promise.all(workers),deadlinePromise]);
+      if(stageTimer)clearTimeout(stageTimer);
+      for(const controller of activeSourceControllers)controller.abort();
+      for(const entry of entries)if(!target.some((item)=>item.sourceId===entry.scope.id)){
+        target.push({sourceId:entry.scope.id,status:'timeout',reason:'stage_deadline',pagesVisited:0,matchingPages:0,linksQueued:0,durationMs:0});
       }
     };
-    await Promise.all(Array.from({length:Math.min(3,Math.max(1,directPollSources.length))},()=>directWorker()));
+    // 15-second source attempts; concurrency scales so every selected source gets a first attempt within 180 seconds.
+    const firstConcurrency=Math.max(1,Math.ceil(directPollSources.length/12));
+    await runSourceBatch(directPollSources,firstConcurrency,firstStageDeadlineAt,directPollOutcomes);
+    // Only sources that actually timed out are eligible for the 120-second retry stage.
+    const timedOutSources=directPollSources.filter((entry)=>directPollOutcomes.find((item)=>item.sourceId===entry.scope.id)?.status==='timeout');
+    if(timedOutSources.length&&Date.now()<searchDeadlineAt){
+      const retryDeadlineAt=searchDeadlineAt;
+      let retryCursor=0;
+      const retryWorker=async()=>{
+        while(retryCursor<timedOutSources.length&&Date.now()<retryDeadlineAt){
+          const entry=timedOutSources[retryCursor++];
+          directPollRetryOutcomes.push(await pollOneSource(entry,'retry',retryDeadlineAt));
+        }
+      };
+      const retryConcurrency=Math.max(1,Math.ceil(timedOutSources.length/8));
+      const retryWorkers=Array.from({length:Math.min(timedOutSources.length,retryConcurrency)},()=>retryWorker());
+      let retryTimer:ReturnType<typeof setTimeout>|null=null;
+      const retryDeadlinePromise=new Promise<void>((resolve)=>{retryTimer=setTimeout(resolve,Math.max(0,retryDeadlineAt-Date.now()));});
+      await Promise.race([Promise.all(retryWorkers),retryDeadlinePromise]);
+      if(retryTimer)clearTimeout(retryTimer);
+      for(const controller of activeSourceControllers)controller.abort();
+      for(const entry of timedOutSources)if(!directPollRetryOutcomes.some((item)=>item.sourceId===entry.scope.id)){
+        directPollRetryOutcomes.push({sourceId:entry.scope.id,status:'timeout',reason:'retry_deadline',pagesVisited:0,matchingPages:0,linksQueued:0,durationMs:0});
+      }
+    }
+    for(const controller of activeSourceControllers)controller.abort();
     const directPollDurationMs = Date.now() - directPollStartedAt;
     const requestId = randomUUID();
     const startedAt = Date.now();
@@ -509,7 +572,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       selectedHosts: [...selectedHosts],
       provider, attemptedModels, successfulModel: result?.model || null,
       providerStatus: result?.status || 'failed', directPollStatus: directLeads.length ? 'used' : directPollOutcomes.some((item)=>item.status.startsWith('retrieved')) ? 'no_matching_links' : 'failed',
-      directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 5000, directPollDepthLimit: 10, directPollDurationMs, directPollOutcomes,
+      directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 5000, directPollDepthLimit: 10, directPollDurationMs, directPollOutcomes, directPollRetryOutcomes, directPollBudgetMs:300000, directPollFirstStageBudgetMs:180000, directPollRetryBudgetMs:120000, directPollPerSourceTimeoutMs:15000,
       geminiStatus, geminiReason, serperPrimaryAttempted, serperFallbackAttempted, serperStatus, serperReason,
       reason: String(result?.reason || '').slice(0, 240), queryCount: result?.queries.length || 0,
       groundedSourceCount: candidateSources.length, acceptedCandidateCount: acceptedCandidates.length,
@@ -517,8 +580,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       duplicateCandidateCount: candidateDecisions.filter((item) => item.duplicate).length,
       resultHostCount: resultHosts.length,
       matchedSelectedHostCount: matchedSelectedHosts, outsideSelectedHostCount: Math.max(0, resultHosts.length - matchedSelectedHosts),
-      durationMs, resultLimit: 500,
-    };
+      durationMs, resultLimit: 500,    };
     res.setHeader('X-Request-Id', requestId);
     void recordApplicationLog({
       level: result?.status === 'used' ? 'info' : 'error', component: 'immogr',
@@ -777,8 +839,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           await pool.query("INSERT INTO immogr_source_pages (source_id,run_id,requested_url,final_url,http_status,content_type,retrieval_status,metadata) VALUES ($1,$2,$3,$4,$5,$6,'failed',$7::jsonb)", [source.id, runId, page.requestedUrl, page.finalUrl, page.statusCode, page.contentType, JSON.stringify({ code: 'redirected_outside_source_domain' })]);
           pageResults.push({ url: lead.url, status: 'failed', reason: 'redirected_outside_source_domain' });
           continue;
-        }
-        await emitRunEvent('page_retrieved',{sourceId:source.id,httpStatus:page.statusCode,bytes:page.bytes,redirectCount:page.redirectCount});
+        }        await emitRunEvent('page_retrieved',{sourceId:source.id,httpStatus:page.statusCode,bytes:page.bytes,redirectCount:page.redirectCount});
         const parsedPage = parseImmoGRHtml(page.html, page.finalUrl);
         const publishedAt = extractImmoGRPublicationDate(parsedPage);
         await emitRunEvent('page_parsed',{sourceId:source.id,titlePresent:Boolean(parsedPage.title),jsonLdCount:parsedPage.jsonLd.length,linkCount:parsedPage.links.length,textChars:parsedPage.text.length});
