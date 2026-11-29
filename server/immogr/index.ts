@@ -11,7 +11,7 @@ import { isDiscoveryUrlInScope, resolveDiscoverySourceScope, pageMentionsSelecte
 import { buildImmoGRListingPrompt, normalizeImmoGRListingAnalysis, parseImmoGRModelJson } from './listing-analysis.ts';
 import { fetchImmoGRPage } from './page-fetcher.ts';
 import { IMMOGR_FIRST_STAGE_BUDGET_MS, IMMOGR_RETRY_STAGE_BUDGET_MS, IMMOGR_SEARCH_TOTAL_BUDGET_MS, IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS, sourcePollConcurrency } from './source-poll-budget.ts';
-import { parseImmoGRHtml, extractImmoGRPublicationDate } from './page-parser.ts';
+import { parseImmoGRHtml, extractImmoGRPublicationDate, extractImmoGRStructuredLocalityBlocks } from './page-parser.ts';
 import { extractImmoGRDeterministicCandidates, extractImmoGRDetailLinks, isImmoGRCatalogPageUrl } from './deterministic-extractor.ts';
 import { classifyImmoGRPage } from './page-classifier.ts';
 type ImmoGRDependencies = { searchClient?: SearchClientLike | null; searchModels?: string[]; appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; pilotEnabled?: boolean };
@@ -428,8 +428,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             const pageBlocks=parsed.contentBlocks?.length?parsed.contentBlocks:[parsed.title+' '+parsed.description+' '+parsed.text];
             const matchingBlocks=pageBlocks.filter((block:string)=>pageMentionsSelectedLocality(block,localityNames));
             const titleMatches=!parsed.contentBlocks?.length&&pageMentionsSelectedLocality(parsed.title+' '+parsed.description,localityNames);
-            const structuredRoots=(parsed.jsonLd||[]).flatMap((root:any)=>Array.isArray(root)?root:[root]);
-            const structuredBlocks=structuredRoots.flatMap((root:any)=>root&&Array.isArray(root['@graph'])?root['@graph']:[root]).map((item:any)=>JSON.stringify(item)).filter((block:string)=>pageMentionsSelectedLocality(block,localityNames));
+            const structuredBlocks=extractImmoGRStructuredLocalityBlocks(parsed.jsonLd||[],localityNames,100);
             const relevantBlocks=matchingBlocks.length?matchingBlocks:structuredBlocks;
             if(matchingBlocks.length||titleMatches||structuredBlocks.length){
               matchingPages++;
