@@ -161,7 +161,7 @@ export async function fetchImmoGRPage(value: string, options: FetcherOptions = {
       }
       const contentType = response.headers.get('content-type') || '';
       if (!response.ok) return { ok: false, requestedUrl, code: 'http_error', statusCode: response.status, detail: contentType.slice(0,120) };
-      if (!/text\/html|application\/xhtml\+xml/i.test(contentType)) return { ok: false, requestedUrl, code: 'unsupported_content_type', statusCode: response.status, detail: contentType.slice(0,120) };
+      if (!/text\/html|application\/xhtml\+xml|application\/xml|text\/xml/i.test(contentType)) return { ok: false, requestedUrl, code: 'unsupported_content_type', statusCode: response.status, detail: contentType.slice(0,120) };
       const body = await readBounded(response, maxBytes);
       const html = body.text;
       return { ok: true, page: {
