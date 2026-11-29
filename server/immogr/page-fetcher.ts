@@ -23,6 +23,7 @@ type FetcherOptions = {
   userAgent?: string;
   allowedHosts?: string[];
   respectRobots?: boolean;
+  signal?: AbortSignal;
 };
 function isPrivateAddress(value: string): boolean {
   const ip = value.toLowerCase().split('%')[0];
@@ -105,8 +106,11 @@ async function checkRobots(url:URL,options:FetcherOptions,fetchImpl:typeof fetch
  const origin=url.origin,now=Date.now(),cached=robotsCache.get(origin);
  if(cached&&now-cached.checkedAt<15*60_000)return {allowed:!cached.blockedCode&&robotsAllows(url.pathname+url.search,cached.rules),code:cached.blockedCode||(!robotsAllows(url.pathname+url.search,cached.rules)?'robots_disallowed':null)};
  const robotsUrl=new URL('/robots.txt',origin),controller=new AbortController(),timer=setTimeout(()=>controller.abort(),Math.min(timeoutMs,5000));
+ const abortFromParent=()=>controller.abort();
+ if(options.signal?.aborted)controller.abort();else options.signal?.addEventListener('abort',abortFromParent,{once:true});
  try{
   await assertPublicTarget(robotsUrl,resolver);
+  if(controller.signal.aborted)return {allowed:false,code:'robots_timeout'};
   const response=await fetchImpl(robotsUrl,{method:'GET',redirect:'manual',signal:controller.signal,headers:{'user-agent':options.userAgent||'ImmoGR/1.0 (+personal property research)',accept:'text/plain,*/*;q=0.1'}});
   if(response.status===404){robotsCache.set(origin,{checkedAt:now,rules:[],blockedCode:null});return {allowed:true,code:null};}
   if(response.status>=300&&response.status<400){robotsCache.set(origin,{checkedAt:now,rules:[],blockedCode:'robots_redirect_blocked'});return {allowed:false,code:'robots_redirect_blocked'};}
@@ -120,9 +124,9 @@ async function checkRobots(url:URL,options:FetcherOptions,fetchImpl:typeof fetch
   return {allowed,code:allowed?null:'robots_disallowed'};
  }catch(error){
   const code=controller.signal.aborted?'robots_timeout':'robots_unavailable';
-  robotsCache.set(origin,{checkedAt:now,rules:[],blockedCode:code});
+  if(!options.signal?.aborted)robotsCache.set(origin,{checkedAt:now,rules:[],blockedCode:code});
   return {allowed:false,code};
- }finally{clearTimeout(timer);}
+ }finally{clearTimeout(timer);options.signal?.removeEventListener('abort',abortFromParent);}
 }
 
 export async function fetchImmoGRPage(value: string, options: FetcherOptions = {}): Promise<PageFetchResult> {
@@ -136,6 +140,8 @@ export async function fetchImmoGRPage(value: string, options: FetcherOptions = {
   const requestedUrl = current.toString();
   for (let hop = 0; hop <= maxRedirects; hop++) {
     const controller = new AbortController();
+    const abortFromParent=()=>controller.abort();
+    if(options.signal?.aborted)controller.abort();else options.signal?.addEventListener('abort',abortFromParent,{once:true});
     const timer = setTimeout(() => controller.abort(), timeoutMs);
     try {
       if (options.allowedHosts?.length) {
@@ -148,6 +154,7 @@ export async function fetchImmoGRPage(value: string, options: FetcherOptions = {
         if (!robots.allowed) return { ok: false, requestedUrl, code: robots.code || 'robots_disallowed' };
       }
       await assertPublicTarget(current, resolver);
+      if(controller.signal.aborted)return {ok:false,requestedUrl,code:'timeout'};
       const response = await fetchImpl(current, {
         method: 'GET', redirect: 'manual', signal: controller.signal,
         headers: { 'user-agent': options.userAgent || 'ImmoGR/1.0 (+personal property research)', accept: 'text/html,application/xhtml+xml,application/xml,text/xml;q=0.9,application/ld+json;q=0.8' },
@@ -172,7 +179,7 @@ export async function fetchImmoGRPage(value: string, options: FetcherOptions = {
     } catch (error) {
       const detail = String((error as Error)?.message || error).slice(0,160);
       return { ok: false, requestedUrl, code: controller.signal.aborted ? 'timeout' : detail };
-    } finally { clearTimeout(timer); }
+    } finally { clearTimeout(timer); options.signal?.removeEventListener('abort',abortFromParent); }
   }
   return { ok: false, requestedUrl, code: 'redirect_loop' };
 }
