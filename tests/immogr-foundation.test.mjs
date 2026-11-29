@@ -38,7 +38,7 @@ test('ImmoGR exposes saved search results, run history and measured source yield
   assert.match(routes, /for \(const source of sourceRegistry\.sources\)/);
   assert.match(ui, /Source performance/);
   assert.match(ui, /Recent search runs/);
-  assert.match(ui, /fetch\('\/api\/immogr\/listings\?limit=30'/);
+  assert.ok(ui.includes("fetch('/api/immogr/listings?limit=100'"));
 });
 
 test('ImmoGR listings support rooms as a normalized property type', () => {
