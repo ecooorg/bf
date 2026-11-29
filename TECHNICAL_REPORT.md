@@ -1,3 +1,7 @@
+## 2026-11-29 — Unified locality selection and authorized Core CI (P131.24)
+- **CHANGE:** Removed locality group labels from the manual selector; the collapsed checkbox menu continues to expose all 45 targets. KeepAlive unchanged.
+- **NOT_RUN:** Core CI, full tests/build and browser/mobile smoke pending workflow activation.
+
 ## 2026-11-29 — Automation shutdown regression guard (P131.23b)
 - **OBSERVED:** Render workspace inventory contains one web service (`immogr`), no Render Workflows, and no additional services/cron jobs in the accessible workspace. ImmoGR service is live; `autoDeploy=yes` remains enabled.
 - **OBSERVED:** Repository workflow inventory contains four YAML workflows; all are manual-dispatch only. The only repository `schedule:` match is weekly Dependabot dependency updates, not a provider-consuming workflow.
