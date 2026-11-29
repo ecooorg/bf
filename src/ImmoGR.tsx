@@ -375,7 +375,8 @@ export default function ImmoGR() {
       if (discovery.status === 'no_search_adapter') { setSearchDiagnostics({ ...(discovery.diagnostics || {}), status: 'no_search_adapter' }); setSearched(true); return; }
       setLeads(discoveredLeads);
       setSearched(true);
-      setSearchDiagnostics({ ...(discovery.diagnostics || {}), requestId: discovery.requestId, status: 'discovery_complete', provider: discovery.diagnostics?.provider, queries: Array.isArray(discovery.queries) ? discovery.queries : [], discovered: discoveredLeads.length, stage: 'page_acquisition_pending' });
+      const discoveryDiagnostics = { ...(discovery.diagnostics || {}), requestId: discovery.requestId, status: discovery.status === 'discovery_empty' ? 'discovery_empty' : 'discovery_complete', provider: discovery.diagnostics?.provider, queries: Array.isArray(discovery.queries) ? discovery.queries : [], discovered: discoveredLeads.length, stage: 'page_acquisition_pending' };
+      setSearchDiagnostics(discoveryDiagnostics);
       setLiveRunEvents((current) => [...current, { id: 'discovery-result', eventType: 'discovery_provider_result', payload: { provider: discovery.diagnostics?.provider, providerStatus: discovery.diagnostics?.providerStatus, serperStatus: discovery.diagnostics?.serperStatus, geminiStatus: discovery.diagnostics?.geminiStatus, queryCount: discovery.diagnostics?.queryCount, queries: Array.isArray(discovery.queries) ? discovery.queries : [], discovered: discoveredLeads.length } }].slice(-100));
       const runId = crypto.randomUUID();
       eventStream = new EventSource('/api/immogr/runs/' + runId + '/events/stream');
@@ -391,7 +392,7 @@ export default function ImmoGR() {
       const extracted = Array.isArray(body.candidates) ? body.candidates.map((item: any) => ({ ...item, host: (() => { try { return new URL(item.url).hostname; } catch { return ''; } })(), verification: item.qualification || 'needs_review' })) : [];
       const extractedByUrl = new Map(extracted.map((item: DiscoveryLead) => [item.url, item]));
       setLeads(discoveredLeads.map((lead) => ({ ...lead, ...(extractedByUrl.get(lead.url) || {}) })).concat(extracted.filter((item: DiscoveryLead) => !discoveredLeads.some((lead) => lead.url === item.url))));
-      setSearchDiagnostics({ httpStatus: response.status, runId: body.runId, status: body.status, discovered: body.discovered, staleRechecks: body.staleRechecks, attempted: body.attempted, fetched: body.fetched, failed: body.failed, publicIndexOnly: body.publicIndexOnly, candidateCount: body.candidateCount, stage: 'complete' });
+      setSearchDiagnostics({ ...discoveryDiagnostics, httpStatus: response.status, runId: body.runId, status: body.status === 'succeeded' && discovery.status === 'discovery_empty' ? 'completed_without_leads' : body.status, discovered: body.discovered, staleRechecks: body.staleRechecks, attempted: body.attempted, fetched: body.fetched, failed: body.failed, publicIndexOnly: body.publicIndexOnly, candidateCount: body.candidateCount, stage: 'complete' });
       setSearching(false);
       await saveUiSnapshot(String(body.runId || runId), requestBody);
       fetch('/api/immogr/source-scorecard', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setSourceScorecard(Array.isArray(data?.sources) ? data.sources : [])).catch(() => {});
