@@ -353,8 +353,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const publicIndexOnlySourceIds = sourceScope.sources.filter((source) => source.searchMode === 'public_index_only').map((source) => source.id);
     if (!searchableSources.length) return res.status(200).json({success:true,status:'no_search_adapter',requestId:randomUUID(),leads:[],diagnostics:{reason:'Selected sources require a feed integration or manual capture; no public search-index adapter is configured.',sourceIds:sourceScope.sources.map((source)=>source.id),manualOnlySourceIds,searchableSourceIds:[]}});
     const directPollStartedAt = Date.now();
-    const directPollSources = searchableSources
-      .filter((scope) => scope.searchMode === 'search_index')
+    const directPollSources = sourceScope.sources
+      .filter((scope) => scope.searchMode !== 'manual_or_feed')
       .map((scope) => sourceRegistry.sources.find((source) => source.id === scope.id))
       .filter((source): source is ManualSource => Boolean(source?.homepageUrl));
     const directLeads: Array<{title:string;url:string;host:string;snippet:string;sourceId:string;sourceName:string}> = [];
@@ -407,7 +407,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       : null;
     let geminiStatus = searchClient && searchModels.length ? 'not_attempted' : 'not_configured';
     let geminiReason: string | null = null;
-    let provider = directLeads.length ? 'direct_source_poll' : 'serper';
+    let provider = directLeads.length ? 'direct_source_poll' : serperEnabled ? 'serper' : searchClient && searchModels.length ? 'gemini_google_search' : 'none';
     let serperPrimaryAttempted = false;
     let serperFallbackAttempted = false;
     let serperStatus = serperEnabled ? 'not_attempted' : 'not_configured';
