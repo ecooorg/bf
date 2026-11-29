@@ -62,3 +62,16 @@ test('public sitemap traversal extracts only selected-source HTTPS URLs', () => 
   'https://catalog.one.example/feed'
  ]);
 });
+
+
+test('source polling concurrency gives every source one full equal-time attempt inside each stage', async () => {
+  const { sourcePollConcurrency, IMMOGR_FIRST_STAGE_BUDGET_MS, IMMOGR_RETRY_STAGE_BUDGET_MS, IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS, IMMOGR_SEARCH_TOTAL_BUDGET_MS } = await import('../server/immogr/source-poll-budget.ts');
+  assert.equal(IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS, 15_000);
+  assert.equal(IMMOGR_FIRST_STAGE_BUDGET_MS, 180_000);
+  assert.equal(IMMOGR_RETRY_STAGE_BUDGET_MS, 120_000);
+  assert.equal(IMMOGR_SEARCH_TOTAL_BUDGET_MS, 300_000);
+  assert.equal(sourcePollConcurrency(32, IMMOGR_FIRST_STAGE_BUDGET_MS), 3);
+  assert.equal(sourcePollConcurrency(32, IMMOGR_RETRY_STAGE_BUDGET_MS), 4);
+  assert.equal(sourcePollConcurrency(12, IMMOGR_FIRST_STAGE_BUDGET_MS), 1);
+  assert.equal(sourcePollConcurrency(0, IMMOGR_FIRST_STAGE_BUDGET_MS), 0);
+});
