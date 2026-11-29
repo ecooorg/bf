@@ -55,8 +55,8 @@ test('weekly rent is never converted into monthly rent',()=>{
  assert.equal(result.candidates[0].qualification,'rejected');
 });
 test('seasonal private-owner prospect does not require a fabricated three-year promise',()=>{
- const page={...structuredPage,jsonLd:[],text:'Chalet in Chur von privat. Kontaktformular. Wochenweise buchbar im Winter.'};
- const raw={pageType:'listing_detail',pageTitle:page.title,candidates:[{title:'Chalet in Chur',url:pageUrl,locality:'Chur',propertyType:'chalet',ownerClass:'private_owner',directContact:'contact_form',minTermYears:null,evidence:[{field:'title',quote:'Chalet in Chur'},{field:'locality',quote:'Chalet in Chur'},{field:'propertyType',quote:'Chalet in Chur'},{field:'ownerClass',quote:'von privat'},{field:'directContact',quote:'Kontaktformular'}]}]};
+ const page={...structuredPage,jsonLd:[],text:'Chalet in Chur von privat. Kontaktformular. CHF 400 pro Woche. Wochenweise buchbar im Winter.'};
+ const raw={pageType:'listing_detail',pageTitle:page.title,candidates:[{title:'Chalet in Chur',url:pageUrl,locality:'Chur',propertyType:'chalet',ownerClass:'private_owner',directContact:'contact_form',priceAmount:400,currency:'CHF',pricePeriod:'week',minTermYears:null,evidence:[{field:'title',quote:'Chalet in Chur'},{field:'locality',quote:'Chalet in Chur'},{field:'propertyType',quote:'Chalet in Chur'},{field:'ownerClass',quote:'von privat'},{field:'directContact',quote:'Kontaktformular'},{field:'priceAmount',quote:'CHF 400 pro Woche'},{field:'currency',quote:'CHF 400 pro Woche'},{field:'pricePeriod',quote:'CHF 400 pro Woche'}]}]};
  const result=normalizeImmoGRListingAnalysis(raw,{pageUrl,sourceHost:'flatfox.ch',pageText:page.text,category:'private_owner_prospect',localities,allowedLinks:[]});
  assert.equal(result.candidates[0].qualification,'qualified_candidate');
  assert.equal(result.candidates[0].minTermYears,null);

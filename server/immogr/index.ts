@@ -13,14 +13,14 @@ import { fetchImmoGRPage } from './page-fetcher.ts';
 import { parseImmoGRHtml } from './page-parser.ts';
 import { extractImmoGRDeterministicCandidates } from './deterministic-extractor.ts';
 type ImmoGRDependencies = { searchClient?: SearchClientLike | null; searchModels?: string[]; appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; pilotEnabled?: boolean };
-type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; manualReview?: Record<string, unknown> };
+type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchMode?: 'search_index' | 'public_index_only' | 'manual_or_feed'; manualReview?: Record<string, unknown> };
 const sourceRegistry = JSON.parse(readFileSync(path.resolve(process.cwd(), 'config/immogr/sources.json'), 'utf8')) as { sources: ManualSource[] };
 const validOwnerClasses = new Set(['private_owner', 'agency', 'management_company', 'tour_operator', 'intermediary', 'unknown']);
 const validPricePeriods = new Set(['month', 'week', 'night', 'season', 'unknown']);
 const validPropertyTypes = new Set(['apartment', 'house', 'chalet', 'room', 'other', 'unknown']);
 const validAccessOutcomes = new Set(['reviewed', 'in_progress', 'request_failed', 'no_relevant_inventory']);
 
-/** Live discovery returns candidate URLs only. It never fetches listing pages or persists unverified leads. */
+/** Owner-scoped discovery and evidence-backed public-page acquisition pipeline. */
 export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependencies = {}): void {
   const searchModels = (dependencies.searchModels || []).filter(Boolean).slice(0, 2);
   const searchClient = dependencies.searchClient || null;
