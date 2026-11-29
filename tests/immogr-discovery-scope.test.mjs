@@ -86,3 +86,6 @@ test('a later user search resumes an active locality crawl and shares its refres
 
 
 test('discovery and acquisition read the same user-started session deadline',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');const ui=readFileSync(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');assert.match(s,/SELECT last_user_started_at FROM immogr_discovery_sessions WHERE id=\$1/);assert.match(s,/requestStartedAt=new Date\(session\.rows\[0\]\.last_user_started_at\)/);assert.match(ui,/discoveryRequestId: discovery\.requestId/);});
+
+
+test('source crawl collapses language variants and prioritizes German rental links',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/const crawlUrlKey=/);assert.match(s,/localePriority/);assert.match(s,/fetchImmoGRPage\(requestedUrl/);assert.match(s,/visited\.has\(key\)\|\|visited\.has\(requestedUrl\)/);});
