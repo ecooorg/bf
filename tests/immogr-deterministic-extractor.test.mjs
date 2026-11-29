@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { extractImmoGRDeterministicCandidates } from '../server/immogr/deterministic-extractor.ts';
 import { normalizeImmoGRListingAnalysis } from '../server/immogr/listing-analysis.ts';
 
