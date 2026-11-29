@@ -355,7 +355,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const directPollOutcomes: Array<{sourceId:string;status:string;httpStatus?:number;reason?:string;pagesVisited?:number;matchingPages?:number;linksQueued?:number}> = [];
     let directCursor = 0;
     const directWorker = async () => {
-      while (directCursor < directPollSources.length && directLeads.length < 1000) {
+      while (directCursor < directPollSources.length) {
         const source = directPollSources[directCursor++];
         let host = '';
         try { host = new URL(source.homepageUrl || '').hostname.toLowerCase().replace(/^www\\./, ''); }
