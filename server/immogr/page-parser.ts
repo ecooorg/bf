@@ -50,3 +50,29 @@ export function parseImmoGRHtml(html:string,pageUrl:string):ParsedHtmlPage{
  const title=stripMarkup(titleMatch?.[1]||'').slice(0,300)||metaValue('og:title','twitter:title').slice(0,300);
  return {title,description:description.slice(0,1000),canonicalUrl,text,links,jsonLd,metadata,microdata};
 }
+
+/** Prefer the original publication timestamp over a later modification timestamp. */
+export function extractImmoGRPublicationDate(page: ParsedHtmlPage): string | null {
+  const preferredKeys = new Set(['dateposted','datepublished','article:published_time','published_time','publishdate','uploaddate','datecreated']);
+  const values: unknown[] = [];
+  for (const item of page.metadata || []) if (preferredKeys.has(item.property.toLowerCase())) values.push(item.value);
+  for (const item of page.microdata || []) if (preferredKeys.has(item.property.toLowerCase())) values.push(item.value);
+  const visit = (value: unknown, depth = 0): void => {
+    if (depth > 12 || value == null) return;
+    if (Array.isArray(value)) { for (const child of value.slice(0, 200)) visit(child, depth + 1); return; }
+    if (typeof value !== 'object') return;
+    for (const [key, child] of Object.entries(value as Record<string, unknown>)) {
+      if (preferredKeys.has(key.toLowerCase())) values.push(child);
+      if (child && typeof child === 'object') visit(child, depth + 1);
+    }
+  };
+  for (const item of page.jsonLd || []) visit(item);
+  for (const value of values) {
+    if (typeof value !== 'string' && typeof value !== 'number') continue;
+    const raw = String(value).trim();
+    if (!raw || raw.length > 80) continue;
+    const timestamp = Date.parse(raw);
+    if (Number.isFinite(timestamp) && timestamp > 0) return new Date(timestamp).toISOString();
+  }
+  return null;
+}
