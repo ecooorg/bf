@@ -103,7 +103,7 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(routes, /fetchImmoGRPage\(key/);
   assert.match(routes, /direct_source_poll/);
   assert.match(routes, /Retrieval order: direct source polling first, Serper second, Gemini Google Search last/);
-  assert.ok(routes.indexOf('const directPollStartedAt') < routes.indexOf('if (!result && serperEnabled'));
+  assert.ok(routes.indexOf('const directPollStartedAt') < routes.indexOf('if (!req.body?.__backgroundResume && !result && serperEnabled'));
   assert.match(routes, /status:'discovery_empty'/);
   assert.match(routes, /const recheckSources = selectedSources/);
   assert.doesNotMatch(routes, /source\.searchMode/);
@@ -360,7 +360,7 @@ test('ImmoGR catalogue pages expand to detail fetches and result cards stay in o
  assert.ok(routes.includes('catalog_without_detail_links'));
  assert.ok(routes.includes('detailLinksDiscovered'));
  assert.ok(ui.includes('grid-template-columns: minmax(0, 1fr) !important'));
- assert.ok(ui.includes('discoveryLeads: discoveredLeads, maxPages: 5000'));
+ assert.ok(ui.includes('discoveryLeads: discoveredLeads, discoveryRequestId: discovery.requestId, discoveryDiagnostics: discovery.diagnostics || null, maxPages: 5000'));
 });
 
 test('ImmoGR persists discovery URLs before page fetch and sorts by publication date with first-seen fallback', () => {
