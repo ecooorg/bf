@@ -61,7 +61,7 @@ The engine must extract JSON-LD and visible page facts deterministically before 
 
 ## D-IMMOGR-023 — Expand the active source inventory (2026-11-29)
 
-The active source registry includes ImmoScout24, Ron Orp and Facebook Marketplace/public groups alongside the existing classified and property portals. Facebook retrieval is limited to public pages accessible without authentication. No private-group, login, CAPTCHA, paywall or other access-control bypass is permitted.
+The active source registry includes all configured sources. Every source selected by the Owner is polled directly; no source-mode category excludes it. Automated retrieval is limited to public pages and does not bypass authentication, subscriptions/paywalls, CAPTCHA, robots or other technical access controls. The Owner controls which sources are selected.
 
 ## D-IMMOGR-024 — Capture Android/browser UI layout after search (2026-11-29)
 
@@ -79,4 +79,9 @@ The Owner reiterates and makes binding the only permitted discovery order: **sim
 
 
 ## D-IMMOGR-027 — Temporary locality-mention discovery and test defaults (2026-11-29)
-For source testing, direct discovery shows every publicly retrievable page reached within selected source domains that mentions a selected locality, without rental/property/offer/price/owner/availability filters. Crawl remains bounded and respects robots.txt, public access and URL safety. Results are unverified leads, never admitted listings. Defaults: Tschiertschen, all sources, both offer segments. Owner will explicitly end this temporary mode.
+Superseded by D-IMMOGR-028. This earlier decision introduced a bounded locality-mention crawl; the current scope expands direct polling to every selected source and preserves locality-matched semantic feed blocks. Historical page/depth limits in this decision are no longer current.
+
+
+## D-IMMOGR-028 — All selected sources and locality-specific feed blocks (2026-11-29)
+
+The Owner supersedes every older source-eligibility rule, source-mode distinction and smaller discovery cap that conflicts with this decision. Direct discovery must poll every source whose checkbox is selected, beginning from its homepage and traversing publicly linked catalogue, category, search and feed sections. A cleared checkbox excludes that source entirely. The agent must match each page independently by the selected locality; on feeds it must extract only the individual article/card/post/list-item blocks that mention that locality and must never mix text from unrelated feed entries. Discovery has no rental-wording, property-type, offer-segment, price, owner, availability or listing-qualification filters. Results remain unverified leads until later evidence review. Current crawl ceiling is depth 10 and 5,000 fetched pages per selected source, with all selected sources processed even when earlier sources produce many results. Public access, robots, URL safety and technical access controls remain in force; no login, paywall, CAPTCHA or other access-control bypass. The Owner chooses permitted sources through checkboxes. This decision supersedes D-IMMOGR-023 and D-IMMOGR-027 wherever they conflict.
