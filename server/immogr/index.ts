@@ -414,7 +414,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           if(visited.has(key))continue;
           try{
             const fetched=await fetchImmoGRPage(key,{allowedHosts:[host],signal:controller.signal,timeoutMs:Math.min(12_000,Math.max(1000,hardDeadlineAt-Date.now()))});
-            if(fetched.ok===false){if(!controller.signal.aborted)visited.add(key);failureReason ||= fetched.code;if(controller.signal.aborted)break;continue;}
+            if(fetched.ok===false){if(controller.signal.aborted){queue.unshift(item);break;}visited.add(key);failureReason ||= fetched.code;continue;}
             visited.add(key);pagesVisited++;firstHttpStatus ||= fetched.page.statusCode;
             if(/xml/i.test(fetched.page.contentType)||/<(?:urlset|sitemapindex)\b/i.test(fetched.page.html)){
               const sitemapUrls=extractImmoGRSitemapUrls(fetched.page.html,host,20000);
@@ -448,7 +448,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
                 if(!visited.has(nextUrl)&&!queue.some((entry)=>entry.url===nextUrl)){queue.push({url:nextUrl,depth:item.depth+1});linksQueued++;}
               }catch{/* Ignore malformed or out-of-scope links. */}
             }
-          }catch(error){failureReason ||= String((error as Error)?.message||error).slice(0,120);}
+          }catch(error){if(controller.signal.aborted)queue.unshift(item);failureReason ||= String((error as Error)?.message||error).slice(0,120);if(controller.signal.aborted)break;}
         }
       };
       try{
