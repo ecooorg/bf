@@ -111,3 +111,21 @@ test('page fetcher rejects deprecated special-purpose IPv4 relay addresses',asyn
  const result=await fetchImmoGRPage('https://example.com/',{respectRobots:false,lookupImpl:async()=>[{address:'192.88.99.1',family:4}],fetchImpl:async()=>{throw new Error('must not fetch special-purpose IPv4');}});
  assert.equal(result.ok,false);
 });
+
+
+test('page fetcher cancels in-flight page requests when the source deadline aborts', async () => {
+  const controller = new AbortController();
+  const requested = [];
+  const pendingFetch = (_url, options) => new Promise((_resolve, reject) => {
+    requested.push(true);
+    options.signal.addEventListener('abort', () => reject(new Error('aborted')), { once: true });
+  });
+  const pending = fetchImmoGRPage('https://example.com/slow', {
+    respectRobots: false, signal: controller.signal, lookupImpl: publicLookup, fetchImpl: pendingFetch,
+  });
+  setTimeout(() => controller.abort(), 10);
+  const result = await pending;
+  assert.equal(requested.length, 1);
+  assert.equal(result.ok, false);
+  if (!result.ok) assert.equal(result.code, 'timeout');
+});
