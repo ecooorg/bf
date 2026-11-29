@@ -358,5 +358,5 @@ test('ImmoGR catalogue pages expand to detail fetches and result cards stay in o
  assert.match(routes,/catalog_without_detail_links/);
  assert.match(routes,/detailLinksDiscovered/);
  assert.match(ui,/grid-template-columns: minmax\\(0, 1fr\\) !important/);
- assert.match(ui,/discoveryLeads: discoveredLeads, maxPages: 20/);
+ assert.ok(ui.includes('discoveryLeads: discoveredLeads, maxPages: 20'));
 });
