@@ -116,6 +116,20 @@ Before delivering a change that alters agent **entry**, **mounting**, **routing*
 
 ### G5 — Evidence honesty
 
+**MANDATORY SEARCH-RECENCY GATE — ImmoGR (Owner decision 2026-11-29)**
+
+For every ImmoGR search review, result analysis, quality assessment, or claim that a code change improved/worsened search output, the Assistant MUST analyze **only search runs initiated after the latest relevant Git commit has been deployed to the environment being evaluated**.
+
+- Establish and record the exact latest relevant commit SHA and its successful deployment/live timestamp before selecting runs.
+- A run is eligible only when its `started_at` is later than that deployment timestamp and the environment was running that exact commit when the run began. Prefer an explicit deployed-commit/build identity recorded with the run; if that cannot be established, mark the run **INELIGIBLE / NOT_VERIFIED** and do not use it as post-change evidence.
+- Any run started before the latest relevant commit, or before that commit became live, is historical evidence only. **MUST NOT** use it to assess the latest changes, count current results, diagnose post-change behavior, or claim success/failure of the latest implementation.
+- Do not mix pre-commit listings, cached feed cards, old source-page snapshots, or historical counters into post-commit result totals. A previously known listing may be discussed only if a qualifying post-deployment run independently rediscovered or rechecked it; label that provenance explicitly.
+- If no eligible run exists, say that no valid post-commit search has yet been analyzed. Do not substitute the most recent available older run, even if it completed recently or contains useful-looking listings.
+- If multiple commits have landed since a search, that search is ineligible for evaluating the newest commit. Every new relevant commit resets the evidence boundary.
+- Report the eligible run IDs, start times, deployed commit SHA, and per-run counters. Keep historical context in a separately labelled section only when the user explicitly asks for history.
+
+This gate takes precedence over convenience, recency of completion, persistent-feed contents, previous assistant summaries, and any weaker search-analysis guidance elsewhere in the repository.
+
 **MUST NOT** claim PASS for checks that were not run. Use `NOT_RUN`, `BLOCKED`, or `FAIL` correctly.  
 **MUST NOT** treat green unit tests or green CI as proof of user value.  
 **MUST NOT** infer remote HEAD or hosted CI from a reconstructed local archive alone.
