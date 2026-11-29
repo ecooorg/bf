@@ -105,7 +105,7 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(ui, /immogr-locality-grid/);
   assert.equal((ui.match(/<details className="immogr-selection-block">/g) || []).length, 2);
   assert.match(ui, /<summary><span>Sources<\/span>/);
-  assert.match(ui, /<summary><span>Localities<\/span>/);
+  assert.match(ui, /<summary><span>Target localities<\/span>/);
   assert.doesNotMatch(ui, /<details className="immogr-selection-block" open>/);
   assert.match(ui, /Download logs/);
   assert.match(ui, /Search/);
