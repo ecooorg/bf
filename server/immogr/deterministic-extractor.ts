@@ -218,8 +218,17 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     if(contactMatch) add('directContact',contactMatch[0]);
     const rawUrl = asText(first(property.url,item.url));
     const allowed = new Set(input.allowedLinks || []);
-    let normalizedRawUrl='';try{normalizedRawUrl=rawUrl?new URL(rawUrl,input.pageUrl).toString():'';}catch{}
-    const candidateUrl = normalizedRawUrl && allowed.has(normalizedRawUrl) ? normalizedRawUrl : (!itemList&&!catalogPage ? input.pageUrl : '');
+    let normalizedRawUrl='',sameSourceHost=false;
+    try{
+      const parsedUrl=rawUrl?new URL(rawUrl,input.pageUrl):null;
+      if(parsedUrl){
+        normalizedRawUrl=parsedUrl.toString();
+        const baseHost=(input.sourceHost||new URL(input.pageUrl).hostname).toLowerCase().replace(/^www\\./,'');
+        const candidateHost=parsedUrl.hostname.toLowerCase().replace(/^www\\./,'');
+        sameSourceHost=parsedUrl.protocol==='https:'&&(candidateHost===baseHost||candidateHost.endsWith('.'+baseHost));
+      }
+    }catch{}
+    const candidateUrl = normalizedRawUrl && (allowed.has(normalizedRawUrl)||sameSourceHost) ? normalizedRawUrl : (!itemList&&!catalogPage ? input.pageUrl : '');
     if (!candidateUrl) continue;
     const key = candidateUrl.replace(/[?#].*$/,'');
     if(seen.has(key)) continue;
