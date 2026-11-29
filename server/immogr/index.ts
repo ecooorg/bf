@@ -665,7 +665,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       try {
         const statePool=await getPool();
         const pending=await statePool.query("SELECT count(*)::int AS n FROM immogr_source_crawl_state WHERE session_id=$1 AND status='active'",[requestId]);
-        await statePool.query("UPDATE immogr_discovery_sessions SET active=$2,last_polled_at=now(),diagnostics=$3::jsonb WHERE id=$1",[requestId,Number(pending.rows[0]?.n||0)>0,JSON.stringify(diagnosticDetails)]);
+        await statePool.query("UPDATE immogr_discovery_sessions SET active=$2,last_polled_at=now(),diagnostics=CASE WHEN $4 THEN diagnostics ELSE $3::jsonb END WHERE id=$1",[requestId,Number(pending.rows[0]?.n||0)>0,JSON.stringify(diagnosticDetails),Boolean(req.body?.__backgroundResume)]);
       } catch(error) { console.warn('[ImmoGR] empty discovery diagnostics persistence failed',String((error as Error)?.message||error).slice(0,120)); }
       const reason = result?.reason || geminiReason || serperReason || 'Direct source polling, Serper and Gemini returned no usable URLs.';
       void recordApplicationLog({level:'warn',component:'immogr',event:'discovery_empty',requestId,message:'All ImmoGR discovery stages completed without candidate URLs',details:{...diagnosticDetails,reason:String(reason).slice(0,240)}}).catch(()=>{});
