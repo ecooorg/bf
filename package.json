@@ -2,7 +2,7 @@
   "name": "biforge",
   "description": "BiForge",
   "private": true,
-  "version": "131.28",
+  "version": "131.29",
   "patch": "131.27",
   "type": "module",
   "scripts": {
