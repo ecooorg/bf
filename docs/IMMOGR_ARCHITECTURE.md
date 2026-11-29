@@ -14,7 +14,7 @@ ImmoGR is a clean implementation. Its business logic, adapters, configuration, p
 - Database: new immogr_* tables and migrations only; never immofinder_*.
 
 ## Pipeline boundaries
-1. **Discovery:** identify candidate URLs from search providers. The initial live endpoint uses Gemini Google Search grounding and returns URL leads only; it does not fetch or persist source pages. A snippet is only a URL-discovery hint.
+1. **Discovery:** identify candidate URLs from search providers. Current implementation uses Gemini Google Search grounding and returns URL leads only; it does not fetch or persist source pages. The owner-approved next search pilot is Serper-first, with discovery cards emitted immediately as unverified results; this is a target change, not a claim about the current runtime. A snippet is only a URL-discovery hint.
 2. **Page acquisition:** fetch the final URL and capture status, headers, content type, redirects, timing, and response metadata. Apply transport-security and resource limits.
 3. **Page representation:** retain separate blocks for page metadata, JSON-LD/structured data, the primary listing, related listings, navigation, footer, and unrelated content.
 4. **Source adapters:** source-specific parsers are written from scratch. They normalize the source's listing shape without coupling domain rules to page layout.

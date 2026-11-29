@@ -1,10 +1,12 @@
+> **READ-ONLY HISTORICAL EVIDENCE:** ImmoFinder run reports below are archived. They do not establish ImmoGR quality, must not be used as current requirements, and must not trigger legacy jobs. Current ImmoGR evaluation is governed by `IMMOGR_QUALITY_STANDARD.md` and `IMMOGR_ACCEPTANCE_CRITERIA.md`.
+
 ## ImmoGR evaluation authority (2026-11-27)
 Historical ImmoFinder production runs are archive evidence only and do not establish ImmoGR quality. ImmoGR must establish its own independently labeled real-page evaluation set and user-reviewed live outcomes.
 
 > **Property-search status — owner decision 2026-11-27:** ImmoFinder is permanently retired and must not be run, developed, or used. Any ImmoFinder material below is historical archive only: it is not a current requirement, roadmap, technical instruction, or source of decisions. ImmoGR is the sole active property-search project; its current authority is the docs/IMMOGR_*.md document set.
 
 
-## P131.9 first production run — below acceptance
+## Archived ImmoFinder evidence — not ImmoGR evaluation
 - **OBSERVED:** 87 candidates, 19 detail pages, 2 kept, 0 new, 2 updated, 0 Serper calls, 2 Gemini calls. Direct sources yielded no new listings. Several preview rows were false positives due to a contact-route diagnostic bug.
 - **INFERRED:** Serper discovery is not configured or not invoked; provider key availability must be confirmed.
 - **NOT_RUN:** >=3 new/unique accepted listings, owner review, actual provider billing spend, successful user task outcome.
@@ -17,7 +19,7 @@ Historical ImmoFinder production runs are archive evidence only and do not estab
 
 # C131 P131.9 — Source-first replacement and live quality (2026-11-26)
 
-**Current-documentation clarification:** this file records evidence for the active ImmoFinder source-first programme. The canonical product rules remain R1–R14 in `TECHNICAL_SPECIFICATION.md`; this report does not redefine them.
+**Archive clarification:** the following C131/P131 records describe the retired ImmoFinder implementation. They are historical operational evidence only and must not be used as ImmoGR baselines, requirements, or acceptance results.
 
 Evidence is labeled **OBSERVED, INFERRED, and NOT_RUN**. No precision/recall or owner-confirmed quality claim is made without independent owner labels.
 
