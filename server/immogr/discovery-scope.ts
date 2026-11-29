@@ -1,5 +1,5 @@
-export type DiscoverySourceInput = { id: string; name: string; homepageUrl?: string; searchMode?: 'search_index' | 'public_index_only' | 'manual_or_feed' };
-export type DiscoverySourceScope = { id: string; name: string; host: string; searchMode: 'search_index' | 'public_index_only' | 'manual_or_feed' };
+export type DiscoverySourceInput = { id: string; name: string; homepageUrl?: string; };
+export type DiscoverySourceScope = { id: string; name: string; host: string; };
 export type DiscoverySourceScopeResult =
   | { ok: true; sources: DiscoverySourceScope[] }
   | { ok: false; error: string };
@@ -30,7 +30,7 @@ export function resolveDiscoverySourceScope(
     if (!source) return { ok: false, error: 'The selected source list contains an unknown source.' };
     const host = source.homepageUrl ? normalizedHost(source.homepageUrl) : null;
     if (!host) return { ok: false, error: 'A selected source is missing a valid homepage host: ' + source.name };
-    selected.push({ id: source.id, name: source.name, host, searchMode: source.searchMode || 'search_index' });
+    selected.push({ id: source.id, name: source.name, host });
   }
   return { ok: true, sources: selected };
 }
