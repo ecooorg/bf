@@ -1,5 +1,5 @@
 export type ParsedHtmlPage = {
-  title: string; description: string; canonicalUrl: string | null; text: string;
+  title: string; description: string; canonicalUrl: string | null; text: string; contentBlocks: string[];
   links: Array<{ text: string; url: string }>; jsonLd: unknown[];
   metadata?: Array<{ property: string; value: string; quote: string }>;
   microdata?: Array<{ property: string; value: string; quote: string }>;
@@ -46,9 +46,25 @@ export function parseImmoGRHtml(html:string,pageUrl:string):ParsedHtmlPage{
   const raw=match[2].trim();if(!raw||raw.length>250000||jsonLd.length>=30)continue;
   try{jsonLd.push(JSON.parse(decodeEntities(raw)));}catch{}
  }
- const bodyMatch=html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i),text=stripMarkup(bodyMatch?.[1]||html).slice(0,30000);
+ const bodyMatch=html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i),bodyHtml=bodyMatch?.[1]||html,text=stripMarkup(bodyHtml).slice(0,30000);
  const title=stripMarkup(titleMatch?.[1]||'').slice(0,300)||metaValue('og:title','twitter:title').slice(0,300);
- return {title,description:description.slice(0,1000),canonicalUrl,text,links,jsonLd,metadata,microdata};
+ // Preserve independent feed/listing blocks; locality matching must never join unrelated cards.
+ const blockCandidates:string[]=[];
+ const addBlocks=(pattern:RegExp)=>{for(const match of bodyHtml.matchAll(pattern)){const value=stripMarkup(match[2]);if(value.length>=40)blockCandidates.push(value.slice(0,5000));if(blockCandidates.length>=1500)break;}};
+ addBlocks(/<article\b[^>]*>([\s\S]*?)<\/article>/gi);
+ addBlocks(/<li\b[^>]*>([\s\S]*?)<\/li>/gi);
+ for(const match of bodyHtml.matchAll(/<([a-z][\w:-]*)\b([^>]*)>([\s\S]*?)<\/\1\s*>/gi)){
+  if(blockCandidates.length>=1500)break;
+  const marker=(attr('<x '+match[2]+'>','class')+' '+attr('<x '+match[2]+'>','id')).toLowerCase();
+  if(!/(card|listing|property|offer|result|post|feed|accommodation|entry|item|object)/.test(marker))continue;
+  const value=stripMarkup(match[3]);if(value.length>=40)blockCandidates.push(value.slice(0,5000));
+ }
+ const contentBlocks:string[]=[];
+ for(const value of blockCandidates.sort((a,b)=>a.length-b.length)){
+  if(contentBlocks.some(existing=>existing===value||existing.includes(value)||value.includes(existing)))continue;
+  contentBlocks.push(value);
+ }
+ return {title,description:description.slice(0,1000),canonicalUrl,text,contentBlocks:contentBlocks.slice(0,1000),links,jsonLd,metadata,microdata};
 }
 
 /** Prefer the original publication timestamp over a later modification timestamp. */
