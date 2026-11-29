@@ -57,7 +57,7 @@
 - Private Owner Prospect does not require proof of a three-year commitment; short-term CHF weekly/nightly offers qualify only when the monthly equivalent is <= CHF 2,000. Unknown price/currency/period remains review-only.
 - Public-page smoke checks use no Serper/Gemini calls and do not persist raw page content.
 
-- `public_index_only` sources produce visible unverified URL leads but are skipped by detail-page retrieval; the run journal records the reason and does not count these as fetch failures.
+- Every selected source is directly polled and eligible for public detail-page retrieval; no source-mode flag may skip a selected source. A cleared checkbox excludes that source from all requests.
 
 - After each completed page-acquisition run, the client persists a bounded, authenticated UI layout snapshot linked to the same runId; it captures Android/browser viewport metrics, scroll, filters, expanded sections and visible result-card geometry.
 - The snapshot can be retrieved by run ID, contains no raw HTML or listing-page text, and clearly distinguishes unavailable physical screenshots from structured layout evidence.
