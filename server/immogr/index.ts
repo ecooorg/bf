@@ -352,7 +352,63 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const manualOnlySourceIds = sourceScope.sources.filter((source) => source.searchMode === 'manual_or_feed').map((source) => source.id);
     const publicIndexOnlySourceIds = sourceScope.sources.filter((source) => source.searchMode === 'public_index_only').map((source) => source.id);
     if (!searchableSources.length) return res.status(200).json({success:true,status:'no_search_adapter',requestId:randomUUID(),leads:[],diagnostics:{reason:'Selected sources require a feed integration or manual capture; no public search-index adapter is configured.',sourceIds:sourceScope.sources.map((source)=>source.id),manualOnlySourceIds,searchableSourceIds:[]}});
-    if ((!searchClient || !searchModels.length) && !serperEnabled) return res.status(503).json({ success: false, code: 'DISCOVERY_PROVIDER_UNAVAILABLE', error: 'Neither the pooled Gemini search provider nor the Serper search provider is configured for ImmoGR.' });
+    const directPollStartedAt = Date.now();
+    const directPollSources = searchableSources.filter((source) => source.searchMode === 'search_index' && source.homepageUrl);
+    const directLeads: Array<{title:string;url:string;host:string;snippet:string;sourceId:string;sourceName:string}> = [];
+    const directPollOutcomes: Array<{sourceId:string;status:string;httpStatus?:number;reason?:string;links?:number}> = [];
+    let directCursor = 0;
+    const directWorker = async () => {
+      while (directCursor < directPollSources.length && directLeads.length < 100) {
+        const source = directPollSources[directCursor++];
+        let host = '';
+        try { host = new URL(source.homepageUrl || '').hostname.toLowerCase().replace(/^www\\./, ''); } catch { directPollOutcomes.push({sourceId:source.id,status:'invalid_homepage'}); continue; }
+        try {
+          const fetched = await fetchImmoGRPage(source.homepageUrl!, { allowedHosts: [host] });
+          if (fetched.ok === false) {
+            directPollOutcomes.push({sourceId:source.id,status:'failed',httpStatus:fetched.statusCode || undefined,reason:fetched.code});
+            continue;
+          }
+          const parsed = parseImmoGRHtml(fetched.page.html, fetched.page.finalUrl);
+          const localityTokens = selectedLocalities.map((item) => item.name.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase());
+          const rentalPattern = /wohnung|immobil|miet|rent|apartment|flat|chalet|ferien|holiday|house|haus|affitto|locazione/i;
+          let added = 0;
+          for (const link of parsed.links) {
+            if (directLeads.length >= 100) break;
+            let url: URL;
+            try { url = new URL(link.url, fetched.page.finalUrl); } catch { continue; }
+            const linkHost = url.hostname.toLowerCase().replace(/^www\\./,'');
+            if (url.protocol !== 'https:' || !(linkHost === host || linkHost.endsWith('.' + host))) continue;
+            const searchable = (String(link.text || '') + ' ' + url.pathname + ' ' + url.search).normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();
+            const localityMatch = localityTokens.some((token) => token.length > 2 && searchable.includes(token));
+            const rentalMatch = rentalPattern.test(searchable);
+            if (!localityMatch || !rentalMatch) continue;
+            url.hash = '';
+            if (directLeads.some((lead) => lead.url === url.toString())) continue;
+            directLeads.push({title:String(link.text || parsed.title || source.name).slice(0,180),url:url.toString(),host:linkHost,snippet:String(link.text || '').slice(0,500),sourceId:source.id,sourceName:source.name});
+            added++;
+          }
+          directPollOutcomes.push({sourceId:source.id,status:'retrieved',httpStatus:fetched.page.statusCode,links:added});
+        } catch (error) {
+          directPollOutcomes.push({sourceId:source.id,status:'failed',reason:String((error as Error)?.message || error).slice(0,120)});
+        }
+      }
+    };
+    await Promise.all(Array.from({length:Math.min(3,Math.max(1,directPollSources.length))},()=>directWorker()));
+    const directPollDurationMs = Date.now() - directPollStartedAt;
+    const requestId = randomUUID();
+    const startedAt = Date.now();
+    const attemptedModels: string[] = [];
+    const today = new Date().toISOString().slice(0, 10);
+    let result: Awaited<ReturnType<typeof fetchWebSearchDigest>> | null = directLeads.length
+      ? {status:'used',digest:directLeads.map((lead)=>lead.title+' '+lead.url).join('\\n').slice(0,12000),sources:directLeads.map((lead)=>({title:lead.title,url:lead.url})),queries:[],model:'direct_source_poll'}
+      : null;
+    let geminiStatus = searchClient && searchModels.length ? 'not_attempted' : 'not_configured';
+    let geminiReason: string | null = null;
+    let provider = directLeads.length ? 'direct_source_poll' : 'serper';
+    let serperPrimaryAttempted = false;
+    let serperFallbackAttempted = false;
+    let serperStatus = serperEnabled ? 'not_attempted' : 'not_configured';
+    let serperReason: string | null = null;
     const intent = category === 'direct_rental'
       ? 'specific apartment or house offered for long-term rental by a private owner, published monthly rent no higher than CHF 2,000, target-locality detail pages only'
       : 'specific seasonal or holiday apartment or chalet in a target locality, evidence of private ownership, direct property contact, potentially suitable for a long-term rental of three years or more; do not imply owner willingness';
@@ -371,8 +427,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     let serperStatus = serperEnabled ? 'not_attempted' : 'not_configured';
     let serperReason: string | null = null;
 
-    // Serper is the primary retrieval provider. Gemini is a fallback, not a prerequisite.
-    if (serperEnabled && searchableSources.length) {
+    // Retrieval order: direct source polling first, Serper second, Gemini Google Search last.
+    if (!result && serperEnabled && searchableSources.length) {
       serperPrimaryAttempted = true;
       const localityTerms = localityNames.join(' OR ');
       const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' ' + (userQuery ? '"' + userQuery.replace(/["\\]/g, ' ').slice(0, 120) + '" ' : '') + '(' + localityTerms + ') rental Graubuenden');
@@ -388,6 +444,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     }
 
     if ((!result || result.status !== 'used' || !result.sources?.length) && searchClient && searchModels.length && searchableSources.length) {
+      serperFallbackAttempted = serperPrimaryAttempted;
+      provider = 'gemini_google_search';
       result = await fetchWebSearchDigest({
         client: searchClient, models: searchModels, userText, today, timeoutMs: 18_000,
         maxAttempts: Math.min(2, searchModels.length), maxSources: 100,
@@ -433,8 +491,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       searchableSourceIds: searchableSources.map((source) => source.id), manualOnlySourceIds,
       selectedHosts: [...selectedHosts],
       provider, attemptedModels, successfulModel: result?.model || null,
-      providerStatus: result?.status || 'failed', geminiStatus, geminiReason,
-      serperPrimaryAttempted, serperFallbackAttempted, serperStatus, serperReason,
+      providerStatus: result?.status || 'failed', directPollStatus: directLeads.length ? 'used' : directPollOutcomes.some((item)=>item.status==='retrieved') ? 'no_matching_links' : 'failed',
+      directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollDurationMs, directPollOutcomes,
+      geminiStatus, geminiReason, serperPrimaryAttempted, serperFallbackAttempted, serperStatus, serperReason,
       reason: String(result?.reason || '').slice(0, 240), queryCount: result?.queries.length || 0,
       groundedSourceCount: candidateSources.length, acceptedCandidateCount: acceptedCandidates.length,
       rejectedOutsideSelectedHostCount: candidateDecisions.filter((item) => item.reason === 'outside_selected_source_domains').length,
@@ -456,7 +515,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       details: { selectedSourceIds: sourceScope.sources.map((source) => source.id), candidates: candidateDecisions },
     }).catch(() => {});
     if (!result || result.status !== 'used') {
-      return res.status(502).json({ success: false, code: 'DISCOVERY_LOOKUP_FAILED', error: 'Serper primary search and Gemini fallback did not return usable search results.', providerStatus: result?.status || 'failed', reason: result?.reason || geminiReason || serperReason || 'No grounded search results were returned.', requestId, diagnostics: diagnosticDetails });
+      const reason = result?.reason || geminiReason || serperReason || 'Direct source polling, Serper and Gemini returned no usable URLs.';
+      void recordApplicationLog({level:'warn',component:'immogr',event:'discovery_empty',requestId,message:'All ImmoGR discovery stages completed without candidate URLs',details:{...diagnosticDetails,reason:String(reason).slice(0,240)}}).catch(()=>{});
+      return res.json({success:true,status:'discovery_empty',category,localities:localityNames,localityIds,generatedAt:new Date().toISOString(),requestId,diagnostics:diagnosticDetails,leads:[],queries:[],listingAdmissionEnabled:false,pageAcquisitionPerformed:false,disclaimer:'No candidate URLs were found. Source and provider outcomes are shown for diagnosis; no listing was verified.'});
     }
     console.info('[ImmoGR] discovery completed', { requestId, ...diagnosticDetails });
     const leads = acceptedCandidates.slice(0, 100).map((source) => {
