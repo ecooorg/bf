@@ -430,3 +430,6 @@ test('ImmoGR normalizer refuses catalogue and informational pages as individual 
     assert.equal(result.rejectedCandidateCount,1,pageUrl);
   }
 });
+
+
+test('discovery evidence migration is additive and keeps snippets unverified',()=>{const sql=read('migrations/048_immogr_discovery_evidence.sql');assert.match(sql,/CREATE TABLE IF NOT EXISTS immogr_discovery_evidence/);assert.match(sql,/verification_state.*unverified/);assert.match(sql,/REFERENCES immogr_discovery_leads/);});
