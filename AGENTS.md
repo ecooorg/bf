@@ -134,6 +134,20 @@ This rule is higher priority than provider-order descriptions elsewhere in the r
 
 For the current source-testing period, direct discovery must poll every selected source, with no searchMode/eligibility exclusion. Start from each selected source homepage and traverse its public catalogue, category, search and feed links, and import URLs from public XML sitemaps and sitemap indexes. Current operational crawl ceiling: depth 10 and 5,000 fetched pages per selected source; the queue may hold 20,000 URLs per source. Every selected source is processed even if earlier sources produced many leads. Return pages only when an individual semantic content block mentions a selected locality; for feeds, retain only matching article/card/list-item blocks and never combine text from unrelated blocks. Discovery ignores rental wording, property type, offer segment, price, owner, availability and listing qualification. Public access, robots, URL safety, same-source boundaries and bounded resource protection remain mandatory; no authentication/paywall/CAPTCHA/access-control bypass. Results are unverified leads, never admitted listings. Defaults: Tschiertschen, all sources and both offer segments. Do not end this mode or restore strict filters/defaults until the Owner explicitly says so.
 
+### IMMOGR SEARCH TIME BUDGET — OWNER HARD RULE (2026-11-29)
+
+Every search must attempt every Owner-selected source on equal terms, with a hard end-to-end ceiling:
+- **Stage 1: maximum 180 seconds total.** Poll all selected sources in parallel. Each source receives up to 15 seconds of wall-clock time for its first polling attempt, including homepage, robots checks, sitemap and linked-page retrieval/parsing. Do not spend one source's unused time on another source before every selected source has had its first attempt.
+- **Stage 2: maximum 120 additional seconds.** Retry only sources whose Stage 1 outcome was a timeout. Distribute this retry budget fairly across all timed-out sources; do not starve any timed-out source because another is slow. Preserve all partial results from both attempts.
+- **Absolute search deadline: 300 seconds from search start.** The deadline includes queueing, source polling, retries and orchestration overhead. At the deadline, stop outstanding work, return available results and explicit per-source outcomes; never keep the request hanging.
+- Parallelism must be sized to the selected-source count so every selected source can receive its full 15-second first attempt within Stage 1's 180-second ceiling (for example, 32 sources require at least 3 concurrent source workers). A fixed low worker count must not silently leave later sources unpolled.
+- Every selected source must appear exactly once in the Stage 1 outcome ledger, including invalid/missing homepage cases. Record retrieved-with-locality-mentions, retrieved-no-locality-mentions, timeout, failed, or a similarly explicit terminal status. Stage 2 must separately record retry outcome.
+- A timeout is a bounded attempt, not permission to omit a source. Keep partial leads, snippets and provenance already obtained before timeout.
+- Per-source timers must cancel in-flight retrieval work (including fetch/body reads and robots checks) rather than merely racing a timer while background requests continue.
+- The three-minute and two-minute limits are hard caps, not estimates. Do not claim the rule is implemented until code, regression tests and deployed behavior enforce it.
+
+This rule supersedes any conflicting crawl duration, per-page-only timeout, fixed worker-count behavior, or unbounded traversal rule. It does not change the direct → Serper → Gemini provider order or authorize paid provider calls.
+
 ### G5 — Evidence honesty
 
 **MANDATORY SEARCH-RECENCY GATE — ImmoGR (Owner decision 2026-11-29)**
