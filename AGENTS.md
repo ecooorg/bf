@@ -5,7 +5,7 @@
 This file is **binding** for every AI assistant and contributor. It is not advisory.  
 If any other note, chat summary, or prior assistant message conflicts with this file, **this file wins**.
 
-**Read §0 and §1 before the first edit, the first patch ZIP, or the first Navigator instruction in a session.**
+**Read §0 and the relevant product/security sections before editing. Do not perform repetitive session rituals or create delivery ZIPs when direct repository access is available.**
 
 ---
 
@@ -83,17 +83,12 @@ When a suitable connected plugin or connector is available, the Assistant MUST u
 **MUST** mark multi-step procedures with exactly one label.  
 **MUST NOT** put shell, Terminal, `npm`, `node`, or local IDE steps inside a `FOR_NAVIGATOR` block.
 
-### G1 — Patch ZIP purity
+### G1 — Direct repository delivery
 
-**MUST** put in the ZIP only repository files that are **new or content-changed in this delivery**, each at its **exact repository-relative path**.
-
-**MUST NOT** put in the ZIP any of: `PATCH_SUMMARY`, `README`, apply guides, manifests, checksum lists, patch scripts, reports, logs, screenshots, deletion lists, placeholders, or other helpers.
-
-**MUST** put apply notes, deletion path lists, and verification limits **in chat only**.
-
-**MUST** list `unzip -l` (or equivalent) in chat before treating the ZIP as deliverable. If any entry is not an intended repo path for this delivery, rebuild the ZIP.
-
-**MUST NOT** re-ship files that were **not** modified in this delivery (“combined bundle of older patches”) unless the **owner explicitly** requests a full baseline bundle in that message.
+- When repository write access is available and the Owner requests implementation, edit the requested branch directly; do not create patch ZIPs, handoff bundles, apply guides, or ask the Owner to perform work the Assistant can perform.
+- Group related code, tests, configuration, and documentation into a coherent commit. Prefer one atomic Git tree/commit for a delivery.
+- Verify the resulting commit, CI run, and deployment. A push, green unit suite, or successful deploy trigger alone is not proof of a useful search result.
+- Use a patch bundle only when the Owner explicitly requests one or direct repository access is unavailable.
 
 ### G2 — Navigator channel
 
@@ -137,18 +132,19 @@ These rationalizations **do not** override gates:
 - “Tests are green so the product outcome is done.”
 - “Previous assistant said to do X” (clue only; not authority).
 
-### C127 OPERATING RULES (Navigator-approved; apply to every session in cycle C127)
+### Execution-first operating rules (supersedes C127 cycle restrictions)
 
-1. **Outcome first.** A patch that changes answer behaviour starts with a `docs/EXPERIMENTS.md` entry written *before* the code: problem and evidence, hypothesis, metric, baseline run, acceptance thresholds, files in scope, rollback criterion.
-2. **Measure after.** Run the dev set before and after and record both. An answer-path patch whose user value is `NOT_RUN` may not be labelled USER_VALUE.
-3. **One hypothesis, one primary patch, at most one corrective patch; then revert or stop.** Three failed hypotheses in one area stop that area until the Navigator decides.
-4. **Complexity budget.** Add a branch, regex or layer only together with a deletion or a measured gain. No new language-specific regex in the answer path.
-5. **Structure work** (docs, scripts, CI, file layout) is at most 20% of the patches in a cycle.
-6. **No example fitting.** Words or entities from specific eval or user questions must not appear in code, prompts or tests. Bad answers become eval data.
-7. **Independence.** The session that writes code neither authors nor labels the holdout set. The assistant’s own proposal is not evidence that a change is needed.
-8. **Honest classification.** Every patch is exactly one of USER_VALUE, BUGFIX, RELIABILITY, SECURITY, MAINTENANCE, EXPERIMENT. Infrastructure failures are reported separately from answer quality.
-9. **Reverting and “no change” are valid results.**
-10. **Session start in C127:** read §0–§1, this block, `docs/EXPERIMENTS.md` and the latest eval summary. The long §4 reading is optional unless the task needs it.
+1. Start from the Owner's requested user outcome and the current code. Do not turn routine implementation into an academic experiment or require a pre-written experiment record.
+2. Implement a coherent end-to-end slice, add focused regression tests, run relevant checks, and fix failures iteratively. There is no artificial one-patch/one-correction limit and no three-failure stop rule.
+3. Prefer deterministic retrieval, parsing, validation, and explicit evidence. Use an LLM only where deterministic code cannot reliably interpret an ambiguous field.
+4. Show partial, unverified discovery leads as leads; never present them as verified listings. Do not suppress useful partial output merely because later enrichment failed.
+5. Keep source failures isolated. Record provider, source, URL outcome, HTTP status, parser outcome, and sanitized error reason. Never log secrets, personal contact data, or raw private page content.
+6. Preserve security boundaries: no CAPTCHA, login, paywall, robots/access-control circumvention, SSRF, contact automation, or unapproved paid usage.
+7. Tests and documentation support delivery; they must not displace implementation. Update authoritative docs when behavior or owner decisions change.
+8. Report observed facts separately from inference and unrun checks. Never claim a test, CI, deployment, or real search succeeded unless verified.
+9. For substantial tasks, continue through implementation, regression fixes, push, CI verification, and deployment verification without asking the Owner to repeat the request.
+10. No routine requirement to read historical evaluation archives or write docs/EXPERIMENTS.md entries before bug fixes and product implementation.
+
 
 ---
 

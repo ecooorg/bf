@@ -8,7 +8,7 @@
 - Adding a source requires technical metadata and an adapter or generic retrieval path.
 
 ## Search engine
-- Search accepts the selected locality scope and searches the configured source inventory.
+- Search accepts any selection from the final 45 owner-defined localities and the configured source inventory. Chur is included in the same selector.
 - Retrieval records requested/final URL, HTTP status, content type, response size, timing and content fingerprint.
 - The engine supports ordinary HTML and structured data, with a generic parser fallback and source-specific adapters where useful.
 - Search results are deduplicated and linked to source provenance.
@@ -40,3 +40,6 @@
 - Every admitted fact carries page-level evidence.
 - At least three consecutive full runs complete without data corruption, duplicate promotion or uncontrolled provider spend.
 - Practical usefulness is confirmed from actual unique results before the search is described as accepted.
+
+- Serper is attempted before Gemini when its key is configured; provider failure is isolated and surfaced with an explicit reason.
+- A discovery/provider failure must not erase leads already discovered or successful page results from other sources.

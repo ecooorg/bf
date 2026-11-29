@@ -115,7 +115,7 @@ export function normalizeImmoGRListingAnalysis(raw: Record<string, unknown>, con
    const containsPersonalContact = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i.test(quote)
     || /(?:\+41|0041|0[1-9][0-9])[\s()./-]*[0-9]{2,3}[\s()./-]*[0-9]{2,3}[\s()./-]*[0-9]{2,4}/i.test(quote)
     || /\b(?:herr|frau|mr|mrs|ms)\s+[\p{Lu}][\p{L}'-]+/u.test(quote);
-   if (!field || quote.length < 8 || containsPersonalContact || !pageText.includes(normalizeEvidenceText(quote)) || !quoteSupports(field, record[field], quote)) return [];
+   if (!field || quote.length < 8 || containsPersonalContact || !normalizeEvidenceText(pageText).includes(normalizeEvidenceText(quote)) || !quoteSupports(field, record[field], quote)) return [];
    return [{ field, quote }];
   });
   const hasEvidence = (field: string) => evidence.some((entry) => entry.field === field);

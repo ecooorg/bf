@@ -111,3 +111,12 @@ test('remote URL Context UI is available for registered sources and keeps result
  assert.match(ui, /Needs review · URL Context/);
  assert.match(ui, /not saved automatically/);
 });
+
+
+test('evidence quote matching is case-insensitive and whitespace-normalized', () => {
+ const mixedCasePage = "2.5 ZIMMER WOHNUNG IN CHUR. NETTOMIETE CHF 1'850 PRO MONAT. FREI AB 1. DEZEMBER 2026. 2.5 ZIMMER, 64 M².";
+ const result = normalizeImmoGRListingAnalysis(good, { pageUrl, sourceHost: 'portal.example.ch', pageText: mixedCasePage, category: 'direct_rental', localities, allowedLinks: [] });
+ assert.equal(result.candidates.length, 1);
+ assert.ok(result.candidates[0].evidence.length >= 7);
+ assert.equal(result.candidates[0].priceAmount, 1850);
+});

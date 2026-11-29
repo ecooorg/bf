@@ -356,9 +356,31 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const attemptedModels: string[] = [];
     const today = new Date().toISOString().slice(0, 10);
     let result: Awaited<ReturnType<typeof fetchWebSearchDigest>> | null = null;
-    let geminiStatus = 'not_configured';
+    let geminiStatus = searchClient && searchModels.length ? 'not_needed' : 'not_configured';
     let geminiReason: string | null = null;
-    if (searchClient && searchModels.length) {
+    let provider = serperEnabled ? 'serper' : 'gemini_google_search';
+    let serperPrimaryAttempted = false;
+    let serperFallbackAttempted = false;
+    let serperStatus = serperEnabled ? 'not_attempted' : 'not_configured';
+    let serperReason: string | null = null;
+
+    // Serper is the primary retrieval provider. Gemini is a fallback, not a prerequisite.
+    if (serperEnabled) {
+      serperPrimaryAttempted = true;
+      const localityTerms = localityNames.join(' OR ');
+      const extraQueries = sourceScope.sources.map((source) => 'site:' + source.host + ' (' + localityTerms + ') apartment house rental Graubuenden');
+      const primary = await fetchSerperDigestMulti({
+        apiKey: process.env.SERPER_API_KEY as string,
+        userText, today, timeoutMs: 25_000, num: 10,
+        fetchPages: false, maxPages: 1, extraQueries,
+        maxQueries: Math.min(29, sourceScope.sources.length), maxSources: 100, extraQueriesFirst: true,
+      });
+      serperStatus = primary.status;
+      serperReason = primary.reason || null;
+      if (primary.status === 'used') result = primary;
+    }
+
+    if ((!result || result.status !== 'used') && searchClient && searchModels.length) {
       result = await fetchWebSearchDigest({
         client: searchClient, models: searchModels, userText, today, timeoutMs: 18_000,
         maxAttempts: Math.min(2, searchModels.length), maxSources: 100,
@@ -366,28 +388,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       });
       geminiStatus = result.status;
       geminiReason = result.reason || null;
+      if (result.status === 'used') provider = 'gemini_google_search';
     }
-    let provider = 'gemini_google_search';
-    let serperFallbackAttempted = false;
-    let serperStatus = serperEnabled ? 'not_needed' : 'not_configured';
-    let serperReason: string | null = null;
-    if ((!result || result.status !== 'used') && serperEnabled) {
-      serperFallbackAttempted = true;
-      const localityTerms = localityNames.join(' OR ');
-      const extraQueries = sourceScope.sources.map((source) => 'site:' + source.host + ' (' + localityTerms + ') apartment house rental Graubuenden');
-      const fallback = await fetchSerperDigestMulti({
-        apiKey: process.env.SERPER_API_KEY as string,
-        userText, today, timeoutMs: 25_000, num: 10,
-        fetchPages: false, maxPages: 1, extraQueries,
-        maxQueries: Math.min(29, sourceScope.sources.length), maxSources: 100, extraQueriesFirst: true,
-      });
-      serperStatus = fallback.status;
-      serperReason = fallback.reason || null;
-      if (fallback.status === 'used') {
-        result = fallback;
-        provider = 'serper';
-      }
-    }
+
     const durationMs = Date.now() - startedAt;
     const candidateSources = result?.sources || [];
     const selectedHosts = new Set(sourceScope.sources.map((source) => source.host));
@@ -423,7 +426,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       selectedHosts: [...selectedHosts],
       provider, attemptedModels, successfulModel: result?.model || null,
       providerStatus: result?.status || 'failed', geminiStatus, geminiReason,
-      serperFallbackAttempted, serperStatus, serperReason,
+      serperPrimaryAttempted, serperFallbackAttempted, serperStatus, serperReason,
       reason: String(result?.reason || '').slice(0, 240), queryCount: result?.queries.length || 0,
       groundedSourceCount: candidateSources.length, acceptedCandidateCount: acceptedCandidates.length,
       rejectedOutsideSelectedHostCount: candidateDecisions.filter((item) => item.reason === 'outside_selected_source_domains').length,
@@ -445,7 +448,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       details: { selectedSourceIds: sourceScope.sources.map((source) => source.id), candidates: candidateDecisions },
     }).catch(() => {});
     if (!result || result.status !== 'used') {
-      return res.status(502).json({ success: false, code: 'DISCOVERY_LOOKUP_FAILED', error: 'Gemini and Serper did not return usable search results.', providerStatus: result?.status || 'failed', reason: result?.reason || geminiReason || serperReason || 'No grounded search results were returned.', requestId, diagnostics: diagnosticDetails });
+      return res.status(502).json({ success: false, code: 'DISCOVERY_LOOKUP_FAILED', error: 'Serper primary search and Gemini fallback did not return usable search results.', providerStatus: result?.status || 'failed', reason: result?.reason || geminiReason || serperReason || 'No grounded search results were returned.', requestId, diagnostics: diagnosticDetails });
     }
     console.info('[ImmoGR] discovery completed', { requestId, ...diagnosticDetails });
     const leads = acceptedCandidates.slice(0, 100).map((source) => {

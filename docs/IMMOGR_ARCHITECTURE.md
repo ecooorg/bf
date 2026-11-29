@@ -14,7 +14,7 @@ ImmoGR is a clean implementation. Its business logic, adapters, configuration, p
 - Database: new immogr_* tables and migrations only; never immofinder_*.
 
 ## Pipeline boundaries
-1. **Discovery:** identify candidate URLs from search providers. Current implementation uses Gemini Google Search grounding and returns URL leads only; it does not fetch or persist source pages. The owner-approved next search pilot is Serper-first, with discovery cards emitted immediately as unverified results; this is a target change, not a claim about the current runtime. A snippet is only a URL-discovery hint.
+1. **Discovery:** Serper is the primary search provider when configured; Gemini Google Search is a fallback. Search results are URL-discovery leads only and remain visibly unverified. Provider request/status/reason, selected source scope, rejected URLs, duplicates, and query counts are recorded. A snippet is never listing evidence.
 2. **Page acquisition:** fetch the final URL and capture status, headers, content type, redirects, timing, and response metadata. Apply transport-security and resource limits.
 3. **Page representation:** retain separate blocks for page metadata, JSON-LD/structured data, the primary listing, related listings, navigation, footer, and unrelated content.
 4. **Source adapters:** source-specific parsers are written from scratch. They normalize the source's listing shape without coupling domain rules to page layout.
@@ -33,7 +33,7 @@ ImmoGR is a clean implementation. Its business logic, adapters, configuration, p
 - Sources are represented by technical metadata and evaluated through the same acquisition and quality pipeline.
 
 ## Search pipeline
-The authenticated search endpoint runs a complete bounded pipeline: source-scoped URL discovery, public-page retrieval, redirect and DNS target validation, HTML/JSON-LD parsing, evidence-backed listing interpretation, deterministic qualification, deduplication and persistence. Each run records provider diagnostics, page outcomes, content fingerprints and listing evidence. The UI displays extracted facts and quotes for review; candidate qualification is not a claim of current availability.
+The authenticated search endpoint runs a bounded pipeline: source-scoped URL discovery, public-page retrieval, redirect and DNS target validation, HTML/JSON-LD parsing, evidence-backed listing interpretation, deterministic qualification, deduplication and persistence. Serper discovery runs first when configured; Gemini is a fallback for discovery and an optional interpretation layer. Each fetched page is parsed before model interpretation. Each run records provider diagnostics, page outcomes, content fingerprints and listing evidence. The UI displays extracted facts and quotes for review; candidate qualification is not a claim of current availability.
 
 The first implementation is intentionally bounded to a small number of pages per run and low concurrency. Increase volume only after real-page tests establish extraction quality and service stability. A scheduler is a later stage.
 

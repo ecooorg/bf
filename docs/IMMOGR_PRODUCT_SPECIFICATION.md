@@ -37,7 +37,7 @@ The search engine discovers candidate URLs, retrieves bounded pages, parses stru
 7. The interface distinguishes verified facts, inferences, unknowns, and human-reviewed decisions.
 
 ## Geography
-Use one canonical, versioned list of the 44 target communes, with official IDs, current names, aliases, historic names, language variants, and postcode mappings. The list must be sourced from authoritative public records before live search; do not infer it from old ImmoFinder configuration.
+The final owner-approved scope is exactly 45 target localities in Graubünden, including Chur in the same unified selector. The canonical runtime/configuration/seed list is server/immogr/localities.ts, config/immogr/localities.csv, and migrations 033/035. Do not split Chur into a separate UI mode or change this scope without a new owner decision.
 
 ## User outcomes
 The user can review concrete rental opportunities and credible private-owner prospects, understand why each result passed, inspect original evidence, and decide independently whether to contact the owner.

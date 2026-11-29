@@ -48,3 +48,8 @@ The Owner supersedes D-IMMOGR-009 and D-IMMOGR-015 for user-facing selection. Ch
 ## D-IMMOGR-020 — Provider-free operational diagnostics (2026-11-29)
 
 The Owner authorizes repurposing the existing `biforge-control` integration for ImmoGR diagnostics only. The initial implementation is manual-triggered and provider-free, limited to health/build identity, source/config validation, parser/test outcomes, event counters, and sanitized error codes. It must not publish listing contents, personal/contact data, raw page text, secrets, provider queries/results, or encrypted listing snapshots. Scheduled operation and paid Serper/Gemini calls require separate explicit approval. Verify app identity and least-privilege permissions before enabling repository writes.
+
+
+## D-IMMOGR-021 — Final 45-locality scope confirmed (2026-11-29)
+
+The Owner confirms the target scope is exactly 45 localities, with Chur included as one of the 45 in the same unified locality selector. This supersedes any older prose referring to 44 targets plus a separate Chur mode. Keep the existing 45 canonical runtime entries and seed data aligned; do not reopen the count decision.
