@@ -90,14 +90,16 @@ test('ImmoGR is the only active property-search entry and its live search uses t
   assert.doesNotMatch(server, /registerImmoFinderRoutes|callImmoLlm|stopImmoFinderWorker/);
 });
 
-test('ImmoFinder is retired at the API boundary and cannot be restarted by old workflows', () => {
+test('ImmoFinder executable runtime and restore workflows are physically absent', () => {
   const server = read('server.ts');
   const main = read('src/main.tsx');
-  assert.match(server, /IMMOFINDER_RETIRED/);
-  assert.match(server, /\/api\/immofinder/);
-  assert.match(main, /ImmoFinder is permanently retired/);
+  assert.doesNotMatch(server, /IMMOFINDER|immofinder/i);
+  assert.doesNotMatch(main, /IMMOFINDER|immofinder/i);
+  for (const legacyPath of ['server/immofinderRoutes.ts', 'server/immofinder', 'src/ImmoFinder.tsx', 'src/ImmoFinderSettings.tsx', 'config/immofinder.json']) {
+    assert.equal(existsSync(path.join(root, legacyPath)), false, legacyPath + ' must be absent');
+  }
   for (const workflow of ['immofinder-cron.yml', 'immofinder-diagnostics-poll.yml', 'immofinder-health.yml', 'restore-immofinder-routes.yml', 'ci-data-minimal.yml']) {
-    assert.equal(existsSync(path.join(root, '.github/workflows', workflow)), false, workflow + ' must be retired');
+    assert.equal(existsSync(path.join(root, '.github/workflows', workflow)), false, workflow + ' must remain absent');
   }
 });
 
@@ -111,12 +113,14 @@ test('ImmoGR namespace is independent of legacy ImmoFinder modules and storage',
   assert.ok(config.sources.every((source) => source.status !== 'active'));
 });
 
-test('ImmoGR runtime excludes archived ImmoFinder modules and migrations', () => {
+test('ImmoGR runtime has no retired ImmoFinder migration files or executable modules', () => {
   const migrationRunner = read('scripts/migrate.mjs');
-  assert.match(migrationRunner, /isRetiredImmoFinderMigration/);
-  assert.match(migrationRunner, /archived ImmoFinder migrations excluded/);
-  const serverBuild = JSON.parse(read('tsconfig.server.json'));
-  assert.ok(serverBuild.exclude.includes('server/immofinder/**'));
-  assert.ok(serverBuild.exclude.includes('server/immofinder*.ts'));
-  assert.ok(serverBuild.exclude.includes('src/immoCard.ts'));
+  assert.match(migrationRunner, /const files = allFiles;/);
+  assert.doesNotMatch(migrationRunner, /isRetiredImmoFinderMigration|immofinder/i);
+  const migrations = readdirSync(path.join(root, 'migrations'));
+  assert.equal(migrations.some((name) => /^0(2[0-9]|30)_immofinder/i.test(name)), false);
+  assert.equal(migrations.some((name) => /immofinder/i.test(name)), false);
+  for (const legacyPath of ['server/immofinder', 'server/immofinderRoutes.ts', 'src/immoCard.ts']) {
+    assert.equal(existsSync(path.join(root, legacyPath)), false, legacyPath + ' must be absent');
+  }
 });

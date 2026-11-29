@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { extractSchemaFactsFromJsonLd, normalizeLocalityLabel } from '../src/immogr/local-schema.ts';
 
 const read = (file) => readFileSync(new URL('../' + file, import.meta.url), 'utf8');
@@ -58,12 +58,13 @@ test('ImmoGR admission data model enforces evidence and explicit unknown owner s
   assert.match(sql, /canonical_url text not null unique/);
 });
 
-test('active migration runner quarantines only historical ImmoFinder migrations', () => {
+test('active migration runner applies the complete current migration directory', () => {
   const runner = read('scripts/migrate.mjs');
-  assert.match(runner, /isRetiredImmoFinderMigration/);
-  assert.match(runner, /0\(\?:2\[0-9\]\|30\)_immofinder/);
-  assert.doesNotMatch(runner, /immogr_/);
-  assert.match(runner, /allFiles\.filter\(\(file\) => !isRetiredImmoFinderMigration\(file\)\)/);
+  assert.match(runner, /const files = allFiles;/);
+  assert.doesNotMatch(runner, /isRetiredImmoFinderMigration|immofinder/i);
+  const migrations = readdirSync(new URL('../migrations/', import.meta.url));
+  assert.equal(migrations.some((name) => /immofinder/i.test(name)), false);
+  assert.equal(migrations.some((name) => /^0(2[0-9]|30)_/.test(name)), false);
 });
 
 test('owner-defined ImmoGR locality catalogue contains two groups of 22 plus standalone Chur', async () => {

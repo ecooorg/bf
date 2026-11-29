@@ -58,14 +58,16 @@ test('P126.19 safeDetails does not turn undefined into the string undefined', ()
 });
 
 
-test('ImmoFinder diagnostics, database snapshots, and automation are permanently retired', () => {
+test('ImmoFinder runtime, restore artifacts and diagnostic snapshots are absent', () => {
   const server = read('server.ts');
   const main = read('src/main.tsx');
-  assert.match(server, /IMMOFINDER_RETIRED/);
-  assert.doesNotMatch(server, /registerImmoFinderRoutes|stopImmoFinderWorker/);
-  assert.match(main, /ImmoFinder is permanently retired/);
+  assert.doesNotMatch(server, /IMMOFINDER|immofinder/i);
+  assert.doesNotMatch(main, /IMMOFINDER|immofinder/i);
+  for (const legacyPath of ['server/immofinderRoutes.ts', 'server/immofinder', 'src/ImmoFinder.tsx', 'src/ImmoFinderSettings.tsx', 'config/immofinder.json']) {
+    assert.equal(existsSync(path.join(root, legacyPath)), false, legacyPath + ' must be absent');
+  }
   for (const workflow of ['immofinder-cron.yml', 'immofinder-diagnostics-poll.yml', 'immofinder-health.yml', 'restore-immofinder-routes.yml', 'ci-data-minimal.yml']) {
-    assert.equal(existsSync(path.join(root, '.github/workflows', workflow)), false, workflow + ' must remain retired');
+    assert.equal(existsSync(path.join(root, '.github/workflows', workflow)), false, workflow + ' must remain absent');
   }
   assert.doesNotMatch(read('server/allLogs.ts'), /exportRepairSnapshot|immofinder\/listings/);
 });
@@ -92,13 +94,15 @@ test('Google service-account JSON is classified as secret in diagnostics', () =>
   assert.match(redaction, /CREDENTIALS_JSON/);
 });
 
-test('migration health check excludes archived ImmoFinder migrations exactly like the runner', () => {
+test('migration health check and runner use the same complete active migration inventory', () => {
   const diagnostics = read('server/projectDiagnostics.ts');
   const runner = read('scripts/migrate.mjs');
-  assert.match(diagnostics, /isRetiredImmoFinderMigration/);
-  assert.match(diagnostics, /activeOnDisk = onDisk\.filter\(\(file\) => !isRetiredImmoFinderMigration\(file\)\)/);
-  assert.match(diagnostics, /archived ImmoFinder excluded/);
-  assert.match(runner, /isRetiredImmoFinderMigration/);
+  assert.match(diagnostics, /const activeOnDisk = onDisk;/);
+  assert.match(diagnostics, /const pending = activeOnDisk\.filter/);
+  assert.match(runner, /const files = allFiles;/);
+  assert.doesNotMatch(diagnostics + runner, /isRetiredImmoFinderMigration|archived ImmoFinder excluded/i);
+  const migrations = readdirSync(path.join(root, 'migrations'));
+  assert.equal(migrations.some((name) => /immofinder/i.test(name)), false);
 });
 
 
