@@ -961,7 +961,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           await emitRunEvent('detail_links_discovered',{sourceId:source.id,catalogueUrl:page.finalUrl,count:queuedFromCatalog,queuedTotal:leads.length});
           continue;
         }
-        const hasStructuredListingData=parsedPage.jsonLd.some((item:any)=>/RealEstateListing|Apartment|House|Accommodation|ItemList/i.test(JSON.stringify(item)));
+        const hasStructuredListingData=parsedPage.jsonLd.some((item:any)=>/RealEstateListing|Apartment|House|Accommodation|ItemList/i.test(JSON.stringify(item)))||extractImmoGRStructuredLocalityBlocks(parsedPage.jsonLd||[],selectedLocalityNames,100).length>0;
         if(isImmoGRCatalogPageUrl(page.finalUrl)&&!hasStructuredListingData){
           pageResults.push({url:lead.url,finalUrl:page.finalUrl,status:'catalog_without_detail_links',sourceId:source.id,detailLinksDiscovered:0});
           await emitRunEvent('catalog_skipped',{sourceId:source.id,reason:'no_locality_matched_detail_links',url:page.finalUrl});
