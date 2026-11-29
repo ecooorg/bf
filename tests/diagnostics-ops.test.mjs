@@ -106,13 +106,13 @@ test('Repository workflows are manual-only and cannot start on pushes, PRs or sc
   const workflowFiles = readdirSync(workflowDir).filter((name) => name.endsWith('.yml') || name.endsWith('.yaml'));
   assert.ok(workflowFiles.length > 0, 'workflow inventory must not be empty');
   for (const name of workflowFiles) {
-    const lines = readFileSync(path.join(workflowDir, name), 'utf8').split('\\n');
+    const lines = readFileSync(path.join(workflowDir, name), 'utf8').split(String.fromCharCode(10));
     const onIndex = lines.findIndex((line) => line.trim() === 'on:');
     assert.notEqual(onIndex, -1, name + ' must declare workflow triggers');
     const events = [];
-    for (let i = onIndex + 1; i < lines.length; i += 1) {
-      const line = lines[i];
-      if (line.trim() && !line.startsWith(' ') && !line.startsWith('\\t')) break;
+    for (let lineIndex = onIndex + 1; lineIndex < lines.length; lineIndex += 1) {
+      const line = lines[lineIndex];
+      if (line.trim() && line.charAt(0) !== ' ' && line.charAt(0) !== String.fromCharCode(9)) break;
       const match = line.match(new RegExp('^  ([A-Za-z0-9_-]+):$'));
       if (match) events.push(match[1]);
     }
