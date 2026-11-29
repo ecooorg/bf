@@ -387,6 +387,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const timer=setTimeout(()=>controller.abort(),budget);
       let matchingPages=0,linksQueued=0,firstHttpStatus:number|undefined,failureReason:string|undefined;
       const homepage=new URL(source.homepageUrl);
+      const crawlUrlKey=(value:string)=>{const url=new URL(value);url.hash='';url.pathname=url.pathname.replace(/^\\/(?:de|fr|it|en)(?=\\/)/i,'');url.searchParams.delete('lang');url.searchParams.delete('language');return url.toString();};
+      const localePriority=(value:string)=>{try{const path=new URL(value).pathname;if(/^\\/de(?:\\/|$)/i.test(path))return 2;if(/^\\/(?:fr|it|en)(?:\\/|$)/i.test(path))return -1;return 1;}catch{return 0;}};
       let queue:Array<{url:string;depth:number}>=[];
       let visited=new Set<string>();
       let pagesVisited=0;
@@ -395,6 +397,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const saved=await statePool.query('SELECT queue,visited,pages_visited FROM immogr_source_crawl_state WHERE session_id=$1 AND source_id=$2',[requestId,scope.id]);
         if(saved.rows.length){queue=Array.isArray(saved.rows[0].queue)?saved.rows[0].queue:[];visited=new Set(Array.isArray(saved.rows[0].visited)?saved.rows[0].visited:[]);pagesVisited=Number(saved.rows[0].pages_visited)||0;}
       } catch(error) { console.warn('[ImmoGR] crawl checkpoint read failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
+      if(queue.length){queue.sort((a,b)=>localePriority(b.url)-localePriority(a.url));const queueKeys=new Set<string>();queue=queue.filter(item=>{const key=crawlUrlKey(item.url);if(visited.has(key)||visited.has(item.url)||queueKeys.has(key))return false;queueKeys.add(key);return true;});}
       if(!queue.length&&pagesVisited===0){
         const slug=(name:string)=>name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
         const seeds=[...new Set([...(source.searchUrlTemplates||[]).flatMap(template=>localityNames.map(name=>template.replaceAll('{slug}',slug(name)))),...localityIds.flatMap(id=>source.searchUrlTemplatesByLocality?.[String(id)]||[])])];
@@ -410,8 +413,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             if(pageUrl.protocol!=='https:'||pageUrl.username||pageUrl.password||!(pageHost===host||pageHost.endsWith('.'+host)))continue;
             pageUrl.hash='';
           }catch{continue;}
-          const key=pageUrl.toString();
-          if(visited.has(key))continue;
+          const requestedUrl=pageUrl.toString();
+          const key=crawlUrlKey(requestedUrl);
+          if(visited.has(key)||visited.has(requestedUrl))continue;
           try{
             const fetched=await fetchImmoGRPage(key,{allowedHosts:[host],signal:controller.signal,timeoutMs:Math.min(12_000,Math.max(1000,hardDeadlineAt-Date.now()))});
             if(fetched.ok===false){if(controller.signal.aborted){queue.unshift(item);break;}visited.add(key);failureReason ||= fetched.code;continue;}
@@ -420,7 +424,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
               const sitemapUrls=extractImmoGRSitemapUrls(fetched.page.html,host,20000);
               for(const sitemapUrl of sitemapUrls){
                 if(queue.length>=20000)break;
-                if(!visited.has(sitemapUrl)&&!queue.some((entry)=>entry.url===sitemapUrl)){queue.push({url:sitemapUrl,depth:item.depth+1});linksQueued++;}
+                if(!visited.has(crawlUrlKey(sitemapUrl))&&!queue.some((entry)=>crawlUrlKey(entry.url)===crawlUrlKey(sitemapUrl))){queue.push({url:sitemapUrl,depth:item.depth+1});linksQueued++;}
               }
               continue;
             }
@@ -438,14 +442,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
                 directLeads.push({title:String(relevantBlocks[0]?.slice(0,180)||parsed.title||source.name).slice(0,180),url:resultUrl.toString(),host,snippet:String(matchedText||parsed.title+' '+parsed.description).slice(0,900),sourceId:source.id,sourceName:source.name});
               }
             }
-            if(item.depth<10)for(const link of parsed.links.sort((a,b)=>{const score=(u:string,t:string)=>/mieten|rent|rental|immobilien|search|suchen|graubuenden|ort-|location|treffer/i.test(u+' '+t)?1:0;return score(b.url,b.text)-score(a.url,a.text);})) {
+            if(item.depth<10)for(const link of parsed.links.sort((a,b)=>{const score=(u:string,t:string)=>((/mieten|rent|rental|immobilien|search|suchen|graubuenden|ort-|location|treffer/i.test(u+' '+t))?3:0)+localePriority(u);return score(b.url,b.text)-score(a.url,a.text);})) {
               if(queue.length>=20000||controller.signal.aborted)break;
               try{
                 const next=new URL(link.url,fetched.page.finalUrl),nextHost=next.hostname.toLowerCase().replace(/^www\./,'');
                 if(next.protocol!=='https:'||next.username||next.password||!(nextHost===host||nextHost.endsWith('.'+host)))continue;
                 next.hash='';
-                const nextUrl=next.toString();
-                if(!visited.has(nextUrl)&&!queue.some((entry)=>entry.url===nextUrl)){queue.push({url:nextUrl,depth:item.depth+1});linksQueued++;}
+                const nextUrl=next.toString(),nextKey=crawlUrlKey(nextUrl);
+                if(!visited.has(nextKey)&&!visited.has(nextUrl)&&!queue.some((entry)=>crawlUrlKey(entry.url)===nextKey)){queue.push({url:nextUrl,depth:item.depth+1});linksQueued++;}
               }catch{/* Ignore malformed or out-of-scope links. */}
             }
           }catch(error){if(controller.signal.aborted)queue.unshift(item);failureReason ||= String((error as Error)?.message||error).slice(0,120);if(controller.signal.aborted)break;}
