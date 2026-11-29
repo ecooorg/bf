@@ -389,6 +389,18 @@ test('ImmoGR migration backfills historical rental cards from UI snapshots witho
   assert.match(migration, /on conflict \(canonical_url\)/);
 });
 
+test('ImmoGR migration retires saved catalogue false positives and feed excludes rejected records', () => {
+  const migration=read('migrations/044_immogr_reject_catalogue_false_positives.sql').toLowerCase();
+  const routes=read('server/immogr/index.ts');
+  assert.match(migration,/update immogr_listings/);
+  assert.match(migration,/qualification_state = 'rejected'/);
+  assert.match(migration,/realadvisor/);
+  assert.match(migration,/homegate/);
+  assert.match(migration,/immoscout24/);
+  assert.match(migration,/graubuenden/);
+  assert.match(routes,/l\\.qualification_state <> 'rejected'/);
+});
+
 test('ImmoGR recognizes locality-specific and canton-wide rental catalogues', () => {
   for (const url of [
     'https://realadvisor.ch/de/mieten/7000-chur/wohnung',
