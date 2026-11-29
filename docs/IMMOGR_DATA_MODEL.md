@@ -58,3 +58,9 @@ Migration `040_immogr_listing_dedup_freshness.sql` adds `dedup_key`, `last_check
 
 ## UI layout diagnostics
 immogr_ui_snapshots stores one bounded JSON layout snapshot per search run (run_id is both primary key and foreign key to immogr_runs). The payload records browser viewport/device metrics, scroll and overflow, selected filters, expanded UI sections, and visible card geometry. It excludes raw HTML, page text and contact values. The row is deleted only with its parent run; snapshots are available through authenticated run-scoped API endpoints.
+
+
+## Discovery and resumable crawl (2026-11-29)
+- `immogr_discovery_sessions`: Owner-initiated selected locality/source scope, continuation state and sanitized discovery diagnostics.
+- `immogr_source_crawl_state`: per-session/source pending URL queue, visited URLs and page count for resumable bounded crawling.
+- `immogr_discovery_leads`: unverified URL/snippet records with source/locality/stage provenance. Snippet quotes are discovery evidence only; they do not become listing evidence without public-page retrieval and independent validation.
