@@ -1,5 +1,5 @@
 ## 2026-11-29 — ImmoGR audit recommendations 1–7
-- **CHANGE:** Separate unverified discovery leads/snippets from listing rows; add page-type/locality admission, structured catalogue handling, observed locality seeds, prioritized traversal, persistent crawl checkpoints, provider-free continuation and diagnostics.
+- **CHANGE:** Separate unverified discovery leads/snippets from listing rows; add page-type/locality admission, structured catalogue handling, observed locality seeds for ImmoScout24/Newhome/RealAdvisor/UrbanHome, prioritized traversal, persistent crawl checkpoints, cross-search session reuse, provider-free continuation and diagnostics.
 - **NOT_RUN:** post-deploy live search and source-yield verification.
 
 ## P131.31 — 2026-11-29
