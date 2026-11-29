@@ -1,3 +1,6 @@
+## 2026-11-29 — Direct-first ImmoGR discovery (P131.26)
+- Added robots-compliant direct source polling before Serper and Gemini; partial candidate URLs remain visible, and empty discovery is recorded instead of aborting.
+
 ## 2026-11-29 — Persist Android/browser layout snapshots for ImmoGR runs (P131.25)
 - Added authenticated, run-linked UI layout snapshot storage and retrieval; captures viewport/device metrics, filters, scroll, expanded sections and visible card geometry without raw HTML.
 - Explicitly marks physical screenshot capture unavailable in the browser-only flow.
