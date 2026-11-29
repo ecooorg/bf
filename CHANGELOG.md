@@ -1,3 +1,7 @@
+## 2026-11-29 — ImmoGR audit recommendations 1–7
+- **CHANGE:** Separate unverified discovery leads/snippets from listing rows; add page-type/locality admission, structured catalogue handling, observed locality seeds, prioritized traversal, persistent crawl checkpoints, provider-free continuation and diagnostics.
+- **NOT_RUN:** post-deploy live search and source-yield verification.
+
 ## P131.31 — 2026-11-29
 - Reject locality/canton catalogue and informational pages as listing candidates; require a specific property-detail URL.
 - Hide previously saved catalogue false positives from the live feed and mark known historical catalogue rows rejected during migration.
