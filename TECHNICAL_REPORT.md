@@ -1,3 +1,9 @@
+## 2026-11-29 — Automation shutdown regression guard (P131.23b)
+- **OBSERVED:** Render workspace inventory contains one web service (`immogr`), no Render Workflows, and no additional services/cron jobs in the accessible workspace. ImmoGR service is live; `autoDeploy=yes` remains enabled.
+- **OBSERVED:** Repository workflow inventory contains four YAML workflows; all are manual-dispatch only. The only repository `schedule:` match is weekly Dependabot dependency updates, not a provider-consuming workflow.
+- **CHANGE:** Added a regression test requiring every workflow's only top-level trigger to be `workflow_dispatch`.
+- **NOT_RUN / NOT_VERIFIABLE:** External `biforge-control` GitHub App or Render service outside the accessible workspace; cannot assert that external bot commits are disabled. Render service auto-deploy setting cannot be changed with the available Render actions. Tests/build/CI not run.
+
 ## 2026-11-29 — Retired property-search cleanup and workflow shutdown
 - **CHANGE:** Removed legacy executable property-search files and database migration files 020–030; preserved historical diagnostic run reports and the archived log ZIP. Removed stale runtime/UI/API references and refreshed generated inventories.
 - **CHANGE:** GitHub workflows are manual-dispatch only; no push, pull-request, or schedule triggers remain in the workflow definitions.

@@ -1,3 +1,8 @@
+## 2026-11-29 — Add a regression guard for manual-only automation (P131.23b)
+- **CHANGE:** Added a category-suite assertion that every GitHub Actions workflow has only the `workflow_dispatch` trigger; scheduled, push, PR and other automatic workflow events are rejected.
+- **OBSERVED:** Current repository contains four workflow YAML files; all expose manual dispatch only. Dependabot's weekly dependency-update schedule is separate from Actions workflows and does not run provider search jobs.
+- **NOT_RUN:** Local test suite, hosted CI, external GitHub App/bot status and Render auto-deploy disablement.
+
 ## 2026-11-29 — Remove retired property-search implementation; disable automatic workflows (P131.23a)
 - Removed legacy executable code, UI, configuration, scripts, tests, migrations, and restore fragments; retained historical diagnostic reports only.
 - Made repository workflows manual-dispatch only; removed scheduled and push/PR triggers.
