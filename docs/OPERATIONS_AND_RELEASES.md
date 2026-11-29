@@ -12,9 +12,9 @@
 
 ### Primary deployment host
 
-- **Primary production / live shared environment: [Render](https://render.com)** — historically `https://biforge.onrender.com/`. Reconfirm the live URL and health before operational work.
+- **Current ImmoGR production service: [Render](https://render.com) `immogr` — `https://immogr.onrender.com/`** (service ID `srv-dc4sfk56e07s738ft270`, branch `main`). Confirm the service and deployed commit before operational work; do not assume the historical `biforge.onrender.com` URL is current.
 - Non-secret Render settings are the table in **Render environment contract** below; secrets stay in the host secret manager only.
-- The owner manually applies patch ZIPs to the repository unless a later authorized workflow establishes another process. Do not assume direct GitHub or Render dashboard access for the assistant.
+- The Owner has authorized direct commits to `main` through the connected GitHub integration for requested repository changes. Render Auto-Deploy on `main` remains enabled. Verify CI and the exact Render deploy after each logical change; do not create many small commits that cause unnecessary deploys.
 
 ### Secondary / legacy deploy files (not primary)
 
