@@ -349,8 +349,6 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const userQuery = typeof req.body?.query === 'string' ? req.body.query.trim().slice(0, 240) : '';
     // Temporary source-testing mode includes every selected source, including manual/feed-labelled sources.
     const searchableSources = sourceScope.sources;
-    const manualOnlySourceIds = sourceScope.sources.filter((source) => source.searchMode === 'manual_or_feed').map((source) => source.id);
-    const publicIndexOnlySourceIds = sourceScope.sources.filter((source) => source.searchMode === 'public_index_only').map((source) => source.id);
     const directPollStartedAt = Date.now();
     const directPollSources = sourceScope.sources.map((scope) => sourceRegistry.sources.find((source) => source.id === scope.id)).filter((source): source is ManualSource => Boolean(source?.homepageUrl));
     const directLeads: Array<{title:string;url:string;host:string;snippet:string;sourceId:string;sourceName:string}> = [];
@@ -491,11 +489,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const diagnosticDetails = {
       category, query: userQuery, localityCount: selectedLocalities.length, localityIds, localities: localityNames,
       sourceCount: sourceScope.sources.length, sourceIds: sourceScope.sources.map((source) => source.id),
-      searchableSourceIds: searchableSources.map((source) => source.id), manualOnlySourceIds,
+      searchableSourceIds: searchableSources.map((source) => source.id),
       selectedHosts: [...selectedHosts],
       provider, attemptedModels, successfulModel: result?.model || null,
       providerStatus: result?.status || 'failed', directPollStatus: directLeads.length ? 'used' : directPollOutcomes.some((item)=>item.status==='retrieved') ? 'no_matching_links' : 'failed',
-      directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 60, directPollDepthLimit: 3, directPollDurationMs, directPollOutcomes,
+      directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 5000, directPollDepthLimit: 10, directPollDurationMs, directPollOutcomes,
       geminiStatus, geminiReason, serperPrimaryAttempted, serperFallbackAttempted, serperStatus, serperReason,
       reason: String(result?.reason || '').slice(0, 240), queryCount: result?.queries.length || 0,
       groundedSourceCount: candidateSources.length, acceptedCandidateCount: acceptedCandidates.length,
