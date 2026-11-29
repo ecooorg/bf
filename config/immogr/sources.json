@@ -25,8 +25,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://happyholiday.ch/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://happyholiday.ch/"
     },
     {
       "id": "ferienhausmiete",
@@ -40,8 +39,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.ferienhausmiete.de/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://www.ferienhausmiete.de/"
     },
     {
       "id": "flatfox",
@@ -55,8 +53,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://flatfox.ch/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://flatfox.ch/"
     },
     {
       "id": "tutti",
@@ -70,8 +67,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.tutti.ch/",
-      "searchMode": "public_index_only"
+      "homepageUrl": "https://www.tutti.ch/"
     },
     {
       "id": "anibis",
@@ -85,8 +81,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.anibis.ch/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://www.anibis.ch/"
     },
     {
       "id": "immoscout24",
@@ -100,8 +95,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.immoscout24.ch/",
-      "searchMode": "public_index_only"
+      "homepageUrl": "https://www.immoscout24.ch/"
     },
     {
       "id": "facebook_public",
@@ -115,8 +109,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.facebook.com/marketplace/",
-      "searchMode": "public_index_only"
+      "homepageUrl": "https://www.facebook.com/marketplace/"
     },
     {
       "id": "ronorp",
@@ -130,8 +123,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.ronorp.ch/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://www.ronorp.ch/"
     },
     {
       "id": "homegate",
@@ -145,8 +137,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.homegate.ch/",
-      "searchMode": "public_index_only"
+      "homepageUrl": "https://www.homegate.ch/"
     },
     {
       "id": "newhome",
@@ -160,8 +151,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.newhome.ch/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://www.newhome.ch/"
     },
     {
       "id": "womilo",
@@ -175,8 +165,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.womilo.ch/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://www.womilo.ch/"
     },
     {
       "id": "comparis",
@@ -190,8 +179,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.comparis.ch/immobilien/default",
-      "searchMode": "search_index"
+      "homepageUrl": "https://www.comparis.ch/immobilien/default"
     },
     {
       "id": "housenet",
@@ -205,8 +193,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://housenet.ch/en/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://housenet.ch/en/"
     },
     {
       "id": "immobilier",
@@ -220,8 +207,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.immobilier.ch/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://www.immobilier.ch/"
     },
     {
       "id": "lookmove_api",
@@ -235,8 +221,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.lookmove.ch/EN",
-      "searchMode": "manual_or_feed"
+      "homepageUrl": "https://www.lookmove.ch/EN"
     },
     {
       "id": "discover_swiss",
@@ -250,8 +235,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://developer.discover.swiss/",
-      "searchMode": "manual_or_feed"
+      "homepageUrl": "https://developer.discover.swiss/"
     },
     {
       "id": "stnet_openbooking",
@@ -265,8 +249,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.stnet.ch/de/export-ferienwohnungen/",
-      "searchMode": "manual_or_feed"
+      "homepageUrl": "https://www.stnet.ch/de/export-ferienwohnungen/"
     },
     {
       "id": "edomizil",
@@ -280,8 +263,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.e-domizil.ch/",
-      "searchMode": "manual_or_feed"
+      "homepageUrl": "https://www.e-domizil.ch/"
     },
     {
       "id": "flatradar_ch",
@@ -295,8 +277,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://flatradar.ch/en",
-      "searchMode": "search_index"
+      "homepageUrl": "https://flatradar.ch/en"
     },
     {
       "id": "aptari",
@@ -310,8 +291,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://aptari.ai/en",
-      "searchMode": "search_index"
+      "homepageUrl": "https://aptari.ai/en"
     },
     {
       "id": "lookmove_portal",
@@ -325,8 +305,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.lookmove.ch/EN",
-      "searchMode": "search_index"
+      "homepageUrl": "https://www.lookmove.ch/EN"
     },
     {
       "id": "flatli",
@@ -340,8 +319,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://flatli.ch/en",
-      "searchMode": "search_index"
+      "homepageUrl": "https://flatli.ch/en"
     },
     {
       "id": "urbanhome",
@@ -355,8 +333,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.urbanhome.ch/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://www.urbanhome.ch/"
     },
     {
       "id": "apartmentszurich",
@@ -370,8 +347,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://apartmentszurich.ch/en/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://apartmentszurich.ch/en/"
     },
     {
       "id": "realadvisor",
@@ -385,8 +361,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://realadvisor.ch/en",
-      "searchMode": "search_index"
+      "homepageUrl": "https://realadvisor.ch/en"
     },
     {
       "id": "homematch",
@@ -400,8 +375,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://homematch.ch/en",
-      "searchMode": "search_index"
+      "homepageUrl": "https://homematch.ch/en"
     },
     {
       "id": "wgzimmer",
@@ -415,8 +389,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.wgzimmer.ch/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://www.wgzimmer.ch/"
     },
     {
       "id": "students",
@@ -430,8 +403,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.students.ch/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://www.students.ch/"
     },
     {
       "id": "nachmieter",
@@ -445,8 +417,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.nachmieter.ch/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://www.nachmieter.ch/"
     },
     {
       "id": "graubuenden_tourism",
@@ -460,8 +431,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.graubuenden.ch/en/booking/accommodation",
-      "searchMode": "search_index"
+      "homepageUrl": "https://www.graubuenden.ch/en/booking/accommodation"
     },
     {
       "id": "apartments_switzerland",
@@ -475,8 +445,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://apartmentsswitzerland.ch/en/",
-      "searchMode": "search_index"
+      "homepageUrl": "https://apartmentsswitzerland.ch/en/"
     },
     {
       "id": "alpine_market_api",
@@ -490,8 +459,7 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://alpinemarket.ch/developers",
-      "searchMode": "manual_or_feed"
+      "homepageUrl": "https://alpinemarket.ch/developers"
     }
   ],
   "manualResearch": {
