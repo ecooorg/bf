@@ -127,7 +127,7 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(ui, /Download logs/);
   assert.match(ui, /Search/);
   assert.match(ui, /<summary>Research tools and source management<\/summary>/);
-  assert.match(ui, /maxPages: 20/);
+  assert.match(ui, /maxPages: 5000/);
   assert.match(ui, /fetch\('\/api\/immogr\/search'/);
 });
 
@@ -360,7 +360,7 @@ test('ImmoGR catalogue pages expand to detail fetches and result cards stay in o
  assert.ok(routes.includes('catalog_without_detail_links'));
  assert.ok(routes.includes('detailLinksDiscovered'));
  assert.ok(ui.includes('grid-template-columns: minmax(0, 1fr) !important'));
- assert.ok(ui.includes('discoveryLeads: discoveredLeads, maxPages: 20'));
+ assert.ok(ui.includes('discoveryLeads: discoveredLeads, maxPages: 5000'));
 });
 
 test('ImmoGR persists discovery URLs before page fetch and sorts by publication date with first-seen fallback', () => {
