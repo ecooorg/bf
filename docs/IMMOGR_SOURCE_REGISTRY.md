@@ -8,14 +8,14 @@ The source inventory is not the search engine itself. It supplies source identit
 
 ## Current operational source set
 
-The registry currently contains 32 source entries, including ImmoScout24, Ron Orp and Facebook Marketplace/public groups. Facebook automation is restricted to public, unauthenticated pages returned by ordinary discovery. Private groups, login-gated listings and other restricted content are never bypassed; owner-initiated local capture remains available.
+The registry currently contains 32 source entries, including property portals, classified marketplaces, community sources, tourism inventories and public data/feed endpoints. Every selected source is polled directly; no source category is excluded by a source-mode flag. Automated retrieval operates on public pages and does not bypass authentication or technical access controls.
 
 Generic deterministic JSON-LD and visible-text extraction is the baseline for every registered source. Source-specific selectors/adapters are added only for observed page structures and remain isolated by source ID. A registry entry is not evidence that the site is reachable or that it contains suitable inventory; every run records its actual retrieval and extraction outcome.
 
 
 ## Owner-selected source polling
 
-Every registered source is available for direct polling when its checkbox is selected by the Owner. No registry mode such as `search_index`, `public_index_only` or `manual_or_feed` may exclude a selected source from direct discovery or page retrieval. The search begins at the source homepage and follows publicly linked catalogue, category, search and feed sections on that source. Source-specific adapters may improve extraction, but the absence of an adapter is not a reason to skip a selected source.
+Every registered source is available for direct polling when its checkbox is selected by the Owner. Source-mode flags are not used and cannot exclude any selected source from direct discovery or page retrieval. The search begins at the source homepage and follows publicly linked catalogue, category, search and feed sections on that source. Source-specific adapters may improve extraction, but the absence of an adapter is not a reason to skip a selected source.
 
 Discovery is locality-first: each page is considered independently, and a page is surfaced when one of its own semantic content blocks mentions a selected locality. On feed pages, the agent extracts and evaluates individual article, card, post or list-item blocks; it must not concatenate unrelated entries and accidentally attribute one entry's locality to another. Matching blocks are the evidence/snippet shown for the feed page.
 
