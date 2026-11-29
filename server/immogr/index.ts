@@ -524,7 +524,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       if (primary.status === 'used') result = primary;
     }
 
-    if ((!result || result.status !== 'used' || !result.sources?.length) && searchClient && searchModels.length && searchableSources.length && searchDeadlineAt - Date.now() > 1000) {
+    if ((!result || result.status !== 'used' || !result.sources?.length) && searchClient && searchModels.length && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
       serperFallbackAttempted = serperPrimaryAttempted;
       provider = 'gemini_google_search';
       result = await fetchWebSearchDigest({
@@ -574,7 +574,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       provider, attemptedModels, successfulModel: result?.model || null,
       providerStatus: result?.status || 'failed', directPollStatus: directLeads.length ? 'used' : directPollOutcomes.some((item)=>item.status.startsWith('retrieved')) ? 'no_matching_links' : 'failed',
       directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 5000, directPollDepthLimit: 10, directPollDurationMs, directPollOutcomes, directPollRetryOutcomes, directPollBudgetMs:IMMOGR_SEARCH_TOTAL_BUDGET_MS, directPollFirstStageBudgetMs:IMMOGR_FIRST_STAGE_BUDGET_MS, directPollRetryBudgetMs:IMMOGR_RETRY_STAGE_BUDGET_MS, directPollPerSourceTimeoutMs:IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS,
-      geminiStatus: geminiStatus === 'not_attempted' && Date.now() >= searchDeadlineAt ? 'skipped_search_deadline' : geminiStatus, geminiReason: geminiReason || (Date.now() >= searchDeadlineAt ? 'The five-minute search deadline was reached.' : null), serperPrimaryAttempted, serperFallbackAttempted, serperStatus: serperStatus === 'not_attempted' && Date.now() >= searchDeadlineAt ? 'skipped_search_deadline' : serperStatus, serperReason: serperReason || (Date.now() >= searchDeadlineAt ? 'The five-minute search deadline was reached.' : null),
+      geminiStatus: geminiStatus === 'not_attempted' && searchDeadlineAt-Date.now() < 1000 ? 'skipped_search_deadline' : geminiStatus, geminiReason: geminiReason || (Date.now() >= searchDeadlineAt ? 'The five-minute search deadline was reached.' : null), serperPrimaryAttempted, serperFallbackAttempted, serperStatus: serperStatus === 'not_attempted' && searchDeadlineAt-Date.now() < 8000 ? 'skipped_search_deadline' : serperStatus, serperReason: serperReason || (Date.now() >= searchDeadlineAt ? 'The five-minute search deadline was reached.' : null),
       reason: String(result?.reason || '').slice(0, 240), queryCount: result?.queries.length || 0,
       groundedSourceCount: candidateSources.length, acceptedCandidateCount: acceptedCandidates.length,
       rejectedOutsideSelectedHostCount: candidateDecisions.filter((item) => item.reason === 'outside_selected_source_domains').length,
