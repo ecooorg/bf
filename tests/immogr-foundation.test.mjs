@@ -398,7 +398,7 @@ test('ImmoGR migration retires saved catalogue false positives and feed excludes
   assert.match(migration,/homegate/);
   assert.match(migration,/immoscout24/);
   assert.match(migration,/graubuenden/);
-  assert.match(routes,/l\\.qualification_state <> 'rejected'/);
+  assert.ok(routes.includes("l.qualification_state <> 'rejected'"));
 });
 
 test('ImmoGR recognizes locality-specific and canton-wide rental catalogues', () => {
