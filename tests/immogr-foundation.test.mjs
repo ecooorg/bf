@@ -390,7 +390,7 @@ test('ImmoGR migration backfills historical rental cards from UI snapshots witho
 });
 
 test('ImmoGR migration retires saved catalogue false positives and feed excludes rejected records', () => {
-  const migration=read('migrations/044_immogr_reject_catalogue_false_positives.sql').toLowerCase();
+  const migration=read('migrations/045_immogr_catalogue_cleanup_like.sql').toLowerCase();
   const routes=read('server/immogr/index.ts');
   assert.match(migration,/update immogr_listings/);
   assert.match(migration,/qualification_state = 'rejected'/);
