@@ -13,7 +13,7 @@ import { fetchImmoGRPage } from './page-fetcher.ts';
 import { parseImmoGRHtml, extractImmoGRPublicationDate } from './page-parser.ts';
 import { extractImmoGRDeterministicCandidates, extractImmoGRDetailLinks, isImmoGRCatalogPageUrl } from './deterministic-extractor.ts';
 type ImmoGRDependencies = { searchClient?: SearchClientLike | null; searchModels?: string[]; appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; pilotEnabled?: boolean };
-type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchMode?: 'search_index' | 'public_index_only' | 'manual_or_feed'; manualReview?: Record<string, unknown> };
+type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; manualReview?: Record<string, unknown> };
 const sourceRegistry = JSON.parse(readFileSync(path.resolve(process.cwd(), 'config/immogr/sources.json'), 'utf8')) as { sources: ManualSource[] };
 const validOwnerClasses = new Set(['private_owner', 'agency', 'management_company', 'tour_operator', 'intermediary', 'unknown']);
 const validPricePeriods = new Set(['month', 'week', 'night', 'season', 'unknown']);
@@ -365,7 +365,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const queue: Array<{url:string;depth:number}> = [{url:source.homepageUrl!,depth:0}], visited = new Set<string>();
         let pagesVisited = 0, matchingPages = 0, linksQueued = 0;
         let firstHttpStatus: number | undefined, failureReason: string | undefined;
-        while (queue.length && pagesVisited < 60 && directLeads.length < 1000) {
+        while (queue.length && pagesVisited < 5000 && directLeads.length < 10000) {
           const item = queue.shift()!;
           let pageUrl: URL;
           try {
@@ -383,15 +383,19 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             pagesVisited++; firstHttpStatus ||= fetched.page.statusCode;
             const parsed = parseImmoGRHtml(fetched.page.html, fetched.page.finalUrl);
             // No listing-relevance filters in temporary test mode: a locality mention is the only content criterion.
-            if (pageMentionsSelectedLocality(parsed.text + ' ' + parsed.title + ' ' + parsed.description, localityNames)) {
+            const pageBlocks = parsed.contentBlocks?.length ? parsed.contentBlocks : [parsed.text];
+            const matchingBlocks = pageBlocks.filter((block: string) => pageMentionsSelectedLocality(block, localityNames));
+            const titleMatches = !parsed.contentBlocks?.length && pageMentionsSelectedLocality(parsed.title + ' ' + parsed.description, localityNames);
+            if (matchingBlocks.length || titleMatches) {
               const resultUrl = new URL(fetched.page.finalUrl); resultUrl.hash = '';
               if (!directLeads.some((lead) => lead.url === resultUrl.toString())) {
-                directLeads.push({title:String(parsed.title || source.name).slice(0,180),url:resultUrl.toString(),host,snippet:String(parsed.text || parsed.description || '').slice(0,900),sourceId:source.id,sourceName:source.name});
+                const matchedText = matchingBlocks.slice(0, 8).join('\n\n');
+                directLeads.push({title:String(matchingBlocks[0]?.slice(0,180) || parsed.title || source.name).slice(0,180),url:resultUrl.toString(),host,snippet:String(matchedText || parsed.title + ' ' + parsed.description).slice(0,900),sourceId:source.id,sourceName:source.name});
                 matchingPages++;
               }
             }
-            if (item.depth < 3) for (const link of parsed.links) {
-              if (queue.length >= 500) break;
+            if (item.depth < 10) for (const link of parsed.links) {
+              if (queue.length >= 20000) break;
               try {
                 const next = new URL(link.url, fetched.page.finalUrl), nextHost = next.hostname.toLowerCase().replace(/^www\\./, '');
                 if (next.protocol !== 'https:' || next.username || next.password || !(nextHost === host || nextHost.endsWith('.' + host))) continue;
@@ -616,7 +620,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     if (!Array.isArray(req.body?.discoveryLeads) && (!searchClient || !searchModels.length) && !serperEnabled) {
       return res.status(503).json({ success: false, code: 'SEARCH_PROVIDER_UNAVAILABLE', error: 'Configure Gemini Google Search or Serper to start ImmoGR search.' });
     }
-    const maxPages = Math.max(1, Math.min(20, Number.isFinite(Number(req.body?.maxPages)) ? Math.floor(Number(req.body.maxPages)) : 10));
+    const maxPages = Math.max(1, Math.min(5000, Number.isFinite(Number(req.body?.maxPages)) ? Math.floor(Number(req.body.maxPages)) : 5000));
     const mockResponse: any = {
       statusCode: 200, payload: null, headers: {},
       setHeader(name: string, value: string) { this.headers[name] = value; return this; },
@@ -630,7 +634,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       if ('error' in scope || !localityIds.length || selectedLocalities.some((item: any) => !item)) {
         return res.status(400).json({ success: false, code: 'INVALID_DISCOVERY_INPUT', error: 'Invalid source or locality scope for discovered leads.' });
       }
-      const safeLeads = req.body.discoveryLeads.slice(0, 100).flatMap((item: any) => {
+      const safeLeads = req.body.discoveryLeads.slice(0, 10000).flatMap((item: any) => {
         const url = typeof item?.url === 'string' ? item.url : '';
         if (!isDiscoveryUrlInScope(url, scope.sources)) return [];
         try {
@@ -646,7 +650,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     if (mockResponse.statusCode >= 400 || !mockResponse.payload?.success) {
       return res.status(mockResponse.statusCode || 502).json(mockResponse.payload || { success: false, code: 'DISCOVERY_FAILED' });
     }
-    const allDiscoveryLeads = (mockResponse.payload.leads || []).slice(0, 100);
+    const allDiscoveryLeads = (mockResponse.payload.leads || []).slice(0, 10000);
     const discoveryLeadCount = allDiscoveryLeads.length;
     let leads = allDiscoveryLeads.slice(0, maxPages);
     const requestedRunId = typeof req.body?.runId === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(req.body.runId) ? req.body.runId : null;
@@ -660,7 +664,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const category = req.body?.category === 'private_owner_prospect' ? 'private_owner_prospect' : 'direct_rental';
     const localityIds = Array.isArray(req.body?.localityIds) ? req.body.localityIds.map(String) : [];
     const selectedSources = sourceRegistry.sources.filter((source) => (req.body?.sourceIds || []).includes(source.id));
-    const recheckSources = selectedSources.filter((source) => source.searchMode === 'search_index');
+    const recheckSources = selectedSources;
     const recheckLimit = Math.min(5, Math.max(0, maxPages - leads.length));
     let staleRecheckCount = 0;
     if (recheckLimit > 0 && localityIds.length && recheckSources.length) {
@@ -726,7 +730,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const lead = leads[cursor++];
         const source = selectedSources.find((item) => { try { const host = new URL(lead.url).hostname.toLowerCase().replace(/^www\./,''); const base = new URL(item.homepageUrl || '').hostname.toLowerCase().replace(/^www\./,''); return host === base || host.endsWith('.' + base); } catch { return false; } });
         if (!source) { pageResults.push({ url: lead.url, status: 'skipped', reason: 'source_not_found' }); await emitRunEvent('page_skipped',{reason:'source_not_found'}); continue; }
-        if (source.searchMode === 'public_index_only') { publicIndexOnlyCount++; pageResults.push({ url: lead.url, sourceId: source.id, status: 'public_index_only', reason: 'This source is limited to publicly indexed leads; detail-page retrieval is disabled.' }); await emitRunEvent('page_fetch_skipped',{sourceId:source.id,reason:'public_index_only'}); continue; }
+
         await emitRunEvent('page_fetch_started',{sourceId:source.id,sourceName:source.name});
         const requestedHost = new URL(lead.url).hostname.toLowerCase().replace(/^www\./,'');
         const previous = hostQueues.get(requestedHost) || Promise.resolve();
