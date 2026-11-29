@@ -147,11 +147,17 @@ export function extractImmoGRDetailLinks(input: { page: ParsedHtmlPage; pageUrl:
 }
 
 /** A catalogue URL is never itself a property listing detail page. */
+/** A catalogue URL is never itself a property listing detail page. */
 export function isImmoGRCatalogPageUrl(value: string): boolean {
- try { const path=new URL(value).pathname.toLowerCase();
-  return /\/(?:rent|rental|mieten|search|results|trefferliste)(?:\/[^/]+)?\/?$/.test(path)
-   || /\/properties\/(?:rent|rental)\//.test(path)
-   || (/\/immobilien\/(?:rent|mieten)\//.test(path)&&/trefferliste|suchergebnis|ort-/i.test(path));
+ try {
+  const path=new URL(value).pathname.toLowerCase().replace(/\\/+$/,'');
+  const hasObjectId=/(?:^|[-_/])\\d{5,}(?:$|[-_/])/.test(path);
+  if(hasObjectId && /\\/(?:listing|detail|property|object|objekt|annonce|annunci|immobilienangebot)\\//.test(path))return false;
+  return /\\/(?:rent|rental|mieten|search|results|trefferliste)(?:\\/[^/]+)?$/.test(path)
+   || /\\/properties\\/(?:rent|rental)\\//.test(path)
+   || /\\/(?:de\\/)?mieten\\/(?:kanton-[^/]+|\\d{4}-[^/]+)(?:\\/(?:wohnung|haus|zimmer))?$/.test(path)
+   || /\\/(?:de\\/)?mieten\\/[^/]+\\/(?:wohnung|haus|zimmer)$/.test(path)
+   || (/\\/immobilien\\/(?:rent|mieten)\\//.test(path)&&/trefferliste|suchergebnis|ort-/i.test(path));
  } catch { return false; }
 }
 
