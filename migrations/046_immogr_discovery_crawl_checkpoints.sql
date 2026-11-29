@@ -7,3 +7,5 @@ CREATE INDEX IF NOT EXISTS immogr_source_crawl_pending_idx ON immogr_source_craw
 CREATE TABLE IF NOT EXISTS immogr_discovery_leads(id uuid PRIMARY KEY DEFAULT gen_random_uuid(),run_id uuid REFERENCES immogr_runs(id) ON DELETE SET NULL,discovery_request_id uuid NOT NULL,source_id text,canonical_url text NOT NULL,page_title text NOT NULL DEFAULT '',snippet text NOT NULL DEFAULT '',snippet_quote text,locality_id text REFERENCES immogr_localities(locality_id),discovery_stage text NOT NULL DEFAULT 'direct_source_poll',status text NOT NULL DEFAULT 'unverified' CHECK(status IN ('unverified','retrieved','rejected','failed')),created_at timestamptz NOT NULL DEFAULT now(),updated_at timestamptz NOT NULL DEFAULT now(),UNIQUE(discovery_request_id,canonical_url));
 CREATE INDEX IF NOT EXISTS immogr_discovery_leads_run_idx ON immogr_discovery_leads(run_id,created_at DESC);
 CREATE INDEX IF NOT EXISTS immogr_discovery_leads_locality_idx ON immogr_discovery_leads(locality_id,created_at DESC);
+
+ALTER TABLE immogr_discovery_sessions ADD COLUMN IF NOT EXISTS last_user_started_at timestamptz NOT NULL DEFAULT now();
