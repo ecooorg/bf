@@ -61,6 +61,6 @@ immogr_ui_snapshots stores one bounded JSON layout snapshot per search run (run_
 
 
 ## Discovery and resumable crawl (2026-11-29)
-- `immogr_discovery_sessions`: Owner-initiated selected locality/source scope, continuation state and sanitized discovery diagnostics.
+- `immogr_discovery_sessions`: Owner-initiated selected locality/source scope, refreshed user-search deadline, continuation state and sanitized discovery diagnostics.
 - `immogr_source_crawl_state`: per-session/source pending URL queue, visited URLs and page count for resumable bounded crawling.
 - `immogr_discovery_leads`: unverified URL/snippet records with source/locality/stage provenance. Snippet quotes are discovery evidence only; they do not become listing evidence without public-page retrieval and independent validation.
