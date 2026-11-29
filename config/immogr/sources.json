@@ -95,7 +95,10 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.immoscout24.ch/"
+      "homepageUrl": "https://www.immoscout24.ch/",
+      "searchUrlTemplates": [
+        "https://www.immoscout24.ch/de/immobilien/mieten/ort-{slug}"
+      ]
     },
     {
       "id": "facebook_public",
@@ -333,7 +336,10 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.urbanhome.ch/"
+      "homepageUrl": "https://www.urbanhome.ch/",
+      "searchUrlTemplates": [
+        "https://www.urbanhome.ch/graubuenden"
+      ]
     },
     {
       "id": "apartmentszurich",
@@ -361,7 +367,10 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://realadvisor.ch/en"
+      "homepageUrl": "https://realadvisor.ch/en",
+      "searchUrlTemplates": [
+        "https://realadvisor.ch/de/mieten/7064-tschiertschen"
+      ]
     },
     {
       "id": "homematch",
