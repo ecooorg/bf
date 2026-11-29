@@ -98,15 +98,17 @@ export function parseImmoGRModelJson(value: string): Record<string, unknown> | n
 }
 function isSpecificPropertyDetailUrl(value: string): boolean {
  try {
-  const path=new URL(value).pathname.toLowerCase().replace(/\\/+$/,'');
-  if (/\\/(?:rent|rental|mieten|search|results|trefferliste)(?:\\/[^/]+)?$/.test(path)
-   || /\\/properties\\/(?:rent|rental)\\//.test(path)
-   || /\\/(?:de\\/)?mieten\\/(?:kanton-[^/]+|\\d{4}-[^/]+)(?:\\/(?:wohnung|haus|zimmer))?$/.test(path)
-   || /\\/(?:de\\/)?mieten\\/[^/]+\\/(?:wohnung|haus|zimmer)$/.test(path)) return false;
+  const path=new URL(value).pathname.toLowerCase().replace(/\/+$/,'');
+  if (/\/(?:rent|rental|mieten|search|results|trefferliste)(?:\/[^/]+)?$/.test(path)
+   || /\/properties\/(?:rent|rental)\//.test(path)
+   || /\/(?:de\/)?mieten\/(?:kanton-[^/]+|\d{4}-[^/]+)(?:\/(?:wohnung|haus|zimmer))?$/.test(path)
+   || /\/(?:de\/)?mieten\/[^/]+\/(?:wohnung|haus|zimmer)$/.test(path)
+   || /\/mieten\/(?:wohnung\/)?ort-[^/]+$/.test(path)
+   || /\/(?:de\/)?wohnung\/mieten\/ort-[^/]+$/.test(path)) return false;
   const segments=path.split('/').filter(Boolean);
-  return /(?:^|[-_/])\\d{5,}(?:$|[-_/])/.test(path)
+  return /(?:^|[-_/])\d{5,}(?:$|[-_/])/.test(path)
    || segments.some((segment)=>/^(?:listing|detail|property|object|objekt|annonce|annunci|immobilienangebot|expose)$/i.test(segment))
-   || segments.some((segment)=>/(?:wohnung|apartment|haus|chalet|zimmer|appartement)/i.test(segment)&&/(?:\\d{5,}|[a-f0-9]{8,})$/i.test(segment));
+   || segments.some((segment)=>/(?:wohnung|apartment|haus|chalet|zimmer|appartement)/i.test(segment)&&/(?:\d{5,}|[a-f0-9]{8,})$/i.test(segment));
  } catch { return false; }
 }
 export function normalizeImmoGRListingAnalysis(raw: Record<string, unknown>, context: { pageUrl: string; sourceHost: string; pageText: string; category: 'direct_rental' | 'private_owner_prospect'; localities: Array<{ id: string; name: string }>; allowedLinks: string[] }): ImmoGRListingAnalysis {
