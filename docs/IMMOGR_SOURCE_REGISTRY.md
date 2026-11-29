@@ -15,7 +15,7 @@ Generic deterministic JSON-LD and visible-text extraction is the baseline for ev
 
 ## Owner-selected source polling
 
-Every registered source is available for direct polling when its checkbox is selected by the Owner. Source-mode flags are not used and cannot exclude any selected source from direct discovery or page retrieval. The search begins at the source homepage and follows publicly linked catalogue, category, search and feed sections on that source. Source-specific adapters may improve extraction, but the absence of an adapter is not a reason to skip a selected source.
+Every registered source is available for direct polling when its checkbox is selected by the Owner. Source-mode flags are not used and cannot exclude any selected source from direct discovery or page retrieval. The search begins at the source homepage and follows publicly linked catalogue, category, search and feed sections on that source and enumerates public XML sitemap/index URLs. Source-specific adapters may improve extraction, but the absence of an adapter is not a reason to skip a selected source.
 
 Discovery is locality-first: each page is considered independently, and a page is surfaced when one of its own semantic content blocks mentions a selected locality. On feed pages, the agent extracts and evaluates individual article, card, post or list-item blocks; it must not concatenate unrelated entries and accidentally attribute one entry's locality to another. Matching blocks are the evidence/snippet shown for the feed page.
 
