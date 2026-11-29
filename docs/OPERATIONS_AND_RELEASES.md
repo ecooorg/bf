@@ -42,9 +42,6 @@ A future patch that changes a supported variable or its semantics must update th
 | `ENABLE_EXTERNAL_MODEL_FALLBACK` | `true` |
 | `ENABLE_PROJECT_MODE` | `true` |
 | `ENABLE_WEB_SEARCH` | `true` |
-| `GITHUB_APP_ID` | `5276629` |
-| `GITHUB_APP_INSTALLATION_ID` | `170347326` |
-| `GITHUB_DIFF_UPLOAD` | `true` |
 | `GITHUB_REPOSITORY_NAME` | `bf` |
 | `GITHUB_REPOSITORY_OWNER` | `ecooorg` |
 | `GROQ_PLAN` | `free` |
@@ -69,6 +66,12 @@ A future patch that changes a supported variable or its semantics must update th
 | `WEB_SEARCH_PLANNER` | `true` |
 | `WEB_SEARCH_TIMEOUT_MS` | `15000` |
 | `WORKER_POLL_MS` | `5000` |
+
+## Retired ImmoFinder publisher and ImmoGR diagnostics
+
+The old ImmoFinder GitHub publisher is retired. Do not recreate `GITHUB_DIFF_UPLOAD`, ImmoFinder snapshot writes, or scheduled ImmoFinder runs. The historical IDs previously recorded in this document (`GITHUB_APP_ID=5276629`, `GITHUB_APP_INSTALLATION_ID=170347326`) are unverified documentation values, not authoritative live Render settings; do not use them to configure an app.
+
+The Owner has authorized reconfiguring the existing `biforge-control` integration for ImmoGR diagnostics only. Initial diagnostics must be manual-triggered and provider-free: health/build identity, source registry/config validation, parser/test outcomes, event counters, and sanitized error codes only. Exclude listing contents, personal/contact data, raw page text, secrets, provider queries/results, and paid Serper/Gemini calls. Do not add a schedule or paid provider calls without separate owner approval. GitHub App permissions and installation identity must be verified before enabling writes.
 
 ## Release evidence
 

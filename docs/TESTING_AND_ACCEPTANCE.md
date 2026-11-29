@@ -1,36 +1,4 @@
-## Property-search test status (2026-11-27)
-ImmoFinder-specific test suites are retired from active CI. ImmoGR tests must validate new code and real-page evidence independently; never reuse legacy ImmoFinder fixtures as ImmoGR gold labels. See IMMOGR_QUALITY_STANDARD.md and IMMOGR_ACCEPTANCE_CRITERIA.md.
-
-> **Property-search status — owner decision 2026-11-27:** ImmoFinder is permanently retired and must not be run, developed, or used. Any ImmoFinder material below is historical archive only: it is not a current requirement, roadmap, technical instruction, or source of decisions. ImmoGR is the sole active property-search project; its current authority is the docs/IMMOGR_*.md document set.
-
-
-### Production run d13257a3 evidence
-- Completed run: 87 candidates, 19 detail pages, 2 kept, 0 new, 2 updated, 0 Serper calls, 2 Gemini calls. This is below acceptance; no claim of user value.
-- `counts.kept` is authoritative; `preview.kept` must be false for `no_contact_route`. The diagnostics endpoint stores completed reports only and does not expose `result.status`; poll by exact runId.
-- A production search is not accepted unless >=3 unique records pass locality, room, detail and actionable-contact gates. Report new/updated separately.
-
-
-### Live trigger regression
-- The live workflow must wait for `GET /health` to return the exact deployed `commit == GITHUB_SHA[0:7]`; HTTP 200 from an older Render deployment is not sufficient.
-- Secret-authenticated `POST /api/immofinder/run` defaults to schedule semantics. CI production acceptance must send `{wave:"full", manualRun:true}`; expect HTTP 202 with a durable `runId`. A `200 {skipped:"manual_only"}` is NOT a successful run and means no search/provider calls occurred.
-
-## C131 ImmoFinder current verification contract (2026-11-26)
-
-- Production entry is `server/immofinder/live.ts`; pure admission is `server/immofinder/classify.ts` + `owner.ts` + `pipeline.ts`. Current category suites are `immofinder-live.test.mjs`, `immofinder-quality.test.mjs`, `immofinder-verify.test.mjs` and `agents-contract.test.mjs`; assertions must match the production C131 path.
-- Index fixtures must meet the production 300-character minimum; detail fixtures must include substantive fetched-page evidence and matching final URLs. Do not weaken production thresholds to accommodate short mocks.
-- Core CI #45867166358 on 3a25895: Verification DAG SUCCESS. Production health HTTP 200. Live trigger did not queue: secret-auth request was treated as schedule tick and returned `manual_only`; no search executed. Route/manualRun correction is pending. No production search-quality claim yet.
-- No automatic legacy-search payload restoration workflow or backup scripts are retained. PostgreSQL worker/store, route, delivery and repair utilities remain operational dependencies, not an alternate search engine. The P128/P130 pipeline must never be selected as a production fallback.
-- Technical acceptance: Core CI and full verification DAG green on exact commit. Live acceptance: deployed commit health-verified, live search completed, at least 3 unique L1/L2 records reviewed for locality, rooms, fetched detail evidence and owner/contact provenance, and actual provider spend recorded. Zero accepted leads is not a successful product outcome.
-- Search is manual; schedule and all delivery channels remain off. Letters remain drafts and are never sent automatically.
-
-## C131 ImmoFinder audit and verification boundary (2026-11-26)
-
-- **Category suites:** `tests/agents-contract.test.mjs` retains P128 compatibility/pipeline contracts; `tests/immofinder-live.test.mjs` covers source-first adapters, fetched-page admission, locality/contact gates and bounded no-provider fixtures; `tests/immofinder-quality.test.mjs` covers R1–R14 config, TrustEngine invariants and repair/quality contracts; `tests/immofinder-verify.test.mjs` covers taxonomy, classifier and owner evidence. Extend these suites per `docs/TEST_MAP.md`; do not add patch-named tests.
-- **Historical red CI:** run 45857907223 at 5875c9a failed `test:core` on a stale Davos expectation and `test:project` on lock patch 131.8u vs package patch 131.8v. Main @ d8298f1 contains the corresponding source/test and lockfile corrections.
-- **Current-head verification:** hosted CI for d8298f1 was NOT_RUN (commit used `[skip ci]`); this audit commit must be checked in Actions. Do not report green until the Core CI DAG completes successfully on the exact commit.
-- **Required technical checks:** Core CI / `node scripts/run-dag.mjs --profile check`, `npm run version:check`, typecheck, build, architecture and docs-integrity checks. Report each result separately; a local deterministic pass does not replace hosted CI.
-- **Live acceptance:** deployment identity, P131.8v provider availability/spend, three consecutive completed runs, reviewed L1+ records, owner-reviewed letters and user outcome are NOT_RUN. The earlier P131.8q sample (three bounded runs, zero admitted records) is evidence of zero yield, not acceptance.
-- **UI surface:** home entry `data-testid="start-immofinder"` opens the ImmoFinder workspace; core screen identifiers include `immofinder-root`, `immofinder-run`, `immofinder-status-filter`, `immofinder-card`, `immofinder-last-run` and `immofinder-live`. This audit changes no UI entry, mounting, routing or completion flow; browser e2e was not run.
+> **Archived property-search verification notes:** The ImmoFinder run evidence and C131 contracts that previously appeared at the top of this file describe a retired system. They are retained only in Git history and must not be executed, used as current acceptance criteria, or treated as ImmoGR evidence. Current property-search acceptance is defined exclusively by `IMMOGR_QUALITY_STANDARD.md` and `IMMOGR_ACCEPTANCE_CRITERIA.md`.
 
 ## P124.35 — Universal conversational retrieval regression corpus
 

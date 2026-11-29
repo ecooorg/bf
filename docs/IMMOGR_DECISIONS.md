@@ -44,3 +44,7 @@ The Owner wants individual property cards rather than search-result URLs. The fi
 ## D-IMMOGR-019 — One unified selector for all 45 target localities (2026-11-29)
 
 The Owner supersedes D-IMMOGR-009 and D-IMMOGR-015 for user-facing selection. Chur is one of the 45 targets, not a separate selection mode. The UI exposes one unified collapsed checkbox list with no group selectors or group labels; the user may select any single locality or any combination. Historical group metadata may remain in the seed catalogue/database for traceability but must not shape user-facing search controls.
+
+## D-IMMOGR-020 — Provider-free operational diagnostics (2026-11-29)
+
+The Owner authorizes repurposing the existing `biforge-control` integration for ImmoGR diagnostics only. The initial implementation is manual-triggered and provider-free, limited to health/build identity, source/config validation, parser/test outcomes, event counters, and sanitized error codes. It must not publish listing contents, personal/contact data, raw page text, secrets, provider queries/results, or encrypted listing snapshots. Scheduled operation and paid Serper/Gemini calls require separate explicit approval. Verify app identity and least-privilege permissions before enabling repository writes.

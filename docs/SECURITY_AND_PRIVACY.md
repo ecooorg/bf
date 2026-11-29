@@ -21,12 +21,9 @@
 - The Groq verifier sends user and answer text to a third party; it becomes opt-in.
 - Detail: web-search remediation history (consolidated into DECISIONS / ARCHITECTURE).
 
-## ImmoFinder GitHub database snapshot
+## Retired property-search data
 
-- The public `ecooorg/bf` repository MUST contain only an encrypted ImmoFinder database snapshot; never commit plaintext phone numbers, e-mail addresses, owner names, addresses, contact evidence, or raw listing text.
-- After every completed manual or scheduled search, the server serializes every saved listing row (visible and hidden, including contact/evidence fields), encrypts the payload with AES-256-GCM, and updates `data/immofinder/listings.snapshot.enc` through the GitHub Contents API.
-- The encryption key is derived with HKDF-SHA-256 from the stable runtime `SESSION_SECRET`; keep it stable to decrypt historical snapshots. Preferred publishing auth uses runtime GitHub App credentials (`GITHUB_APP_ID`, `GITHUB_APP_INSTALLATION_ID`, `GITHUB_APP_PRIVATE_KEY`, `GITHUB_REPOSITORY_OWNER`, `GITHUB_REPOSITORY_NAME`) and mints a short-lived installation token restricted to the configured repository and `contents:write`. The GitHub App must request Contents read/write permission, and the existing repository installation must be updated/approved to grant it. The older `IMMOFINDER_GITHUB_TOKEN` is a compatibility fallback only when App credentials are incomplete. Neither key nor token is committed or logged.
-- Missing GitHub configuration skips backup without failing the search. GitHub API failures are logged by status plus a sanitized GitHub error message/request ID; listing rows and credentials are never included, and publication failures do not block search completion.
+ImmoFinder is retired. Its runtime publisher, encrypted GitHub snapshot writer, and scheduled search path are not supported and must not be re-enabled. Historical reports and logs are read-only evidence; do not publish listing databases, encrypted or plaintext, through GitHub. ImmoGR diagnostics must be redacted, provider-free by default, and must never contain listing/contact data or secrets.
 
 ## Web research and outbound requests
 
@@ -75,10 +72,3 @@ Verify unauthorized access, cross-user/project access, invalid paths, expired/mi
 
 The global Express middleware applies `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy: camera=(), geolocation=()`, and `X-Frame-Options: DENY` to all responses. `Strict-Transport-Security: max-age=31536000; includeSubDomains` is emitted only when `NODE_ENV=production`; the deployment must terminate public HTTPS correctly for browsers to honor it. `X-Powered-By` is disabled. A Content-Security-Policy is not enabled yet: report-only policy and compatibility checks for the Vite bundle, PWA and Drive integration remain open.
 
-## ImmoFinder GR (P128)
-
-
-
-ImmoFinder email (128.5): sent through Resend with `RESEND_API_KEY` from the environment; the recipient is a single address saved in settings (validated, no lists). Settings endpoints return channel readiness as booleans only. Error strings from providers are truncated and the key is redacted.
-
-ImmoFinder Drive (128.6): the service account only edits two files the owner created and shared; it never creates files and holds no copy of data beyond them. The service account address is shown in Settings; the key stays in `GOOGLE_SERVICE_ACCOUNT_JSON`.
