@@ -4,8 +4,8 @@ import { isDiscoveryUrlInScope, resolveDiscoverySourceScope } from '../server/im
 
 const registry = [
   { id: 'one', name: 'One', homepageUrl: 'https://www.one.example/', searchMode: 'search_index' },
-  { id: 'two', name: 'Two', homepageUrl: 'https://two.example/en', searchMode: 'manual_or_feed' },
-  { id: 'three', name: 'Three', homepageUrl: 'https://three.example/', searchMode: 'public_index_only' },
+  { id: 'two', name: 'Two', homepageUrl: 'https://two.example/en' },
+  { id: 'three', name: 'Three', homepageUrl: 'https://three.example/' },
 ];
 
 test('requires at least one known source and rejects unknown source IDs', () => {
@@ -30,16 +30,10 @@ test('filters discovery results to selected hosts and their subdomains', () => {
   assert.equal(isDiscoveryUrlInScope('javascript:alert(1)', result.sources), false);
 });
 
-test('manual/feed sources are distinguished from public search-index sources',()=>{
- const result=resolveDiscoverySourceScope(['one','two'],registry);
- assert.equal(result.ok,true);
- if(result.ok)assert.deepEqual(result.sources.map(x=>x.searchMode),['search_index','manual_or_feed']);
-});
-
-test('public-index-only source mode is preserved distinctly from feed-only mode',()=>{
+test('all selected sources resolve without source-mode exclusions',()=>{
  const result=resolveDiscoverySourceScope(['one','two','three'],registry);
  assert.equal(result.ok,true);
- if(result.ok)assert.deepEqual(result.sources.map(source=>source.searchMode),['search_index','manual_or_feed','public_index_only']);
+ if(result.ok)assert.deepEqual(result.sources.map(source=>source.id),['one','two','three']);
 });
 
 test('temporary discovery includes any page mentioning a selected locality', async () => {
@@ -47,4 +41,16 @@ test('temporary discovery includes any page mentioning a selected locality', asy
  assert.equal(pageMentionsSelectedLocality('Tourism article about Tschiertschen', ['Tschiertschen']), true);
  assert.equal(pageMentionsSelectedLocality('TSCHIERTSCHEN village history', ['Tschiertschen']), true);
  assert.equal(pageMentionsSelectedLocality('A page about Chur only', ['Tschiertschen']), false);
+});
+
+test('feed extraction keeps locality-matched cards separate instead of mixing feed text', async () => {
+ const { parseImmoGRHtml } = await import('../server/immogr/page-parser.ts');
+ const { pageMentionsSelectedLocality } = await import('../server/immogr/discovery-scope.ts');
+ const html = '<html><body><ul><li>Community notice: Tschiertschen village event and local announcement for residents.</li><li>Apartment notice: Chur city centre, available next month, unrelated listing details.</li></ul></body></html>';
+ const page = parseImmoGRHtml(html,'https://one.example/feed');
+ assert.equal(page.contentBlocks.length,2);
+ const matched = page.contentBlocks.filter(block=>pageMentionsSelectedLocality(block,['Tschiertschen']));
+ assert.equal(matched.length,1);
+ assert.match(matched[0],/Tschiertschen/);
+ assert.doesNotMatch(matched[0],/Chur/);
 });
