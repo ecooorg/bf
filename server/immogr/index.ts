@@ -435,7 +435,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         apiKey: process.env.SERPER_API_KEY as string,
         userText, today, timeoutMs: 25_000, num: 10,
         fetchPages: false, maxPages: 1, extraQueries,
-        maxQueries: Math.min(45, searchableSources.length), maxSources: 100, extraQueriesFirst: true,
+        maxQueries: Math.min(45, searchableSources.length), maxSources: 500, extraQueriesFirst: true,
       });
       serperStatus = primary.status;
       serperReason = primary.reason || null;
@@ -447,7 +447,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       provider = 'gemini_google_search';
       result = await fetchWebSearchDigest({
         client: searchClient, models: searchModels, userText, today, timeoutMs: 18_000,
-        maxAttempts: Math.min(2, searchModels.length), maxSources: 100,
+        maxAttempts: Math.min(2, searchModels.length), maxSources: 500,
         onAttempt: (model) => attemptedModels.push(model),
       });
       geminiStatus = result.status;
@@ -499,7 +499,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       duplicateCandidateCount: candidateDecisions.filter((item) => item.duplicate).length,
       resultHostCount: resultHosts.length,
       matchedSelectedHostCount: matchedSelectedHosts, outsideSelectedHostCount: Math.max(0, resultHosts.length - matchedSelectedHosts),
-      durationMs, resultLimit: 100,
+      durationMs, resultLimit: 500,
     };
     res.setHeader('X-Request-Id', requestId);
     void recordApplicationLog({
@@ -519,7 +519,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       return res.json({success:true,status:'discovery_empty',category,localities:localityNames,localityIds,generatedAt:new Date().toISOString(),requestId,diagnostics:diagnosticDetails,leads:[],queries:[],listingAdmissionEnabled:false,pageAcquisitionPerformed:false,disclaimer:'No candidate URLs were found. Source and provider outcomes are shown for diagnosis; no listing was verified.'});
     }
     console.info('[ImmoGR] discovery completed', { requestId, ...diagnosticDetails });
-    const leads = acceptedCandidates.slice(0, 100).map((source) => {
+    const leads = acceptedCandidates.slice(0, 500).map((source) => {
       let host = '';
       try { host = new URL(source.url).hostname; } catch { /* grounding parser already validates URLs */ }
       return { title: source.title, url: source.url, host, snippet: String((source as any).snippet || '').slice(0, 900), sourceId: String((source as any).sourceId || searchableSources.find((item) => host.toLowerCase().replace(/^www\\./, '') === item.host || host.toLowerCase().replace(/^www\\./, '').endsWith('.' + item.host))?.id || ''), verification: 'unverified' };

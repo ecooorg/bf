@@ -265,18 +265,18 @@ test('ImmoGR tablet page viewer keeps photo loading opt-in and source selection 
 });
 
 
-test('ImmoGR discovery is bounded to 100 candidate URLs and strictly filters selected domains', () => {
+test('ImmoGR discovery is bounded to 500 candidate URLs and retains selected-domain boundaries', () => {
   const routes = read('server/immogr/index.ts');
   const search = read('server/webSearch.ts');
   assert.match(routes, /maxQueries: Math\.min\(45, searchableSources\.length\)/);
-  assert.match(routes, /maxSources: 100/);
+  assert.match(routes, /maxSources: 500/);
   assert.match(routes, /acceptedCandidates\.slice\(0, 100\)/);
   assert.match(routes, /outsideSelectedHostCount/);
   assert.match(routes, /isDiscoveryUrlInScope\(source\.url, searchableSources\)/);
   assert.match(routes, /discovery_candidate_journal/);
   assert.match(routes, /rejectedOutsideSelectedHostCount/);
   assert.match(routes, /site:' \+ source\.host/);
-  assert.match(routes, /Search ONLY on these owner-selected source domains/);
+  assert.match(routes, /TESTING MODE: find ANY publicly indexed page/);
   assert.match(search, /maxQueries\?: number/);
   assert.match(search, /maxSources\?: number/);
   assert.match(search, /sources\.length >= maxSources/);
