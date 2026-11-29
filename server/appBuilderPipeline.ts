@@ -117,7 +117,7 @@ export async function runAppBuilderPipeline(input: {
     'ensure_deploy_docs',
     () => {
       if (!files['DEPLOY-MANUAL.md']) {
-        files['DEPLOY-MANUAL.md'] = files['README.md'] || # Deploy manually via GitHub + Render\n';
+        files['DEPLOY-MANUAL.md'] = files['README.md'] || '# Deploy manually via GitHub + Render\n';
       }
       files['BIFORGE-IR.json'] = JSON.stringify({ ir, stack, builtAt: new Date().toISOString() }, null, 2) + '\n';
       return files;

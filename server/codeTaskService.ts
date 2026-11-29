@@ -619,7 +619,7 @@ export async function driveModelPatch(
       'BiForge does not push to GitHub or Render. You upload and deploy manually.',
     ].join('\n') + '\n');
     zip.file('DEPLOY-MANUAL.md', [
-      # Manual deploy (GitHub + Render),
+      '# Manual deploy (GitHub + Render)',
       '',
       '1. Unpack this ZIP on your computer.',
       '2. Read README.md if present; otherwise open the main entry (index.html or package.json scripts).',
