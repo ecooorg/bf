@@ -354,6 +354,61 @@ export default function ImmoGR() {
   }  return <main className="shell immogr-shell" data-testid="immogr-root" style={{ maxWidth: 1440, width: '100%', margin: '0 auto', padding: 'clamp(12px, 2.5vw, 28px)' }}>
     <style>{`
       .immogr-shell { box-sizing: border-box; color: #eef4ff; }
+      .immogr-app-header { margin: 12px 0 24px; }
+      .immogr-app-header h1 { font-size: clamp(30px, 4vw, 42px); letter-spacing: -.035em; margin: 4px 0 8px; }
+      .immogr-app-header p { color: #9aadc5; margin: 0; }
+      .immogr-eyebrow { font-size: 11px; letter-spacing: .14em; font-weight: 750; color: #7eb8e7 !important; }
+      .immogr-search-hero { background: linear-gradient(135deg,#10243a,#0b192a); border: 1px solid #2a4563; border-radius: 18px; padding: clamp(18px,3vw,30px); margin-bottom: 28px; box-shadow: 0 16px 40px rgba(0,0,0,.16); }
+      .immogr-search-title h2,.immogr-results-heading h2 { margin: 0 0 5px; font-size: 23px; }
+      .immogr-search-title p,.immogr-results-heading p { margin: 0; color: #9aadc5; }
+      .immogr-query-label { display:block; margin: 22px 0 14px; font-weight:650; }
+      .immogr-query-label input,.immogr-filter-row select { display:block; width:100%; margin-top:8px; min-height:54px; border-radius:10px; border:1px solid #46617e; background:#0a1727; color:#f3f7ff; padding:12px 15px; font-size:17px; }
+      .immogr-filter-row { display:grid; grid-template-columns: minmax(0,1.3fr) repeat(2,minmax(0,1fr)); gap:12px; align-items:end; }
+      .immogr-filter-row label { font-size:13px; color:#b8c8dc; }
+      .immogr-search-fact { min-height:72px; border:1px solid #304a67; border-radius:10px; padding:11px 13px; display:flex; flex-direction:column; justify-content:center; gap:5px; background:#0c1b2d; }
+      .immogr-search-fact span { font-size:12px; color:#9aadc5; }
+      .immogr-search-fact strong { font-size:15px; color:#f2f6ff; }
+      .immogr-more-filters { margin-top:16px; border-top:1px solid #30445d; padding-top:8px; }
+      .immogr-more-filters summary { display:flex; justify-content:space-between; gap:12px; color:#c5d5e8; font-size:14px; }
+      .immogr-more-filters summary span { color:#8fa5be; font-weight:400; }
+      .immogr-settings-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; padding-top:12px; }
+      .immogr-settings-grid h3 { font-size:15px; margin:8px 0; }
+      .immogr-search-actions { display:flex; justify-content:flex-end; margin-top:18px; }
+      .immogr-primary-search { border:0 !important; border-radius:10px !important; background:#267db8 !important; color:white !important; padding:13px 28px !important; min-width:190px; font-weight:750; font-size:16px; }
+      .immogr-results-section { margin: 26px 0 34px; }
+      .immogr-results-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:15px; }
+      .immogr-results-count { font-size:25px; font-weight:750; color:#f2f7ff; }
+      .immogr-results-count span { font-size:13px; font-weight:400; color:#9aadc5; }
+      .immogr-result-summary { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+      .immogr-result-summary span,.immogr-listing-tags span { border:1px solid #2d4865; background:#0d1c2e; color:#afc5dc; border-radius:30px; padding:6px 10px; font-size:12px; }
+      .immogr-lead-list { display:grid; grid-template-columns:minmax(0,1fr); gap:12px; }
+      .immogr-lead-card { border:1px solid #293f59; border-radius:14px; padding:17px 19px; background:#0d1b2c; min-width:0; }
+      .immogr-listing-main { display:flex; justify-content:space-between; gap:20px; }
+      .immogr-listing-copy { min-width:0; flex:1; }
+      .immogr-listing-copy h3 { font-size:19px; line-height:1.35; margin:9px 0 5px !important; }
+      .immogr-listing-copy h3 a { color:#f0f5ff; text-decoration:none; }
+      .immogr-listing-copy h3 a:hover { text-decoration:underline; }
+      .immogr-listing-location { margin:0 0 8px; color:#b3c5da; font-size:14px; }
+      .immogr-listing-snippet { margin:8px 0; color:#d1dceb; font-size:14px; line-height:1.5; }
+      .immogr-listing-price { min-width:145px; text-align:right; padding-top:24px; display:flex; flex-direction:column; gap:3px; }
+      .immogr-listing-price strong { font-size:22px; letter-spacing:-.02em; color:#fff; }
+      .immogr-listing-price span { color:#9aadc5; font-size:13px; }
+      .immogr-listing-tags { display:flex; flex-wrap:wrap; gap:7px; margin-top:10px; }
+      .immogr-card-badge { display:inline-block; border:1px solid #536a84; border-radius:30px; padding:4px 9px; color:#b9cce1; font-size:11px; }
+      .immogr-badge-good { border-color:#347b67; color:#9ce0c7; background:#12352f; }
+      .immogr-listing-footer { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; border-top:1px solid #253b54; margin-top:14px; padding-top:11px; color:#91a7c0; font-size:12px; }
+      .immogr-listing-footer a { color:#82c3f1; text-decoration:none; font-weight:650; }
+      .immogr-listing-evidence { margin-top:10px; color:#a9bdd3; font-size:12px; }
+      .immogr-listing-evidence summary { cursor:pointer; }
+      .immogr-empty-state { border:1px dashed #3a536e; border-radius:14px; padding:28px; text-align:center; color:#a9bdd3; }
+      .immogr-empty-state h3 { color:#edf4ff; margin:0 0 6px; }
+      .immogr-friendly-error { color:#f2c7a9; background:#38271f; border:1px solid #79523c; border-radius:9px; padding:10px 12px; }
+      .immogr-search-progress { color:#9fc9e8; }
+      .immogr-technical-details { margin:12px 0; border:1px solid #2b4059; border-radius:10px; padding:10px 13px; color:#a9bdd3; font-size:12px; }
+      .immogr-technical-details summary { cursor:pointer; color:#b4c5d8; font-size:13px; }
+      .immogr-results-tools { display:flex; justify-content:flex-end; margin-top:12px; }
+      .immogr-results-tools button { border:1px solid #40536b; border-radius:8px; padding:8px 12px; background:#102137; color:#9eb7d1; font-size:12px; }
+
       .immogr-shell * { box-sizing: border-box; }
       .immogr-panel { min-width: 0; padding: clamp(14px, 2vw, 24px) !important; }
       .immogr-shell input, .immogr-shell select, .immogr-shell textarea { font-size: 16px; min-height: 48px; }
@@ -390,6 +445,14 @@ export default function ImmoGR() {
       @media (max-width: 760px) {
         .immogr-inspector { grid-template-columns: minmax(0, 1fr); }
         .immogr-shell h1 { font-size: 30px !important; }
+        .immogr-filter-row,.immogr-settings-grid { grid-template-columns:minmax(0,1fr); }
+        .immogr-listing-main { flex-direction:column-reverse; gap:8px; }
+        .immogr-listing-price { min-width:0; text-align:left; padding-top:0; flex-direction:row; align-items:baseline; gap:6px; }
+        .immogr-listing-price strong { font-size:20px; }
+        .immogr-primary-search { width:100%; }
+        .immogr-results-heading { align-items:flex-start; }
+        .immogr-result-summary { gap:6px; }
+        .immogr-app-header { margin-top:4px; }
         .immogr-shell h2 { font-size: 21px; }
         .immogr-shell form { grid-template-columns: minmax(0, 1fr) !important; }
         .immogr-shell form > label, .immogr-shell form > div { grid-column: 1 / -1 !important; }
@@ -401,48 +464,51 @@ export default function ImmoGR() {
         .immogr-inspector { grid-template-columns: minmax(0, 1.2fr) minmax(220px, .8fr); }
       }
     `}</style>
-    <p><a href="/">← BiForge home</a></p>
-    <header style={{ margin: '8px 0 18px' }}>
-      <h1 style={{ fontSize: 32, margin: '8px 0' }}>ImmoGR · Rental search</h1>
+    <header className="immogr-app-header">
+      <div><p className="immogr-eyebrow">PERSONAL PROPERTY SEARCH · GRAUBÜNDEN</p><h1>Find your next home</h1><p>Search rental listings across the 45 localities of Graubünden.</p></div>
     </header>
-    <section className="immogr-panel" style={{ ...panel, marginBottom: 18 }} data-testid="immogr-search">
-      <details className="immogr-selection-block">
-        <summary><span>Sources</span><span>{selectedSourceIds.length} / {sources.length || 32} selected</span></summary>
-        <div className="immogr-selection-actions">
-          <button type="button" onClick={() => setSelectedSourceIds(sources.map((source) => source.id))}>Select all</button>
-          <button type="button" onClick={() => setSelectedSourceIds([])}>Clear</button>
-        </div>
-        <div className="immogr-source-grid">{sources.map((source) => <label className="immogr-source-toggle" key={source.id}>
-          <input type="checkbox" checked={selectedSourceIds.includes(source.id)} onChange={(event) => setSelectedSourceIds((current) => event.target.checked ? [...current, source.id] : current.filter((id) => id !== source.id))} />
-          <span>{source.name}</span>
-        </label>)}</div>
-      </details>
-      <details className="immogr-selection-block">
-        <summary><span>Target localities</span><span>{selectedLocalityIds.length} / {manualLocalities.length || 45} selected</span></summary>
-        <div className="immogr-selection-actions">
-          <button type="button" onClick={() => setSelectedLocalityIds(manualLocalities.map((item) => item.id))}>Select all</button>
-          <button type="button" onClick={() => setSelectedLocalityIds([])}>Clear</button>
-        </div>
-        <div className="immogr-locality-grid">{manualLocalities.map((item) => <label className="immogr-source-toggle" key={item.id}>
-          <input type="checkbox" checked={selectedLocalityIds.includes(item.id)} onChange={(event) => setSelectedLocalityIds((current) => event.target.checked ? [...current, item.id] : current.filter((id) => id !== item.id))} />
-          <span>{item.name}</span>
-        </label>)}</div>
-      </details>
-      <label>Search query<input data-testid="immogr-search-query" value={searchQuery} onChange={(event) => setSearchQuery(event.target.value)} onKeyDown={(event) => { if (event.key === 'Enter') void discover(); }} placeholder="3.5 Zimmer Wohnung mieten Chur" style={field} /></label>
-      <label>Search category<select data-testid="immogr-search-category" value={category} onChange={(event) => { setCategory(event.target.value as 'direct_rental' | 'private_owner_prospect'); setLeads([]); setSearched(false); }} style={field}><option value="direct_rental">Direct Rental · long-term ≤ CHF 2,000 / month</option><option value="private_owner_prospect">Private Owner Prospect · seasonal private property</option></select></label>
-      <div className="immogr-search-actions">
-        <button type="button" onClick={() => void downloadSearchDiagnostics()} disabled={diagnosticsDownloading}>{diagnosticsDownloading ? 'Preparing logs…' : 'Download logs'}</button>
-        <button type="button" onClick={() => void discover()} disabled={!status?.liveDiscoveryEnabled || searching || !selectedSourceIds.length || !selectedLocalityIds.length}>{searching ? 'Searching…' : 'Search'}</button>
+    <section className="immogr-search-hero" data-testid="immogr-search">
+      <div className="immogr-search-title"><div><h2>What are you looking for?</h2><p>Set your search and compare available listings in one place.</p></div></div>
+      <label className="immogr-query-label">Search terms<input data-testid="immogr-search-query" value={searchQuery} onChange={(event) => setSearchQuery(event.target.value)} onKeyDown={(event) => { if (event.key === 'Enter') void discover(); }} placeholder="e.g. 3.5 Zimmer Wohnung mieten" /></label>
+      <div className="immogr-filter-row">
+        <label>Offer type<select data-testid="immogr-search-category" value={category} onChange={(event) => { setCategory(event.target.value as 'direct_rental' | 'private_owner_prospect'); setLeads([]); setSearched(false); }}><option value="direct_rental">Long-term rental</option><option value="private_owner_prospect">Private owner · seasonal / holiday</option></select></label>
+        <div className="immogr-search-fact"><span>Monthly budget</span><strong>Up to CHF 2,000</strong></div>
+        <div className="immogr-search-fact"><span>Area</span><strong>{selectedLocalityIds.length === 1 ? (manualLocalities.find((item) => item.id === selectedLocalityIds[0])?.name || '1 locality') : selectedLocalityIds.length === 0 ? 'Choose localities' : selectedLocalityIds.length + ' localities'}</strong></div>
       </div>
-      {searchDiagnostics && <details style={{ margin: '12px 0', border: '1px solid #40536b', borderRadius: 10, padding: 12 }} data-testid="immogr-search-diagnostics"><summary>Provider and query diagnostics</summary><p>Provider: {String(searchDiagnostics.provider || 'unknown')} · Status: {String(searchDiagnostics.providerStatus || searchDiagnostics.status || 'unknown')} · Serper: {String(searchDiagnostics.serperStatus || 'not reported')} · Gemini: {String(searchDiagnostics.geminiStatus || 'not reported')}</p><p>Queries: {String(searchDiagnostics.queryCount ?? (Array.isArray(searchDiagnostics.queries) ? searchDiagnostics.queries.length : 0))} · Leads: {String(searchDiagnostics.returnedLeadCount ?? searchDiagnostics.discovered ?? 0)} · Public-index-only sources: {Array.isArray(searchDiagnostics.publicIndexOnlySourceIds) ? searchDiagnostics.publicIndexOnlySourceIds.join(', ') : 'none'} · Feed-only sources: {Array.isArray(searchDiagnostics.manualOnlySourceIds) ? searchDiagnostics.manualOnlySourceIds.join(', ') : 'none'}</p><p>Model: {String(searchDiagnostics.successfulModel || (Array.isArray(searchDiagnostics.attemptedModels) ? searchDiagnostics.attemptedModels.join(', ') : 'not used'))} · Grounded sources: {String(searchDiagnostics.groundedSourceCount ?? '—')} · Accepted URL leads: {String(searchDiagnostics.acceptedCandidateCount ?? '—')} · Outside-domain rejections: {String(searchDiagnostics.rejectedOutsideSelectedHostCount ?? '—')}</p>{searchDiagnostics.serperReason && <p>Serper reason: {String(searchDiagnostics.serperReason)}</p>}{searchDiagnostics.geminiReason && <p>Gemini reason: {String(searchDiagnostics.geminiReason)}</p>}{Array.isArray(searchDiagnostics.queries) && searchDiagnostics.queries.length > 0 && <ol>{searchDiagnostics.queries.map((query, index) => <li key={index}><code>{String(query)}</code></li>)}</ol>}{searchDiagnostics.reason && <p>Reason: {String(searchDiagnostics.reason)}</p>}</details>}
-      {searchError && <p role="alert">{searchError}</p>}
-      {searched && <p role="status">{searching ? leads.length + ' source URLs found. Details are still being retrieved and checked.' : leads.length + ' candidate cards available. Review evidence before relying on any result.'}</p>}
-      {liveRunEvents.length > 0 && <details open style={{ margin: '12px 0', border: '1px solid #40536b', borderRadius: 10, padding: 12 }} data-testid="immogr-live-event-journal"><summary>Live search journal · {liveRunEvents.length} events</summary><ol style={{ marginBottom: 0, paddingLeft: 22 }}>{liveRunEvents.map((event, index) => <li key={event.id || index} style={{ margin: '6px 0', color: '#c7d5e8' }}><strong>{event.eventType.replaceAll('_',' ')}</strong>{event.payload?.sourceName ? ' · ' + String(event.payload.sourceName) : ''}{event.payload?.reason ? ' · ' + String(event.payload.reason) : ''}{event.payload?.candidateCount != null ? ' · ' + String(event.payload.candidateCount) + ' candidates' : ''}{event.payload?.qualification ? ' · ' + String(event.payload.qualification) : ''}</li>)}</ol></details>}
-      {leads.length > 0 && <div className="immogr-lead-list" data-testid="immogr-candidate-cards">{leads.map((lead) => <article className="immogr-lead-card" key={lead.url}><span className="immogr-card-badge">{lead.qualification === 'qualified_candidate' ? 'Qualified candidate' : 'Needs review'}</span><h3 style={{ margin: '4px 0 8px' }}><a href={lead.url} target="_blank" rel="noopener noreferrer">{lead.title || lead.host}</a></h3><p className="immogr-card-meta">{lead.sourceName || lead.host} · {lead.locality || 'Locality unknown'}</p>{lead.snippet && <p className="immogr-card-meta">{lead.snippet}</p>}<p>{lead.propertyType || 'Property type unknown'}{lead.priceAmount != null ? ' · ' + lead.priceAmount + ' ' + (lead.currency || '') + ' / ' + (lead.pricePeriod || 'period unknown') : ' · Price unknown'} · {lead.ownerClass || 'Owner unknown'}</p><p className="immogr-card-meta">Page check: {lead.freshness === 'fresh' ? 'checked within 7 days' : lead.freshness === 'stale' ? 'stale — recheck needed' : 'not checked yet'} · {lead.availabilityState === 'unavailable' ? 'source page unavailable' : lead.availabilityState === 'observed' ? 'availability stated on source page' : 'availability unknown'}</p>
-        <p className="immogr-card-meta">Evidence confidence: {lead.confidence || 'low'} · {lead.evidence?.length || 0} evidence quotes</p>{lead.evidence?.slice(0,3).map((item,index) => <blockquote key={index} className="immogr-card-meta">{item.field}: “{item.quote}”</blockquote>)}</article>)}</div>}
+      <details className="immogr-more-filters"><summary>More search settings <span>{selectedSourceIds.length} sources · {selectedLocalityIds.length} localities</span></summary>
+        <div className="immogr-settings-grid">
+          <div><h3>Search area</h3><div className="immogr-selection-actions"><button type="button" onClick={() => setSelectedLocalityIds(manualLocalities.map((item) => item.id))}>All 45 localities</button><button type="button" onClick={() => setSelectedLocalityIds(manualLocalities.filter((item) => item.id === 'chur').map((item) => item.id))}>Chur only</button><button type="button" onClick={() => setSelectedLocalityIds([])}>Clear</button></div><div className="immogr-locality-grid">{manualLocalities.map((item) => <label className="immogr-source-toggle" key={item.id}><input type="checkbox" checked={selectedLocalityIds.includes(item.id)} onChange={(event) => setSelectedLocalityIds((current) => event.target.checked ? [...current, item.id] : current.filter((id) => id !== item.id))} /><span>{item.name}</span></label>)}</div></div>
+          <div><h3>Listing sources</h3><div className="immogr-selection-actions"><button type="button" onClick={() => setSelectedSourceIds(sources.map((source) => source.id))}>All sources</button><button type="button" onClick={() => setSelectedSourceIds([])}>Clear</button></div><div className="immogr-source-grid">{sources.map((source) => <label className="immogr-source-toggle" key={source.id}><input type="checkbox" checked={selectedSourceIds.includes(source.id)} onChange={(event) => setSelectedSourceIds((current) => event.target.checked ? [...current, source.id] : current.filter((id) => id !== source.id))} /><span>{source.name}</span></label>)}</div></div>
+        </div>
+      </details>
+      <div className="immogr-search-actions"><button type="button" className="immogr-primary-search" onClick={() => void discover()} disabled={!status?.liveDiscoveryEnabled || searching || !selectedSourceIds.length || !selectedLocalityIds.length}>{searching ? 'Searching listings…' : 'Search homes'}</button></div>
+      {searchError && <p className="immogr-friendly-error" role="alert">The search could not be completed: {searchError}</p>}
+    </section>
+    <section className="immogr-results-section" aria-live="polite">
+      <div className="immogr-results-heading"><div><h2>{searched ? 'Search results' : 'Your search results'}</h2><p>{searching ? 'Finding listings and checking their details…' : searched ? (leads.length + ' listings found') : 'Your matching listings will appear here.'}</p></div>
+        {leads.length > 0 && <div className="immogr-results-count">{leads.length} <span>found</span></div>}
+      </div>
+      {searched && leads.length > 0 && <div className="immogr-result-summary"><span>{leads.filter((lead) => lead.priceAmount != null && lead.priceAmount <= 2000).length} with a listed price up to CHF 2,000</span><span>{leads.filter((lead) => lead.ownerClass === 'private_owner').length} marked private owner</span><span>{leads.filter((lead) => lead.locality).length} with a known locality</span></div>}
+      {searched && leads.length === 0 && !searching && <div className="immogr-empty-state"><h3>No listings found yet</h3><p>Try a broader search phrase or include more localities and sources.</p></div>}
+      {searched && searchError && leads.length > 0 && <p className="immogr-friendly-error" role="status">Some parts of the search did not finish. The {leads.length} listings already found are still shown below.</p>}
+      {leads.length > 0 && <div className="immogr-lead-list" data-testid="immogr-candidate-cards">{leads.map((lead) => <article className="immogr-lead-card" key={lead.url}>
+        <div className="immogr-listing-main"><div className="immogr-listing-copy">
+          <span className={lead.qualification === 'qualified_candidate' ? 'immogr-card-badge immogr-badge-good' : 'immogr-card-badge'}>{lead.qualification === 'qualified_candidate' ? 'Matches your search' : 'Details to check'}</span>
+          <h3><a href={lead.url} target="_blank" rel="noopener noreferrer">{lead.title || lead.host}</a></h3>
+          <p className="immogr-listing-location">{lead.locality || 'Location not confirmed'} · {lead.propertyType && lead.propertyType !== 'unknown' ? lead.propertyType : 'Property type not confirmed'}</p>
+          {lead.snippet && <p className="immogr-listing-snippet">{lead.snippet}</p>}
+          <div className="immogr-listing-tags"><span>{lead.ownerClass === 'private_owner' ? 'Private owner' : lead.ownerClass === 'agency' ? 'Agency' : 'Advertiser not confirmed'}</span><span>{lead.freshness === 'fresh' ? 'Recently checked' : lead.freshness === 'stale' ? 'Needs an update' : 'Not checked yet'}</span></div>
+        </div><div className="immogr-listing-price">{lead.priceAmount != null ? <><strong>{lead.currency || 'CHF'} {lead.priceAmount.toLocaleString()}</strong><span>/ {lead.pricePeriod === 'month' ? 'month' : lead.pricePeriod || 'period not stated'}</span></> : <><strong>Price unknown</strong><span>Open listing to check</span></>}</div></div>
+        <div className="immogr-listing-footer"><span>{lead.sourceName || lead.host}{lead.availabilityState === 'observed' ? ' · Availability stated' : ''}</span><a href={lead.url} target="_blank" rel="noopener noreferrer">View original listing ↗</a></div>
+        {(lead.evidence?.length || lead.confidence || lead.availabilityState) && <details className="immogr-listing-evidence"><summary>What we know about this listing</summary><p>Availability: {lead.availabilityState === 'unavailable' ? 'Source page unavailable' : lead.availabilityState === 'observed' ? 'Mentioned on the source page' : 'Not confirmed'} · Data confidence: {lead.confidence || 'Not assessed'}</p>{lead.evidence?.slice(0,3).map((item,index) => <p key={index}><strong>{item.field}:</strong> “{item.quote}”</p>)}</details>}
+      </article>)}</div>}
+      {searching && <p className="immogr-search-progress" role="status">New results will appear here as they are discovered.</p>}
+      {liveRunEvents.length > 0 && <details className="immogr-technical-details" data-testid="immogr-live-event-journal"><summary>Search activity · {liveRunEvents.length} updates</summary><ol>{liveRunEvents.map((event,index) => <li key={event.id || index}><strong>{event.eventType.replaceAll('_',' ')}</strong>{event.payload?.sourceName ? ' · ' + String(event.payload.sourceName) : ''}{event.payload?.reason ? ' · ' + String(event.payload.reason) : ''}{event.payload?.candidateCount != null ? ' · ' + String(event.payload.candidateCount) + ' listings' : ''}</li>)}</ol></details>}
+      {searchDiagnostics && <details className="immogr-technical-details" data-testid="immogr-search-diagnostics"><summary>Technical search details</summary><p>Provider: {String(searchDiagnostics.provider || 'unknown')} · Status: {String(searchDiagnostics.providerStatus || searchDiagnostics.status || 'unknown')} · Serper: {String(searchDiagnostics.serperStatus || 'not reported')} · Gemini: {String(searchDiagnostics.geminiStatus || 'not reported')}</p><p>Queries: {String(searchDiagnostics.queryCount ?? (Array.isArray(searchDiagnostics.queries) ? searchDiagnostics.queries.length : 0))} · Leads: {String(searchDiagnostics.returnedLeadCount ?? searchDiagnostics.discovered ?? 0)} · Public-index-only sources: {Array.isArray(searchDiagnostics.publicIndexOnlySourceIds) ? searchDiagnostics.publicIndexOnlySourceIds.join(', ') : 'none'} · Feed-only sources: {Array.isArray(searchDiagnostics.manualOnlySourceIds) ? searchDiagnostics.manualOnlySourceIds.join(', ') : 'none'}</p><p>Model: {String(searchDiagnostics.successfulModel || (Array.isArray(searchDiagnostics.attemptedModels) ? searchDiagnostics.attemptedModels.join(', ') : 'not used'))} · Grounded sources: {String(searchDiagnostics.groundedSourceCount ?? '—')} · Accepted URL leads: {String(searchDiagnostics.acceptedCandidateCount ?? '—')}</p>{searchDiagnostics.serperReason && <p>Search provider note: {String(searchDiagnostics.serperReason)}</p>}{searchDiagnostics.geminiReason && <p>Fallback provider note: {String(searchDiagnostics.geminiReason)}</p>}</details>}
+      <div className="immogr-results-tools"><button type="button" onClick={() => void downloadSearchDiagnostics()} disabled={diagnosticsDownloading}>{diagnosticsDownloading ? 'Preparing report…' : 'Download search report'}</button></div>
     </section>
     <details className="immogr-advanced">
-      <summary>Personal notebook and research tools</summary>
+      <summary>Research tools and source management</summary>
     <section className="immogr-panel" style={{ ...panel, marginBottom: 18 }} data-testid="immogr-manual-research">
       <h2 style={{ marginTop: 0 }}>Personal manual research notebook · {sources.length || 32} sources</h2>
       <p style={{ color: '#9aadc5' }}>Select a source, open its page, and save your observations. Choose a source to inspect or include in search.</p>
@@ -536,11 +602,6 @@ export default function ImmoGR() {
       {manualReviews.length > 0 && <div style={{ marginTop: 18 }}><h3>Saved research cards ({manualReviews.length})</h3><div className="immogr-lead-list" data-testid="immogr-saved-research-cards">{manualReviews.map((review) => <article className="immogr-research-card" key={review.id}><span className="immogr-card-badge">Human-observed · unverified</span><h3 style={{ margin: '4px 0 8px' }}><a href={review.canonical_url} target="_blank" rel="noopener noreferrer">{review.page_title || review.canonical_url}</a></h3><p>{review.result_category === 'direct_rental' ? 'Direct Rental' : review.result_category === 'private_owner_prospect' ? 'Private Owner Prospect' : 'Unclassified research'} · {manualLocalities.find((item) => item.id === review.locality_id)?.name || review.locality_id}</p><p>{review.property_type} · {review.price_amount ? `${review.price_amount} ${review.currency} / ${review.price_period}` : 'Price unknown'}</p><p>Advertiser: {review.owner_class} · availability: {review.availability || 'Unknown'}</p>{review.reviewer_notes && <p>{review.reviewer_notes}</p>}<p className="immogr-card-meta">{review.manual_access_outcome} · saved {new Date(review.reviewed_at).toLocaleString()}</p></article>)}</div></div>}
       <p style={{ color: '#9aadc5', fontSize: 12, marginBottom: 0 }}>Notes are unverified. Keep the source URL for follow-up. Do not enter passwords or session tokens.</p>
     </section>
-    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 16 }}>
-      <section style={panel}><h2>Direct Rentals</h2><p>Long-term rental offers in one of the 45 selected localities, with verified monthly rent up to CHF 2,000 and a private advertiser.</p><p style={{ color: '#9aadc5', fontSize: 13 }}>Every fetched page is parsed and evidence-checked; review each result before relying on its qualification.</p></section>
-      <section style={panel}><h2>Private Owner Prospects</h2><p>Specific seasonal or holiday properties with evidence of a private owner and a direct public contact route.</p><p style={{ color: '#9aadc5', fontSize: 13 }}>Long-term rental potential will be labelled as an estimate, never as a confirmed offer.</p></section>
-      <section style={panel}><h2>Evidence &amp; Reviews</h2><p>Every admitted fact will carry its source URL, supporting page evidence, extraction method, and review status.</p><p style={{ color: '#9aadc5', fontSize: 13 }}>No search-result snippet alone can create a listing.</p></section>
-    </div>
     {probeBatchReport && <section className="immogr-panel" style={{ ...panel, marginTop: 18 }} data-testid="immogr-probe-batch-results">
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
         <h2 style={{ margin: 0 }}>Local research probe results</h2>
