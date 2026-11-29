@@ -751,7 +751,6 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           await emitRunEvent('catalog_skipped',{sourceId:source.id,reason:'no_locality_matched_detail_links',url:page.finalUrl});
           continue;
         }
-        const sourceHost = new URL(page.finalUrl).hostname.toLowerCase().replace(/^www\./,'');
         const sourcePage = await pool.query(
           "INSERT INTO immogr_source_pages (source_id,run_id,requested_url,final_url,http_status,content_type,content_fingerprint,retrieval_status,parser_version,metadata) VALUES ($1,$2,$3,$4,$5,$6,$7,'retrieved','immogr-html-v1',$8::jsonb) RETURNING id",
           [source.id, runId, page.requestedUrl, page.finalUrl, page.statusCode, page.contentType, page.contentFingerprint, JSON.stringify({ bytes: page.bytes, redirectCount: page.redirectCount, title: parsedPage.title, description: parsedPage.description, linkCount: parsedPage.links.length, jsonLdCount: parsedPage.jsonLd.length })],
