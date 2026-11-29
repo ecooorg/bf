@@ -33,6 +33,7 @@ export default function ImmoGR() {
   const [searching, setSearching] = useState(false);
   const [searchError, setSearchError] = useState('');
   const [searchDiagnostics, setSearchDiagnostics] = useState<Record<string, unknown> | null>(null);
+  const [uiSnapshotStatus, setUiSnapshotStatus] = useState('');
   const [liveRunEvents, setLiveRunEvents] = useState<Array<{ id?: number; eventType: string; payload?: Record<string, unknown>; createdAt?: string; message?: string }>>([]);
   const [diagnosticsDownloading, setDiagnosticsDownloading] = useState(false);
   const [searched, setSearched] = useState(false);
@@ -312,9 +313,53 @@ export default function ImmoGR() {
     catch (reason) { setSearchError(reason instanceof Error ? reason.message : 'Could not download diagnostics.'); }
     finally { setDiagnosticsDownloading(false); }
   }
+  async function saveUiSnapshot(runId: string, request: { localityIds: string[]; category: string; sourceIds: string[]; query: string }) {
+    setUiSnapshotStatus('Saving tablet layout…');
+    await new Promise<void>((resolve) => requestAnimationFrame(() => requestAnimationFrame(() => resolve())));
+    const root = document.querySelector<HTMLElement>('[data-testid="immogr-root"]');
+    const viewport = window.visualViewport;
+    const width = window.innerWidth, height = window.innerHeight;
+    const cards = Array.from(root?.querySelectorAll<HTMLElement>('[data-testid="immogr-candidate-cards"] .immogr-lead-card') || []);
+    const visibleCards = cards.flatMap((card, index) => {
+      const rect = card.getBoundingClientRect();
+      if (rect.width <= 0 || rect.height <= 0 || rect.bottom <= 0 || rect.top >= height || rect.right <= 0 || rect.left >= width) return [];
+      return [{ index, title: (card.querySelector('h3')?.textContent || '').trim().slice(0,180),
+        url: (card.querySelector('h3 a')?.getAttribute('href') || '').slice(0,1000),
+        badge: (card.querySelector('.immogr-card-badge')?.textContent || '').trim().slice(0,80),
+        rect: { x: Math.round(rect.x), y: Math.round(rect.y), width: Math.round(rect.width), height: Math.round(rect.height) },
+        clipped: rect.left < 0 || rect.right > width || rect.top < 0 || rect.bottom > height }];
+    });
+    const snapshot = {
+      schemaVersion: 1, runId, capturedAt: new Date().toISOString(), captureKind: 'live_browser_dom_layout',
+      page: { path: window.location.pathname, title: document.title.slice(0,160) },
+      device: { userAgent: navigator.userAgent.slice(0,260), screenWidth: screen.width, screenHeight: screen.height,
+        orientation: screen.orientation?.type || (screen.width >= screen.height ? 'landscape' : 'portrait'), devicePixelRatio: window.devicePixelRatio || 1 },
+      viewport: { width, height, visualWidth: Math.round(viewport?.width || width), visualHeight: Math.round(viewport?.height || height),
+        visualScale: viewport?.scale || 1, cssZoom: getComputedStyle(document.documentElement).getPropertyValue('zoom') || '1',
+        meta: document.querySelector('meta[name="viewport"]')?.getAttribute('content') || null },
+      scroll: { x: Math.round(window.scrollX), y: Math.round(window.scrollY) },
+      document: { width: document.documentElement.scrollWidth, height: document.documentElement.scrollHeight,
+        horizontalOverflow: document.documentElement.scrollWidth > document.documentElement.clientWidth },
+      search: { query: request.query.slice(0,240), category: request.category, sourceIds: request.sourceIds.slice(0,50),
+        localityIds: request.localityIds.slice(0,45), selectedLocalityCount: request.localityIds.length, selectedSourceCount: request.sourceIds.length },
+      results: { heading: (root?.querySelector('.immogr-results-heading')?.textContent || '').trim().slice(0,240),
+        cardCount: cards.length, visibleCardCount: visibleCards.length, visibleCards,
+        expandedSections: Array.from(root?.querySelectorAll<HTMLDetailsElement>('details[open]') || [])
+          .map((item) => (item.querySelector('summary')?.textContent || '').trim().slice(0,100)).slice(0,20) },
+      screenshot: { captured: false, reason: 'The browser does not expose a silent current-tab screenshot API; no screen-sharing permission was requested.' }
+    };
+    try {
+      const response = await fetch('/api/immogr/runs/' + encodeURIComponent(runId) + '/ui-snapshot', {
+        method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ snapshot })
+      });
+      if (!response.ok) throw new Error('snapshot_http_' + response.status);
+      setUiSnapshotStatus('Tablet layout saved');
+    } catch { setUiSnapshotStatus('Tablet layout could not be saved'); }
+  }
+
   async function discover() {
     let eventStream: EventSource | null = null;
-    setSearching(true); setSearchError(''); setSearchDiagnostics(null); setLeads([]); setSearched(false); setLiveRunEvents([{ id: 'discovery-start', eventType: 'discovery_started', payload: { sourceCount: selectedSourceIds.length, localityCount: selectedLocalityIds.length } }]);
+    setSearching(true); setSearchError(''); setSearchDiagnostics(null); setUiSnapshotStatus(''); setLeads([]); setSearched(false); setLiveRunEvents([{ id: 'discovery-start', eventType: 'discovery_started', payload: { sourceCount: selectedSourceIds.length, localityCount: selectedLocalityIds.length } }]);
     try {
       if (!selectedSourceIds.length) throw new Error('Select at least one source.');
       if (!selectedLocalityIds.length) throw new Error('Select at least one locality.');
@@ -347,6 +392,7 @@ export default function ImmoGR() {
       const extractedByUrl = new Map(extracted.map((item: DiscoveryLead) => [item.url, item]));
       setLeads(discoveredLeads.map((lead) => ({ ...lead, ...(extractedByUrl.get(lead.url) || {}) })).concat(extracted.filter((item: DiscoveryLead) => !discoveredLeads.some((lead) => lead.url === item.url))));
       setSearchDiagnostics({ httpStatus: response.status, runId: body.runId, status: body.status, discovered: body.discovered, staleRechecks: body.staleRechecks, attempted: body.attempted, fetched: body.fetched, failed: body.failed, publicIndexOnly: body.publicIndexOnly, candidateCount: body.candidateCount, stage: 'complete' });
+      await saveUiSnapshot(String(body.runId || runId), requestBody);
       fetch('/api/immogr/source-scorecard', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setSourceScorecard(Array.isArray(data?.sources) ? data.sources : [])).catch(() => {});
       fetch('/api/immogr/runs', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setRecentRuns(Array.isArray(data?.runs) ? data.runs : [])).catch(() => {});
     } catch (reason) { setSearchError(reason instanceof Error ? reason.message : 'Discovery failed'); }
@@ -486,6 +532,7 @@ export default function ImmoGR() {
     </section>
     <section className="immogr-results-section" aria-live="polite">
       <div className="immogr-results-heading"><div><h2>{searched ? 'Search results' : 'Your search results'}</h2><p>{searching ? 'Finding listings and checking their details…' : searched ? (leads.length + ' listings found') : 'Your matching listings will appear here.'}</p></div>
+        {uiSnapshotStatus && <p data-testid="immogr-ui-snapshot-status" role="status" style={{ color: '#9aadc5', fontSize: 12 }}>{uiSnapshotStatus}</p>}
         {leads.length > 0 && <div className="immogr-results-count">{leads.length} <span>found</span></div>}
       </div>
       {searched && leads.length > 0 && <div className="immogr-result-summary"><span>{leads.filter((lead) => lead.priceAmount != null && lead.priceAmount <= 2000).length} with a listed price up to CHF 2,000</span><span>{leads.filter((lead) => lead.ownerClass === 'private_owner').length} marked private owner</span><span>{leads.filter((lead) => lead.locality).length} with a known locality</span></div>}

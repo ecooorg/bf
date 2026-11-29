@@ -62,3 +62,7 @@ The engine must extract JSON-LD and visible page facts deterministically before 
 ## D-IMMOGR-023 — Expand the active source inventory (2026-11-29)
 
 The active source registry includes ImmoScout24, Ron Orp and Facebook Marketplace/public groups alongside the existing classified and property portals. Facebook retrieval is limited to public pages accessible without authentication. No private-group, login, CAPTCHA, paywall or other access-control bypass is permitted.
+
+## D-IMMOGR-024 — Capture Android/browser UI layout after search (2026-11-29)
+
+After each completed ImmoGR search, persist a compact structured snapshot of the actual browser viewport and visible result layout, keyed by the search run ID. Capture viewport/orientation/DPR/zoom/scroll, selected filters, expanded sections, visible card labels/URLs and card geometry. Do not store raw DOM/HTML, full listing text or contact data. Do not claim that browser JavaScript captured a physical screenshot: a screenshot requires a separate explicit screen-capture permission or device-provided image.

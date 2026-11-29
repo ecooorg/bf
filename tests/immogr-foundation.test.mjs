@@ -317,3 +317,24 @@ test('public-page smoke checks are robots-compliant and never call paid search p
  assert.match(smoke,/paidCalls:0/);
  assert.doesNotMatch(smoke,/SERPER_API_KEY|GEMINI_API_KEY|fetchSerperDigest|fetchWebSearchDigest/);
 });
+test('ImmoGR stores a bounded, authenticated tablet layout snapshot for each completed search run', () => {
+  const routes = read('server/immogr/index.ts');
+  const ui = read('src/ImmoGR.tsx');
+  const capture = ui.slice(ui.indexOf('async function saveUiSnapshot'), ui.indexOf('async function discover'));
+  const migration = read('migrations/041_immogr_ui_snapshots.sql').toLowerCase();
+  assert.ok(migration.includes('create table if not exists immogr_ui_snapshots'));
+  assert.ok(migration.includes('run_id uuid primary key references immogr_runs(id)'));
+  assert.ok(migration.includes('snapshot jsonb not null'));
+  assert.ok(routes.includes('/api/immogr/runs/:runId/ui-snapshot'));
+  assert.ok(routes.includes('requireOwner(req, res)'));
+  assert.ok(routes.includes('serialized.length > 48 * 1024'));
+  assert.ok(routes.includes('ON CONFLICT (run_id) DO UPDATE'));
+  assert.ok(ui.includes('saveUiSnapshot(String(body.runId || runId), requestBody)'));
+  assert.ok(capture.includes('getBoundingClientRect()'));
+  assert.ok(capture.includes('visualViewport'));
+  assert.ok(capture.includes('devicePixelRatio'));
+  assert.ok(capture.includes('expandedSections'));
+  assert.ok(ui.includes('immogr-ui-snapshot-status'));
+  assert.ok(capture.includes('screenshot: { captured: false'));
+  assert.doesNotMatch(capture, /outerHTML|innerHTML/);
+});

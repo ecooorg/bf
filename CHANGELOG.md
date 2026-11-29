@@ -1,3 +1,7 @@
+## 2026-11-29 — Persist Android/browser layout snapshots for ImmoGR runs (P131.25)
+- Added authenticated, run-linked UI layout snapshot storage and retrieval; captures viewport/device metrics, filters, scroll, expanded sections and visible card geometry without raw HTML.
+- Explicitly marks physical screenshot capture unavailable in the browser-only flow.
+
 ## 2026-11-29 — Unified locality selection and per-commit Core CI (P131.24)
 - Removed group labels from the locality controls; all 45 targets remain available in one collapsed checkbox list.
 - Added provider-free Core CI on every `main` push; preserved KeepAlive and Render Auto-Deploy.

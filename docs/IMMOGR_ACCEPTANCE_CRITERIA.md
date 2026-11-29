@@ -58,3 +58,6 @@
 - Public-page smoke checks use no Serper/Gemini calls and do not persist raw page content.
 
 - `public_index_only` sources produce visible unverified URL leads but are skipped by detail-page retrieval; the run journal records the reason and does not count these as fetch failures.
+
+- After each completed page-acquisition run, the client persists a bounded, authenticated UI layout snapshot linked to the same runId; it captures Android/browser viewport metrics, scroll, filters, expanded sections and visible result-card geometry.
+- The snapshot can be retrieved by run ID, contains no raw HTML or listing-page text, and clearly distinguishes unavailable physical screenshots from structured layout evidence.

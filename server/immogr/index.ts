@@ -473,6 +473,42 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   };
   app.post('/api/immogr/discovery', (req, res) => { if (!requireOwner(req, res)) return; return discoveryHandler(req, res); });
 
+  app.post('/api/immogr/runs/:runId/ui-snapshot', async (req, res) => {
+    if (!requireOwner(req, res)) return;
+    const runId = String(req.params.runId || '');
+    if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(runId)) return res.status(400).json({ error: 'Invalid run ID.' });
+    const snapshot = req.body?.snapshot;
+    if (!snapshot || typeof snapshot !== 'object' || Array.isArray(snapshot) || snapshot.schemaVersion !== 1 || snapshot.runId !== runId || !snapshot.viewport || typeof snapshot.viewport !== 'object' || !snapshot.results || typeof snapshot.results !== 'object' || !Array.isArray(snapshot.results.visibleCards) || snapshot.results.visibleCards.length > 30) return res.status(400).json({ error: 'Invalid ImmoGR UI snapshot.' });
+    const serialized = JSON.stringify(snapshot);
+    if (serialized.length > 48 * 1024) return res.status(413).json({ error: 'UI snapshot exceeds the 48 KB limit.' });
+    try {
+      const pool = await getPool();
+      const run = await pool.query('SELECT id FROM immogr_runs WHERE id=$1', [runId]);
+      if (!run.rows.length) return res.status(404).json({ error: 'Search run not found.' });
+      await pool.query(`INSERT INTO immogr_ui_snapshots (run_id, snapshot) VALUES ($1, $2::jsonb)
+        ON CONFLICT (run_id) DO UPDATE SET snapshot=EXCLUDED.snapshot, captured_at=now()`, [runId, serialized]);
+      return res.status(201).json({ success: true, runId, captured: true, bytes: serialized.length });
+    } catch (error) {
+      console.error('[ImmoGR] UI snapshot save failed', String((error as Error)?.message || error).slice(0,160));
+      return res.status(503).json({ error: 'Could not save the UI snapshot. Check database connectivity and migration 041.' });
+    }
+  });
+
+  app.get('/api/immogr/runs/:runId/ui-snapshot', async (req, res) => {
+    if (!requireOwner(req, res)) return;
+    const runId = String(req.params.runId || '');
+    if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(runId)) return res.status(400).json({ error: 'Invalid run ID.' });
+    try {
+      const pool = await getPool();
+      const result = await pool.query('SELECT snapshot, captured_at FROM immogr_ui_snapshots WHERE run_id=$1', [runId]);
+      if (!result.rows.length) return res.status(404).json({ success: false, code: 'UI_SNAPSHOT_NOT_FOUND' });
+      return res.json({ success: true, runId, snapshot: result.rows[0].snapshot, capturedAt: result.rows[0].captured_at });
+    } catch (error) {
+      console.error('[ImmoGR] UI snapshot read failed', String((error as Error)?.message || error).slice(0,160));
+      return res.status(503).json({ error: 'Could not read the UI snapshot. Check database connectivity and migration 041.' });
+    }
+  });
+
   app.get('/api/immogr/runs/:runId/events/stream', async (req, res) => {
     if (!requireOwner(req, res)) return;
     const requestedRunId = String(req.params.runId || '');

@@ -1,3 +1,8 @@
+## 2026-11-29 — ImmoGR run-linked tablet UI snapshot (P131.25)
+- **CHANGE:** Added immogr_ui_snapshots, authenticated run-scoped write/read endpoints, and client capture after page-acquisition completion. Snapshot is bounded to 48 KB and stores structured viewport/layout metadata and visible card geometry only.
+- **LIMITATION:** Browser-side capture does not produce a physical Android screenshot; the snapshot explicitly records that no screenshot was captured.
+- **NOT_RUN:** Core tests, production build, hosted CI, database migration on Render, and live Android tablet verification.
+
 ## 2026-11-29 — Unified locality selection and authorized Core CI (P131.24)
 - **CHANGE:** Removed locality group labels from the manual selector; the collapsed checkbox menu continues to expose all 45 targets. KeepAlive unchanged.
 - **NOT_RUN:** Core CI, full tests/build and browser/mobile smoke pending workflow activation.
