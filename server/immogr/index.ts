@@ -525,6 +525,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     let result: Awaited<ReturnType<typeof fetchWebSearchDigest>> | null = directLeads.length
       ? {status:'used',digest:directLeads.map((lead)=>lead.title+' '+lead.url).join('\n').slice(0,12000),sources:directLeads.map((lead)=>({title:lead.title,url:lead.url,snippet:lead.snippet,sourceId:lead.sourceId})),queries:[],model:'direct_source_poll'}
       : null;
+    let persistedDirectLeadsFound=false;
     try {
       const statePool=await getPool();
       const persisted=await statePool.query("SELECT canonical_url,page_title,snippet,source_id FROM immogr_discovery_leads WHERE discovery_request_id=$1 ORDER BY created_at ASC LIMIT 500",[requestId]);
@@ -532,12 +533,13 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const stored=persisted.rows.map((row:any)=>({title:row.page_title,url:row.canonical_url,snippet:row.snippet,sourceId:row.source_id||'',}));
         if(result?.status==='used')result={...result,sources:[...result.sources,...stored]};
         else result={status:'used',digest:stored.map((item:any)=>item.title+' '+item.url).join('\n').slice(0,12000),sources:stored,queries:[],model:'persisted_direct_source_poll'};
-        provider='direct_source_poll';
+        persistedDirectLeadsFound=true;
       }
     } catch(error) { console.warn('[ImmoGR] persisted crawl leads lookup failed',String((error as Error)?.message||error).slice(0,120)); }
     let geminiStatus = searchClient && searchModels.length ? 'not_attempted' : 'not_configured';
     let geminiReason: string | null = null;
     let provider = directLeads.length ? 'direct_source_poll' : serperEnabled ? 'serper' : searchClient && searchModels.length ? 'gemini_google_search' : 'none';
+    if(persistedDirectLeadsFound)provider='direct_source_poll';
     let serperPrimaryAttempted = false;
     let serperFallbackAttempted = false;
     let serperStatus = serperEnabled ? 'not_attempted' : 'not_configured';
