@@ -176,3 +176,16 @@ test('catalog link expansion rejects pages without rental context',()=>{
  const page={title:'Buy properties',description:'Properties for sale',text:'Buy properties in Chur',links:[{text:'Apartment in Chur',url:'https://flatli.ch/en/listing/flatfox-12345678/chur'}]};
  assert.deepEqual(extractImmoGRDetailLinks({page,pageUrl:'https://flatli.ch/en/buy/chur',sourceHost:'flatli.ch',localities:['Chur']}),[]);
 });
+
+test('publication date extraction prefers explicit listing publication metadata', async () => {
+  const { extractImmoGRPublicationDate } = await import('../server/immogr/page-parser.ts');
+  assert.equal(extractImmoGRPublicationDate({
+    title: 'Flat', description: '', canonicalUrl: null, text: '', links: [],
+    metadata: [{ property: 'article:published_time', value: '2026-11-20T09:30:00+01:00', quote: '' }],
+    microdata: [], jsonLd: [{ '@type': 'Apartment', datePosted: '2026-11-19' }]
+  }), '2026-11-20T08:30:00.000Z');
+  assert.equal(extractImmoGRPublicationDate({
+    title: 'Flat', description: '', canonicalUrl: null, text: '', links: [],
+    metadata: [], microdata: [], jsonLd: [{ dateModified: '2026-11-29T00:00:00Z' }]
+  }), null);
+});
