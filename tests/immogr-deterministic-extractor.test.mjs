@@ -74,9 +74,9 @@ test('search pipeline runs deterministic extraction and exposes an authenticated
  assert.ok(server.includes('publicIndexOnlyCount'));
  const ui=readFileSync(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  assert.ok(ui.includes('no_search_adapter'));
- assert.ok(ui.includes('Page check:'));
+ assert.ok(ui.includes('Not checked yet'));
  assert.ok(ui.includes('staleRechecks'));
- assert.ok(ui.includes('Provider and query diagnostics'));
+ assert.ok(ui.includes('Technical search details'));
  assert.ok(ui.includes('discovery_provider_result'));
  assert.ok(ui.includes('searchDiagnostics.queries'));
  assert.ok(ui.includes('searchDiagnostics.successfulModel'));
