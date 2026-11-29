@@ -430,7 +430,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     if (!result && serperEnabled && searchableSources.length) {
       serperPrimaryAttempted = true;
       const localityTerms = localityNames.join(' OR ');
-      const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' ' + (userQuery ? '"' + userQuery.replace(/["\\]/g, ' ').slice(0, 120) + '" ' : '') + '(' + localityTerms + ') rental Graubuenden');
+      const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' (' + localityTerms + ')');
       const primary = await fetchSerperDigestMulti({
         apiKey: process.env.SERPER_API_KEY as string,
         userText, today, timeoutMs: 25_000, num: 10,
