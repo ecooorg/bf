@@ -136,7 +136,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           l.price_period AS "pricePeriod", l.qualification_state AS qualification, l.last_seen_at AS "lastSeenAt",
           l.last_checked_at AS "lastCheckedAt", l.availability_state AS "availabilityState",
           l.listing_title AS title, l.discovery_snippet AS snippet, l.published_at AS "publishedAt",
-          l.first_seen_at AS "firstSeenAt", l.discovery_source_id AS "sourceId",
+          l.first_seen_at AS "firstSeenAt", l.discovery_source_id AS "discoverySourceId",
           CASE WHEN l.last_checked_at >= now() - interval '7 days' THEN 'fresh' ELSE 'stale' END AS freshness,
           (SELECT sp.source_id FROM immogr_evidence e JOIN immogr_source_pages sp ON sp.id=e.source_page_id
            WHERE e.listing_id=l.id ORDER BY e.observed_at DESC LIMIT 1) AS "sourceId",
@@ -640,8 +640,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     if (mockResponse.statusCode >= 400 || !mockResponse.payload?.success) {
       return res.status(mockResponse.statusCode || 502).json(mockResponse.payload || { success: false, code: 'DISCOVERY_FAILED' });
     }
-    let leads = (mockResponse.payload.leads || []).slice(0, maxPages);
-    const discoveryLeadCount = leads.length;
+    const allDiscoveryLeads = (mockResponse.payload.leads || []).slice(0, 100);
+    const discoveryLeadCount = allDiscoveryLeads.length;
+    let leads = allDiscoveryLeads.slice(0, maxPages);
     const requestedRunId = typeof req.body?.runId === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(req.body.runId) ? req.body.runId : null;
     runId = requestedRunId || randomUUID();
     const startedAt = new Date();
@@ -675,7 +676,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     );
     // Persist accepted discovery URLs immediately, even if the page cannot be fetched or parsed.
     let discoverySavedCount = 0;
-    for (const lead of leads.slice(0, discoveryLeadCount)) {
+    for (const lead of allDiscoveryLeads) {
       let parsed: URL;
       try { parsed = new URL(lead.url); } catch { continue; }
       const host = parsed.hostname.toLowerCase().replace(/^www\\./, '');
@@ -683,8 +684,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         try { const sourceHost = new URL(item.homepageUrl || '').hostname.toLowerCase().replace(/^www\\./, ''); return host === sourceHost || host.endsWith('.' + sourceHost); } catch { return false; }
       });
       const locality = IMMOGR_LOCALITIES.filter((item) => localityIds.includes(item.id)).find((item) => {
-        const token = item.name.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();
-        const haystack = (lead.title + ' ' + (lead.snippet || '') + ' ' + parsed.pathname).normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();
+        const token = item.name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+        const haystack = (lead.title + ' ' + (lead.snippet || '') + ' ' + parsed.pathname).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
         return token.length > 2 && haystack.includes(token);
       });
       const saved = await pool.query(
