@@ -56,3 +56,5 @@
 - Search-only/feed-only sources are explicitly distinguished; no fake search requests are sent to API documentation or unconfigured feeds.
 - Private Owner Prospect does not require proof of a three-year commitment; short-term CHF weekly/nightly offers qualify only when the monthly equivalent is <= CHF 2,000. Unknown price/currency/period remains review-only.
 - Public-page smoke checks use no Serper/Gemini calls and do not persist raw page content.
+
+- `public_index_only` sources produce visible unverified URL leads but are skipped by detail-page retrieval; the run journal records the reason and does not count these as fetch failures.

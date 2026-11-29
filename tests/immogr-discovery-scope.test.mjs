@@ -5,6 +5,7 @@ import { isDiscoveryUrlInScope, resolveDiscoverySourceScope } from '../server/im
 const registry = [
   { id: 'one', name: 'One', homepageUrl: 'https://www.one.example/', searchMode: 'search_index' },
   { id: 'two', name: 'Two', homepageUrl: 'https://two.example/en', searchMode: 'manual_or_feed' },
+  { id: 'three', name: 'Three', homepageUrl: 'https://three.example/', searchMode: 'public_index_only' },
 ];
 
 test('requires at least one known source and rejects unknown source IDs', () => {
@@ -33,4 +34,10 @@ test('manual/feed sources are distinguished from public search-index sources',()
  const result=resolveDiscoverySourceScope(['one','two'],registry);
  assert.equal(result.ok,true);
  if(result.ok)assert.deepEqual(result.sources.map(x=>x.searchMode),['search_index','manual_or_feed']);
+});
+
+test('public-index-only source mode is preserved distinctly from feed-only mode',()=>{
+ const result=resolveDiscoverySourceScope(['one','two','three'],registry);
+ assert.equal(result.ok,true);
+ if(result.ok)assert.deepEqual(result.sources.map(source=>source.searchMode),['search_index','manual_or_feed','public_index_only']);
 });

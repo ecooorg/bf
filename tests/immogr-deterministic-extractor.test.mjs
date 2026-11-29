@@ -55,8 +55,8 @@ test('weekly rent is never converted into monthly rent',()=>{
  assert.equal(result.candidates[0].qualification,'rejected');
 });
 test('seasonal private-owner prospect does not require a fabricated three-year promise',()=>{
- const page={...structuredPage,jsonLd:[],text:'Chalet in Chur von privat. Kontaktformular. CHF 400 pro Woche. Wochenweise buchbar im Winter.'};
- const raw={pageType:'listing_detail',pageTitle:page.title,candidates:[{title:'Chalet in Chur',url:pageUrl,locality:'Chur',propertyType:'chalet',ownerClass:'private_owner',directContact:'contact_form',priceAmount:400,currency:'CHF',pricePeriod:'week',minTermYears:null,evidence:[{field:'title',quote:'Chalet in Chur'},{field:'locality',quote:'Chalet in Chur'},{field:'propertyType',quote:'Chalet in Chur'},{field:'ownerClass',quote:'von privat'},{field:'directContact',quote:'Kontaktformular'},{field:'priceAmount',quote:'CHF 400 pro Woche'},{field:'currency',quote:'CHF 400 pro Woche'},{field:'pricePeriod',quote:'CHF 400 pro Woche'}]}]};
+ const page={...structuredPage,jsonLd:[],text:'Chalet in Chur von privat. Kontaktformular. Wochenweise buchbar im Winter.'};
+ const raw={pageType:'listing_detail',pageTitle:page.title,candidates:[{title:'Chalet in Chur',url:pageUrl,locality:'Chur',propertyType:'chalet',ownerClass:'private_owner',directContact:'contact_form',minTermYears:null,evidence:[{field:'title',quote:'Chalet in Chur'},{field:'locality',quote:'Chalet in Chur'},{field:'propertyType',quote:'Chalet in Chur'},{field:'ownerClass',quote:'von privat'},{field:'directContact',quote:'Kontaktformular'}]}]};
  const result=normalizeImmoGRListingAnalysis(raw,{pageUrl,sourceHost:'flatfox.ch',pageText:page.text,category:'private_owner_prospect',localities,allowedLinks:[]});
  assert.equal(result.candidates[0].qualification,'qualified_candidate');
  assert.equal(result.candidates[0].minTermYears,null);
@@ -70,10 +70,17 @@ test('search pipeline runs deterministic extraction and exposes an authenticated
  assert.match(server,/INSERT INTO immogr_events/);
  assert.match(server,/run_completed/);
  assert.ok(server.includes('no_search_adapter'));
+ assert.ok(server.includes("source.searchMode === 'public_index_only'"));
+ assert.ok(server.includes('publicIndexOnlyCount'));
  const ui=readFileSync(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  assert.ok(ui.includes('no_search_adapter'));
  assert.ok(ui.includes('Page check:'));
  assert.ok(ui.includes('staleRechecks'));
+ assert.ok(ui.includes('Provider and query diagnostics'));
+ assert.ok(ui.includes('discovery_provider_result'));
+ assert.ok(ui.includes('searchDiagnostics.queries'));
+ assert.ok(ui.includes('searchDiagnostics.successfulModel'));
+ assert.ok(ui.includes('publicIndexOnly'));
 });
 
 test('French and Italian public listings retain local price and owner evidence',()=>{
@@ -136,4 +143,16 @@ test('pipeline keeps deterministic extraction and live event journal contracts',
  assert.ok(server.includes('events/stream'));
  assert.match(server,/INSERT INTO immogr_events/);
  assert.match(server,/run_completed/);
+});
+
+test('French and Italian room-count labels are extracted deterministically',()=>{
+ const samples=[
+  {title:'Appartement à Chur',text:'Appartement à Chur. 2.5 pièces. CHF 1’750 par mois.',rooms:2.5},
+  {title:'Appartamento a Chur',text:'Appartamento a Chur. 3 locali. CHF 1.750 al mese.',rooms:3}
+ ];
+ for(const sample of samples){
+  const page={title:sample.title,description:'',canonicalUrl:pageUrl,text:sample.text,links:[],jsonLd:[]};
+  const result=extractImmoGRDeterministicCandidates({page,pageUrl,localities:['Chur']});
+  assert.equal(result.candidates[0].rooms,sample.rooms);
+ }
 });

@@ -60,4 +60,4 @@ The browser-based inspector remains available for owner-selected local snapshots
 
 ### Source search modes and public access
 
-Every registry source declares `searchMode`: `search_index` participates in scoped public-index discovery, `public_index_only` is restricted to publicly indexed pages (Facebook), and `manual_or_feed` is excluded from generic site-search until a real feed adapter is configured. Login-gated and private social pages are not interpreted or bypassed. The page fetcher honors robots.txt and fails closed on denied/unavailable policy documents.
+Every registry source declares `searchMode`: `search_index` participates in scoped public-index discovery, `public_index_only` is restricted to public search-index leads (Facebook, Tutti, Homegate and ImmoScout24 after page-access checks), and `manual_or_feed` is excluded from generic site-search until a real feed adapter is configured. Public-index-only leads remain unverified and are not fetched. Login-gated and private social pages are not interpreted or bypassed. The page fetcher honors robots.txt and fails closed on denied/unavailable policy documents.

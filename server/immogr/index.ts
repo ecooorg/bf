@@ -349,6 +349,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const localityNames = selectedLocalities.map((item) => item.name);
     const searchableSources = sourceScope.sources.filter((source) => source.searchMode !== 'manual_or_feed');
     const manualOnlySourceIds = sourceScope.sources.filter((source) => source.searchMode === 'manual_or_feed').map((source) => source.id);
+    const publicIndexOnlySourceIds = sourceScope.sources.filter((source) => source.searchMode === 'public_index_only').map((source) => source.id);
     if (!searchableSources.length) return res.status(200).json({success:true,status:'no_search_adapter',requestId:randomUUID(),leads:[],diagnostics:{reason:'Selected sources require a feed integration or manual capture; no public search-index adapter is configured.',sourceIds:sourceScope.sources.map((source)=>source.id),manualOnlySourceIds,searchableSourceIds:[]}});
     if ((!searchClient || !searchModels.length) && !serperEnabled) return res.status(503).json({ success: false, code: 'DISCOVERY_PROVIDER_UNAVAILABLE', error: 'Neither the pooled Gemini search provider nor the Serper search provider is configured for ImmoGR.' });
     const intent = category === 'direct_rental'
@@ -561,7 +562,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const category = req.body?.category === 'private_owner_prospect' ? 'private_owner_prospect' : 'direct_rental';
     const localityIds = Array.isArray(req.body?.localityIds) ? req.body.localityIds.map(String) : [];
     const selectedSources = sourceRegistry.sources.filter((source) => (req.body?.sourceIds || []).includes(source.id));
-    const recheckSources = selectedSources.filter((source) => source.searchMode !== 'manual_or_feed');
+    const recheckSources = selectedSources.filter((source) => source.searchMode === 'search_index');
     const recheckLimit = Math.min(5, Math.max(0, maxPages - leads.length));
     let staleRecheckCount = 0;
     if (recheckLimit > 0 && localityIds.length && recheckSources.length) {
@@ -593,6 +594,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     }
     const candidates: any[] = [];
     const pageResults: any[] = [];
+    let publicIndexOnlyCount = 0;
     const hostQueues = new Map<string, Promise<void>>();
     const hostLastStarted = new Map<string, number>();
     const pause = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -602,6 +604,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const lead = leads[cursor++];
         const source = selectedSources.find((item) => { try { const host = new URL(lead.url).hostname.toLowerCase().replace(/^www\./,''); const base = new URL(item.homepageUrl || '').hostname.toLowerCase().replace(/^www\./,''); return host === base || host.endsWith('.' + base); } catch { return false; } });
         if (!source) { pageResults.push({ url: lead.url, status: 'skipped', reason: 'source_not_found' }); await emitRunEvent('page_skipped',{reason:'source_not_found'}); continue; }
+        if (source.searchMode === 'public_index_only') { publicIndexOnlyCount++; pageResults.push({ url: lead.url, sourceId: source.id, status: 'public_index_only', reason: 'This source is limited to publicly indexed leads; detail-page retrieval is disabled.' }); await emitRunEvent('page_fetch_skipped',{sourceId:source.id,reason:'public_index_only'}); continue; }
         await emitRunEvent('page_fetch_started',{sourceId:source.id,sourceName:source.name});
         const requestedHost = new URL(lead.url).hostname.toLowerCase().replace(/^www\./,'');
         const previous = hostQueues.get(requestedHost) || Promise.resolve();
@@ -726,11 +729,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     await Promise.all(Array.from({ length: Math.min(3, Math.max(1, leads.length)) }, () => worker()));
     const fetchedCount = pageResults.filter((item) => ['analyzed','retrieved_unparsed'].includes(item.status)).length;
     const failedCount = pageResults.filter((item) => item.status === 'failed').length;
-    const finalStatus = failedCount === 0 && fetchedCount > 0 ? 'succeeded' : fetchedCount > 0 ? 'partial' : 'failed';
-    await pool.query("UPDATE immogr_runs SET status=$2,finished_at=now(),counters=$3::jsonb WHERE id=$1", [runId, finalStatus, JSON.stringify({ discovered: discoveryLeadCount, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, analyzed: pageResults.filter((item) => item.status === 'analyzed').length, candidates: candidates.length })]);
-    await emitRunEvent(finalStatus === 'failed' ? 'run_failed' : 'run_completed',{status:finalStatus,discovered:discoveryLeadCount,staleRechecks:staleRecheckCount,attempted:leads.length,fetched:fetchedCount,failed:failedCount,candidateCount:candidates.length});
+    const finalStatus = failedCount === 0 ? 'succeeded' : fetchedCount > 0 ? 'partial' : 'failed';
+    await pool.query("UPDATE immogr_runs SET status=$2,finished_at=now(),counters=$3::jsonb WHERE id=$1", [runId, finalStatus, JSON.stringify({ discovered: discoveryLeadCount, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, publicIndexOnly: publicIndexOnlyCount, analyzed: pageResults.filter((item) => item.status === 'analyzed').length, candidates: candidates.length })]);
+    await emitRunEvent(finalStatus === 'failed' ? 'run_failed' : 'run_completed',{status:finalStatus,discovered:discoveryLeadCount,staleRechecks:staleRecheckCount,attempted:leads.length,fetched:fetchedCount,failed:failedCount,publicIndexOnly:publicIndexOnlyCount,candidateCount:candidates.length});
     void recordApplicationLog({ level: finalStatus === 'failed' ? 'error' : 'info', component: 'immogr', event: 'search_pipeline_completed', message: 'ImmoGR discovery, acquisition and extraction pipeline completed', details: { runId, status: finalStatus, discovered: discoveryLeadCount, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, candidates: candidates.length, durationMs: Date.now() - startedAt.getTime() } }).catch(() => {});
-    return res.json({ success: finalStatus !== 'failed', runId, status: finalStatus, discovered: discoveryLeadCount, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, candidateCount: candidates.length, candidates, pages: pageResults, generatedAt: new Date().toISOString() });
+    return res.json({ success: finalStatus !== 'failed', runId, status: finalStatus, discovered: discoveryLeadCount, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, publicIndexOnly: publicIndexOnlyCount, candidateCount: candidates.length, candidates, pages: pageResults, generatedAt: new Date().toISOString() });
     } catch (error) {
       if (runId && pool) {
         try {

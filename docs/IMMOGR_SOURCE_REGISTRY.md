@@ -15,6 +15,6 @@ Generic deterministic JSON-LD and visible-text extraction is the baseline for ev
 
 ## Automated search eligibility
 
-Every source declares `searchMode` in `config/immogr/sources.json`: `search_index` participates in Serper-first scoped public discovery; `public_index_only` is restricted to public search results (Facebook); `manual_or_feed` is excluded from generic `site:` discovery until a real feed/API adapter is configured. These sources are reported explicitly instead of generating empty search queries.
+Every source declares `searchMode` in `config/immogr/sources.json`: `search_index` participates in Serper-first scoped public discovery; `public_index_only` is restricted to public search results (Facebook, Tutti, Homegate and ImmoScout24; detail retrieval is disabled); `manual_or_feed` is excluded from generic `site:` discovery until a real feed/API adapter is configured. These sources are reported explicitly instead of generating empty search queries.
 
 The CI public-page smoke test makes a small number of direct, robots-compliant HTTP requests to public listing/search pages. It does not call Serper or Gemini and does not persist page contents.

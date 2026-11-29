@@ -71,7 +71,7 @@
         "personalNotebookCaptureStatus": "enabled"
       },
       "homepageUrl": "https://www.tutti.ch/",
-      "searchMode": "search_index"
+      "searchMode": "public_index_only"
     },
     {
       "id": "anibis",
@@ -101,7 +101,7 @@
         "personalNotebookCaptureStatus": "enabled"
       },
       "homepageUrl": "https://www.immoscout24.ch/",
-      "searchMode": "search_index"
+      "searchMode": "public_index_only"
     },
     {
       "id": "facebook_public",
@@ -146,7 +146,7 @@
         "personalNotebookCaptureStatus": "enabled"
       },
       "homepageUrl": "https://www.homegate.ch/",
-      "searchMode": "search_index"
+      "searchMode": "public_index_only"
     },
     {
       "id": "newhome",

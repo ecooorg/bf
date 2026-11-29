@@ -42,7 +42,7 @@ function textCandidate(page: ParsedHtmlPage, pageUrl: string, localities: string
   const body = [page.title,page.description,page.text].filter(Boolean).join(' ');
   const locality = localities.find((name) => normalized(body).includes(normalized(name)));
   const localityAt = locality ? normalized(body).indexOf(normalized(locality)) : -1;
-  const rent = /(?:CHF|Fr\.?|EUR|€)\s*([0-9][0-9'’.,\s]{0,12})\s*(?:\/\s*|pro\s+|per\s+|par\s+|al\s+)?(monat(?:lich)?|month(?:ly)?|mois|mese|mensile|woche|week|semaine|settimana|nacht|night|nuit|notte|saison|season)\b/iu.exec(body);
+  const rent = /(?:CHF|Fr\.?|EUR|€)\s*([0-9][0-9'’.,\s]{0,12})\s*(?:\/\s*|pro\s+|per\s+|par\s+|al\s+|a\s+)?(monat(?:lich)?|month(?:ly)?|mois|mese|mensile|woche|week|semaine|settimana|nacht|night|nuit|notte|saison|season)\b/iu.exec(body);
   const property = /(wohnung|apartment|flat|appartement|appartamento|haus|house|maison|casa|chalet|zimmer|room|camera)\b/iu.exec(body);
   const availability = /(frei\s+ab|verfügbar\s+ab|available\s+from|ab\s+sofort|sofort\s+verfügbar|disponible\s+dès|libre\s+dès|disponibile\s+dal|libero\s+da)[^.!?]{0,90}/iu.exec(body);
   const privateOwner = /(von\s+privat|privatvermieter|private\s+owner|private\s+landlord|privater\s+vermieter|propriétaire\s+privé|proprietario\s+privato|da\s+privato|directement\s+du\s+propriétaire)/iu.exec(body);
@@ -63,7 +63,7 @@ function textCandidate(page: ParsedHtmlPage, pageUrl: string, localities: string
   if (availability) add('availability',availability[0]);
   if (privateOwner) add('ownerClass',privateOwner[0]);
   if (contact) add('directContact',contact[0]);
-  const room = /\b([0-9]+(?:[.,][0-9]+)?)\s*(?:zimmer|rooms?)\b/iu.exec(body);
+  const room = /\b([0-9]+(?:[.,][0-9]+)?)\s*(?:zimmer|rooms?|pièces?|pieces?|camere|locali|stanze)\b/iu.exec(body);
   if (room) add('rooms',snippetAround(body,room.index,room[0].length));
   const area = /\b([0-9]+(?:[.,][0-9]+)?)\s*(?:m²|m2|qm)\b/iu.exec(body);
   if (area) add('areaSqm',snippetAround(body,area.index,area[0].length));

@@ -19,11 +19,11 @@ for(const item of pages){
  const parsed=parseImmoGRHtml(fetched.page.html,fetched.page.finalUrl);
  const raw=extractImmoGRDeterministicCandidates({page:parsed,pageUrl:fetched.page.finalUrl,localities:['Chur'],allowedLinks:parsed.links.map(link=>link.url),sourceId:item.sourceId,sourceHost:item.host});
  const pageText=[parsed.title,parsed.description,parsed.text,...(parsed.metadata||[]).map(value=>value.quote),...(parsed.microdata||[]).map(value=>value.quote),JSON.stringify(parsed.jsonLd)].join(' ');
- const normalized=normalizeImmoGRListingAnalysis(raw,{pageUrl:fetched.page.finalUrl,sourceHost:item.host,pageText,category:'private_owner_prospect',localities:['Chur'],allowedLinks:parsed.links.map(link=>link.url)});
- const evidenceFields=[...new Set(normalized.candidates.flatMap(candidate=>candidate.evidence.map(item=>item.field)))];
- const requiredEvidence=['title','locality','priceAmount','currency'];
- const budgetEvidenceComplete=requiredEvidence.every(field=>evidenceFields.includes(field));
- results.push({sourceId:item.sourceId,status:'fetched',httpStatus:fetched.page.statusCode,bytes:fetched.page.bytes,textChars:parsed.text.length,jsonLd:parsed.jsonLd.length,metadata:(parsed.metadata||[]).length,microdata:(parsed.microdata||[]).length,candidates:raw.candidates.length,normalizedCandidates:normalized.candidates.length,qualifications:[...new Set(normalized.candidates.map(candidate=>candidate.qualification))],evidenceFields,monthlyBudgetEvidence:budgetEvidenceComplete,extractionMethods:[...new Set(raw.candidates.map(candidate=>candidate.extractionMethod||'text'))]});
+ const normalized=normalizeImmoGRListingAnalysis(raw,{pageUrl:fetched.page.finalUrl,sourceHost:item.host,pageText,category:'private_owner_prospect',localities:[{id:'chur',name:'Chur'}],allowedLinks:parsed.links.map(link=>link.url)});
+ const candidateEvidence=normalized.candidates.map(candidate=>{const fields=[...new Set(candidate.evidence.map(item=>item.field))];return {qualification:candidate.qualification,evidenceFields:fields,monthlyBudgetEvidence:['title','locality','priceAmount','currency','pricePeriod'].every(field=>fields.includes(field))};});
+ const evidenceFields=[...new Set(candidateEvidence.flatMap(candidate=>candidate.evidenceFields))];
+ const budgetEvidenceComplete=candidateEvidence.some(candidate=>candidate.monthlyBudgetEvidence);
+ results.push({sourceId:item.sourceId,status:'fetched',httpStatus:fetched.page.statusCode,bytes:fetched.page.bytes,textChars:parsed.text.length,jsonLd:parsed.jsonLd.length,metadata:(parsed.metadata||[]).length,microdata:(parsed.microdata||[]).length,candidates:raw.candidates.length,normalizedCandidates:normalized.candidates.length,qualifications:[...new Set(normalized.candidates.map(candidate=>candidate.qualification))],evidenceFields,candidateEvidence,monthlyBudgetEvidence:budgetEvidenceComplete,extractionMethods:[...new Set(raw.candidates.map(candidate=>candidate.extractionMethod||'text'))]});
  await new Promise(resolve=>setTimeout(resolve,700));
 }
 const candidateCount=results.reduce((sum,item)=>sum+item.candidates,0);
@@ -32,8 +32,8 @@ const fetchedCount=results.filter(item=>item.status==='fetched').length;
 const report={at:new Date().toISOString(),providerCalls:0,paidCalls:0,fetchedCount,candidateCount,budgetEvidenceCount,results};
 console.log(JSON.stringify(report));
 if(process.env.GITHUB_STEP_SUMMARY){
- const rows=results.map(item=>'| '+item.sourceId+' | '+(item.status==='fetched'?'fetched':item.reason)+' | '+(item.httpStatus??'—')+' | '+(item.bytes??'—')+' | '+(item.jsonLd??'—')+' | '+(item.microdata??'—')+' | '+item.candidates+' |');
- const table=['| Source | Result | HTTP | HTML bytes | JSON-LD | Microdata | Deterministic candidates |','|---|---|---:|---:|---:|---:|---:|',...rows,'','Provider calls: 0 · Paid calls: 0 · Public pages fetched: '+fetchedCount+' · Candidates extracted: '+candidateCount+' · Candidates with price/locality evidence: '+budgetEvidenceCount].join('\n');
+ const rows=results.map(item=>'| '+item.sourceId+' | '+(item.status==='fetched'?'fetched':item.reason)+' | '+(item.httpStatus??'—')+' | '+(item.bytes??'—')+' | '+(item.jsonLd??'—')+' | '+(item.metadata??'—')+' | '+(item.microdata??'—')+' | '+item.candidates+' |');
+ const table=['| Source | Result | HTTP | HTML bytes | JSON-LD | Metadata | Microdata | Deterministic candidates |','|---|---|---:|---:|---:|---:|---:|---:|',...rows,'','Provider calls: 0 · Paid calls: 0 · Public pages fetched: '+fetchedCount+' · Candidates extracted: '+candidateCount+' · Candidates with price/locality evidence: '+budgetEvidenceCount].join('\n');
  await appendFile(process.env.GITHUB_STEP_SUMMARY,table+'\n');
 }
 if(candidateCount===0||budgetEvidenceCount===0)process.exitCode=1;

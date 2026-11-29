@@ -7,6 +7,8 @@
 - Bounded public-page retrieval with DNS/redirect checks, timeouts and response-size limits.
 - HTML, JSON-LD, Open Graph, embedded application/json and microdata parsing plus deterministic multilingual visible-text extraction and source adapter profiles.
 - Robots.txt-compliant public page retrieval with DNS/IPv6/redirect safety checks.
+- Explicit source modes: public-index-only leads are shown unverified and not fetched; feed/API-only sources are excluded from generic search until integrated.
+- Provider queries, provider/model status and live page-acquisition events are visible in the search diagnostics/journal.
 - Conservative cross-source deduplication with provenance preservation, last-check timestamps, stale rechecks and 404/410 unavailability state.
 - Optional Gemini interpretation only for incomplete or ambiguous page results.
 - Evidence quote validation, separate Direct Rental and Private Owner Prospect rules, PostgreSQL persistence and run history.
