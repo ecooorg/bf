@@ -18,8 +18,9 @@ If any other note, chat summary, or prior assistant message conflicts with this 
 - Historical material may remain only as read-only historical reports, logs, and archived diagnostic evidence. It is not executable, not a source of requirements, and must never be loaded by the application, migration runner, CI, or ImmoGR.
 - Existing legacy database tables are left untouched. Do not query, mutate, migrate, restore, or drop them as part of ImmoGR work.
 - ImmoGR must not import or depend on legacy property-search code, schemas, or archived data.
-- No automatic workflow, scheduled job, or background automation that can consume provider credits or trigger paid work may run. Repository workflows are manual-dispatch only unless the Owner explicitly authorizes a specific automated trigger.
-- Render deployment automation must remain disabled during development unless the Owner explicitly authorizes it. Verify the actual Render service setting; do not infer it from repository configuration.
+- The Owner explicitly authorizes one minimal, provider-secret-free Core CI workflow on every push to `main` (core tests + production build), plus manual dispatch. No other repository workflow, scheduled job, or background automation may consume provider credits or trigger paid work without separate explicit authorization.
+- The Owner requires the Render KeepAlive process at its existing 11–13 minute interval to prevent service sleep; do not remove, disable, or change its interval without explicit authorization.
+- Render Auto-Deploy on `main` is Owner-authorized and must remain enabled during development. Do not disable it as a routine safeguard; enforce safety in code, tests, and bounded operations.
 - Approved ImmoGR namespaces: src/immogr/, server/immogr/, config/immogr/, data/immogr/, and tests/immogr/. Keep docs/ flat.
 - Locality scope remains the owner-supplied 45 targets: 44 named localities plus Chur as the standalone target, represented consistently in runtime, configuration, and database seed data.
 - Preserve historical reports and logs, but do not retain executable source, configuration, test, script, migration, or restore artifacts from the retired system.
