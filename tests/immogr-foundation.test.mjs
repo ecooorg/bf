@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { extractSchemaFactsFromJsonLd, normalizeLocalityLabel } from '../src/immogr/local-schema.ts';
+import { extractImmoGRDetailLinks, isImmoGRCatalogPageUrl } from '../server/immogr/deterministic-extractor.ts';
+import { normalizeImmoGRListingAnalysis } from '../server/immogr/listing-analysis.ts';
 
 const read = (file) => readFileSync(new URL('../' + file, import.meta.url), 'utf8');
 
@@ -385,4 +387,34 @@ test('ImmoGR migration backfills historical rental cards from UI snapshots witho
   assert.match(migration, /rent\|mieten\|location\|affitto/);
   assert.match(migration, /buy\|kaufen\|acheter\|vendita/);
   assert.match(migration, /on conflict \(canonical_url\)/);
+});
+
+test('ImmoGR recognizes locality-specific and canton-wide rental catalogues', () => {
+  for (const url of [
+    'https://realadvisor.ch/de/mieten/7000-chur/wohnung',
+    'https://realadvisor.ch/de/mieten/kanton-graubunden/wohnung',
+    'https://www.immoscout24.ch/de/wohnung/mieten/ort-chur',
+    'https://www.homegate.ch/mieten/wohnung/ort-peist'
+  ]) assert.equal(isImmoGRCatalogPageUrl(url), true, url);
+});
+
+test('ImmoGR normalizer refuses catalogue and informational pages as individual rental listings', () => {
+  const cases = [
+    'https://realadvisor.ch/de/mieten/7000-chur/wohnung',
+    'https://realadvisor.ch/de/mieten/kanton-graubunden/wohnung',
+    'https://www.chur.graubuenden.ch/de/buchen/unterkuenfte/langzeitvermieter'
+  ];
+  const raw = {pageType:'listing_detail',pageTitle:'Wohnung mieten in Chur',candidates:[{
+    title:'Wohnung mieten in Chur',url:cases[0],locality:'Chur',propertyType:'apartment',
+    priceAmount:1650,currency:'CHF',pricePeriod:'month',
+    evidence:[{field:'title',quote:'Wohnung mieten in Chur'},{field:'locality',quote:'Chur locality'},{field:'priceAmount',quote:'CHF 1650'},{field:'currency',quote:'CHF 1650'},{field:'pricePeriod',quote:'1650 CHF pro Monat'}]
+  }]};
+  for (const pageUrl of cases) {
+    const result=normalizeImmoGRListingAnalysis(raw,{
+      pageUrl,sourceHost:new URL(pageUrl).hostname.replace(/^www\\./,''),pageText:'Wohnung mieten in Chur CHF 1650 pro Monat',
+      category:'direct_rental',localities:[{id:'chur',name:'Chur'}],allowedLinks:[]
+    });
+    assert.equal(result.candidates.length,0,pageUrl);
+    assert.equal(result.rejectedCandidateCount,1,pageUrl);
+  }
 });
