@@ -154,7 +154,10 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.newhome.ch/"
+      "homepageUrl": "https://www.newhome.ch/",
+      "searchUrlTemplates": [
+        "https://www.newhome.ch/de/mieten/suchen/haus-wohnung/kanton-graubuenden/liste"
+      ]
     },
     {
       "id": "womilo",
