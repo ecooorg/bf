@@ -401,11 +401,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             const matchingBlocks = pageBlocks.filter((block: string) => pageMentionsSelectedLocality(block, localityNames));
             const titleMatches = !parsed.contentBlocks?.length && pageMentionsSelectedLocality(parsed.title + ' ' + parsed.description, localityNames);
             if (matchingBlocks.length || titleMatches) {
+              matchingPages++;
               const resultUrl = new URL(fetched.page.finalUrl); resultUrl.hash = '';
               if (directLeads.length < 10000 && !directLeads.some((lead) => lead.url === resultUrl.toString())) {
                 const matchedText = matchingBlocks.slice(0, 8).join('\n\n');
                 directLeads.push({title:String(matchingBlocks[0]?.slice(0,180) || parsed.title || source.name).slice(0,180),url:resultUrl.toString(),host,snippet:String(matchedText || parsed.title + ' ' + parsed.description).slice(0,900),sourceId:source.id,sourceName:source.name});
-                matchingPages++;
               }
             }
             if (item.depth < 10) for (const link of parsed.links) {
@@ -508,7 +508,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       searchableSourceIds: searchableSources.map((source) => source.id),
       selectedHosts: [...selectedHosts],
       provider, attemptedModels, successfulModel: result?.model || null,
-      providerStatus: result?.status || 'failed', directPollStatus: directLeads.length ? 'used' : directPollOutcomes.some((item)=>item.status==='retrieved') ? 'no_matching_links' : 'failed',
+      providerStatus: result?.status || 'failed', directPollStatus: directLeads.length ? 'used' : directPollOutcomes.some((item)=>item.status.startsWith('retrieved')) ? 'no_matching_links' : 'failed',
       directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 5000, directPollDepthLimit: 10, directPollDurationMs, directPollOutcomes,
       geminiStatus, geminiReason, serperPrimaryAttempted, serperFallbackAttempted, serperStatus, serperReason,
       reason: String(result?.reason || '').slice(0, 240), queryCount: result?.queries.length || 0,
