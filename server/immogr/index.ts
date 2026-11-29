@@ -508,7 +508,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const selectedSourceInstructions = searchableSources.map((source) => source.name + ' (' + source.host + ')').join('; ');
     const userText = 'TESTING MODE: find ANY publicly indexed page on selected source domains that mentions a selected locality: ' + localityNames.join(', ') + '. Do not filter by rental wording, property type, offer segment, price, ownership, page type or availability. Segment: ' + intent + '. User terms: ' + userQuery + '. Selected domains: ' + selectedSourceInstructions + '. Return matching page URLs and snippets, up to 500. Never invent URLs.';
     // Retrieval order: direct source polling first, Serper second, Gemini Google Search last.
-    if (!result && serperEnabled && searchableSources.length && Date.now() < searchDeadlineAt) {
+    if (!result && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() > 1000) {
       serperPrimaryAttempted = true;
       const localityTerms = localityNames.join(' OR ');
       const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' (' + localityTerms + ')');
@@ -523,7 +523,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       if (primary.status === 'used') result = primary;
     }
 
-    if ((!result || result.status !== 'used' || !result.sources?.length) && searchClient && searchModels.length && searchableSources.length && Date.now() < searchDeadlineAt) {
+    if ((!result || result.status !== 'used' || !result.sources?.length) && searchClient && searchModels.length && searchableSources.length && searchDeadlineAt - Date.now() > 1000) {
       serperFallbackAttempted = serperPrimaryAttempted;
       provider = 'gemini_google_search';
       result = await fetchWebSearchDigest({
@@ -580,7 +580,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       duplicateCandidateCount: candidateDecisions.filter((item) => item.duplicate).length,
       resultHostCount: resultHosts.length,
       matchedSelectedHostCount: matchedSelectedHosts, outsideSelectedHostCount: Math.max(0, resultHosts.length - matchedSelectedHosts),
-      durationMs, resultLimit: 500,    };
+      durationMs, totalElapsedMs:Date.now()-directPollStartedAt, resultLimit: 500,
+    };
     res.setHeader('X-Request-Id', requestId);
     void recordApplicationLog({
       level: result?.status === 'used' ? 'info' : 'error', component: 'immogr',
