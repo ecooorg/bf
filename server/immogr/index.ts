@@ -458,6 +458,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       await Promise.race([Promise.all(workers),deadlinePromise]);
       if(stageTimer)clearTimeout(stageTimer);
       for(const controller of activeSourceControllers)controller.abort();
+      await Promise.allSettled(workers);
       for(const entry of entries)if(!target.some((item)=>item.sourceId===entry.scope.id)){
         target.push({sourceId:entry.scope.id,status:'timeout',reason:'stage_deadline',pagesVisited:0,matchingPages:0,linksQueued:0,durationMs:0});
       }
@@ -483,6 +484,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       await Promise.race([Promise.all(retryWorkers),retryDeadlinePromise]);
       if(retryTimer)clearTimeout(retryTimer);
       for(const controller of activeSourceControllers)controller.abort();
+      await Promise.allSettled(retryWorkers);
       for(const entry of timedOutSources)if(!directPollRetryOutcomes.some((item)=>item.sourceId===entry.scope.id)){
         directPollRetryOutcomes.push({sourceId:entry.scope.id,status:'timeout',reason:'retry_deadline',pagesVisited:0,matchingPages:0,linksQueued:0,durationMs:0});
       }
@@ -834,7 +836,10 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         if (sinceLast < 500) await pause(500 - sinceLast);
         hostLastStarted.set(requestedHost, Date.now());
         if(Date.now()>=requestDeadlineAt||acquisitionAbortController.signal.aborted){releaseHost();pageResults.push({url:lead.url,status:'timeout',reason:'search_deadline'});continue;}
-        const fetched = await fetchImmoGRPage(lead.url, { allowedHosts: [new URL(source.homepageUrl || '').hostname], signal:acquisitionAbortController.signal, timeoutMs:Math.max(1000,Math.min(12000,requestDeadlineAt-Date.now())) });
+        const fetched = await Promise.race([
+          fetchImmoGRPage(lead.url, { allowedHosts: [new URL(source.homepageUrl || '').hostname], signal:acquisitionAbortController.signal, timeoutMs:Math.max(1000,Math.min(12000,requestDeadlineAt-Date.now())) }),
+          new Promise<any>((resolve)=>acquisitionAbortController.signal.addEventListener('abort',()=>resolve({ok:false,requestedUrl:lead.url,code:'timeout'}),{once:true})),
+        ]);
         releaseHost();
         if (fetched.ok === false) {
           await pool.query(
