@@ -66,3 +66,8 @@ The active source registry includes ImmoScout24, Ron Orp and Facebook Marketplac
 ## D-IMMOGR-024 — Capture Android/browser UI layout after search (2026-11-29)
 
 After each completed ImmoGR search, persist a compact structured snapshot of the actual browser viewport and visible result layout, keyed by the search run ID. Capture viewport/orientation/DPR/zoom/scroll, selected filters, expanded sections, visible card labels/URLs and card geometry. Do not store raw DOM/HTML, full listing text or contact data. Do not claim that browser JavaScript captured a physical screenshot: a screenshot requires a separate explicit screen-capture permission or device-provided image.
+
+
+## D-IMMOGR-025 — Direct-first discovery and partial-result priority (2026-11-29)
+
+The Owner confirms discovery order: direct polling of eligible selected sources first, Serper second, Gemini Google Search last. Any useful candidate URLs found at an earlier stage must be retained and shown immediately as unverified leads; later provider or enrichment failures must not suppress them. During testing, the first success criterion is obtaining any real candidate URLs and recording source/provider outcomes; strict listing qualification remains a separate later stage.
