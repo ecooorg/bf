@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { buildImmoGRListingPrompt, normalizeImmoGRListingAnalysis, parseImmoGRModelJson } from '../server/immogr/listing-analysis.ts';
+import { parseImmoGRHtml, extractImmoGRStructuredLocalityBlocks } from '../server/immogr/page-parser.ts';
+import { extractImmoGRDeterministicCandidates } from '../server/immogr/deterministic-extractor.ts';
 const pageUrl = 'https://portal.example.ch/listing/123';
 const pageText = "2.5 Zimmer Wohnung in Chur. Nettomiete CHF 1'850 pro Monat. Frei ab 1. Dezember 2026. 2.5 Zimmer, 64 m². von privat. Kontaktformular.";
 const localities = [{ id: 'chur', name: 'Chur' }];
@@ -163,3 +165,22 @@ test('short-term weekly and nightly prospects are admitted only when monthly equ
 
 test('discovery snippets remain unverified leads and are not inserted as listing rows',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/INSERT INTO immogr_discovery_leads/);assert.match(s,/snippet_quote/);assert.match(s,/candidate_rejected/);assert.doesNotMatch(s,/INSERT INTO immogr_listings \\(canonical_url,category,locality_id,property_type,owner_class,price_period,qualification_state,last_checked_at,availability_state,first_seen_at,last_seen_at,listing_title,discovery_snippet/);});
 test('page classifier rejects login gates and non-locality pages',async()=>{const {classifyImmoGRPage}=await import('../server/immogr/page-classifier.ts');const page={title:'',description:'',canonicalUrl:null,text:'',contentBlocks:[],links:[],jsonLd:[]};const base={page,pageUrl:'https://portal.example/listing/123',localityNames:['Tschiertschen']};assert.equal(classifyImmoGRPage({...base,page:{...page,text:'Please log in to continue'}}),'login_gate');assert.equal(classifyImmoGRPage({...base,page:{...page,text:'Apartment in Zurich CHF 1800 per month'}}),'other');assert.equal(classifyImmoGRPage({...base,page:{...page,text:'Apartment in Tschiertschen CHF 1800 per month'}}),'listing_detail');});
+
+
+test('sanitized RealAdvisor JSON-LD sample isolates a selected-locality listing',()=>{
+ const html=readFileSync(new URL('./fixtures/immogr/realadvisor-structured-sample.html',import.meta.url),'utf8');
+ const page=parseImmoGRHtml(html,'https://realadvisor.example/de/mieten/7064-tschiertschen');
+ const blocks=extractImmoGRStructuredLocalityBlocks(page.jsonLd,['Tschiertschen']);
+ assert.equal(blocks.length,1);assert.match(blocks[0],/Tschiertschen/);assert.doesNotMatch(blocks[0],/Zurich/);
+ const result=extractImmoGRDeterministicCandidates({page,pageUrl:'https://realadvisor.example/de/mieten/7064-tschiertschen',localities:['Tschiertschen'],allowedLinks:page.links.map(link=>link.url),sourceId:'realadvisor',sourceHost:'realadvisor.example'});
+ assert.equal(result.candidates.length,1);assert.equal(result.candidates[0].locality,'Tschiertschen');assert.equal(result.candidates[0].priceAmount,1800);assert.ok(result.candidates[0].evidence.some(item=>item.field==='locality'));
+});
+
+test('sanitized Newhome __NEXT_DATA__ sample is parsed into independent locality-matched listing objects',()=>{
+ const html=readFileSync(new URL('./fixtures/immogr/newhome-next-data-sample.html',import.meta.url),'utf8');
+ const page=parseImmoGRHtml(html,'https://www.newhome.ch/de/mieten/suchen/haus-wohnung/kanton-graubuenden/liste');
+ const blocks=extractImmoGRStructuredLocalityBlocks(page.jsonLd,['Tschiertschen']);
+ assert.equal(blocks.length,1);assert.match(blocks[0],/Tschiertschen/);assert.doesNotMatch(blocks[0],/Zurich/);
+ const result=extractImmoGRDeterministicCandidates({page,pageUrl:'https://www.newhome.ch/de/mieten/suchen/haus-wohnung/kanton-graubuenden/liste',localities:['Tschiertschen'],allowedLinks:page.links.map(link=>link.url),sourceId:'newhome',sourceHost:'newhome.ch'});
+ assert.equal(result.candidates.length,1);assert.equal(result.candidates[0].locality,'Tschiertschen');assert.equal(result.candidates[0].priceAmount,1750);assert.equal(result.candidates[0].currency,'CHF');
+});
