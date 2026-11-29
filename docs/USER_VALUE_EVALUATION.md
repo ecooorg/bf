@@ -1,5 +1,7 @@
 > **READ-ONLY HISTORICAL EVIDENCE:** ImmoFinder run reports below are archived. They do not establish ImmoGR quality, must not be used as current requirements, and must not trigger legacy jobs. Current ImmoGR evaluation is governed by `IMMOGR_QUALITY_STANDARD.md` and `IMMOGR_ACCEPTANCE_CRITERIA.md`.
 
+> **READ-ONLY HISTORICAL EVIDENCE:** ImmoFinder run reports below are archived. They do not establish ImmoGR quality, must not be used as current requirements, and must not trigger legacy jobs. Current ImmoGR evaluation is governed by `IMMOGR_QUALITY_STANDARD.md` and `IMMOGR_ACCEPTANCE_CRITERIA.md`.
+
 ## ImmoGR evaluation authority (2026-11-27)
 Historical ImmoFinder production runs are archive evidence only and do not establish ImmoGR quality. ImmoGR must establish its own independently labeled real-page evaluation set and user-reviewed live outcomes.
 
