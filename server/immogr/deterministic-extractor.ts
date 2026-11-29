@@ -9,7 +9,7 @@ function flatten(value: unknown, output: Record<string, unknown>[], seen = new S
   if (Array.isArray(value)) { for (const item of value) flatten(item, output, seen); return; }
   const item = asRecord(value); if (!item || seen.has(item)) return;
   seen.add(item); output.push(item);
-  for (const key of ['@graph','mainEntity','item','itemOffered','offers','priceSpecification','address','floorSize','itemListElement','seller','provider','props','pageProps','data','results','items','listings','properties','objects','searchResult','searchResults','cards','payload']) if (item[key] !== undefined) flatten(item[key], output, seen);
+  for (const key of ['@graph','mainEntity','item','itemOffered','offers','priceSpecification','address','floorSize','itemListElement','seller','provider','props','pageProps','data','results','items','listings','properties','objects','searchResult','searchResults','cards','payload','location','price']) if (item[key] !== undefined) flatten(item[key], output, seen);
 }
 function normalizeNumber(value: unknown): number | null {
   if (typeof value === 'number' && Number.isFinite(value) && value >= 0) return value;
@@ -176,15 +176,16 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     const itemList = /itemlist/i.test(type);
     const offer = asRecord(item.offers) || (/\boffer\b/i.test(type) ? item : null);
     const property = asRecord(item.itemOffered) || item;
-    const propertyType = (Array.isArray(property['@type']) ? property['@type'] : [property['@type'] ?? item['@type']]).map(asText).join(' ').toLowerCase();
+    const propertyType = (Array.isArray(property['@type']) ? property['@type'] : [property['@type'] ?? item['@type'] ?? property.propertyType ?? item.propertyType]).map(asText).join(' ').toLowerCase();
     if (!/(apartment|house|residence|accommodation|lodgingbusiness|singlefamily|chalet)/i.test(propertyType) && !(property.offers || item.offers || property.price || item.price)) continue;
     const name = asText(property.name ?? item.name ?? input.page.title);
     if (!name) continue;
-    const address = asRecord(property.address) || asRecord(item.address);
-    const locality = asText(first(address?.addressLocality,address?.name,property.addressLocality,item.addressLocality));
+    const address = asRecord(property.address) || asRecord(item.address) || asRecord(property.location) || asRecord(item.location);
+    const locality = asText(first(address?.addressLocality,address?.city,address?.name,property.addressLocality,item.addressLocality));
     const priceSpec = asRecord(offer?.priceSpecification) || asRecord(property.priceSpecification) || {};
-    const amount = normalizeNumber(first(offer?.price,priceSpec.price,property.price,item.price));
-    const currency = asText(first(offer?.priceCurrency,priceSpec.priceCurrency,property.priceCurrency,item.priceCurrency)).toUpperCase();
+    const priceObject=asRecord(property.price)||asRecord(item.price)||{};
+    const amount = normalizeNumber(first(offer?.price,priceSpec.price,typeof property.price==='object'?null:property.price,typeof item.price==='object'?null:item.price,priceObject.amount,priceObject.value));
+    const currency = asText(first(offer?.priceCurrency,priceSpec.priceCurrency,property.priceCurrency,item.priceCurrency,priceObject.currency)).toUpperCase();
     const unit = asText(first(priceSpec.unitText,priceSpec.unitCode,priceSpec.billingDuration,offer?.unitText,property.rentalPeriod));
     const period = /month|monthly|monat|mois|mese|mensile|p1m/i.test(unit) ? 'month' : /week|weekly|woche|semaine|settimana|p1w/i.test(unit) ? 'week' : /night|nightly|nacht|nuit|notte|p1n/i.test(unit) ? 'night' : /season|saison/i.test(unit) ? 'season' : 'unknown';
     const availability = asText(first(offer?.availabilityStarts,offer?.availability,offer?.validFrom,property.availabilityStarts));
