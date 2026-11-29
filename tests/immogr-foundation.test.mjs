@@ -433,3 +433,6 @@ test('ImmoGR normalizer refuses catalogue and informational pages as individual 
 
 
 test('discovery evidence migration is additive and keeps snippets unverified',()=>{const sql=read('migrations/048_immogr_discovery_evidence.sql');assert.match(sql,/CREATE TABLE IF NOT EXISTS immogr_discovery_evidence/);assert.match(sql,/verification_state.*unverified/);assert.match(sql,/REFERENCES immogr_discovery_leads/);});
+
+
+test('per-source crawl outcome migration persists structured last attempt',()=>{const sql=read('migrations/049_immogr_source_outcomes.sql');assert.match(sql,/ADD COLUMN IF NOT EXISTS last_outcome jsonb/);});
