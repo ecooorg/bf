@@ -781,7 +781,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           return [{ title: String(item.title || '').slice(0, 180), url: parsed.toString(), snippet: String(item.snippet || '').slice(0, 900), sourceId: String(item.sourceId || scope.sources.find((source) => { const host = parsed.hostname.toLowerCase().replace(/^www\./, ''); return host === source.host || host.endsWith('.' + source.host); })?.id || '') }];
         } catch { return []; }
       });
-      mockResponse.payload = { success: true, status: 'discovery_only', leads: safeLeads };
+      mockResponse.payload = { success: true, status: 'discovery_only', leads: safeLeads, requestId: req.body?.discoveryRequestId || null, diagnostics: req.body?.discoveryDiagnostics || null };
     } else {
       await discoveryHandler({ body: { ...(req.body || {}), __searchStartedAt: requestStartedAt } }, mockResponse);
     }
