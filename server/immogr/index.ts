@@ -347,6 +347,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       return res.status(400).json({ success: false, code: 'INVALID_DISCOVERY_INPUT', error: 'Select one or more of the 45 owner-defined ImmoGR localities.' });
     }
     const localityNames = selectedLocalities.map((item) => item.name);
+    const userQuery = typeof req.body?.query === 'string' ? req.body.query.trim().slice(0, 240) : '';
     const searchableSources = sourceScope.sources.filter((source) => source.searchMode !== 'manual_or_feed');
     const manualOnlySourceIds = sourceScope.sources.filter((source) => source.searchMode === 'manual_or_feed').map((source) => source.id);
     const publicIndexOnlySourceIds = sourceScope.sources.filter((source) => source.searchMode === 'public_index_only').map((source) => source.id);
@@ -356,7 +357,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       ? 'specific apartment or house offered for long-term rental by a private owner, published monthly rent no higher than CHF 2,000, target-locality detail pages only'
       : 'specific seasonal or holiday apartment or chalet in a target locality, evidence of private ownership, direct property contact, potentially suitable for a long-term rental of three years or more; do not imply owner willingness';
     const selectedSourceInstructions = searchableSources.map((source) => source.name + ' (' + source.host + ')').join('; ');
-    const userText = 'Find current public candidate URLs for ' + intent + ' in these selected Graubünden localities: ' + localityNames.join(', ') + '. Search ONLY on these owner-selected source domains: ' + selectedSourceInstructions + '. Do not return results from other domains, aggregators, search pages, or unrelated sites. Do not broaden the geographic intent beyond the selected localities. Prefer individual property detail pages. Do not invent URLs or claim that a result is verified. Return as many distinct candidate URLs as the search grounding provides, up to 100 total.';
+    const userText = 'Find current rental listing candidates matching this user search: ' + (userQuery || 'apartment or house for rent') + '. Search intent: ' + intent + '. Target Graubünden localities: ' + localityNames.join(', ') + '. Search ONLY on these selected source domains: ' + selectedSourceInstructions + '. Prefer individual listing pages, but retain useful result URLs and their snippets. Do not invent URLs or claim that a result is verified. Return as many distinct candidate URLs as the search grounding provides, up to 100 total.';
     const requestId = randomUUID();
     const startedAt = Date.now();
     const attemptedModels: string[] = [];
@@ -374,7 +375,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     if (serperEnabled && searchableSources.length) {
       serperPrimaryAttempted = true;
       const localityTerms = localityNames.join(' OR ');
-      const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' (' + localityTerms + ') apartment house rental Graubuenden');
+      const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' ' + (userQuery ? '"' + userQuery.replace(/["\\]/g, ' ').slice(0, 120) + '" ' : '') + '(' + localityTerms + ') rental Graubuenden');
       const primary = await fetchSerperDigestMulti({
         apiKey: process.env.SERPER_API_KEY as string,
         userText, today, timeoutMs: 25_000, num: 10,
@@ -427,7 +428,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       return { title: String(source.title || '').slice(0, 180), url: safeUrl, host, inSelectedScope, duplicate, decision: accepted ? 'accepted' : 'rejected', reason: !inSelectedScope ? 'outside_selected_source_domains' : duplicate ? 'duplicate_url' : null };
     });
     const diagnosticDetails = {
-      category, localityCount: selectedLocalities.length, localityIds, localities: localityNames,
+      category, query: userQuery, localityCount: selectedLocalities.length, localityIds, localities: localityNames,
       sourceCount: sourceScope.sources.length, sourceIds: sourceScope.sources.map((source) => source.id),
       searchableSourceIds: searchableSources.map((source) => source.id), manualOnlySourceIds,
       selectedHosts: [...selectedHosts],
@@ -461,7 +462,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const leads = acceptedCandidates.slice(0, 100).map((source) => {
       let host = '';
       try { host = new URL(source.url).hostname; } catch { /* grounding parser already validates URLs */ }
-      return { title: source.title, url: source.url, host, verification: 'unverified' };
+      return { title: source.title, url: source.url, host, snippet: String((source as any).snippet || '').slice(0, 900), verification: 'unverified' };
     });
     return res.json({
       success: true, status: 'discovery_only', category, localities: localityNames, localityIds,

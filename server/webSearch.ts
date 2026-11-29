@@ -22,7 +22,7 @@ import { QUERY_LIMITS, cutWords, buildEnglishQueries, checkFidelity, isNonLatinD
 import { filterSerperData, excludedGroup, addPolicyCounts, emptyPolicyCounts, totalPolicyCounts, type PolicyCounts } from './sourcePolicy.ts';
 import { authorityHostsFor } from './nationalAuthorities.ts';
 
-export type WebSource = { title: string; url: string };
+export type WebSource = { title: string; url: string; snippet?: string };
 
 export type WebSearchStatus = 'used' | 'used_weak' | 'no_relevant_data' | 'skipped' | 'failed' | 'no_grounding';
 
@@ -1710,11 +1710,11 @@ export function digestFromSerperResponse(rawData: any, query: string, opts: { to
   const lines: string[] = [];
   const sources: WebSource[] = [];
   const seen = new Set<string>();
-  const pushSource = (title: string, url: string) => {
+  const pushSource = (title: string, url: string, snippet = '') => {
     const u = String(url || '').trim();
     if (!/^https?:\/\//i.test(u) || seen.has(u) || sources.length >= (opts.maxSources ?? MAX_SOURCES)) return;
     seen.add(u);
-    sources.push({ title: cleanTitle(title) || (() => { try { return new URL(u).hostname; } catch { return u.slice(0, 60); } })(), url: u });
+    sources.push({ title: cleanTitle(title) || (() => { try { return new URL(u).hostname; } catch { return u.slice(0, 60); } })(), url: u, ...(snippet.trim() ? { snippet: snippet.trim().slice(0, 900) } : {}) });
   };
 
   const ab = data?.answerBox;
@@ -1740,7 +1740,7 @@ export function digestFromSerperResponse(rawData: any, query: string, opts: { to
     // A result title is navigation metadata, never factual grounding.
     else if (title) { /* intentionally omit title-only results from the digest */ }
     // An old dated result stays in the digest (labelled) but is neither opened as a page nor counted as a source.
-    if (link && !isOld(date, link)) pushSource(title || link, link);
+    if (link && !isOld(date, link)) pushSource(title || link, link, snippet);
   }
   const news: any[] = Array.isArray(data?.news) ? data.news : [];
   for (const n of news.slice(0, 3)) {

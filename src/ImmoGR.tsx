@@ -28,6 +28,7 @@ export default function ImmoGR() {
   const [manualLocalities, setManualLocalities] = useState<LocalityOption[]>([]);
   const [selectedLocalityIds, setSelectedLocalityIds] = useState<string[]>(() => { try { const saved = JSON.parse(localStorage.getItem('immogr.searchLocalityIds.v1') || '[]'); return Array.isArray(saved) ? saved.filter((id): id is string => typeof id === 'string') : []; } catch { return []; } });
   const [category, setCategory] = useState<'direct_rental' | 'private_owner_prospect'>('direct_rental');
+  const [searchQuery, setSearchQuery] = useState('3.5 Zimmer Wohnung mieten');
   const [leads, setLeads] = useState<DiscoveryLead[]>([]);
   const [searching, setSearching] = useState(false);
   const [searchError, setSearchError] = useState('');
@@ -67,14 +68,14 @@ export default function ImmoGR() {
   useEffect(() => {
     Promise.all(['both', 'chur'].map((mode) => fetch('/api/immogr/localities?groupMode=' + mode, { credentials: 'same-origin' })
       .then(async (response) => { const body = await response.json().catch(() => ({})); if (!response.ok) throw new Error(body.error || 'Locality reference unavailable'); return Array.isArray(body.localities) ? body.localities : []; })))
-      .then((groups) => { const all = groups.flat(); setManualLocalities(all); try { if (localStorage.getItem('immogr.searchLocalityIds.v1') === null) setSelectedLocalityIds(all.map((item) => item.id)); } catch { /* Browser storage may be unavailable. */ } })
+      .then((groups) => { const all = groups.flat(); setManualLocalities(all); try { if (localStorage.getItem('immogr.searchLocalityIds.v1') === null) setSelectedLocalityIds(all.filter((item) => item.id === 'chur').map((item) => item.id)); } catch { /* Browser storage may be unavailable. */ } })
       .catch(() => setManualLocalities([]));
   }, []);
   useEffect(() => { if (!manualLocalities.length) return; try { localStorage.setItem('immogr.searchLocalityIds.v1', JSON.stringify(selectedLocalityIds)); } catch { /* Browser storage may be unavailable. */ } }, [selectedLocalityIds, manualLocalities]);
   useEffect(() => {
     fetch('/api/immogr/sources', { credentials: 'same-origin' })
       .then(async (response) => { const body = await response.json().catch(() => ({})); if (!response.ok) throw new Error(body.error || 'Source registry unavailable'); return body; })
-      .then((body) => { const next = Array.isArray(body.sources) ? body.sources : []; setSources(next); try { if (localStorage.getItem('immogr.searchSourceIds.v1') === null) setSelectedSourceIds(next.map((source: ManualSource) => source.id)); } catch { /* Browser storage may be unavailable. */ } })
+      .then((body) => { const next = Array.isArray(body.sources) ? body.sources : []; setSources(next); try { if (localStorage.getItem('immogr.searchSourceIds.v1') === null) setSelectedSourceIds([next.find((source: ManualSource) => source.id === 'realadvisor')?.id || next[0]?.id].filter(Boolean)); } catch { /* Browser storage may be unavailable. */ } })
       .catch((reason) => setManualMessage(reason instanceof Error ? reason.message : 'Source registry unavailable'));
   }, []);
   useEffect(() => {
@@ -317,7 +318,7 @@ export default function ImmoGR() {
     try {
       if (!selectedSourceIds.length) throw new Error('Select at least one source.');
       if (!selectedLocalityIds.length) throw new Error('Select at least one locality.');
-      const requestBody = { localityIds: selectedLocalityIds, category, sourceIds: selectedSourceIds };
+      const requestBody = { localityIds: selectedLocalityIds, category, sourceIds: selectedSourceIds, query: searchQuery.trim() };
       const discoveryResponse = await fetch('/api/immogr/discovery', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(requestBody) });
       const discovery = await discoveryResponse.json().catch(() => ({}));
       if (!discoveryResponse.ok || !discovery.success) {
@@ -343,7 +344,8 @@ export default function ImmoGR() {
         throw new Error(body.error || ('Page acquisition failed (' + response.status + ')'));
       }
       const extracted = Array.isArray(body.candidates) ? body.candidates.map((item: any) => ({ ...item, host: (() => { try { return new URL(item.url).hostname; } catch { return ''; } })(), verification: item.qualification || 'needs_review' })) : [];
-      setLeads(extracted.length ? extracted : discoveredLeads);
+      const extractedByUrl = new Map(extracted.map((item: DiscoveryLead) => [item.url, item]));
+      setLeads(discoveredLeads.map((lead) => ({ ...lead, ...(extractedByUrl.get(lead.url) || {}) })).concat(extracted.filter((item: DiscoveryLead) => !discoveredLeads.some((lead) => lead.url === item.url))));
       setSearchDiagnostics({ httpStatus: response.status, runId: body.runId, status: body.status, discovered: body.discovered, staleRechecks: body.staleRechecks, attempted: body.attempted, fetched: body.fetched, failed: body.failed, publicIndexOnly: body.publicIndexOnly, candidateCount: body.candidateCount, stage: 'complete' });
       fetch('/api/immogr/source-scorecard', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setSourceScorecard(Array.isArray(data?.sources) ? data.sources : [])).catch(() => {});
       fetch('/api/immogr/runs', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setRecentRuns(Array.isArray(data?.runs) ? data.runs : [])).catch(() => {});
@@ -426,6 +428,7 @@ export default function ImmoGR() {
           <span>{item.name}</span>
         </label>)}</div>
       </details>
+      <label>Search query<input data-testid="immogr-search-query" value={searchQuery} onChange={(event) => setSearchQuery(event.target.value)} onKeyDown={(event) => { if (event.key === 'Enter') void discover(); }} placeholder="3.5 Zimmer Wohnung mieten Chur" style={field} /></label>
       <label>Search category<select data-testid="immogr-search-category" value={category} onChange={(event) => { setCategory(event.target.value as 'direct_rental' | 'private_owner_prospect'); setLeads([]); setSearched(false); }} style={field}><option value="direct_rental">Direct Rental · long-term ≤ CHF 2,000 / month</option><option value="private_owner_prospect">Private Owner Prospect · seasonal private property</option></select></label>
       <div className="immogr-search-actions">
         <button type="button" onClick={() => void downloadSearchDiagnostics()} disabled={diagnosticsDownloading}>{diagnosticsDownloading ? 'Preparing logs…' : 'Download logs'}</button>
@@ -435,7 +438,7 @@ export default function ImmoGR() {
       {searchError && <p role="alert">{searchError}</p>}
       {searched && <p role="status">{searching ? leads.length + ' source URLs found. Details are still being retrieved and checked.' : leads.length + ' candidate cards available. Review evidence before relying on any result.'}</p>}
       {liveRunEvents.length > 0 && <details open style={{ margin: '12px 0', border: '1px solid #40536b', borderRadius: 10, padding: 12 }} data-testid="immogr-live-event-journal"><summary>Live search journal · {liveRunEvents.length} events</summary><ol style={{ marginBottom: 0, paddingLeft: 22 }}>{liveRunEvents.map((event, index) => <li key={event.id || index} style={{ margin: '6px 0', color: '#c7d5e8' }}><strong>{event.eventType.replaceAll('_',' ')}</strong>{event.payload?.sourceName ? ' · ' + String(event.payload.sourceName) : ''}{event.payload?.reason ? ' · ' + String(event.payload.reason) : ''}{event.payload?.candidateCount != null ? ' · ' + String(event.payload.candidateCount) + ' candidates' : ''}{event.payload?.qualification ? ' · ' + String(event.payload.qualification) : ''}</li>)}</ol></details>}
-      {leads.length > 0 && <div className="immogr-lead-list" data-testid="immogr-candidate-cards">{leads.map((lead) => <article className="immogr-lead-card" key={lead.url}><span className="immogr-card-badge">{lead.qualification === 'qualified_candidate' ? 'Qualified candidate' : 'Needs review'}</span><h3 style={{ margin: '4px 0 8px' }}><a href={lead.url} target="_blank" rel="noopener noreferrer">{lead.title || lead.host}</a></h3><p className="immogr-card-meta">{lead.sourceName || lead.host} · {lead.locality || 'Locality unknown'}</p><p>{lead.propertyType || 'Property type unknown'}{lead.priceAmount != null ? ' · ' + lead.priceAmount + ' ' + (lead.currency || '') + ' / ' + (lead.pricePeriod || 'period unknown') : ' · Price unknown'} · {lead.ownerClass || 'Owner unknown'}</p><p className="immogr-card-meta">Page check: {lead.freshness === 'fresh' ? 'checked within 7 days' : lead.freshness === 'stale' ? 'stale — recheck needed' : 'not checked yet'} · {lead.availabilityState === 'unavailable' ? 'source page unavailable' : lead.availabilityState === 'observed' ? 'availability stated on source page' : 'availability unknown'}</p>
+      {leads.length > 0 && <div className="immogr-lead-list" data-testid="immogr-candidate-cards">{leads.map((lead) => <article className="immogr-lead-card" key={lead.url}><span className="immogr-card-badge">{lead.qualification === 'qualified_candidate' ? 'Qualified candidate' : 'Needs review'}</span><h3 style={{ margin: '4px 0 8px' }}><a href={lead.url} target="_blank" rel="noopener noreferrer">{lead.title || lead.host}</a></h3><p className="immogr-card-meta">{lead.sourceName || lead.host} · {lead.locality || 'Locality unknown'}</p>{lead.snippet && <p className="immogr-card-meta">{lead.snippet}</p>}<p>{lead.propertyType || 'Property type unknown'}{lead.priceAmount != null ? ' · ' + lead.priceAmount + ' ' + (lead.currency || '') + ' / ' + (lead.pricePeriod || 'period unknown') : ' · Price unknown'} · {lead.ownerClass || 'Owner unknown'}</p><p className="immogr-card-meta">Page check: {lead.freshness === 'fresh' ? 'checked within 7 days' : lead.freshness === 'stale' ? 'stale — recheck needed' : 'not checked yet'} · {lead.availabilityState === 'unavailable' ? 'source page unavailable' : lead.availabilityState === 'observed' ? 'availability stated on source page' : 'availability unknown'}</p>
         <p className="immogr-card-meta">Evidence confidence: {lead.confidence || 'low'} · {lead.evidence?.length || 0} evidence quotes</p>{lead.evidence?.slice(0,3).map((item,index) => <blockquote key={index} className="immogr-card-meta">{item.field}: “{item.quote}”</blockquote>)}</article>)}</div>}
     </section>
     <details className="immogr-advanced">
