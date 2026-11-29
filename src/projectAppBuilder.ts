@@ -136,7 +136,7 @@ export function buildGoalFromNoviceAnswers(a: NoviceAnswers): string {
 
 /**
  * Post-download usage text. Static sites open locally; server stacks may mention hosting.
- * P127.12: do not push Render/Railway as the default for browser-only ZIPs.
+ * P127.12: do not push hosting as the default for browser-only ZIPs.
  */
 export function manualDeployInstructions(projectName: string, options?: { stack?: string | null }): string {
   const name = projectName.trim() || 'your-project';
@@ -165,7 +165,7 @@ export function manualDeployInstructions(projectName: string, options?: { stack?
     '2. Read README.md inside — it lists local run commands.',
     '3. Copy `.env.example` to `.env` and fill in values if needed (never commit real secrets).',
     '4. Create a new empty repository on GitHub and upload the unpacked files.',
-    '5. On your host (e.g. Render or Railway): create a Web Service and connect that GitHub repo.',
+    '5. On Render: create a Web Service and connect that GitHub repo.',
     '6. Set build and start commands from the README; add variables from `.env.example`.',
     '7. Deploy. Open the health URL if the README mentions one.',
     '',

@@ -4,7 +4,7 @@ import path from 'node:path';
 
 export interface HealthRouteOptions {
   appVersion: string;
-  /** Git commit of the running build (Railway: RAILWAY_GIT_COMMIT_SHA); 'unknown' if not provided. */
+  /** Git commit of the running build; 'unknown' if the host does not provide it. */
   commit?: string;
   nodeEnv: string;
   appAuthEnabled: boolean;

@@ -3,7 +3,7 @@
 
 ## Quick orientation
 
-- **Primary deploy: Render** (live URL historically `https://biforge.onrender.com/`) — reconfirm before ops work. `railway.toml` / `nixpacks.toml` are secondary/legacy, not the production contract.
+- **Primary deploy: Render.** Confirm the active service URL and settings in the Render Dashboard before operational work.
 - Non-secret Render settings: table in **Render environment contract** below; secrets never in docs or logs.
 - Artifact download = SUCCESS only after validators + verified archive; PARTIAL/FAILED must be honest.
 - Production deploy, DB mutation, destructive restore require explicit owner authorization.
@@ -18,7 +18,7 @@
 
 ### Secondary / legacy deploy files (not primary)
 
-- Root `railway.toml` and `nixpacks.toml` are **not** the primary production contract. They may remain for alternate hosts or historical packaging; do not treat them as superseding Render ops or the Render env table.
+- Render is the only supported hosting platform for this application. Deployment settings and environment variables are managed in Render.
 - PostgreSQL is whatever `DATABASE_URL` the deployment provides (often attached on the same host). Connector inventory text must not hard-require a specific cloud vendor name for the database.
 
 Keep authentication enabled. Use GitHub Actions secrets or the host's secret manager for credentials; never copy secret values into files or logs. A public service remains public even when used by one person. Do not assume a separate staging service exists unless the owner documents one.

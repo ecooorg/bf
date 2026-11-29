@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import { execSync } from 'node:child_process';
 
 const env = process.env;
-let commit = env.RENDER_GIT_COMMIT || env.RAILWAY_GIT_COMMIT_SHA || env.GIT_COMMIT || env.GITHUB_SHA || '';
+let commit = env.RENDER_GIT_COMMIT || env.GIT_COMMIT || env.GITHUB_SHA || '';
 if (!commit) { try { commit = execSync('git rev-parse HEAD', { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim(); } catch { /* no git */ } }
 let pkg = {};
 try { pkg = JSON.parse(fs.readFileSync('package.json', 'utf8')); } catch { /* ignore */ }

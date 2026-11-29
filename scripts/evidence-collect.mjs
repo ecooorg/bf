@@ -109,7 +109,7 @@ export async function collect({ env = process.env, fetcher = fetch, verify = run
   const steps = {};
   const put = (step, status, note) => { steps[step] = { status, record: status === 'PASS' || status === 'PARTIAL' ? record : null, note }; };
   const a3 = [s('service_health'), s('simple_mode_smoke')];
-  put('RM-A3', a3.includes('FAIL') ? 'FAIL' : a3.every((x) => x === 'PASS') ? 'PASS' : a3[0] === 'PASS' ? 'PARTIAL' : 'NOT_RUN', 'health commit + one answer; quota lines in Railway logs are not read here');
+  put('RM-A3', a3.includes('FAIL') ? 'FAIL' : a3.every((x) => x === 'PASS') ? 'PASS' : a3[0] === 'PASS' ? 'PARTIAL' : 'NOT_RUN', 'health commit + one answer; provider quota logs are not read here');
   const a4 = [s('connection_gemini'), s('connection_groq'), s('service_ready')];
   put('RM-A4', a4.includes('FAIL') ? 'FAIL' : a4.every((x) => x === 'PASS') ? 'PASS' : a4.includes('BLOCKED') ? 'BLOCKED' : 'NOT_RUN', 'gemini + groq connection checks and /ready (database)');
   put('RM-B2', s('connection_groq') === 'FAIL' ? 'FAIL' : s('connection_groq') === 'PASS' ? 'PARTIAL' : s('connection_groq') === 'BLOCKED' ? 'BLOCKED' : 'NOT_RUN', 'connection OK; the real smoke and the registry data_policy record are not covered');

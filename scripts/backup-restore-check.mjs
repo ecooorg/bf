@@ -5,7 +5,7 @@
  *
  * Without DATABASE_URL: verifies migration files on disk (exit 0).
  * With --live and DATABASE_URL: counts schema_migrations and reports OK.
- * Does not create or download Railway backups (owner uses the Railway dashboard).
+ * Does not create or download database backups; use the Render Postgres Recovery page.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -26,9 +26,9 @@ const report = {
   migrations_on_disk: files.length,
   migration_files: files,
   procedure: {
-    backup: 'Railway PostgreSQL: enable daily backups in the service panel (A-06). Download a dump from the dashboard when testing restore.',
+    backup: 'Render Postgres: use the Recovery page for point-in-time recovery when supported, or create and download a logical export.',
     restore_drill: [
-      '1. Provision a disposable PostgreSQL (local Docker or a throwaway Railway DB).',
+      '1. Provision a disposable PostgreSQL database (local Docker or a temporary Render Postgres instance).',
       '2. Apply the dump or run npm run db:migrate on an empty database.',
       '3. Confirm schema_migrations row count matches migrations_on_disk.',
       '4. Hit GET /ready and GET /api/ops on an app pointed at that DB.',

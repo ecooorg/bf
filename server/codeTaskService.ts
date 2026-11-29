@@ -619,14 +619,13 @@ export async function driveModelPatch(
       'BiForge does not push to GitHub or Render. You upload and deploy manually.',
     ].join('\n') + '\n');
     zip.file('DEPLOY-MANUAL.md', [
-      '# Manual deploy (GitHub + Render / Railway)',
+      # Manual deploy (GitHub + Render),
       '',
       '1. Unpack this ZIP on your computer.',
       '2. Read README.md if present; otherwise open the main entry (index.html or package.json scripts).',
       '3. Copy `.env.example` to `.env` when the project has server-side config. Never commit real secrets.',
       '4. Create an empty GitHub repository and upload these files (no automatic push from BiForge).',
       '5. On Render: New → Web Service → connect the repo → set Build/Start from README (often `npm install` / `npm start`).',
-      '6. On Railway: New Project → Deploy from GitHub → add variables from `.env.example`.',
       '7. Open the health URL if the app exposes `/health` or `/api/health`.',
       '',
       hasReadme ? 'A README.md is included in this bundle.' : 'No README.md was generated; use this file and BIFORGE-README.txt.',

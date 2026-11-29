@@ -92,13 +92,13 @@ export function installLogCapture(): void {
   }
 }
 export const capturedConsole = () => consoleLines.slice();
-/** Commit of the running build. Render sets RENDER_GIT_COMMIT, Railway RAILWAY_GIT_COMMIT_SHA; 'unknown' if none is provided. */
+/** Commit of the running build. Render sets RENDER_GIT_COMMIT; 'unknown' if none is provided. */
 /** Last applied patch = package.json "patch" (the only version source); null if package.json is unreadable or has no patch. */
 export function releaseLabel(file = path.resolve(process.cwd(), 'package.json')): string | null {
   try { const p = JSON.parse(fs.readFileSync(file, 'utf8')).patch; return typeof p === 'string' && p ? p : null; } catch { return null; }
 }
 export function resolvedBuildCommit(env: NodeJS.ProcessEnv = process.env): string {
-  const fromEnv = (env.RENDER_GIT_COMMIT || env.RAILWAY_GIT_COMMIT_SHA || env.GIT_COMMIT || env.GITHUB_SHA || '').trim();
+  const fromEnv = (env.RENDER_GIT_COMMIT || env.GIT_COMMIT || env.GITHUB_SHA || '').trim();
   if (fromEnv) return fromEnv.slice(0, 7);
   try {
     const stamp = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), 'build-stamp.json'), 'utf8'));

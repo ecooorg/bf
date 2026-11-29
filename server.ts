@@ -146,7 +146,7 @@ const RATE_LIMIT_PER_HOUR = Number(process.env.RATE_LIMIT_PER_HOUR) || 60;
 const DAILY_CALL_CAP = Number(process.env.DAILY_CALL_CAP) || 200;
 const NODE_ENV = process.env.NODE_ENV || 'development';
 
-// Behind Railway's proxy: trust exactly the configured number of hops, so X-Forwarded-For cannot be spoofed.
+// Behind the configured reverse proxy, trust only the expected number of hops.
 app.set('trust proxy', process.env.TRUST_PROXY_HOPS !== undefined ? Number(process.env.TRUST_PROXY_HOPS) : (NODE_ENV === 'production' ? 1 : false));
 // GitHub sends a signed raw body; register before express.json so HMAC covers exact bytes.
 app.post('/api/webhooks/github', express.raw({ type: 'application/json', limit: '1mb' }), async (req, res) => {
@@ -251,7 +251,7 @@ async function callCodeAuthor(input: { packageMd: string; pkg: import('./server/
       : '- Create a small, complete, directly usable program. If the request is a browser game/app, prefer a self-contained index.html with embedded CSS and JavaScript so it can be opened locally without a build step or external dependencies.',
     '- Do not use remote scripts from the public internet, secrets, eval, or dynamic code loading of untrusted URLs.',
     `- Keep to at most ${maxFiles} files and about ${maxLines} total lines across all file contents. Do not create lockfiles or tests/acceptance files.`,
-    '- Always include README.md with: what this is, how to run locally, and how to put the code on GitHub and connect a host (Render or Railway) manually. BiForge does not deploy for the user.',
+    '- Always include README.md with: what this is, how to run locally, and how to put the code on GitHub and connect a host (Render) manually. BiForge does not deploy for the user.',
     '- Do not claim tests were run. notes should say what was created and any known limitation.',
     '',
     'Task Package:', input.packageMd,
@@ -316,8 +316,8 @@ if (apiKey && process.env.ENABLE_GEMINI_CANDIDATE_PROBES !== 'false') {
 
 const isLightModel = (m: string) => /lite/i.test(m);
 
-// Adaptive, process-local model health. Railway replicas learn independently; that is
-// intentional because it adds no extra external dependency or quota-consuming probe calls.
+// Adaptive, process-local model health. Each running instance learns independently;
+// this adds no external dependency or quota-consuming probe calls.
 type ModelHealth = {
   successes: number;
   transientFailures: number;
@@ -899,7 +899,7 @@ async function generate(
     prompt = EXPERT_STEP_PREFIX + prompt;
   }
   const key = byokKey || apiKey || geminiKeySlots[0]?.key;
-  if (!key && process.env.ENABLE_EXTERNAL_MODEL_FALLBACK !== 'true') throw new Error('No Gemini API key is configured. Add a Gemini API key in Google AI settings or configure GEMINI_API_KEY on Railway.');
+  if (!key && process.env.ENABLE_EXTERNAL_MODEL_FALLBACK !== 'true') throw new Error('No Gemini API key is configured. Add a Gemini API key in Google AI settings or configure GEMINI_API_KEY in the Render environment.');
   const client = key ? createGeminiClient(key) : null;
   const models = client ? modelsFor(modelClass, preferredModel) : [];
   const t0 = Date.now();
@@ -2767,7 +2767,7 @@ async function start() {
   let projectWorker: ReturnType<typeof createWorker> | null = null;
   if (PROJECT_MODE_ENABLED && process.env.DATABASE_URL && ai) {
     projectWorker = createWorker({
-      workerId: `biforge-${process.env.RAILWAY_REPLICA_ID || process.pid}`,
+      workerId: `biforge-${process.pid}`,
       pollMs: Number(process.env.WORKER_POLL_MS) || 1500,
       leaseMs: Number(process.env.WORKER_LEASE_MS) || 120000,
       heartbeatMs: Number(process.env.WORKER_HEARTBEAT_MS) || 15000,

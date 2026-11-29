@@ -34,7 +34,8 @@ test('client All Logs helper downloads a file and does not render log body', () 
 test('buildCommit resolves platform env or build-stamp', () => {
   const src = read('server/projectDiagnostics.ts');
   assert.match(src, /resolvedBuildCommit|buildCommit/);
-  assert.match(src, /build-stamp\.json|RAILWAY_GIT_COMMIT|RENDER_GIT_COMMIT/);
+  assert.match(src, /build-stamp\.json|RENDER_GIT_COMMIT/);
+  assert.doesNotMatch(src, /RAILWAY_GIT_COMMIT/);
 });
 
 test('P126.19 client-render route and simple_direct_exchange instrumentation exist', () => {
@@ -100,6 +101,14 @@ test('migration health check excludes archived ImmoFinder migrations exactly lik
   assert.match(runner, /isRetiredImmoFinderMigration/);
 });
 
+
+test('Railway deployment configuration and runtime hooks stay retired', () => {
+  assert.equal(existsSync(path.join(root, 'railway.toml')), false);
+  assert.equal(existsSync(path.join(root, 'nixpacks.toml')), false);
+  for (const file of ['server.ts', 'server/projectDiagnostics.ts', 'server/healthRoutes.ts', 'scripts/write-build-stamp.mjs', '.env.example']) {
+    assert.doesNotMatch(read(file), /RAILWAY_|Railway|railway\\.app/i, file);
+  }
+});
 
 test('Repository workflows are manual-only and cannot start on pushes, PRs or schedules', () => {
   const workflowDir = path.join(root, '.github/workflows');

@@ -30,7 +30,7 @@ export function configSnapshot(env: NodeJS.ProcessEnv = process.env): ConfigEntr
 /** A name counts as used when it appears in source, or its numbered-slot base does (GEMINI_API_KEY_3 → GEMINI_API_KEY). */
 export function unusedEnvNames(names: string[], sourceText: string): string[] {
   return names.filter((n) => {
-    if (PLATFORM_NAME.test(n) || /^(RENDER|RAILWAY|VERCEL|FLY|HEROKU|DYNO|CI|GITHUB)(_|$)/.test(n)) return false;
+    if (PLATFORM_NAME.test(n) || /^(RENDER|VERCEL|FLY|HEROKU|DYNO|CI|GITHUB)(_|$)/.test(n)) return false;
     if (sourceText.includes(n)) return false;
     const base = n.replace(/_?\d+$/, '');
     return !(base !== n && base.length > 3 && sourceText.includes(base));

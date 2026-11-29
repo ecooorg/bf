@@ -1159,21 +1159,6 @@
       "inventoryGeneratedAt": "2026-11-21T08:47:37Z"
     },
     {
-      "id": "env:RAILWAY_REPLICA_ID",
-      "type": "env",
-      "label": "RAILWAY_REPLICA_ID",
-      "status": "known",
-      "refs": {
-        "name": "RAILWAY_REPLICA_ID",
-        "files": [
-          "server.ts"
-        ],
-        "fileCount": 1
-      },
-      "sourceInventory": "generated-env-inventory.json",
-      "inventoryGeneratedAt": "2026-11-21T08:47:37Z"
-    },
-    {
       "id": "env:RATE_LIMIT_PER_HOUR",
       "type": "env",
       "label": "RATE_LIMIT_PER_HOUR",

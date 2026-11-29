@@ -348,7 +348,7 @@ Required for full Project Mode / Architect:
 
 - Client: `vite build` → `dist/`.
 - Server: `tsc -p tsconfig.server.json` → `dist-server/`.
-- Railway / nixpacks deployment; `railway.toml`, `nixpacks.toml` present.
+- Render deployment; build and runtime settings are managed in the Render service configuration.
 - Health endpoint `/health` returns version, commit, patch (via diagnostics), database connectivity.
 
 ---
