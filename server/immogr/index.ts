@@ -350,8 +350,16 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const userQuery = typeof req.body?.query === 'string' ? req.body.query.trim().slice(0, 240) : '';
     // Temporary source-testing mode includes every selected source, including manual/feed-labelled sources.
     const searchableSources = sourceScope.sources;
-    const requestId = String(req.body?.__resumeSessionId || randomUUID());
-    try { const statePool=await getPool(); await statePool.query("INSERT INTO immogr_discovery_sessions(id,locality_ids,source_ids,category,active,last_polled_at) VALUES($1,$2::text[],$3::text[],$4,true,now()) ON CONFLICT(id) DO UPDATE SET active=true,last_polled_at=now()",[requestId,localityIds,sourceScope.sources.map(source=>source.id),category]); } catch(error) { console.warn('[ImmoGR] crawl session persistence failed',String((error as Error)?.message||error).slice(0,120)); }
+    let requestId = String(req.body?.__resumeSessionId || randomUUID());
+    try {
+      const statePool=await getPool();
+      if(!req.body?.__resumeSessionId&&!req.body?.__backgroundResume){
+        const existing=await statePool.query("SELECT id FROM immogr_discovery_sessions WHERE active=true AND locality_ids=$1::text[] AND source_ids=$2::text[] ORDER BY last_user_started_at DESC LIMIT 1",[localityIds,sourceScope.sources.map(source=>source.id)]);
+        if(existing.rows.length)requestId=String(existing.rows[0].id);
+      }
+      await statePool.query("INSERT INTO immogr_discovery_sessions(id,locality_ids,source_ids,category,active,last_polled_at,last_user_started_at) VALUES($1,$2::text[],$3::text[],$4,true,now(),now()) ON CONFLICT(id) DO UPDATE SET active=true,last_polled_at=now(),last_user_started_at=CASE WHEN $5 THEN immogr_discovery_sessions.last_user_started_at ELSE now() END",
+        [requestId,localityIds,sourceScope.sources.map(source=>source.id),category,Boolean(req.body?.__backgroundResume)]);
+    } catch(error) { console.warn('[ImmoGR] crawl session persistence failed',String((error as Error)?.message||error).slice(0,120)); }
     const directPollStartedAt = Number(req.body?.__searchStartedAt) || Date.now();
     const searchDeadlineAt = directPollStartedAt + IMMOGR_SEARCH_TOTAL_BUDGET_MS;
     const firstStageDeadlineAt = directPollStartedAt + IMMOGR_FIRST_STAGE_BUDGET_MS;
@@ -517,6 +525,16 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     let result: Awaited<ReturnType<typeof fetchWebSearchDigest>> | null = directLeads.length
       ? {status:'used',digest:directLeads.map((lead)=>lead.title+' '+lead.url).join('\n').slice(0,12000),sources:directLeads.map((lead)=>({title:lead.title,url:lead.url,snippet:lead.snippet,sourceId:lead.sourceId})),queries:[],model:'direct_source_poll'}
       : null;
+    try {
+      const statePool=await getPool();
+      const persisted=await statePool.query("SELECT canonical_url,page_title,snippet,source_id FROM immogr_discovery_leads WHERE discovery_request_id=$1 ORDER BY created_at ASC LIMIT 500",[requestId]);
+      if(persisted.rows.length){
+        const stored=persisted.rows.map((row:any)=>({title:row.page_title,url:row.canonical_url,snippet:row.snippet,sourceId:row.source_id||'',}));
+        if(result?.status==='used')result={...result,sources:[...result.sources,...stored]};
+        else result={status:'used',digest:stored.map((item:any)=>item.title+' '+item.url).join('\n').slice(0,12000),sources:stored,queries:[],model:'persisted_direct_source_poll'};
+        provider='direct_source_poll';
+      }
+    } catch(error) { console.warn('[ImmoGR] persisted crawl leads lookup failed',String((error as Error)?.message||error).slice(0,120)); }
     let geminiStatus = searchClient && searchModels.length ? 'not_attempted' : 'not_configured';
     let geminiReason: string | null = null;
     let provider = directLeads.length ? 'direct_source_poll' : serperEnabled ? 'serper' : searchClient && searchModels.length ? 'gemini_google_search' : 'none';
@@ -751,7 +769,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     let requestStartedAt=Date.now();
     const discoveryRequestId=typeof req.body?.discoveryRequestId==='string'?req.body.discoveryRequestId:'';
     if(discoveryRequestId){
-      try{const sessionPool=await getPool();const session=await sessionPool.query('SELECT created_at FROM immogr_discovery_sessions WHERE id=$1',[discoveryRequestId]);if(session.rows.length)requestStartedAt=new Date(session.rows[0].created_at).getTime();}catch(error){console.warn('[ImmoGR] shared search deadline lookup failed',String((error as Error)?.message||error).slice(0,120));}
+      try{const sessionPool=await getPool();const session=await sessionPool.query('SELECT last_user_started_at FROM immogr_discovery_sessions WHERE id=$1',[discoveryRequestId]);if(session.rows.length)requestStartedAt=new Date(session.rows[0].last_user_started_at).getTime();}catch(error){console.warn('[ImmoGR] shared search deadline lookup failed',String((error as Error)?.message||error).slice(0,120));}
     }
     const requestDeadlineAt=requestStartedAt+IMMOGR_SEARCH_TOTAL_BUDGET_MS;
     const acquisitionAbortController=new AbortController();
