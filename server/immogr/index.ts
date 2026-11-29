@@ -358,7 +358,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       while (directCursor < directPollSources.length) {
         const source = directPollSources[directCursor++];
         let host = '';
-        try { host = new URL(source.homepageUrl || '').hostname.toLowerCase().replace(/^www\\./, ''); }
+        try { host = new URL(source.homepageUrl || '').hostname.toLowerCase().replace(/^www\./, ''); }
         catch { directPollOutcomes.push({sourceId:source.id,status:'invalid_homepage'}); continue; }
         const homepage = new URL(source.homepageUrl!);
         const queue: Array<{url:string;depth:number}> = [
@@ -373,7 +373,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           let pageUrl: URL;
           try {
             pageUrl = new URL(item.url);
-            const pageHost = pageUrl.hostname.toLowerCase().replace(/^www\\./, '');
+            const pageHost = pageUrl.hostname.toLowerCase().replace(/^www\./, '');
             if (pageUrl.protocol !== 'https:' || pageUrl.username || pageUrl.password || !(pageHost === host || pageHost.endsWith('.' + host))) continue;
             pageUrl.hash = '';
           } catch { continue; }
@@ -411,7 +411,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             if (item.depth < 10) for (const link of parsed.links) {
               if (queue.length >= 20000) break;
               try {
-                const next = new URL(link.url, fetched.page.finalUrl), nextHost = next.hostname.toLowerCase().replace(/^www\\./, '');
+                const next = new URL(link.url, fetched.page.finalUrl), nextHost = next.hostname.toLowerCase().replace(/^www\./, '');
                 if (next.protocol !== 'https:' || next.username || next.password || !(nextHost === host || nextHost.endsWith('.' + host))) continue;
                 next.hash = '';
                 const nextUrl = next.toString();
@@ -540,7 +540,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const leads = acceptedCandidates.slice(0, 500).map((source) => {
       let host = '';
       try { host = new URL(source.url).hostname; } catch { /* grounding parser already validates URLs */ }
-      return { title: source.title, url: source.url, host, snippet: String((source as any).snippet || '').slice(0, 900), sourceId: String((source as any).sourceId || searchableSources.find((item) => host.toLowerCase().replace(/^www\\./, '') === item.host || host.toLowerCase().replace(/^www\\./, '').endsWith('.' + item.host))?.id || ''), verification: 'unverified' };
+      return { title: source.title, url: source.url, host, snippet: String((source as any).snippet || '').slice(0, 900), sourceId: String((source as any).sourceId || searchableSources.find((item) => host.toLowerCase().replace(/^www\./, '') === item.host || host.toLowerCase().replace(/^www\./, '').endsWith('.' + item.host))?.id || ''), verification: 'unverified' };
     });
     return res.json({
       success: true, status: 'discovery_only', category, localities: localityNames, localityIds,
@@ -654,7 +654,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         try {
           const parsed = new URL(url);
           parsed.hash = '';
-          return [{ title: String(item.title || '').slice(0, 180), url: parsed.toString(), snippet: String(item.snippet || '').slice(0, 900), sourceId: String(item.sourceId || scope.sources.find((source) => { const host = parsed.hostname.toLowerCase().replace(/^www\\./, ''); return host === source.host || host.endsWith('.' + source.host); })?.id || '') }];
+          return [{ title: String(item.title || '').slice(0, 180), url: parsed.toString(), snippet: String(item.snippet || '').slice(0, 900), sourceId: String(item.sourceId || scope.sources.find((source) => { const host = parsed.hostname.toLowerCase().replace(/^www\./, ''); return host === source.host || host.endsWith('.' + source.host); })?.id || '') }];
         } catch { return []; }
       });
       mockResponse.payload = { success: true, status: 'discovery_only', leads: safeLeads };
@@ -703,9 +703,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     for (const lead of allDiscoveryLeads) {
       let parsed: URL;
       try { parsed = new URL(lead.url); } catch { continue; }
-      const host = parsed.hostname.toLowerCase().replace(/^www\\./, '');
+      const host = parsed.hostname.toLowerCase().replace(/^www\./, '');
       const source = selectedSources.find((item) => {
-        try { const sourceHost = new URL(item.homepageUrl || '').hostname.toLowerCase().replace(/^www\\./, ''); return host === sourceHost || host.endsWith('.' + sourceHost); } catch { return false; }
+        try { const sourceHost = new URL(item.homepageUrl || '').hostname.toLowerCase().replace(/^www\./, ''); return host === sourceHost || host.endsWith('.' + sourceHost); } catch { return false; }
       });
       const locality = IMMOGR_LOCALITIES.filter((item) => localityIds.includes(item.id)).find((item) => {
         const token = item.name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -782,7 +782,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const parsedPage = parseImmoGRHtml(page.html, page.finalUrl);
         const publishedAt = extractImmoGRPublicationDate(parsedPage);
         await emitRunEvent('page_parsed',{sourceId:source.id,titlePresent:Boolean(parsedPage.title),jsonLdCount:parsedPage.jsonLd.length,linkCount:parsedPage.links.length,textChars:parsedPage.text.length});
-        const sourceHost = new URL(page.finalUrl).hostname.toLowerCase().replace(/^www\\./,'');
+        const sourceHost = new URL(page.finalUrl).hostname.toLowerCase().replace(/^www\./,'');
         const detailLinks = extractImmoGRDetailLinks({page:parsedPage,pageUrl:page.finalUrl,sourceHost,localities:localityIds.map((id:string)=>IMMOGR_LOCALITIES.find((item)=>item.id===id)?.name||'').filter(Boolean),maxLinks:Math.max(0,maxPages-leads.length)});
         let queuedFromCatalog=0;
         for(const detail of detailLinks){
