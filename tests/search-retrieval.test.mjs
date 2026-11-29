@@ -107,3 +107,49 @@ test('P127.3 pure: population question is quantitative; ungrounded reply gated',
   });
   assert.equal(ok, 'The population was 8 962 300.');
 });
+
+
+test('Gemini discovery preserves grounded URLs when its narrative is shorter than the prose threshold', async () => {
+  const { fetchWebSearchDigest } = await import('../server/webSearch.ts');
+  const response = {
+    text: 'Two current rental options.',
+    candidates: [{
+      groundingMetadata: {
+        groundingChunks: [
+          { web: { uri: 'https://flatli.ch/en/listing/123', title: 'Apartment in Chur' } },
+          { web: { uri: 'https://urbanhome.ch/listing/456', title: 'Flat in Davos' } },
+        ],
+        webSearchQueries: ['Graubuenden apartment rental'],
+      },
+    }],
+  };
+  const result = await fetchWebSearchDigest({
+    client: { models: { generateContent: async () => response } },
+    models: ['gemini-3.5-flash-lite'],
+    userText: 'Find rental listings in Graubuenden.',
+    today: '2026-11-29',
+    timeoutMs: 5000,
+    maxAttempts: 1,
+  });
+  assert.equal(result.status, 'used');
+  assert.equal(result.sources.length, 2);
+  assert.match(result.digest, /Apartment in Chur/);
+  assert.match(result.digest, /https:\\/\\/flatli\\.ch/);
+});
+
+test('Gemini discovery does not report query metadata as usable URLs when grounding links are absent', async () => {
+  const { fetchWebSearchDigest } = await import('../server/webSearch.ts');
+  const result = await fetchWebSearchDigest({
+    client: { models: { generateContent: async () => ({
+      text: 'A sufficiently long narrative that still has no actual grounded source links.',
+      candidates: [{ groundingMetadata: { groundingChunks: [], webSearchQueries: ['Graubuenden rental'] } }],
+    }) } },
+    models: ['gemini-3.5-flash-lite'],
+    userText: 'Find rental listings in Graubuenden.',
+    today: '2026-11-29',
+    timeoutMs: 5000,
+    maxAttempts: 1,
+  });
+  assert.notEqual(result.status, 'used');
+  assert.equal(result.sources.length, 0);
+});

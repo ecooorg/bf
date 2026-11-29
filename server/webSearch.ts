@@ -856,9 +856,17 @@ export async function fetchWebSearchDigest(opts: {
       });
       const text = responseText(resp).trim();
       const { sources, queries } = extractGrounding(resp, opts.maxSources ?? MAX_SOURCES);
-      if (text.length < MIN_DIGEST_CHARS) { last = { ...skippedWebSearch('failed', 'empty'), model }; continue; }
-      if (!sources.length && !queries.length) { last = { ...skippedWebSearch('no_grounding', 'no_grounding'), model }; continue; }
-      return { status: 'used', digest: text.slice(0, MAX_DIGEST_CHARS), sources, queries, model };
+      // Grounded URLs are the actionable discovery output. Do not discard them merely because
+      // Gemini returned a short narrative; ImmoGR consumes grounding sources, not prose length.
+      // A search-query string without at least one grounded URL is not a usable discovery result.
+      if (!sources.length) {
+        last = { ...skippedWebSearch('no_grounding', queries.length ? 'grounding_queries_without_urls' : 'no_grounding'), model };
+        continue;
+      }
+      const digest = text.length >= MIN_DIGEST_CHARS
+        ? text.slice(0, MAX_DIGEST_CHARS)
+        : sources.map((source) => `${source.title} — ${source.url}`).join('\\n').slice(0, MAX_DIGEST_CHARS);
+      return { status: 'used', digest, sources, queries, model };
     } catch (e: any) {
       const msg = String(e?.message || e).slice(0, 160);
       last = { ...skippedWebSearch('failed', ctrl.signal.aborted ? 'timeout' : msg), model };
