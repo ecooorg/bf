@@ -27,5 +27,5 @@ No academic benchmark programme or research phase is required. Engineering chang
 
 
 ## Audit remediation (2026-11-29)
-- **Implemented in source:** page-type/locality admission; discovery lead/snippet separation; JSON-LD and embedded application/json extraction; observed locality seeds for ImmoScout24, RealAdvisor and UrbanHome; prioritized traversal; persistent queue checkpoints and provider-free continuation; saved discovery diagnostics/per-source outcomes; shared five-minute deadline; closed-source robots/403 handling.
+- **Implemented in source:** page-type/locality admission; discovery lead/snippet separation; JSON-LD and embedded application/json extraction; observed locality seeds for ImmoScout24, Newhome, RealAdvisor and UrbanHome; prioritized traversal; persistent queue checkpoints, cross-search session reuse and provider-free continuation; saved discovery diagnostics/per-source outcomes; shared five-minute deadline; closed-source robots/403 handling.
 - **NOT_RUN:** post-deploy live search and source-yield verification.
