@@ -46,19 +46,21 @@ export function parseImmoGRHtml(html:string,pageUrl:string):ParsedHtmlPage{
   const raw=match[2].trim();if(!raw||raw.length>250000||jsonLd.length>=30)continue;
   try{jsonLd.push(JSON.parse(decodeEntities(raw)));}catch{}
  }
- const bodyMatch=html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i),bodyHtml=bodyMatch?.[1]||html,text=stripMarkup(bodyHtml).slice(0,30000);
+ const bodyMatch=html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i),bodyHtml=bodyMatch?.[1]||html;
+ const contentHtml=bodyHtml.replace(/<(nav|header|footer|aside)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,' ');
+ const text=stripMarkup(contentHtml).slice(0,30000);
  const title=stripMarkup(titleMatch?.[1]||'').slice(0,300)||metaValue('og:title','twitter:title').slice(0,300);
- // Preserve independent feed/listing blocks; locality matching must never join unrelated cards.
+ // Prefer semantic cards/articles. Generic list items are a fallback only when no semantic blocks exist.
  const blockCandidates:string[]=[];
- const addBlocks=(pattern:RegExp)=>{for(const match of bodyHtml.matchAll(pattern)){const value=stripMarkup(match[1]);if(value.length>=40)blockCandidates.push(value.slice(0,5000));if(blockCandidates.length>=1500)break;}};
- addBlocks(/<article\b[^>]*>([\s\S]*?)<\/article>/gi);
- addBlocks(/<li\b[^>]*>([\s\S]*?)<\/li>/gi);
- for(const match of bodyHtml.matchAll(/<([a-z][\w:-]*)\b([^>]*)>([\s\S]*?)<\/\1\s*>/gi)){
+ const addBlocks=(pattern:RegExp)=>{for(const match of contentHtml.matchAll(pattern)){const value=stripMarkup(match[1]);if(value.length>=40)blockCandidates.push(value.slice(0,5000));if(blockCandidates.length>=1500)break;}};
+ for(const match of contentHtml.matchAll(/<([a-z][\w:-]*)\b([^>]*)>([\s\S]*?)<\/\1\s*>/gi)){
   if(blockCandidates.length>=1500)break;
   const marker=(attr('<x '+match[2]+'>','class')+' '+attr('<x '+match[2]+'>','id')).toLowerCase();
   if(!/(card|listing|property|offer|result|post|feed|accommodation|entry|item|object)/.test(marker))continue;
   const value=stripMarkup(match[3]);if(value.length>=40)blockCandidates.push(value.slice(0,5000));
  }
+ if(!blockCandidates.length)addBlocks(/<article\b[^>]*>([\s\S]*?)<\/article>/gi);
+ if(!blockCandidates.length)addBlocks(/<li\b[^>]*>([\s\S]*?)<\/li>/gi);
  const contentBlocks:string[]=[];
  for(const value of blockCandidates.sort((a,b)=>a.length-b.length)){
   if(contentBlocks.some(existing=>existing===value||existing.includes(value)||value.includes(existing)))continue;
