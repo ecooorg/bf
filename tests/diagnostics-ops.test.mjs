@@ -110,21 +110,28 @@ test('Railway deployment configuration and runtime hooks stay retired', () => {
   }
 });
 
-test('Repository workflows are manual-only and cannot start on pushes, PRs or schedules', () => {
+test('Only provider-free Core CI runs on main pushes; all other workflows stay manual-only', () => {
   const workflowDir = path.join(root, '.github/workflows');
   const workflowFiles = readdirSync(workflowDir).filter((name) => name.endsWith('.yml') || name.endsWith('.yaml'));
-  assert.ok(workflowFiles.length > 0, 'workflow inventory must not be empty');
+  assert.ok(workflowFiles.includes('core-ci.yml'), 'minimal Core CI must exist');
   for (const name of workflowFiles) {
-    const lines = readFileSync(path.join(workflowDir, name), 'utf8').split(String.fromCharCode(10));
+    const source = readFileSync(path.join(workflowDir, name), 'utf8');
+    const lines = source.split(String.fromCharCode(10));
     const onIndex = lines.findIndex((line) => line.trim() === 'on:');
     assert.notEqual(onIndex, -1, name + ' must declare workflow triggers');
     const events = [];
-    for (let lineIndex = onIndex + 1; lineIndex < lines.length; lineIndex += 1) {
-      const line = lines[lineIndex];
+    for (let i = onIndex + 1; i < lines.length; i += 1) {
+      const line = lines[i];
       if (line.trim() && line.charAt(0) !== ' ' && line.charAt(0) !== String.fromCharCode(9)) break;
       const match = line.match(new RegExp('^  ([A-Za-z0-9_-]+):$'));
       if (match) events.push(match[1]);
     }
-    assert.deepEqual(events, ['workflow_dispatch'], name + ' must expose manual dispatch only');
+    if (name === 'core-ci.yml') {
+      assert.deepEqual(events, ['push', 'workflow_dispatch']);
+      assert.match(source, /branches:\\s*\\[main\\]/);
+      assert.match(source, /npm run test:core/);
+      assert.match(source, /npm run build/);
+      assert.doesNotMatch(source, /SERPER_API_KEY|GEMINI_API_KEY|api\\/immogr\\/search/);
+    } else assert.deepEqual(events, ['workflow_dispatch'], name + ' must remain manual-only');
   }
 });
