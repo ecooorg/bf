@@ -46,7 +46,7 @@ test('temporary discovery includes any page mentioning a selected locality', asy
 test('feed extraction keeps locality-matched cards separate instead of mixing feed text', async () => {
  const { parseImmoGRHtml } = await import('../server/immogr/page-parser.ts');
  const { pageMentionsSelectedLocality } = await import('../server/immogr/discovery-scope.ts');
- const html = '<html><body><ul><li>Community notice: Tschiertschen village event and local announcement for residents.</li><li>Apartment notice: Chur city centre, available next month, unrelated listing details.</li></ul></body></html>';
+ const html = '<html><body><nav><ul><li>Navigation link for Tschiertschen visitors only.</li></ul></nav><ul><li>Community notice: Tschiertschen village event and local announcement for residents.</li><li>Apartment notice: Chur city centre, available next month, unrelated listing details.</li></ul></body></html>';
  const page = parseImmoGRHtml(html,'https://one.example/feed');
  assert.equal(page.contentBlocks.length,2);
  const matched = page.contentBlocks.filter(block=>pageMentionsSelectedLocality(block,['Tschiertschen']));
