@@ -360,3 +360,19 @@ test('ImmoGR catalogue pages expand to detail fetches and result cards stay in o
  assert.ok(ui.includes('grid-template-columns: minmax(0, 1fr) !important'));
  assert.ok(ui.includes('discoveryLeads: discoveredLeads, maxPages: 20'));
 });
+
+test('ImmoGR persists discovery URLs before page fetch and sorts by publication date with first-seen fallback', () => {
+  const routes = read('server/immogr/index.ts');
+  const ui = read('src/ImmoGR.tsx');
+  const migration = read('migrations/042_immogr_discovery_persistence_and_sort.sql').toLowerCase();
+  assert.match(migration, /add column if not exists listing_title/);
+  assert.match(migration, /add column if not exists published_at/);
+  assert.match(routes, /discovery_lead_saved/);
+  assert.match(routes, /discoverySavedCount/);
+  assert.match(routes, /COALESCE\\(l\\.published_at,l\\.first_seen_at\\) DESC/);
+  assert.match(routes, /l\\.listing_title AS title/);
+  assert.match(ui, /fetch\\('\\/api\\/immogr\\/listings\\?limit=100'/);
+  assert.match(ui, /item\\.title \\|\\| item\\.displayTitle/);
+  assert.match(ui, /setLeads\\(\\(current\\) =>/);
+  assert.match(ui, /publishedAt \\|\\| b\\.firstSeenAt/);
+});
