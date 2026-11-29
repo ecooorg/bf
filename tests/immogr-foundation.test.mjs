@@ -100,7 +100,7 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(routes, /maxQueries: Math\.min\(45, searchableSources\.length\)/);
   assert.match(routes, /const searchableSources = sourceScope\.sources/);
   assert.match(routes, /const directPollSources = sourceScope\.sources/);
-  assert.match(routes, /fetchImmoGRPage\(key/);
+  assert.match(routes, /fetchImmoGRPage\(requestedUrl/);
   assert.match(routes, /direct_source_poll/);
   assert.match(routes, /Retrieval order: direct source polling first, Serper second, Gemini Google Search last/);
   assert.ok(routes.indexOf('const directPollStartedAt') < routes.indexOf('if (!req.body?.__backgroundResume && !result && serperEnabled'));
