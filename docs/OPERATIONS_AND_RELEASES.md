@@ -60,7 +60,6 @@ A future patch that changes a supported variable or its semantics must update th
 | `PROJECT_RATE_LIMIT_PER_MINUTE` | `300` |
 | `RATE_LIMIT_PER_HOUR` | `200` |
 | `SEARCH_CAROUSEL` | `connector,serper,gemini` |
-| `SERVICE_URL` | `https://biforge.onrender.com` |
 | `TRUST_PROXY_HOPS` | `1` |
 | `WEATHER_CONNECTOR_ENABLED` | `true` |
 | `WEB_SEARCH_DEFAULT_COUNTRY` | `CH` |
