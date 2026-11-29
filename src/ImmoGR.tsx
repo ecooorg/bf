@@ -373,7 +373,7 @@ export default function ImmoGR() {
         setSearchDiagnostics(diagnostics);
         throw new Error(discovery.error || ('Discovery failed (' + discoveryResponse.status + ')'));
       }
-      const discoveredLeads = Array.isArray(discovery.leads) ? discovery.leads.map((item: any) => ({ ...item, host: (() => { try { return new URL(item.url).hostname; } catch { return ''; } })(), verification: 'unverified' })) : [];
+      const discoveredLeads = Array.isArray(discovery.leads) ? discovery.leads.map((item: any) => ({ ...item, firstSeenAt: item.firstSeenAt || discovery.generatedAt || new Date().toISOString(), host: (() => { try { return new URL(item.url).hostname; } catch { return ''; } })(), verification: 'unverified' })) : [];
       if (discovery.status === 'no_search_adapter') { setSearchDiagnostics({ ...(discovery.diagnostics || {}), status: 'no_search_adapter' }); setSearched(true); return; }
       setLeads(discoveredLeads);
       setSearched(true);
