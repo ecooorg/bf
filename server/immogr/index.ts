@@ -361,7 +361,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       while (directCursor < directPollSources.length && directLeads.length < 100) {
         const source = directPollSources[directCursor++];
         let host = '';
-        try { host = new URL(source.homepageUrl || '').hostname.toLowerCase().replace(/^www\\./, ''); } catch { directPollOutcomes.push({sourceId:source.id,status:'invalid_homepage'}); continue; }
+        try { host = new URL(source.homepageUrl || '').hostname.toLowerCase().replace(/^www\./, ''); } catch { directPollOutcomes.push({sourceId:source.id,status:'invalid_homepage'}); continue; }
         try {
           const fetched = await fetchImmoGRPage(source.homepageUrl!, { allowedHosts: [host] });
           if (fetched.ok === false) {
@@ -369,16 +369,16 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             continue;
           }
           const parsed = parseImmoGRHtml(fetched.page.html, fetched.page.finalUrl);
-          const localityTokens = selectedLocalities.map((item) => item.name.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase());
+          const localityTokens = selectedLocalities.map((item) => item.name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase());
           const rentalPattern = /wohnung|immobil|miet|rent|apartment|flat|chalet|ferien|holiday|house|haus|affitto|locazione/i;
           let added = 0;
           for (const link of parsed.links) {
             if (directLeads.length >= 100) break;
             let url: URL;
             try { url = new URL(link.url, fetched.page.finalUrl); } catch { continue; }
-            const linkHost = url.hostname.toLowerCase().replace(/^www\\./,'');
+            const linkHost = url.hostname.toLowerCase().replace(/^www\./,'');
             if (url.protocol !== 'https:' || !(linkHost === host || linkHost.endsWith('.' + host))) continue;
-            const searchable = (String(link.text || '') + ' ' + url.pathname + ' ' + url.search).normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();
+            const searchable = (String(link.text || '') + ' ' + url.pathname + ' ' + url.search).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
             const localityMatch = localityTokens.some((token) => token.length > 2 && searchable.includes(token));
             const rentalMatch = rentalPattern.test(searchable);
             if (!localityMatch || !rentalMatch) continue;
@@ -400,7 +400,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const attemptedModels: string[] = [];
     const today = new Date().toISOString().slice(0, 10);
     let result: Awaited<ReturnType<typeof fetchWebSearchDigest>> | null = directLeads.length
-      ? {status:'used',digest:directLeads.map((lead)=>lead.title+' '+lead.url).join('\\n').slice(0,12000),sources:directLeads.map((lead)=>({title:lead.title,url:lead.url})),queries:[],model:'direct_source_poll'}
+      ? {status:'used',digest:directLeads.map((lead)=>lead.title+' '+lead.url).join('\n').slice(0,12000),sources:directLeads.map((lead)=>({title:lead.title,url:lead.url})),queries:[],model:'direct_source_poll'}
       : null;
     let geminiStatus = searchClient && searchModels.length ? 'not_attempted' : 'not_configured';
     let geminiReason: string | null = null;
