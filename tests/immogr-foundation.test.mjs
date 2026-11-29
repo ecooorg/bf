@@ -98,9 +98,9 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(routes, /selectedLocalities/);
   assert.match(routes, /localityNames\.join/);
   assert.match(routes, /maxQueries: Math\.min\(45, searchableSources\.length\)/);
-  assert.match(routes, /searchMode !== 'manual_or_feed'/);
+  assert.match(routes, /const searchableSources = sourceScope\.sources/);
   assert.match(routes, /const directPollSources = sourceScope\.sources/);
-  assert.match(routes, /fetchImmoGRPage\(source\.homepageUrl/);
+  assert.match(routes, /fetchImmoGRPage\(key/);
   assert.match(routes, /direct_source_poll/);
   assert.match(routes, /Retrieval order: direct source polling first, Serper second, Gemini Google Search last/);
   assert.ok(routes.indexOf('const directPollStartedAt') < routes.indexOf('if (!result && serperEnabled'));
@@ -109,7 +109,7 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(routes, /publicIndexOnlyCount/);
   assert.match(routes, /publicIndexOnlySourceIds/);
   assert.match(routes, /manualOnlySourceIds/);
-  assert.match(routes, /maxSources: 100/);
+  assert.match(routes, /maxSources: 500/);
   assert.match(routes, /fetchPages: false/);
   assert.match(routes, /isDiscoveryUrlInScope\(source\.url, searchableSources\)/);
   assert.match(routes, /acceptedCandidates\.slice\(0, 100\)/);

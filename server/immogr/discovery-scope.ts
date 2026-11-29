@@ -46,7 +46,7 @@ export function isDiscoveryUrlInScope(value: string, sources: readonly Discovery
 
 /** Test-mode match: only a selected locality mention is required. */
 export function pageMentionsSelectedLocality(pageText: string, localityNames: readonly string[]): boolean {
- const normalize = (value: string) => value.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();
+ const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
  const haystack = normalize(pageText);
  return localityNames.some((name) => { const needle = normalize(name.trim()); return needle.length > 0 && haystack.includes(needle); });
 }
