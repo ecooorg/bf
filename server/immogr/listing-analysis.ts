@@ -96,6 +96,19 @@ export function parseImmoGRModelJson(value: string): Record<string, unknown> | n
  if (text.startsWith(fence)) { text = text.slice(3).replace(/^json\s*/i, '').replace(/\s*$/,''); if (text.endsWith(fence)) text = text.slice(0, -3).trim(); }
  try { const parsed = JSON.parse(text); return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed as Record<string, unknown> : null; } catch { return null; }
 }
+function isSpecificPropertyDetailUrl(value: string): boolean {
+ try {
+  const path=new URL(value).pathname.toLowerCase().replace(/\\/+$/,'');
+  if (/\\/(?:rent|rental|mieten|search|results|trefferliste)(?:\\/[^/]+)?$/.test(path)
+   || /\\/properties\\/(?:rent|rental)\\//.test(path)
+   || /\\/(?:de\\/)?mieten\\/(?:kanton-[^/]+|\\d{4}-[^/]+)(?:\\/(?:wohnung|haus|zimmer))?$/.test(path)
+   || /\\/(?:de\\/)?mieten\\/[^/]+\\/(?:wohnung|haus|zimmer)$/.test(path)) return false;
+  const segments=path.split('/').filter(Boolean);
+  return /(?:^|[-_/])\\d{5,}(?:$|[-_/])/.test(path)
+   || segments.some((segment)=>/^(?:listing|detail|property|object|objekt|annonce|annunci|immobilienangebot|expose)$/i.test(segment))
+   || segments.some((segment)=>/(?:wohnung|apartment|haus|chalet|zimmer|appartement)/i.test(segment)&&/(?:\\d{5,}|[a-f0-9]{8,})$/i.test(segment));
+ } catch { return false; }
+}
 export function normalizeImmoGRListingAnalysis(raw: Record<string, unknown>, context: { pageUrl: string; sourceHost: string; pageText: string; category: 'direct_rental' | 'private_owner_prospect'; localities: Array<{ id: string; name: string }>; allowedLinks: string[] }): ImmoGRListingAnalysis {
  const pageText = normalizeEvidenceText(context.pageText);
  const sourceHost = context.sourceHost.toLowerCase().replace(/^www\./, '');
@@ -103,6 +116,10 @@ export function normalizeImmoGRListingAnalysis(raw: Record<string, unknown>, con
  const pageTypeRaw = clean(raw.pageType, 40);
  const pageType = (['listing_detail', 'catalog', 'not_listing', 'unknown'].includes(pageTypeRaw) ? pageTypeRaw : 'unknown') as ImmoGRListingAnalysis['pageType'];
  const rawCandidates = Array.isArray(raw.candidates) ? raw.candidates.slice(0, 30) : [];
+ const pageIsSpecificDetail = isSpecificPropertyDetailUrl(context.pageUrl);
+ if (pageType !== 'listing_detail' || !pageIsSpecificDetail) {
+  return { pageType: pageIsSpecificDetail ? pageType : 'catalog', pageTitle: clean(raw.pageTitle,300), candidates: [], rejectedCandidateCount: rawCandidates.length, notes: [...(Array.isArray(raw.notes)?raw.notes.map((value)=>clean(value,240)):[]), 'Rejected: source URL does not identify one concrete property detail page.'] };
+ }
  let rejectedCandidateCount = Math.max(0, rawCandidates.length - 15);
  const candidates: ImmoGRListingCandidate[] = [];
  const seenListingUrls = new Set<string>();
@@ -122,6 +139,7 @@ export function normalizeImmoGRListingAnalysis(raw: Record<string, unknown>, con
   const title = hasEvidence('title') ? clean(record.title, 240) : '';
   let url = '';
   try { const parsed = new URL(clean(record.url, 2048) || context.pageUrl); const host = parsed.hostname.toLowerCase().replace(/^www\./, ''); parsed.hash = ''; if ((host === sourceHost || host.endsWith('.' + sourceHost)) && allowed.has(parsed.toString())) url = parsed.toString(); } catch { /* invalid or invented URL */ }
+  if (url && !isSpecificPropertyDetailUrl(url)) { url = ''; rejectedCandidateCount++; }
   if (url && seenListingUrls.has(url)) { rejectedCandidateCount++; continue; }
   if (url) seenListingUrls.add(url);
   const localityText = hasEvidence('locality') ? clean(record.locality, 120) : '';
