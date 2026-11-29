@@ -127,7 +127,7 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(ui, /Download logs/);
   assert.match(ui, /Search/);
   assert.match(ui, /<summary>Research tools and source management<\/summary>/);
-  assert.match(ui, /maxPages: 10/);
+  assert.match(ui, /maxPages: 20/);
   assert.match(ui, /fetch\('\/api\/immogr\/search'/);
 });
 
