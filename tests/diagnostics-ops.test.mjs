@@ -103,12 +103,19 @@ test('migration health check excludes archived ImmoFinder migrations exactly lik
 
 test('Repository workflows are manual-only and cannot start on pushes, PRs or schedules', () => {
   const workflowDir = path.join(root, '.github/workflows');
-  const workflowFiles = readdirSync(workflowDir).filter((name) => /\\.ya?ml$/i.test(name));
+  const workflowFiles = readdirSync(workflowDir).filter((name) => name.endsWith('.yml') || name.endsWith('.yaml'));
   assert.ok(workflowFiles.length > 0, 'workflow inventory must not be empty');
   for (const name of workflowFiles) {
-    const source = readFileSync(path.join(workflowDir, name), 'utf8');
-    const eventBlock = source.match(/^on:\\s*\\r?\\n((?:[ \\t].*(?:\\r?\\n|$))*)/m)?.[1] ?? '';
-    const events = [...eventBlock.matchAll(/^  ([A-Za-z0-9_-]+):/gm)].map((match) => match[1]);
+    const lines = readFileSync(path.join(workflowDir, name), 'utf8').split('\\n');
+    const onIndex = lines.findIndex((line) => line.trim() === 'on:');
+    assert.notEqual(onIndex, -1, name + ' must declare workflow triggers');
+    const events = [];
+    for (let i = onIndex + 1; i < lines.length; i += 1) {
+      const line = lines[i];
+      if (line.trim() && !line.startsWith(' ') && !line.startsWith('\\t')) break;
+      const match = line.match(new RegExp('^  ([A-Za-z0-9_-]+):$'));
+      if (match) events.push(match[1]);
+    }
     assert.deepEqual(events, ['workflow_dispatch'], name + ' must expose manual dispatch only');
   }
 });
