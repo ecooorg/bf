@@ -109,7 +109,7 @@ export default function ImmoGR() {
       .then(setStatus).catch((reason) => setSearchError(reason instanceof Error ? reason.message : 'Status unavailable'));
   }, []);
   useEffect(() => {
-    fetch('/api/immogr/listings?limit=30', { credentials: 'same-origin' })
+    fetch('/api/immogr/listings?limit=100', { credentials: 'same-origin' })
       .then(async (response) => { if (!response.ok) return null; return response.json().catch(() => null); })
       .then((body) => {
         const saved = Array.isArray(body?.listings) ? body.listings : [];
@@ -119,9 +119,11 @@ export default function ImmoGR() {
           const url = String(item.url || '');
           return {
             ...item,
-            title: evidence.find((entry: any) => entry.field === 'title')?.quote || url,
+            title: item.title || item.displayTitle || evidence.find((entry: any) => entry.field === 'title')?.quote || url,
             host: (() => { try { return new URL(url).hostname; } catch { return ''; } })(),
             priceAmount: item.priceAmount == null ? null : Number(item.priceAmount),
+            publishedAt: item.publishedAt || null,
+            firstSeenAt: item.firstSeenAt || null,
             verification: item.qualification || 'needs_review',
           };
         }));
@@ -359,7 +361,7 @@ export default function ImmoGR() {
 
   async function discover() {
     let eventStream: EventSource | null = null;
-    setSearching(true); setSearchError(''); setSearchDiagnostics(null); setUiSnapshotStatus(''); setLeads([]); setSearched(false); setLiveRunEvents([{ id: 'discovery-start', eventType: 'discovery_started', payload: { sourceCount: selectedSourceIds.length, localityCount: selectedLocalityIds.length } }]);
+    setSearching(true); setSearchError(''); setSearchDiagnostics(null); setUiSnapshotStatus(''); setLiveRunEvents([{ id: 'discovery-start', eventType: 'discovery_started', payload: { sourceCount: selectedSourceIds.length, localityCount: selectedLocalityIds.length } }]);
     try {
       if (!selectedSourceIds.length) throw new Error('Select at least one source.');
       if (!selectedLocalityIds.length) throw new Error('Select at least one locality.');
@@ -391,7 +393,12 @@ export default function ImmoGR() {
       }
       const extracted = Array.isArray(body.candidates) ? body.candidates.map((item: any) => ({ ...item, host: (() => { try { return new URL(item.url).hostname; } catch { return ''; } })(), verification: item.qualification || 'needs_review' })) : [];
       const extractedByUrl = new Map(extracted.map((item: DiscoveryLead) => [item.url, item]));
-      setLeads(discoveredLeads.map((lead) => ({ ...lead, ...(extractedByUrl.get(lead.url) || {}) })).concat(extracted.filter((item: DiscoveryLead) => !discoveredLeads.some((lead) => lead.url === item.url))));
+      const freshLeads = discoveredLeads.map((lead) => ({ ...lead, ...(extractedByUrl.get(lead.url) || {}) })).concat(extracted.filter((item: DiscoveryLead) => !discoveredLeads.some((lead) => lead.url === item.url)));
+      setLeads((current) => {
+        const merged = new Map<string, DiscoveryLead>();
+        for (const item of [...current, ...freshLeads]) merged.set(item.url, { ...merged.get(item.url), ...item });
+        return [...merged.values()].sort((a: any, b: any) => Date.parse(b.publishedAt || b.firstSeenAt || b.lastSeenAt || '') - Date.parse(a.publishedAt || a.firstSeenAt || a.lastSeenAt || ''));
+      });
       setSearchDiagnostics({ ...discoveryDiagnostics, httpStatus: response.status, runId: body.runId, status: body.status === 'succeeded' && discovery.status === 'discovery_empty' ? 'completed_without_leads' : body.status, discovered: body.discovered, staleRechecks: body.staleRechecks, attempted: body.attempted, fetched: body.fetched, failed: body.failed, publicIndexOnly: body.publicIndexOnly, candidateCount: body.candidateCount, stage: 'complete' });
       setSearching(false);
       await saveUiSnapshot(String(body.runId || runId), requestBody);
