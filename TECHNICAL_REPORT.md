@@ -1,3 +1,7 @@
+## 2026-11-29 — ImmoGR direct-first discovery (P131.26)
+- **CHANGE:** Added bounded direct polling of selected source homepages before Serper and Gemini; preserved partial leads and returned diagnosable empty results.
+- **NOT_RUN:** Core CI, production build, hosted deployment, and live search result verification.
+
 ## 2026-11-29 — ImmoGR run-linked tablet UI snapshot (P131.25)
 - **CHANGE:** Added immogr_ui_snapshots, authenticated run-scoped write/read endpoints, and client capture after page-acquisition completion. Snapshot is bounded to 48 KB and stores structured viewport/layout metadata and visible card geometry only.
 - **LIMITATION:** Browser-side capture does not produce a physical Android screenshot; the snapshot explicitly records that no screenshot was captured.
