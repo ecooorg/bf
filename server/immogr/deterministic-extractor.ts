@@ -236,8 +236,12 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     candidates.push({title:name,url:candidateUrl,locality:locality||null,propertyType:/apartment|flat|appartement|appartamento/i.test(propertyType)?'apartment':/house|singlefamily|maison|casa/i.test(propertyType)?'house':/chalet/i.test(propertyType)?'chalet':'unknown',priceAmount:amount,currency:currency==='CHF'||currency==='EUR'?currency:null,pricePeriod:period,rooms,areaSqm:area,availability:availability||null,ownerClass:ownerMatch?'private_owner':'unknown',directContact:contactMatch?/kontaktformular|formulaire\s+de\s+contact/i.test(contactMatch[0])?'contact_form':'platform_message':'unknown',minTermYears:null,evidence,extractionMethod:'structured_data'});
     if(candidates.length>=15) break;
   }
+  const normalizeLocality=(value:string)=>value.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().trim();
+  const selectedLocalities=new Set(input.localities.map(normalizeLocality));
+  const localityScopedCandidates=candidates.filter(candidate=>Boolean(candidate.locality)&&selectedLocalities.has(normalizeLocality(String(candidate.locality))));
   const microdata=microdataCandidate(input.page,input.pageUrl);
-  const combined=[...candidates,...((microdata?.candidates as RawCandidate[]|undefined)||[])];
+  const microdataCandidates=((microdata?.candidates as RawCandidate[]|undefined)||[]).filter(candidate=>Boolean(candidate.locality)&&selectedLocalities.has(normalizeLocality(String(candidate.locality))));
+  const combined=[...localityScopedCandidates,...microdataCandidates];
   if(combined.length){
     const merged=new Map<string,RawCandidate>();
     for(const candidate of combined){
