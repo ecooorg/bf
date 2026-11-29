@@ -89,3 +89,6 @@ test('discovery and acquisition read the same user-started session deadline',()=
 
 
 test('source crawl collapses language variants and prioritizes German rental links',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/const crawlUrlKey=/);assert.match(s,/localePriority/);assert.match(s,/fetchImmoGRPage\(requestedUrl/);assert.match(s,/visited\.has\(key\)\|\|visited\.has\(requestedUrl\)/);});
+
+
+test('background continuation resumes one persisted source at a time and retains run diagnostics',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/JOIN immogr_source_crawl_state c ON c\.session_id=s\.id/);assert.match(s,/sourceIds:\[session\.source_id\]/);assert.match(s,/diagnostics=CASE WHEN \$4 THEN diagnostics ELSE \$3::jsonb END/);});
