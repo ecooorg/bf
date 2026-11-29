@@ -75,3 +75,7 @@ test('source polling concurrency gives every source one full equal-time attempt 
   assert.equal(sourcePollConcurrency(12, IMMOGR_FIRST_STAGE_BUDGET_MS), 1);
   assert.equal(sourcePollConcurrency(0, IMMOGR_FIRST_STAGE_BUDGET_MS), 0);
 });
+
+
+test('observed locality search seeds are configured for source adapters',async()=>{const {readFileSync}=await import('node:fs');const c=JSON.parse(readFileSync(new URL('../config/immogr/sources.json',import.meta.url),'utf8'));assert.ok(c.sources.find(s=>s.id==='immoscout24').searchUrlTemplates.includes('https://www.immoscout24.ch/de/immobilien/mieten/ort-{slug}'));assert.ok(c.sources.find(s=>s.id==='realadvisor').searchUrlTemplates.includes('https://realadvisor.ch/de/mieten/7064-tschiertschen'));assert.ok(c.sources.find(s=>s.id==='urbanhome').searchUrlTemplates.includes('https://www.urbanhome.ch/graubuenden'));});
+test('crawl state persists and background continuation suppresses paid provider fallbacks',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/immogr_source_crawl_state/);assert.match(s,/backgroundCrawlTimer/);assert.match(s,/!req.body\?\.__backgroundResume/);});
