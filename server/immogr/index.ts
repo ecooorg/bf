@@ -468,7 +468,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       } catch(error) { console.warn('[ImmoGR] crawl checkpoint write failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
       const timedOut=controller.signal.aborted||Date.now()>=hardDeadlineAt;
       const blocked=!timedOut&&!pagesVisited&&/robots|403|access_denied|forbidden/i.test(failureReason||'');
-      return {sourceId:scope.id,status:timedOut?'timeout':blocked?'blocked':matchingPages?'retrieved_with_locality_mentions':pagesVisited?'retrieved_no_locality_mentions':'failed',reason:timedOut?'source_timeout':failureReason,httpStatus:firstHttpStatus,pagesVisited,matchingPages,linksQueued,durationMs:Date.now()-started,attempt};
+      return {sourceId:scope.id,status:timedOut?'timeout':blocked?'blocked':matchingPages?'retrieved_with_locality_mentions':pagesVisited?'retrieved_no_locality_mentions':'failed',reason:timedOut?'source_timeout':blocked?'access_restricted':failureReason||(pagesVisited&&!matchingPages?'no_locality_mentions':undefined),httpStatus:firstHttpStatus,pagesVisited,matchingPages,linksQueued,durationMs:Date.now()-started,attempt};
     };
     const runSourceBatch=async(entries:typeof directPollSources,concurrency:number,deadlineAt:number,target:Array<any>)=>{
       let cursor=0;
@@ -491,11 +491,15 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       }
     };
     // 15-second source attempts; concurrency scales so every selected source gets a first attempt within 180 seconds.
+    const firstStageStartedAt=Date.now();
     const firstConcurrency=sourcePollConcurrency(directPollSources.length,IMMOGR_FIRST_STAGE_BUDGET_MS,sourceTimeoutMs);
     await runSourceBatch(directPollSources,firstConcurrency,firstStageDeadlineAt,directPollOutcomes);
+    const directPollFirstStageDurationMs=Date.now()-firstStageStartedAt;
+    let directPollRetryStageDurationMs=0;
     // Only sources that actually timed out are eligible for the 120-second retry stage.
     const timedOutSources=directPollSources.filter((entry)=>directPollOutcomes.find((item)=>item.sourceId===entry.scope.id)?.status==='timeout');
     if(timedOutSources.length&&Date.now()<searchDeadlineAt){
+      const retryStageStartedAt=Date.now();
       const retryDeadlineAt=Math.min(searchDeadlineAt-500,Date.now()+IMMOGR_RETRY_STAGE_BUDGET_MS);
       let retryCursor=0;
       const retryWorker=async()=>{
@@ -515,6 +519,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       for(const entry of timedOutSources)if(!directPollRetryOutcomes.some((item)=>item.sourceId===entry.scope.id)){
         directPollRetryOutcomes.push({sourceId:entry.scope.id,status:'timeout',reason:'retry_deadline',pagesVisited:0,matchingPages:0,linksQueued:0,durationMs:0});
       }
+      directPollRetryStageDurationMs=Date.now()-retryStageStartedAt;
     }
     for(const controller of activeSourceControllers)controller.abort();
     const directPollDurationMs = Date.now() - directPollStartedAt;
@@ -613,7 +618,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       selectedHosts: [...selectedHosts],
       provider, attemptedModels, successfulModel: result?.model || null,
       providerStatus: result?.status || 'failed', directPollStatus: directLeads.length ? 'used' : directPollOutcomes.some((item)=>item.status.startsWith('retrieved')) ? 'no_matching_links' : 'failed',
-      directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 5000, directPollDepthLimit: 10, directPollDurationMs, directPollOutcomes, directPollRetryOutcomes, directPollBudgetMs:IMMOGR_SEARCH_TOTAL_BUDGET_MS, directPollFirstStageBudgetMs:IMMOGR_FIRST_STAGE_BUDGET_MS, directPollRetryBudgetMs:IMMOGR_RETRY_STAGE_BUDGET_MS, directPollPerSourceTimeoutMs:IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS,
+      directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 5000, directPollDepthLimit: 10, directPollStartedAt: new Date(directPollStartedAt).toISOString(), directPollDurationMs, directPollFirstStageDurationMs, directPollRetryStageDurationMs, directPollOutcomes, directPollRetryOutcomes, buildCommit: process.env.RENDER_GIT_COMMIT || process.env.COMMIT_SHA || null, directPollBudgetMs:IMMOGR_SEARCH_TOTAL_BUDGET_MS, directPollFirstStageBudgetMs:IMMOGR_FIRST_STAGE_BUDGET_MS, directPollRetryBudgetMs:IMMOGR_RETRY_STAGE_BUDGET_MS, directPollPerSourceTimeoutMs:IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS,
       geminiStatus: geminiStatus === 'not_attempted' && searchDeadlineAt-Date.now() < 1000 ? 'skipped_search_deadline' : geminiStatus, geminiReason: geminiReason || (Date.now() >= searchDeadlineAt ? 'The five-minute search deadline was reached.' : null), serperPrimaryAttempted, serperFallbackAttempted, serperStatus: serperStatus === 'not_attempted' && searchDeadlineAt-Date.now() < 8000 ? 'skipped_search_deadline' : serperStatus, serperReason: serperReason || (Date.now() >= searchDeadlineAt ? 'The five-minute search deadline was reached.' : null),
       reason: String(result?.reason || '').slice(0, 240), queryCount: result?.queries.length || 0,
       groundedSourceCount: candidateSources.length, acceptedCandidateCount: acceptedCandidates.length,
