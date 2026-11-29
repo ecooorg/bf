@@ -86,7 +86,7 @@ test('contact details are excluded from evidence and catalog pages cannot qualif
  const privateCandidate = { ...good.candidates[0], ownerClass: 'private_owner', directContact: 'contact_form', minTermYears: 3, evidence: [...good.candidates[0].evidence, { field: 'ownerClass', quote: 'von privat' }, { field: 'directContact', quote: 'Kontaktformular' }, { field: 'minTermYears', quote: 'Mindestmietdauer 3 Jahre' }] };
  const catalogText = pageText + ' von privat Kontaktformular Mindestmietdauer 3 Jahre';
  const catalogResult = normalizeImmoGRListingAnalysis({ pageType: 'catalog', candidates: [privateCandidate] }, { pageUrl, sourceHost: 'portal.example.ch', pageText: catalogText, category: 'private_owner_prospect', localities, allowedLinks: [] });
- assert.equal(catalogResult.candidates[0].qualification, 'needs_review');
+ assert.equal(catalogResult.candidates.length, 0, 'catalogue pages must never produce listing cards');
 });
 
 test('remote URL Context works for registered sources and candidates remain review-only', () => {
