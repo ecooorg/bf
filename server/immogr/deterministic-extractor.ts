@@ -153,6 +153,7 @@ export function isImmoGRCatalogPageUrl(value: string): boolean {
   const hasObjectId=/(?:^|[-_/])\d{5,}(?:$|[-_/])/.test(path);
   if(hasObjectId && /\/(?:listing|detail|property|object|objekt|annonce|annunci|immobilienangebot)\//.test(path))return false;
   return /\/(?:rent|rental|mieten|search|results|trefferliste)(?:\/[^/]+)?$/.test(path)
+   || /\/mieten\/suchen\/.*\/liste$/.test(path)
    || /\/properties\/(?:rent|rental)\//.test(path)
    || /\/(?:de\/)?mieten\/(?:kanton-[^/]+|\d{4}-[^/]+)(?:\/(?:wohnung|haus|zimmer))?$/.test(path)
    || /\/(?:de\/)?mieten\/[^/]+\/(?:wohnung|haus|zimmer)$/.test(path)
