@@ -463,16 +463,17 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       }finally{
         clearTimeout(timer);activeSourceControllers.delete(controller);
       }
-      try {
-        const statePool=await getPool();
-        await statePool.query(`INSERT INTO immogr_source_crawl_state(session_id,source_id,locality_ids,queue,visited,pages_visited,status,last_polled_at)
-          VALUES($1,$2,$3::text[],$4::jsonb,$5::jsonb,$6,$7,now())
-          ON CONFLICT(session_id,source_id) DO UPDATE SET queue=EXCLUDED.queue,visited=EXCLUDED.visited,pages_visited=EXCLUDED.pages_visited,status=EXCLUDED.status,last_polled_at=now(),updated_at=now()`,
-          [requestId,scope.id,localityIds,JSON.stringify(queue),JSON.stringify([...visited]),pagesVisited,(queue.length&&pagesVisited<5000)?'active':'complete']);
-      } catch(error) { console.warn('[ImmoGR] crawl checkpoint write failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
       const timedOut=controller.signal.aborted||Date.now()>=hardDeadlineAt;
       const blocked=!timedOut&&!pagesVisited&&/robots|403|access_denied|forbidden/i.test(failureReason||'');
-      return {sourceId:scope.id,status:timedOut?'timeout':blocked?'blocked':matchingPages?'retrieved_with_locality_mentions':pagesVisited?'retrieved_no_locality_mentions':'failed',reason:timedOut?'source_timeout':blocked?'access_restricted':failureReason||(pagesVisited&&!matchingPages?'no_locality_mentions':undefined),httpStatus:firstHttpStatus,pagesVisited,matchingPages,linksQueued,durationMs:Date.now()-started,attempt};
+      const outcome={sourceId:scope.id,status:timedOut?'timeout':blocked?'blocked':matchingPages?'retrieved_with_locality_mentions':pagesVisited?'retrieved_no_locality_mentions':'failed',reason:timedOut?'source_timeout':blocked?'access_restricted':failureReason||(pagesVisited&&!matchingPages?'no_locality_mentions':undefined),httpStatus:firstHttpStatus,pagesVisited,matchingPages,linksQueued,durationMs:Date.now()-started,attempt};
+      try {
+        const statePool=await getPool();
+        await statePool.query(`INSERT INTO immogr_source_crawl_state(session_id,source_id,locality_ids,queue,visited,pages_visited,status,last_outcome,last_polled_at)
+          VALUES($1,$2,$3::text[],$4::jsonb,$5::jsonb,$6,$7,$8::jsonb,now())
+          ON CONFLICT(session_id,source_id) DO UPDATE SET queue=EXCLUDED.queue,visited=EXCLUDED.visited,pages_visited=EXCLUDED.pages_visited,status=EXCLUDED.status,last_outcome=EXCLUDED.last_outcome,last_polled_at=now(),updated_at=now()`,
+          [requestId,scope.id,localityIds,JSON.stringify(queue),JSON.stringify([...visited]),pagesVisited,(queue.length&&pagesVisited<5000)?'active':'complete',JSON.stringify(outcome)]);
+      } catch(error) { console.warn('[ImmoGR] crawl checkpoint write failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
+      return outcome;
     };
     const runSourceBatch=async(entries:typeof directPollSources,concurrency:number,deadlineAt:number,target:Array<any>)=>{
       let cursor=0;
@@ -635,7 +636,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     try {
       const statePool=await getPool();
       const pending=await statePool.query("SELECT count(*)::int AS n FROM immogr_source_crawl_state WHERE session_id=$1 AND status='active'",[requestId]);
-      await statePool.query("UPDATE immogr_discovery_sessions SET active=$2,last_polled_at=now(),diagnostics=$3::jsonb WHERE id=$1",[requestId,Number(pending.rows[0]?.n||0)>0,JSON.stringify(diagnosticDetails)]);
+      await statePool.query("UPDATE immogr_discovery_sessions SET active=$2,last_polled_at=now(),diagnostics=CASE WHEN $4 THEN diagnostics ELSE $3::jsonb END WHERE id=$1",[requestId,Number(pending.rows[0]?.n||0)>0,JSON.stringify(diagnosticDetails),Boolean(req.body?.__backgroundResume)]);
       for(const lead of acceptedCandidates){
         let u:URL;try{u=new URL(lead.url);}catch{continue;}
         const host=u.hostname.toLowerCase().replace(/^www\\./,'');
