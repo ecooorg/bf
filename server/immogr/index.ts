@@ -397,7 +397,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       } catch(error) { console.warn('[ImmoGR] crawl checkpoint read failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
       if(!queue.length&&pagesVisited===0){
         const slug=(name:string)=>name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-        const seeds=[...(source.searchUrlTemplates||[]).flatMap(template=>localityNames.map(name=>template.replaceAll('{slug}',slug(name)))),...localityIds.flatMap(id=>source.searchUrlTemplatesByLocality?.[String(id)]||[])];
+        const seeds=[...new Set([...(source.searchUrlTemplates||[]).flatMap(template=>localityNames.map(name=>template.replaceAll('{slug}',slug(name)))),...localityIds.flatMap(id=>source.searchUrlTemplatesByLocality?.[String(id)]||[])])];
         queue=[{url:source.homepageUrl,depth:0},...seeds.map(url=>({url,depth:1})),{url:new URL('/sitemap.xml',homepage).toString(),depth:1},{url:new URL('/sitemap_index.xml',homepage).toString(),depth:1}];
       }
       const crawl=async()=>{
