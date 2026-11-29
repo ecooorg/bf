@@ -2,12 +2,12 @@
 
 ## Shipped in the current engine
 
-- Owner-authenticated source-scoped discovery, Serper-first with Gemini fallback.
-- Immediate unverified URL cards before page enrichment.
+- Owner-authenticated direct-first source discovery, then Serper and Gemini only under the sequential fallback contract.
+- Unverified URL/snippet leads are persisted separately from listing rows with source and stage provenance.
 - Bounded public-page retrieval with DNS/redirect checks, timeouts and response-size limits.
 - HTML, JSON-LD, Open Graph, embedded application/json and microdata parsing plus deterministic multilingual visible-text extraction and source adapter profiles.
 - Robots.txt-compliant public page retrieval with DNS/IPv6/redirect safety checks.
-- Explicit source modes: public-index-only leads are shown unverified and not fetched; feed/API-only sources are excluded from generic search until integrated.
+- Every selected source is polled; verified locality-search seeds supplement homepage/sitemap traversal. Blocked sources remain blocked.
 - Provider queries, provider/model status and live page-acquisition events are visible in the search diagnostics/journal.
 - Conservative cross-source deduplication with provenance preservation, last-check timestamps, stale rechecks and 404/410 unavailability state.
 - Optional Gemini interpretation only for incomplete or ambiguous page results.
@@ -24,3 +24,8 @@
 5. **Production acceptance:** run the no-provider public-page smoke test and verify deployed UI, DB persistence, stale rechecks and live journal. Do not claim a source is supported until its real detail-page extraction path has been observed.
 
 No academic benchmark programme or research phase is required. Engineering changes are driven by real page structures, runtime failures and concrete user outcomes.
+
+
+## Audit remediation (2026-11-29)
+- **Implemented in source:** page-type/locality admission; discovery lead/snippet separation; JSON-LD and embedded application/json extraction; observed locality seeds for ImmoScout24, RealAdvisor and UrbanHome; prioritized traversal; persistent queue checkpoints and provider-free continuation; saved discovery diagnostics/per-source outcomes; shared five-minute deadline; closed-source robots/403 handling.
+- **NOT_RUN:** post-deploy live search and source-yield verification.
