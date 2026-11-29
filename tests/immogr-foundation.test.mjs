@@ -105,10 +105,8 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(routes, /Retrieval order: direct source polling first, Serper second, Gemini Google Search last/);
   assert.ok(routes.indexOf('const directPollStartedAt') < routes.indexOf('if (!result && serperEnabled'));
   assert.match(routes, /status:'discovery_empty'/);
-  assert.match(routes, /source.searchMode === 'public_index_only'/);
-  assert.match(routes, /publicIndexOnlyCount/);
-  assert.match(routes, /publicIndexOnlySourceIds/);
-  assert.match(routes, /manualOnlySourceIds/);
+  assert.match(routes, /const recheckSources = selectedSources/);
+  assert.doesNotMatch(routes, /source\\.searchMode/);
   assert.match(routes, /maxSources: 500/);
   assert.match(routes, /fetchPages: false/);
   assert.match(routes, /isDiscoveryUrlInScope\(source\.url, searchableSources\)/);
