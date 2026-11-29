@@ -114,6 +114,8 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(ui, /fetch\('\/api\/immogr\/localities\?groupMode=/);
   assert.match(ui, /localityIds: selectedLocalityIds/);
   assert.match(ui, /immogr\.searchLocalityIds\.v1/);
+  assert.match(ui, /const discoveryDiagnostics =/);
+  assert.match(ui, /completed_without_leads/);
   assert.match(ui, /immogr-locality-grid/);
   assert.equal((ui.match(/<details className="immogr-more-filters">/g) || []).length, 1);
   assert.match(ui, /<summary>More search settings/);
