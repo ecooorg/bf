@@ -1,3 +1,8 @@
+## P131.28 — 2026-11-29
+- Persist every accepted discovery URL immediately, including public-index-only results and pages that cannot be fetched.
+- Restore up to 100 saved results after restart and keep prior cards visible when a new search returns fewer results.
+- Sort by publication date when available, otherwise by first-seen date.
+
 ## 2026-11-29 — ImmoGR detail-link expansion and single-column results (P131.27)
 - Expand locality rental catalogues into bounded same-host detail-page fetches; prevent catalogue content from supplying listing facts. Force results into a vertical one-column list.
 
