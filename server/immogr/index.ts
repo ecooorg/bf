@@ -135,11 +135,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           l.monthly_rent_chf AS "priceAmount", CASE WHEN l.monthly_rent_chf IS NOT NULL THEN 'CHF' ELSE NULL END AS currency,
           l.price_period AS "pricePeriod", l.qualification_state AS qualification, l.last_seen_at AS "lastSeenAt",
           l.last_checked_at AS "lastCheckedAt", l.availability_state AS "availabilityState",
+          l.listing_title AS title, l.discovery_snippet AS snippet, l.published_at AS "publishedAt",
+          l.first_seen_at AS "firstSeenAt", l.discovery_source_id AS "sourceId",
           CASE WHEN l.last_checked_at >= now() - interval '7 days' THEN 'fresh' ELSE 'stale' END AS freshness,
           (SELECT sp.source_id FROM immogr_evidence e JOIN immogr_source_pages sp ON sp.id=e.source_page_id
            WHERE e.listing_id=l.id ORDER BY e.observed_at DESC LIMIT 1) AS "sourceId",
           (SELECT s.operator_name FROM immogr_evidence e JOIN immogr_source_pages sp ON sp.id=e.source_page_id
            JOIN immogr_sources s ON s.id=sp.source_id WHERE e.listing_id=l.id ORDER BY e.observed_at DESC LIMIT 1) AS "sourceName",
+          COALESCE(l.listing_title, (SELECT e.quote FROM immogr_evidence e WHERE e.listing_id=l.id AND e.field_name='title' ORDER BY e.observed_at DESC LIMIT 1), l.canonical_url) AS "displayTitle",
           COALESCE((SELECT json_agg(json_build_object('field', evidence.field_name, 'quote', evidence.quote)
             ORDER BY evidence.observed_at DESC) FROM (
               SELECT field_name, quote, observed_at FROM immogr_evidence
@@ -147,7 +150,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             ) evidence), '[]'::json) AS evidence
          FROM immogr_listings l LEFT JOIN immogr_localities loc ON loc.locality_id=l.locality_id
          WHERE ($1='' OR l.category=$1) AND ($2='' OR l.locality_id=$2)
-         ORDER BY l.last_seen_at DESC LIMIT $3`,
+         ORDER BY COALESCE(l.published_at,l.first_seen_at) DESC, l.first_seen_at DESC, l.last_seen_at DESC LIMIT $3`,
         [category, localityId, limit],
       );
       return res.json({ listings: result.rows, count: result.rows.length });
@@ -513,7 +516,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const leads = acceptedCandidates.slice(0, 100).map((source) => {
       let host = '';
       try { host = new URL(source.url).hostname; } catch { /* grounding parser already validates URLs */ }
-      return { title: source.title, url: source.url, host, snippet: String((source as any).snippet || '').slice(0, 900), verification: 'unverified' };
+      return { title: source.title, url: source.url, host, snippet: String((source as any).snippet || '').slice(0, 900), sourceId: String((source as any).sourceId || searchableSources.find((item) => host.toLowerCase().replace(/^www\\./, '') === item.host || host.toLowerCase().replace(/^www\\./, '').endsWith('.' + item.host))?.id || ''), verification: 'unverified' };
     });
     return res.json({
       success: true, status: 'discovery_only', category, localities: localityNames, localityIds,
@@ -627,7 +630,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         try {
           const parsed = new URL(url);
           parsed.hash = '';
-          return [{ title: String(item.title || '').slice(0, 180), url: parsed.toString() }];
+          return [{ title: String(item.title || '').slice(0, 180), url: parsed.toString(), snippet: String(item.snippet || '').slice(0, 900), sourceId: String(item.sourceId || scope.sources.find((source) => { const host = parsed.hostname.toLowerCase().replace(/^www\\./, ''); return host === source.host || host.endsWith('.' + source.host); })?.id || '') }];
         } catch { return []; }
       });
       mockResponse.payload = { success: true, status: 'discovery_only', leads: safeLeads };
@@ -670,6 +673,28 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       "INSERT INTO immogr_runs (id,mode,category,status,config_snapshot,counters) VALUES ($1,'source_acquisition',$2,'running',$3::jsonb,$4::jsonb)",
       [runId, category, JSON.stringify({ localityIds, sourceIds: selectedSources.map((source) => source.id), maxPages, staleRecheckCount }), JSON.stringify({ discovered: discoveryLeadCount, staleRechecks: staleRecheckCount, queued: leads.length })],
     );
+    // Persist accepted discovery URLs immediately, even if the page cannot be fetched or parsed.
+    let discoverySavedCount = 0;
+    for (const lead of leads.slice(0, discoveryLeadCount)) {
+      let parsed: URL;
+      try { parsed = new URL(lead.url); } catch { continue; }
+      const host = parsed.hostname.toLowerCase().replace(/^www\\./, '');
+      const source = selectedSources.find((item) => {
+        try { const sourceHost = new URL(item.homepageUrl || '').hostname.toLowerCase().replace(/^www\\./, ''); return host === sourceHost || host.endsWith('.' + sourceHost); } catch { return false; }
+      });
+      const locality = IMMOGR_LOCALITIES.filter((item) => localityIds.includes(item.id)).find((item) => {
+        const token = item.name.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();
+        const haystack = (lead.title + ' ' + (lead.snippet || '') + ' ' + parsed.pathname).normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();
+        return token.length > 2 && haystack.includes(token);
+      });
+      const saved = await pool.query(
+        "INSERT INTO immogr_listings (canonical_url,category,locality_id,property_type,owner_class,price_period,qualification_state,last_checked_at,availability_state,first_seen_at,last_seen_at,listing_title,discovery_snippet,discovery_source_id,last_run_id) VALUES ($1,$2,$3,'unknown','unknown','unknown','needs_review',NULL,'unknown',now(),now(),$4,$5,$6,$7) ON CONFLICT (canonical_url) DO UPDATE SET category=EXCLUDED.category,locality_id=COALESCE(EXCLUDED.locality_id,immogr_listings.locality_id),listing_title=COALESCE(NULLIF(EXCLUDED.listing_title,''),immogr_listings.listing_title),discovery_snippet=COALESCE(NULLIF(EXCLUDED.discovery_snippet,''),immogr_listings.discovery_snippet),discovery_source_id=COALESCE(EXCLUDED.discovery_source_id,immogr_listings.discovery_source_id),last_run_id=EXCLUDED.last_run_id,last_seen_at=now(),updated_at=now() RETURNING id",
+        [parsed.origin + parsed.pathname, category, locality?.id || null, String(lead.title || '').slice(0,180), String(lead.snippet || '').slice(0,900), source?.id || null, runId],
+      );
+      discoverySavedCount++;
+      await emitRunEvent('discovery_lead_saved',{url:parsed.origin + parsed.pathname,sourceId:source?.id || null,localityId:locality?.id || null},saved.rows[0]?.id || null);
+    }
+    await pool.query("UPDATE immogr_runs SET counters=counters || $2::jsonb WHERE id=$1",[runId,JSON.stringify({discoverySaved:discoverySavedCount})]);
     await emitRunEvent('run_started',{ category, localityCount:localityIds.length, sourceCount:selectedSources.length, discovered:discoveryLeadCount, staleRechecks:staleRecheckCount, queued:leads.length });
     if(staleRecheckCount)await emitRunEvent('stale_recheck_queued',{count:staleRecheckCount});
     for (const source of selectedSources) {
@@ -839,10 +864,10 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const fetchedCount = pageResults.filter((item) => ['analyzed','retrieved_unparsed','catalog_expanded','catalog_without_detail_links'].includes(item.status)).length;
     const failedCount = pageResults.filter((item) => item.status === 'failed').length;
     const finalStatus = failedCount === 0 ? 'succeeded' : fetchedCount > 0 ? 'partial' : 'failed';
-    await pool.query("UPDATE immogr_runs SET status=$2,finished_at=now(),counters=$3::jsonb WHERE id=$1", [runId, finalStatus, JSON.stringify({ discovered: discoveryLeadCount + detailLinksDiscovered, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, publicIndexOnly: publicIndexOnlyCount, analyzed: pageResults.filter((item) => item.status === 'analyzed').length, candidates: candidates.length })]);
+    await pool.query("UPDATE immogr_runs SET status=$2,finished_at=now(),counters=$3::jsonb WHERE id=$1", [runId, finalStatus, JSON.stringify({ discovered: discoveryLeadCount + detailLinksDiscovered, discoverySaved: discoverySavedCount, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, publicIndexOnly: publicIndexOnlyCount, analyzed: pageResults.filter((item) => item.status === 'analyzed').length, candidates: candidates.length })]);
     await emitRunEvent(finalStatus === 'failed' ? 'run_failed' : 'run_completed',{status:finalStatus,discovered:discoveryLeadCount + detailLinksDiscovered,detailLinksDiscovered,staleRechecks:staleRecheckCount,attempted:leads.length,fetched:fetchedCount,failed:failedCount,publicIndexOnly:publicIndexOnlyCount,candidateCount:candidates.length});
     void recordApplicationLog({ level: finalStatus === 'failed' ? 'error' : 'info', component: 'immogr', event: 'search_pipeline_completed', message: 'ImmoGR discovery, acquisition and extraction pipeline completed', details: { runId, status: finalStatus, discovered: discoveryLeadCount + detailLinksDiscovered, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, candidates: candidates.length, durationMs: Date.now() - startedAt.getTime() } }).catch(() => {});
-    return res.json({ success: finalStatus !== 'failed', runId, status: finalStatus, discovered: discoveryLeadCount + detailLinksDiscovered, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, publicIndexOnly: publicIndexOnlyCount, candidateCount: candidates.length, candidates, pages: pageResults, generatedAt: new Date().toISOString() });
+    return res.json({ success: finalStatus !== 'failed', runId, status: finalStatus, discovered: discoveryLeadCount + detailLinksDiscovered, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, publicIndexOnly: publicIndexOnlyCount, candidateCount: candidates.length, discoverySaved: discoverySavedCount, candidates, pages: pageResults, generatedAt: new Date().toISOString() });
     } catch (error) {
       if (runId && pool) {
         try {
