@@ -691,11 +691,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     backgroundCrawlBusy=true;
     try{
       const pool=await getPool();
-      const result=await pool.query("SELECT id,locality_ids,source_ids,category FROM immogr_discovery_sessions WHERE active=true ORDER BY last_polled_at ASC NULLS FIRST LIMIT 1");
+      const result=await pool.query("SELECT s.id,s.locality_ids,s.source_ids,s.category,c.source_id FROM immogr_discovery_sessions s JOIN immogr_source_crawl_state c ON c.session_id=s.id WHERE s.active=true AND c.status='active' ORDER BY c.last_polled_at ASC NULLS FIRST LIMIT 1");
       const session=result.rows[0];
       if(session){
         const mock:any={statusCode:200,payload:null,status(code:number){this.statusCode=code;return this;},json(payload:unknown){this.payload=payload;return this;}};
-        await discoveryHandler({body:{localityIds:session.locality_ids,sourceIds:session.source_ids,category:session.category,__resumeSessionId:session.id,__backgroundResume:true}},mock);
+        await discoveryHandler({body:{localityIds:session.locality_ids,sourceIds:[session.source_id],category:session.category,__resumeSessionId:session.id,__backgroundResume:true}},mock);
       }
     }catch(error){console.warn('[ImmoGR] background crawl tick failed',String((error as Error)?.message||error).slice(0,140));}
     finally{backgroundCrawlBusy=false;}
