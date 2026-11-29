@@ -202,13 +202,14 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     const localityQuote = jsonQuote(propertyJson,'addressLocality') || jsonQuote(propertyJson,'city') || jsonQuote(JSON.stringify(address||{}),'addressLocality') || jsonQuote(JSON.stringify(address||{}),'city');
     const propertyQuote = jsonQuote(propertyJson,'@type') || jsonQuote(propertyJson,'propertyType');
     const priceQuote = pairQuote(offerJson,'price','priceCurrency') || pairQuote(propertyJson,'price','priceCurrency') || jsonQuote(propertyJson,'price') || jsonQuote(propertyJson,'amount');
+    const currencyQuote = jsonQuote(offerJson,'priceCurrency') || jsonQuote(propertyJson,'priceCurrency') || jsonQuote(propertyJson,'currency');
     const periodQuote = jsonQuote(offerJson,'unitText') || jsonQuote(offerJson,'unitCode') || jsonQuote(offerJson,'billingDuration') || jsonQuote(propertyJson,'rentalPeriod');
     const availabilityQuote = jsonQuote(offerJson,'availabilityStarts') || jsonQuote(offerJson,'availability') || jsonQuote(offerJson,'validFrom');
     const evidence: Evidence[] = [];
     const add = (field:string,quote:string) => { if(quote && quote.length>=8 && !evidence.some((entry)=>entry.field===field)) evidence.push({field,quote:quote.slice(0,230)}); };
     add('title',titleQuote); add('locality',localityQuote);
     if (/apartment|flat/i.test(propertyType) || /house|singlefamily/i.test(propertyType) || /chalet/i.test(propertyType)) add('propertyType',propertyQuote);
-    if(amount!==null && (currency==='CHF'||currency==='EUR')) { add('priceAmount',priceQuote); add('currency',priceQuote); }
+    if(amount!==null && (currency==='CHF'||currency==='EUR')) { add('priceAmount',priceQuote); add('currency',currencyQuote); }
     if(period!=='unknown') add('pricePeriod',periodQuote);
     if(availability) add('availability',availabilityQuote);
     if(rooms!==null) add('rooms',jsonQuote(propertyJson,'numberOfRooms') || jsonQuote(propertyJson,'numberOfBedrooms'));
