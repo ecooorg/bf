@@ -15,7 +15,7 @@ import { parseImmoGRHtml, extractImmoGRPublicationDate } from './page-parser.ts'
 import { extractImmoGRDeterministicCandidates, extractImmoGRDetailLinks, isImmoGRCatalogPageUrl } from './deterministic-extractor.ts';
 import { classifyImmoGRPage } from './page-classifier.ts';
 type ImmoGRDependencies = { searchClient?: SearchClientLike | null; searchModels?: string[]; appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; pilotEnabled?: boolean };
-type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; manualReview?: Record<string, unknown> };
+type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; searchUrlTemplatesByLocality?: Record<string,string[]>; manualReview?: Record<string, unknown> };
 const sourceRegistry = JSON.parse(readFileSync(path.resolve(process.cwd(), 'config/immogr/sources.json'), 'utf8')) as { sources: ManualSource[] };
 const validOwnerClasses = new Set(['private_owner', 'agency', 'management_company', 'tour_operator', 'intermediary', 'unknown']);
 const validPricePeriods = new Set(['month', 'week', 'night', 'season', 'unknown']);
@@ -389,7 +389,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       } catch(error) { console.warn('[ImmoGR] crawl checkpoint read failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
       if(!queue.length&&pagesVisited===0){
         const slug=(name:string)=>name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-        const seeds=(source.searchUrlTemplates||[]).flatMap(template=>localityNames.map(name=>template.replaceAll('{slug}',slug(name))));
+        const seeds=[...(source.searchUrlTemplates||[]).flatMap(template=>localityNames.map(name=>template.replaceAll('{slug}',slug(name)))),...localityIds.flatMap(id=>source.searchUrlTemplatesByLocality?.[id]||[])];
         queue=[{url:source.homepageUrl,depth:0},...seeds.map(url=>({url,depth:1})),{url:new URL('/sitemap.xml',homepage).toString(),depth:1},{url:new URL('/sitemap_index.xml',homepage).toString(),depth:1}];
       }
       const crawl=async()=>{
@@ -511,7 +511,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const attemptedModels: string[] = [];
     const today = new Date().toISOString().slice(0, 10);
     let result: Awaited<ReturnType<typeof fetchWebSearchDigest>> | null = directLeads.length
-      ? {status:'used',digest:directLeads.map((lead)=>lead.title+' '+lead.url).join('\n').slice(0,12000),sources:directLeads.map((lead)=>({title:lead.title,url:lead.url})),queries:[],model:'direct_source_poll'}
+      ? {status:'used',digest:directLeads.map((lead)=>lead.title+' '+lead.url).join('\n').slice(0,12000),sources:directLeads.map((lead)=>({title:lead.title,url:lead.url,snippet:lead.snippet,sourceId:lead.sourceId})),queries:[],model:'direct_source_poll'}
       : null;
     let geminiStatus = searchClient && searchModels.length ? 'not_attempted' : 'not_configured';
     let geminiReason: string | null = null;
