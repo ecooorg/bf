@@ -1,3 +1,7 @@
+## 2026-11-29 — ImmoGR audit recommendations 1–7
+- **CHANGE:** Discovery lead separation, page/locality admission, locality seeds, resumable queue checkpoints, provider-free continuation and run diagnostics implemented in source.
+- **NOT_RUN:** post-deploy live search and real-source yield validation. No paid provider calls initiated.
+
 ## 2026-11-29 — ImmoGR detail-page extraction and vertical result list (P131.27)
 - **CHANGE:** Catalogues enqueue locality-matched same-host detail URLs within the run page budget; catalogue pages are not extracted as listings. Result cards use one column.
 - **NOT_RUN:** Core CI, production build, Render deployment and live search.
