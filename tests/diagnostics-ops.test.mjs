@@ -128,10 +128,10 @@ test('Only provider-free Core CI runs on main pushes; all other workflows stay m
     }
     if (name === 'core-ci.yml') {
       assert.deepEqual(events, ['push', 'workflow_dispatch']);
-      assert.match(source, /branches:\\s*\\[main\\]/);
+      assert.ok(source.includes('branches: [main]'));
       assert.match(source, /npm run test:core/);
       assert.match(source, /npm run build/);
-      assert.doesNotMatch(source, /SERPER_API_KEY|GEMINI_API_KEY|api\\/immogr\\/search/);
+      assert.ok(!source.includes('SERPER_API_KEY') && !source.includes('GEMINI_API_KEY') && !source.includes('/api/immogr/search'));
     } else assert.deepEqual(events, ['workflow_dispatch'], name + ' must remain manual-only');
   }
 });
