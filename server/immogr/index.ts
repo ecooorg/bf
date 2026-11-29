@@ -387,8 +387,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const timer=setTimeout(()=>controller.abort(),budget);
       let matchingPages=0,linksQueued=0,firstHttpStatus:number|undefined,failureReason:string|undefined;
       const homepage=new URL(source.homepageUrl);
-      const crawlUrlKey=(value:string)=>{const url=new URL(value);url.hash='';url.pathname=url.pathname.replace(/^\\/(?:de|fr|it|en)(?=\\/)/i,'');url.searchParams.delete('lang');url.searchParams.delete('language');return url.toString();};
-      const localePriority=(value:string)=>{try{const path=new URL(value).pathname;if(/^\\/de(?:\\/|$)/i.test(path))return 2;if(/^\\/(?:fr|it|en)(?:\\/|$)/i.test(path))return -1;return 1;}catch{return 0;}};
+      const crawlUrlKey=(value:string)=>{const url=new URL(value);url.hash='';const parts=url.pathname.split('/');if(['de','fr','it','en'].includes((parts[1]||'').toLowerCase()))parts.splice(1,1);url.pathname=parts.join('/')||'/';url.searchParams.delete('lang');url.searchParams.delete('language');return url.toString();};
+      const localePriority=(value:string)=>{try{const path=new URL(value).pathname.toLowerCase();if(path==='/de'||path.startsWith('/de/'))return 2;if(['/fr','/it','/en'].some(prefix=>path===prefix||path.startsWith(prefix+'/')))return -1;return 1;}catch{return 0;}};
       let queue:Array<{url:string;depth:number}>=[];
       let visited=new Set<string>();
       let pagesVisited=0;
@@ -417,7 +417,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           const key=crawlUrlKey(requestedUrl);
           if(visited.has(key)||visited.has(requestedUrl))continue;
           try{
-            const fetched=await fetchImmoGRPage(key,{allowedHosts:[host],signal:controller.signal,timeoutMs:Math.min(12_000,Math.max(1000,hardDeadlineAt-Date.now()))});
+            const fetched=await fetchImmoGRPage(requestedUrl,{allowedHosts:[host],signal:controller.signal,timeoutMs:Math.min(12_000,Math.max(1000,hardDeadlineAt-Date.now()))});
             if(fetched.ok===false){if(controller.signal.aborted){queue.unshift(item);break;}visited.add(key);failureReason ||= fetched.code;continue;}
             visited.add(key);pagesVisited++;firstHttpStatus ||= fetched.page.statusCode;
             if(/xml/i.test(fetched.page.contentType)||/<(?:urlset|sitemapindex)\b/i.test(fetched.page.html)){
