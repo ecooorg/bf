@@ -1,3 +1,8 @@
+## P131.31 — 2026-11-29
+- Reject locality/canton catalogue and informational pages as listing candidates; require a specific property-detail URL.
+- Hide previously saved catalogue false positives from the live feed and mark known historical catalogue rows rejected during migration.
+- Add regression tests for RealAdvisor, Homegate, ImmoScout24 and Graubünden Tourism catalogue pages.
+
 ## P131.30 — 2026-11-29
 - Extract publication dates from listing metadata and structured data; use first-seen date only when no publication date is provided.
 
