@@ -82,3 +82,6 @@ test('crawl state persists and background continuation suppresses paid provider 
 
 
 test('a later user search resumes an active locality crawl and shares its refreshed deadline',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/SELECT id FROM immogr_discovery_sessions WHERE active=true AND locality_ids/);assert.match(s,/last_user_started_at/);assert.match(s,/SELECT canonical_url,page_title,snippet,source_id FROM immogr_discovery_leads/);});
+
+
+test('discovery and acquisition read the same user-started session deadline',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/SELECT last_user_started_at FROM immogr_discovery_sessions WHERE id=\$1/);assert.match(s,/requestStartedAt=new Date\(session\.rows\[0\]\.last_user_started_at\)/);assert.match(s,/discoveryRequestId: discovery\.requestId/);});
