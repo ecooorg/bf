@@ -71,3 +71,8 @@ After each completed ImmoGR search, persist a compact structured snapshot of the
 ## D-IMMOGR-025 — Direct-first discovery and partial-result priority (2026-11-29)
 
 The Owner confirms discovery order: direct polling of eligible selected sources first, Serper second, Gemini Google Search last. Any useful candidate URLs found at an earlier stage must be retained and shown immediately as unverified leads; later provider or enrichment failures must not suppress them. During testing, the first success criterion is obtaining any real candidate URLs and recording source/provider outcomes; strict listing qualification remains a separate later stage.
+
+
+## D-IMMOGR-026 — Immutable sequential discovery provider order (2026-11-29)
+
+The Owner reiterates and makes binding the only permitted discovery order: **simple/direct public-source search first → Serper second → Google Search via Gemini third and last**. Serper may run only after the direct stage completes with zero usable candidate URLs; Google may run only after both earlier stages complete with zero usable candidate URLs. Stages are strictly sequential, never parallel or speculative. Any usable earlier-stage URLs are retained and displayed as unverified leads and stop fallback progression. Provider failure/quotas/timeouts are recorded; they do not authorize reordering. This decision strengthens D-IMMOGR-025 and supersedes any conflicting wording or implementation. Changing this order requires a new explicit Owner decision.
