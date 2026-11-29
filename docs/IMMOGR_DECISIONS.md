@@ -76,3 +76,7 @@ The Owner confirms discovery order: direct polling of eligible selected sources 
 ## D-IMMOGR-026 — Immutable sequential discovery provider order (2026-11-29)
 
 The Owner reiterates and makes binding the only permitted discovery order: **simple/direct public-source search first → Serper second → Google Search via Gemini third and last**. Serper may run only after the direct stage completes with zero usable candidate URLs; Google may run only after both earlier stages complete with zero usable candidate URLs. Stages are strictly sequential, never parallel or speculative. Any usable earlier-stage URLs are retained and displayed as unverified leads and stop fallback progression. Provider failure/quotas/timeouts are recorded; they do not authorize reordering. This decision strengthens D-IMMOGR-025 and supersedes any conflicting wording or implementation. Changing this order requires a new explicit Owner decision.
+
+
+## D-IMMOGR-027 — Temporary locality-mention discovery and test defaults (2026-11-29)
+For source testing, direct discovery shows every publicly retrievable page reached within selected source domains that mentions a selected locality, without rental/property/offer/price/owner/availability filters. Crawl remains bounded and respects robots.txt, public access and URL safety. Results are unverified leads, never admitted listings. Defaults: Tschiertschen, all sources, both offer segments. Owner will explicitly end this temporary mode.

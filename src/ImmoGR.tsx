@@ -26,8 +26,8 @@ export default function ImmoGR() {
   });
   const [localities, setLocalities] = useState<LocalityOption[]>([]);
   const [manualLocalities, setManualLocalities] = useState<LocalityOption[]>([]);
-  const [selectedLocalityIds, setSelectedLocalityIds] = useState<string[]>(() => { try { const saved = JSON.parse(localStorage.getItem('immogr.searchLocalityIds.v1') || '[]'); return Array.isArray(saved) ? saved.filter((id): id is string => typeof id === 'string') : []; } catch { return []; } });
-  const [category, setCategory] = useState<'direct_rental' | 'private_owner_prospect'>('direct_rental');
+  const [selectedLocalityIds, setSelectedLocalityIds] = useState<string[]>(() => { try { const saved = JSON.parse(localStorage.getItem('immogr.searchLocalityIds.test.v2') || '[]'); return Array.isArray(saved) ? saved.filter((id): id is string => typeof id === 'string') : []; } catch { return []; } });
+  const [category, setCategory] = useState<'direct_rental' | 'private_owner_prospect' | 'both'>('both');
   const [searchQuery, setSearchQuery] = useState('3.5 Zimmer Wohnung mieten');
   const [leads, setLeads] = useState<DiscoveryLead[]>([]);
   const [searching, setSearching] = useState(false);
@@ -56,7 +56,7 @@ export default function ImmoGR() {
   const [sourceSettingsMessage, setSourceSettingsMessage] = useState('');
   const [probeBatchReport, setProbeBatchReport] = useState<ProbeBatchReport | null>(null);
   const [selectedSourceIds, setSelectedSourceIds] = useState<string[]>(() => {
-    try { const saved = JSON.parse(localStorage.getItem('immogr.searchSourceIds.v1') || '[]'); return Array.isArray(saved) ? saved.filter((id): id is string => typeof id === 'string') : []; } catch { return []; }
+    try { const saved = JSON.parse(localStorage.getItem('immogr.searchSourceIds.test.v2') || '[]'); return Array.isArray(saved) ? saved.filter((id): id is string => typeof id === 'string') : []; } catch { return []; }
   });
   useEffect(() => {
     let active = true;
@@ -69,19 +69,19 @@ export default function ImmoGR() {
   useEffect(() => {
     Promise.all(['both', 'chur'].map((mode) => fetch('/api/immogr/localities?groupMode=' + mode, { credentials: 'same-origin' })
       .then(async (response) => { const body = await response.json().catch(() => ({})); if (!response.ok) throw new Error(body.error || 'Locality reference unavailable'); return Array.isArray(body.localities) ? body.localities : []; })))
-      .then((groups) => { const all = groups.flat(); setManualLocalities(all); try { if (localStorage.getItem('immogr.searchLocalityIds.v1') === null) setSelectedLocalityIds(all.filter((item) => item.id === 'chur').map((item) => item.id)); } catch { /* Browser storage may be unavailable. */ } })
+      .then((groups) => { const all = groups.flat(); setManualLocalities(all); try { if (localStorage.getItem('immogr.searchLocalityIds.test.v2') === null) setSelectedLocalityIds(all.filter((item) => item.id === 'tschiertschen').map((item) => item.id)); } catch { /* Browser storage may be unavailable. */ } })
       .catch(() => setManualLocalities([]));
   }, []);
-  useEffect(() => { if (!manualLocalities.length) return; try { localStorage.setItem('immogr.searchLocalityIds.v1', JSON.stringify(selectedLocalityIds)); } catch { /* Browser storage may be unavailable. */ } }, [selectedLocalityIds, manualLocalities]);
+  useEffect(() => { if (!manualLocalities.length) return; try { localStorage.setItem('immogr.searchLocalityIds.test.v2', JSON.stringify(selectedLocalityIds)); } catch { /* Browser storage may be unavailable. */ } }, [selectedLocalityIds, manualLocalities]);
   useEffect(() => {
     fetch('/api/immogr/sources', { credentials: 'same-origin' })
       .then(async (response) => { const body = await response.json().catch(() => ({})); if (!response.ok) throw new Error(body.error || 'Source registry unavailable'); return body; })
-      .then((body) => { const next = Array.isArray(body.sources) ? body.sources : []; setSources(next); try { if (localStorage.getItem('immogr.searchSourceIds.v1') === null) setSelectedSourceIds([next.find((source: ManualSource) => source.id === 'realadvisor')?.id || next[0]?.id].filter((id): id is string => Boolean(id))); } catch { /* Browser storage may be unavailable. */ } })
+      .then((body) => { const next = Array.isArray(body.sources) ? body.sources : []; setSources(next); try { if (localStorage.getItem('immogr.searchSourceIds.test.v2') === null) setSelectedSourceIds(next.map((source: ManualSource) => source.id)); } catch { /* Browser storage may be unavailable. */ } })
       .catch((reason) => setManualMessage(reason instanceof Error ? reason.message : 'Source registry unavailable'));
   }, []);
   useEffect(() => {
     if (!sources.length) return;
-    try { localStorage.setItem('immogr.searchSourceIds.v1', JSON.stringify(selectedSourceIds)); } catch { /* Browser storage may be unavailable. */ }
+    try { localStorage.setItem('immogr.searchSourceIds.test.v2', JSON.stringify(selectedSourceIds)); } catch { /* Browser storage may be unavailable. */ }
   }, [selectedSourceIds, sources]);
   useEffect(() => {
     if (sources.length) setSelectedSourceIds((current) => current.filter((id) => sources.some((source) => source.id === id)));
@@ -526,7 +526,7 @@ export default function ImmoGR() {
       <div className="immogr-search-title"><div><h2>What are you looking for?</h2><p>Set your search and compare available listings in one place.</p></div></div>
       <label className="immogr-query-label">Search terms<input data-testid="immogr-search-query" value={searchQuery} onChange={(event) => setSearchQuery(event.target.value)} onKeyDown={(event) => { if (event.key === 'Enter') void discover(); }} placeholder="e.g. 3.5 Zimmer Wohnung mieten" /></label>
       <div className="immogr-filter-row">
-        <label>Offer type<select data-testid="immogr-search-category" value={category} onChange={(event) => { setCategory(event.target.value as 'direct_rental' | 'private_owner_prospect'); setLeads([]); setSearched(false); }}><option value="direct_rental">Long-term rental</option><option value="private_owner_prospect">Private owner · seasonal / holiday</option></select></label>
+        <label>Offer type<select data-testid="immogr-search-category" value={category} onChange={(event) => { setCategory(event.target.value as 'direct_rental' | 'private_owner_prospect' | 'both'); setLeads([]); setSearched(false); }}><option value="both">Both segments together</option><option value="direct_rental">Long-term rental</option><option value="private_owner_prospect">Private owner · seasonal / holiday</option></select></label>
         <div className="immogr-search-fact"><span>Monthly budget</span><strong>Up to CHF 2,000</strong></div>
         <div className="immogr-search-fact"><span>Area</span><strong>{selectedLocalityIds.length === 1 ? (manualLocalities.find((item) => item.id === selectedLocalityIds[0])?.name || '1 locality') : selectedLocalityIds.length === 0 ? 'Choose localities' : selectedLocalityIds.length + ' localities'}</strong></div>
       </div>

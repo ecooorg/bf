@@ -132,6 +132,10 @@ This is a binding, fail-closed execution rule. It supersedes any conflicting imp
 
 This rule is higher priority than provider-order descriptions elsewhere in the repository. All ImmoGR docs and runtime orchestration must remain consistent with it.
 
+### ImmoGR TEMPORARY OWNER-APPROVED DISCOVERY TEST MODE (2026-11-29)
+
+For the current source-testing period, direct discovery must crawl publicly accessible pages reachable from every selected source homepage/entry point and show every retrieved page whose content mentions a selected locality. Do not filter test leads by rental wording, property type, offer segment, price, owner identity, page type or availability. Keep source-domain scope, locality mention, URL safety, robots.txt, public-access and bounded-resource restrictions. Results are unverified test leads, never admitted listings. Temporary defaults: Tschiertschen, all sources and both offer segments. Do not end this mode or restore strict filters/defaults until the Owner explicitly says so.
+
 ### G5 — Evidence honesty
 
 **MANDATORY SEARCH-RECENCY GATE — ImmoGR (Owner decision 2026-11-29)**

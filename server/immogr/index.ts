@@ -7,7 +7,7 @@ import { getPool } from '../database.ts';
 import { recordApplicationLog } from '../projectDiagnostics.ts';
 import { fetchSerperDigestMulti, fetchWebSearchDigest, type SearchClientLike } from '../webSearch.ts';
 import { IMMOGR_LOCALITIES, isImmoGRGroupMode, localitiesForMode } from './localities.ts';
-import { isDiscoveryUrlInScope, resolveDiscoverySourceScope } from './discovery-scope.ts';
+import { isDiscoveryUrlInScope, resolveDiscoverySourceScope, pageMentionsSelectedLocality } from './discovery-scope.ts';
 import { buildImmoGRListingPrompt, normalizeImmoGRListingAnalysis, parseImmoGRModelJson } from './listing-analysis.ts';
 import { fetchImmoGRPage } from './page-fetcher.ts';
 import { parseImmoGRHtml, extractImmoGRPublicationDate } from './page-parser.ts';
@@ -341,62 +341,68 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   const discoveryHandler = async (req: any, res: any) => {
     const localityIds = Array.isArray(req.body?.localityIds) ? [...new Set(req.body.localityIds.filter((id: unknown) => typeof id === 'string'))] : [];
     const selectedLocalities = localityIds.map((id: string) => IMMOGR_LOCALITIES.find((item) => item.id === id)).filter((item): item is NonNullable<typeof item> => Boolean(item));
-    const category = req.body?.category === 'private_owner_prospect' ? 'private_owner_prospect' : 'direct_rental';
+    const category = req.body?.category === 'both' ? 'both' : req.body?.category === 'private_owner_prospect' ? 'private_owner_prospect' : 'direct_rental';
     const sourceScope = resolveDiscoverySourceScope(req.body?.sourceIds, sourceRegistry.sources);
-    if ('error' in sourceScope) {
-      return res.status(400).json({ success: false, code: 'INVALID_DISCOVERY_INPUT', error: sourceScope.error });
-    }
-    if (!localityIds.length || localityIds.length > IMMOGR_LOCALITIES.length || selectedLocalities.length !== localityIds.length) {
-      return res.status(400).json({ success: false, code: 'INVALID_DISCOVERY_INPUT', error: 'Select one or more of the 45 owner-defined ImmoGR localities.' });
-    }
+    if ('error' in sourceScope) return res.status(400).json({ success: false, code: 'INVALID_DISCOVERY_INPUT', error: sourceScope.error });
+    if (!localityIds.length || localityIds.length > IMMOGR_LOCALITIES.length || selectedLocalities.length !== localityIds.length) return res.status(400).json({ success: false, code: 'INVALID_DISCOVERY_INPUT', error: 'Select one or more of the 45 owner-defined ImmoGR localities.' });
     const localityNames = selectedLocalities.map((item) => item.name);
     const userQuery = typeof req.body?.query === 'string' ? req.body.query.trim().slice(0, 240) : '';
-    const searchableSources = sourceScope.sources.filter((source) => source.searchMode !== 'manual_or_feed');
+    // Temporary source-testing mode includes every selected source, including manual/feed-labelled sources.
+    const searchableSources = sourceScope.sources;
     const manualOnlySourceIds = sourceScope.sources.filter((source) => source.searchMode === 'manual_or_feed').map((source) => source.id);
     const publicIndexOnlySourceIds = sourceScope.sources.filter((source) => source.searchMode === 'public_index_only').map((source) => source.id);
-    if (!searchableSources.length) return res.status(200).json({success:true,status:'no_search_adapter',requestId:randomUUID(),leads:[],diagnostics:{reason:'Selected sources require a feed integration or manual capture; no public search-index adapter is configured.',sourceIds:sourceScope.sources.map((source)=>source.id),manualOnlySourceIds,searchableSourceIds:[]}});
     const directPollStartedAt = Date.now();
-    const directPollSources = sourceScope.sources
-      .filter((scope) => scope.searchMode !== 'manual_or_feed')
-      .map((scope) => sourceRegistry.sources.find((source) => source.id === scope.id))
-      .filter((source): source is ManualSource => Boolean(source?.homepageUrl));
+    const directPollSources = sourceScope.sources.map((scope) => sourceRegistry.sources.find((source) => source.id === scope.id)).filter((source): source is ManualSource => Boolean(source?.homepageUrl));
     const directLeads: Array<{title:string;url:string;host:string;snippet:string;sourceId:string;sourceName:string}> = [];
-    const directPollOutcomes: Array<{sourceId:string;status:string;httpStatus?:number;reason?:string;links?:number}> = [];
+    const directPollOutcomes: Array<{sourceId:string;status:string;httpStatus?:number;reason?:string;pagesVisited?:number;matchingPages?:number;linksQueued?:number}> = [];
     let directCursor = 0;
     const directWorker = async () => {
-      while (directCursor < directPollSources.length && directLeads.length < 100) {
+      while (directCursor < directPollSources.length && directLeads.length < 1000) {
         const source = directPollSources[directCursor++];
         let host = '';
-        try { host = new URL(source.homepageUrl || '').hostname.toLowerCase().replace(/^www\./, ''); } catch { directPollOutcomes.push({sourceId:source.id,status:'invalid_homepage'}); continue; }
-        try {
-          const fetched = await fetchImmoGRPage(source.homepageUrl!, { allowedHosts: [host] });
-          if (fetched.ok === false) {
-            directPollOutcomes.push({sourceId:source.id,status:'failed',httpStatus:fetched.statusCode || undefined,reason:fetched.code});
-            continue;
-          }
-          const parsed = parseImmoGRHtml(fetched.page.html, fetched.page.finalUrl);
-          const localityTokens = selectedLocalities.map((item) => item.name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase());
-          const rentalPattern = /wohnung|immobil|miet|rent|apartment|flat|chalet|ferien|holiday|house|haus|affitto|locazione/i;
-          let added = 0;
-          for (const link of parsed.links) {
-            if (directLeads.length >= 100) break;
-            let url: URL;
-            try { url = new URL(link.url, fetched.page.finalUrl); } catch { continue; }
-            const linkHost = url.hostname.toLowerCase().replace(/^www\./,'');
-            if (url.protocol !== 'https:' || !(linkHost === host || linkHost.endsWith('.' + host))) continue;
-            const searchable = (String(link.text || '') + ' ' + url.pathname + ' ' + url.search).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-            const localityMatch = localityTokens.some((token) => token.length > 2 && searchable.includes(token));
-            const rentalMatch = rentalPattern.test(searchable);
-            if (!localityMatch || !rentalMatch) continue;
-            url.hash = '';
-            if (directLeads.some((lead) => lead.url === url.toString())) continue;
-            directLeads.push({title:String(link.text || parsed.title || source.name).slice(0,180),url:url.toString(),host:linkHost,snippet:String(link.text || '').slice(0,500),sourceId:source.id,sourceName:source.name});
-            added++;
-          }
-          directPollOutcomes.push({sourceId:source.id,status:'retrieved',httpStatus:fetched.page.statusCode,links:added});
-        } catch (error) {
-          directPollOutcomes.push({sourceId:source.id,status:'failed',reason:String((error as Error)?.message || error).slice(0,120)});
+        try { host = new URL(source.homepageUrl || '').hostname.toLowerCase().replace(/^www\\./, ''); }
+        catch { directPollOutcomes.push({sourceId:source.id,status:'invalid_homepage'}); continue; }
+        const queue: Array<{url:string;depth:number}> = [{url:source.homepageUrl!,depth:0}], visited = new Set<string>();
+        let pagesVisited = 0, matchingPages = 0, linksQueued = 0;
+        let firstHttpStatus: number | undefined, failureReason: string | undefined;
+        while (queue.length && pagesVisited < 60 && directLeads.length < 1000) {
+          const item = queue.shift()!;
+          let pageUrl: URL;
+          try {
+            pageUrl = new URL(item.url);
+            const pageHost = pageUrl.hostname.toLowerCase().replace(/^www\\./, '');
+            if (pageUrl.protocol !== 'https:' || pageUrl.username || pageUrl.password || !(pageHost === host || pageHost.endsWith('.' + host))) continue;
+            pageUrl.hash = '';
+          } catch { continue; }
+          const key = pageUrl.toString();
+          if (visited.has(key)) continue;
+          visited.add(key);
+          try {
+            const fetched = await fetchImmoGRPage(key, { allowedHosts: [host] });
+            if (!fetched.ok) { failureReason ||= fetched.code; continue; }
+            pagesVisited++; firstHttpStatus ||= fetched.page.statusCode;
+            const parsed = parseImmoGRHtml(fetched.page.html, fetched.page.finalUrl);
+            // No listing-relevance filters in temporary test mode: a locality mention is the only content criterion.
+            if (pageMentionsSelectedLocality(parsed.text + ' ' + parsed.title + ' ' + parsed.description, localityNames)) {
+              const resultUrl = new URL(fetched.page.finalUrl); resultUrl.hash = '';
+              if (!directLeads.some((lead) => lead.url === resultUrl.toString())) {
+                directLeads.push({title:String(parsed.title || source.name).slice(0,180),url:resultUrl.toString(),host,snippet:String(parsed.text || parsed.description || '').slice(0,900),sourceId:source.id,sourceName:source.name});
+                matchingPages++;
+              }
+            }
+            if (item.depth < 3) for (const link of parsed.links) {
+              if (queue.length >= 500) break;
+              try {
+                const next = new URL(link.url, fetched.page.finalUrl), nextHost = next.hostname.toLowerCase().replace(/^www\\./, '');
+                if (next.protocol !== 'https:' || next.username || next.password || !(nextHost === host || nextHost.endsWith('.' + host))) continue;
+                next.hash = '';
+                const nextUrl = next.toString();
+                if (!visited.has(nextUrl) && !queue.some((entry) => entry.url === nextUrl)) { queue.push({url:nextUrl,depth:item.depth+1}); linksQueued++; }
+              } catch { /* Ignore malformed or out-of-scope links. */ }
+            }
+          } catch (error) { failureReason ||= String((error as Error)?.message || error).slice(0,120); }
         }
+        directPollOutcomes.push({sourceId:source.id,status:matchingPages?'retrieved_with_locality_mentions':pagesVisited?'retrieved_no_locality_mentions':'failed',httpStatus:firstHttpStatus,reason:failureReason,pagesVisited,matchingPages,linksQueued});
       }
     };
     await Promise.all(Array.from({length:Math.min(3,Math.max(1,directPollSources.length))},()=>directWorker()));
@@ -415,11 +421,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     let serperFallbackAttempted = false;
     let serperStatus = serperEnabled ? 'not_attempted' : 'not_configured';
     let serperReason: string | null = null;
-    const intent = category === 'direct_rental'
+    const intent = category === 'both' ? 'both long-term rental and private-owner seasonal/holiday segments' : category === 'direct_rental'
       ? 'specific apartment or house offered for long-term rental by a private owner, published monthly rent no higher than CHF 2,000, target-locality detail pages only'
       : 'specific seasonal or holiday apartment or chalet in a target locality, evidence of private ownership, direct property contact, potentially suitable for a long-term rental of three years or more; do not imply owner willingness';
     const selectedSourceInstructions = searchableSources.map((source) => source.name + ' (' + source.host + ')').join('; ');
-    const userText = 'Find current rental listing candidates matching this user search: ' + (userQuery || 'apartment or house for rent') + '. Search intent: ' + intent + '. Target Graubünden localities: ' + localityNames.join(', ') + '. Search ONLY on these owner-selected source domains: ' + selectedSourceInstructions + '. Prefer individual listing pages, but retain useful result URLs and their snippets. Do not invent URLs or claim that a result is verified. Return as many distinct candidate URLs as the search grounding provides, up to 100 total.';
+    const userText = 'TESTING MODE: find ANY publicly indexed page on selected source domains that mentions a selected locality: ' + localityNames.join(', ') + '. Do not filter by rental wording, property type, offer segment, price, ownership, page type or availability. Segment: ' + intent + '. User terms: ' + userQuery + '. Selected domains: ' + selectedSourceInstructions + '. Return matching page URLs and snippets, up to 500. Never invent URLs.';
     // Retrieval order: direct source polling first, Serper second, Gemini Google Search last.
     if (!result && serperEnabled && searchableSources.length) {
       serperPrimaryAttempted = true;
@@ -485,7 +491,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       selectedHosts: [...selectedHosts],
       provider, attemptedModels, successfulModel: result?.model || null,
       providerStatus: result?.status || 'failed', directPollStatus: directLeads.length ? 'used' : directPollOutcomes.some((item)=>item.status==='retrieved') ? 'no_matching_links' : 'failed',
-      directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollDurationMs, directPollOutcomes,
+      directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 60, directPollDepthLimit: 3, directPollDurationMs, directPollOutcomes,
       geminiStatus, geminiReason, serperPrimaryAttempted, serperFallbackAttempted, serperStatus, serperReason,
       reason: String(result?.reason || '').slice(0, 240), queryCount: result?.queries.length || 0,
       groundedSourceCount: candidateSources.length, acceptedCandidateCount: acceptedCandidates.length,

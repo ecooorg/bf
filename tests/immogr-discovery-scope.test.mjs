@@ -41,3 +41,10 @@ test('public-index-only source mode is preserved distinctly from feed-only mode'
  assert.equal(result.ok,true);
  if(result.ok)assert.deepEqual(result.sources.map(source=>source.searchMode),['search_index','manual_or_feed','public_index_only']);
 });
+
+test('temporary discovery includes any page mentioning a selected locality', async () => {
+ const { pageMentionsSelectedLocality } = await import('../server/immogr/discovery-scope.ts');
+ assert.equal(pageMentionsSelectedLocality('Tourism article about Tschiertschen', ['Tschiertschen']), true);
+ assert.equal(pageMentionsSelectedLocality('TSCHIERTSCHEN village history', ['Tschiertschen']), true);
+ assert.equal(pageMentionsSelectedLocality('A page about Chur only', ['Tschiertschen']), false);
+});

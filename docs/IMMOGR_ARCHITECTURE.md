@@ -64,3 +64,7 @@ Every registry source declares `searchMode`: `search_index` participates in scop
 
 ## Tablet UI diagnostics
 After a completed page-acquisition run, the browser records a compact structured layout snapshot against that run ID. It includes viewport and visual-viewport dimensions, orientation, device-pixel ratio, zoom, scroll position, overflow, selected search scope, expanded sections, and visible result-card bounds. It deliberately stores structured UI metadata rather than raw DOM/HTML or listing-page text. Authenticated read/write endpoints expose the snapshot for later diagnosis. A normal browser page cannot silently capture its own tab as a screenshot; the snapshot marks image capture as unavailable rather than presenting a test-environment image as a physical-device screenshot.
+
+
+## Temporary discovery test mode (Owner decision, 2026-11-29)
+Direct discovery crawls selected public source domains from their homepage and follows same-domain public links (maximum 60 fetched pages per source, depth 3). Every retrieved page mentioning a selected locality is returned as an unverified lead; rental/property/price/owner/availability filters are disabled for discovery only. Robots.txt, public access, same-source host boundaries and URL safety remain mandatory. Provider order remains direct → Serper → Gemini Google Search.
