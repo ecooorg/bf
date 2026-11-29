@@ -631,6 +631,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       details: { selectedSourceIds: sourceScope.sources.map((source) => source.id), candidates: candidateDecisions },
     }).catch(() => {});
     if (!result || result.status !== 'used') {
+      try {
+        const statePool=await getPool();
+        const pending=await statePool.query("SELECT count(*)::int AS n FROM immogr_source_crawl_state WHERE session_id=$1 AND status='active'",[requestId]);
+        await statePool.query("UPDATE immogr_discovery_sessions SET active=$2,last_polled_at=now(),diagnostics=$3::jsonb WHERE id=$1",[requestId,Number(pending.rows[0]?.n||0)>0,JSON.stringify(diagnosticDetails)]);
+      } catch(error) { console.warn('[ImmoGR] empty discovery diagnostics persistence failed',String((error as Error)?.message||error).slice(0,120)); }
       const reason = result?.reason || geminiReason || serperReason || 'Direct source polling, Serper and Gemini returned no usable URLs.';
       void recordApplicationLog({level:'warn',component:'immogr',event:'discovery_empty',requestId,message:'All ImmoGR discovery stages completed without candidate URLs',details:{...diagnosticDetails,reason:String(reason).slice(0,240)}}).catch(()=>{});
       return res.json({success:true,status:'discovery_empty',category,localities:localityNames,localityIds,generatedAt:new Date().toISOString(),requestId,diagnostics:diagnosticDetails,leads:[],queries:[],listingAdmissionEnabled:false,pageAcquisitionPerformed:false,disclaimer:'No candidate URLs were found. Source and provider outcomes are shown for diagnosis; no listing was verified.'});
@@ -743,7 +748,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
 
   app.post('/api/immogr/search', async (req, res) => {
     if (!requireOwner(req, res)) return;
-    const requestStartedAt=Date.now();
+    let requestStartedAt=Date.now();
+    const discoveryRequestId=typeof req.body?.discoveryRequestId==='string'?req.body.discoveryRequestId:'';
+    if(discoveryRequestId){
+      try{const sessionPool=await getPool();const session=await sessionPool.query('SELECT created_at FROM immogr_discovery_sessions WHERE id=$1',[discoveryRequestId]);if(session.rows.length)requestStartedAt=new Date(session.rows[0].created_at).getTime();}catch(error){console.warn('[ImmoGR] shared search deadline lookup failed',String((error as Error)?.message||error).slice(0,120));}
+    }
     const requestDeadlineAt=requestStartedAt+IMMOGR_SEARCH_TOTAL_BUDGET_MS;
     const acquisitionAbortController=new AbortController();
     let deadlinePartialPayload:any=null;
