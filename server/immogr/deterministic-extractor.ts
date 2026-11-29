@@ -198,10 +198,10 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     const contactMatch = /(kontaktformular|contact\s+form|nachricht\s+senden|message\s+seller)/i.exec(input.page.text);
     const propertyJson = JSON.stringify(property);
     const offerJson = JSON.stringify(offer || item);
-    const titleQuote = jsonQuote(propertyJson,'name');
-    const localityQuote = jsonQuote(propertyJson,'addressLocality') || jsonQuote(JSON.stringify(address||{}),'addressLocality');
-    const propertyQuote = jsonQuote(propertyJson,'@type');
-    const priceQuote = pairQuote(offerJson,'price','priceCurrency') || pairQuote(propertyJson,'price','priceCurrency');
+    const titleQuote = jsonQuote(propertyJson,'name') || jsonQuote(propertyJson,'title') || jsonQuote(propertyJson,'headline');
+    const localityQuote = jsonQuote(propertyJson,'addressLocality') || jsonQuote(propertyJson,'city') || jsonQuote(JSON.stringify(address||{}),'addressLocality') || jsonQuote(JSON.stringify(address||{}),'city');
+    const propertyQuote = jsonQuote(propertyJson,'@type') || jsonQuote(propertyJson,'propertyType');
+    const priceQuote = pairQuote(offerJson,'price','priceCurrency') || pairQuote(propertyJson,'price','priceCurrency') || jsonQuote(propertyJson,'price') || jsonQuote(propertyJson,'amount');
     const periodQuote = jsonQuote(offerJson,'unitText') || jsonQuote(offerJson,'unitCode') || jsonQuote(offerJson,'billingDuration') || jsonQuote(propertyJson,'rentalPeriod');
     const availabilityQuote = jsonQuote(offerJson,'availabilityStarts') || jsonQuote(offerJson,'availability') || jsonQuote(offerJson,'validFrom');
     const evidence: Evidence[] = [];
