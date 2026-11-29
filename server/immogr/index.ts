@@ -10,6 +10,7 @@ import { IMMOGR_LOCALITIES, isImmoGRGroupMode, localitiesForMode } from './local
 import { isDiscoveryUrlInScope, resolveDiscoverySourceScope, pageMentionsSelectedLocality, extractImmoGRSitemapUrls } from './discovery-scope.ts';
 import { buildImmoGRListingPrompt, normalizeImmoGRListingAnalysis, parseImmoGRModelJson } from './listing-analysis.ts';
 import { fetchImmoGRPage } from './page-fetcher.ts';
+import { IMMOGR_FIRST_STAGE_BUDGET_MS, IMMOGR_RETRY_STAGE_BUDGET_MS, IMMOGR_SEARCH_TOTAL_BUDGET_MS, IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS, sourcePollConcurrency } from './source-poll-budget.ts';
 import { parseImmoGRHtml, extractImmoGRPublicationDate } from './page-parser.ts';
 import { extractImmoGRDeterministicCandidates, extractImmoGRDetailLinks, isImmoGRCatalogPageUrl } from './deterministic-extractor.ts';
 type ImmoGRDependencies = { searchClient?: SearchClientLike | null; searchModels?: string[]; appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; pilotEnabled?: boolean };
@@ -349,9 +350,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     // Temporary source-testing mode includes every selected source, including manual/feed-labelled sources.
     const searchableSources = sourceScope.sources;
     const directPollStartedAt = Date.now();
-    const searchDeadlineAt = directPollStartedAt + 300_000;
-    const firstStageDeadlineAt = directPollStartedAt + 180_000;
-    const sourceTimeoutMs = 15_000;
+    const searchDeadlineAt = directPollStartedAt + IMMOGR_SEARCH_TOTAL_BUDGET_MS;
+    const firstStageDeadlineAt = directPollStartedAt + IMMOGR_FIRST_STAGE_BUDGET_MS;
+    const sourceTimeoutMs = IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS;
     const directPollSources = sourceScope.sources.map((scope) => ({
       scope,
       source: sourceRegistry.sources.find((source) => source.id === scope.id) || null,
@@ -462,12 +463,12 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       }
     };
     // 15-second source attempts; concurrency scales so every selected source gets a first attempt within 180 seconds.
-    const firstConcurrency=Math.max(1,Math.ceil(directPollSources.length/12));
+    const firstConcurrency=sourcePollConcurrency(directPollSources.length,IMMOGR_FIRST_STAGE_BUDGET_MS,sourceTimeoutMs);
     await runSourceBatch(directPollSources,firstConcurrency,firstStageDeadlineAt,directPollOutcomes);
     // Only sources that actually timed out are eligible for the 120-second retry stage.
     const timedOutSources=directPollSources.filter((entry)=>directPollOutcomes.find((item)=>item.sourceId===entry.scope.id)?.status==='timeout');
     if(timedOutSources.length&&Date.now()<searchDeadlineAt){
-      const retryDeadlineAt=searchDeadlineAt;
+      const retryDeadlineAt=Math.min(searchDeadlineAt,directPollStartedAt+IMMOGR_FIRST_STAGE_BUDGET_MS+IMMOGR_RETRY_STAGE_BUDGET_MS);
       let retryCursor=0;
       const retryWorker=async()=>{
         while(retryCursor<timedOutSources.length&&Date.now()<retryDeadlineAt){
@@ -475,7 +476,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           directPollRetryOutcomes.push(await pollOneSource(entry,'retry',retryDeadlineAt));
         }
       };
-      const retryConcurrency=Math.max(1,Math.ceil(timedOutSources.length/8));
+      const retryConcurrency=sourcePollConcurrency(timedOutSources.length,IMMOGR_RETRY_STAGE_BUDGET_MS,sourceTimeoutMs);
       const retryWorkers=Array.from({length:Math.min(timedOutSources.length,retryConcurrency)},()=>retryWorker());
       let retryTimer:ReturnType<typeof setTimeout>|null=null;
       const retryDeadlinePromise=new Promise<void>((resolve)=>{retryTimer=setTimeout(resolve,Math.max(0,retryDeadlineAt-Date.now()));});
@@ -528,7 +529,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       provider = 'gemini_google_search';
       result = await fetchWebSearchDigest({
         client: searchClient, models: searchModels, userText, today, timeoutMs: Math.max(1000, Math.min(18_000, searchDeadlineAt - Date.now())),
-        maxAttempts: Math.min(2, searchModels.length), maxSources: 500,
+        maxAttempts: Math.min(1, searchModels.length), maxSources: 500,
         onAttempt: (model) => attemptedModels.push(model),
       });
       geminiStatus = result.status;
@@ -572,7 +573,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       selectedHosts: [...selectedHosts],
       provider, attemptedModels, successfulModel: result?.model || null,
       providerStatus: result?.status || 'failed', directPollStatus: directLeads.length ? 'used' : directPollOutcomes.some((item)=>item.status.startsWith('retrieved')) ? 'no_matching_links' : 'failed',
-      directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 5000, directPollDepthLimit: 10, directPollDurationMs, directPollOutcomes, directPollRetryOutcomes, directPollBudgetMs:300000, directPollFirstStageBudgetMs:180000, directPollRetryBudgetMs:120000, directPollPerSourceTimeoutMs:15000,
+      directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 5000, directPollDepthLimit: 10, directPollDurationMs, directPollOutcomes, directPollRetryOutcomes, directPollBudgetMs:IMMOGR_SEARCH_TOTAL_BUDGET_MS, directPollFirstStageBudgetMs:IMMOGR_FIRST_STAGE_BUDGET_MS, directPollRetryBudgetMs:IMMOGR_RETRY_STAGE_BUDGET_MS, directPollPerSourceTimeoutMs:IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS,
       geminiStatus: geminiStatus === 'not_attempted' && Date.now() >= searchDeadlineAt ? 'skipped_search_deadline' : geminiStatus, geminiReason: geminiReason || (Date.now() >= searchDeadlineAt ? 'The five-minute search deadline was reached.' : null), serperPrimaryAttempted, serperFallbackAttempted, serperStatus: serperStatus === 'not_attempted' && Date.now() >= searchDeadlineAt ? 'skipped_search_deadline' : serperStatus, serperReason: serperReason || (Date.now() >= searchDeadlineAt ? 'The five-minute search deadline was reached.' : null),
       reason: String(result?.reason || '').slice(0, 240), queryCount: result?.queries.length || 0,
       groundedSourceCount: candidateSources.length, acceptedCandidateCount: acceptedCandidates.length,
