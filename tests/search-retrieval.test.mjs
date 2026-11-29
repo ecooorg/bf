@@ -134,7 +134,7 @@ test('Gemini discovery preserves grounded URLs when its narrative is shorter tha
   assert.equal(result.status, 'used');
   assert.equal(result.sources.length, 2);
   assert.match(result.digest, /Apartment in Chur/);
-  assert.match(result.digest, /https:\\/\\/flatli\\.ch/);
+  assert.ok(result.digest.includes('https://flatli.ch'));
 });
 
 test('Gemini discovery does not report query metadata as usable URLs when grounding links are absent', async () => {
