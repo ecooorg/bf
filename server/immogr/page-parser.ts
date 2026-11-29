@@ -50,7 +50,7 @@ export function parseImmoGRHtml(html:string,pageUrl:string):ParsedHtmlPage{
  const title=stripMarkup(titleMatch?.[1]||'').slice(0,300)||metaValue('og:title','twitter:title').slice(0,300);
  // Preserve independent feed/listing blocks; locality matching must never join unrelated cards.
  const blockCandidates:string[]=[];
- const addBlocks=(pattern:RegExp)=>{for(const match of bodyHtml.matchAll(pattern)){const value=stripMarkup(match[2]);if(value.length>=40)blockCandidates.push(value.slice(0,5000));if(blockCandidates.length>=1500)break;}};
+ const addBlocks=(pattern:RegExp)=>{for(const match of bodyHtml.matchAll(pattern)){const value=stripMarkup(match[1]);if(value.length>=40)blockCandidates.push(value.slice(0,5000));if(blockCandidates.length>=1500)break;}};
  addBlocks(/<article\b[^>]*>([\s\S]*?)<\/article>/gi);
  addBlocks(/<li\b[^>]*>([\s\S]*?)<\/li>/gi);
  for(const match of bodyHtml.matchAll(/<([a-z][\w:-]*)\b([^>]*)>([\s\S]*?)<\/\1\s*>/gi)){
