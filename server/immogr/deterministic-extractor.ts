@@ -9,7 +9,7 @@ function flatten(value: unknown, output: Record<string, unknown>[], seen = new S
   if (Array.isArray(value)) { for (const item of value) flatten(item, output, seen); return; }
   const item = asRecord(value); if (!item || seen.has(item)) return;
   seen.add(item); output.push(item);
-  for (const key of ['@graph','mainEntity','item','itemOffered','offers','priceSpecification','address','floorSize','itemListElement','seller','provider']) if (item[key] !== undefined) flatten(item[key], output, seen);
+  for (const key of ['@graph','mainEntity','item','itemOffered','offers','priceSpecification','address','floorSize','itemListElement','seller','provider','props','pageProps','data','results','items','listings','properties','objects','searchResult','searchResults','cards','payload']) if (item[key] !== undefined) flatten(item[key], output, seen);
 }
 function normalizeNumber(value: unknown): number | null {
   if (typeof value === 'number' && Number.isFinite(value) && value >= 0) return value;
@@ -165,6 +165,7 @@ export function isImmoGRCatalogPageUrl(value: string): boolean {
 export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPage; pageUrl: string; localities: string[]; allowedLinks?: string[]; sourceId?: string; sourceHost?: string }): Record<string, unknown> {
   const profile=resolveImmoGRSourceAdapter(input.sourceId||'',input.sourceHost||'');
   const pageContent=[input.page.title,input.page.description,input.page.text].join(' ');
+  const catalogPage=isImmoGRCatalogPageUrl(input.pageUrl);
   if(profile==='public_social_only' && /log in|sign in|log into facebook|you must log in|connect to facebook|see more on facebook/i.test(pageContent)) return {pageType:'login_gate',pageTitle:input.page.title,candidates:[],notes:['Public Facebook page is login-gated; automated access is not attempted.']};
   const objects: Record<string, unknown>[] = [];
   for (const item of input.page.jsonLd || []) flatten(item,objects);
@@ -214,7 +215,8 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     if(contactMatch) add('directContact',contactMatch[0]);
     const rawUrl = asText(first(property.url,item.url));
     const allowed = new Set(input.allowedLinks || []);
-    const candidateUrl = rawUrl && allowed.has(rawUrl) ? rawUrl : (!itemList ? input.pageUrl : '');
+    let normalizedRawUrl='';try{normalizedRawUrl=rawUrl?new URL(rawUrl,input.pageUrl).toString():'';}catch{}
+    const candidateUrl = normalizedRawUrl && allowed.has(normalizedRawUrl) ? normalizedRawUrl : (!itemList&&!catalogPage ? input.pageUrl : '');
     if (!candidateUrl) continue;
     const key = candidateUrl.replace(/[?#].*$/,'');
     if(seen.has(key)) continue;
