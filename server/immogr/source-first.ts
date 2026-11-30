@@ -76,7 +76,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       if (catalog) {
         catalogues++;
         for (const child of childLinks) if (!queued.has(child)) { queued.add(child); queue.push({ url: child, label: 'Detail page discovered from ' + task.label, sourceId: task.sourceId, format: 'html' }); detailLinks++; }
-        if (/\/Tschiertschen\/ukv\/?$/i.test(new URL(finalUrl).pathname)) for (const pageNo of Array.from({length: 10}, (_, i) => i + 2)) { const next = new URL('/Tschiertschen/ukv/result/?page=' + pageNo, finalUrl).toString(); if (!queued.has(next)) { queued.add(next); queue.push({ url: next, label: 'Catalogue page ' + pageNo, sourceId: task.sourceId, format: 'html' }); } }
+        if (/\/Tschiertschen\/ukv\/?$|\/ukv\/result\/?$/i.test(new URL(finalUrl).pathname)) for (const pageNo of Array.from({length: 10}, (_, i) => i + 2)) { const next = new URL('/Tschiertschen/ukv/result/?page=' + pageNo, finalUrl).toString(); if (!queued.has(next)) { queued.add(next); queue.push({ url: next, label: 'Catalogue page ' + pageNo, sourceId: task.sourceId, format: 'html' }); } }
       }
       const facts = priceFacts(text); const rooms = roomCount(text); const locality = localityIn(text);
       const outsideTargetLocality = /\b(?:7000\s+Chur|7063\s+Praden)\b/i.test(text);
