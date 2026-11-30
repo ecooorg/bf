@@ -69,3 +69,21 @@ test('catalogue pages expand to actual same-host detail pages and paginate witho
   assert.equal(report.cards.length, 1);
   assert.equal(report.cards[0].title, 'Ferienhaus Alpenblick');
 });
+test('detail-page language variants and fragment links collapse to one fetched card', async () => {
+  const targets = [{
+    benchmarkId: 'language-variants',
+    benchmarkTitle: 'Reference label only',
+    sourceUrls: [{ label: 'detail', url: 'https://example.com/Tschiertschen/ukv/house/1', sourceId: 'example', format: 'html' }],
+  }];
+  const requested = [];
+  const html = '<html><head><title>Ferienhaus Montalin</title></head><body><h1>Ferienhaus Montalin</h1><p>Tschiertschen · CHF 190 pro Nacht</p><a href="?lang=de">Deutsch</a><a href="?lang=en">English</a><a href="#photos">Photos</a></body></html>';
+  const report = await crawlRegisteredSources(targets, {
+    fetchPage: async (url) => {
+      requested.push(url);
+      return { ok: true, page: { requestedUrl: url, finalUrl: url, statusCode: 200, contentType: 'text/html', fetchedAt: '2026-11-30T00:00:00.000Z', html, bytes: html.length, contentFingerprint: 'test', redirectCount: 0, retrievalMethod: 'direct_http' } };
+    },
+  });
+  assert.equal(report.summary.fetchedPages, 1);
+  assert.equal(requested.length, 1);
+  assert.equal(report.cards.length, 1);
+});
