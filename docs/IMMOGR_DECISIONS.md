@@ -180,3 +180,18 @@ This supersedes D-IMMOGR-043's holiday/tourism-source exclusion for the Tschiert
 The initial public catalogue is Chur Tourismus at `https://shop.churtourismus.ch/Tschiertschen/ukv`; individual `/Tschiertschen/ukv/house/<id>` pages are detail candidates, while the catalogue itself is never a listing. Public owner sites and public municipal/archive sources are starting points, not preloaded objects. All retrieval remains public-only and robots/access-control compliant; no login, CAPTCHA, paywall or contact automation. Paid provider calls remain limited to Owner-initiated foreground searches and existing quota/cost bounds.
 
 Acceptance is measured against the 28 benchmark identities by fresh discovery provenance, not by copying the reference file into runtime state. Report discovered/missing identities separately from long-term availability, price/room qualification and historical-only records. No benchmark-completion claim is permitted until a post-deployment run on the exact deployed commit independently rediscovers the objects.
+
+## D-IMMOGR-045 — Source-first retrieval reset for the Tschiertschen benchmark (2026-11-30)
+
+**Owner decision:** Stop iterating on the old single-stage pipeline as the sole benchmark search path. Establish a separate source-first retrieval pass driven by the 28-object reference register.
+
+**Evidence prompting the reset:** The benchmark consists largely of holiday accommodation with nightly, weekly, seasonal or on-request pricing and frequently unknown room counts. The previous acceptance contract and saved-listings query required monthly CHF rent and 3.5–5.5 rooms. A read-only snapshot of the latest recorded run showed 119 discovered URLs, 88 fetched pages, 33 detail pages, 33 extracted candidates and zero qualified listings; all 33 candidate rows had unknown price period and no monthly rent. This is historical diagnostic evidence, not proof about a later deployment.
+
+**Implementation:**
+- Add a source-only manifest with 28 target references and 48 source-page URLs.
+- Fetch those public URLs live through the bounded public page fetcher; do not insert expected benchmark facts into result tables.
+- Expose per-URL retrieval status, actual page title, locality mention, excerpt and deterministic extraction observations through an owner-authenticated, provider-free endpoint and UI action.
+- Keep long-term rental qualification as a separate later stage. Unknown monthly price or room count must not hide discovery observations.
+- Explicitly report PDFs as unsupported until a bounded PDF text extraction path exists.
+
+**Supersedes for the Tschiertschen benchmark:** the assumption that broad provider discovery plus strict monthly-rent qualification is the only route to a visible result. The existing strict qualification rules remain valid only for the long-term rental category.
