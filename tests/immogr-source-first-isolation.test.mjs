@@ -1,0 +1,19 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+
+test('foreground ImmoGR search is wired only to the standalone source-first engine', async () => {
+  const ui = await readFile(new URL('../src/ImmoGR.tsx', import.meta.url), 'utf8');
+  const routes = await readFile(new URL('../server/immogr/index.ts', import.meta.url), 'utf8');
+  const engine = await readFile(new URL('../server/immogr/source-first.ts', import.meta.url), 'utf8');
+  assert.match(ui, /fetch\('\/api\/immogr\/source-first-benchmark'/);
+  assert.doesNotMatch(ui, /fetch\('\/api\/immogr\/(?:discovery|search)'/);
+  assert.match(ui, /data-testid="immogr-source-first-search"/);
+  assert.match(routes, /app\.post\('\/api\/immogr\/discovery'.*status\(410\)/);
+  assert.match(routes, /app\.post\('\/api\/immogr\/search'.*status\(410\)/);
+  assert.match(routes, /legacySearchInvoked: false/);
+  assert.doesNotMatch(engine, /page-parser|deterministic-extractor|page-classifier|discovery-scope|Serper|Gemini/);
+  assert.match(engine, /fetchImmoGRPage/); // security-bounded public HTTP transport only
+  assert.match(engine, /respectRobots: true/);
+  assert.match(engine, /useJinaFallback: false/);
+});
