@@ -173,30 +173,34 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     }
   });
 
-  // Source-first benchmark crawl: fetch only the public URLs explicitly listed in the
-  // owner-maintained benchmark manifest. It is independent of long-term-rent qualification.
+  // Independent source discovery. Runtime seeds are locality/catalogue pages, never benchmark property URLs.
   app.post('/api/immogr/source-first-benchmark', async (req, res) => {
     if (!requireOwner(req, res)) return;
-    const benchmarkId = String(req.body?.benchmarkId || 'tschiertschen').trim();
-    if (benchmarkId !== 'tschiertschen') return res.status(400).json({ success: false, code: 'UNKNOWN_BENCHMARK', error: 'Only the registered Tschiertschen source-first benchmark is enabled.' });
+    const localityId = String(req.body?.localityId || 'tschiertschen').trim();
+    if (localityId !== 'tschiertschen') return res.status(400).json({ success: false, code: 'UNKNOWN_LOCALITY', error: 'Source discovery is currently configured for Tschiertschen.' });
     res.setHeader('Cache-Control', 'no-store');
-    const manifestPath = path.resolve(process.cwd(), 'config/immogr/tschiertschen-benchmark-targets.json');
+    const seedPath = path.resolve(process.cwd(), 'config/immogr/tschiertschen-source-seeds.json');
     try {
-      const manifest = JSON.parse(readFileSync(manifestPath, 'utf8')) as { schemaVersion: number; targets: RegisteredTarget[] };
-      if (manifest.schemaVersion !== 1 || !Array.isArray(manifest.targets) || manifest.targets.length !== 28) {
-        return res.status(503).json({ success: false, code: 'BENCHMARK_MANIFEST_INVALID', error: 'The source-first benchmark manifest is invalid.' });
+      const seedRegistry = JSON.parse(readFileSync(seedPath, 'utf8')) as { schemaVersion: number; seeds: Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}> };
+      if (seedRegistry.schemaVersion !== 1 || !Array.isArray(seedRegistry.seeds) || seedRegistry.seeds.length < 5) {
+        return res.status(503).json({ success: false, code: 'SOURCE_REGISTRY_INVALID', error: 'The independent source registry is invalid.' });
       }
+      const runtimeSeeds: RegisteredTarget[] = seedRegistry.seeds.map((seed, index) => ({
+        benchmarkId: 'source-seed-' + index,
+        benchmarkTitle: 'Seed label is not a result',
+        sourceUrls: [seed],
+      }));
       const startedAt = new Date().toISOString();
-      const report = await crawlRegisteredSources(manifest.targets, { concurrency: 6, timeoutMs: 14000 });
+      const report = await crawlRegisteredSources(runtimeSeeds, { concurrency: 5, timeoutMs: 14000, maxPages: 120 });
       return res.json({
-        success: true, mode: 'standalone_source_first', benchmarkId, startedAt,
+        success: true, mode: 'independent_source_research', localityId, startedAt,
         completedAt: new Date().toISOString(), summary: report.summary, cards: report.cards, observations: report.observations,
-        qualificationApplied: false, legacySearchInvoked: false,
-        disclaimer: 'Every card is built from a page fetched live during this run. No expected benchmark title is used as a card title. Monthly-price, room-count and long-term-rental qualification filters are not applied.'
+        qualificationApplied: false, legacySearchInvoked: false, benchmarkTargetsLoaded: false,
+        disclaimer: 'Search starts from independent locality/catalogue source seeds. Benchmark target titles and URLs are not loaded at runtime. Cards are based on pages retrieved live during this run; qualification filters are not applied.'
       });
     } catch (error) {
-      console.error('[ImmoGR] source-first benchmark failed', String((error as Error)?.message || error).slice(0, 160));
-      return res.status(502).json({ success: false, code: 'SOURCE_FIRST_BENCHMARK_FAILED', error: 'Could not execute the source-first public-page crawl.' });
+      console.error('[ImmoGR] independent source research failed', String((error as Error)?.message || error).slice(0, 160));
+      return res.status(502).json({ success: false, code: 'SOURCE_RESEARCH_FAILED', error: 'Could not execute independent public-source research.' });
     }
   });
 
