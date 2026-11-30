@@ -322,7 +322,10 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://flatradar.ch/en"
+      "homepageUrl": "https://flatradar.ch/en",
+      "searchUrlTemplates": [
+        "https://flatradar.ch/en/search"
+      ]
     },
     {
       "id": "aptari",
