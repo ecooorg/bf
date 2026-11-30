@@ -71,8 +71,8 @@ test('source polling concurrency gives every source one full equal-time attempt 
   assert.equal(IMMOGR_FIRST_STAGE_BUDGET_MS, 180_000);
   assert.equal(IMMOGR_RETRY_STAGE_BUDGET_MS, 120_000);
   assert.equal(IMMOGR_SEARCH_TOTAL_BUDGET_MS, 300_000);
-  assert.equal(sourcePollConcurrency(32, IMMOGR_FIRST_STAGE_BUDGET_MS), 16);
-  assert.equal(sourcePollConcurrency(32, IMMOGR_RETRY_STAGE_BUDGET_MS), 16);
+  assert.equal(sourcePollConcurrency(32, IMMOGR_FIRST_STAGE_BUDGET_MS), 32);
+  assert.equal(sourcePollConcurrency(32, IMMOGR_RETRY_STAGE_BUDGET_MS), 32);
   assert.equal(sourcePollConcurrency(12, IMMOGR_FIRST_STAGE_BUDGET_MS), 12);
   assert.equal(sourcePollConcurrency(0, IMMOGR_FIRST_STAGE_BUDGET_MS), 0);
 });
@@ -209,7 +209,7 @@ test('run diagnostics keep fresh, historical, fetched, verified and qualified co
 });
 
 
-test('configured locality search pages precede homepage and sitemap fallback seeds',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/const localitySeeds=localityIds\.flatMap/);assert.match(s,/const templateSeeds=/);assert.match(s,/queue=\[\.\.\.regionalSeeds,\.\.\.fallbackSeeds\]/);assert.match(s,/depth:2\},\{url:new URL\('\/sitemap\.xml',homepage\)\.toString\(\),depth:3\}/);});
+test('configured locality search pages precede homepage and sitemap fallback seeds',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/const localitySeeds=localityIds\.flatMap/);assert.match(s,/const templateSeeds=/);assert.match(s,/queue=\[\.\.\.localitySeedsQueued,\.\.\.regionalSeeds,\.\.\.fallbackSeeds\]/);assert.match(s,/depth:2\},\{url:new URL\('\/sitemap\.xml',homepage\)\.toString\(\),depth:3\}/);});
 
 test('configured locality search routes stay on the registered HTTPS source host',()=>{const c=JSON.parse(readFileSync(new URL('../config/immogr/sources.json',import.meta.url),'utf8'));for(const source of c.sources){for(const url of [...(source.searchUrlTemplates||[]),...Object.values(source.searchUrlTemplatesByLocality||{}).flat()]){const parsed=new URL(url.replaceAll('{slug}','tschiertschen'));const home=new URL(source.homepageUrl);const host=home.hostname.toLowerCase().replace(/^www\./,'');const candidate=parsed.hostname.toLowerCase().replace(/^www\./,'');assert.equal(parsed.protocol,'https:',source.id);assert.ok(candidate===host||candidate.endsWith('.'+host),source.id+' '+url);}}});
 
@@ -218,3 +218,12 @@ test('verified regional and locality search routes are configured for the observ
 
 
 test('Flatradar starts from its dedicated search route, not its marketing homepage',()=>{const c=JSON.parse(readFileSync(new URL('../config/immogr/sources.json',import.meta.url),'utf8'));assert.ok(c.sources.find(s=>s.id==='flatradar_ch').searchUrlTemplates.includes('https://flatradar.ch/en/search'));});
+
+
+test('locality seeds precede regional and fallback seeds, with bounded extended timeout',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/queue=\[\.\.\.localitySeedsQueued,\.\.\.regionalSeeds,\.\.\.fallbackSeeds\]/);assert.match(s,/item\.seedKind==='locality'&&!backgroundResume\?30_000:15_000/);assert.match(s,/hasConfiguredLocalitySeed&&!backgroundResume\?30_000:sourceTimeoutMs/);assert.match(s,/localityUrlPriority/);});
+
+test('Jina fallback applies only to sparse JS shells and records provenance',()=>{const s=readFileSync(new URL('../server/immogr/page-fetcher.ts',import.meta.url),'utf8');assert.match(s,/sparseClientRenderedHtml/);assert.match(s,/fetchJinaReadable/);assert.match(s,/retrievalMethod/);assert.match(s,/checkRobots\(current/);assert.match(s,/if \(!response\.ok\) return \{ ok: false/);});
+
+test('foreground providers run independently of direct-source yields and merge candidates',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/if \(!req\.body\?\.__backgroundResume && serperEnabled/);assert.match(s,/if \(!req\.body\?\.__backgroundResume && searchClient && searchModels/);assert.match(s,/directCandidateSources/);assert.match(s,/providerMethodsAttempted/);});
+
+test('provider URL discovery does not require locality text in snippets; page evidence remains downstream',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/const accepted = inSelectedScope && !duplicate && !facebookProfile/);assert.doesNotMatch(s,/if\(!localityRelevant\|\|facebookProfile\)/);});
