@@ -178,30 +178,43 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   app.post('/api/immogr/source-first-benchmark', async (req, res) => {
     if (!requireOwner(req, res)) return;
     const localityId = String(req.body?.localityId || 'tschiertschen').trim();
-    if (localityId !== 'tschiertschen') return res.status(400).json({ success: false, code: 'UNKNOWN_LOCALITY', error: 'Source discovery is currently configured for Tschiertschen.' });
+    const locality = IMMOGR_LOCALITIES.find(item => item.id === localityId);
+    if (!locality) return res.status(400).json({ success: false, code: 'UNKNOWN_LOCALITY', error: 'Select one of the 45 configured localities.' });
     res.setHeader('Cache-Control', 'no-store');
-    const seedPath = path.resolve(process.cwd(), 'config/immogr/tschiertschen-source-seeds.json');
     try {
-      const seedRegistry = JSON.parse(readFileSync(seedPath, 'utf8')) as { schemaVersion: number; seeds: Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}> };
-      if (seedRegistry.schemaVersion !== 1 || !Array.isArray(seedRegistry.seeds) || seedRegistry.seeds.length < 5) {
-        return res.status(503).json({ success: false, code: 'SOURCE_REGISTRY_INVALID', error: 'The independent source registry is invalid.' });
+      const seeds: Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}> = [];
+      // The Tschiertschen catalogue registry remains a locality-specific source collection.
+      if (localityId === 'tschiertschen') {
+        const seedPath = path.resolve(process.cwd(), 'config/immogr/tschiertschen-source-seeds.json');
+        const seedRegistry = JSON.parse(readFileSync(seedPath, 'utf8')) as { schemaVersion: number; seeds: Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}> };
+        if (seedRegistry.schemaVersion !== 1 || !Array.isArray(seedRegistry.seeds) || seedRegistry.seeds.length < 5) {
+          return res.status(503).json({ success: false, code: 'SOURCE_REGISTRY_INVALID', error: 'The independent source registry is invalid.' });
+        }
+        seeds.push(...seedRegistry.seeds);
+      } else {
+        const encoded = encodeURIComponent(locality.locality);
+        const searchTerms = ['Ferienwohnung', 'Ferienhaus mieten', 'Unterkunft privat', 'Wohnung mieten'];
+        seeds.push({ label: 'Chur Tourismus — ' + locality.locality, url: 'https://shop.churtourismus.ch/' + encoded + '/ukv/search?globalReset=1', sourceId: 'chur_tourismus', format: 'html' });
+        for (const term of searchTerms) seeds.push({ label: 'Web search — ' + locality.locality + ' ' + term, url: ' + 'https://html.duckduckgo.com/html/?q=' + encodeURIComponent(locality.locality + ' Graubünden ' + term), sourceId: 'web_search_html', format: 'html' });
+        seeds.push({ label: 'Graubünden tourism search — ' + locality.locality, url: 'https://www.graubuenden.ch/en/search?search=' + encoded, sourceId: 'graubuenden_tourism', format: 'html' });
       }
-      const runtimeSeeds: RegisteredTarget[] = seedRegistry.seeds.map((seed, index) => ({
-        benchmarkId: 'source-seed-' + index,
-        benchmarkTitle: 'Seed label is not a result',
-        sourceUrls: [seed],
+      const runtimeSeeds: RegisteredTarget[] = seeds.map((seed, index) => ({
+        benchmarkId: 'source-seed-' + index, benchmarkTitle: locality.locality + ' source seed', sourceUrls: [seed],
       }));
       const startedAt = new Date().toISOString();
       const report = await crawlRegisteredSources(runtimeSeeds, { concurrency: 5, timeoutMs: 14000, maxPages: 120 });
-      // Post-run evaluation only. Benchmark titles/URLs never feed retrieval or card extraction.
-      const benchmarkPath = path.resolve(process.cwd(), 'config/immogr/tschiertschen-benchmark-targets.json');
-      const benchmarkManifest = JSON.parse(readFileSync(benchmarkPath, 'utf8')) as { targets: Array<{benchmarkId:string;benchmarkTitle:string}> };
-      const benchmarkComparison = compareSourceCardsToBenchmark(benchmarkManifest.targets.map(target => ({ benchmarkId: target.benchmarkId, benchmarkTitle: target.benchmarkTitle })), report.cards.map(card => ({ id: card.id, title: card.title, url: card.url, description: card.excerpt })));
+      let benchmarkComparison: ReturnType<typeof compareSourceCardsToBenchmark> | undefined;
+      if (localityId === 'tschiertschen') {
+        // Post-run evaluation only. The benchmark is not used to seed retrieval or create cards.
+        const benchmarkPath = path.resolve(process.cwd(), 'config/immogr/tschiertschen-benchmark-targets.json');
+        const benchmarkManifest = JSON.parse(readFileSync(benchmarkPath, 'utf8')) as { targets: Array<{benchmarkId:string;benchmarkTitle:string}> };
+        benchmarkComparison = compareSourceCardsToBenchmark(benchmarkManifest.targets.map(target => ({ benchmarkId: target.benchmarkId, benchmarkTitle: target.benchmarkTitle })), report.cards.map(card => ({ id: card.id, title: card.title, url: card.url, description: card.excerpt })));
+      }
       return res.json({
-        success: true, mode: 'independent_source_research', localityId, startedAt,
-        completedAt: new Date().toISOString(), summary: report.summary, cards: report.cards, observations: report.observations, benchmarkComparison,
-        qualificationApplied: false, legacySearchInvoked: false, benchmarkTargetsUsedForSearch: false, benchmarkTitlesLoadedForEvaluationOnly: true,
-        disclaimer: 'Search starts from independent locality/catalogue source seeds. Benchmark titles are loaded only after retrieval for a similarity report; benchmark URLs and titles never seed the crawl or create cards. Cards are based on pages retrieved live during this run; qualification filters are not applied.'
+        success: true, mode: 'independent_source_research', localityId, localityName: locality.locality, startedAt,
+        completedAt: new Date().toISOString(), summary: report.summary, cards: report.cards, observations: report.observations, ...(benchmarkComparison ? { benchmarkComparison } : {}),
+        qualificationApplied: false, legacySearchInvoked: false, benchmarkTargetsUsedForSearch: false, benchmarkTitlesLoadedForEvaluationOnly: localityId === 'tschiertschen',
+        disclaimer: 'Live crawl of locality catalogue/search seeds and discovered public detail pages. Benchmark targets are evaluation-only for Tschiertschen; they never seed retrieval or create cards. No rental price, duration or room-count filters are applied.'
       });
     } catch (error) {
       console.error('[ImmoGR] independent source research failed', String((error as Error)?.message || error).slice(0, 160));
