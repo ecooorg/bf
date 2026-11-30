@@ -50,3 +50,10 @@ No academic benchmark programme or research phase is required. Engineering chang
 - Use eligible Jina Reader fallback for JS-rendered public pages, recording provenance and respecting all access controls.
 - Permit all configured discovery methods in foreground searches, with bounded provider cost/quotas and no paid calls in provider-free scheduled/background sweeps.
 - Add regression tests and verify live source coverage/yield. This is a documented decision, not evidence that the implementation or deployed behavior is complete.
+
+
+## D-IMMOGR-040/041 implementation status (2026-11-30)
+- Runtime code now prioritizes locality seeds ahead of regional, homepage and sitemap fallbacks, supports locality slug/name/ID template expansion, locality-bearing URL queue priority, 30-second locality seed timeout exceptions, and up to 32 source workers.
+- Eligible sparse client-rendered pages use Jina Reader fallback after successful direct retrieval and robots validation; retrieval method is recorded.
+- Foreground direct/Serper/Gemini candidate sources are additive, host-scoped and deduplicated; snippet locality is no longer a hard lead filter. Fetched page locality remains mandatory downstream.
+- Regression assertions added. CI and post-deploy real-source yield verification are still pending; do not claim quality improvement before that evidence.
