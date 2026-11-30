@@ -34,7 +34,7 @@ function linksFrom(html: string, baseUrl: string): string[] {
       const accommodationHint = /ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|holiday home|rental|mieten|tschiertschen|praden/i.test(anchorText + ' ' + url.pathname);
       const sameHostDetail = url.hostname.toLowerCase() === sourceHost && /\/ukv\/house\//i.test(url.pathname);
       const externalResult = url.hostname.toLowerCase() !== sourceHost && !/(duckduckgo|google|bing|facebook|instagram|youtube|linkedin)\./i.test(url.hostname) && accommodationHint;
-      const localListingPath = url.hostname.toLowerCase() === sourceHost && /(?:\/ukv\/house\/|ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|haus-mieten|rooms?|\\/listing\\/|\\/property\\/)/i.test(url.pathname);
+      const localListingPath = url.hostname.toLowerCase() === sourceHost && /(?:\/ukv\/house\/|ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|haus-mieten|rooms?|\/listing\/|\/property\/)/i.test(url.pathname);
       if (url.protocol === 'https:' && (sameHostDetail || localListingPath || externalResult)) found.add(canonicalSourceUrl(url.toString()));
     } catch { /* malformed or non-public result link */ }
   }
