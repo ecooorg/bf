@@ -48,6 +48,18 @@ export const IMMOGR_LOCALITIES: ImmoGRLocality[] = [
   { id: 'thusis', name: "Thusis", canton: 'GR', group: 2 },
   { id: 'valbella', name: "Valbella", canton: 'GR', group: 2 },
 ];
+/** Nearby alternatives used only when a target locality has sparse rental inventory. */
+const IMMO_GR_NEARBY_FALLBACKS: Record<string, string[]> = {
+  tschiertschen: ['chur', 'churwalden', 'malix', 'praden', 'st-peter'],
+  chur: ['churwalden', 'malix', 'praden', 'trimmis', 'zizers', 'landquart'],
+  praden: ['tschiertschen', 'churwalden', 'malix', 'chur'],
+};
+export function expandImmoGRNearbyLocalities(localityIds: readonly string[]): { localityIds: string[]; fallbackLocalityIds: string[] } {
+  const primary = [...new Set(localityIds)].filter((id) => IMMOGR_LOCALITIES.some((item) => item.id === id));
+  const fallback = [...new Set(primary.flatMap((id) => IMMO_GR_NEARBY_FALLBACKS[id] || []))]
+    .filter((id) => !primary.includes(id) && IMMOGR_LOCALITIES.some((item) => item.id === id));
+  return { localityIds: [...primary, ...fallback], fallbackLocalityIds: fallback };
+}
 export function localitiesForMode(mode: ImmoGRGroupMode): ImmoGRLocality[] {
   return IMMOGR_LOCALITIES.filter((item) => mode === 'chur' ? item.id === 'chur' : mode === 'both' ? item.group === 1 || item.group === 2 : (mode === 'group1' ? item.group === 1 : item.group === 2));
 }
