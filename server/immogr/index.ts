@@ -577,6 +577,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       return accepted;
     };
     const today = new Date().toISOString().slice(0, 10);
+    const serperCandidateSources:any[]=[];
     let result: Awaited<ReturnType<typeof fetchWebSearchDigest>> | null = directLeads.length
       ? {status:'used',digest:directLeads.map((lead)=>lead.title+' '+lead.url).join('\n').slice(0,12000),sources:directLeads.map((lead)=>({title:lead.title,url:lead.url,snippet:lead.snippet,sourceId:lead.sourceId})),queries:[],model:'direct_source_poll'}
       : null;
@@ -604,7 +605,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       });
       serperStatus = primary.status;
       serperReason = primary.reason || null;
-      if (primary.status === 'used') { const relevantSources=filterProviderCandidates(primary.sources); result={...primary,sources:relevantSources,digest:relevantSources.map((source:any)=>String(source.title||'')+' '+String(source.url||'')).join('\n').slice(0,12000)}; }
+      if (primary.status === 'used') { const relevantSources=filterProviderCandidates(primary.sources); serperCandidateSources.push(...relevantSources); result={...primary,sources:relevantSources,digest:relevantSources.map((source:any)=>String(source.title||'')+' '+String(source.url||'')).join('\n').slice(0,12000)}; }
     }
 
     if (!req.body?.__backgroundResume && searchClient && searchModels.length && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
@@ -621,7 +622,10 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     }
 
     const durationMs = Date.now() - startedAt;
-    const directCandidateSources=directLeads.map(lead=>({title:lead.title,url:lead.url,snippet:lead.snippet,sourceId:lead.sourceId}));\n    const providerCandidateSources=result?.sources||[];\n    const candidateSources=[...directCandidateSources,...providerCandidateSources];\n    if(candidateSources.length){const seenMerged=new Set<string>();const merged=candidateSources.filter(source=>{try{const u=new URL(source.url);u.hash='';const key=u.toString();if(seenMerged.has(key))return false;seenMerged.add(key);return true;}catch{return false;}});result={status:'used',digest:merged.map(source=>String(source.title||'')+' '+String(source.url||'')).join('\\n').slice(0,12000),sources:merged,queries:result?.queries||[],model:result?.model||'combined_direct_and_search'};}
+    const directCandidateSources=directLeads.map(lead=>({title:lead.title,url:lead.url,snippet:lead.snippet,sourceId:lead.sourceId}));
+    const providerCandidateSources=[...serperCandidateSources,...(result?.sources||[])];
+    const candidateSources=[...directCandidateSources,...providerCandidateSources];
+    if(candidateSources.length){const seenMerged=new Set<string>();const merged=candidateSources.filter(source=>{try{const u=new URL(source.url);u.hash='';const key=u.toString();if(seenMerged.has(key))return false;seenMerged.add(key);return true;}catch{return false;}});result={status:'used',digest:merged.map(source=>String(source.title||'')+' '+String(source.url||'')).join('\n').slice(0,12000),sources:merged,queries:result?.queries||[],model:result?.model||'combined_direct_and_search'};}
     const selectedHosts = new Set(searchableSources.map((source) => source.host));
     const resultHosts = [...new Set(candidateSources.map((source) => {
       try { return new URL(source.url).hostname.toLowerCase().replace(/^www\./, ''); } catch { return ''; }
