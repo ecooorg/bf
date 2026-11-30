@@ -14,7 +14,9 @@ function score(a: string, b: string): number {
   const bb = new Set(nb.split(/\s+/).filter(x => x.length > 1));
   const intersection = [...aa].filter(x => bb.has(x)).length;
   const union = new Set([...aa, ...bb]).size;
-  return union ? intersection / union : 0;
+  const jaccard = union ? intersection / union : 0;
+  const targetCoverage = aa.size ? intersection / aa.size : 0;
+  return 0.65 * targetCoverage + 0.35 * jaccard;
 }
 /** Offline evaluation only: targets are labels and are never passed into the crawler. */
 export function compareSourceCardsToBenchmark(targets: readonly BenchmarkTarget[], cards: readonly BenchmarkCard[], threshold = 0.30): { targetCount: number; cardCount: number; matchedCount: number; recall: number; matches: BenchmarkMatch[]; extraCards: BenchmarkCard[] } {
