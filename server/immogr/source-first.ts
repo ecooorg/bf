@@ -1,4 +1,5 @@
-import { fetchImmoGRPage } from './page-fetcher.ts';\nimport { extractLinks, extractText, getDocumentProxy } from 'unpdf';
+import { fetchImmoGRPage } from './page-fetcher.ts';
+import { extractLinks, extractText, getDocumentProxy } from 'unpdf';
 
 export type RegisteredSource = { label: string; url: string; sourceId: string; format: 'html' | 'pdf' };
 export type RegisteredTarget = { benchmarkId: string; benchmarkTitle: string; sourceUrls: RegisteredSource[] };
@@ -33,7 +34,7 @@ function linksFrom(html: string, baseUrl: string): string[] {
       const accommodationHint = /ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|holiday home|rental|mieten|tschiertschen|praden/i.test(anchorText + ' ' + url.pathname);
       const sameHostDetail = url.hostname.toLowerCase() === sourceHost && /\/ukv\/house\//i.test(url.pathname);
       const externalResult = url.hostname.toLowerCase() !== sourceHost && !/(duckduckgo|google|bing|facebook|instagram|youtube|linkedin)\./i.test(url.hostname) && accommodationHint;
-      const localListingPath = url.hostname.toLowerCase() === sourceHost && /(?:\\/ukv\\/house\\/|ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|haus-mieten|rooms?|\\/listing\\/|\\/property\\/)/i.test(url.pathname);
+      const localListingPath = url.hostname.toLowerCase() === sourceHost && /(?:\/ukv\/house\/|ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|haus-mieten|rooms?|\\/listing\\/|\\/property\\/)/i.test(url.pathname);
       if (url.protocol === 'https:' && (sameHostDetail || localListingPath || externalResult)) found.add(canonicalSourceUrl(url.toString()));
     } catch { /* malformed or non-public result link */ }
   }
@@ -80,19 +81,20 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       const host = url.hostname.toLowerCase(); const scheduledAt = Math.max(Date.now(), hostNextStartAt.get(host) || 0); hostNextStartAt.set(host, scheduledAt + 650); const wait = scheduledAt - Date.now(); if (wait > 0) await pause(wait);
       const result = await fetchPage(url.toString(), { allowedHosts: [host], timeoutMs, maxBytes: 1_500_000, maxRedirects: 4, respectRobots: true, useJinaFallback: false, signal: options.signal });
       if (result.ok === false) { failed++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'failed', reason: result.code, httpStatus: result.statusCode }); continue; }
-      fetched++; const html = result.page.html; const text = visibleText(html); const title = pageTitle(html); const finalUrl = result.page.finalUrl;
-      const childLinks = linksFrom(html, finalUrl);
+      fetched++; const html = result.page.html; let text = visibleText(html); let title = pageTitle(html); const finalUrl = result.page.finalUrl; let pdfTextExtracted = false; let pdfLinks: string[] = [];
+      if (/application\/pdf/i.test(result.page.contentType) || task.format === 'pdf') { try { if (!result.page.rawBytes) throw new Error('pdf_bytes_missing'); const pdf = await getDocumentProxy(result.page.rawBytes, { maxImageSize: 16000000 }); if (pdf.numPages > 40) throw new Error('pdf_page_limit'); const extracted = await extractText(pdf, { mergePages: true }); text = String(extracted.text || '').slice(0, 90000); pdfTextExtracted = text.trim().length > 80; const linkResult = await extractLinks(pdf); pdfLinks = linkResult.links.flat().filter(value => /^https:\/\//i.test(value)); if (!title) title = text.split(/\r?\n/).map(line => line.trim()).find(line => line.length > 5 && line.length < 180) || ''; } catch (error) { unsupported++; observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'unsupported', reason: 'pdf_extraction_failed:' + String((error as Error)?.message || error).slice(0,100), httpStatus: result.page.statusCode }); continue; } }
+      const childLinks = [...new Set([...linksFrom(html, finalUrl), ...pdfLinks])];
       const catalog = isCatalogue(finalUrl) || (childLinks.length >= 3 && /unterk[uü]nfte|ferienwohnungen|tschiertschen/i.test(title + ' ' + text.slice(0, 800)));
       if (catalog) {
         catalogues++;
         for (const child of childLinks) if (!queued.has(child)) { queued.add(child); queue.push({ url: child, label: 'Detail page discovered from ' + task.label, sourceId: task.sourceId, format: 'html' }); detailLinks++; }
-        if (/\/Tschiertschen\/ukv\/?$|\/ukv\/result\/?$/i.test(new URL(finalUrl).pathname)) for (const pageNo of Array.from({length: 10}, (_, i) => i + 2)) { const next = new URL('/Tschiertschen/ukv/result/?page=' + pageNo, finalUrl).toString(); if (!queued.has(next)) { queued.add(next); queue.push({ url: next, label: 'Catalogue page ' + pageNo, sourceId: task.sourceId, format: 'html' }); } }
+        if (/\/Tschiertschen\/ukv\/?$|\/ukv\/(?:result|search)\/?$/i.test(new URL(finalUrl).pathname)) for (const pageNo of Array.from({length: 8}, (_, i) => i + 2)) { const next = new URL('/Tschiertschen/ukv/search?globalReset=1&page=' + pageNo, finalUrl).toString(); if (!queued.has(next)) { queued.add(next); queue.push({ url: next, label: 'Catalogue page ' + pageNo, sourceId: task.sourceId, format: 'html' }); } }
       }
       const facts = priceFacts(text); const rooms = roomCount(text); const locality = localityIn(text);
       const outsideTargetLocality = /\b7000\s+Chur\b/i.test(text);
       const accommodation = /ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|maien[sä]ss|holiday (?:home|apartment|rental)|vacation rental|appartement|wohnung|haus mieten/i.test(title + ' ' + text.slice(0, 5000));
       const utilityPage = /(?:preise|pricing|price|kontakt|contact|booking|buchen|belegung|availability|galerie|gallery|downloads?|impressum|agb|terms|datenschutz|privacy)(?:\.html)?(?:\/|$)/i.test(new URL(finalUrl).pathname) || /(?:preise|mietpreise|kontakt|buchen|belegungskalender|galerie|downloads|impressum|datenschutz)/i.test(title);
-      const detailPage = /\/ukv\/house\//i.test(new URL(finalUrl).pathname) || (!catalog && !utilityPage && accommodation && title.length > 2 && (locality !== null || /tschiertschen|praden/i.test(finalUrl)));
+      const detailPage = /\/ukv\/house\//i.test(new URL(finalUrl).pathname) || (!catalog && !utilityPage && accommodation && title.length > 2 && (locality !== null || /tschiertschen|praden/i.test(finalUrl) || /(?:\/listing\/|\/property\/|\/ferienwohnung|\/ferienhaus|\/unterkunft)/i.test(new URL(finalUrl).pathname)));
       let cardCreated = false;
       if (detailPage && title && !outsideTargetLocality && !catalog) {
         const id = canonicalSourceUrl(finalUrl).replace(/\/$/, '');
