@@ -15,12 +15,11 @@ const validOwnerClasses = new Set(['private_owner', 'agency', 'management_compan
 const validPricePeriods = new Set(['month', 'week', 'night', 'season', 'unknown']);
 const validPropertyTypes = new Set(['apartment', 'house', 'chalet', 'room', 'other', 'unknown']);
 const validAccessOutcomes = new Set(['reviewed', 'in_progress', 'request_failed', 'no_relevant_inventory']);
-/** Owner-scoped discovery and evidence-backed public-page acquisition pipeline. */
+/** Owner-scoped standalone registered-source retrieval and isolated research routes. */
 export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependencies = {}): () => Promise<void> {
   const searchModels = (dependencies.searchModels || []).filter(Boolean).slice(0, 2);
   const searchClient = dependencies.searchClient || null;
-  const serperEnabled = Boolean(process.env.SERPER_API_KEY);
-  const liveDiscoveryEnabled = Boolean((searchClient && searchModels.length) || serperEnabled);
+  const liveDiscoveryEnabled = false; // The legacy provider-backed search engine is retired.
   const requireOwner = (req: any, res: any): boolean => {
     if (!dependencies.appAuthEnabled || !dependencies.authenticated?.(req)) {
       res.status(401).json({ success: false, error: 'Personal ImmoGR notebook requires application authentication', code: 'UNAUTHORIZED' });
