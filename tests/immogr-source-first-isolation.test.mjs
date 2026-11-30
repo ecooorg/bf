@@ -6,6 +6,7 @@ test('foreground ImmoGR search is wired only to the standalone source-first engi
   const ui = await readFile(new URL('../src/ImmoGR.tsx', import.meta.url), 'utf8');
   const routes = await readFile(new URL('../server/immogr/index.ts', import.meta.url), 'utf8');
   const engine = await readFile(new URL('../server/immogr/source-first.ts', import.meta.url), 'utf8');
+  const serverEntry = await readFile(new URL('../server.ts', import.meta.url), 'utf8');
   assert.match(ui, /fetch\('\/api\/immogr\/source-first-benchmark'/);
   assert.doesNotMatch(ui, /fetch\('\/api\/immogr\/(?:discovery|search|listings|sources|source-scorecard|runs)'/);
   assert.match(ui, /data-testid="immogr-source-first-search"/);
@@ -14,6 +15,7 @@ test('foreground ImmoGR search is wired only to the standalone source-first engi
   assert.match(routes, /legacySearchInvoked: false/);
   assert.match(routes, /const retiredForegroundPaths = \[/);
   assert.match(routes, /LEGACY_IMMOGR_DISABLED/);
+  assert.doesNotMatch(serverEntry, /registerImmoGRRoutes\(app,\s*\{[^}]*searchClient/);
   assert.doesNotMatch(routes, /setInterval/);
   assert.doesNotMatch(engine, /page-parser|deterministic-extractor|page-classifier|discovery-scope|Serper|Gemini|config\/immogr\/sources\.json/);
   assert.match(engine, /fetchImmoGRPage/); // security-bounded public HTTP transport only
