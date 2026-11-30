@@ -10,6 +10,7 @@ export type RetrievedPage = {
   fetchedAt: string;
   html: string;
   bytes: number;
+  rawBytes?: Uint8Array;
   contentFingerprint: string;
   redirectCount: number;
   retrievalMethod?: 'direct_http' | 'jina_reader';
