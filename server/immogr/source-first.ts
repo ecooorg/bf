@@ -61,7 +61,7 @@ export async function crawlSourceFirstTargets(
           allowedHosts: [host], timeoutMs, maxBytes: 1500000, useJinaFallback: true,
           signal: options.signal,
         });
-        if (!fetched.ok) {
+        if (fetched.ok === false) {
           failedPages++;
           observation = { label: source.label, sourceId: source.sourceId, requestedUrl: source.url, status: 'failed', reason: fetched.code, httpStatus: fetched.statusCode || null };
         } else {
