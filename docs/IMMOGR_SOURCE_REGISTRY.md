@@ -8,7 +8,7 @@ The source inventory is not the search engine itself. It supplies source identit
 
 ## Current operational source set
 
-The registry currently contains 32 source entries, including property portals, classified marketplaces, community sources, tourism inventories and public data/feed endpoints. Every selected source is polled directly; no source category is excluded by a source-mode flag. Automated retrieval operates on public pages and does not bypass authentication or technical access controls.
+The registry currently contains 40 source entries, including property portals, classified marketplaces, community sources, tourism inventories and public data/feed endpoints. Every selected source is polled directly; no source category is excluded by a source-mode flag. Automated retrieval operates on public pages and does not bypass authentication or technical access controls.
 
 Generic deterministic JSON-LD and visible-text extraction is the baseline for every registered source. Source-specific selectors/adapters are added only for observed page structures and remain isolated by source ID. A registry entry is not evidence that the site is reachable or that it contains suitable inventory; every run records its actual retrieval and extraction outcome.
 
@@ -26,7 +26,7 @@ The Owner controls source participation exclusively through the source checkboxe
 
 ## Scheduled two-locality source coverage
 
-An Owner-authorized provider-free monitor runs every 10–12 minutes as part of the Render KeepAlive visit. It polls one source at a time in round-robin order across the complete 32-source registry, with the fixed locality scope Chur + Tschiertschen and category `both`. The scheduled cursor advances on every tick to guarantee a first-pass poll of all sources in approximately 5.3–6.4 hours. Unfinished queues are continued separately by the provider-free one-source-at-a-time queue worker. Per-run outcomes are retained for coverage and yield analysis. The monitor never invokes Serper/Gemini and remains subject to the same public-access, robots, authentication and anti-bypass rules as manual discovery.
+An Owner-authorized provider-free monitor runs every 10–12 minutes as part of the Render KeepAlive visit. It polls one source at a time in round-robin order across the complete 40-source registry, with the fixed locality scope Chur + Tschiertschen and category `both`. The scheduled cursor advances on every tick to guarantee a first-pass poll of all sources in approximately 5.3–6.4 hours. Unfinished queues are continued separately by the provider-free one-source-at-a-time queue worker. Per-run outcomes are retained for coverage and yield analysis. The monitor never invokes Serper/Gemini and remains subject to the same public-access, robots, authentication and anti-bypass rules as manual discovery.
 
 
 Sitemap expansion is bounded to 5,000 queued URLs per source checkpoint, uses canonical Set-based deduplication, prioritizes locality-bearing URLs, and yields to the event loop every 250 entries. Migration 051 deactivates the audited stalled session and clears its persisted queue.
@@ -57,3 +57,8 @@ The registry now includes public Chur entry points for Flatli, Lookmove (both du
 ## Empty-result recovery update (2026-11-30)
 Production diagnostics: the latest search attempted 58 candidate URLs; 24 retrieved pages, 14 were rejected as non-listing page types, and 10 were catalog pages (all RealAdvisor) that yielded zero detail links. The other 34 retrieval failures included robots restrictions/unavailability and HTTP 403 responses. Candidate noise included sale, parking, tourism, WG/room, press, agency and general homepage/catalogue URLs; Gemini Search was quota-exhausted. 
 The discovery source list now excludes holiday-rental/tourism/public-social/room-share categories from long-term rental search, while preserving them in the registry/manual notebook. Search queries add explicit rental terms, selected locality and postcode, and negative filters. RealAdvisor's individual listing route is recognized; locality catalogs may expand to same-host detail URLs, which are then independently locality/evidence-checked. Sparse targets add nearby owner-defined localities in lower-priority fallback queries after primary localities, and cards are clearly labelled; primary locality remains the UI selection. Qualification criteria are unchanged.
+
+
+## Tschiertschen accommodation benchmark sources (D-IMMOGR-044)
+
+The registry includes the public Chur Tourismus Tschiertschen accommodation catalogue (`shop.churtourismus.ch/Tschiertschen/ukv`), selected public owner accommodation websites, the Tschiertschen-Praden municipal site and a public document archive. Holiday-rental and tourism-directory sources are eligible for unverified discovery leads. The Chur Tourismus `/ukv` route is a catalogue; individual `/ukv/house/<id>` URLs are detail candidates and must be fetched separately. The reference inventory in `data/tschiertschen_rentals.md` is evaluation-only and is never loaded into runtime search or result data.

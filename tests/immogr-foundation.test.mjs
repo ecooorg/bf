@@ -175,7 +175,7 @@ test('ImmoGR personal notebook exposes all sources and validates owner-submitted
   assert.match(ui, /file itself was not uploaded|original file was not uploaded/);
   assert.equal(registry.sources.length, 40);
   assert.ok(registry.sources.every((source) => source.manualReview?.personalNotebookCaptureStatus === 'enabled'));
-  assert.equal(registry.sources.filter((source) => source.homepageUrl).length, 32);
+  assert.equal(registry.sources.filter((source) => source.homepageUrl).length, 40);
   assert.ok(registry.sources.every((source) => source.homepageUrl && new URL(source.homepageUrl).protocol === 'https:'));
   assert.match(migration, /CREATE TABLE IF NOT EXISTS immogr_manual_reviews/);
   assert.match(migration, /REFERENCES immogr_localities/);

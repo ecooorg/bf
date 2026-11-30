@@ -126,7 +126,7 @@ export type ImmoGRDetailLink = { title: string; url: string; snippet: string };
 /** Extract individual same-host detail links from a locality-specific rental catalogue. */
 export function extractImmoGRDetailLinks(input: { page: ParsedHtmlPage; pageUrl: string; sourceHost: string; localities: string[]; maxLinks?: number }): ImmoGRDetailLink[] {
  const baseHost=input.sourceHost.toLowerCase().replace(/^www\./,'');
- const rentalContext=/(?:\brent\b|\bmieten\b|\bwohnung\b|\bapartment\b|\bvermietung\b|\blocation\b|\blouer\b)/i.test([input.page.title,input.page.description,input.pageUrl].join(' '));
+ const rentalContext=/(?:\brent\b|\bmieten\b|\bwohnung\b|\bapartment\b|\bvermietung\b|\blocation\b|\blouer\b|\bferienwohn\w*|\bferienhaus\w*|\bchalet\b|\bunterkunft\w*|\baccommodation\b|\bholiday\b)/i.test([input.page.title,input.page.description,input.pageUrl].join(' '));
  if(!rentalContext)return [];
  const normalizeLocality=(value:string)=>normalized(value);
  const localityAliases=(name:string):string[]=>{
@@ -148,6 +148,7 @@ export function extractImmoGRDetailLinks(input: { page: ParsedHtmlPage; pageUrl:
   const path=url.pathname.toLowerCase();
   if(/(?:trefferliste|search|results|result-list|suchergebnis|filter|\/rent\/[^/]+\/?$|\/mieten\/[^/]+\/?$)/i.test(path))continue;
   const realAdvisorDetail=host==='realadvisor.ch'&&/^\/de\/mieten\/wohnung\/(?!$)[a-z0-9][a-z0-9-]{5,}/i.test(path);
+   const churTourismusDetail=host==='shop.churtourismus.ch'&&/^\/[^/]+\/ukv\/house\/[^/]+$/i.test(path);
   const genericDetail=/(?:\/listing\/|\/detail\/|\/property\/|\/object\/|\/objekt\/|\/annonce\/|\/annunci\/)[a-z0-9][a-z0-9._~-]{2,}/i.test(path)
    || /\/(?:immobilien|immobilier)\/(?:rent|mieten|location)\/.+\/(?:[a-z0-9-]*\d{5,}|\d{5,})\/?$/i.test(path);
   if(!realAdvisorDetail&&!churTourismusDetail&&!genericDetail)continue;
@@ -171,7 +172,11 @@ export function extractImmoGRDetailLinks(input: { page: ParsedHtmlPage; pageUrl:
 /** A catalogue URL is never itself a property listing detail page. */
 export function isImmoGRCatalogPageUrl(value: string): boolean {
  try {
-  const path=new URL(value).pathname.toLowerCase().replace(/\/+$/,'');
+  const parsed=new URL(value);
+  const path=parsed.pathname.toLowerCase().replace(/\/+$/,'');
+  const parsedHost=parsed.hostname.toLowerCase().replace(/^www\./,'');
+  if(parsedHost==='shop.churtourismus.ch'&&/^\/[^/]+\/ukv\/house\/[^/]+$/i.test(path))return false;
+  if(parsedHost==='shop.churtourismus.ch'&&/^\/[^/]+\/ukv$/i.test(path))return true;
   const hasObjectId=/(?:^|[-_/])\d{5,}(?:$|[-_/])/.test(path);
   if(hasObjectId && /\/(?:listing|detail|property|object|objekt|annonce|annunci|immobilienangebot)\//.test(path))return false;
   return /\/(?:rent|rental|mieten|search|results|trefferliste)(?:\/[^/]+)?$/.test(path)
