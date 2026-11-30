@@ -7,11 +7,11 @@ test('foreground ImmoGR search is wired only to the standalone source-first engi
   const routes = await readFile(new URL('../server/immogr/index.ts', import.meta.url), 'utf8');
   const engine = await readFile(new URL('../server/immogr/source-first.ts', import.meta.url), 'utf8');
   assert.match(ui, /fetch\('\/api\/immogr\/source-first-benchmark'/);
-  assert.doesNotMatch(ui, /fetch\('\/api\/immogr\/(?:discovery|search)'/);
+  assert.doesNotMatch(ui, /fetch\('\/api\/immogr\/(?:discovery|search|listings|sources|source-scorecard|runs)'/);
   assert.match(ui, /data-testid="immogr-source-first-search"/);
   assert.match(routes, /app\.post\('\/api\/immogr\/discovery'.*status\(410\)/);
   assert.match(routes, /app\.post\('\/api\/immogr\/search'.*status\(410\)/);
-  assert.match(routes, /legacySearchInvoked: false/);
+  assert.match(routes, /legacySearchInvoked: false/);\n  assert.doesNotMatch(routes, /setInterval/);
   assert.doesNotMatch(engine, /page-parser|deterministic-extractor|page-classifier|discovery-scope|Serper|Gemini/);
   assert.match(engine, /fetchImmoGRPage/); // security-bounded public HTTP transport only
   assert.match(engine, /respectRobots: true/);
