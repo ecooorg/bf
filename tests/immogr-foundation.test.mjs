@@ -112,7 +112,7 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(routes, /isDiscoveryUrlInScope\(source\.url, searchableSources\)/);
   assert.match(routes, /acceptedCandidates\.slice\(0, 500\)/);
   assert.match(ui, /fetch\('\/api\/immogr\/localities\?groupMode=/);
-  assert.match(ui, /localityIds: selectedLocalityIds/);
+  assert.match(ui, /localityIds: localityExpansion\.localityIds/);\n  assert.match(ui, /selectedLocalityIds, fallbackLocalityIds: localityExpansion\.fallbackLocalityIds/);
   assert.match(ui, /immogr\.searchLocalityIds\.test\.v2/);
   assert.match(ui, /const discoveryDiagnostics =/);
   assert.match(ui, /completed_without_leads/);
@@ -266,7 +266,7 @@ test('ImmoGR tablet page viewer keeps photo loading opt-in and source selection 
 test('ImmoGR discovery is bounded to 500 candidate URLs and retains selected-domain boundaries', () => {
   const routes = read('server/immogr/index.ts');
   const search = read('server/webSearch.ts');
-  assert.match(routes, /maxQueries: Math\.min\(45, searchableSources\.length\)/);
+  assert.match(routes, /maxQueries: Math\.min\(32, searchableSources\.length\)/);
   assert.match(routes, /maxSources: 500/);
   assert.match(routes, /acceptedCandidates\.slice\(0, 500\)/);
   assert.match(routes, /outsideSelectedHostCount/);
@@ -317,13 +317,13 @@ test('ImmoGR discovery and local research render separate, category-aware candid
   assert.doesNotMatch(migration, /immofinder_|DROP TABLE|TRUNCATE/i);
 });
 
-test('every registered source is eligible for owner-selected direct polling',()=>{
+test('registered sources remain selectable but long-term rental poll uses eligible source categories',()=>{
  const registry=JSON.parse(read('config/immogr/sources.json'));
  assert.equal(registry.sources.length,32);
  assert.ok(registry.sources.every(source=>source.homepageUrl));
  assert.ok(registry.sources.every(source=>!Object.hasOwn(source,'searchMode')));
  const routes=read('server/immogr/index.ts');
- assert.match(routes,/const directPollSources = searchableSources\.map/);
+ assert.match(routes,/const directPollSources = searchableSources\.map/);\n assert.match(routes,/isRentalDiscoverySource/);\n assert.match(routes,/rentalDiscoveryExcludedIds/);
  assert.doesNotMatch(routes,/source\.searchMode/);
 });
 
@@ -346,8 +346,8 @@ test('ImmoGR stores a bounded, authenticated tablet layout snapshot for each com
   assert.ok(routes.includes('requireOwner(req, res)'));
   assert.ok(routes.includes('serialized.length > 48 * 1024'));
   assert.ok(routes.includes('ON CONFLICT (run_id) DO UPDATE'));
-  assert.ok(ui.includes('saveUiSnapshot(String(body.runId || runId), requestBody)'));
-  const snapshotCall = ui.indexOf('await saveUiSnapshot(String(body.runId || runId), requestBody)');
+  assert.ok(ui.includes('saveUiSnapshot(String(body.runId || runId), { ...requestBody, localityIds: selectedLocalityIds })'));
+  const snapshotCall = ui.indexOf('await saveUiSnapshot(String(body.runId || runId), { ...requestBody, localityIds: selectedLocalityIds })');
   assert.ok(ui.lastIndexOf('setSearching(false)', snapshotCall) >= 0, 'capture must follow the completed-search UI state');
   assert.ok(capture.includes('getBoundingClientRect()'));
   assert.ok(capture.includes('visualViewport'));
