@@ -397,7 +397,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const controller=new AbortController();
       activeSourceControllers.add(controller);
       const remaining=Math.max(0,hardDeadlineAt-Date.now());
-      const hasConfiguredLocalitySeed=localityIds.some(id=>(source.searchUrlTemplatesByLocality?.[String(id)]||[]).length>0)||Boolean((source.searchUrlTemplates||[]).some(template=>/\{slug\}|\{locality\}|\{id\}/i.test(template)));\n      const budget=Math.min(hasConfiguredLocalitySeed&&!backgroundResume?30_000:sourceTimeoutMs,remaining);
+      const hasConfiguredLocalitySeed=localityIds.some(id=>(source.searchUrlTemplatesByLocality?.[String(id)]||[]).length>0)||Boolean((source.searchUrlTemplates||[]).some(template=>/\{slug\}|\{locality\}|\{id\}/i.test(template)));
+      const budget=Math.min(hasConfiguredLocalitySeed&&!backgroundResume?30_000:sourceTimeoutMs,remaining);
       if(budget<=0) { activeSourceControllers.delete(controller); return {sourceId:scope.id,status:'timeout',reason:'stage_deadline',pagesVisited:0,matchingPages:0,linksQueued:0,durationMs:Date.now()-started}; }
       const timer=setTimeout(()=>controller.abort(),budget);
       let matchingPages=0,linksQueued=0,firstHttpStatus:number|undefined,failureReason:string|undefined;
