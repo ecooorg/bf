@@ -605,7 +605,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     let serperReason: string | null = null;
     const intent = 'Find apartment or house rental offers in selected Graubünden localities. Prioritize 3.5–5.5 rooms and monthly CHF rent at or below CHF 2,000. The fetched specific property detail page must independently prove every admission fact. Private-owner identity and contact are not filters.';
     const selectedSourceInstructions = searchableSources.map((source) => source.name + ' (' + source.host + ')').join('; ');
-    const userText = intent + ' Localities: ' + localityNames.join(', ') + '. User terms: ' + userQuery + '. Selected domains: ' + selectedSourceInstructions + '. Return specific apartment/house rental URLs where available; do not return WG, parking, hotel/hospitality, price-statistics or catalogue pages as property details. Never invent URLs.';
+    const userText = intent + ' Exact target localities: ' + localityNames.join(', ') + '. User terms: ' + userQuery + '. Selected rental domains: ' + selectedSourceInstructions + '. Return individual apartment/house rental detail URLs with locality, room count and monthly rent visible in the page when possible. If only a locality-specific rental catalogue exists, return that catalogue URL as a secondary fallback. Exclude sale, parking, commercial, WG/room, hotel/holiday, tourism, press, statistics, agency and home pages. Never invent URLs.;
     // Foreground methods are additive; each enabled method runs independently within the shared deadline.
     if (!req.body?.__backgroundResume && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
       serperPrimaryAttempted = true;
