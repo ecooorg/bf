@@ -77,7 +77,7 @@ test('ImmoGR source retrieval diagnostics expose per-URL failures and a direct Z
   const page = read('src/ImmoGR.tsx');
   const engine = read('server/immogr/index.ts');
   assert.match(page, /downloadAllLogs/);
-  assert.match(page, /Download logs/);
+  assert.match(page, /Export source report/);
   assert.doesNotMatch(page, /Last search diagnostics/);
   assert.match(page, /Source retrieval diagnostics/);
   assert.match(page, /sourceFirstReport\?\.observations/);
