@@ -762,6 +762,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       if(session){
         const mock:any={statusCode:200,payload:null,status(code:number){this.statusCode=code;return this;},setHeader(_name:string,_value:string){return this;},json(payload:unknown){this.payload=payload;return this;}};
         await discoveryHandler({body:{localityIds:session.locality_ids,sourceIds:[session.source_id],category:session.category,__resumeSessionId:session.id,__backgroundResume:true}},mock);
+        const monitorSession=await pool.query("SELECT active FROM immogr_discovery_sessions WHERE id=$1",[session.id]);
+        const monitorStatus=Boolean(monitorSession.rows[0]?.active)?'active':'completed';
+        await pool.query("UPDATE immogr_scheduled_source_monitor_runs SET status=$2,last_polled_at=now(),finished_at=CASE WHEN $2='active' THEN NULL ELSE now() END,diagnostics=CASE WHEN $3::jsonb='{}'::jsonb THEN diagnostics ELSE $3::jsonb END WHERE request_id=$1",[session.id,monitorStatus,JSON.stringify(mock.payload?.diagnostics||{})]);
       }
     }catch(error){console.warn('[ImmoGR] background crawl tick failed',String((error as Error)?.message||error).slice(0,140));}
     finally{backgroundCrawlBusy=false;}

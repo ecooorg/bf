@@ -105,6 +105,7 @@ test('scheduled ImmoGR monitor sweeps one source at a time for Chur and Tschiert
  assert.match(s,/immogr_scheduled_source_monitor_runs/);
  assert.match(s,/r\.status IN \('active','running','failed'\) AND s\.active=true/);
  assert.match(s,/const resumable = Boolean\(session\.rows\[0\]\?\.active\)/);
+ assert.match(s,/UPDATE immogr_scheduled_source_monitor_runs SET status=\$2,last_polled_at=now\(\)/);
  assert.equal((s.match(/setHeader\(_name: string, _value: string\)/g)||[]).length,1);
  assert.equal((s.match(/setHeader\(_name:string,_value:string\)/g)||[]).length,1);
  assert.match(s,/sourceRegistry\.sources\[nextIndex\]\.id/);
