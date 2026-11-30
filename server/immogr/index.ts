@@ -723,7 +723,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           VALUES($1,$2,$3::text[],'running')`, [requestId, sourceId, monitorLocalityIds]);
         await pool.query("UPDATE immogr_scheduled_source_monitor_state SET last_started_at=now() WHERE monitor_id=$1", [monitorId]);
       }
-      const mock: any = { statusCode: 200, payload: null, status(code: number) { this.statusCode = code; return this; }, json(payload: unknown) { this.payload = payload; return this; } };
+      const mock: any = { statusCode: 200, payload: null, status(code: number) { this.statusCode = code; return this; }, setHeader(_name: string, _value: string) { return this; }, json(payload: unknown) { this.payload = payload; return this; } };
       await discoveryHandler({ body: { localityIds: monitorLocalityIds, sourceIds: [sourceId], category: 'both', __resumeSessionId: requestId, __backgroundResume: true } }, mock);
       const session = await pool.query("SELECT active FROM immogr_discovery_sessions WHERE id=$1", [requestId]);
       const status = Boolean(session.rows[0]?.active) ? 'active' : 'completed';
@@ -753,7 +753,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const result=await pool.query("SELECT s.id,s.locality_ids,s.source_ids,s.category,c.source_id FROM immogr_discovery_sessions s JOIN immogr_source_crawl_state c ON c.session_id=s.id WHERE s.active=true AND c.status='active' ORDER BY c.last_polled_at ASC NULLS FIRST LIMIT 1");
       const session=result.rows[0];
       if(session){
-        const mock:any={statusCode:200,payload:null,status(code:number){this.statusCode=code;return this;},json(payload:unknown){this.payload=payload;return this;}};
+        const mock:any={statusCode:200,payload:null,status(code:number){this.statusCode=code;return this;},setHeader(_name:string,_value:string){return this;},json(payload:unknown){this.payload=payload;return this;}};
         await discoveryHandler({body:{localityIds:session.locality_ids,sourceIds:[session.source_id],category:session.category,__resumeSessionId:session.id,__backgroundResume:true}},mock);
       }
     }catch(error){console.warn('[ImmoGR] background crawl tick failed',String((error as Error)?.message||error).slice(0,140));}

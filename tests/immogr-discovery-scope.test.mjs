@@ -103,6 +103,8 @@ test('scheduled ImmoGR monitor sweeps one source at a time for Chur and Tschiert
  assert.match(s,/sourceIds: \[sourceId\]/);
  assert.match(s,/__backgroundResume: true/);
  assert.match(s,/immogr_scheduled_source_monitor_runs/);
+ assert.equal((s.match(/setHeader\(_name: string, _value: string\)/g)||[]).length,1);
+ assert.equal((s.match(/setHeader\(_name:string,_value:string\)/g)||[]).length,1);
  assert.match(s,/sourceRegistry\.sources\[nextIndex\]\.id/);
  assert.match(keep,/MIN_GAP_MS = 10 \* 60_000/);
  assert.match(keep,/MAX_GAP_MS = 12 \* 60_000/);
