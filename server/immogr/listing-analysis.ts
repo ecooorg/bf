@@ -20,7 +20,7 @@ function quoteSupports(field: string, value: unknown, quote: string): boolean {
   ? numbers.some((item) => Math.abs(item - Number(n)) < 0.011) : false;
  switch (field) {
   case 'title': return q.includes(v) || v.includes(q);
-  case 'rentalOffer': return value === true && /miet|vermiet|zu vermieten|rent|rental|to let|for rent|a louer|affitto|locazione/i.test(quote);
+  case 'rentalOffer': return value === true && /(?:\b(?:miet\w*|vermiet\w*|rent(?:al)?|affitto|locazione)\b|\bto\s+let\b|\bfor\s+rent\b|\bzu\s+vermieten\b|à\s+louer|a\s+louer)/iu.test(quote);
   case 'locality': return q.includes(v);
   case 'propertyType':
    if (value === 'apartment') return /wohnung|apartment|flat|appartement|appartamento/.test(q);

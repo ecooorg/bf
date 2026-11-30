@@ -41,7 +41,7 @@ function normalized(value: string): string {
 function textCandidate(page: ParsedHtmlPage, pageUrl: string, localities: string[]): RawCandidate | null {
   const body = [page.title,page.description,page.text].filter(Boolean).join(' ');
   const locality = localities.find((name) => normalized(body).includes(normalized(name)));
-  const localityAt = locality ? normalized(body).indexOf(normalized(locality)) : -1;
+  const localityAt = locality ? body.toLocaleLowerCase('de-CH').indexOf(locality.toLocaleLowerCase('de-CH')) : -1;
   const rent = /(?:CHF|Fr\.?|EUR|€)\s*([0-9][0-9'’.,\s]{0,12})\s*(?:\/\s*|pro\s+|per\s+|par\s+|al\s+|a\s+)?(monat(?:lich)?|month(?:ly)?|mois|mese|mensile|woche|week|semaine|settimana|nacht|night|nuit|notte|saison|season)\b/iu.exec(body);
   const property = /(wohnung|apartment|flat|appartement|appartamento|haus|house|maison|casa|chalet|zimmer|room|camera)\b/iu.exec(body);
   const availability = /(frei\s+ab|verfügbar\s+ab|available\s+from|ab\s+sofort|sofort\s+verfügbar|disponible\s+dès|libre\s+dès|disponibile\s+dal|libero\s+da)[^.!?]{0,90}/iu.exec(body);
@@ -197,7 +197,8 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     const floor = asRecord(property.floorSize) || asRecord(property.floorArea);
     const area = normalizeNumber(first(floor?.value,property.floorSize,property.floorArea));
     const ownerText = asText(first(property.description,item.description)) + ' ' + input.page.text;
-    const rentalOfferMatch=/(?:\b(?:miet\w*|vermiet\w*|rent(?:al)?|affitto|locazione)\b|\bto\s+let\b|\bfor\s+rent\b|\bzu\s+vermieten\b|à\s+louer|a\s+louer)/iu.exec([name,ownerText].join(' '));
+    const rentalSourceText=[input.page.title,input.page.description,input.page.text].filter(Boolean).join(' ');
+    const rentalOfferMatch=/(?:\b(?:miet\w*|vermiet\w*|rent(?:al)?|affitto|locazione)\b|\bto\s+let\b|\bfor\s+rent\b|\bzu\s+vermieten\b|à\s+louer|a\s+louer)/iu.exec(rentalSourceText);
     const ownerMatch = /(von\s+privat|privatvermieter|private\s+owner|private\s+landlord|privater\s+vermieter)/i.exec(ownerText);
     const contactMatch = /(kontaktformular|contact\s+form|nachricht\s+senden|message\s+seller)/i.exec(input.page.text);
     const propertyJson = JSON.stringify(property);
@@ -211,7 +212,7 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     const availabilityQuote = jsonQuote(offerJson,'availabilityStarts') || jsonQuote(offerJson,'availability') || jsonQuote(offerJson,'validFrom');
     const evidence: Evidence[] = [];
     const add = (field:string,quote:string) => { if(quote && quote.length>=8 && !evidence.some((entry)=>entry.field===field)) evidence.push({field,quote:quote.slice(0,230)}); };
-    add('title',titleQuote); add('locality',localityQuote); if(rentalOfferMatch)add('rentalOffer',snippetAround([name,ownerText].join(' '),rentalOfferMatch.index,rentalOfferMatch[0].length));
+    add('title',titleQuote); add('locality',localityQuote); if(rentalOfferMatch)add('rentalOffer',snippetAround(rentalSourceText,rentalOfferMatch.index,rentalOfferMatch[0].length));
     if (/apartment|flat/i.test(propertyType) || /house|singlefamily/i.test(propertyType) || /chalet/i.test(propertyType)) add('propertyType',propertyQuote);
     if(amount!==null && (currency==='CHF'||currency==='EUR')) { add('priceAmount',priceQuote); add('currency',currencyQuote); }
     if(period!=='unknown') add('pricePeriod',periodQuote);

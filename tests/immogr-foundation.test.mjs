@@ -381,7 +381,9 @@ test('ImmoGR persists discovery URLs before page fetch and sorts by publication 
   assert.ok(ui.includes("fetch('/api/immogr/listings?limit=100'"));
   assert.ok(ui.includes('item.title || item.displayTitle'));
   assert.ok(ui.includes('setLeads(saved.map((item: any) =>'));
-  assert.ok(ui.includes('publishedAt || b.firstSeenAt'));
+  assert.ok(ui.includes('publishedAt: item.publishedAt || null'));
+  assert.ok(ui.includes('firstSeenAt: item.firstSeenAt || null'));
+  assert.ok(routes.includes('COALESCE(l.published_at,l.first_seen_at) DESC'));
 });
 
 test('ImmoGR migration backfills historical rental cards from UI snapshots without sale results', () => {
