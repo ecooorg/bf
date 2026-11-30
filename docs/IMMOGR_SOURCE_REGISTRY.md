@@ -30,3 +30,8 @@ An Owner-authorized provider-free monitor runs every 10–12 minutes as part of 
 
 
 Sitemap expansion is bounded to 5,000 queued URLs per source checkpoint, uses canonical Set-based deduplication, prioritizes locality-bearing URLs, and yields to the event loop every 250 entries. Migration 051 deactivates the audited stalled session and clears its persisted queue.
+
+
+## Locality-first search entry points
+
+Sources can define reusable `searchUrlTemplates` and exact `searchUrlTemplatesByLocality` routes keyed by canonical locality ID. Discovery expands these URLs and queues exact locality routes first, reusable source/regional search pages second, and only then the source homepage and sitemap indexes. The homepage is a navigation fallback, not the first page to poll when a search route is configured. Routes must be credential-free HTTPS URLs on the registered source host. Never invent query parameters or claim a route is locality-filtered unless the source's URL/page behavior confirms it. Sources without a verified search route retain the public homepage/sitemap fallback. The current verified route set covers Ferienhausmiete (Tschiertschen), ImmoScout24, Homegate, RealAdvisor, Newhome, UrbanHome, Comparis and Homematch (Chur); regional routes may still require the page-level locality check. Tourism and reference-data feeds are discovery leads, not automatically qualifying long-term rentals.
