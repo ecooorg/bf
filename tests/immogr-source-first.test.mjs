@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { crawlRegisteredSources } from '../server/immogr/source-first.ts';
+import { crawlRegisteredSources, extractPdfAccommodationEntries } from '../server/immogr/source-first.ts';
 import { compareSourceCardsToBenchmark } from '../server/immogr/benchmark-compare.ts';
 
 test('Tschiertschen manifest defines 28 source targets and only retrieval URLs', async () => {
@@ -141,4 +141,40 @@ test('benchmark comparison is post-search matching only and reports misses plus 
   assert.equal(comparison.matches.find(x => x.benchmarkId === 'ref-3').status, 'missing');
   assert.equal(comparison.extraCards[0].id, 'extra');
   assert.equal(cards.length, 3, 'comparison does not mutate or create crawler cards');
+});
+
+test('PDF brochure parser derives records from the locality section, not benchmark target input', () => {
+  const brochure = `TSCHIERTSCHEN
+E6
+Bächli Simon Held-Fili
+Bächli 58, 7064 Tschiertschen
+W
+4
+120
+6
+E5
+Bazar Kathrin & Silvio Brüesch
+Bächli 34, 7064 Tschiertschen
+W
+4½
+77
+5
+G6
+Ob der Mühle Michael Hiepler
+Am Wolsbach 10, D-53229 Bonn
+W
+5
+140
+8
+Praden
+P1
+Praden Lagerhaus
+7050 Praden
+`;
+  const entries = extractPdfAccommodationEntries(brochure);
+  assert.ok(entries.some(entry => entry.title === 'Bächli' && /Held-Fili/.test(entry.excerpt)));
+  assert.ok(entries.some(entry => entry.title === 'Bazar'));
+  assert.ok(entries.some(entry => entry.title === 'Ob der Mühle'));
+  assert.ok(entries.some(entry => entry.title === 'Praden'));
+  assert.equal(entries.some(entry => entry.title === 'Chur'), false);
 });
