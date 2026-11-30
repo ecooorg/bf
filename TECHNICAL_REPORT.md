@@ -1,3 +1,7 @@
+## C132 — P132.4g
+- **CHANGE:** Corrected the positive detail-page fixture and kept package/lock patch identity aligned.
+- **KNOWN:** 14 legacy-contract test failures remain from superseded result rules.
+
 ## C132 — P132.4f
 - **CHANGE:** Fixed the lockfile patch mismatch and the positive rental-gate fixture; 14 other failures remain to classify.
 - **NOT_RUN:** Local test execution; hosted CI pending.

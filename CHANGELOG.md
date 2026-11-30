@@ -1,3 +1,6 @@
+## C132 — P132.4g: strict detail-page test repair
+- Marked the strict positive fixture as a concrete detail page; synced package and lock patch metadata.
+
 ## C132 — P132.4f: CI fixture and lock metadata repair
 - Synced root lock patch metadata and made the strict-gate positive fixture explicitly evidence a rental offer.
 
