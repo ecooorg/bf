@@ -11,7 +11,8 @@ test('foreground ImmoGR search is wired only to the standalone source-first engi
   assert.match(ui, /data-testid="immogr-source-first-search"/);
   assert.match(routes, /app\.post\('\/api\/immogr\/discovery'.*status\(410\)/);
   assert.match(routes, /app\.post\('\/api\/immogr\/search'.*status\(410\)/);
-  assert.match(routes, /legacySearchInvoked: false/);\n  assert.doesNotMatch(routes, /setInterval/);
+  assert.match(routes, /legacySearchInvoked: false/);
+  assert.doesNotMatch(routes, /setInterval/);
   assert.doesNotMatch(engine, /page-parser|deterministic-extractor|page-classifier|discovery-scope|Serper|Gemini/);
   assert.match(engine, /fetchImmoGRPage/); // security-bounded public HTTP transport only
   assert.match(engine, /respectRobots: true/);
