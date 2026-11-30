@@ -320,9 +320,9 @@ test('ImmoGR discovery and local research render separate, category-aware candid
   assert.doesNotMatch(migration, /immofinder_|DROP TABLE|TRUNCATE/i);
 });
 
-test('registered sources remain selectable but long-term rental poll uses eligible source categories',()=>{
+test('registered sources remain selectable and Tschiertschen accommodation sources enter discovery',()=>{
  const registry=JSON.parse(read('config/immogr/sources.json'));
- assert.equal(registry.sources.length,32);
+ assert.equal(registry.sources.length,40);
  assert.ok(registry.sources.every(source=>source.homepageUrl));
  assert.ok(registry.sources.every(source=>!Object.hasOwn(source,'searchMode')));
  const routes=read('server/immogr/index.ts');
