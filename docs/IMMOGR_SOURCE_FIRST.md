@@ -11,7 +11,7 @@ The earlier source-first implementation was only an extra button alongside the l
 - No benchmark title is used as a card title. No result is loaded from the manifest itself.
 - No Serper, Gemini, Jina, old discovery handler, old /api/immogr/search, old deterministic extractor, old page classifier, old source registry, old database listing table or monthly-rent gate is invoked.
 - The shared page fetcher is used only as a public HTTP safety transport: DNS/SSRF validation, robots.txt, same-host redirects, timeout and response-size bounds. Jina fallback is explicitly off.
-- Legacy /api/immogr/discovery, /api/immogr/search, /api/immogr/pilot and /api/immogr/sources return HTTP 410. Legacy source-registry polling and background queue continuation are removed.
+- All legacy /api/immogr source, locality, manual-review, run-history, saved-listing, scorecard, LLM-analysis, discovery, search and pilot endpoints return HTTP 410. Legacy source-registry polling and background queue continuation are removed.
 - PDF files are surfaced as unsupported; the crawler must not pretend they were parsed.
 
 ## Card semantics
