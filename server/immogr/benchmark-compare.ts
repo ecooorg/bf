@@ -1,6 +1,6 @@
 export type BenchmarkTarget = { benchmarkId: string; benchmarkTitle: string };
 export type BenchmarkCard = { id: string; title: string; url: string; description?: string };
-export type BenchmarkMatch = { benchmarkId: string; benchmarkTitle: string; matchedCardId: string | null; matchedCardTitle: string | null; score: number; status: 'matched' | 'missing' };
+export type BenchmarkMatch = { benchmarkId: string; benchmarkTitle: string; matchedCardId: string | null; matchedCardTitle: string | null; matchedCardUrl: string | null; matchedCardEvidence: string | null; score: number; status: 'matched' | 'missing' };
 function normalize(value: string): string {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
     .replace(/ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|apartment|appartement|maien[sä]ss|holiday home|holiday apartment/g, ' ')
@@ -24,7 +24,7 @@ export function compareSourceCardsToBenchmark(targets: readonly BenchmarkTarget[
   const usedTargets = new Set<string>(), usedCards = new Set<string>();
   const assigned = new Map<string, { card: BenchmarkCard; score: number }>();
   for (const candidate of candidates) { if (usedTargets.has(candidate.target.benchmarkId) || usedCards.has(candidate.card.id)) continue; usedTargets.add(candidate.target.benchmarkId); usedCards.add(candidate.card.id); assigned.set(candidate.target.benchmarkId,{card:candidate.card,score:candidate.score}); }
-  const matches = targets.map(target => { const item=assigned.get(target.benchmarkId); return { benchmarkId:target.benchmarkId,benchmarkTitle:target.benchmarkTitle,matchedCardId:item?.card.id||null,matchedCardTitle:item?.card.title||null,score:item?.score||0,status:item?'matched' as const:'missing' as const }; });
+  const matches = targets.map(target => { const item=assigned.get(target.benchmarkId); return { benchmarkId:target.benchmarkId,benchmarkTitle:target.benchmarkTitle,matchedCardId:item?.card.id||null,matchedCardTitle:item?.card.title||null,matchedCardUrl:item?.card.url||null,matchedCardEvidence:item?.card.description||null,score:item?.score||0,status:item?'matched' as const:'missing' as const }; });
   const matchedCount=matches.filter(m=>m.status==='matched').length;
   return { targetCount:targets.length,cardCount:cards.length,matchedCount,recall:targets.length?matchedCount/targets.length:0,matches,extraCards:cards.filter(card=>!usedCards.has(card.id)) };
 }
