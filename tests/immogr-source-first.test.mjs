@@ -181,3 +181,14 @@ Praden Lagerhaus
   assert.ok(entries.some(entry => entry.title === 'Praden'));
   assert.equal(entries.some(entry => entry.title === 'Chur'), false);
 });
+
+test('runtime seed registry is independent and contains catalogue/search entry points, not benchmark detail URLs', async () => {
+  const seeds = JSON.parse(await readFile(new URL('../config/immogr/tschiertschen-source-seeds.json', import.meta.url), 'utf8'));
+  const benchmark = JSON.parse(await readFile(new URL('../config/immogr/tschiertschen-benchmark-targets.json', import.meta.url), 'utf8'));
+  const benchmarkUrls = new Set(benchmark.targets.flatMap(target => target.sourceUrls.map(source => source.url)));
+  assert.ok(seeds.seeds.length >= 10);
+  assert.ok(seeds.seeds.some(source => /ukv$|ukv\/search/i.test(new URL(source.url).pathname)));
+  assert.ok(seeds.seeds.some(source => /duckduckgo/i.test(source.url)));
+  assert.equal(seeds.seeds.some(source => benchmarkUrls.has(source.url)), false);
+  assert.equal(seeds.policy.benchmarkTargetsNotRuntimeInputs, true);
+});
