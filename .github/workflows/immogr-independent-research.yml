@@ -1,15 +1,5 @@
 name: ImmoGR Independent live research
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'server/immogr/**'
-      - 'config/immogr/tschiertschen-source-seeds.json'
-      - 'config/immogr/tschiertschen-benchmark-targets.json'
-      - 'scripts/immogr-independent-benchmark.mjs'
-      - 'package.json'
-      - 'package-lock.json'
-      - '.github/workflows/immogr-independent-research.yml'
   workflow_dispatch:
 jobs:
   live-research:
