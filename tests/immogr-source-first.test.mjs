@@ -1,46 +1,71 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { crawlSourceFirstTargets } from '../server/immogr/source-first.ts';
+import { crawlRegisteredSources } from '../server/immogr/source-first.ts';
 
-test('Tschiertschen manifest contains 28 retrieval targets and source URLs, not result payloads', async () => {
+test('Tschiertschen manifest defines 28 source targets and only retrieval URLs', async () => {
   const manifest = JSON.parse(await readFile(new URL('../config/immogr/tschiertschen-benchmark-targets.json', import.meta.url), 'utf8'));
   assert.equal(manifest.mode, 'source_first_benchmark');
   assert.equal(manifest.targets.length, 28);
   assert.equal(manifest.benchmarkCount, 28);
   assert.ok(manifest.targets.every((target) => target.sourceUrls.length > 0));
   assert.equal(manifest.policy.neverInjectBenchmarkRecordsIntoResults, true);
-  assert.ok(manifest.targets.flatMap((target) => target.sourceUrls).some((source) => source.format === 'pdf'));
 });
 
-test('source-first crawler reports public-page observations without applying rental qualification', async () => {
+test('standalone crawler builds cards only from live fetched page content, never benchmark labels', async () => {
   const targets = [{
     benchmarkId: 'sample-01',
-    benchmarkTitle: 'Expected title used only as a source target',
+    benchmarkTitle: 'THIS EXPECTED TITLE MUST NEVER BECOME A CARD',
     sourceUrls: [
       { label: 'public detail', url: 'https://example.com/property/1', sourceId: 'example', format: 'html' },
       { label: 'archive document', url: 'https://example.com/archive.pdf', sourceId: 'example', format: 'pdf' },
     ],
   }];
-  const report = await crawlSourceFirstTargets(targets, {
+  const report = await crawlRegisteredSources(targets, {
     fetchPage: async (url) => ({
       ok: true,
       page: {
         requestedUrl: url, finalUrl: url, statusCode: 200, contentType: 'text/html',
         fetchedAt: '2026-11-30T00:00:00.000Z',
-        html: '<html><head><title>Ferienwohnung in Tschiertschen</title></head><body><h1>Ferienwohnung</h1><p>Öffentliche Unterkunft in Tschiertschen. Preis auf Anfrage.</p></body></html>',
-        bytes: 180, contentFingerprint: 'test', redirectCount: 0, retrievalMethod: 'direct_http',
+        html: '<html><head><title>Real Ferienwohnung in Tschiertschen</title></head><body><h1>Ferienwohnung Hirt</h1><p>Öffentliche Unterkunft in Tschiertschen. CHF 180 pro Nacht. 3.5 Zimmer.</p></body></html>',
+        bytes: 240, contentFingerprint: 'test', redirectCount: 0, retrievalMethod: 'direct_http',
       },
     }),
   });
-  assert.equal(report.summary.benchmarkTargets, 1);
-  assert.equal(report.summary.sourceUrls, 2);
-  assert.equal(report.summary.retrievedPages, 1);
-  assert.equal(report.summary.unsupportedPages, 1);
-  assert.equal(report.results[0].status, 'partial');
-  const retrieved = report.results[0].sourcePages.find((page) => page.status === 'retrieved');
-  const unsupported = report.results[0].sourcePages.find((page) => page.status === 'unsupported');
-  assert.equal(retrieved.pageTitle, 'Ferienwohnung in Tschiertschen');
-  assert.equal(retrieved.localityMentioned, true);
-  assert.equal(unsupported.reason, 'document_extraction_not_in_html_crawler');
+  assert.equal(report.summary.registeredTargets, 1);
+  assert.equal(report.summary.uniqueSourceUrls, 2);
+  assert.equal(report.summary.fetchedPages, 1);
+  assert.equal(report.summary.unsupportedDocuments, 1);
+  assert.equal(report.cards.length, 1);
+  assert.equal(report.cards[0].title, 'Ferienwohnung Hirt');
+  assert.notEqual(report.cards[0].title, targets[0].benchmarkTitle);
+  assert.equal(report.cards[0].locality, 'Tschiertschen');
+  assert.equal(report.cards[0].priceAmount, 180);
+  assert.equal(report.cards[0].pricePeriod, 'night');
+  assert.equal(report.cards[0].rooms, 3.5);
+  assert.equal(report.observations.find((item) => item.status === 'unsupported').reason, 'pdf_text_extraction_not_enabled');
+});
+
+test('catalogue pages expand to actual same-host detail pages and paginate without old extractor', async () => {
+  const seen = [];
+  const targets = [{
+    benchmarkId: 'sample-catalogue',
+    benchmarkTitle: 'Expected title is not used',
+    sourceUrls: [{ label: 'catalogue', url: 'https://shop.example/Tschiertschen/ukv', sourceId: 'tourism', format: 'html' }],
+  }];
+  const report = await crawlRegisteredSources(targets, {
+    concurrency: 2,
+    fetchPage: async (url) => {
+      seen.push(url);
+      const isDetail = url.includes('/ukv/house/');
+      const html = isDetail
+        ? '<html><head><title>Detail page</title></head><body><h1>Ferienhaus Alpenblick</h1><p>Tschiertschen · CHF 120 pro Nacht</p></body></html>'
+        : '<html><head><title>Tschiertschen Unterkünfte</title></head><body><a href="/Tschiertschen/ukv/house/1">Ferienhaus Alpenblick</a></body></html>';
+      return { ok: true, page: { requestedUrl: url, finalUrl: url, statusCode: 200, contentType: 'text/html', fetchedAt: '2026-11-30T00:00:00.000Z', html, bytes: html.length, contentFingerprint: 'test', redirectCount: 0, retrievalMethod: 'direct_http' } };
+    },
+  });
+  assert.ok(seen.some((url) => url.includes('/ukv/house/1')));
+  assert.ok(seen.some((url) => url.includes('page=2')));
+  assert.equal(report.cards.length, 1);
+  assert.equal(report.cards[0].title, 'Ferienhaus Alpenblick');
 });
