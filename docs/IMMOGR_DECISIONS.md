@@ -160,3 +160,7 @@ Acceptance: tests demonstrate seed-before-homepage queue ordering, locality URL 
 
 ## D-IMMOGR-041 — Discovery implementation and removal of fallback blockers (2026-11-30)
 The D-IMMOGR-040 runtime changes are committed: locality seeds are prioritized over regional/homepage/sitemap entries; templates support locality name, slug and canonical ID; seed timeout exception is 30 seconds; direct workers scale to 32; sparse JS shells may use eligible Jina Reader with retrieval-method diagnostics; direct, Serper and Gemini foreground candidate sources are additive. Provider snippet/URL locality is no longer a rejection rule for source-scoped leads—the fetched page must independently establish locality. No access-control, security or five-fact listing gate is relaxed. CI/live verification remains pending.
+
+
+## D-IMMOGR-042 — Expand verified locality seed coverage (2026-11-30)
+Verified public locality routes added for Flatli and Lookmove (Chur); a regional rental route is added for each; WGZimmer Chur and e-domizil Tschiertschen are configured as discovery seeds. Category scope remains downstream: WGZimmer and holiday-rental destination pages are discovery-only and cannot pass the Search Result classifier. Seed coverage for the remaining registry sources remains open; do not invent route formats.
