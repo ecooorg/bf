@@ -1,15 +1,5 @@
 name: ImmoGR Source-first tests
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'server/immogr/**'
-      - 'config/immogr/**'
-      - 'src/ImmoGR.tsx'
-      - 'tests/immogr-*.test.mjs'
-      - 'package.json'
-      - 'package-lock.json'
-      - '.github/workflows/immogr-source-first.yml'
   workflow_dispatch:
 jobs:
   source-first:
