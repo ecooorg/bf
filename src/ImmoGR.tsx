@@ -430,7 +430,7 @@ export default function ImmoGR() {
       {searching && <p className="immogr-search-progress" role="status">Fetching registered public source pages. Cards show live retrieved pages; price and room details may remain unknown.</p>}
       {liveRunEvents.length > 0 && <details className="immogr-technical-details" data-testid="immogr-live-event-journal"><summary>Search activity · {liveRunEvents.length} updates</summary><ol>{liveRunEvents.map((event,index) => <li key={event.id || index}><strong>{event.eventType.replaceAll('_',' ')}</strong>{event.payload?.sourceName ? ' · ' + String(event.payload.sourceName) : ''}{event.payload?.reason ? ' · ' + String(event.payload.reason) : ''}{event.payload?.candidateCount != null ? ' · ' + String(event.payload.candidateCount) + ' listings' : ''}</li>)}</ol></details>}
       {searchDiagnostics && <details className="immogr-technical-details" data-testid="immogr-search-diagnostics"><summary>Source retrieval diagnostics</summary><pre style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere' }}>{JSON.stringify({ summary: searchDiagnostics, observations: sourceFirstReport?.observations || [] }, null, 2)}</pre></details>}
-      <div className="immogr-results-tools"><button type="button" onClick={() => void downloadSearchDiagnostics()} disabled={diagnosticsDownloading}>{diagnosticsDownloading ? 'Preparing report…' : 'Download logs'}</button></div>
+      <div className="immogr-results-tools"><button type="button" onClick={() => void downloadSearchDiagnostics()} disabled={diagnosticsDownloading}>{diagnosticsDownloading ? 'Preparing report…' : 'Export source report'}</button></div>
     </section>
     <details className="immogr-advanced" hidden>
       <summary>Research tools and source management</summary>
