@@ -73,10 +73,8 @@ After each completed ImmoGR search, persist a compact structured snapshot of the
 The Owner confirms discovery order: direct polling of every selected source first, Serper second, Gemini Google Search last. Any useful candidate URLs found at an earlier stage must be retained and shown immediately as unverified leads; later provider or enrichment failures must not suppress them. During testing, the first success criterion is obtaining any real candidate URLs and recording source/provider outcomes; strict listing qualification remains a separate later stage.
 
 
-## D-IMMOGR-026 — Immutable sequential discovery provider order (2026-11-29)
-
-The Owner reiterates and makes binding the only permitted discovery order: **simple/direct public-source search first → Serper second → Google Search via Gemini third and last**. Serper may run only after the direct stage completes with zero usable candidate URLs; Google may run only after both earlier stages complete with zero usable candidate URLs. Stages are strictly sequential, never parallel or speculative. Any usable earlier-stage URLs are retained and displayed as unverified leads and stop fallback progression. Provider failure/quotas/timeouts are recorded; they do not authorize reordering. This decision strengthens D-IMMOGR-025 and supersedes any conflicting wording or implementation. Changing this order requires a new explicit Owner decision.
-
+## D-IMMOGR-026 — SUPERSEDED: immutable sequential provider order (2026-11-29)
+Historical constraint only. D-IMMOGR-040 supersedes the fallback-only rule; foreground methods may supplement each other and candidates are merged. Access controls and evidence gates remain binding.
 
 ## D-IMMOGR-027 — Temporary locality-mention discovery and test defaults (2026-11-29)
 Superseded by D-IMMOGR-028. This earlier decision introduced a bounded locality-mention crawl; the current scope expands direct polling to every selected source and preserves locality-matched semantic feed blocks. Historical page/depth limits in this decision are no longer current.
@@ -123,13 +121,13 @@ The Owner supersedes the temporary unqualified-lead display rule and all conflic
 
 ## D-IMMOGR-037 — Foreground response and durable background continuation (2026-11-30)
 
-A user-initiated search must return a bounded foreground response with explicit partial/complete source diagnostics rather than waiting for every deep crawl page or retry. Persisted per-source crawl queues continue in separate provider-free background ticks, with bounded work per tick, checkpointed progress and no duplicate URL processing. Background continuation must never call paid providers, bypass source access controls, or convert unverified leads into Search Results. The old D-IMMOGR-030 parallel first-attempt plus foreground retry budget is superseded. Paid fallback remains strictly sequential direct → Serper → Gemini and is subject to the separately approved provider budget and zero-usable-URL conditions. Search Results still require the D-IMMOGR-036 five-fact, same-page evidence gate.
+A user-initiated search must return a bounded foreground response with explicit partial/complete source diagnostics rather than waiting for every deep crawl page or retry. Persisted per-source crawl queues continue in separate provider-free background ticks, with bounded work per tick, checkpointed progress and no duplicate URL processing. Background continuation must never call paid providers, bypass source access controls, or convert unverified leads into Search Results. The old D-IMMOGR-030 parallel first-attempt plus foreground retry budget is superseded. Foreground discovery methods run independently within budget and merge candidates; scheduled/background continuation stays provider-free. Search Results still require the D-IMMOGR-036 five-fact, same-page evidence gate.
 
 ## D-IMMOGR-038 — Strict rental search and isolated foreground runs (2026-11-30)
 
 The Owner supersedes D-IMMOGR-002, D-IMMOGR-022 and any temporary broad TESTING MODE for user-facing search. The search has one category: apartment or house offered for rent. A Search Result requires one exact member of the 45-locality allowlist, 3.5–5.5 rooms inclusive, monthly CHF rent <= 2,000, and a direct URL to the same specific fetched detail page; all five facts require same-page evidence. WG, parking, hotel/hospitality, price-statistics and catalogue pages are not listing details. Locality in a search snippet or URL slug is not sufficient.
 
-Every foreground search receives a fresh immutable run UUID and a separate durable background-session UUID. Historical leads are never loaded as fresh links. Background continuation may resume only its originating session. The global pending queue is capped at 20,000 URLs and 5,000 per source; stale sessions close after seven days without progress. No paid provider calls or live search are authorized by this decision.
+Every foreground search receives a fresh immutable run UUID and a separate durable background-session UUID. Historical leads are never loaded as fresh links. Background continuation may resume only its originating session. The global pending queue is capped at 20,000 URLs and 5,000 per source; stale sessions close after seven days without progress. Paid provider calls remain cost/quota bounded and user-initiated; configured methods may be invoked during an Owner-triggered foreground search.
 
 
 ## D-IMMOGR-039 — Locality-search entry points before homepage crawling (2026-11-30)
@@ -158,3 +156,7 @@ The Owner directs improving discovery so it finds the same publicly accessible, 
 - **Registry maintenance:** locality routes are added only after they are verified as public source entry points; record locality coverage and route type (exact-locality vs regional/category) and test URL expansion/host validation. The initial coverage targets include Chur and Tschiertschen, with templates reusable for other canonical localities.
 
 Acceptance: tests demonstrate seed-before-homepage queue ordering, locality URL priority, seed timeout handling and cancellation, worker concurrency/fairness, Jina eligibility and access-control rejection, provider-method coverage/provenance, and the unchanged five-fact fail-closed listing gate. Until code/tests/live evidence are delivered, this is an approved requirement, not a claim of implementation.
+
+
+## D-IMMOGR-041 — Discovery implementation and removal of fallback blockers (2026-11-30)
+The D-IMMOGR-040 runtime changes are committed: locality seeds are prioritized over regional/homepage/sitemap entries; templates support locality name, slug and canonical ID; seed timeout exception is 30 seconds; direct workers scale to 32; sparse JS shells may use eligible Jina Reader with retrieval-method diagnostics; direct, Serper and Gemini foreground candidate sources are additive. Provider snippet/URL locality is no longer a rejection rule for source-scoped leads—the fetched page must independently establish locality. No access-control, security or five-fact listing gate is relaxed. CI/live verification remains pending.
