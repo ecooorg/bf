@@ -455,7 +455,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
                 if(next.protocol!=='https:'||next.username||next.password||!(nextHost===host||nextHost.endsWith('.'+host)))continue;
                 next.hash='';
                 const nextUrl=next.toString(),nextKey=crawlUrlKey(nextUrl);
-                if(!visited.has(nextKey)&&!visited.has(nextUrl)&&!queue.some((entry)=>crawlUrlKey(entry.url)===nextKey)){queue.push({url:nextUrl,depth:item.depth+1});linksQueued++;}
+                if(!visited.has(nextKey)&&!visited.has(nextUrl)&&!queueKeys.has(nextKey)&&queue.length<5000){queue.push({url:nextUrl,depth:item.depth+1});queueKeys.add(nextKey);linksQueued++;}
               }catch{/* Ignore malformed or out-of-scope links. */}
             }
           }catch(error){if(controller.signal.aborted)queue.unshift(item);failureReason ||= String((error as Error)?.message||error).slice(0,120);if(controller.signal.aborted)break;}
