@@ -1,113 +1,81 @@
 import { fetchImmoGRPage } from './page-fetcher.ts';
-import { parseImmoGRHtml } from './page-parser.ts';
-import { extractImmoGRDeterministicCandidates } from './deterministic-extractor.ts';
-import { classifyImmoGRPage } from './page-classifier.ts';
-import { pageMentionsSelectedLocality } from './discovery-scope.ts';
 
-export type SourceFirstUrl = { label: string; url: string; sourceId: string; format: 'html' | 'pdf' };
-export type SourceFirstTarget = { benchmarkId: string; benchmarkTitle: string; sourceUrls: SourceFirstUrl[] };
-export type SourceFirstResult = {
-  benchmarkId: string;
-  benchmarkTitle: string;
-  status: 'retrieved' | 'partial' | 'blocked' | 'unsupported';
-  sourcePages: Array<Record<string, unknown>>;
-};
+export type RegisteredSource = { label: string; url: string; sourceId: string; format: 'html' | 'pdf' };
+export type RegisteredTarget = { benchmarkId: string; benchmarkTitle: string; sourceUrls: RegisteredSource[] };
+export type SourceCard = { id: string; title: string; url: string; host: string; locality: string | null; priceText: string | null; priceAmount: number | null; currency: string | null; pricePeriod: string | null; rooms: number | null; excerpt: string; sourceId: string; httpStatus: number; fetchedAt: string };
+export type SourceObservation = { requestedUrl: string; finalUrl?: string; sourceId: string; label: string; status: 'retrieved' | 'failed' | 'unsupported'; reason?: string; httpStatus?: number; pageTitle?: string; textLength?: number; discoveredDetailUrls?: number; cardCreated?: boolean };
 
-function safeUrl(value: string): URL | null {
-  try {
-    const url = new URL(value);
-    if (url.protocol !== 'https:' || url.username || url.password || url.port) return null;
-    return url;
-  } catch { return null; }
+function decode(value: string): string {
+  return value.replace(/&nbsp;|&#160;/gi, ' ').replace(/&amp;/gi, '&').replace(/&quot;/gi, '"').replace(/&#39;|&apos;/gi, "'").replace(/&lt;/gi, '<').replace(/&gt;/gi, '>').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
 }
+function visibleText(html: string): string {
+  return decode(html.replace(/<(script|style|noscript|svg|template)[^>]*>[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<br\s*\/?>|<\/(?:p|div|li|h[1-6]|tr|section|article)>/gi, '\n').replace(/<[^>]+>/g, ' ')).replace(/[\t\u00a0 ]+/g, ' ').replace(/ *\n */g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+function pageTitle(html: string): string {
+  const candidates = [html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1], html.match(/<meta\b[^>]*(?:property|name)=["']og:title["'][^>]*content=["']([^"']+)["'][^>]*>/i)?.[1], html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1]];
+  for (const candidate of candidates) { const clean = decode(String(candidate || '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim(); if (clean.length > 2) return clean.slice(0, 180); }
+  return '';
+}
+function linksFrom(html: string, baseUrl: string): string[] {
+  const found = new Set<string>();
+  for (const match of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>/gi)) {
+    try { const url = new URL(decode(match[1]), baseUrl); if (url.protocol === 'https:' && url.hostname === new URL(baseUrl).hostname && /\/ukv\/house\//i.test(url.pathname)) found.add(url.toString()); } catch { /* malformed link */ }
+  }
+  return [...found];
+}
+function isCatalogue(url: string): boolean { const parsed = new URL(url); return /\/Tschiertschen\/ukv\/?$/i.test(parsed.pathname) || /\/ukv\/result\//i.test(parsed.pathname); }
+function localityIn(text: string): string | null {
+  if (/\bTschiertschen\b/i.test(text)) return 'Tschiertschen';
+  if (/\bPraden\b/i.test(text)) return 'Praden';
+  return null;
+}
+function priceFacts(text: string): { priceText: string | null; priceAmount: number | null; currency: string | null; pricePeriod: string | null } {
+  const match = text.match(/(?:CHF|Fr\.?\s*)(\d[\d'’.,]*(?:\.\d{1,2})?)(?:\s*(?:\/|pro\s+)(Nacht|Woche|Monat|Tag|night|week|month))?/i) || text.match(/(\d[\d'’.,]*)\s*CHF(?:\s*(?:\/|pro\s+)(Nacht|Woche|Monat|Tag))?/i);
+  if (!match) return { priceText: null, priceAmount: null, currency: null, pricePeriod: null };
+  const rawAmount = match[1].replace(/[’']/g, '').replace(/,(?=\d{3}\b)/g, '').replace(',', '.');
+  const amount = Number(rawAmount); const periodRaw = match[2] || '';
+  const period = /nacht|night|tag/i.test(periodRaw) ? 'night' : /woche|week/i.test(periodRaw) ? 'week' : /monat|month/i.test(periodRaw) ? 'month' : periodRaw ? 'day' : null;
+  return { priceText: match[0].slice(0, 90), priceAmount: Number.isFinite(amount) ? amount : null, currency: /CHF|Fr/i.test(match[0]) ? 'CHF' : null, pricePeriod: period };
+}
+function roomCount(text: string): number | null { const match = text.match(/(\d+(?:[.,]\d+)?)\s*(?:Zimmer|Zimmerwohnung|rooms?|pi[eè]ces|vani)\b/i); if (!match) return null; const value = Number(match[1].replace(',', '.')); return Number.isFinite(value) ? value : null; }
 
-/**
- * Fetch the explicitly registered public source pages for the Tschiertschen benchmark.
- * This is an observation pass only: it never creates a qualified rental or bypasses
- * the separate long-term-rental admission rules.
- */
-export async function crawlSourceFirstTargets(
-  targets: readonly SourceFirstTarget[],
-  options: { concurrency?: number; timeoutMs?: number; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {},
-): Promise<{ results: SourceFirstResult[]; summary: Record<string, number> }> {
-  const fetchPage = options.fetchPage || fetchImmoGRPage;
-  const tasks = targets.flatMap((target) => target.sourceUrls.map((source) => ({ target, source })));
-  const concurrency = Math.max(1, Math.min(6, Math.floor(options.concurrency || 4)));
-  const timeoutMs = Math.max(3000, Math.min(20000, options.timeoutMs || 12000));
-  const pages = new Map<string, Record<string, unknown>[]>();
-  const hostLastStarted = new Map<string, number>();
-  let cursor = 0;
-  let retrievedPages = 0, failedPages = 0, unsupportedPages = 0, candidatePages = 0, candidateCount = 0, localityMatches = 0;
-  const pause = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
-
+/** Standalone source-first retrieval. No legacy discovery, parser, extractor, provider or qualification pipeline is invoked. */
+export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; signal?: AbortSignal } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; summary: Record<string, number> }> {
+  const unique = new Map<string, { label: string; sourceId: string; format: 'html' | 'pdf' }>();
+  for (const target of targets) for (const source of target.sourceUrls) if (!unique.has(source.url)) unique.set(source.url, { label: source.label, sourceId: source.sourceId, format: source.format });
+  const queue = [...unique.entries()].map(([url, source]) => ({ url, ...source }));
+  const queued = new Set(queue.map(item => item.url));
+  const observations: SourceObservation[] = []; const cards: SourceCard[] = [];
+  const hostLastStarted = new Map<string, number>(); let cursor = 0; let fetched = 0; let failed = 0; let unsupported = 0; let catalogues = 0; let detailLinks = 0;
+  const concurrency = Math.max(1, Math.min(8, Math.floor(options.concurrency || 6))); const timeoutMs = Math.max(4000, Math.min(20000, options.timeoutMs || 14000));
+  const pause = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
   const worker = async () => {
-    while (cursor < tasks.length && !options.signal?.aborted) {
-      const task = tasks[cursor++];
-      const { target, source } = task;
-      const url = safeUrl(source.url);
-      let observation: Record<string, unknown>;
-      if (!url) {
-        failedPages++;
-        observation = { label: source.label, sourceId: source.sourceId, requestedUrl: source.url, status: 'failed', reason: 'unsafe_or_invalid_url' };
-      } else if (source.format !== 'html') {
-        unsupportedPages++;
-        observation = { label: source.label, sourceId: source.sourceId, requestedUrl: source.url, status: 'unsupported', reason: 'document_extraction_not_in_html_crawler' };
-      } else {
-        const host = url.hostname.toLowerCase();
-        const since = Date.now() - (hostLastStarted.get(host) || 0);
-        if (since < 500) await pause(500 - since);
-        hostLastStarted.set(host, Date.now());
-        const fetched = await fetchPage(url.toString(), {
-          allowedHosts: [host], timeoutMs, maxBytes: 1500000, useJinaFallback: true,
-          signal: options.signal,
-        });
-        if (fetched.ok === false) {
-          failedPages++;
-          observation = { label: source.label, sourceId: source.sourceId, requestedUrl: source.url, status: 'failed', reason: fetched.code, httpStatus: fetched.statusCode || null };
-        } else {
-          retrievedPages++;
-          const page = parseImmoGRHtml(fetched.page.html, fetched.page.finalUrl);
-          const localityMatch = pageMentionsSelectedLocality(page.text + ' ' + page.title + ' ' + page.description, ['Tschiertschen', 'Praden']);
-          const extraction = extractImmoGRDeterministicCandidates({
-            page, pageUrl: fetched.page.finalUrl, localities: ['Tschiertschen', 'Praden'],
-            sourceId: source.sourceId, sourceHost: host,
-          });
-          const candidates = Array.isArray(extraction.candidates) ? extraction.candidates : [];
-          if (candidates.length) { candidatePages++; candidateCount += candidates.length; }
-          if (localityMatch) localityMatches++;
-          observation = {
-            label: source.label, sourceId: source.sourceId, requestedUrl: source.url,
-            finalUrl: fetched.page.finalUrl, status: 'retrieved', httpStatus: fetched.page.statusCode,
-            contentType: fetched.page.contentType, retrievalMethod: fetched.page.retrievalMethod || 'direct_http',
-            pageTitle: page.title, pageType: classifyImmoGRPage({ page, pageUrl: fetched.page.finalUrl, localityNames: ['Tschiertschen', 'Praden'] }),
-            localityMentioned: localityMatch, textLength: page.text.length,
-            excerpt: page.text.slice(0, 2600), candidateCount: candidates.length, candidates,
-            observedAt: fetched.page.fetchedAt,
-          };
-        }
+    while (cursor < queue.length && !options.signal?.aborted) {
+      const task = queue[cursor++];
+      if (task.format === 'pdf') { unsupported++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'unsupported', reason: 'pdf_text_extraction_not_enabled' }); continue; }
+      let url: URL; try { url = new URL(task.url); if (url.protocol !== 'https:' || url.username || url.password || url.port) throw new Error('unsafe_url'); } catch { failed++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'failed', reason: 'invalid_or_unsafe_url' }); continue; }
+      const host = url.hostname.toLowerCase(); const wait = 650 - (Date.now() - (hostLastStarted.get(host) || 0)); if (wait > 0) await pause(wait); hostLastStarted.set(host, Date.now());
+      const result = await fetchImmoGRPage(url.toString(), { allowedHosts: [host], timeoutMs, maxBytes: 1_500_000, maxRedirects: 4, respectRobots: true, useJinaFallback: false, signal: options.signal });
+      if (result.ok === false) { failed++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'failed', reason: result.code, httpStatus: result.statusCode }); continue; }
+      fetched++; const html = result.page.html; const text = visibleText(html); const title = pageTitle(html); const finalUrl = result.page.finalUrl;
+      const childLinks = linksFrom(html, finalUrl);
+      const catalog = isCatalogue(finalUrl) || (childLinks.length >= 3 && /unterk[uü]nfte|ferienwohnungen|tschiertschen/i.test(title + ' ' + text.slice(0, 800)));
+      if (catalog) {
+        catalogues++;
+        for (const child of childLinks) if (!queued.has(child)) { queued.add(child); queue.push({ url: child, label: 'Detail page discovered from ' + task.label, sourceId: task.sourceId, format: 'html' }); detailLinks++; }
+        if (/\/Tschiertschen\/ukv\/?$/i.test(new URL(finalUrl).pathname)) for (const pageNo of [2, 3]) { const next = new URL('/Tschiertschen/ukv/result/?page=' + pageNo, finalUrl).toString(); if (!queued.has(next)) { queued.add(next); queue.push({ url: next, label: 'Catalogue page ' + pageNo, sourceId: task.sourceId, format: 'html' }); } }
       }
-      const list = pages.get(target.benchmarkId) || [];
-      list.push(observation);
-      pages.set(target.benchmarkId, list);
+      const facts = priceFacts(text); const rooms = roomCount(text); const locality = localityIn(text);
+      const accommodation = /ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|maien[sä]ss|holiday (?:home|apartment|rental)|vacation rental|appartement|wohnung|haus mieten/i.test(title + ' ' + text.slice(0, 5000));
+      const detailPage = /\/ukv\/house\//i.test(new URL(finalUrl).pathname) || (!catalog && accommodation && title.length > 2);
+      let cardCreated = false;
+      if (detailPage && title) {
+        const id = finalUrl.replace(/#.*$/, '').replace(/\/$/, '');
+        if (!cards.some(card => card.id === id)) { cards.push({ id, title, url: finalUrl, host, locality, ...facts, rooms, excerpt: text.slice(0, 520), sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt }); cardCreated = true; }
+      }
+      observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'retrieved', httpStatus: result.page.statusCode, pageTitle: title || '(no title in fetched HTML)', textLength: text.length, discoveredDetailUrls: childLinks.length, cardCreated });
     }
   };
   await Promise.all(Array.from({ length: concurrency }, () => worker()));
-  const results: SourceFirstResult[] = targets.map((target) => {
-    const sourcePages = pages.get(target.benchmarkId) || [];
-    const successCount = sourcePages.filter((page) => page.status === 'retrieved').length;
-    const unsupportedCount = sourcePages.filter((page) => page.status === 'unsupported').length;
-    const status: SourceFirstResult['status'] = successCount && sourcePages.some((page) => page.status !== 'retrieved')
-      ? 'partial' : successCount ? 'retrieved' : unsupportedCount === sourcePages.length ? 'unsupported' : 'blocked';
-    return { benchmarkId: target.benchmarkId, benchmarkTitle: target.benchmarkTitle, status, sourcePages };
-  });
-  return {
-    results,
-    summary: {
-      benchmarkTargets: targets.length, sourceUrls: tasks.length, retrievedPages, failedPages,
-      unsupportedPages, candidatePages, extractedCandidates: candidateCount, localityMatchedPages: localityMatches,
-      completedTargets: results.filter((item) => item.status === 'retrieved').length,
-      partialTargets: results.filter((item) => item.status === 'partial').length,
-      blockedTargets: results.filter((item) => item.status === 'blocked').length,
-    },
-  };
+  return { cards, observations, summary: { registeredTargets: targets.length, uniqueSourceUrls: unique.size, attemptedUrls: observations.length, fetchedPages: fetched, failedPages: failed, unsupportedDocuments: unsupported, cataloguesExpanded: catalogues, discoveredDetailUrls: detailLinks, sourceCards: cards.length } };
 }
