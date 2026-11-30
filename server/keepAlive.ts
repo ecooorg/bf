@@ -3,7 +3,7 @@
  *
  * Strategy:
  *  - schedule the *next* ping on a hard timer (10–12 min), never blocked by a hung visit;
- *  - each visit has a short AbortSignal timeout so /api/health cannot stall the loop;
+ *  - each visit has a short AbortSignal timeout so the public liveness endpoint /health cannot stall the loop;
  *  - first ping 20–60s after boot;
  *  - on failure, retry in 30–60s without postponing the regular cadence forever;
  *  - log every success/failure so Render logs prove the pinger is alive.
@@ -103,7 +103,7 @@ export function startKeepAlive(options: { onScheduledVisit?: () => Promise<void>
     const home = `${baseUrl}/`;
     const started = Date.now();
     try {
-      const health = await request('/api/health', 'api', home, budget.signal);
+      const health = await request('/health', 'api', home, budget.signal);
       if (health.status >= 500) {
         console.warn(`[KeepAlive] health HTTP ${health.status}`);
         return false;

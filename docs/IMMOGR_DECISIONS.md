@@ -107,3 +107,7 @@ The Owner authorizes replacing the KeepAlive's health-only visit with a bounded 
 
 ## D-IMMOGR-033 — Bound sitemap expansion and isolate the stalled session (2026-11-30)
 Sitemap URL expansion is capped at 5,000 queued URLs per source checkpoint, deduplicated by canonical URL in a Set, prioritized toward selected locality names, and yields to the event loop every 250 sitemap entries. The known stalled session 5e19c6d4-4459-4f73-b5c6-6b915fef59dc is deactivated and its persisted queue cleared by migration 051.
+
+
+## D-IMMOGR-034 — KeepAlive liveness and scheduled source coverage (2026-11-30)
+KeepAlive first checks the dedicated public `/health` liveness endpoint, then performs the Chur/Tschiertschen provider-free source probe on its 10–12 minute cadence. Render's platform health-check path should be `/health` (liveness only, not database readiness); it must remain independent of the scheduled crawl so a slow source cannot mask a dead process or cause restarts for transient database readiness failures.
