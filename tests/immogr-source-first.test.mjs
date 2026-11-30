@@ -129,18 +129,21 @@ test('benchmark comparison is post-search matching only and reports misses plus 
     { benchmarkId: 'ref-1', benchmarkTitle: 'Ferienhaus Montalin' },
     { benchmarkId: 'ref-2', benchmarkTitle: 'Ferienwohnung Speranza' },
     { benchmarkId: 'ref-3', benchmarkTitle: 'Ferienwohnung Bazar' },
+    { benchmarkId: 'ref-4', benchmarkTitle: 'Ferienwohnung Held' },
   ];
   const cards = [
     { id: 'live-1', title: 'Montalin', url: 'https://actual.example/montalin' },
     { id: 'live-2', title: 'Ferienwohnung Speranza', url: 'https://actual.example/speranza' },
+    { id: 'pdf-row', title: 'Bächli', description: 'Bächli Simon Held-Fili address in Tschiertschen', url: 'https://actual.example/brochure.pdf' },
     { id: 'extra', title: 'Unlisted Apartment', url: 'https://actual.example/extra' },
   ];
   const comparison = compareSourceCardsToBenchmark(targets, cards);
-  assert.equal(comparison.matchedCount, 2);
-  assert.equal(comparison.recall, 2 / 3);
+  assert.equal(comparison.matchedCount, 3);
+  assert.equal(comparison.recall, 3 / 4);
   assert.equal(comparison.matches.find(x => x.benchmarkId === 'ref-3').status, 'missing');
+  assert.equal(comparison.matches.find(x => x.benchmarkId === 'ref-4').matchedCardTitle, 'Bächli');
   assert.equal(comparison.extraCards[0].id, 'extra');
-  assert.equal(cards.length, 3, 'comparison does not mutate or create crawler cards');
+  assert.equal(cards.length, 4, 'comparison does not mutate or create crawler cards');
 });
 
 test('PDF brochure parser derives records from the locality section, not benchmark target input', () => {
