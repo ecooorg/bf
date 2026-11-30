@@ -30,7 +30,7 @@ function localityIn(text: string): string | null {
   return null;
 }
 function priceFacts(text: string): { priceText: string | null; priceAmount: number | null; currency: string | null; pricePeriod: string | null } {
-  const match = text.match(/(?:CHF|Fr\.?\s*)(\d[\d'’.,]*(?:\.\d{1,2})?)(?:\s*(?:\/|pro\s+)(Nacht|Woche|Monat|Tag|night|week|month))?/i) || text.match(/(\d[\d'’.,]*)\s*CHF(?:\s*(?:\/|pro\s+)(Nacht|Woche|Monat|Tag))?/i);
+  const match = text.match(/(?:CHF|Fr)[^0-9]{0,3}(\d[\d'’.,]*)(?:\s*(?:\/|pro\s+)(Nacht|Woche|Monat|Tag|night|week|month))?/i) || text.match(/(\d[\d'’.,]*)\s*CHF(?:\s*(?:\/|pro\s+)(Nacht|Woche|Monat|Tag))?/i);
   if (!match) return { priceText: null, priceAmount: null, currency: null, pricePeriod: null };
   const rawAmount = match[1].replace(/[’']/g, '').replace(/,(?=\d{3}\b)/g, '').replace(',', '.');
   const amount = Number(rawAmount); const periodRaw = match[2] || '';
