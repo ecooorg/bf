@@ -1071,7 +1071,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         );
         const pageText = [parsedPage.title, parsedPage.description, parsedPage.text, ...(parsedPage.metadata || []).map((item) => item.quote), ...(parsedPage.microdata || []).map((item) => item.quote), 'STRUCTURED DATA JSON-LD:', JSON.stringify(parsedPage.jsonLd).slice(0,12000)].filter(Boolean).join('\\n').slice(0,30000);
         const deterministicRaw = extractImmoGRDeterministicCandidates({ page: parsedPage, pageUrl: page.finalUrl, localities: selectedLocalityNames, allowedLinks: parsedPage.links.map((item) => item.url), sourceId: source.id, sourceHost });
-        let analysis: any = normalizeImmoGRListingAnalysis(deterministicRaw, {
+        let analysis: any = normalizeImmoGRListingAnalysis({...deterministicRaw,pageType}, {
           pageUrl: page.finalUrl, sourceHost, pageText, category: extractionCategory,
           localities: IMMOGR_LOCALITIES.filter((item) => localityIds.includes(item.id)).map((item) => ({ id: item.id, name: item.name })),
           allowedLinks: parsedPage.links.map((item) => item.url),
@@ -1080,7 +1080,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const methodByUrl = new Map<string, string>((deterministicRaw.candidates as any[] || []).map((item) => [String(item.url || page.finalUrl), String(item.extractionMethod || 'deterministic_parser')]));
         analysis.candidates = analysis.candidates.map((item: any) => ({ ...item, extractionMethod: methodByUrl.get(item.url) || 'deterministic_parser' }));
         const deterministicHasQualified = analysis.candidates.some((item: any) => item.qualification === 'qualified_candidate');
-        const deterministicNeedsInterpretation = analysis.pageType !== 'login_gate' && (analysis.candidates.length === 0 || analysis.candidates.some((item: any) => item.qualification === 'needs_review'));
+        const deterministicNeedsInterpretation = pageType === 'listing_detail' && (analysis.candidates.length === 0 || analysis.candidates.some((item: any) => item.qualification !== 'qualified_candidate' && (item.propertyType === 'unknown' || item.rooms == null || item.localityId == null || item.priceAmount == null || item.currency == null || item.pricePeriod === 'unknown' || !item.rentalOffer || !item.url || item.reasons?.some((reason: string) => reason.includes('Separate exact page evidence')))));
         if (!deterministicHasQualified && deterministicNeedsInterpretation && searchClient && searchModels.length) {
           const prompt = buildImmoGRListingPrompt({ pageUrl: page.finalUrl, pageTitle: parsedPage.title, category: extractionCategory, localityNames: selectedLocalityNames, pageText, links: parsedPage.links });
           let modelAnalysis: any = null;
@@ -1097,7 +1097,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
               if (!output) output = (response?.candidates?.[0]?.content?.parts || []).map((part: any) => typeof part?.text === 'string' ? part.text : '').join('');
               const raw = parseImmoGRModelJson(output);
               if (!raw) continue;
-              modelAnalysis = normalizeImmoGRListingAnalysis(raw, {
+              modelAnalysis = normalizeImmoGRListingAnalysis({...raw,pageType}, {
                 pageUrl: page.finalUrl, sourceHost, pageText, category: extractionCategory,
                 localities: IMMOGR_LOCALITIES.filter((item) => localityIds.includes(item.id)).map((item) => ({ id: item.id, name: item.name })),
                 allowedLinks: parsedPage.links.map((item) => item.url),

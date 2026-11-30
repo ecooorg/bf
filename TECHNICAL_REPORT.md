@@ -1,3 +1,10 @@
+## C132 — P132.4q
+- **SECURITY/QUALIFICATION:** The independent page classifier is now authoritative for deterministic and LLM normalization. Model output cannot relabel catalogue pages as listing details.
+- **PIPELINE:** Model interpretation is considered only for detail pages with missing facts/evidence; clear hard failures do not trigger extra model calls.
+- **FIX:** Removed title presence as an undocumented sixth admission condition.
+- **VERSION:** 132.4q.
+- **PENDING:** Core CI and exact Render deployment verification.
+
 ## C132 — P132.4p
 - **SCHEMA FIX:** Migration 057 extends `immogr_listings.qualification_state` CHECK to allow `qualified_candidate`, the exact state used by the strict normalizer and public result query.
 - **TEST:** Added migration contract regression coverage.

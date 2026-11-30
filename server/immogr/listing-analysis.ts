@@ -184,7 +184,7 @@ export function normalizeImmoGRListingAnalysis(raw: Record<string, unknown>, con
    if (!priceAllowed) reasons.push('Monthly CHF rent must be explicitly evidenced and no higher than CHF 2,000.');
    if (!url || url !== context.pageUrl || pageType !== 'listing_detail') reasons.push('The fetched page itself must be the specific property detail URL.');
    if (!evidenceComplete) reasons.push('Separate exact page evidence is required for every mandatory field.');
-   if (rentalOffer && propertyKindAllowed && roomsAllowed && locality && priceAllowed && title && url === context.pageUrl && pageType === 'listing_detail' && evidenceComplete) qualification = 'qualified_candidate';
+   if (rentalOffer && propertyKindAllowed && roomsAllowed && locality && priceAllowed && url === context.pageUrl && pageType === 'listing_detail' && evidenceComplete) qualification = 'qualified_candidate';
    else qualification = 'rejected';
   }
   if (!evidence.length) { qualification = 'rejected'; reasons.push('No source quotations survived evidence validation.'); }

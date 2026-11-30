@@ -1,3 +1,8 @@
+## C132 — P132.4q: bind qualification to deterministic page classification
+- The normalizer now receives the independently classified page type for both deterministic and model extraction; a model cannot promote a catalogue by returning `listing_detail`.
+- The LLM interpretation fallback is restricted to actual detail pages with missing mandatory facts/evidence; it does not run on catalogue pages or already disproven over-budget/out-of-range candidates.
+- Listing title is no longer a hidden admission condition; only the five owner-approved facts gate publication.
+
 ## C132 — P132.4p: align database qualification-state constraint
 - Added the missing `qualified_candidate` state to the database CHECK constraint; without it, valid strict-gate candidates could fail at persistence even after passing extraction.
 

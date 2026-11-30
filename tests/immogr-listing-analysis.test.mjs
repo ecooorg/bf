@@ -38,6 +38,11 @@ test('weekly prices and rents above CHF 2,000 are rejected', () => {
   assert.equal(result.candidates[0].qualification, 'rejected');
  }
 });
+test('listing title is not a mandatory admission condition', () => {
+ const candidate = { ...good.candidates[0], title: '', evidence: good.candidates[0].evidence.filter(item=>item.field!=='title') };
+ const result = normalizeImmoGRListingAnalysis({ ...good, candidates:[candidate] }, { pageUrl, sourceHost:'portal.example.ch', pageText, category:'direct_rental', localities, allowedLinks:[] });
+ assert.equal(result.candidates[0].qualification, 'qualified_candidate');
+});
 test('owner identity and direct contact are not admission gates', () => {
  const candidate = { ...good.candidates[0], ownerClass: 'agency', directContact: 'platform_message' };
  const result = normalizeImmoGRListingAnalysis({ pageType: 'listing_detail', candidates: [candidate] }, { pageUrl, sourceHost: 'portal.example.ch', pageText, category: 'private_owner_prospect', localities, allowedLinks: [] });
