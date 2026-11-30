@@ -38,7 +38,9 @@ test('source-first crawler reports public-page observations without applying ren
   assert.equal(report.summary.retrievedPages, 1);
   assert.equal(report.summary.unsupportedPages, 1);
   assert.equal(report.results[0].status, 'partial');
-  assert.equal(report.results[0].sourcePages[0].pageTitle, 'Ferienwohnung in Tschiertschen');
-  assert.equal(report.results[0].sourcePages[0].localityMentioned, true);
-  assert.equal(report.results[0].sourcePages[1].reason, 'document_extraction_not_in_html_crawler');
+  const retrieved = report.results[0].sourcePages.find((page) => page.status === 'retrieved');
+  const unsupported = report.results[0].sourcePages.find((page) => page.status === 'unsupported');
+  assert.equal(retrieved.pageTitle, 'Ferienwohnung in Tschiertschen');
+  assert.equal(retrieved.localityMentioned, true);
+  assert.equal(unsupported.reason, 'document_extraction_not_in_html_crawler');
 });
