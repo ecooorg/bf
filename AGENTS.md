@@ -38,6 +38,7 @@ The Owner has explicitly ordered full retirement of the previous foreground Immo
 - Each card must be built from the actual title/text/URL of a page fetched during the current run. Benchmark labels are matching references only and must never become card titles or fabricated results.
 - Show retrieved property-detail pages even when price, period, rooms, availability or rental term are unknown. These unknowns are data, not rejection conditions.
 - The only initial source set is the 28-object benchmark manifest and the exact source URLs recorded there. Catalogue pages may expand to same-host detail pages and pagination. Do not add unrelated sources without a new explicit Owner decision.
+- Do not load or consult config/immogr/sources.json in the active foreground runtime. The former 40-source registry is retired for this search.
 - Keep per-URL retrieval status visible. Do not call a blocked, failed, unsupported or non-property page a listing. Never bypass access controls.
 - Existing historical discovery sessions and legacy tables remain untouched and must not be resumed or queried by the new search.
 
