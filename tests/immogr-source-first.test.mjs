@@ -87,3 +87,22 @@ test('detail-page language variants and fragment links collapse to one fetched c
   assert.equal(requested.length, 1);
   assert.equal(report.cards.length, 1);
 });
+test('same named accommodation from two registered hosts is represented by one card', async () => {
+  const targets = [{
+    benchmarkId: 'cross-source-duplicate',
+    benchmarkTitle: 'Reference title',
+    sourceUrls: [
+      { label: 'tourism detail', url: 'https://tourism.example/Tschiertschen/ukv/house/1', sourceId: 'tourism', format: 'html' },
+      { label: 'owner page', url: 'https://owner.example/montalin', sourceId: 'owner', format: 'html' },
+    ],
+  }];
+  const report = await crawlRegisteredSources(targets, {
+    fetchPage: async (url) => {
+      const html = '<html><body><h1>' + (url.includes('tourism') ? 'Ferienhaus Montalin' : 'Montalin') + '</h1><p>Tschiertschen · CHF 190 pro Nacht</p></body></html>';
+      return { ok: true, page: { requestedUrl: url, finalUrl: url, statusCode: 200, contentType: 'text/html', fetchedAt: '2026-11-30T00:00:00.000Z', html, bytes: html.length, contentFingerprint: 'test', redirectCount: 0, retrievalMethod: 'direct_http' } };
+    },
+  });
+  assert.equal(report.summary.fetchedPages, 2);
+  assert.equal(report.cards.length, 1);
+  assert.equal(report.cards[0].title, 'Ferienhaus Montalin');
+});
