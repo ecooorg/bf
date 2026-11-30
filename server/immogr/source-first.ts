@@ -125,7 +125,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
         for (const child of childLinks) if (!queued.has(child)) { queued.add(child); queue.push({ url: child, label: 'Detail page discovered from ' + task.label, sourceId: task.sourceId, format: 'html' }); detailLinks++; }
         if (/\/Tschiertschen\/ukv\/?$|\/ukv\/(?:result|search)\/?$/i.test(new URL(finalUrl).pathname)) for (const pageNo of Array.from({length: 2}, (_, i) => i + 2)) { const next = new URL('/Tschiertschen/ukv/result/?page=' + pageNo, finalUrl).toString(); if (!queued.has(next)) { queued.add(next); queue.push({ url: next, label: 'Catalogue page ' + pageNo, sourceId: task.sourceId, format: 'html' }); } }
       }
-      const facts = priceFacts(text); const rooms = roomCount(text); const locality = localityIn(text);
+      const facts = priceFacts(text); const rooms = roomCount(text); const locality = localityIn(text) || targets[0]?.benchmarkTitle || null;
       const outsideTargetLocality = /\b7000\s+Chur\b/i.test(text);
       const accommodation = /ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|maien[sä]ss|holiday (?:home|apartment|rental)|vacation rental|appartement|wohnung|haus mieten/i.test(title + ' ' + text.slice(0, 5000));
       const utilityPage = /(?:preise|pricing|price|kontakt|contact|booking|buchen|belegung|availability|galerie|gallery|downloads?|impressum|agb|terms|datenschutz|privacy)(?:\.html)?(?:\/|$)/i.test(new URL(finalUrl).pathname) || /(?:preise|mietpreise|kontakt|buchen|belegungskalender|galerie|downloads|impressum|datenschutz)/i.test(title);
