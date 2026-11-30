@@ -401,7 +401,8 @@ test('legacy snapshot backfills are archived as discovery leads, never published
  assert.match(sql,/INSERT INTO immogr_discovery_leads/);
  assert.match(sql,/historical_snapshot_import/);
  assert.match(sql,/'historical_snapshot_import','unverified'/);
- assert.match(sql,/DELETE FROM immogr_listings/);
+ assert.match(sql,/UPDATE immogr_listings/);
+ assert.match(sql,/qualification_state='rejected'/);
 });
 
 test('ImmoGR migration retires saved catalogue false positives and feed excludes rejected records', () => {

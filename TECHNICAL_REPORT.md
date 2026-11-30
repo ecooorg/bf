@@ -1,3 +1,8 @@
+## C132 — P132.4o
+- **MIGRATION:** Historical snapshot imports are copied to `immogr_discovery_leads` as unverified leads; source placeholder rows are marked rejected (not deleted) to preserve event/review foreign-key history. Invalid locality IDs are nulled before insert.
+- **VERSION:** 132.4o.
+- **PENDING:** Core CI and production migration/deploy verification.
+
 ## C132 — P132.4n
 - **FIX:** Added French and Italian room-unit support to evidence verification so extracted room counts are not silently discarded.
 - **VERSION:** 132.4n.

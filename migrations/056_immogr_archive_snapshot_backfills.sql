@@ -19,11 +19,14 @@ WITH snapshot_backfills AS (
 )
 INSERT INTO immogr_discovery_leads
   (run_id,discovery_request_id,source_id,canonical_url,page_title,snippet,locality_id,discovery_stage,status)
-SELECT last_run_id,last_run_id,discovery_source_id,canonical_url,page_title,snippet,locality_id,'historical_snapshot_import','unverified'
+SELECT last_run_id,last_run_id,discovery_source_id,canonical_url,page_title,snippet,
+       CASE WHEN EXISTS (SELECT 1 FROM immogr_localities loc WHERE loc.locality_id=snapshot_backfills.locality_id) THEN locality_id ELSE NULL END,
+       'historical_snapshot_import','unverified'
 FROM snapshot_backfills
 ON CONFLICT (discovery_request_id,canonical_url) DO NOTHING;
 
-DELETE FROM immogr_listings l
+UPDATE immogr_listings l
+SET qualification_state='rejected', updated_at=now()
 WHERE l.qualification_state='needs_review'
   AND l.last_run_id IS NOT NULL
   AND l.property_type='unknown'

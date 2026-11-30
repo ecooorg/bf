@@ -1,3 +1,6 @@
+## C132 — P132.4o: make historical discovery archival FK-safe
+- Legacy snapshot leads are copied to the unverified discovery queue; the original placeholder listing rows are marked rejected rather than deleted, preserving foreign-key audit history.
+
 ## C132 — P132.4n: complete multilingual room evidence and version alignment
 - Room evidence validation now recognizes French `pièces` and Italian `locali`, matching the deterministic extractor's localized room parsing.
 
