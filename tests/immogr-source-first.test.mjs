@@ -113,7 +113,7 @@ test('independent source registry does not contain benchmark target titles or de
   const registry = JSON.parse(await readFile(new URL('../config/immogr/tschiertschen-source-seeds.json', import.meta.url), 'utf8'));
   assert.equal(registry.policy.benchmarkTargetsNotRuntimeInputs, true);
   assert.ok(registry.seeds.length >= 5);
-  assert.ok(registry.seeds.every(seed => !/\\/ukv\\/house\\//i.test(seed.url)));
+  assert.ok(registry.seeds.every(seed => !/\/ukv\/house\//i.test(seed.url)));
 });
 test('utility pages such as booking and pricing are not turned into cards', async () => {
   const pages = ['https://owner.example/pricing.html','https://owner.example/booking.html','https://owner.example/contact.html'];
