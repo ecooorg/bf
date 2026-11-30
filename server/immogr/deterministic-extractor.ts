@@ -45,7 +45,7 @@ function textCandidate(page: ParsedHtmlPage, pageUrl: string, localities: string
   const rent = /(?:CHF|Fr\.?|EUR|€)\s*([0-9][0-9'’.,\s]{0,12})\s*(?:\/\s*|pro\s+|per\s+|par\s+|al\s+|a\s+)?(monat(?:lich)?|month(?:ly)?|mois|mese|mensile|woche|week|semaine|settimana|nacht|night|nuit|notte|saison|season)\b/iu.exec(body);
   const property = /(wohnung|apartment|flat|appartement|appartamento|haus|house|maison|casa|chalet|zimmer|room|camera)\b/iu.exec(body);
   const availability = /(frei\s+ab|verfügbar\s+ab|available\s+from|ab\s+sofort|sofort\s+verfügbar|disponible\s+dès|libre\s+dès|disponibile\s+dal|libero\s+da)[^.!?]{0,90}/iu.exec(body);
-  const rentalOfferMatch = /miet|vermiet|zu\s+vermieten|rent|rental|to\s+let|for\s+rent|à\s+louer|a\s+louer|affitto|locazione/iu.exec(body);
+  const rentalOfferMatch = /(?:\b(?:miet\w*|vermiet\w*|rent(?:al)?|affitto|locazione)\b|\bto\s+let\b|\bfor\s+rent\b|\bzu\s+vermieten\b|à\s+louer|a\s+louer)/iu.exec(body);
   const privateOwner = /(von\s+privat|privatvermieter|private\s+owner|private\s+landlord|privater\s+vermieter|propriétaire\s+privé|proprietario\s+privato|da\s+privato|directement\s+du\s+propriétaire)/iu.exec(body);
   const contact = /(kontaktformular|contact\s+form|nachricht\s+senden|message\s+seller|formulaire\s+de\s+contact|contatta|contacter|scrivi\s+al\s+venditore)/iu.exec(body);
   const title = page.title || (property ? snippetAround(body,property.index,property[0].length) : '');
@@ -97,7 +97,7 @@ function microdataCandidate(page: ParsedHtmlPage, pageUrl: string): RawCandidate
   const period=/month|monthly|monat|mois|mese|mensile|p1m/i.test(unit)?'month':/week|weekly|woche|semaine|settimana|p1w/i.test(unit)?'week':/night|nightly|nacht|nuit|notte|p1n/i.test(unit)?'night':/season|saison/i.test(unit)?'season':'unknown';
   const availability=asText(availabilityEntry?.value);
   const rooms=normalizeNumber(roomsEntry?.value),area=normalizeNumber(areaEntry?.value);
-  const rentalOfferMatch=/miet|vermiet|zu\s+vermieten|rent|rental|to\s+let|for\s+rent|à\s+louer|a\s+louer|affitto|locazione/iu.exec(body);
+  const rentalOfferMatch=/(?:\b(?:miet\w*|vermiet\w*|rent(?:al)?|affitto|locazione)\b|\bto\s+let\b|\bfor\s+rent\b|\bzu\s+vermieten\b|à\s+louer|a\s+louer)/iu.exec(body);
   const ownerMatch=/(von\s+privat|privatvermieter|private\s+owner|private\s+landlord|privater\s+vermieter|propriétaire\s+privé|proprietario\s+privato|da\s+privato|directement\s+du\s+propriétaire)/iu.exec(body);
   const contactMatch=/(kontaktformular|contact\s+form|nachricht\s+senden|message\s+seller|formulaire\s+de\s+contact|contatta|contacter|scrivi\s+al\s+venditore)/iu.exec(body);
   if(!name||(!locality&&amount===null&&propertyType==='unknown'))return null;
@@ -197,7 +197,7 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     const floor = asRecord(property.floorSize) || asRecord(property.floorArea);
     const area = normalizeNumber(first(floor?.value,property.floorSize,property.floorArea));
     const ownerText = asText(first(property.description,item.description)) + ' ' + input.page.text;
-    const rentalOfferMatch=/miet|vermiet|zu\s+vermieten|rent|rental|to\s+let|for\s+rent|à\s+louer|a\s+louer|affitto|locazione/iu.exec([name,ownerText].join(' '));
+    const rentalOfferMatch=/(?:\b(?:miet\w*|vermiet\w*|rent(?:al)?|affitto|locazione)\b|\bto\s+let\b|\bfor\s+rent\b|\bzu\s+vermieten\b|à\s+louer|a\s+louer)/iu.exec([name,ownerText].join(' '));
     const ownerMatch = /(von\s+privat|privatvermieter|private\s+owner|private\s+landlord|privater\s+vermieter)/i.exec(ownerText);
     const contactMatch = /(kontaktformular|contact\s+form|nachricht\s+senden|message\s+seller)/i.exec(input.page.text);
     const propertyJson = JSON.stringify(property);

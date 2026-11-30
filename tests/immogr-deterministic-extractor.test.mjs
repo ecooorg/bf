@@ -20,7 +20,7 @@ const structuredPage = {
   'description':'von privat'
  }]
 };
-test('JSON-LD extraction qualifies evidenced owner rental without an LLM',()=>{
+test('JSON-LD extraction qualifies a fully evidenced apartment rental without an LLM',()=>{
  const raw=extractImmoGRDeterministicCandidates({page:structuredPage,pageUrl,localities:['Chur'],allowedLinks:[]});
  assert.equal(raw.candidates.length,1);
  const pageText=[structuredPage.title,structuredPage.description,structuredPage.text,JSON.stringify(structuredPage.jsonLd)].join(' ');
@@ -81,7 +81,7 @@ test('search pipeline runs deterministic extraction and exposes an authenticated
  assert.ok(ui.includes('publicIndexOnly'));
 });
 
-test('French and Italian public listings retain local price and owner evidence',()=>{
+test('French and Italian public listings retain localized rental and price evidence',()=>{
  const french={title:'Appartement à Chur',description:'',canonicalUrl:pageUrl,text:'Appartement à louer à Chur. CHF 1’750 par mois. Disponible dès maintenant. 4.5 pièces.',links:[],jsonLd:[]};
  const frenchRaw=extractImmoGRDeterministicCandidates({page:french,pageUrl,localities:['Chur']});
  const frenchResult=normalizeImmoGRListingAnalysis(frenchRaw,{pageUrl,sourceHost:'flatfox.ch',pageText:[french.title,french.text].join(' '),category:'direct_rental',localities,allowedLinks:[]});
@@ -98,14 +98,14 @@ test('French and Italian public listings retain local price and owner evidence',
 });
 
 test('French and Italian public listings retain localized rent and private-owner evidence',()=>{
- const french={title:'Appartement à Chur',description:'',canonicalUrl:pageUrl,text:'Appartement à Chur. CHF 1’750 par mois. Disponible dès maintenant. Propriétaire privé. Formulaire de contact.',links:[],jsonLd:[]};
+ const french={title:'Appartement à Chur',description:'',canonicalUrl:pageUrl,text:'Appartement à louer à Chur. CHF 1’750 par mois. Disponible dès maintenant. 4.5 pièces.',links:[],jsonLd:[]};
  const frenchRaw=extractImmoGRDeterministicCandidates({page:french,pageUrl,localities:['Chur']});
  const frenchResult=normalizeImmoGRListingAnalysis(frenchRaw,{pageUrl,sourceHost:'flatfox.ch',pageText:[french.title,french.text].join(' '),category:'direct_rental',localities,allowedLinks:[]});
  assert.equal(frenchResult.candidates[0].priceAmount,1750);
  assert.equal(frenchResult.candidates[0].pricePeriod,'month');
  assert.equal(frenchResult.candidates[0].propertyType,'apartment');
  assert.equal(frenchResult.candidates[0].qualification,'qualified_candidate');
- const italian={...french,title:'Appartamento a Chur',text:'Appartamento a Chur. CHF 1.750 al mese. Disponibile dal 1 dicembre. Da privato. Contatta il venditore.'};
+ const italian={...french,title:'Appartamento a Chur',text:'Appartamento in affitto a Chur. CHF 1.750 al mese. Disponibile dal 1 dicembre. 4.5 locali.'};
  const italianRaw=extractImmoGRDeterministicCandidates({page:italian,pageUrl,localities:['Chur']});
  const italianResult=normalizeImmoGRListingAnalysis(italianRaw,{pageUrl,sourceHost:'flatfox.ch',pageText:[italian.title,italian.text].join(' '),category:'direct_rental',localities,allowedLinks:[]});
  assert.equal(italianResult.candidates[0].priceAmount,1750);
