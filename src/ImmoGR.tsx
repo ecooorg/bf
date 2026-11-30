@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, type CSSProperties } from 'react';
 
 type SourceCard = {
   id: string; title: string; url: string; host: string; locality: string | null;
@@ -33,11 +33,11 @@ const LOCALITIES = [
   ['sils-im-domleschg','Sils im Domleschg'],['st-peter','St. Peter'],['summaprada','Summaprada'],
   ['thusis','Thusis'],['valbella','Valbella'],
 ] as const;
-const cardStyle: React.CSSProperties = {
+const cardStyle: CSSProperties = {
   border: '1px solid #29435f', borderRadius: 10, background: '#0d1b2c', padding: 11,
   minWidth: 0, overflow: 'hidden',
 };
-const chipStyle: React.CSSProperties = {
+const chipStyle: CSSProperties = {
   display: 'inline-block', background: '#172b41', borderRadius: 5, padding: '3px 6px',
   fontSize: 11, color: '#c6d8ea', marginRight: 4, marginBottom: 4,
 };
@@ -101,7 +101,7 @@ export default function ImmoGR() {
             <a href={card.url} target="_blank" rel="noopener noreferrer" style={{ color: '#f1f6ff', textDecoration: 'none' }}>{card.title}</a>
           </h3>
           <div style={{ marginBottom: 4 }}>
-            <span style={chipStyle}>{card.locality || localityName}</span>
+            <span style={chipStyle}>{card.locality || 'Местоположение не извлечено'}</span>
             <span style={chipStyle}>{card.priceText || 'Цена не указана'}</span>
             <span style={chipStyle}>{card.rooms == null ? 'Комнаты —' : card.rooms + ' Zimmer'}</span>
           </div>
