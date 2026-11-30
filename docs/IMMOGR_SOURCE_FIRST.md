@@ -26,4 +26,4 @@ A benchmark match is an evaluation signal, not proof of an exact object identity
 
 A card is a candidate supported by public page content retrieved during this run. It is not a claim of long-term rental availability, current vacancy, private ownership, or qualification. The crawler does not require monthly price, room count, rental period, owner identity, or a long-term lease in order to discover a candidate.
 
-A successful build, HTTP 200, or number of fetched pages is not proof of benchmark coverage. Per-URL observations and the post-run comparison are the acceptance evidence.
+A focused test workflow runs source-first contracts and production build. A separate live-research workflow performs an independent crawl on source/registry changes and uploads a JSON artifact containing per-URL observations, cards and benchmark comparison. A successful build, HTTP 200, or number of fetched pages is not proof of benchmark coverage. Per-URL observations and the post-run comparison are the acceptance evidence.
