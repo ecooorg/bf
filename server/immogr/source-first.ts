@@ -46,7 +46,7 @@ function priceFacts(text: string): { priceText: string | null; priceAmount: numb
 function roomCount(text: string): number | null { const match = text.match(/(\d+(?:[.,]\d+)?)\s*(?:Zimmer|Zimmerwohnung|rooms?|pi[eè]ces|vani)\b/i); if (!match) return null; const value = Number(match[1].replace(',', '.')); return Number.isFinite(value) ? value : null; }
 
 /** Standalone source-first retrieval. No legacy discovery, parser, extractor, provider or qualification pipeline is invoked. */
-export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; summary: Record<string, number> }> {
+export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; maxPages?: number; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; summary: Record<string, number> }> {
   const fetchPage = options.fetchPage || fetchImmoGRPage;
   const unique = new Map<string, { label: string; sourceId: string; format: 'html' | 'pdf' }>();
   for (const target of targets) for (const source of target.sourceUrls) { const key = canonicalSourceUrl(source.url); if (!unique.has(key)) unique.set(key, { label: source.label, sourceId: source.sourceId, format: source.format }); }
@@ -54,10 +54,10 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
   const queued = new Set(queue.map(item => item.url));
   const observations: SourceObservation[] = []; const cards: SourceCard[] = [];
   const hostNextStartAt = new Map<string, number>(); let cursor = 0; let fetched = 0; let failed = 0; let unsupported = 0; let catalogues = 0; let detailLinks = 0;
-  const concurrency = Math.max(1, Math.min(8, Math.floor(options.concurrency || 6))); const timeoutMs = Math.max(4000, Math.min(20000, options.timeoutMs || 14000));
+  const concurrency = Math.max(1, Math.min(8, Math.floor(options.concurrency || 6))); const timeoutMs = Math.max(4000, Math.min(20000, options.timeoutMs || 14000)); const maxPages = Math.max(1, Math.min(160, Math.floor(options.maxPages || 120)));
   const pause = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
   const worker = async () => {
-    while (cursor < queue.length && !options.signal?.aborted) {
+    while (cursor < queue.length && cursor < maxPages && !options.signal?.aborted) {
       const task = queue[cursor++];
       if (task.format === 'pdf') { unsupported++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'unsupported', reason: 'pdf_text_extraction_not_enabled' }); continue; }
       let url: URL; try { url = new URL(task.url); if (url.protocol !== 'https:' || url.username || url.password || url.port) throw new Error('unsafe_url'); } catch { failed++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'failed', reason: 'invalid_or_unsafe_url' }); continue; }
@@ -85,5 +85,5 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
     }
   };
   await Promise.all(Array.from({ length: concurrency }, () => worker()));
-  return { cards, observations, summary: { registeredTargets: targets.length, uniqueSourceUrls: unique.size, attemptedUrls: observations.length, fetchedPages: fetched, failedPages: failed, unsupportedDocuments: unsupported, cataloguesExpanded: catalogues, discoveredDetailUrls: detailLinks, sourceCards: cards.length } };
+  return { cards, observations, summary: { registeredTargets: targets.length, uniqueSourceUrls: unique.size, attemptedUrls: observations.length, fetchedPages: fetched, failedPages: failed, unsupportedDocuments: unsupported, cataloguesExpanded: catalogues, discoveredDetailUrls: detailLinks, sourceCards: cards.length, maxPages, truncatedUrls: Math.max(0, queue.length - cursor) } };
 }
