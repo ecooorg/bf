@@ -324,7 +324,9 @@ test('registered sources remain selectable but long-term rental poll uses eligib
  assert.ok(registry.sources.every(source=>source.homepageUrl));
  assert.ok(registry.sources.every(source=>!Object.hasOwn(source,'searchMode')));
  const routes=read('server/immogr/index.ts');
- assert.match(routes,/const directPollSources = searchableSources\.map/);\n assert.match(routes,/isRentalDiscoverySource/);\n assert.match(routes,/rentalDiscoveryExcludedIds/);
+ assert.match(routes,/const directPollSources = searchableSources\.map/);
+ assert.match(routes,/isRentalDiscoverySource/);
+ assert.match(routes,/rentalDiscoveryExcludedIds/);
  assert.doesNotMatch(routes,/source\.searchMode/);
 });
 
