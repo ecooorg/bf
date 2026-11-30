@@ -195,3 +195,13 @@ Acceptance is measured against the 28 benchmark identities by fresh discovery pr
 - Explicitly report PDFs as unsupported until a bounded PDF text extraction path exists.
 
 **Supersedes for the Tschiertschen benchmark:** the assumption that broad provider discovery plus strict monthly-rent qualification is the only route to a visible result. The existing strict qualification rules remain valid only for the long-term rental category.
+
+## D-IMMOGR-046 — Retire the old foreground engine; source-first becomes the only search (2026-11-30)
+
+**Owner decision:** The previous change that merely added a second source-first button was insufficient. The old engine must not remain the primary search path or run in the background.
+
+**Implementation:** The main UI now invokes only the registered-source endpoint. The crawler is independent of the legacy parser, deterministic extractor, page classifier, locality admission rules, providers and qualification gates. It uses only the 28-object benchmark source manifest, fetches each public URL live, expands catalogue pagination/detail links, and builds cards from actual fetched page titles/content. Unknown price/rooms do not reject a fetched detail page. The legacy discovery/search/pilot/source-registry endpoints return 410, and the old background queue and source-registry polling worker are removed.
+
+**Safety boundary:** The shared page-fetcher remains only as bounded public HTTP transport for DNS/SSRF, robots, redirect, timeout and response-size checks; Jina is disabled. No login, paywall, CAPTCHA or access-control bypass is allowed.
+
+**Acceptance:** The foreground UI must not call /api/immogr/discovery or /api/immogr/search. A visible source card must be based on a page fetched in that run, never on a benchmark label. The live per-URL report, not CI alone, determines how many benchmark objects are actually found.
