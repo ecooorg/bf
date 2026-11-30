@@ -40,7 +40,8 @@ function priceFacts(text: string): { priceText: string | null; priceAmount: numb
 function roomCount(text: string): number | null { const match = text.match(/(\d+(?:[.,]\d+)?)\s*(?:Zimmer|Zimmerwohnung|rooms?|pi[eè]ces|vani)\b/i); if (!match) return null; const value = Number(match[1].replace(',', '.')); return Number.isFinite(value) ? value : null; }
 
 /** Standalone source-first retrieval. No legacy discovery, parser, extractor, provider or qualification pipeline is invoked. */
-export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; signal?: AbortSignal } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; summary: Record<string, number> }> {
+export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; summary: Record<string, number> }> {
+  const fetchPage = options.fetchPage || fetchImmoGRPage;
   const unique = new Map<string, { label: string; sourceId: string; format: 'html' | 'pdf' }>();
   for (const target of targets) for (const source of target.sourceUrls) if (!unique.has(source.url)) unique.set(source.url, { label: source.label, sourceId: source.sourceId, format: source.format });
   const queue = [...unique.entries()].map(([url, source]) => ({ url, ...source }));
@@ -55,7 +56,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       if (task.format === 'pdf') { unsupported++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'unsupported', reason: 'pdf_text_extraction_not_enabled' }); continue; }
       let url: URL; try { url = new URL(task.url); if (url.protocol !== 'https:' || url.username || url.password || url.port) throw new Error('unsafe_url'); } catch { failed++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'failed', reason: 'invalid_or_unsafe_url' }); continue; }
       const host = url.hostname.toLowerCase(); const wait = 650 - (Date.now() - (hostLastStarted.get(host) || 0)); if (wait > 0) await pause(wait); hostLastStarted.set(host, Date.now());
-      const result = await fetchImmoGRPage(url.toString(), { allowedHosts: [host], timeoutMs, maxBytes: 1_500_000, maxRedirects: 4, respectRobots: true, useJinaFallback: false, signal: options.signal });
+      const result = await fetchPage(url.toString(), { allowedHosts: [host], timeoutMs, maxBytes: 1_500_000, maxRedirects: 4, respectRobots: true, useJinaFallback: false, signal: options.signal });
       if (result.ok === false) { failed++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'failed', reason: result.code, httpStatus: result.statusCode }); continue; }
       fetched++; const html = result.page.html; const text = visibleText(html); const title = pageTitle(html); const finalUrl = result.page.finalUrl;
       const childLinks = linksFrom(html, finalUrl);
