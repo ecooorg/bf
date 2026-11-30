@@ -658,7 +658,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const facebookProfile=isFacebookPersonalProfileUrl(String(source.url||''));
       const accepted = inSelectedScope && !duplicate && !facebookProfile;
       if (accepted) acceptedCandidates.push(source);
-      return { title: String(source.title || '').slice(0, 180), url: safeUrl, host, inSelectedScope, duplicate, localityRelevant, facebookProfile, decision: accepted ? 'accepted' : 'rejected', reason: !inSelectedScope ? 'outside_selected_source_domains' : facebookProfile ? 'facebook_personal_profile' : duplicate ? 'duplicate_url' : null };
+      return { title: String(source.title || '').slice(0, 180), url: safeUrl, host, inSelectedScope, duplicate, localityRelevant, facebookProfile, discoveryMethods:source.discoveryMethods||[source.discoveryMethod||provider], decision: accepted ? 'accepted' : 'rejected', reason: !inSelectedScope ? 'outside_selected_source_domains' : facebookProfile ? 'facebook_personal_profile' : duplicate ? 'duplicate_url' : null };
     });
     const diagnosticDetails = {
       category, query: userQuery, localityCount: selectedLocalities.length, localityIds, localities: localityNames, freshLinksFound: acceptedCandidates.length, historicalRowsLoaded,
@@ -688,7 +688,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const snippet=String((lead as any).snippet||'').replace(/\\s+/g,' ').trim().slice(0,900);
         const localityId=localityIds.find(id=>{const name=IMMOGR_LOCALITIES.find(item=>item.id===id)?.name||'';return name.length>2&&snippet.toLowerCase().includes(name.toLowerCase());})||null;
         const savedLead=await statePool.query("INSERT INTO immogr_discovery_leads(discovery_request_id,source_id,canonical_url,page_title,snippet,snippet_quote,locality_id,discovery_stage,status) VALUES($1,$2,$3,$4,$5,$6,$7,$8,'unverified') ON CONFLICT(discovery_request_id,canonical_url) DO UPDATE SET snippet=EXCLUDED.snippet,snippet_quote=EXCLUDED.snippet_quote,locality_id=COALESCE(EXCLUDED.locality_id,immogr_discovery_leads.locality_id),updated_at=now() RETURNING id",
-          [requestId,source?.id||null,u.origin+u.pathname,String((lead as any).title||'').slice(0,180),snippet,snippet||null,localityId,String(provider)]);
+          [requestId,source?.id||null,u.origin+u.pathname,String((lead as any).title||'').slice(0,180),snippet,snippet||null,localityId,Array.isArray((lead as any).discoveryMethods)?(lead as any).discoveryMethods.join('+'):String((lead as any).discoveryMethod||provider)]);
         if(snippet&&savedLead.rows[0]?.id)await statePool.query("INSERT INTO immogr_discovery_evidence(discovery_lead_id,field_name,quote,source_url,evidence_kind,verification_state) VALUES($1,'snippet',$2,$3,'search_snippet','unverified') ON CONFLICT(discovery_lead_id,field_name) DO UPDATE SET quote=EXCLUDED.quote,source_url=EXCLUDED.source_url,observed_at=now(),verification_state='unverified'",
           [savedLead.rows[0].id,snippet,u.origin+u.pathname]);
       }
