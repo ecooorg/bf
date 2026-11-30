@@ -57,3 +57,7 @@ No academic benchmark programme or research phase is required. Engineering chang
 - Eligible sparse client-rendered pages use Jina Reader fallback after successful direct retrieval and robots validation; retrieval method is recorded.
 - Foreground direct/Serper/Gemini candidate sources are additive, host-scoped and deduplicated; snippet locality is no longer a hard lead filter. Fetched page locality remains mandatory downstream.
 - Regression assertions added. CI and post-deploy real-source yield verification are still pending; do not claim quality improvement before that evidence.
+
+
+## Verified seed route coverage follow-up
+Flatli, Lookmove, WGZimmer and e-domizil seeds were added after verifying public route behavior. The remaining unseeded sources require verified public search/category URLs; until then they remain covered by same-host homepage/sitemap crawl and foreground domain-query providers. Do not infer route templates.
