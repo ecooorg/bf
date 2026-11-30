@@ -223,7 +223,7 @@ test('run diagnostics keep fresh, historical, fetched, verified and qualified co
 });
 
 
-test('configured locality search pages precede homepage and sitemap fallback seeds',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/const localitySeeds=localityIds\.flatMap/);assert.match(s,/const templateSeeds=/);assert.match(s,/queue=\[\.\.\.localitySeedsQueued,\.\.\.regionalSeeds,\.\.\.fallbackSeeds\]/);assert.match(s,/depth:2\},\{url:new URL\('\/sitemap\.xml',homepage\)\.toString\(\),depth:3\}/);});
+test('configured locality search pages precede homepage and sitemap fallback seeds',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/const localitySeeds=localityIds\.flatMap/);assert.match(s,/const templateSeeds=/);assert.match(s,/queue=\[\.\.\.localitySeedsQueued,\.\.\.regionalSeeds,\.\.\.fallbackSeeds\]/);assert.match(s,/depth:2\},\{url:new URL\('\/sitemap\.xml',homepage\)\.toString\(\),depth:3\}/);assert.match(s,/sitemap_index\.xml/);});
 
 test('configured locality search routes stay on the registered HTTPS source host',()=>{const c=JSON.parse(readFileSync(new URL('../config/immogr/sources.json',import.meta.url),'utf8'));for(const source of c.sources){for(const url of [...(source.searchUrlTemplates||[]),...Object.values(source.searchUrlTemplatesByLocality||{}).flat()]){const parsed=new URL(url.replaceAll('{slug}','tschiertschen'));const home=new URL(source.homepageUrl);const host=home.hostname.toLowerCase().replace(/^www\./,'');const candidate=parsed.hostname.toLowerCase().replace(/^www\./,'');assert.equal(parsed.protocol,'https:',source.id);assert.ok(candidate===host||candidate.endsWith('.'+host),source.id+' '+url);}}});
 
