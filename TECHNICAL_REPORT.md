@@ -1,3 +1,7 @@
+## C132 — P132.1
+- **CHANGE:** Foreground discovery now makes a bounded first pass; unfinished queues remain checkpointed for provider-free continuation. Version 132.
+- **NOT_RUN:** Core CI, production build, Render deploy and live search validation.
+
 ## 2026-11-29 — ImmoGR audit recommendations 1–7
 - **CHANGE:** Discovery lead separation, page/locality admission, locality seeds for ImmoScout24/Newhome/RealAdvisor/UrbanHome, resumable queue checkpoints, cross-search session reuse, provider-free continuation and run diagnostics implemented in source.
 - **NOT_RUN:** post-deploy live search and real-source yield validation. No paid provider calls initiated.

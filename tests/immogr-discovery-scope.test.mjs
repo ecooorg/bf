@@ -71,9 +71,9 @@ test('source polling concurrency gives every source one full equal-time attempt 
   assert.equal(IMMOGR_FIRST_STAGE_BUDGET_MS, 180_000);
   assert.equal(IMMOGR_RETRY_STAGE_BUDGET_MS, 120_000);
   assert.equal(IMMOGR_SEARCH_TOTAL_BUDGET_MS, 300_000);
-  assert.equal(sourcePollConcurrency(32, IMMOGR_FIRST_STAGE_BUDGET_MS), 3);
-  assert.equal(sourcePollConcurrency(32, IMMOGR_RETRY_STAGE_BUDGET_MS), 4);
-  assert.equal(sourcePollConcurrency(12, IMMOGR_FIRST_STAGE_BUDGET_MS), 1);
+  assert.equal(sourcePollConcurrency(32, IMMOGR_FIRST_STAGE_BUDGET_MS), 16);
+  assert.equal(sourcePollConcurrency(32, IMMOGR_RETRY_STAGE_BUDGET_MS), 16);
+  assert.equal(sourcePollConcurrency(12, IMMOGR_FIRST_STAGE_BUDGET_MS), 12);
   assert.equal(sourcePollConcurrency(0, IMMOGR_FIRST_STAGE_BUDGET_MS), 0);
 });
 
@@ -154,4 +154,14 @@ test('provider lead relevance is checked before persistence and rejected leads s
  assert.match(s,/isFacebookPersonalProfileUrl/);
  assert.match(s,/no_selected_locality_mention/);
  assert.match(s,/facebook_personal_profile/);
+});
+
+
+test('foreground discovery makes one bounded pass and leaves unfinished queues to provider-free continuation',()=>{
+ const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
+ assert.match(s,/One 15-second attempt per source/);
+ assert.match(s,/directPollRetryStageDurationMs=0/);
+ assert.doesNotMatch(s,/pollOneSource\(entry,'retry'/);
+ assert.match(s,/backgroundCrawlTimer/);
+ assert.match(s,/__backgroundResume:true/);
 });

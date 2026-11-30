@@ -516,37 +516,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         target.push({sourceId:entry.scope.id,status:'timeout',reason:'stage_deadline',pagesVisited:0,matchingPages:0,linksQueued:0,durationMs:0});
       }
     };
-    // 15-second source attempts; concurrency scales so every selected source gets a first attempt within 180 seconds.
+    // One 15-second attempt per source; bounded concurrency completes the first sweep quickly.
     const firstStageStartedAt=Date.now();
     const firstConcurrency=sourcePollConcurrency(directPollSources.length,IMMOGR_FIRST_STAGE_BUDGET_MS,sourceTimeoutMs);
     await runSourceBatch(directPollSources,firstConcurrency,firstStageDeadlineAt,directPollOutcomes);
     const directPollFirstStageDurationMs=Date.now()-firstStageStartedAt;
-    let directPollRetryStageDurationMs=0;
-    // Only sources that actually timed out are eligible for the 120-second retry stage.
-    const timedOutSources=directPollSources.filter((entry)=>directPollOutcomes.find((item)=>item.sourceId===entry.scope.id)?.status==='timeout');
-    if(timedOutSources.length&&Date.now()<searchDeadlineAt){
-      const retryStageStartedAt=Date.now();
-      const retryDeadlineAt=Math.min(searchDeadlineAt-500,Date.now()+IMMOGR_RETRY_STAGE_BUDGET_MS);
-      let retryCursor=0;
-      const retryWorker=async()=>{
-        while(retryCursor<timedOutSources.length&&Date.now()<retryDeadlineAt){
-          const entry=timedOutSources[retryCursor++];
-          directPollRetryOutcomes.push(await pollOneSource(entry,'retry',retryDeadlineAt));
-        }
-      };
-      const retryConcurrency=sourcePollConcurrency(timedOutSources.length,IMMOGR_RETRY_STAGE_BUDGET_MS,sourceTimeoutMs);
-      const retryWorkers=Array.from({length:Math.min(timedOutSources.length,retryConcurrency)},()=>retryWorker());
-      let retryTimer:ReturnType<typeof setTimeout>|null=null;
-      const retryDeadlinePromise=new Promise<void>((resolve)=>{retryTimer=setTimeout(resolve,Math.max(0,retryDeadlineAt-Date.now()));});
-      await Promise.race([Promise.all(retryWorkers),retryDeadlinePromise]);
-      if(retryTimer)clearTimeout(retryTimer);
-      for(const controller of activeSourceControllers)controller.abort();
-      await Promise.allSettled(retryWorkers);
-      for(const entry of timedOutSources)if(!directPollRetryOutcomes.some((item)=>item.sourceId===entry.scope.id)){
-        directPollRetryOutcomes.push({sourceId:entry.scope.id,status:'timeout',reason:'retry_deadline',pagesVisited:0,matchingPages:0,linksQueued:0,durationMs:0});
-      }
-      directPollRetryStageDurationMs=Date.now()-retryStageStartedAt;
-    }
+    // Foreground discovery makes one bounded attempt per source. Timed-out queues
+    // are checkpointed and resumed by the provider-free background worker.
+    const directPollRetryStageDurationMs=0;
     for(const controller of activeSourceControllers)controller.abort();
     const directPollDurationMs = Date.now() - directPollStartedAt;
     const startedAt = Date.now();

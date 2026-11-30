@@ -1,3 +1,7 @@
+## C132 — P132.1: Live testing reliability
+- Bound foreground discovery to one 15-second attempt per selected source (16 concurrent workers); timed-out queues remain checkpointed for provider-free background continuation.
+- Product version raised to 132; real-source outcome validation remains open.
+
 ## 2026-11-30 — Scheduled ImmoGR source coverage sweep
 - Replaced the health-only KeepAlive visit with one provider-free direct-public source probe every 10–12 minutes, round-robin across all 32 sources for Chur and Tschiertschen; unfinished source queues resume before advancing.
 
