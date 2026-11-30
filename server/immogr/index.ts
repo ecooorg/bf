@@ -578,6 +578,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     };
     const today = new Date().toISOString().slice(0, 10);
     const serperCandidateSources:any[]=[];
+    const serperCandidateSources:any[]=[];
     let result: Awaited<ReturnType<typeof fetchWebSearchDigest>> | null = directLeads.length
       ? {status:'used',digest:directLeads.map((lead)=>lead.title+' '+lead.url).join('\n').slice(0,12000),sources:directLeads.map((lead)=>({title:lead.title,url:lead.url,snippet:lead.snippet,sourceId:lead.sourceId})),queries:[],model:'direct_source_poll'}
       : null;
@@ -601,11 +602,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         apiKey: process.env.SERPER_API_KEY as string,
         userText, today, timeoutMs: Math.max(1000, Math.min(25_000, searchDeadlineAt - Date.now())), num: 10,
         fetchPages: false, maxPages: 1, extraQueries,
-        maxQueries: Math.min(12, searchableSources.length), maxSources: 500, extraQueriesFirst: true,
+        maxQueries: Math.min(32, searchableSources.length), maxSources: 500, extraQueriesFirst: true,
       });
       serperStatus = primary.status;
       serperReason = primary.reason || null;
-      if (primary.status === 'used') { const relevantSources=filterProviderCandidates(primary.sources); serperCandidateSources.push(...relevantSources); result={...primary,sources:relevantSources,digest:relevantSources.map((source:any)=>String(source.title||'')+' '+String(source.url||'')).join('\n').slice(0,12000)}; }
+      if (primary.status === 'used') { const relevantSources=filterProviderCandidates(primary.sources); serperCandidateSources.push(...relevantSources.map((source:any)=>({...source,discoveryMethod:'serper'}))); result={...primary,sources:relevantSources,digest:relevantSources.map((source:any)=>String(source.title||'')+' '+String(source.url||'')).join('\n').slice(0,12000)}; }
     }
 
     if (!req.body?.__backgroundResume && searchClient && searchModels.length && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
@@ -618,14 +619,17 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       });
       geminiStatus = result.status;
       geminiReason = result.reason || null;
-      if (result.status === 'used') { const relevantSources=filterProviderCandidates(result.sources); result={...result,sources:relevantSources,digest:relevantSources.map((source:any)=>String(source.title||'')+' '+String(source.url||'')).join('\\n').slice(0,12000)}; provider = 'gemini_google_search'; }
+      if (result.status === 'used') { const relevantSources=filterProviderCandidates(result.sources); result={...result,sources:relevantSources.map((source:any)=>({...source,discoveryMethod:'gemini_google_search'})),digest:relevantSources.map((source:any)=>String(source.title||'')+' '+String(source.url||'')).join('\\n').slice(0,12000)}; provider = 'gemini_google_search'; }
     }
 
     const durationMs = Date.now() - startedAt;
-    const directCandidateSources=directLeads.map(lead=>({title:lead.title,url:lead.url,snippet:lead.snippet,sourceId:lead.sourceId}));
+    const directCandidateSources=directLeads.map(lead=>({title:lead.title,url:lead.url,snippet:lead.snippet,sourceId:lead.sourceId,discoveryMethod:'direct_source_poll'}));
     const providerCandidateSources=[...serperCandidateSources,...(result?.sources||[])];
     const candidateSources=[...directCandidateSources,...providerCandidateSources];
-    if(candidateSources.length){const seenMerged=new Set<string>();const merged=candidateSources.filter(source=>{try{const u=new URL(source.url);u.hash='';const key=u.toString();if(seenMerged.has(key))return false;seenMerged.add(key);return true;}catch{return false;}});result={status:'used',digest:merged.map(source=>String(source.title||'')+' '+String(source.url||'')).join('\n').slice(0,12000),sources:merged,queries:result?.queries||[],model:result?.model||'combined_direct_and_search'};}
+    const mergedByCanonical=new Map<string,any>();
+    for(const source of candidateSources){try{const u=new URL(source.url);u.hash='';const key=u.toString();const previous=mergedByCanonical.get(key);const methods=[...(previous?.discoveryMethods||[]),...(source.discoveryMethods||[]),source.discoveryMethod||(!source.sourceId?'provider_unknown':'direct_source_poll')];if(previous){previous.discoveryMethods=[...new Set(methods)];continue;}mergedByCanonical.set(key,{...source,discoveryMethods:[...new Set(methods)]});}catch{}}
+    const merged=[...mergedByCanonical.values()];
+    if(merged.length){result={status:'used',digest:merged.map(source=>String(source.title||'')+' '+String(source.url||'')).join('\n').slice(0,12000),sources:merged,queries:result?.queries||[],model:result?.model||'combined_direct_and_search'};}
     const selectedHosts = new Set(searchableSources.map((source) => source.host));
     const resultHosts = [...new Set(candidateSources.map((source) => {
       try { return new URL(source.url).hostname.toLowerCase().replace(/^www\./, ''); } catch { return ''; }
