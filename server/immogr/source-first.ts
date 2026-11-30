@@ -16,10 +16,16 @@ function pageTitle(html: string): string {
   for (const candidate of candidates) { const clean = decode(String(candidate || '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim(); if (clean.length > 2) return clean.slice(0, 180); }
   return '';
 }
+function canonicalSourceUrl(value: string): string {
+  const url = new URL(value);
+  url.hash = '';
+  if (/\\/ukv\\/house\\//i.test(url.pathname)) url.searchParams.delete('lang');
+  return url.toString();
+}
 function linksFrom(html: string, baseUrl: string): string[] {
   const found = new Set<string>();
   for (const match of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>/gi)) {
-    try { const url = new URL(decode(match[1]), baseUrl); if (url.protocol === 'https:' && url.hostname === new URL(baseUrl).hostname && /\/ukv\/house\//i.test(url.pathname)) found.add(url.toString()); } catch { /* malformed link */ }
+    try { const url = new URL(decode(match[1]), baseUrl); if (url.protocol === 'https:' && url.hostname === new URL(baseUrl).hostname && /\/ukv\/house\//i.test(url.pathname)) found.add(canonicalSourceUrl(url.toString())); } catch { /* malformed link */ }
   }
   return [...found];
 }
@@ -43,7 +49,7 @@ function roomCount(text: string): number | null { const match = text.match(/(\d+
 export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; summary: Record<string, number> }> {
   const fetchPage = options.fetchPage || fetchImmoGRPage;
   const unique = new Map<string, { label: string; sourceId: string; format: 'html' | 'pdf' }>();
-  for (const target of targets) for (const source of target.sourceUrls) if (!unique.has(source.url)) unique.set(source.url, { label: source.label, sourceId: source.sourceId, format: source.format });
+  for (const target of targets) for (const source of target.sourceUrls) { const key = canonicalSourceUrl(source.url); if (!unique.has(key)) unique.set(key, { label: source.label, sourceId: source.sourceId, format: source.format }); }
   const queue = [...unique.entries()].map(([url, source]) => ({ url, ...source }));
   const queued = new Set(queue.map(item => item.url));
   const observations: SourceObservation[] = []; const cards: SourceCard[] = [];
@@ -72,8 +78,8 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       const detailPage = /\/ukv\/house\//i.test(new URL(finalUrl).pathname) || (!catalog && accommodation && title.length > 2);
       let cardCreated = false;
       if (detailPage && title && !outsideTargetLocality) {
-        const id = finalUrl.replace(/#.*$/, '').replace(/\/$/, '');
-        if (!cards.some(card => card.id === id)) { cards.push({ id, title, url: finalUrl, host, locality, ...facts, rooms, excerpt: text.slice(0, 520), sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt }); cardCreated = true; }
+        const id = canonicalSourceUrl(finalUrl).replace(/\/$/, '');
+        if (!cards.some(card => card.id === id)) { cards.push({ id, title, url: canonicalSourceUrl(finalUrl), host, locality, ...facts, rooms, excerpt: text.slice(0, 520), sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt }); cardCreated = true; }
       }
       observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'retrieved', httpStatus: result.page.statusCode, pageTitle: title || '(no title in fetched HTML)', textLength: text.length, discoveredDetailUrls: childLinks.length, cardCreated });
     }
