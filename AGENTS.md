@@ -20,11 +20,25 @@ If any other note, chat summary, or prior assistant message conflicts with this 
 - ImmoGR must not import or depend on legacy property-search code, schemas, or archived data.
 - The Owner explicitly authorizes one minimal, provider-secret-free Core CI workflow on every push to `main` (core tests + production build), plus manual dispatch. No other repository workflow, scheduled job, or background automation may consume provider credits or trigger paid work without separate explicit authorization. **Owner decisions 2026-11-29 and 2026-11-30:** ImmoGR may continue unfinished public crawl queues and run the scheduled Chur/Tschiertschen source-coverage sweep described in D-IMMOGR-032. The sweep polls one configured source per KeepAlive visit every 10–12 minutes, direct/public only, and never invokes Serper/Gemini. It does not authorize access-control bypass.
 - The Owner authorizes reconfiguring the existing `biforge-control` integration for ImmoGR diagnostics only. Initial operation must be manual-triggered and provider-free, limited to health/build identity, source/config validation, parser/test outcomes, event counters, and sanitized error codes. It must never publish listing contents, personal/contact data, raw page text, secrets, provider queries/results, or encrypted listing snapshots. No schedule or paid Serper/Gemini calls without separate explicit authorization. Verify the GitHub App installation identity and least-privilege permissions before enabling writes.
-- The Owner requires the Render KeepAlive process to run every 10–12 minutes. Each successful visit also triggers one provider-free public ImmoGR source probe for Chur and Tschiertschen, round-robin across all 40 configured sources. This explicit Owner task supersedes the former 11–13 minute cadence and health-only visit; do not disable the scheduled sweep or widen its locality/source scope without explicit authorization.
+- The former scheduled 40-source ImmoGR source sweep and legacy queue continuation are superseded for the foreground benchmark by the 2026-11-30 full search replacement directive above. Do not resume them.
 - Render Auto-Deploy on `main` is Owner-authorized and must remain enabled during development. Do not disable it as a routine safeguard; enforce safety in code, tests, and bounded operations.
 - Approved ImmoGR namespaces: src/immogr/, server/immogr/, config/immogr/, data/immogr/, and tests/immogr/. Keep docs/ flat.
 - Locality scope is exactly 45 owner-supplied targets, including Chur as one target in the unified user-facing selector. Keep the canonical runtime, configuration and database seed data aligned; group metadata must not split Chur into a separate search mode.
 - Preserve historical reports and logs, but do not retain executable source, configuration, test, script, migration, or restore artifacts from the retired system.
+
+## FOREGROUND SEARCH REPLACEMENT — OWNER DECISION 2026-11-30 (latest)
+
+The Owner has explicitly ordered full retirement of the previous foreground ImmoGR search engine for the Tschiertschen benchmark. This directive supersedes the earlier source-first add-on decision, D-IMMOGR-040, the previous 40-source foreground registry, monthly-rent result filters, provider discovery, and the legacy foreground/background queue continuation.
+
+- The only user-facing foreground search is `POST /api/immogr/source-first-benchmark`, driven solely by `config/immogr/tschiertschen-benchmark-targets.json`.
+- The primary Search button must call this endpoint directly. It must never call `/api/immogr/discovery` or `/api/immogr/search`.
+- Legacy `/api/immogr/discovery`, `/api/immogr/search`, `/api/immogr/pilot`, and legacy `/api/immogr/sources` endpoints return HTTP 410 for authenticated callers. No background timer may resume old discovery sessions or invoke the old discovery handler.
+- The new engine may use only the bounded public HTTP transport for DNS/SSRF checks, robots.txt, redirects, timeout and response-size limits. It must not import or invoke the old parser, deterministic extractor, page classifier, discovery-scope rules, source registry, Serper, Gemini, Jina, old database listing tables, or monthly-rent qualification.
+- Each card must be built from the actual title/text/URL of a page fetched during the current run. Benchmark labels are matching references only and must never become card titles or fabricated results.
+- Show retrieved property-detail pages even when price, period, rooms, availability or rental term are unknown. These unknowns are data, not rejection conditions.
+- The only initial source set is the 28-object benchmark manifest and the exact source URLs recorded there. Catalogue pages may expand to same-host detail pages and pagination. Do not add unrelated sources without a new explicit Owner decision.
+- Keep per-URL retrieval status visible. Do not call a blocked, failed, unsupported or non-property page a listing. Never bypass access controls.
+- Existing historical discovery sessions and legacy tables remain untouched and must not be resumed or queried by the new search.
 
 ## SOURCE-FIRST SEARCH RESET — OWNER DECISION 2026-11-30
 
