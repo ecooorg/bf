@@ -62,7 +62,7 @@ export default function ImmoGR() {
         method: 'POST',
         credentials: 'same-origin',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ benchmarkId: 'tschiertschen' }),
+        body: JSON.stringify({ localityId: 'tschiertschen' }),
       });
       const body = await response.json().catch(() => ({}));
       if (!response.ok || !body.success) {
@@ -95,7 +95,7 @@ export default function ImmoGR() {
       <header style={{ marginBottom: 24 }}>
         <div style={{ color: '#7eb8e7', fontSize: 11, fontWeight: 800, letterSpacing: '.14em' }}>PROPERTY SOURCE RESEARCH</div>
         <h1 style={{ fontSize: 36, margin: '6px 0' }}>ImmoGR</h1>
-        <p style={{ color: '#a9bdd3', margin: 0 }}>Tschiertschen · независимый поиск по зарегистрированным публичным источникам.</p>
+        <p style={{ color: '#a9bdd3', margin: 0 }}>Tschiertschen · независимое обнаружение объектов в публичных каталогах и источниках.</p>
       </header>
 
       <section data-testid="immogr-search" style={{ ...panelStyle, background: 'linear-gradient(135deg,#10243a,#0b192a)', marginBottom: 24 }}>
@@ -105,8 +105,8 @@ export default function ImmoGR() {
           Цена, период аренды и количество комнат не являются фильтрами обнаружения.
         </p>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(160px,1fr))', gap: 10, marginBottom: 18 }}>
-          <div style={panelStyle}><div style={{ color: '#9aadc5', fontSize: 12 }}>Эталон</div><strong style={{ fontSize: 22 }}>28 объектов</strong></div>
-          <div style={panelStyle}><div style={{ color: '#9aadc5', fontSize: 12 }}>Источники</div><strong style={{ fontSize: 22 }}>Только реестр</strong></div>
+          <div style={panelStyle}><div style={{ color: '#9aadc5', fontSize: 12 }}>Эталон</div><strong style={{ fontSize: 22 }}>Реестр источников</strong></div>
+          <div style={panelStyle}><div style={{ color: '#9aadc5', fontSize: 12 }}>Источники</div><strong style={{ fontSize: 22 }}>Каталоги и публичные страницы</strong></div>
           <div style={panelStyle}><div style={{ color: '#9aadc5', fontSize: 12 }}>Старый поиск</div><strong style={{ fontSize: 22 }}>Отключён</strong></div>
         </div>
         <button
