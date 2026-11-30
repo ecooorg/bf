@@ -40,7 +40,7 @@ type SourceFirstReport = {
   startedAt: string;
   completedAt: string;
   disclaimer: string;
-  benchmarkComparison?: { targetCount:number; cardCount:number; matchedCount:number; recall:number; matches:Array<{benchmarkId:string;benchmarkTitle:string;matchedCardTitle:string|null;score:number;status:'matched'|'missing'}>; extraCards:Array<{title:string;url:string}> };
+  benchmarkComparison?: { targetCount:number; cardCount:number; matchedCount:number; recall:number; matches:Array<{benchmarkId:string;benchmarkTitle:string;matchedCardTitle:string|null;matchedCardUrl:string|null;matchedCardEvidence:string|null;score:number;status:'matched'|'missing'}>; extraCards:Array<{title:string;url:string}> };
 };
 
 const panelStyle = {
@@ -174,7 +174,7 @@ export default function ImmoGR() {
         </div>
         <div style={{ display: 'grid', gap: 6 }}>
           {report.benchmarkComparison.matches.map(item => <div key={item.benchmarkId} style={{ borderTop: '1px solid #29435f', padding: '8px 0', display: 'grid', gridTemplateColumns: 'minmax(0,1fr) minmax(0,1fr) 65px', gap: 8 }}>
-            <span>{item.benchmarkTitle}</span><span style={{ color: item.status === 'matched' ? '#b6dfc0' : '#ffd0bd' }}>{item.matchedCardTitle || 'НЕ НАЙДЕНО'}</span><span>{Math.round(item.score * 100)}%</span>
+            <span>{item.benchmarkTitle}</span><span style={{ color: item.status === 'matched' ? '#b6dfc0' : '#ffd0bd' }}>{item.matchedCardTitle ? <><a href={item.matchedCardUrl || '#'} target="_blank" rel="noopener noreferrer" style={{ color: '#b6dfc0' }}>{item.matchedCardTitle}</a>{item.matchedCardEvidence && <details style={{ marginTop: 4 }}><summary>Текст источника</summary><small>{item.matchedCardEvidence}</small></details>}</> : 'НЕ НАЙДЕНО'}</span><span>{Math.round(item.score * 100)}%</span>
           </div>)}
           {report.benchmarkComparison.extraCards.map(card => <div key={card.url} style={{ borderTop: '1px solid #29435f', padding: '8px 0' }}>Дополнительный кандидат: <a href={card.url} target="_blank" rel="noopener noreferrer" style={{ color: '#9fc9ed' }}>{card.title}</a></div>)}
         </div>
