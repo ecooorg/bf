@@ -97,6 +97,7 @@ test('same named accommodation from two registered hosts is represented by one c
     ],
   }];
   const report = await crawlRegisteredSources(targets, {
+    concurrency: 1,
     fetchPage: async (url) => {
       const html = '<html><body><h1>' + (url.includes('tourism') ? 'Ferienhaus Montalin' : 'Montalin') + '</h1><p>Tschiertschen · CHF 190 pro Nacht</p></body></html>';
       return { ok: true, page: { requestedUrl: url, finalUrl: url, statusCode: 200, contentType: 'text/html', fetchedAt: '2026-11-30T00:00:00.000Z', html, bytes: html.length, contentFingerprint: 'test', redirectCount: 0, retrievalMethod: 'direct_http' } };
