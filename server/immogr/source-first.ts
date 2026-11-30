@@ -113,7 +113,6 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       const host = url.hostname.toLowerCase(); const scheduledAt = Math.max(Date.now(), hostNextStartAt.get(host) || 0); hostNextStartAt.set(host, scheduledAt + 650); const wait = scheduledAt - Date.now(); if (wait > 0) await pause(wait);
       const result = await fetchPage(url.toString(), { allowedHosts: [host], timeoutMs, maxBytes: 1_500_000, maxRedirects: 4, respectRobots: true, useJinaFallback: false, signal: options.signal });
       if (result.ok === false) { failed++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'failed', reason: result.code, httpStatus: result.statusCode }); continue; }
-      fetched++;
       const finalUrl = result.page.finalUrl;
       const isPdfUrl = /\.pdf(?:$|[?#])/i.test(url.pathname);
       const isPdf = task.format === 'pdf' || isPdfUrl || /application\/pdf/i.test(result.page.contentType);
@@ -122,6 +121,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
         observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'unsupported', reason: 'pdf_text_extraction_not_enabled', httpStatus: result.page.statusCode });
         continue;
       }
+      fetched++;
       const html = result.page.html; let text = visibleText(html); let title = pageTitle(html); let pdfTextExtracted = false; let pdfLinks: string[] = [];
       if (isPdf) { try { if (!result.page.rawBytes) throw new Error('pdf_bytes_missing'); const pdf = await getDocumentProxy(result.page.rawBytes, { maxImageSize: 16000000 }); if (pdf.numPages > 40) throw new Error('pdf_page_limit'); const extracted = await extractText(pdf, { mergePages: true }); text = String(extracted.text || '').slice(0, 90000); pdfTextExtracted = text.trim().length > 80; const linkResult = await extractLinks(pdf); pdfLinks = linkResult.links.flat().filter(value => /^https:\/\//i.test(value)); if (!title) title = text.split(/\r?\n/).map(line => line.trim()).find(line => line.length > 5 && line.length < 180) || ''; } catch (error) { unsupported++; observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'unsupported', reason: 'pdf_extraction_failed:' + String((error as Error)?.message || error).slice(0,100), httpStatus: result.page.statusCode }); continue; } }
       const childLinks = [...new Set([...linksFrom(html, finalUrl), ...pdfLinks])];
