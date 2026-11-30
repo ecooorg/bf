@@ -79,11 +79,11 @@ test('ImmoGR source retrieval diagnostics expose per-URL failures and a direct Z
   assert.match(page, /downloadAllLogs/);
   assert.match(page, /Download logs/);
   assert.doesNotMatch(page, /Last search diagnostics/);
-  assert.match(page, /body\.reason/);
-  assert.match(engine, /discovery_failed/);
-  assert.match(engine, /attemptedModels/);
-  assert.match(engine, /requestId/);
-  assert.match(engine, /providerStatus/);
+  assert.match(page, /Source retrieval diagnostics/);
+  assert.match(page, /sourceFirstReport\?\.observations/);
+  assert.match(engine, /legacySearchInvoked: false/);
+  assert.match(engine, /SOURCE_FIRST_BENCHMARK_FAILED/);
+  assert.match(engine, /LEGACY_SEARCH_DISABLED/);
 });
 
 test('Google service-account JSON is classified as secret in diagnostics', () => {
