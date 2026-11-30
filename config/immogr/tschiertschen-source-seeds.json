@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "localityId": "tschiertschen",
+  "localityName": "Tschiertschen",
+  "policy": {
+    "independentDiscovery": true,
+    "benchmarkTargetsNotRuntimeInputs": true,
+    "publicPagesOnly": true,
+    "respectRobotsAndAccessControls": true
+  },
+  "seeds": [
+    {
+      "label": "Chur Tourismus Unterkunftskatalog — Ortsübersicht",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv",
+      "sourceId": "chur_tourismus",
+      "format": "html"
+    },
+    {
+      "label": "Chur Tourismus Suchergebnisse",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/result/",
+      "sourceId": "chur_tourismus",
+      "format": "html"
+    },
+    {
+      "label": "Gemeinde Tschiertschen-Praden — Unterkunfts-/Adressregister",
+      "url": "https://tschiertschen-praden.ch/",
+      "sourceId": "municipality",
+      "format": "html"
+    },
+    {
+      "label": "Expydoc — Unterkunftsbroschüre Archiv",
+      "url": "https://expydoc.com/doc/5573966/unterkunftsb%C3%BCrosch%C3%BCre",
+      "sourceId": "expydoc_archive",
+      "format": "html"
+    },
+    {
+      "label": "Amantes — Ferienhaus Ortsangebot",
+      "url": "https://amantes.ch/ferienhaus-tschiertschen/haus-mieten.html",
+      "sourceId": "amantes",
+      "format": "html"
+    },
+    {
+      "label": "Güdahof — Maiensäss-Angebote",
+      "url": "https://xn--gdahof-3ya.ch/maiensaess/",
+      "sourceId": "guedahof",
+      "format": "html"
+    },
+    {
+      "label": "Aux Losanges — Unterkunft vermietbar",
+      "url": "https://www.aux-losanges.ch/",
+      "sourceId": "aux_losanges",
+      "format": "html"
+    },
+    {
+      "label": "Ferienwohnung Jucker — Website",
+      "url": "https://ferienwohnung-tschiertschen.ch/",
+      "sourceId": "jucker",
+      "format": "html"
+    },
+    {
+      "label": "Enderdorf 55 — Unterkunft",
+      "url": "https://enderdorf55.ch/",
+      "sourceId": "enderdorf55",
+      "format": "html"
+    }
+  ]
+}
