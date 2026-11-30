@@ -65,7 +65,7 @@ function roomCount(text: string): number | null { const match = text.match(/(\d+
 
 
 
-function pdfLocalAccommodationEntries(text: string): Array<{title:string;excerpt:string}> {
+export function extractPdfAccommodationEntries(text: string): Array<{title:string;excerpt:string}> {
   const lines = text.split(/\r?\n/).map(line => line.replace(/\s+/g, ' ').trim()).filter(Boolean);
   const entries: Array<{title:string;excerpt:string}> = [];
   let inTargetSection = false;
@@ -116,7 +116,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       fetched++; const html = result.page.html; let text = visibleText(html); let title = pageTitle(html); const finalUrl = result.page.finalUrl; let pdfTextExtracted = false; let pdfLinks: string[] = [];
       if (/application\/pdf/i.test(result.page.contentType) || task.format === 'pdf') { try { if (!result.page.rawBytes) throw new Error('pdf_bytes_missing'); const pdf = await getDocumentProxy(result.page.rawBytes, { maxImageSize: 16000000 }); if (pdf.numPages > 40) throw new Error('pdf_page_limit'); const extracted = await extractText(pdf, { mergePages: true }); text = String(extracted.text || '').slice(0, 90000); pdfTextExtracted = text.trim().length > 80; const linkResult = await extractLinks(pdf); pdfLinks = linkResult.links.flat().filter(value => /^https:\/\//i.test(value)); if (!title) title = text.split(/\r?\n/).map(line => line.trim()).find(line => line.length > 5 && line.length < 180) || ''; } catch (error) { unsupported++; observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'unsupported', reason: 'pdf_extraction_failed:' + String((error as Error)?.message || error).slice(0,100), httpStatus: result.page.statusCode }); continue; } }
       const childLinks = [...new Set([...linksFrom(html, finalUrl), ...pdfLinks])];
-      const pdfEntries = pdfTextExtracted ? pdfLocalAccommodationEntries(text) : [];
+      const pdfEntries = pdfTextExtracted ? extractPdfAccommodationEntries(text) : [];
       const catalog = isCatalogue(finalUrl) || pdfEntries.length >= 3 || (childLinks.length >= 3 && /unterk[uü]nfte|ferienwohnungen|tschiertschen/i.test(title + ' ' + text.slice(0, 800)));
       let cardCreated = pdfEntries.length > 0;
       if (catalog) {
