@@ -4,7 +4,10 @@
 - **CLASSIFICATION:** Rejects WG, parking, hotel/hospitality, price-statistics and catalogue pages. Locality matching uses exact tokens from fetched content, not URL slugs.
 - **QUEUE:** Added transaction-serialized global cap of 20,000 pending URLs, per-source cap of 5,000, seven-day stale-session cleanup and additive migration 058.
 - **VERSION:** 132.4s.
-- **PENDING:** Core CI, production build, exact-commit Render deployment and migration 058 verification. No paid provider calls or live search were initiated.
+- **VERIFIED:** Core CI run #335 passed after code changes; run #336 passed on the final documentation commit. TypeScript, all core tests, provider-free public-page smoke test and production build succeeded.
+- **PRODUCTION:** Code commit b6bc497 deployed LIVE on Render at 2026-11-30 12:03:09 UTC; documentation-preserving follow-up dd7bc63 deployed LIVE at 12:04:29 UTC. Production startup logs report 45 localities.
+- **DATABASE:** Migration 058 applied at 2026-11-30 11:47:01 UTC. Read-only production verification at 12:03 UTC showed the run-ID column present and exactly 20,000 pending URLs across active sessions.
+- **SCOPE:** No new user search was launched by the Assistant; no paid Serper/Gemini calls were made. Third-party 403 responses from prior user runs remain external access limitations, not bypassed.
 
 ## C132 — P132.4r
 - **DOCS:** Reconciled the ImmoGR roadmap and data model with the current owner-approved five-condition contract and D-IMMOGR-037 async execution model.

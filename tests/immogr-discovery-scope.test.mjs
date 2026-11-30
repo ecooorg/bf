@@ -184,6 +184,7 @@ test('page classifier rejects WG, parking, hospitality, price-statistics and cat
  ['https://realadvisor.ch/de/mieten/gemeinde-tschiertschen-praden/parkplatz','Parkplatz mieten in Tschiertschen'],
  ['https://realadvisor.ch/de/mieten/7064-tschiertschen/gastfreundschaft','Gastfreundschaft Tschiertschen'],
  ['https://realadvisor.ch/de/immobilienpreise-pro-m2/7064-tschiertschen','Immobilienpreise pro m2 Tschiertschen'],
+ ['https://example.ch/de/hotel/12345','Hotel Tschiertschen'],
  ['https://realadvisor.ch/de/mieten/7064-tschiertschen/wohnung','Wohnung mieten Tschiertschen']
  ];
  for(const [url,title] of cases)assert.equal(classifyImmoGRPage({page:page(title,title),pageUrl:url,localityNames:['Tschiertschen']}),'catalog',url);
@@ -200,4 +201,9 @@ test('expired background sessions cannot be reactivated by a resume tick',()=>{
  const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
  assert.match(s,/DISCOVERY_SESSION_EXPIRED/);
  assert.match(s,/active=CASE WHEN \$6 THEN immogr_discovery_sessions\.active ELSE true END/);
+});
+
+test('run diagnostics keep fresh, historical, fetched, verified and qualified counts separate',()=>{
+ const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
+ for(const field of ['freshLinks','historicalDiscoveryRowsLoaded','fetchedPages','verifiedDetailPages','qualifiedListings'])assert.ok(s.includes(field),field);
 });
