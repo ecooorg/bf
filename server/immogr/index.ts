@@ -60,11 +60,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     res.json({ localities, count: localities.length, groupMode, groups: { group1: 22, group2: 22 }, scope: 'owner_defined_localities_only' });
   });
 
-  app.get('/api/immogr/sources', (req, res) => {
-    if (!requireOwner(req, res)) return;
-    res.setHeader('Cache-Control', 'no-store');
-    res.json({ sources: sourceRegistry.sources.map(({ id, name, category, ownerSignal, homepageUrl, manualReview, discoveryDefault }) => ({ id, name, category, ownerSignal, homepageUrl, manualReview, discoveryDefault: Boolean(discoveryDefault) })) });
-  });
+  app.get('/api/immogr/sources', (req, res) => { if (!requireOwner(req, res)) return; return res.status(410).json({ error: 'The legacy source registry is not used by the standalone source-first search.' }); });
 
   app.get('/api/immogr/manual-reviews', async (req, res) => {
     if (!requireOwner(req, res)) return;
@@ -922,5 +918,5 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   // Temporary owner-token pilot: four localities × four selected sources, sequentially.
   // It uses search-engine grounding only; it never fetches source listing pages.
   app.post('/api/immogr/pilot', (req, res) => { if (!requireOwner(req, res)) return; return res.status(410).json({ success: false, code: 'LEGACY_SEARCH_DISABLED', error: 'Provider-based pilot search is disabled.' }); });
-  return runScheduledSourceMonitorTick;
+  return async () => {}; // Legacy source-monitor scheduler disabled by the source-first search reset.
 }
