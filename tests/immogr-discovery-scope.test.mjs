@@ -105,8 +105,8 @@ test('scheduled ImmoGR monitor sweeps one source at a time for Chur and Tschiert
  assert.match(s,/sourceIds: \[sourceId\]/);
  assert.match(s,/__backgroundResume: true/);
  assert.match(s,/immogr_scheduled_source_monitor_runs/);
- assert.match(s,/SET next_source_index=\\(next_source_index\\+1\\) % \\$2/);
- assert.doesNotMatch(s,/const pending = await pool\\.query/);
+ assert.ok(s.includes("SET next_source_index=(next_source_index+1) % $2"));
+ assert.ok(!s.includes("const pending = await pool.query"));
  assert.match(s,/const resumable = Boolean\(session\.rows\[0\]\?\.active\)/);
  assert.match(s,/UPDATE immogr_scheduled_source_monitor_runs SET status=\$2,last_polled_at=now\(\)/);
  assert.equal((s.match(/setHeader\(_name: string, _value: string\)/g)||[]).length,1);
