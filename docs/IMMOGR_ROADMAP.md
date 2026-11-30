@@ -61,3 +61,7 @@ No academic benchmark programme or research phase is required. Engineering chang
 
 ## Verified seed route coverage follow-up
 Flatli, Lookmove, WGZimmer and e-domizil seeds were added after verifying public route behavior. The remaining unseeded sources require verified public search/category URLs; until then they remain covered by same-host homepage/sitemap crawl and foreground domain-query providers. Do not infer route templates.
+
+
+## Superseded discovery filters
+The old D-IMMOGR-035 requirement that provider result title/snippet/URL mention a selected locality is removed for discovery leads. Candidates from selected registered hosts are retained (except identifiable personal Facebook profiles and scope/safety rejections); fetched page content must independently establish locality. This does not relax Search Result qualification.
