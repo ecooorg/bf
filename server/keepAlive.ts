@@ -12,8 +12,8 @@
  * way to wake an already-sleeping free instance.
  */
 
-const MIN_GAP_MS = 11 * 60_000;
-const MAX_GAP_MS = 13 * 60_000; // stay clearly under Render’s ~15 min idle window
+const MIN_GAP_MS = 10 * 60_000;
+const MAX_GAP_MS = 12 * 60_000; // run one ImmoGR public-source probe below Render's idle window
 const RETRY_MIN_MS = 30_000;
 const RETRY_MAX_MS = 60_000;
 const REQUEST_TIMEOUT_MS = 15_000;
@@ -47,7 +47,7 @@ function resolveBaseUrl(): string {
   return '';
 }
 
-export function startKeepAlive(): () => void {
+export function startKeepAlive(options: { onScheduledVisit?: () => Promise<void> | void } = {}): () => void {
   if (process.env.KEEP_ALIVE === 'false' || process.env.KEEP_ALIVE === '0') {
     // Render free tier sleeps after ~15 min idle. Without keep-alive, the first
     // user request pays a cold-start tax (often >60s) and schedule ticks cannot run.
@@ -110,9 +110,18 @@ export function startKeepAlive(): () => void {
       }
       // Optional soft HTML touch; ignore failures — health is the contract.
       await request('/', 'html', home, budget.signal).catch(() => undefined);
+      if (options.onScheduledVisit) {
+        const probeStarted = Date.now();
+        try {
+          await options.onScheduledVisit();
+          console.info(`[KeepAlive] ImmoGR scheduled source probe finished in ${Date.now() - probeStarted}ms`);
+        } catch (error) {
+          console.warn('[KeepAlive] ImmoGR scheduled source probe failed', String((error as Error)?.message || error).slice(0, 140));
+        }
+      }
       visits += 1;
       const ms = Date.now() - started;
-      console.log(`[KeepAlive] ok #${visits} health=${health.status} in ${ms}ms; cadence 11–13 min`);
+      console.log(`[KeepAlive] ok #${visits} health=${health.status} in ${ms}ms; cadence 10–12 min`);
       return true;
     } catch (error) {
       const msg = String((error as Error)?.message || error);
@@ -148,7 +157,7 @@ export function startKeepAlive(): () => void {
     timer.unref?.();
   };
 
-  console.log(`[KeepAlive] started, target: ${baseUrl}, cadence 11–13 min (hard schedule, timed visits)`);
+  console.log(`[KeepAlive] started, target: ${baseUrl}, cadence 11–13 min (health + scheduled ImmoGR source probe)`);
   schedule(rnd(FIRST_PING_MIN_MS, FIRST_PING_MAX_MS));
 
   return () => {

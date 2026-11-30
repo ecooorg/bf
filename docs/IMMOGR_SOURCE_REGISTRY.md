@@ -22,3 +22,8 @@ Discovery is locality-first: each page is considered independently, and a page i
 The Owner controls source participation exclusively through the source checkboxes. A source with its checkbox cleared is not polled; the engine does not apply subscription-based source exclusions. Automated retrieval is limited to publicly accessible pages; it does not log in, bypass subscriptions/paywalls, solve CAPTCHAs or circumvent robots/access controls.
 
 **Provider sequence remains binding:** (1) direct polling of every selected source; (2) Serper only if the direct stage completes with zero usable candidate URLs; (3) Google Search via Gemini only if both earlier stages complete with zero usable candidate URLs. Stages are sequential. If any earlier stage yields a usable URL, retain and show it and stop fallback progression. Paid provider calls remain user-initiated and require explicit authorization.
+
+
+## Scheduled two-locality source coverage
+
+An Owner-authorized provider-free monitor runs every 10–12 minutes as part of the Render KeepAlive visit. It polls one source at a time in round-robin order across the complete 32-source registry, with the fixed locality scope Chur + Tschiertschen and category `both`. A source with an unfinished checkpoint is resumed before the cursor advances. Per-run outcomes are retained for coverage and yield analysis. The monitor never invokes Serper/Gemini and remains subject to the same public-access, robots, authentication and anti-bypass rules as manual discovery.

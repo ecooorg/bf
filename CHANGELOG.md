@@ -1,3 +1,6 @@
+## 2026-11-30 — Scheduled ImmoGR source coverage sweep
+- Replaced the health-only KeepAlive visit with one provider-free direct-public source probe every 10–12 minutes, round-robin across all 32 sources for Chur and Tschiertschen; unfinished source queues resume before advancing.
+
 ## 2026-11-29 — ImmoGR audit recommendations 1–7
 - **CHANGE:** Separate unverified discovery leads/snippets from listing rows; add page-type/locality admission, structured catalogue handling, observed locality seeds for ImmoScout24/Newhome/RealAdvisor/UrbanHome, prioritized traversal, persistent crawl checkpoints, cross-search session reuse, provider-free continuation and diagnostics.
 - **NOT_RUN:** post-deploy live search and source-yield verification.

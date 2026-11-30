@@ -92,3 +92,22 @@ test('source crawl collapses language variants and prioritizes German rental lin
 
 
 test('background continuation resumes one persisted source at a time and retains run diagnostics',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/JOIN immogr_source_crawl_state c ON c\.session_id=s\.id/);assert.match(s,/sourceIds:\[session\.source_id\]/);assert.match(s,/diagnostics=CASE WHEN \$4 THEN diagnostics ELSE \$3::jsonb END/);});
+
+
+test('scheduled ImmoGR monitor sweeps one source at a time for Chur and Tschiertschen without paid providers',()=>{
+ const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
+ const keep=readFileSync(new URL('../server/keepAlive.ts',import.meta.url),'utf8');
+ const server=readFileSync(new URL('../server.ts',import.meta.url),'utf8');
+ const migration=readFileSync(new URL('../migrations/050_immogr_scheduled_source_monitor.sql',import.meta.url),'utf8');
+ assert.match(s,/monitorLocalityIds = \['chur', 'tschiertschen'\]/);
+ assert.match(s,/sourceIds: \[sourceId\]/);
+ assert.match(s,/__backgroundResume: true/);
+ assert.match(s,/immogr_scheduled_source_monitor_runs/);
+ assert.match(s,/sourceRegistry\.sources\[nextIndex\]\.id/);
+ assert.match(keep,/MIN_GAP_MS = 10 \* 60_000/);
+ assert.match(keep,/MAX_GAP_MS = 12 \* 60_000/);
+ assert.match(keep,/options\.onScheduledVisit\(\)/);
+ assert.match(server,/startKeepAlive\(\{ onScheduledVisit: runImmoGRScheduledSourceMonitorTick \}\)/);
+ assert.match(migration,/CREATE TABLE IF NOT EXISTS immogr_scheduled_source_monitor_state/);
+ assert.match(migration,/CREATE TABLE IF NOT EXISTS immogr_scheduled_source_monitor_runs/);
+});

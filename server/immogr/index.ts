@@ -23,7 +23,7 @@ const validPropertyTypes = new Set(['apartment', 'house', 'chalet', 'room', 'oth
 const validAccessOutcomes = new Set(['reviewed', 'in_progress', 'request_failed', 'no_relevant_inventory']);
 
 /** Owner-scoped discovery and evidence-backed public-page acquisition pipeline. */
-export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependencies = {}): void {
+export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependencies = {}): () => Promise<void> {
   const searchModels = (dependencies.searchModels || []).filter(Boolean).slice(0, 2);
   const searchClient = dependencies.searchClient || null;
   const serperEnabled = Boolean(process.env.SERPER_API_KEY);
@@ -685,6 +685,64 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     });
   };
   app.post('/api/immogr/discovery', (req, res) => { if (!requireOwner(req, res)) return; return discoveryHandler(req, res); });
+
+  // Owner-authorized provider-free daily coverage sweep: one source at a time,
+  // both pilot localities, round-robin across the complete configured registry.
+  const monitorId = 'chur-tschiertschen-v1';
+  const monitorLocalityIds = ['chur', 'tschiertschen'];
+  let scheduledMonitorBusy = false;
+  const runScheduledSourceMonitorTick = async (): Promise<void> => {
+    if (scheduledMonitorBusy || !sourceRegistry.sources.length) return;
+    scheduledMonitorBusy = true;
+    let requestId: string | null = null;
+    let sourceId: string | null = null;
+    try {
+      const pool = await getPool();
+      await pool.query(`INSERT INTO immogr_scheduled_source_monitor_state(monitor_id,next_source_index)
+        VALUES($1,0) ON CONFLICT(monitor_id) DO NOTHING`, [monitorId]);
+      const pending = await pool.query(`SELECT r.request_id,r.source_id
+        FROM immogr_scheduled_source_monitor_runs r
+        JOIN immogr_discovery_sessions s ON s.id=r.request_id
+        WHERE r.status IN ('active','running') AND s.active=true
+        ORDER BY r.started_at ASC LIMIT 1`);
+      if (pending.rows.length) {
+        requestId = String(pending.rows[0].request_id);
+        sourceId = String(pending.rows[0].source_id);
+        await pool.query("UPDATE immogr_scheduled_source_monitor_runs SET status='running',last_polled_at=now() WHERE request_id=$1", [requestId]);
+      } else {
+        const picked = await pool.query(`UPDATE immogr_scheduled_source_monitor_state
+          SET next_source_index=(next_source_index+1) % $2,tick_count=tick_count+1,updated_at=now()
+          WHERE monitor_id=$1 RETURNING next_source_index,tick_count`, [monitorId, sourceRegistry.sources.length]);
+        if (!picked.rows.length) return;
+        const nextIndex = (Number(picked.rows[0].next_source_index) + sourceRegistry.sources.length - 1) % sourceRegistry.sources.length;
+        sourceId = sourceRegistry.sources[nextIndex].id;
+        requestId = randomUUID();
+        await pool.query(`INSERT INTO immogr_discovery_sessions(id,locality_ids,source_ids,category,active,last_polled_at)
+          VALUES($1,$2::text[],$3::text[],'both',true,now())`, [requestId, monitorLocalityIds, [sourceId]]);
+        await pool.query(`INSERT INTO immogr_scheduled_source_monitor_runs(request_id,source_id,locality_ids,status)
+          VALUES($1,$2,$3::text[],'running')`, [requestId, sourceId, monitorLocalityIds]);
+        await pool.query("UPDATE immogr_scheduled_source_monitor_state SET last_started_at=now() WHERE monitor_id=$1", [monitorId]);
+      }
+      const mock: any = { statusCode: 200, payload: null, status(code: number) { this.statusCode = code; return this; }, json(payload: unknown) { this.payload = payload; return this; } };
+      await discoveryHandler({ body: { localityIds: monitorLocalityIds, sourceIds: [sourceId], category: 'both', __resumeSessionId: requestId, __backgroundResume: true } }, mock);
+      const session = await pool.query("SELECT active FROM immogr_discovery_sessions WHERE id=$1", [requestId]);
+      const status = Boolean(session.rows[0]?.active) ? 'active' : 'completed';
+      const diagnostics = mock.payload?.diagnostics || {};
+      await pool.query(`UPDATE immogr_scheduled_source_monitor_runs
+        SET status=$2,last_polled_at=now(),finished_at=CASE WHEN $2='active' THEN NULL ELSE now() END,diagnostics=$3::jsonb
+        WHERE request_id=$1`, [requestId, status, JSON.stringify(diagnostics)]);
+      await pool.query(`UPDATE immogr_scheduled_source_monitor_state
+        SET last_source_id=$2,last_request_id=$3,last_status=$4,last_finished_at=now(),updated_at=now()
+        WHERE monitor_id=$1`, [monitorId, sourceId, requestId, status]);
+      console.info('[ImmoGR] scheduled source monitor tick', { sourceId, requestId, status, localityIds: monitorLocalityIds, provider: 'direct_public_source_only', directPollStatus: diagnostics.directPollStatus || 'unknown' });
+    } catch (error) {
+      if (requestId) {
+        const pool = await getPool().catch(() => null);
+        if (pool) await pool.query("UPDATE immogr_scheduled_source_monitor_runs SET status='failed',last_polled_at=now(),finished_at=now(),diagnostics=$2::jsonb WHERE request_id=$1", [requestId, JSON.stringify({ error: String((error as Error)?.message || error).slice(0, 180) })]).catch(() => undefined);
+      }
+      console.warn('[ImmoGR] scheduled source monitor tick failed', { sourceId, error: String((error as Error)?.message || error).slice(0, 140) });
+    } finally { scheduledMonitorBusy = false; }
+  };
   // Provider-free background continuation of unfinished public crawl queues from Owner searches.
   let backgroundCrawlBusy=false;
   const backgroundCrawlTimer=setInterval(async()=>{
@@ -1141,4 +1199,5 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       });
     });
   }
+  return runScheduledSourceMonitorTick;
 }

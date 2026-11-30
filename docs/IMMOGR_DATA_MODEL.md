@@ -66,3 +66,6 @@ immogr_ui_snapshots stores one bounded JSON layout snapshot per search run (run_
 - `immogr_discovery_leads`: unverified URL/snippet records with source/locality/stage provenance. Snippet quotes are discovery evidence only; they do not become listing evidence without public-page retrieval and independent validation.
 
 - `immogr_discovery_evidence`: explicit snippet/feed quotations tied to discovery leads and marked `unverified`; it is intentionally separate from `immogr_evidence`, which requires a fetched listing record.
+
+- `immogr_scheduled_source_monitor_state`: round-robin cursor and latest operational status for the fixed Chur/Tschiertschen coverage sweep.
+- `immogr_scheduled_source_monitor_runs`: per-source scheduled run history, continuation status and sanitized diagnostics, linked to the corresponding discovery session.
