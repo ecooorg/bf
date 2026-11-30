@@ -60,7 +60,7 @@ async function assertPublicTarget(url: URL, resolver: typeof lookup): Promise<vo
   const addresses = await resolver(host, { all: true, verbatim: true } as any) as unknown as Array<{ address: string; family: number }>;
   if (!addresses.length || addresses.some((item) => isPrivateAddress(item.address))) throw new Error('non_public_dns_target');
 }
-async function readBounded(response: Response, maxBytes: number): Promise<{ text: string; bytes: number }> {
+async function readBounded(response: Response, maxBytes: number): Promise<{ text: string; bytes: number; rawBytes: Uint8Array }> {
   const reader = response.body?.getReader();
   if (!reader) return { text: '', bytes: 0 };
   const chunks: Uint8Array[] = [];
@@ -75,7 +75,7 @@ async function readBounded(response: Response, maxBytes: number): Promise<{ text
   const merged = new Uint8Array(bytes);
   let offset = 0;
   for (const chunk of chunks) { merged.set(chunk, offset); offset += chunk.byteLength; }
-  return { text: new TextDecoder('utf-8', { fatal: false }).decode(merged), bytes };
+  return { text: new TextDecoder('utf-8', { fatal: false }).decode(merged), bytes, rawBytes: merged };
 }
 
 type RobotsRule={allow:boolean;path:string};
