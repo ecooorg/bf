@@ -314,6 +314,7 @@ Mandatory tests and gates for **this** change always apply; P4 is extra standalo
 - Preserve completed roadmap stages and factual history; add status, do not erase the past.  
 - Historical **records** stay; obsolete **test code/fixtures** may be retired under minimalism rules after reference/CI checks.  
 - English-only maintained repo artifacts; do not narrow product language support without approval.
+- **Language-policy exception — `data/`:** every file under the repository-level `data/` directory is exempt from the English-only repository-artifact rule. Data files may contain any language or a mixture of languages, including Russian, German, French, Italian, Romansh, Ukrainian, and others. This exception applies only to `data/`; code, tests, configuration, scripts, and maintained documentation remain subject to their existing language rules.
 
 ### History density (binding — changelog and technical report)
 
