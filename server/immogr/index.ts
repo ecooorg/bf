@@ -614,7 +614,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     if (!req.body?.__backgroundResume && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
       serperPrimaryAttempted = true;
       const localityTerms = localityNames.map((name)=>'"'+name+'"').join(' OR ');
-      const localityPostcodes:Record<string,string[]>={chur:['7000','7001'],tschiertschen:['7064'],praden:['7064']};\n      const localityPostcodeTerms=localityIds.flatMap((id:string)=>localityPostcodes[id]||[]);
+      const localityPostcodes:Record<string,string[]>={chur:['7000','7001'],tschiertschen:['7064'],praden:['7064']};
+      const localityPostcodeTerms=localityIds.flatMap((id:string)=>localityPostcodes[id]||[]);
       const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' (' + localityTerms + (localityPostcodeTerms.length?' OR '+localityPostcodeTerms.map(code=>'"'+code+'"').join(' OR '):'') + ') ("Wohnung mieten" OR "Haus mieten" OR Mietwohnung) -kaufen -parkplatz -WG -hotel -ferien');
       const primary = await fetchSerperDigestMulti({
         apiKey: process.env.SERPER_API_KEY as string,
