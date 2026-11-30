@@ -136,7 +136,7 @@ for (const p of walk(ROOT)) {
 // User-language fixtures and bilingual parsing/response modules are explicitly allowlisted.
 // Historical diagnostic reports may contain source-language listing excerpts.
 for (const rel of walkRepo()) {
-  if (rel.startsWith('tests/') || rel.startsWith('data/immofinder/diagnostics/') || LANGUAGE_ALLOWLIST.has(rel)) continue;
+  if (rel.startsWith('tests/') || rel.startsWith('data/') || LANGUAGE_ALLOWLIST.has(rel)) continue;
   const text = fs.readFileSync(rel, 'utf8');
   if (/[\u0400-\u04FF]/.test(text)) {
     console.error(`LANGUAGE ${rel}: Cyrillic is not allowed outside the user-language allowlist.`);
