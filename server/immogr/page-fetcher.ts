@@ -62,7 +62,7 @@ async function assertPublicTarget(url: URL, resolver: typeof lookup): Promise<vo
 }
 async function readBounded(response: Response, maxBytes: number): Promise<{ text: string; bytes: number; rawBytes: Uint8Array }> {
   const reader = response.body?.getReader();
-  if (!reader) return { text: '', bytes: 0 };
+  if (!reader) return { text: '', bytes: 0, rawBytes: new Uint8Array() };
   const chunks: Uint8Array[] = [];
   let bytes = 0;
   while (true) {
