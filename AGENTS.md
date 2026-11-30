@@ -120,7 +120,7 @@ Direct crawl starts with verified locality-specific seeds, then reusable/regiona
 
 Jina Reader is an optional fallback only for sparse client-rendered shells after a successful public target retrieval and robots check. It may not be used to bypass robots, login, paywall, CAPTCHA, 401/403/429, or other technical access restrictions. Record retrieval method and provenance. Never send credentials or private data to the reader.
 
-Provider leads from selected source hosts do not need locality in the title/snippet/URL. Locality is checked on fetched page content; snippets/URL are discovery hints only. Search Results must still satisfy the five mandatory same-page evidence facts in D-IMMOGR-036/038. Public-access, SSRF, URL-safety, privacy, and no-auth/no-bypass boundaries remain unchanged.
+This supersedes D-IMMOGR-035's locality-snippet admission gate: provider leads from selected source hosts do not need locality in the title/snippet/URL. Locality is checked on fetched page content; snippets/URL are discovery hints only. Search Results must still satisfy the five mandatory same-page evidence facts in D-IMMOGR-036/038. Public-access, SSRF, URL-safety, privacy, and no-auth/no-bypass boundaries remain unchanged.
 
 ### SUPERSEDED — broad discovery TESTING MODE (2026-11-30)
 
