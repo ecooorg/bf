@@ -192,14 +192,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         }
         seeds.push(...seedRegistry.seeds);
       } else {
-        const encoded = encodeURIComponent(locality.locality);
+        const encoded = encodeURIComponent(locality.name);
         const searchTerms = ['Ferienwohnung', 'Ferienhaus mieten', 'Unterkunft privat', 'Wohnung mieten'];
-        seeds.push({ label: 'Chur Tourismus — ' + locality.locality, url: 'https://shop.churtourismus.ch/' + encoded + '/ukv/search?globalReset=1', sourceId: 'chur_tourismus', format: 'html' });
-        for (const term of searchTerms) seeds.push({ label: 'Web search — ' + locality.locality + ' ' + term, url: 'https://html.duckduckgo.com/html/?q=' + encodeURIComponent(locality.locality + ' Graubünden ' + term), sourceId: 'web_search_html', format: 'html' });
-        seeds.push({ label: 'Graubünden tourism search — ' + locality.locality, url: 'https://www.graubuenden.ch/en/search?search=' + encoded, sourceId: 'graubuenden_tourism', format: 'html' });
+        seeds.push({ label: 'Chur Tourismus — ' + locality.name, url: 'https://shop.churtourismus.ch/' + encoded + '/ukv/search?globalReset=1', sourceId: 'chur_tourismus', format: 'html' });
+        for (const term of searchTerms) seeds.push({ label: 'Web search — ' + locality.name + ' ' + term, url: 'https://html.duckduckgo.com/html/?q=' + encodeURIComponent(locality.name + ' Graubünden ' + term), sourceId: 'web_search_html', format: 'html' });
+        seeds.push({ label: 'Graubünden tourism search — ' + locality.name, url: 'https://www.graubuenden.ch/en/search?search=' + encoded, sourceId: 'graubuenden_tourism', format: 'html' });
       }
       const runtimeSeeds: RegisteredTarget[] = seeds.map((seed, index) => ({
-        benchmarkId: 'source-seed-' + index, benchmarkTitle: locality.locality + ' source seed', sourceUrls: [seed],
+        benchmarkId: 'source-seed-' + index, benchmarkTitle: locality.name + ' source seed', sourceUrls: [seed],
       }));
       const startedAt = new Date().toISOString();
       const report = await crawlRegisteredSources(runtimeSeeds, { concurrency: 5, timeoutMs: 14000, maxPages: 120 });
@@ -211,7 +211,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         benchmarkComparison = compareSourceCardsToBenchmark(benchmarkManifest.targets.map(target => ({ benchmarkId: target.benchmarkId, benchmarkTitle: target.benchmarkTitle })), report.cards.map(card => ({ id: card.id, title: card.title, url: card.url, description: card.excerpt })));
       }
       return res.json({
-        success: true, mode: 'independent_source_research', localityId, localityName: locality.locality, startedAt,
+        success: true, mode: 'independent_source_research', localityId, localityName: locality.name, startedAt,
         completedAt: new Date().toISOString(), summary: report.summary, cards: report.cards, observations: report.observations, ...(benchmarkComparison ? { benchmarkComparison } : {}),
         qualificationApplied: false, legacySearchInvoked: false, benchmarkTargetsUsedForSearch: false, benchmarkTitlesLoadedForEvaluationOnly: localityId === 'tschiertschen',
         disclaimer: 'Live crawl of locality catalogue/search seeds and discovered public detail pages. Benchmark targets are evaluation-only for Tschiertschen; they never seed retrieval or create cards. No rental price, duration or room-count filters are applied.'
