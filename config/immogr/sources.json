@@ -393,7 +393,7 @@
       },
       "homepageUrl": "https://flatli.ch/en",
       "searchUrlTemplates": [
-        "https://flatli.ch/de/mieten/kanton-graubuenden"
+        "https://flatli.ch/en/rent/canton-graubuenden"
       ],
       "searchUrlTemplatesByLocality": {
         "chur": [
