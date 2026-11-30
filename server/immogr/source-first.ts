@@ -47,7 +47,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
   const queue = [...unique.entries()].map(([url, source]) => ({ url, ...source }));
   const queued = new Set(queue.map(item => item.url));
   const observations: SourceObservation[] = []; const cards: SourceCard[] = [];
-  const hostLastStarted = new Map<string, number>(); let cursor = 0; let fetched = 0; let failed = 0; let unsupported = 0; let catalogues = 0; let detailLinks = 0;
+  const hostNextStartAt = new Map<string, number>(); let cursor = 0; let fetched = 0; let failed = 0; let unsupported = 0; let catalogues = 0; let detailLinks = 0;
   const concurrency = Math.max(1, Math.min(8, Math.floor(options.concurrency || 6))); const timeoutMs = Math.max(4000, Math.min(20000, options.timeoutMs || 14000));
   const pause = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
   const worker = async () => {
@@ -55,7 +55,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       const task = queue[cursor++];
       if (task.format === 'pdf') { unsupported++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'unsupported', reason: 'pdf_text_extraction_not_enabled' }); continue; }
       let url: URL; try { url = new URL(task.url); if (url.protocol !== 'https:' || url.username || url.password || url.port) throw new Error('unsafe_url'); } catch { failed++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'failed', reason: 'invalid_or_unsafe_url' }); continue; }
-      const host = url.hostname.toLowerCase(); const wait = 650 - (Date.now() - (hostLastStarted.get(host) || 0)); if (wait > 0) await pause(wait); hostLastStarted.set(host, Date.now());
+      const host = url.hostname.toLowerCase(); const scheduledAt = Math.max(Date.now(), hostNextStartAt.get(host) || 0); hostNextStartAt.set(host, scheduledAt + 650); const wait = scheduledAt - Date.now(); if (wait > 0) await pause(wait);
       const result = await fetchPage(url.toString(), { allowedHosts: [host], timeoutMs, maxBytes: 1_500_000, maxRedirects: 4, respectRobots: true, useJinaFallback: false, signal: options.signal });
       if (result.ok === false) { failed++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'failed', reason: result.code, httpStatus: result.statusCode }); continue; }
       fetched++; const html = result.page.html; const text = visibleText(html); const title = pageTitle(html); const finalUrl = result.page.finalUrl;
