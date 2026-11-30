@@ -42,11 +42,14 @@ The scope is exactly the 45 canonical localities in `server/immogr/localities.ts
 - The stored source-page final URL must equal the listing's canonical URL.
 - Never invent facts or URLs; preserve conflicts and reject unresolved mandatory facts.
 - Respect robots.txt, public access boundaries, SSRF protections, redirects, response-size and timeout limits. Never bypass login, paywalls, CAPTCHA or other technical access controls.
-- Discovery-provider order remains the separately Owner-approved direct → Serper → Gemini sequence and is not changed by this result contract.
-- Do not make paid provider calls or run a live search without explicit Owner authorization.
+- Foreground search may invoke all configured/approved discovery methods; provider candidates remain unverified and must not replace fetched-page evidence. Paid calls remain cost/quota bounded and are limited to Owner-triggered searches.
 
 ## Non-goals
 - Reusing or repairing ImmoFinder.
 - Publishing unverified leads, research notes or catalogue pages as listings.
 - Automated outreach, applications or contact.
 - Claiming live availability solely because a listing remains stored.
+
+
+## Discovery method policy
+Foreground searches may use all configured approved search methods and merge their unverified candidates. Direct source polling prioritizes verified locality routes. Candidate snippets/URL text are discovery hints, not locality evidence; fetched pages are checked before result qualification. Paid calls remain cost/quota bounded and limited to user-triggered searches. Jina Reader fallback is limited to sparse JS-rendered public pages after robots/access checks.
