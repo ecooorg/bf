@@ -49,17 +49,18 @@ test('page fetcher rejects cross-domain redirects before requesting the destinat
   assert.deepEqual(requested, ['https://example.com/start']);
 });
 
-test('page fetcher rejects oversized and non-HTML responses', async () => {
+test('page fetcher rejects oversized HTML and returns bounded PDF bytes for extraction', async () => {
   const big = await fetchImmoGRPage('https://example.com/', { respectRobots: false,
     lookupImpl: publicLookup, maxBytes: 16384,
     fetchImpl: async () => new Response('x'.repeat(17000), { status: 200, headers: { 'content-type': 'text/html' } }),
   });
   assert.equal(big.ok, false);
-  const pdf = await fetchImmoGRPage('https://example.com/', { respectRobots: false,
+  const pdf = await fetchImmoGRPage('https://example.com/brochure.pdf', { respectRobots: false,
     lookupImpl: publicLookup,
-    fetchImpl: async () => new Response('%PDF', { status: 200, headers: { 'content-type': 'application/pdf' } }),
+    fetchImpl: async () => new Response(new Uint8Array([37,80,68,70,45,49,46,52]), { status: 200, headers: { 'content-type': 'application/pdf' } }),
   });
-  assert.equal(pdf.ok, false);
+  assert.equal(pdf.ok, true);
+  if (pdf.ok) { assert.equal(pdf.page.contentType, 'application/pdf'); assert.deepEqual(Array.from(pdf.page.rawBytes || []), [37,80,68,70,45,49,46,52]); }
 });
 test('HTML parser extracts text, canonical URL, links, description and JSON-LD', () => {
   const html = `<html><head><title>Chalet &amp; Apartment</title><meta name="description" content="Nice home"><link rel="canonical" href="/detail"></head><body><h1>Wohnung CHF 1'800 pro Monat</h1><a href="/detail">View listing</a><script type="application/ld+json">{"@type":"Offer","price":1800}</script><script>ignoreMe()</script></body></html>`;
