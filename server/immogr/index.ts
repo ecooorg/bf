@@ -397,12 +397,13 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const controller=new AbortController();
       activeSourceControllers.add(controller);
       const remaining=Math.max(0,hardDeadlineAt-Date.now());
-      const budget=Math.min(sourceTimeoutMs,remaining);
+      const hasConfiguredLocalitySeed=localityIds.some(id=>(source.searchUrlTemplatesByLocality?.[String(id)]||[]).length>0)||Boolean((source.searchUrlTemplates||[]).some(template=>/\{slug\}|\{locality\}|\{id\}/i.test(template)));\n      const budget=Math.min(hasConfiguredLocalitySeed&&!backgroundResume?30_000:sourceTimeoutMs,remaining);
       if(budget<=0) { activeSourceControllers.delete(controller); return {sourceId:scope.id,status:'timeout',reason:'stage_deadline',pagesVisited:0,matchingPages:0,linksQueued:0,durationMs:Date.now()-started}; }
       const timer=setTimeout(()=>controller.abort(),budget);
       let matchingPages=0,linksQueued=0,firstHttpStatus:number|undefined,failureReason:string|undefined;
       const homepage=new URL(source.homepageUrl);
       const crawlUrlKey=(value:string)=>{const url=new URL(value);url.hash='';const parts=url.pathname.split('/');if(['de','fr','it','en'].includes((parts[1]||'').toLowerCase()))parts.splice(1,1);url.pathname=parts.join('/')||'/';url.searchParams.delete('lang');url.searchParams.delete('language');return url.toString();};
+      const localityUrlPriority=(value:string)=>{try{const u=new URL(value);const text=(u.pathname+' '+u.search).toLowerCase();return localityNames.some((name:string)=>{const token=name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');return token.length>2&&text.includes(token);})?100:0;}catch{return 0;}};
       const localePriority=(value:string)=>{try{const path=new URL(value).pathname.toLowerCase();if(path==='/de'||path.startsWith('/de/'))return 2;if(['/fr','/it','/en'].some(prefix=>path===prefix||path.startsWith(prefix+'/')))return -1;return 1;}catch{return 0;}};
       let queue:Array<{url:string;depth:number}>=[];
       let visited=new Set<string>();
@@ -425,17 +426,19 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const saved=await statePool.query('SELECT queue,visited,pages_visited FROM immogr_source_crawl_state WHERE session_id=$1 AND source_id=$2',[requestId,scope.id]);
         if(saved.rows.length){queue=Array.isArray(saved.rows[0].queue)?saved.rows[0].queue:[];visited=new Set(Array.isArray(saved.rows[0].visited)?saved.rows[0].visited:[]);pagesVisited=Number(saved.rows[0].pages_visited)||0;}
       } catch(error) { console.warn('[ImmoGR] crawl checkpoint read failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
-      if(queue.length){queue.sort((a,b)=>localePriority(b.url)-localePriority(a.url));queue=queue.filter(item=>{const key=crawlUrlKey(item.url);if(visited.has(key)||visited.has(item.url)||queueKeys.has(key))return false;queueKeys.add(key);return true;});}
+      if(queue.length){queue.sort((a,b)=>(localityUrlPriority(b.url)+localePriority(b.url))-(localityUrlPriority(a.url)+localePriority(a.url)));queue=queue.filter(item=>{const key=crawlUrlKey(item.url);if(visited.has(key)||visited.has(item.url)||queueKeys.has(key))return false;queueKeys.add(key);return true;});}
       queueKeys=new Set(queue.map(item=>crawlUrlKey(item.url)));
       if(!queue.length&&pagesVisited===0){
         const slug=(name:string)=>name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
         const localitySeeds=localityIds.flatMap(id=>source.searchUrlTemplatesByLocality?.[String(id)]||[]);
-        const templateSeeds=(source.searchUrlTemplates||[]).flatMap(template=>localityNames.map(name=>template.replaceAll('{slug}',slug(name))));
+        const templateSeeds=(source.searchUrlTemplates||[]).flatMap(template=>localityNames.map((name,index)=>template.replaceAll('{slug}',slug(name)).replaceAll('{locality}',encodeURIComponent(name)).replaceAll('{id}',String(localityIds[index]||slug(name)))));
         const seeds=[...new Set([...localitySeeds,...templateSeeds])].filter(url=>{try{const u=new URL(url);const seedHost=u.hostname.toLowerCase().replace(/^www\./,'');return u.protocol==='https:'&&!u.username&&!u.password&&(seedHost===host||seedHost.endsWith('.'+host));}catch{return false;}});
-        const regionalSeeds=seeds.map(url=>({url,depth:1}));
-        const fallbackSeeds=[{url:source.homepageUrl,depth:2},{url:new URL('/sitemap.xml',homepage).toString(),depth:3},{url:new URL('/sitemap_index.xml',homepage).toString(),depth:3}];
-        queue=[...regionalSeeds,...fallbackSeeds];
-        for(const seed of queue)await recordCrawlPageProgress(seed.url,'queued','seed',null,0,{depth:seed.depth,seed:true});
+        const exactLocalitySeeds=seeds.filter(url=>localityNames.some((name:string)=>{const token=slug(name);const id=String(localityIds[localityNames.indexOf(name)]||'');const u=new URL(url);const text=(u.pathname+' '+u.search).toLowerCase();return (token.length>2&&text.includes(token))||(id.length>2&&text.includes(id));}));
+        const localitySeedsQueued=exactLocalitySeeds.map(url=>({url,depth:1,seed:true,seedKind:'locality'}));
+        const regionalSeeds=seeds.filter(url=>!exactLocalitySeeds.includes(url)).map(url=>({url,depth:1,seed:true,seedKind:'regional'}));
+        const fallbackSeeds=[{url:source.homepageUrl,depth:2,seed:true,seedKind:'homepage'},{url:new URL('/sitemap.xml',homepage).toString(),depth:3,seed:true,seedKind:'sitemap'},{url:new URL('/sitemap_index.xml',homepage).toString(),depth:3,seed:true,seedKind:'sitemap'}];
+        queue=[...localitySeedsQueued,...regionalSeeds,...fallbackSeeds];
+        for(const seed of queue)await recordCrawlPageProgress(seed.url,'queued','seed',null,0,{depth:seed.depth,seed:true,seedKind:seed.seedKind||'seed'});
       }
       const crawl=async()=>{
         while(queue.length&&pagesVisited<5000&&!controller.signal.aborted&&Date.now()<hardDeadlineAt){
@@ -451,7 +454,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           const key=crawlUrlKey(requestedUrl);
           if(visited.has(key)||visited.has(requestedUrl))continue;
           try{
-            const fetched=await fetchImmoGRPage(requestedUrl,{allowedHosts:[host],signal:controller.signal,timeoutMs:Math.min(12_000,Math.max(1000,hardDeadlineAt-Date.now()))});
+            const fetched=await fetchImmoGRPage(requestedUrl,{allowedHosts:[host],signal:controller.signal,timeoutMs:Math.min(item.seedKind==='locality'&&!backgroundResume?30_000:15_000,Math.max(1000,hardDeadlineAt-Date.now())),useJinaFallback:true});
             if(fetched.ok===false){await recordCrawlPageProgress(requestedUrl,controller.signal.aborted?'timeout':'failed','unknown',fetched.statusCode||null,0,{reason:fetched.code,detail:fetched.detail||null});if(controller.signal.aborted){queue.unshift(item);break;}visited.add(key);failureReason ||= fetched.code;continue;}
             visited.add(key);pagesVisited++;firstHttpStatus ||= fetched.page.statusCode;
             if(/xml/i.test(fetched.page.contentType)||/<(?:urlset|sitemapindex)\b/i.test(fetched.page.html)){
@@ -482,7 +485,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
               }
             }
             await recordCrawlPageProgress(requestedUrl,'retrieved','html',fetched.page.statusCode,matchingBlocks.length+structuredBlocks.length+(titleMatches?1:0),{title:parsed.title.slice(0,180),localityMatch:Boolean(matchingBlocks.length||titleMatches||structuredBlocks.length),contentBlockCount:parsed.contentBlocks?.length||0,structuredBlockCount:structuredBlocks.length});
-            if(item.depth<10)for(const link of parsed.links.sort((a,b)=>{const score=(u:string,t:string)=>((/mieten|rent|rental|immobilien|search|suchen|graubuenden|ort-|location|treffer/i.test(u+' '+t))?3:0)+localePriority(u);return score(b.url,b.text)-score(a.url,a.text);})) {
+            if(item.depth<10)for(const link of parsed.links.sort((a,b)=>{const score=(u:string,t:string)=>localityUrlPriority(u)+((/mieten|rent|rental|immobilien|search|suchen|graubuenden|ort-|location|treffer/i.test(u+' '+t))?3:0)+localePriority(u);return score(b.url,b.text)-score(a.url,a.text);})) {
               if(queue.length>=20000||controller.signal.aborted)break;
               try{
                 const next=new URL(link.url,fetched.page.finalUrl),nextHost=next.hostname.toLowerCase().replace(/^www\./,'');
@@ -564,9 +567,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const title=String(source.title||'').slice(0,180),url=String(source.url||'');
         const localityRelevant=pageMentionsSelectedLocality(title+' '+String(source.snippet||'')+' '+url,localityNames);
         const facebookProfile=isFacebookPersonalProfileUrl(url);
-        if(!localityRelevant||facebookProfile){
+        if(facebookProfile){
           let safeUrl='';try{const parsed=new URL(url);safeUrl=parsed.origin+parsed.pathname;}catch{}
-          providerRelevanceRejections.push({title,url:safeUrl,reason:facebookProfile?'facebook_personal_profile':'no_selected_locality_mention'});
+          providerRelevanceRejections.push({title,url:safeUrl,reason:'facebook_personal_profile'});
           continue;
         }
         accepted.push(source);
@@ -588,8 +591,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const intent = 'Find apartment or house rental offers in selected Graubünden localities. Prioritize 3.5–5.5 rooms and monthly CHF rent at or below CHF 2,000. The fetched specific property detail page must independently prove every admission fact. Private-owner identity and contact are not filters.';
     const selectedSourceInstructions = searchableSources.map((source) => source.name + ' (' + source.host + ')').join('; ');
     const userText = intent + ' Localities: ' + localityNames.join(', ') + '. User terms: ' + userQuery + '. Selected domains: ' + selectedSourceInstructions + '. Return specific apartment/house rental URLs where available; do not return WG, parking, hotel/hospitality, price-statistics or catalogue pages as property details. Never invent URLs.';
-    // Retrieval order: direct source polling first, Serper second, Gemini Google Search last.
-    if (!req.body?.__backgroundResume && !result && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
+    // Foreground methods are additive; each enabled method runs independently within the shared deadline.
+    if (!req.body?.__backgroundResume && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
       serperPrimaryAttempted = true;
       const localityTerms = localityNames.join(' OR ');
       const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' (' + localityTerms + ')');
@@ -597,14 +600,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         apiKey: process.env.SERPER_API_KEY as string,
         userText, today, timeoutMs: Math.max(1000, Math.min(25_000, searchDeadlineAt - Date.now())), num: 10,
         fetchPages: false, maxPages: 1, extraQueries,
-        maxQueries: Math.min(45, searchableSources.length), maxSources: 500, extraQueriesFirst: true,
+        maxQueries: Math.min(12, searchableSources.length), maxSources: 500, extraQueriesFirst: true,
       });
       serperStatus = primary.status;
       serperReason = primary.reason || null;
       if (primary.status === 'used') { const relevantSources=filterProviderCandidates(primary.sources); result={...primary,sources:relevantSources,digest:relevantSources.map((source:any)=>String(source.title||'')+' '+String(source.url||'')).join('\n').slice(0,12000)}; }
     }
 
-    if (!req.body?.__backgroundResume && (!result || result.status !== 'used' || !result.sources?.length) && searchClient && searchModels.length && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
+    if (!req.body?.__backgroundResume && searchClient && searchModels.length && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
       serperFallbackAttempted = serperPrimaryAttempted;
       provider = 'gemini_google_search';
       result = await fetchWebSearchDigest({
@@ -618,7 +621,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     }
 
     const durationMs = Date.now() - startedAt;
-    const candidateSources = result?.sources || [];
+    const directCandidateSources=directLeads.map(lead=>({title:lead.title,url:lead.url,snippet:lead.snippet,sourceId:lead.sourceId}));\n    const providerCandidateSources=result?.sources||[];\n    const candidateSources=[...directCandidateSources,...providerCandidateSources];\n    if(candidateSources.length){const seenMerged=new Set<string>();const merged=candidateSources.filter(source=>{try{const u=new URL(source.url);u.hash='';const key=u.toString();if(seenMerged.has(key))return false;seenMerged.add(key);return true;}catch{return false;}});result={status:'used',digest:merged.map(source=>String(source.title||'')+' '+String(source.url||'')).join('\\n').slice(0,12000),sources:merged,queries:result?.queries||[],model:result?.model||'combined_direct_and_search'};}
     const selectedHosts = new Set(searchableSources.map((source) => source.host));
     const resultHosts = [...new Set(candidateSources.map((source) => {
       try { return new URL(source.url).hostname.toLowerCase().replace(/^www\./, ''); } catch { return ''; }
@@ -644,9 +647,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       if (canonicalUrl && !duplicate) seenCandidateUrls.add(canonicalUrl);
       const localityRelevant=pageMentionsSelectedLocality(String(source.title||'')+' '+String(source.snippet||'')+' '+String(source.url||''),localityNames);
       const facebookProfile=isFacebookPersonalProfileUrl(String(source.url||''));
-      const accepted = inSelectedScope && !duplicate && localityRelevant && !facebookProfile;
+      const accepted = inSelectedScope && !duplicate && !facebookProfile;
       if (accepted) acceptedCandidates.push(source);
-      return { title: String(source.title || '').slice(0, 180), url: safeUrl, host, inSelectedScope, duplicate, localityRelevant, facebookProfile, decision: accepted ? 'accepted' : 'rejected', reason: !inSelectedScope ? 'outside_selected_source_domains' : facebookProfile ? 'facebook_personal_profile' : !localityRelevant ? 'no_selected_locality_mention' : duplicate ? 'duplicate_url' : null };
+      return { title: String(source.title || '').slice(0, 180), url: safeUrl, host, inSelectedScope, duplicate, localityRelevant, facebookProfile, decision: accepted ? 'accepted' : 'rejected', reason: !inSelectedScope ? 'outside_selected_source_domains' : facebookProfile ? 'facebook_personal_profile' : duplicate ? 'duplicate_url' : null };
     });
     const diagnosticDetails = {
       category, query: userQuery, localityCount: selectedLocalities.length, localityIds, localities: localityNames, freshLinksFound: acceptedCandidates.length, historicalRowsLoaded,
@@ -655,7 +658,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       selectedHosts: [...selectedHosts],
       provider, attemptedModels, successfulModel: result?.model || null,
       providerStatus: result?.status || 'failed', directPollStatus: directLeads.length ? 'used' : directPollOutcomes.some((item)=>item.status.startsWith('retrieved')) ? 'no_matching_links' : 'failed',
-      directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 5000, directPollDepthLimit: 10, directPollStartedAt: new Date(directPollStartedAt).toISOString(), directPollDurationMs, directPollFirstStageDurationMs, directPollRetryStageDurationMs, directPollOutcomes, directPollRetryOutcomes, buildCommit: process.env.RENDER_GIT_COMMIT || process.env.COMMIT_SHA || null, directPollBudgetMs:IMMOGR_SEARCH_TOTAL_BUDGET_MS, directPollFirstStageBudgetMs:IMMOGR_FIRST_STAGE_BUDGET_MS, directPollRetryBudgetMs:0, directPollRetryPolicy:'provider_free_background_continuation', directPollPerSourceTimeoutMs:IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS,
+      directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 5000, directPollDepthLimit: 10, directPollStartedAt: new Date(directPollStartedAt).toISOString(), directPollDurationMs, directPollFirstStageDurationMs, directPollRetryStageDurationMs, directPollOutcomes, directPollRetryOutcomes, buildCommit: process.env.RENDER_GIT_COMMIT || process.env.COMMIT_SHA || null, directPollBudgetMs:IMMOGR_SEARCH_TOTAL_BUDGET_MS, directPollFirstStageBudgetMs:IMMOGR_FIRST_STAGE_BUDGET_MS, directPollRetryBudgetMs:0, directPollRetryPolicy:'provider_free_background_continuation',directSeedOrder:'locality_exact_then_regional_then_homepage_then_sitemap', directPollPerSourceTimeoutMs:IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS,directPollLocalitySeedTimeoutMs:30_000,directPollConcurrencyLimit:32,
       geminiStatus: geminiStatus === 'not_attempted' && searchDeadlineAt-Date.now() < 1000 ? 'skipped_search_deadline' : geminiStatus, geminiReason: geminiReason || (Date.now() >= searchDeadlineAt ? 'The five-minute search deadline was reached.' : null), serperPrimaryAttempted, serperFallbackAttempted, serperStatus: serperStatus === 'not_attempted' && searchDeadlineAt-Date.now() < 8000 ? 'skipped_search_deadline' : serperStatus, serperReason: serperReason || (Date.now() >= searchDeadlineAt ? 'The five-minute search deadline was reached.' : null),
       reason: String(result?.reason || '').slice(0, 240), queryCount: result?.queries.length || 0,
       groundedSourceCount: candidateSources.length, acceptedCandidateCount: acceptedCandidates.length, providerRelevanceRejectedCount:providerRelevanceRejections.length, providerRelevanceRejections:providerRelevanceRejections.slice(0,100),
