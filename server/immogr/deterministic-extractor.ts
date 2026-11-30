@@ -128,7 +128,18 @@ export function extractImmoGRDetailLinks(input: { page: ParsedHtmlPage; pageUrl:
  const baseHost=input.sourceHost.toLowerCase().replace(/^www\./,'');
  const rentalContext=/(?:\brent\b|\bmieten\b|\bwohnung\b|\bapartment\b|\bvermietung\b|\blocation\b|\blouer\b)/i.test([input.page.title,input.page.description,input.pageUrl].join(' '));
  if(!rentalContext)return [];
- const localityTokens=input.localities.map(normalized).filter(Boolean),seen=new Set<string>(),result:ImmoGRDetailLink[]=[];
+ const normalizeLocality=(value:string)=>normalized(value);
+ const localityAliases=(name:string):string[]=>{
+  const key=normalizeLocality(name);
+  const aliases:Record<string,string[]>={tschiertschen:['tschiertschen praden','tschiertschen-praden'],praden:['tschiertschen praden','tschiertschen-praden']};
+  return [key,...(aliases[key]||[])].filter(Boolean);
+ };
+ const localityTokens=input.localities.flatMap(localityAliases).filter(Boolean);
+ const localityPostcodes:Record<string,string[]>={chur:['7000','7001'],tschiertschen:['7064'],praden:['7064']};
+ const postcodes=input.localities.flatMap(name=>localityPostcodes[normalizeLocality(name)]||[]);
+ const pageScopeText=normalizeLocality(input.page.title+' '+input.page.description+' '+input.pageUrl);
+ const pageIsLocal=localityTokens.some(token=>pageScopeText.includes(token))||postcodes.some(postcode=>pageScopeText.includes(postcode));
+ const seen=new Set<string>(),result:ImmoGRDetailLink[]=[];
  const limit=Math.max(1,Math.min(30,Math.floor(input.maxLinks||20)));
  for(const link of input.page.links||[]){
   let url:URL;try{url=new URL(link.url,input.pageUrl);}catch{continue;}
@@ -136,11 +147,15 @@ export function extractImmoGRDetailLinks(input: { page: ParsedHtmlPage; pageUrl:
   if(url.protocol!=='https:'||(host!==baseHost&&!host.endsWith('.'+baseHost))||url.username||url.password)continue;
   const path=url.pathname.toLowerCase();
   if(/(?:trefferliste|search|results|result-list|suchergebnis|filter|\/rent\/[^/]+\/?$|\/mieten\/[^/]+\/?$)/i.test(path))continue;
-  const detail=/\/(?:listing|detail|property|object|objekt|annonce|annunci)\/[a-z0-9][a-z0-9._~-]{2,}/i.test(path)
+  const realAdvisorDetail=host==='realadvisor.ch'&&/^\/de\/mieten\/wohnung\/(?!$)[a-z0-9][a-z0-9-]{5,}/i.test(path);
+  const genericDetail=/(?:\/listing\/|\/detail\/|\/property\/|\/object\/|\/objekt\/|\/annonce\/|\/annunci\/)[a-z0-9][a-z0-9._~-]{2,}/i.test(path)
    || /\/(?:immobilien|immobilier)\/(?:rent|mieten|location)\/.+\/(?:[a-z0-9-]*\d{5,}|\d{5,})\/?$/i.test(path);
-  if(!detail)continue;
-  const searchable=normalized(String(link.text||'')+' '+url.pathname);
-  if(localityTokens.length&&!localityTokens.some((token)=>searchable.includes(token)))continue;
+  if(!realAdvisorDetail&&!genericDetail)continue;
+  const searchable=normalizeLocality(String(link.text||'')+' '+url.pathname+' '+url.search);
+  const linkIsLocal=localityTokens.some(token=>searchable.includes(token))||postcodes.some(postcode=>searchable.includes(postcode));
+  // A locality-specific catalogue may link to detail slugs that omit the town;
+  // still fetch them, then require exact locality evidence on the detail page.
+  if(localityTokens.length&&!linkIsLocal&&!pageIsLocal)continue;
   url.hash='';for(const key of [...url.searchParams.keys()])if(/^utm_/i.test(key)||['gclid','fbclid','mc_cid','mc_eid'].includes(key.toLowerCase()))url.searchParams.delete(key);
   const canonical=url.toString();if(seen.has(canonical))continue;seen.add(canonical);
   result.push({title:String(link.text||input.page.title||'Property listing').replace(/\s+/g,' ').trim().slice(0,180),url:canonical,snippet:String(link.text||'').slice(0,500)});
