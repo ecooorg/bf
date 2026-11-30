@@ -35,3 +35,4 @@ if (outputPath) {
   await writeFile(outputPath, json + '\n');
 }
 console.log(json);
+if (report.summary.fetchedPages === 0 || report.summary.sourceCards === 0) process.exitCode = 1;
