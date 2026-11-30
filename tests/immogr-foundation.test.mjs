@@ -484,6 +484,8 @@ test('Tschiertschen benchmark discovery includes tourism and owner-accommodation
   assert.match(routes,/isRentalDiscoverySource/);
   assert.match(routes,/clearly_not_relevant_accommodation/);
   assert.match(read('src/ImmoGR.tsx'),/Discover all accommodation in Tschiertschen/);
+  assert.match(read('src/ImmoGR.tsx'),/useState<string\[\]>\(\['tschiertschen'\]\)/);
+  assert.match(read('src/ImmoGR.tsx'),/setSelectedSourceIds\(next\.map\(\(source: ManualSource\) => source\.id\)\)/);
   assert.match(routes,/Ferienwohnung/);
   assert.doesNotMatch(routes,/-hotel -ferien/);
   assert.ok(registry.sources.some(source=>source.id==='chur_tourismus'&&source.homepageUrl==='https://shop.churtourismus.ch/Tschiertschen/ukv'));

@@ -22,12 +22,10 @@ export default function ImmoGR() {
   const [status, setStatus] = useState<ImmoGRStatus | null>(null);
 
   const [locality, setLocality] = useState('');
-  const [groupMode, setGroupMode] = useState<GroupMode>(() => {
-    try { const saved = localStorage.getItem('immogr.groupMode'); return saved === 'group1' || saved === 'group2' || saved === 'chur' ? saved : 'both'; } catch { return 'both'; }
-  });
+  const [groupMode, setGroupMode] = useState<GroupMode>('both');
   const [localities, setLocalities] = useState<LocalityOption[]>([]);
   const [manualLocalities, setManualLocalities] = useState<LocalityOption[]>([]);
-  const [selectedLocalityIds, setSelectedLocalityIds] = useState<string[]>(() => { try { const saved = JSON.parse(localStorage.getItem('immogr.searchLocalityIds.test.v2') || '[]'); return Array.isArray(saved) ? saved.filter((id): id is string => typeof id === 'string') : []; } catch { return []; } });
+  const [selectedLocalityIds, setSelectedLocalityIds] = useState<string[]>(['tschiertschen']);
   const category: 'direct_rental' = 'direct_rental';
   const [searchQuery, setSearchQuery] = useState('Discover all accommodation in Tschiertschen: Ferienwohnungen, Ferienhäuser, chalets, private owner websites, holiday rentals and historic accommodation. Do not require monthly price or long-term availability at discovery stage.');
   const [leads, setLeads] = useState<DiscoveryLead[]>([]);
@@ -77,7 +75,7 @@ export default function ImmoGR() {
   useEffect(() => {
     fetch('/api/immogr/sources', { credentials: 'same-origin' })
       .then(async (response) => { const body = await response.json().catch(() => ({})); if (!response.ok) throw new Error(body.error || 'Source registry unavailable'); return body; })
-      .then((body) => { const next = Array.isArray(body.sources) ? body.sources : []; setSources(next); const defaults = next.filter((source: ManualSource) => source.discoveryDefault).map((source: ManualSource) => source.id); try { if (localStorage.getItem('immogr.searchSourceIds.test.v2') === null) setSelectedSourceIds(next.map((source: ManualSource) => source.id)); else setSelectedSourceIds((current) => [...new Set([...current, ...defaults])]); } catch { setSelectedSourceIds((current) => [...new Set([...current, ...defaults])]); } })
+      .then((body) => { const next = Array.isArray(body.sources) ? body.sources : []; setSources(next); setSelectedSourceIds(next.map((source: ManualSource) => source.id)); })
       .catch((reason) => setManualMessage(reason instanceof Error ? reason.message : 'Source registry unavailable'));
   }, []);
   useEffect(() => {
