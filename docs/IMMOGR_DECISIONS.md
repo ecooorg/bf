@@ -135,3 +135,8 @@ Every foreground search receives a fresh immutable run UUID and a separate durab
 ## D-IMMOGR-039 — Locality-search entry points before homepage crawling (2026-11-30)
 
 For each selected source/locality, configured exact routes in `searchUrlTemplatesByLocality` are queued first, followed by reusable `searchUrlTemplates`, and only then the homepage and sitemap indexes. The homepage is a fallback/navigation seed and must not outrank configured search pages. Templates expand from canonical locality IDs/names and are accepted only as credential-free HTTPS URLs on the registered source host. Do not fabricate query parameters or label an unverified route as locality-filtered; sources without verified routes retain homepage/sitemap fallback. Public access, robots, authentication, paywall, CAPTCHA and technical access-control gates remain unchanged. This changes crawl seed order only; it does not alter provider sequence, scheduled sweep scope, or paid-provider authorization.
+
+
+### D-IMMOGR-039 route inventory addendum
+
+Verified regional/search-page entry points were added for Flatfox, Tutti, Anibis and immobilier.ch. Their search pages expose locality or canton filters; they are regional/category seeds, not proof that the page is pre-filtered to Tschiertschen. Ferienhausmiete has a direct Tschiertschen destination page. The runtime must still apply individual-page locality matching and later listing-detail evidence gates.
