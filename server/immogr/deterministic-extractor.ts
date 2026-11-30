@@ -151,8 +151,12 @@ export function extractImmoGRDetailLinks(input: { page: ParsedHtmlPage; pageUrl:
   const genericDetail=/(?:\/listing\/|\/detail\/|\/property\/|\/object\/|\/objekt\/|\/annonce\/|\/annunci\/)[a-z0-9][a-z0-9._~-]{2,}/i.test(path)
    || /\/(?:immobilien|immobilier)\/(?:rent|mieten|location)\/.+\/(?:[a-z0-9-]*\d{5,}|\d{5,})\/?$/i.test(path);
   if(!realAdvisorDetail&&!genericDetail)continue;
-  const searchable=normalizeLocality(String(link.text||'')+' '+url.pathname+' '+url.search);
+  const linkText=String(link.text||'');
+  const searchable=normalizeLocality(linkText+' '+url.pathname+' '+url.search);
   const linkIsLocal=localityTokens.some(token=>searchable.includes(token))||postcodes.some(postcode=>searchable.includes(postcode));
+  const explicitPlace=/(?:\\bin\\s+|\\bnear\\s+|\\bbei\\s+|à\\s+|\\ba\\s+)([a-z][a-z\\s'-]{1,35})$/i.exec(normalizeLocality(linkText));
+  const selectedNames=localityTokens.map(token=>token.trim());
+  if(explicitPlace&&!selectedNames.includes(explicitPlace[1].trim())&&!postcodes.some(postcode=>searchable.includes(postcode)))continue;
   // A locality-specific catalogue may link to detail slugs that omit the town;
   // still fetch them, then require exact locality evidence on the detail page.
   if(localityTokens.length&&!linkIsLocal&&!pageIsLocal)continue;
