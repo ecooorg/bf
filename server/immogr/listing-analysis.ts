@@ -1,5 +1,10 @@
 function normalizeLocalityLabel(value: string): string {
- return value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLocaleLowerCase('de-CH').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
+ return value.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').replace(/ß/g, 'ss').toLocaleLowerCase('de-CH').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\\s+/g, ' ');
+}
+function localityLabelsMatch(a:string,b:string):boolean {
+ const normalize=normalizeLocalityLabel;
+ const aliases=(value:string)=>{const n=normalize(value);return n==='tschiertschen praden'?['tschiertschen praden','tschiertschen','praden']:[n];};
+ return aliases(a).some(token=>aliases(b).includes(token));
 }
 function numericValues(value: string): number[] {
  return (value.match(/\d[\d'’.,]*/g) || []).map((token) => {
@@ -21,7 +26,7 @@ function quoteSupports(field: string, value: unknown, quote: string): boolean {
  switch (field) {
   case 'title': return q.includes(v) || v.includes(q);
   case 'rentalOffer': return value === true && /(?:\b(?:miet\w*|vermiet\w*|rent(?:al)?|affitto|locazione)\b|\bto\s+let\b|\bfor\s+rent\b|\bzu\s+vermieten\b|à\s+louer|a\s+louer)/iu.test(quote);
-  case 'locality': return (' '+normalizeLocalityLabel(quote)+' ').includes(' '+normalizeLocalityLabel(String(value))+' ');
+  case 'locality': return localityLabelsMatch(quote,String(value));
   case 'propertyType':
    if (value === 'apartment') return /wohnung|apartment|flat|appartement|appartamento/.test(q);
    if (value === 'house') return /haus|house|maison|casa/.test(q);
@@ -148,7 +153,7 @@ export function normalizeImmoGRListingAnalysis(raw: Record<string, unknown>, con
   if (url && seenListingUrls.has(url)) { rejectedCandidateCount++; continue; }
   if (url) seenListingUrls.add(url);
   const localityText = hasEvidence('locality') ? clean(record.locality, 120) : '';
-  const locality = context.localities.find((entry) => normalizeLocalityLabel(entry.name) === normalizeLocalityLabel(localityText));
+  const locality = context.localities.find((entry) => localityLabelsMatch(entry.name,localityText));
   const propertyTypeRaw = clean(record.propertyType, 40);
   const propertyType = (hasEvidence('propertyType') && validPropertyTypes.has(propertyTypeRaw) ? propertyTypeRaw : 'unknown') as ImmoGRListingCandidate['propertyType'];
   const amount = hasEvidence('priceAmount') ? Number(String(record.priceAmount ?? '').replace(/[’'\s]/g, '').replace(',', '.')) : NaN;
