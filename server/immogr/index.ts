@@ -839,26 +839,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       console.warn('[ImmoGR] scheduled source monitor tick failed', { sourceId, error: String((error as Error)?.message || error).slice(0, 140) });
     } finally { scheduledMonitorBusy = false; }
   };
-  // Provider-free background continuation of unfinished public crawl queues from Owner searches.
-  let backgroundCrawlBusy=false;
-  const backgroundCrawlTimer=setInterval(async()=>{
-    if(backgroundCrawlBusy||scheduledMonitorBusy)return;
-    backgroundCrawlBusy=true;
-    try{
-      const pool=await getPool();
-      const result=await pool.query("SELECT s.id,s.locality_ids,s.source_ids,s.category,c.source_id FROM immogr_discovery_sessions s JOIN immogr_source_crawl_state c ON c.session_id=s.id WHERE s.active=true AND c.status='active' ORDER BY c.last_polled_at ASC NULLS FIRST LIMIT 1");
-      const session=result.rows[0];
-      if(session){
-        const mock:any={statusCode:200,payload:null,status(code:number){this.statusCode=code;return this;},setHeader(_name:string,_value:string){return this;},json(payload:unknown){this.payload=payload;return this;}};
-        await discoveryHandler({body:{localityIds:session.locality_ids,sourceIds:[session.source_id],category:session.category,__resumeSessionId:session.id,__backgroundResume:true}},mock);
-        const monitorSession=await pool.query("SELECT active FROM immogr_discovery_sessions WHERE id=$1",[session.id]);
-        const monitorStatus=Boolean(monitorSession.rows[0]?.active)?'active':'completed';
-        await pool.query("UPDATE immogr_scheduled_source_monitor_runs SET status=$2,last_polled_at=now(),finished_at=CASE WHEN $2='active' THEN NULL ELSE now() END,diagnostics=CASE WHEN $3::jsonb='{}'::jsonb THEN diagnostics ELSE $3::jsonb END WHERE request_id=$1",[session.id,monitorStatus,JSON.stringify(mock.payload?.diagnostics||{})]);
-      }
-    }catch(error){console.warn('[ImmoGR] background crawl tick failed',String((error as Error)?.message||error).slice(0,140));}
-    finally{backgroundCrawlBusy=false;}
-  },60_000);
-  backgroundCrawlTimer.unref?.();
+  // Legacy discovery queue continuation is intentionally disabled. Foreground retrieval
+  // now runs only through the standalone source-first route and never resumes old runs.
 
   app.post('/api/immogr/runs/:runId/ui-snapshot', async (req, res) => {
     if (!requireOwner(req, res)) return;
@@ -939,47 +921,6 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
 
   // Temporary owner-token pilot: four localities × four selected sources, sequentially.
   // It uses search-engine grounding only; it never fetches source listing pages.
-  if (dependencies.pilotEnabled) {
-    app.post('/api/immogr/pilot', async (req, res) => {
-      const localityIds = Array.isArray(req.body?.localityIds) ? req.body.localityIds : [];
-      const sourceIds = Array.isArray(req.body?.sourceIds) ? req.body.sourceIds : [];
-      if (localityIds.length !== 4 || new Set(localityIds).size !== 4 || sourceIds.length !== 4 || new Set(sourceIds).size !== 4) {
-        return res.status(400).json({ success: false, code: 'INVALID_PILOT_SCOPE', error: 'Pilot requires exactly four distinct localityIds and four distinct sourceIds.' });
-      }
-      const localities = localityIds.map((id: unknown) => IMMOGR_LOCALITIES.find((item) => item.id === String(id)));
-      if (localities.some((item: any) => !item)) {
-        return res.status(400).json({ success: false, code: 'INVALID_PILOT_SCOPE', error: 'One or more localities are outside the owner-defined ImmoGR list.' });
-      }
-      const scope = resolveDiscoverySourceScope(sourceIds, sourceRegistry.sources);
-      if ('error' in scope || scope.sources.length !== 4) {
-        return res.status(400).json({ success: false, code: 'INVALID_PILOT_SCOPE', error: 'Selected sources are invalid.' });
-      }
-      const results: any[] = [];
-      for (const locality of localities as NonNullable<typeof localities[number]>[]) {
-        const mockRes: any = {
-          statusCode: 200,
-          payload: null,
-          status(code: number) { this.statusCode = code; return this; },
-          json(payload: unknown) { this.payload = payload; return this; },
-        };
-        try {
-          await discoveryHandler({ body: { locality: locality.name, groupMode: 'both', category: 'direct_rental', sourceIds } }, mockRes);
-          results.push({ localityId: locality.id, locality: locality.name, httpStatus: mockRes.statusCode, result: mockRes.payload });
-        } catch (error) {
-          results.push({ localityId: locality.id, locality: locality.name, httpStatus: 502, result: { success: false, code: 'PILOT_DISCOVERY_ERROR', error: String((error as Error)?.message || error).slice(0, 240) } });
-        }
-      }
-      const leadCount = results.reduce((total, item) => total + (Array.isArray(item.result?.leads) ? item.result.leads.length : 0), 0);
-      console.info('[ImmoGR] pilot completed', { localityCount: results.length, sourceCount: sourceIds.length, leadCount });
-      return res.json({
-        success: true, status: 'pilot_completed', generatedAt: new Date().toISOString(),
-        scope: { localityIds, sourceIds, category: 'direct_rental', requests: results.length },
-        summary: { leadCount, successfulLocalities: results.filter((item) => item.result?.success).length, failedLocalities: results.filter((item) => !item.result?.success).length },
-        results,
-        pageAcquisitionPerformed: false, listingAdmissionEnabled: false,
-        disclaimer: 'Search-engine candidate URLs only. No source listing pages were fetched, parsed, or stored; all leads remain unverified and require manual review.',
-      });
-    });
-  }
+  app.post('/api/immogr/pilot', (req, res) => { if (!requireOwner(req, res)) return; return res.status(410).json({ success: false, code: 'LEGACY_SEARCH_DISABLED', error: 'Provider-based pilot search is disabled.' }); });
   return runScheduledSourceMonitorTick;
 }
