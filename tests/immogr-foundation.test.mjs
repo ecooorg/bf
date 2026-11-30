@@ -96,7 +96,7 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(routes, /localitiesForMode/);
   assert.match(routes, /req\.body\?\.localityIds/);
   assert.match(routes, /selectedLocalities/);
-  assert.match(routes, /localityNames\.join/);
+  assert.match(routes, /localityNames: selectedLocalities\.map/);
   assert.match(routes, /maxQueries: Math\.min\(32, searchableSources\.length\)/);
   assert.match(routes, /const searchableSources = sourceScope\.sources\.filter/);
   assert.match(routes, /const directPollSources = searchableSources\.map/);
