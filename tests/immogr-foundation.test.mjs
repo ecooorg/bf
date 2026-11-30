@@ -295,7 +295,7 @@ test('ImmoGR discovery and local research render separate, category-aware candid
   assert.match(ui, /lead\.locality \|\| '—'/);
   assert.match(ui, /lead\.rooms != null/);
   assert.match(ui, /Open listing ↗/);
-  assert.doesNotMatch(ui, /Matches your search|Details to check|What we know about this listing|immogr-listing-price/);
+  assert.doesNotMatch(ui, /Matches your search|Details to check|What we know about this listing|className=\"immogr-listing-price\"/);
   assert.match(routes, /\/api\/immogr\/search/);
   assert.match(ui, /data-testid="immogr-manual-category"/);
   assert.match(ui, /data-testid="immogr-local-research-card"/);
@@ -347,6 +347,9 @@ test('ImmoGR stores a bounded, authenticated tablet layout snapshot for each com
   assert.ok(capture.includes('visualViewport'));
   assert.ok(capture.includes('devicePixelRatio'));
   assert.ok(capture.includes('expandedSections'));
+  assert.ok(capture.includes("card.querySelector('.immogr-listing-facts')"));
+  assert.ok(capture.includes("card.querySelector('a')"));
+  assert.doesNotMatch(capture, /querySelector\('h3'|immogr-card-badge/);
   assert.ok(ui.includes('immogr-ui-snapshot-status'));
   assert.ok(capture.includes('screenshot: { captured: false'));
   assert.doesNotMatch(capture, /outerHTML|innerHTML/);

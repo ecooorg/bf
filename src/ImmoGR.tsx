@@ -325,9 +325,11 @@ export default function ImmoGR() {
     const visibleCards = cards.flatMap((card, index) => {
       const rect = card.getBoundingClientRect();
       if (rect.width <= 0 || rect.height <= 0 || rect.bottom <= 0 || rect.top >= height || rect.right <= 0 || rect.left >= width) return [];
-      return [{ index, title: (card.querySelector('h3')?.textContent || '').trim().slice(0,180),
-        url: (card.querySelector('h3 a')?.getAttribute('href') || '').slice(0,1000),
-        badge: (card.querySelector('.immogr-card-badge')?.textContent || '').trim().slice(0,80),
+      const facts = card.querySelector('.immogr-listing-facts')?.children || [];
+      return [{ index, locality: (facts[0]?.textContent || '').trim().slice(0,100),
+        price: (facts[1]?.textContent || '').trim().slice(0,80),
+        rooms: (facts[2]?.textContent || '').trim().slice(0,40),
+        url: (card.querySelector('a')?.getAttribute('href') || '').slice(0,1000),
         rect: { x: Math.round(rect.x), y: Math.round(rect.y), width: Math.round(rect.width), height: Math.round(rect.height) },
         clipped: rect.left < 0 || rect.right > width || rect.top < 0 || rect.bottom > height }];
     });

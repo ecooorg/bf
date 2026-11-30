@@ -1,3 +1,7 @@
+## C132 — P132.3c
+- **CHANGE:** Updated UI snapshot extraction for the four-field card; corrected regression assertion scope.
+- **NOT_RUN:** CI and deployment for this correction.
+
 ## C132 — P132.3b
 - **CHANGE:** Aligned legacy UI assertions with the four-field card contract; patch 132.3b.
 - **NOT_RUN:** CI and deployment for this test correction.

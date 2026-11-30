@@ -1,3 +1,7 @@
+## C132 — P132.3c: snapshot and regression alignment
+- Tablet snapshots now capture the same four card facts and original link instead of removed title/badge elements.
+- Scope the card regression assertion to rendered JSX rather than legacy CSS class definitions.
+
 ## C132 — P132.3b: card contract test alignment
 - Updated UI regression tests to enforce the new four-field card contract and remove obsolete assertions for deleted card metadata.
 
