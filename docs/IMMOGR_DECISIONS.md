@@ -140,3 +140,6 @@ For each selected source/locality, configured exact routes in `searchUrlTemplate
 ### D-IMMOGR-039 route inventory addendum
 
 Verified regional/search-page entry points were added for Flatfox, Tutti, Anibis and immobilier.ch. Their search pages expose locality or canton filters; they are regional/category seeds, not proof that the page is pre-filtered to Tschiertschen. Ferienhausmiete has a direct Tschiertschen destination page. The runtime must still apply individual-page locality matching and later listing-detail evidence gates.
+
+
+D-IMMOGR-039 route inventory addendum: Flatradar's dedicated `/en/search` interface is configured as its search entry point rather than the marketing homepage. The route is a natural-language search UI; no undocumented query-string encoding is assumed.
