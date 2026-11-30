@@ -609,7 +609,6 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     // Foreground methods are additive; each enabled method runs independently within the shared deadline.
     if (!req.body?.__backgroundResume && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
       serperPrimaryAttempted = true;
-      const localityTerms = localityNames.join(' OR ');
       const localityTerms = localityNames.map((name)=>'"'+name+'"').join(' OR ');
       const localityPostcodes=localityIds.flatMap((id)=>({chur:['7000','7001'],tschiertschen:['7064'],praden:['7064']} as Record<string,string[]>)[id]||[]);
       const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' (' + localityTerms + (localityPostcodes.length?' OR '+localityPostcodes.map(code=>'"'+code+'"').join(' OR '):'') + ') ("Wohnung mieten" OR "Haus mieten" OR Mietwohnung) -kaufen -parkplatz -WG -hotel -ferien');
