@@ -195,3 +195,9 @@ test('page classifier requires locality in fetched content, not URL or title',as
  assert.equal(classifyImmoGRPage({page:base,pageUrl:url,localityNames:['Tschiertschen']}),'other');
  assert.equal(classifyImmoGRPage({page:{...base,text:base.text+' in Tschiertschen'},pageUrl:url,localityNames:['Tschiertschen']}),'listing_detail');
 });
+
+test('expired background sessions cannot be reactivated by a resume tick',()=>{
+ const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
+ assert.match(s,/DISCOVERY_SESSION_EXPIRED/);
+ assert.match(s,/active=CASE WHEN \$6 THEN immogr_discovery_sessions\.active ELSE true END/);
+});

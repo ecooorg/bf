@@ -12,7 +12,7 @@ export function classifyImmoGRPage(input:{page:ParsedHtmlPage;pageUrl:string;loc
  if(/log in|sign in|login|anmelden|connexion|accedi|you must log in|register to continue/i.test(content.slice(0,5000)))return 'login_gate';
  if(/\/(?:profile|user|users|member|members|account|login)(?:\/|$)/i.test(p))return 'profile';
  if(p==='/')return 'homepage';
- if(/wg-zimmer|wohngemeinschaft|parkplatz|stellplatz|parking|gastfreundschaft|hospitality|hotelzimmer|guesthouse|gasthof|immobilienpreise|preisstatistik|preis-pro-m2|price-per-square-meter|mietpreise/i.test(p)||/\bwg[- ]zimmer\b|wohngemeinschaft|parkplatz mieten|parking space|hotelzimmer|guesthouse|gasthof|immobilienpreise|preisstatistik|preis pro m[²2]/i.test(title))return 'catalog';
+ if(/wg-zimmer|wohngemeinschaft|parkplatz|stellplatz|parking|gastfreundschaft|hospitality|hotelzimmer|hotel|lodging|accommodation|pension|guesthouse|gasthof|immobilienpreise|preisstatistik|preis-pro-m2|price-per-square-meter|mietpreise/i.test(p)||/\bwg[- ]zimmer\b|wohngemeinschaft|parkplatz mieten|parking space|\bhotel\b|hotelzimmer|lodging|accommodation|pension|guesthouse|gasthof|immobilienpreise|preisstatistik|preis pro m[²2]/i.test(title))return 'catalog';
  if(/\/(?:de\/)?mieten\/[^/]+\/(?:wohnung|haus|zimmer|parkplatz|wg-zimmer|gastfreundschaft)$/.test(p)||/\/(?:de\/)?mieten\/\d{4}-[^/]+(?:\/(?:wohnung|haus|zimmer|parkplatz|wg-zimmer))?$/.test(p)||/\/(?:de\/)?immobilienpreise-pro-m2(?:\/|$)/.test(p)||isImmoGRCatalogPageUrl(input.pageUrl)||p==='/graubuenden'||/suchergebnisse|trefferliste|search results|immobilien mieten in/i.test(title))return 'catalog';
  if(!hasLocality(content,input.localityNames))return 'other';
  if(ld.some(x=>/itemlist|searchresultspage|collectionpage/.test(x)))return 'catalog';

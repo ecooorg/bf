@@ -368,7 +368,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const statePool=await getPool();
       await statePool.query("UPDATE immogr_discovery_sessions SET active=false,last_polled_at=now() WHERE active=true AND COALESCE(last_polled_at,last_user_started_at,created_at)<now()-interval '7 days'");
       await statePool.query("UPDATE immogr_source_crawl_state SET queue='[]'::jsonb,status='complete',last_polled_at=now(),updated_at=now() WHERE status='active' AND session_id IN (SELECT id FROM immogr_discovery_sessions WHERE active=false)");
-      await statePool.query("INSERT INTO immogr_discovery_sessions(id,locality_ids,source_ids,category,search_run_id,active,last_polled_at,last_user_started_at) VALUES($1,$2::text[],$3::text[],$4,$5,true,now(),now()) ON CONFLICT(id) DO UPDATE SET active=true,last_polled_at=now(),search_run_id=COALESCE(immogr_discovery_sessions.search_run_id,EXCLUDED.search_run_id),last_user_started_at=CASE WHEN $6 THEN immogr_discovery_sessions.last_user_started_at ELSE now() END",
+      if(backgroundResume && typeof req.body?.__resumeSessionId==='string'){
+        const resumeState=await statePool.query("SELECT active FROM immogr_discovery_sessions WHERE id=$1",[requestId]);
+        if(resumeState.rows.length&&!resumeState.rows[0].active)return res.status(409).json({success:false,code:'DISCOVERY_SESSION_EXPIRED',error:'This background discovery session has expired and cannot be reactivated.'});
+      }
+      await statePool.query("INSERT INTO immogr_discovery_sessions(id,locality_ids,source_ids,category,search_run_id,active,last_polled_at,last_user_started_at) VALUES($1,$2::text[],$3::text[],$4,$5,true,now(),now()) ON CONFLICT(id) DO UPDATE SET active=CASE WHEN $6 THEN immogr_discovery_sessions.active ELSE true END,last_polled_at=CASE WHEN $6 AND NOT immogr_discovery_sessions.active THEN immogr_discovery_sessions.last_polled_at ELSE now() END,search_run_id=COALESCE(immogr_discovery_sessions.search_run_id,EXCLUDED.search_run_id),last_user_started_at=CASE WHEN $6 THEN immogr_discovery_sessions.last_user_started_at ELSE now() END",
         [requestId,localityIds,sourceScope.sources.map(source=>source.id),category,searchRunId,backgroundResume]);
     } catch(error) { console.warn('[ImmoGR] crawl session persistence failed',String((error as Error)?.message||error).slice(0,120)); }
     const directPollStartedAt = Number(req.body?.__searchStartedAt) || Date.now();
