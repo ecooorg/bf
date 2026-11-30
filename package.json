@@ -56,7 +56,8 @@
     "carousel:live": "node --import tsx scripts/carousel-live-smoke.mjs",
     "test:search-heuristics": "node --import tsx --test --test-timeout=60000 tests/search-retrieval.test.mjs tests/search-decoupling.test.mjs",
     "workflow:preflight": "node scripts/workflow-preflight.mjs",
-    "test:immogr-source-first": "node --import tsx --test --test-timeout=60000 tests/immogr-page-fetcher.test.mjs tests/immogr-source-first.test.mjs tests/immogr-source-first-isolation.test.mjs"
+    "test:immogr-source-first": "node --import tsx --test --test-timeout=60000 tests/immogr-page-fetcher.test.mjs tests/immogr-source-first.test.mjs tests/immogr-source-first-isolation.test.mjs",
+    "immogr:independent-benchmark": "node --import tsx scripts/immogr-independent-benchmark.mjs"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",
