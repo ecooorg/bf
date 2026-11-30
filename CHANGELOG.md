@@ -1,3 +1,6 @@
+## C132 — P132.4j: close type contract and run Core CI on push
+- Added the missing `rentalOffer` value to normalized candidate output, made empty-evidence candidates fail closed, aligned regression tests with the five-condition rule and enabled the authorized Core CI on main pushes.
+
 ## C132 — P132.4i: align publication contract and evidence integrity
 - Fixed the locality schema reference, required all five same-page evidence facts and exact fetched detail URL, removed owner/contact gates, and separated discovery from Search Results.
 - Reconciled normative specifications, decision IDs, regression fixtures and package patch metadata.

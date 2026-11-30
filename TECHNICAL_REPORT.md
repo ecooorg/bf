@@ -1,3 +1,10 @@
+## C132 — P132.4j
+- **FIX:** Completed the typed candidate contract for the `rentalOffer` evidence field; empty evidence now rejects rather than remaining review-only.
+- **TEST:** Replaced obsolete owner/contact and weekly/nightly prospect assertions; added room-boundary coverage.
+- **CI:** Enabled provider-secret-free Core CI on every push to main plus manual dispatch.
+- **VERSION:** 132.4j.
+- **PENDING:** Hosted Core CI and Render deploy verification.
+
 ## C132 — P132.4i
 - **CHANGE:** Corrected `canton_code`; strict API publication now requires all seven field-evidence records from one retrieved `listing_detail` source page whose final URL equals the listing URL.
 - **CHANGE:** Qualification checks rental evidence anywhere on the fetched page, exact locality, apartment/house, 3.5–5.5 rooms and CHF/month <= 2,000; owner/contact/seasonal metadata are not gates.

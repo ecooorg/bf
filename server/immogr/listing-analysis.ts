@@ -185,9 +185,9 @@ export function normalizeImmoGRListingAnalysis(raw: Record<string, unknown>, con
    if (rentalOffer && propertyKindAllowed && roomsAllowed && locality && priceAllowed && title && url === context.pageUrl && pageType === 'listing_detail' && evidenceComplete) qualification = 'qualified_candidate';
    else qualification = 'rejected';
   }
-  if (!evidence.length) { qualification = 'needs_review'; reasons.push('No source quotations survived evidence validation.'); }
+  if (!evidence.length) { qualification = 'rejected'; reasons.push('No source quotations survived evidence validation.'); }
   const confidence: ImmoGRListingCandidate['confidence'] = evidence.length >= 6 && locality && title && url ? 'high' : evidence.length >= 3 ? 'medium' : 'low';
-  candidates.push({ title: title || clean(record.title, 240) || 'Unidentified property candidate', url, locality: locality?.name || null, localityId: locality?.id || null, propertyType, priceAmount, currency, pricePeriod, rooms, areaSqm, availability, ownerClass, directContact, minTermYears, qualification, confidence, reasons: reasons.length ? reasons : ['All category-specific fields have direct source evidence; owner review is still required.'], evidence });
+  candidates.push({ title: title || clean(record.title, 240) || 'Unidentified property candidate', url, locality: locality?.name || null, localityId: locality?.id || null, propertyType, priceAmount, currency, pricePeriod, rooms, areaSqm, availability, ownerClass, directContact, minTermYears, rentalOffer, qualification, confidence, reasons: reasons.length ? reasons : ['All five search-result conditions have direct evidence from this detail page.'], evidence });
  }
  return { pageType, pageTitle: clean(raw.pageTitle, 300), candidates, rejectedCandidateCount, notes: (Array.isArray(raw.notes) ? raw.notes : []).map((value) => clean(value, 240)).filter(Boolean).slice(0, 8) };
 }
