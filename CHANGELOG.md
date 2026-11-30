@@ -1,3 +1,6 @@
+## C132 — P132.3a: card price formatting correction
+- Ensure the currency and numeric amount render together in the minimal card.
+
 ## C132 — P132.3: minimal listing cards
 - Result cards now contain exactly locality, price, room count and the original listing link; removed title, snippets, property type, advertiser, freshness, status and evidence from cards.
 - Persist and return the already-extracted room count through PostgreSQL and the listings API.

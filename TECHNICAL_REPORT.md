@@ -1,3 +1,7 @@
+## C132 — P132.3a
+- **CHANGE:** Corrected price expression precedence so cards show e.g. CHF 1’850, not currency alone.
+- **NOT_RUN:** CI and deployment for this correction.
+
 ## C132 — P132.3
 - **CHANGE:** Reduced ImmoGR result cards to the four requested fields; added additive rooms persistence/API field. Product patch 132.3.
 - **NOT_RUN:** CI, production build, deployment and visual browser verification.

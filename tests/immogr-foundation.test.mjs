@@ -444,6 +444,7 @@ test('ImmoGR result cards show only locality, price, rooms and the original list
  assert.match(ui,/rooms\?: number \| null/);
  assert.match(card,/lead\.locality \|\| '—'/);
  assert.match(card,/lead\.priceAmount != null/);
+ assert.match(card,/\(lead\.currency \|\| 'CHF'\) \+ ' '/);
  assert.match(card,/lead\.rooms != null/);
  assert.match(card,/Open listing ↗/);
  assert.doesNotMatch(card,/lead\.title|lead\.snippet|lead\.ownerClass|lead\.freshness|lead\.sourceName|lead\.evidence|lead\.propertyType|What we know about this listing|Price unknown|Details to check/);

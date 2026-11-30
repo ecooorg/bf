@@ -550,7 +550,7 @@ export default function ImmoGR() {
       {leads.length > 0 && <div className="immogr-lead-list" data-testid="immogr-candidate-cards">{leads.map((lead) => <article className="immogr-lead-card" key={lead.url}>
         <div className="immogr-listing-facts" style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
           <span>{lead.locality || '—'}</span>
-          <span>{lead.priceAmount != null ? lead.currency || 'CHF' + ' ' + lead.priceAmount.toLocaleString('de-CH', { maximumFractionDigits: 2 }) : '—'}</span>
+          <span>{lead.priceAmount != null ? (lead.currency || 'CHF') + ' ' + lead.priceAmount.toLocaleString('de-CH', { maximumFractionDigits: 2 }) : '—'}</span>
           <span>{lead.rooms != null ? lead.rooms.toLocaleString('de-CH') + ' rooms' : '—'}</span>
         </div>
         <a href={lead.url} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', marginTop: 10 }}>Open listing ↗</a>
