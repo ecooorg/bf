@@ -58,7 +58,10 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://flatfox.ch/"
+      "homepageUrl": "https://flatfox.ch/",
+      "searchUrlTemplates": [
+        "https://flatfox.ch/c/de/wohnung-mieten/"
+      ]
     },
     {
       "id": "tutti",
@@ -72,7 +75,10 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.tutti.ch/"
+      "homepageUrl": "https://www.tutti.ch/",
+      "searchUrlTemplates": [
+        "https://www.tutti.ch/de/immobilien"
+      ]
     },
     {
       "id": "anibis",
@@ -86,7 +92,10 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.anibis.ch/"
+      "homepageUrl": "https://www.anibis.ch/",
+      "searchUrlTemplates": [
+        "https://www.anibis.ch/de/immobilien"
+      ]
     },
     {
       "id": "immoscout24",
@@ -240,7 +249,10 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.immobilier.ch/"
+      "homepageUrl": "https://www.immobilier.ch/",
+      "searchUrlTemplates": [
+        "https://www.immobilier.ch/de/mieten/wohnung-haus/graubunden/seite-1"
+      ]
     },
     {
       "id": "lookmove_api",
