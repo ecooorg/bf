@@ -65,6 +65,14 @@ export default function ImmoGR() {
     } finally { setBusy(false); }
   }
   const cards = report?.cards || [];
+  function exportSourceReport() {
+    if (!report) return;
+    const blob = new Blob([JSON.stringify(report, null, 2)], { type: 'application/json;charset=utf-8' });
+    const href = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = href; link.download = 'immogr-source-first-report.json'; link.click();
+    URL.revokeObjectURL(href);
+  }
   return (
     <main data-testid="immogr-root" style={{ maxWidth: 1240, margin: '0 auto', padding: '16px 12px', color: '#eef4ff', fontFamily: 'system-ui,sans-serif' }}>
       <header style={{ marginBottom: 14 }}>
@@ -113,7 +121,12 @@ export default function ImmoGR() {
           </div>
         </article>)}
       </div>}
-      {report && <details style={{ marginTop: 14, ...cardStyle }}>
+      {report && <section aria-label="Отчёт о поиске по источникам" style={{ marginTop: 14 }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginBottom: 7 }}>
+          <strong>Отчёт о поиске по источникам</strong>
+          <button type="button" onClick={exportSourceReport} style={{ border: '1px solid #52708e', borderRadius: 7, padding: '7px 10px', background: '#14283e', color: '#eef4ff', cursor: 'pointer' }}>Экспортировать отчёт JSON</button>
+        </div>
+        <details style={cardStyle}>
         <summary style={{ cursor: 'pointer', fontSize: 13 }}>Диагностика ({report.observations.length} URL) · {report.disclaimer}</summary>
         <div style={{ marginTop: 9, fontSize: 12 }}>
           <div>Успешно: {report.summary.fetchedPages ?? 0} · Ошибки: {report.summary.failedPages ?? 0} · Каталоги: {report.summary.cataloguesExpanded ?? 0} · Ссылки: {report.summary.discoveredDetailUrls ?? 0}</div>
@@ -121,7 +134,8 @@ export default function ImmoGR() {
             <b>{item.status}</b> · {item.pageTitle || item.label}<div style={{ color: '#8199b2' }}>{item.finalUrl || item.requestedUrl}</div><small>{item.reason || 'HTTP '+(item.httpStatus ?? '—')} · карточка: {item.cardCreated ? 'да':'нет'}</small>
           </div>)}
         </div>
-      </details>}
+        </details>
+      </section>}
       {report?.benchmarkComparison && <details style={{ marginTop: 8, ...cardStyle }}><summary>Сравнение с эталоном ({report.benchmarkComparison.matchedCount}/{report.benchmarkComparison.targetCount})</summary>
         {report.benchmarkComparison.matches.map(item=><div key={item.benchmarkId} style={{ padding: '5px 0', borderTop: '1px solid #29435f', display: 'grid', gridTemplateColumns: '1fr 1fr 38px', gap: 6, fontSize: 12 }}>
           <span>{item.benchmarkTitle}</span><span>{item.matchedCardTitle ? <a href={item.matchedCardUrl || '#'}>{item.matchedCardTitle}</a> : 'Не найдено'}</span><span>{Math.round(item.score*100)}%</span>
