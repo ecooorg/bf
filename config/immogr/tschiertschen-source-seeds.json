@@ -10,6 +10,30 @@
   },
   "seeds": [
     {
+      "label": "Chur Tourismus — öffentliche Suchergebnisliste (33 Einträge)",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/search?globalReset=1",
+      "sourceId": "chur_tourismus",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen Tourismus — Ferienwohnungen",
+      "url": "https://www.tschiertschen.ch/de/ferien-buchen/unterkuenfte/ferienwohnungen",
+      "sourceId": "tschiertschen_tourism",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen Tourismus — Unterkunftsübersicht",
+      "url": "https://www.tschiertschen.ch/de/ferien-buchen/unterkuenfte",
+      "sourceId": "tschiertschen_tourism",
+      "format": "html"
+    },
+    {
+      "label": "E-domizil — Tschiertschen Unterkunftssuche",
+      "url": "https://www.e-domizil.ch/ferienhaeuser/ch/chur-und-umgebung/tschiertschen/1375/",
+      "sourceId": "e-domizil",
+      "format": "html"
+    },
+    {
       "label": "Chur Tourismus Unterkunftskatalog — Ortsübersicht",
       "url": "https://shop.churtourismus.ch/Tschiertschen/ukv",
       "sourceId": "chur_tourismus",
