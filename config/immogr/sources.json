@@ -266,7 +266,16 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.lookmove.ch/EN"
+      "homepageUrl": "https://www.lookmove.ch/EN",
+      "searchUrlTemplates": [
+        "https://www.lookmove.ch/de/immobilien/mieten/wohnung%2C1/graubunden-gr%2C100010",
+        "https://www.lookmove.ch/de/immobilien/mieten/wohnung-haus%2C3/graubunden-gr%2C100010"
+      ],
+      "searchUrlTemplatesByLocality": {
+        "chur": [
+          "https://www.lookmove.ch/de/immobilien/mieten/wohnung-haus%2C3/chur%2C200719"
+        ]
+      }
     },
     {
       "id": "discover_swiss",
@@ -308,7 +317,13 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.e-domizil.ch/"
+      "homepageUrl": "https://www.e-domizil.ch/",
+      "searchUrlTemplates": [],
+      "searchUrlTemplatesByLocality": {
+        "tschiertschen": [
+          "https://www.e-domizil.ch/ferienhaeuser/ch/chur-und-umgebung/tschiertschen/1375/1043412/"
+        ]
+      }
     },
     {
       "id": "flatradar_ch",
@@ -353,7 +368,16 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.lookmove.ch/EN"
+      "homepageUrl": "https://www.lookmove.ch/EN",
+      "searchUrlTemplates": [
+        "https://www.lookmove.ch/de/immobilien/mieten/wohnung%2C1/graubunden-gr%2C100010",
+        "https://www.lookmove.ch/de/immobilien/mieten/wohnung-haus%2C3/graubunden-gr%2C100010"
+      ],
+      "searchUrlTemplatesByLocality": {
+        "chur": [
+          "https://www.lookmove.ch/de/immobilien/mieten/wohnung-haus%2C3/chur%2C200719"
+        ]
+      }
     },
     {
       "id": "flatli",
@@ -367,7 +391,15 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://flatli.ch/en"
+      "homepageUrl": "https://flatli.ch/en",
+      "searchUrlTemplates": [
+        "https://flatli.ch/de/mieten/kanton-graubuenden"
+      ],
+      "searchUrlTemplatesByLocality": {
+        "chur": [
+          "https://flatli.ch/de/mieten/chur"
+        ]
+      }
     },
     {
       "id": "urbanhome",
@@ -454,7 +486,13 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.wgzimmer.ch/"
+      "homepageUrl": "https://www.wgzimmer.ch/",
+      "searchUrlTemplates": [],
+      "searchUrlTemplatesByLocality": {
+        "chur": [
+          "https://wg27.wgzimmer.ch/wg-zimmer/chur.html"
+        ]
+      }
     },
     {
       "id": "students",
