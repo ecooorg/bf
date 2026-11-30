@@ -112,7 +112,7 @@ KeepAlive first checks the dedicated public `/health` liveness endpoint, then pe
 
 
 ## D-IMMOGR-035 — Incremental page diagnostics and locality-gated provider leads (2026-11-30)
-Direct crawl progress is persisted URL-by-URL during the crawl, not only at request completion. Each source seed and fetched page records status, HTTP status, coarse page type, locality-match candidate count, queue counters, and sanitized details. Serper and Gemini candidate URLs are usable only when that individual result title/snippet mentions at least one selected locality and the URL is not an identifiable Facebook personal-profile URL; preserve source provenance and never infer locality from unrelated results. This relevance gate does not add rental/property/price filters. Existing obvious root-page and personal-profile noise is marked rejected additively; evidence-backed detail pages are not changed. No provider calls are added or made by this decision.
+Direct crawl progress is persisted URL-by-URL during the crawl, not only at request completion. Each source seed and fetched page records status, HTTP status, coarse page type, locality-match candidate count, queue counters, and sanitized details. Historical D-IMMOGR-035 locality-snippet gate is superseded by D-IMMOGR-041: foreground provider URLs on registered selected-source hosts may be retained as unverified discovery leads without locality in the title/snippet/URL. Preserve provenance and reject identifiable Facebook personal profiles. Locality is verified after page retrieval; the five-fact Search Result gate remains unchanged. No provider-call authorization is implied by this historical decision.
 
 ## D-IMMOGR-036 — Five-condition fail-closed search-result gate (2026-11-30)
 
