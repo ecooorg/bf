@@ -62,6 +62,30 @@ function normalizedPropertyKey(title: string): string {
 }
 function roomCount(text: string): number | null { const match = text.match(/(\d+(?:[.,]\d+)?)\s*(?:Zimmer|Zimmerwohnung|rooms?|pi[eè]ces|vani)\b/i); if (!match) return null; const value = Number(match[1].replace(',', '.')); return Number.isFinite(value) ? value : null; }
 
+
+function pdfLocalAccommodationEntries(text: string): Array<{title:string;excerpt:string}> {
+  const lines = text.split(/\r?\n/).map(line => line.replace(/\s+/g, ' ').trim()).filter(Boolean);
+  const entries: Array<{title:string;excerpt:string}> = [];
+  for (let i = 0; i < lines.length; i++) {
+    if (!/\b7064\s+(?:Tschiertschen|Praden)\b/i.test(lines[i])) continue;
+    const candidates = [lines[i - 1], lines[i - 2], lines[i - 3]].filter(Boolean) as string[];
+    let raw = candidates.find(line => !/^[A-Z]\d{1,3}$/.test(line) && /[A-Za-zÄÖÜäöüß]{3,}/.test(line) && !/^(?:W|H|EZ|DZ|ferienwohnungen|apartment)$/i.test(line));
+    if (!raw) continue;
+    raw = raw.replace(/^[A-Z]\d{1,3}\s+/, '').trim();
+    const tokens = raw.split(/\s+/);
+    let title = tokens[0];
+    if (/^(?:Ob)$/i.test(tokens[0] || '') && /^(?:der)$/i.test(tokens[1] || '')) title = tokens.slice(0, 3).join(' ');
+    else if (/^(?:Uf)$/i.test(tokens[0] || '') && /^(?:Ägerta|Aegerta)$/i.test(tokens[1] || '')) title = tokens.slice(0, 2).join(' ');
+    else if (/^(?:Ferienwohnung|Ferienhaus|Chalet|Maiensäss|Maiensaess|Haus|Apartment)$/i.test(tokens[0] || '')) title = tokens.slice(0, 2).join(' ');
+    else if (/^(?:Aux)$/i.test(tokens[0] || '')) title = tokens.slice(0, 2).join(' ');
+    title = title.replace(/[.,;:]+$/, '').trim();
+    if (title.length < 3) continue;
+    const excerpt = lines.slice(Math.max(0, i - 3), Math.min(lines.length, i + 8)).join(' ').slice(0, 650);
+    if (!entries.some(item => normalizedPropertyKey(item.title) === normalizedPropertyKey(title))) entries.push({title,excerpt});
+  }
+  return entries;
+}
+
 /** Standalone source-first retrieval. No legacy discovery, parser, extractor, provider or qualification pipeline is invoked. */
 export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; maxPages?: number; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; summary: Record<string, number> }> {
   const fetchPage = options.fetchPage || fetchImmoGRPage;
@@ -87,6 +111,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       const catalog = isCatalogue(finalUrl) || (childLinks.length >= 3 && /unterk[uü]nfte|ferienwohnungen|tschiertschen/i.test(title + ' ' + text.slice(0, 800)));
       if (catalog) {
         catalogues++;
+        for (const entry of pdfEntries) { const propertyKey = normalizedPropertyKey(entry.title); const id = 'pdf-' + propertyKey.replace(/[^a-z0-9]+/g, '-').slice(0,70); if (!cards.some(card => normalizedPropertyKey(card.title) === propertyKey)) cards.push({ id, title: entry.title, url: canonicalSourceUrl(finalUrl), host: new URL(finalUrl).hostname, locality: 'Tschiertschen', priceText: null, priceAmount: null, currency: null, pricePeriod: null, rooms: roomCount(entry.excerpt), excerpt: entry.excerpt, sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)] }); }
         for (const child of childLinks) if (!queued.has(child)) { queued.add(child); queue.push({ url: child, label: 'Detail page discovered from ' + task.label, sourceId: task.sourceId, format: 'html' }); detailLinks++; }
         if (/\/Tschiertschen\/ukv\/?$|\/ukv\/(?:result|search)\/?$/i.test(new URL(finalUrl).pathname)) for (const pageNo of Array.from({length: 2}, (_, i) => i + 2)) { const next = new URL('/Tschiertschen/ukv/result/?page=' + pageNo, finalUrl).toString(); if (!queued.has(next)) { queued.add(next); queue.push({ url: next, label: 'Catalogue page ' + pageNo, sourceId: task.sourceId, format: 'html' }); } }
       }
