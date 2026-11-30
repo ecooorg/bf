@@ -12,6 +12,7 @@ export type RetrievedPage = {
   bytes: number;
   contentFingerprint: string;
   redirectCount: number;
+  retrievalMethod?: 'direct_http' | 'jina_reader';
 };
 export type PageFetchResult = { ok: true; page: RetrievedPage } | { ok: false; requestedUrl: string; code: string; statusCode?: number; detail?: string };
 type FetcherOptions = {
