@@ -29,7 +29,7 @@ jobs:
       - name: Core tests
         run: npm run test:core
       - name: Registered source-first public-page smoke (no legacy engine or provider calls)
-        run: npm run smoke:immogr:public
+        run: npm run smoke:immogr:source-first
         continue-on-error: true
       - name: Production build
         run: npm run build
