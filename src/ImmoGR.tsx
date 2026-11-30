@@ -1,9 +1,10 @@
 import { useEffect, useState, type CSSProperties, type FormEvent } from 'react';
+import { expandImmoGRNearbyLocalities } from '../server/immogr/localities.ts';
 import { extractSchemaFactsFromJsonLd, normalizeLocalityLabel } from './immogr/local-schema.ts';
 import { inspectLocalHtmlDocument, type LocalPageInspection } from './immogr/local-page-inspector.ts';
 import { downloadAllLogs } from './allLogs.ts';
 type ImmoGRStatus = { product: string; stage: string; liveDiscoveryEnabled: boolean; liveSearchEnabled: boolean; listingQualificationEnabled: boolean; message: string; resultCategories: string[]; urlContextConfigured?: boolean; remotePageAcquisitionEnabled?: boolean };
-type DiscoveryLead = { title: string; url: string; host: string; snippet?: string; verification: string; freshness?: string; lastCheckedAt?: string | null; availabilityState?: string; locality?: string | null; localityId?: string | null; propertyType?: string; priceAmount?: number | null; rooms?: number | null; currency?: string | null; pricePeriod?: string; ownerClass?: string; qualification?: string; confidence?: string; sourceName?: string; evidence?: Array<{ field: string; quote: string }> };
+type DiscoveryLead = { title: string; url: string; host: string; snippet?: string; verification: string; freshness?: string; lastCheckedAt?: string | null; availabilityState?: string; locality?: string | null; localityId?: string | null; propertyType?: string; priceAmount?: number | null; rooms?: number | null; currency?: string | null; pricePeriod?: string; ownerClass?: string; qualification?: string; confidence?: string; sourceName?: string; nearbyAlternative?: boolean; evidence?: Array<{ field: string; quote: string }> };
 type LocalityOption = { id: string; name: string; canton: 'GR'; group: 0 | 1 | 2 };
 type GroupMode = 'group1' | 'group2' | 'both' | 'chur';
 type ManualSource = { id: string; name: string; category: string; ownerSignal: string; homepageUrl?: string };
@@ -368,7 +369,8 @@ export default function ImmoGR() {
       if (!selectedSourceIds.length) throw new Error('Select at least one source.');
       if (!selectedLocalityIds.length) throw new Error('Select at least one locality.');
       const runId = crypto.randomUUID();
-      const requestBody = { localityIds: selectedLocalityIds, category, sourceIds: selectedSourceIds, query: searchQuery.trim(), searchRunId: runId };
+      const localityExpansion = expandImmoGRNearbyLocalities(selectedLocalityIds);
+      const requestBody = { localityIds: localityExpansion.localityIds, selectedLocalityIds, fallbackLocalityIds: localityExpansion.fallbackLocalityIds, category, sourceIds: selectedSourceIds, query: searchQuery.trim(), searchRunId: runId };
       const discoveryResponse = await fetch('/api/immogr/discovery', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(requestBody) });
       const discovery = await discoveryResponse.json().catch(() => ({}));
       if (!discoveryResponse.ok || !discovery.success) {
@@ -399,11 +401,12 @@ export default function ImmoGR() {
         typeof item.rooms === 'number' && item.rooms >= 3.5 && item.rooms <= 5.5 &&
         item.currency === 'CHF' && item.pricePeriod === 'month' &&
         typeof item.priceAmount === 'number' && item.priceAmount <= 2000 &&
-        Boolean(item.localityId) && Boolean(item.url) && item.verification === 'qualified_candidate');
+        Boolean(item.localityId) && Boolean(item.url) && item.verification === 'qualified_candidate')
+        .map((item)=>({...item,nearbyAlternative:localityExpansion.fallbackLocalityIds.includes(String(item.localityId))}));
       setLeads(strictMatches);
-      setSearchDiagnostics({ ...discoveryDiagnostics, httpStatus: response.status, runId: body.runId, status: body.status === 'succeeded' && discovery.status === 'discovery_empty' ? 'completed_without_leads' : body.status, discovered: body.discovered, staleRechecks: body.staleRechecks, attempted: body.attempted, fetched: body.fetched, failed: body.failed, publicIndexOnly: body.publicIndexOnly, candidateCount: body.candidateCount, stage: 'complete' });
+      setSearchDiagnostics({ ...discoveryDiagnostics, primaryLocalityIds: selectedLocalityIds, fallbackLocalityIds: localityExpansion.fallbackLocalityIds, expandedLocalityIds: localityExpansion.localityIds, httpStatus: response.status, runId: body.runId, status: body.status === 'succeeded' && discovery.status === 'discovery_empty' ? 'completed_without_leads' : body.status, discovered: body.discovered, staleRechecks: body.staleRechecks, attempted: body.attempted, fetched: body.fetched, failed: body.failed, publicIndexOnly: body.publicIndexOnly, candidateCount: body.candidateCount, stage: 'complete' });
       setSearching(false);
-      await saveUiSnapshot(String(body.runId || runId), requestBody);
+      await saveUiSnapshot(String(body.runId || runId), { ...requestBody, localityIds: selectedLocalityIds });
       fetch('/api/immogr/source-scorecard', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setSourceScorecard(Array.isArray(data?.sources) ? data.sources : [])).catch(() => {});
       fetch('/api/immogr/runs', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setRecentRuns(Array.isArray(data?.runs) ? data.runs : [])).catch(() => {});
     } catch (reason) { setSearchError(reason instanceof Error ? reason.message : 'Discovery failed'); }
@@ -551,6 +554,7 @@ export default function ImmoGR() {
       {searched && searchError && leads.length > 0 && <p className="immogr-friendly-error" role="status">Some parts of the search did not finish. The {leads.length} listings already found are still shown below.</p>}
       {leads.length > 0 && <div className="immogr-lead-list" data-testid="immogr-candidate-cards">{leads.map((lead) => <article className="immogr-lead-card" key={lead.url}>
         <div className="immogr-listing-facts" style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
+          {lead.nearbyAlternative && <span className="immogr-card-badge">Nearby alternative</span>}
           <span>{lead.locality || '—'}</span>
           <span>{lead.priceAmount != null ? (lead.currency || 'CHF') + ' ' + lead.priceAmount.toLocaleString('de-CH', { maximumFractionDigits: 2 }) : '—'}</span>
           <span>{lead.rooms != null ? lead.rooms.toLocaleString('de-CH') + ' rooms' : '—'}</span>
