@@ -1,3 +1,6 @@
+## C132 — P132.4d: rental signal regex correction
+- Corrected rental-title signal word boundaries; no other behavior change.
+
 ## C132 — P132.4b: locality schema alignment
 - Match the strict admission query and migration to the production locality column `canton_code`.
 

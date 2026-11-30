@@ -170,14 +170,16 @@ export function normalizeImmoGRListingAnalysis(raw: Record<string, unknown>, con
   if (!locality) reasons.push('Target locality is not explicitly evidenced or does not exactly match the owner-defined locality list.');
   if (context.category === 'direct_rental') {
    const propertyKindAllowed = propertyType === 'apartment' || propertyType === 'house';
+   const rentalOffer = /\b(miet|mieten|vermiet|zu vermieten|rent|rental|to let|for rent|a louer|affitto|locazione)\b/.test(normalizeLocalityLabel(title));
    const roomsAllowed = rooms !== null && rooms >= 3.5 && rooms <= 5.5;
    const priceAllowed = priceAmount !== null && currency === 'CHF' && pricePeriod === 'month' && priceAmount <= 2000;
+   if (!rentalOffer) reasons.push('The specific page title must explicitly identify a rental offer.');
    if (!propertyKindAllowed) reasons.push('Property must be explicitly evidenced as an apartment or house.');
    if (!roomsAllowed) reasons.push('Room count must be explicitly evidenced between 3.5 and 5.5 inclusive.');
    if (!locality) reasons.push('Locality must exactly match one of the 45 owner-defined Graubünden targets.');
    if (!priceAllowed) reasons.push('Monthly CHF rent must be explicitly evidenced and no higher than CHF 2,000.');
    if (!url || !isSpecificPropertyDetailUrl(url) || (pageType !== 'listing_detail' && url === context.pageUrl)) reasons.push('A direct URL to this specific property detail page is required.');
-   if (propertyKindAllowed && roomsAllowed && locality && priceAllowed && title && url && isSpecificPropertyDetailUrl(url) && (pageType === 'listing_detail' || url !== context.pageUrl)) qualification = 'qualified_candidate';
+   if (rentalOffer && propertyKindAllowed && roomsAllowed && locality && priceAllowed && title && url && isSpecificPropertyDetailUrl(url) && (pageType === 'listing_detail' || url !== context.pageUrl)) qualification = 'qualified_candidate';
    else qualification = 'rejected';
   } else {
    let monthlyEquivalent: number | null = null;

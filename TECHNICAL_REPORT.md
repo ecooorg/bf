@@ -1,3 +1,7 @@
+## C132 — P132.4d
+- **CHANGE:** Corrected regex word-boundary escaping in the explicit rental-title gate; patch 132.4d.
+- **NOT_RUN:** CI/deploy pending.
+
 ## C132 — P132.4b
 - **CHANGE:** Aligned the five-condition locality check with the live `immogr_localities.canton_code` schema; patch 132.4b.
 - **NOT_RUN:** CI/deploy pending.

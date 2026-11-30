@@ -151,7 +151,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
               WHERE listing_id=l.id ORDER BY observed_at DESC LIMIT 12
             ) evidence), '[]'::json) AS evidence
          FROM immogr_listings l LEFT JOIN immogr_localities loc ON loc.locality_id=l.locality_id
-         WHERE ($1='' OR l.category=$1) AND ($2='' OR l.locality_id=$2) AND l.category='direct_rental' AND l.qualification_state='qualified_candidate' AND l.property_type IN ('apartment','house') AND l.rooms BETWEEN 3.5 AND 5.5 AND l.monthly_rent_chf BETWEEN 0 AND 2000 AND l.price_period='month' AND EXISTS (SELECT 1 FROM immogr_localities allowed WHERE allowed.locality_id=l.locality_id AND allowed.canton_code='GR') AND (l.canonical_url ~* '/(listing|detail|property|object|annonce|annunci|expose)/|(^|[-_/])[0-9]{5,}([/?#._-]|$)')
+         WHERE ($1='' OR l.category=$1) AND ($2='' OR l.locality_id=$2) AND l.category='direct_rental' AND l.qualification_state='qualified_candidate' AND l.property_type IN ('apartment','house') AND l.rooms BETWEEN 3.5 AND 5.5 AND l.monthly_rent_chf BETWEEN 0 AND 2000 AND l.price_period='month' AND EXISTS (SELECT 1 FROM immogr_localities allowed WHERE allowed.locality_id=l.locality_id AND allowed.canton='GR') AND (l.canonical_url ~* '/(listing|detail|property|object|annonce|annunci|expose)/|(^|[-_/])[0-9]{5,}([/?#._-]|$)')
          ORDER BY COALESCE(l.published_at,l.first_seen_at) DESC, l.first_seen_at DESC, l.last_seen_at DESC LIMIT $3`,
         [category, localityId, limit],
       );
