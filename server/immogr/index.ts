@@ -406,7 +406,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const crawlUrlKey=(value:string)=>{const url=new URL(value);url.hash='';const parts=url.pathname.split('/');if(['de','fr','it','en'].includes((parts[1]||'').toLowerCase()))parts.splice(1,1);url.pathname=parts.join('/')||'/';url.searchParams.delete('lang');url.searchParams.delete('language');return url.toString();};
       const localityUrlPriority=(value:string)=>{try{const u=new URL(value);const text=(u.pathname+' '+u.search).toLowerCase();return localityNames.some((name:string)=>{const token=name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');return token.length>2&&text.includes(token);})?100:0;}catch{return 0;}};
       const localePriority=(value:string)=>{try{const path=new URL(value).pathname.toLowerCase();if(path==='/de'||path.startsWith('/de/'))return 2;if(['/fr','/it','/en'].some(prefix=>path===prefix||path.startsWith(prefix+'/')))return -1;return 1;}catch{return 0;}};
-      let queue:Array<{url:string;depth:number}>=[];
+      let queue:Array<{url:string;depth:number;seed?:boolean;seedKind?:string}>=[];
       let visited=new Set<string>();
       let queueKeys=new Set<string>();
       let pagesVisited=0;
@@ -549,7 +549,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         target.push({sourceId:entry.scope.id,status:'timeout',reason:'stage_deadline',pagesVisited:0,matchingPages:0,linksQueued:0,durationMs:0});
       }
     };
-    // One 15-second attempt per source; bounded concurrency completes the first sweep quickly.
+    // One bounded pass per source; locality seed exceptions are 30 seconds.
     const firstStageStartedAt=Date.now();
     const firstConcurrency=sourcePollConcurrency(directPollSources.length,IMMOGR_FIRST_STAGE_BUDGET_MS,sourceTimeoutMs);
     await runSourceBatch(directPollSources,firstConcurrency,firstStageDeadlineAt,directPollOutcomes);
