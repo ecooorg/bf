@@ -1,3 +1,10 @@
+## C132 — P132.4i
+- **CHANGE:** Corrected `canton_code`; strict API publication now requires all seven field-evidence records from one retrieved `listing_detail` source page whose final URL equals the listing URL.
+- **CHANGE:** Qualification checks rental evidence anywhere on the fetched page, exact locality, apartment/house, 3.5–5.5 rooms and CHF/month <= 2,000; owner/contact/seasonal metadata are not gates.
+- **CHANGE:** Replaced contradictory normative specs, corrected duplicate decision ID, simplified search UI categories and added owner/contact independence plus room-boundary tests.
+- **VERSION:** 132.4i.
+- **PENDING:** Hosted CI and exact-commit Render verification; no paid provider calls or live search run.
+
 ## C132 — P132.4h
 - **CHANGE:** Aligned the positive test's locality quote with exact page evidence; patch metadata synced.
 - **KNOWN:** 13 tests still assert superseded contracts; CI must be rerun.

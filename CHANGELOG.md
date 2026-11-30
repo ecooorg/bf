@@ -1,3 +1,7 @@
+## C132 — P132.4i: align publication contract and evidence integrity
+- Fixed the locality schema reference, required all five same-page evidence facts and exact fetched detail URL, removed owner/contact gates, and separated discovery from Search Results.
+- Reconciled normative specifications, decision IDs, regression fixtures and package patch metadata.
+
 ## C132 — P132.4h: exact locality evidence fixture
 - Corrected the strict-gate positive fixture so its locality quote is an exact substring of the fetched page text.
 
