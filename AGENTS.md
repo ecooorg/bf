@@ -112,41 +112,23 @@ Before delivering a change that alters agent **entry**, **mounting**, **routing*
 
 **MUST NOT** ship “behavior fixed, e2e later” for that class of change.
 
-### IMMOGR SEARCH PROVIDER ORDER — OWNER HARD RULE (2026-11-29)
+### IMMOGR DISCOVERY POLICY — D-IMMOGR-040 (2026-11-30)
 
-This is a binding, fail-closed execution rule. It supersedes any conflicting implementation note, provider convenience, previous assistant suggestion, or historical design:
+Foreground searches use all configured and approved discovery mechanisms rather than fallback exclusion: direct public source polling, Serper, Google Search grounding via Gemini, and other enabled search integrations. Run configured methods independently within the foreground deadline, merge and deduplicate candidate URLs while preserving source/method provenance, and never allow one method's results to suppress another. Paid provider calls are user-initiated and cost/quota-bounded; provider-free scheduled/background sweeps never invoke paid methods unless separately approved.
 
-1. **FIRST — simple/direct search:** poll every Owner-selected source directly, beginning with configured exact-locality and source search/category/feed URLs, then the homepage and publicly linked catalogue/feed sections as fallbacks; source-mode labels must never exclude a selected source. This is the primary retrieval method and must be attempted before any external search provider.
-2. **SECOND — Serper:** invoke Serper only if the direct stage completed and produced zero usable candidate URLs. If direct search produced one or more candidate URLs, retain and show them; do not invoke Serper merely to supplement or replace them.
-3. **THIRD AND LAST — Google Search via Gemini:** invoke Google Search grounding only if both the direct stage and Serper completed and produced zero usable candidate URLs. Google is the final fallback, never the primary or second method.
+Direct crawl starts with verified locality-specific seeds, then reusable/regional search seeds, then homepage and sitemap fallback. Prioritize locality-bearing URLs (selected locality names/IDs/postcodes) above generic navigation and sitemap noise. A locality seed can receive a bounded 30-second attempt; cold sources retain the 15-second default. Scale source workers up to the selected source count, capped at 32. Overall deadlines, queue caps, fair scheduling, cancellation and partial outcomes remain mandatory.
 
-**Execution constraints:**
-- Stages are strictly sequential. No parallel, speculative, eager, background, or prefetch invocation of Serper or Google while an earlier stage is pending or has usable leads.
-- A provider error, quota exhaustion, timeout, or unavailable provider is recorded as a failed stage; it does not authorize skipping ahead while an earlier stage has not completed. Continue only to the next stage after the preceding stage has conclusively produced no usable candidate URLs or failed within its bounded timeout.
-- Preserve every candidate URL from every stage; later stages must never overwrite, suppress, or downgrade earlier leads. Deduplicate without discarding provenance.
-- In the Owner-approved discovery test mode, a selected-locality mention in an individual page/feed block is the only content relevance filter. Rental, property type, offer segment, price, owner, availability and listing-page qualification are separate later stages, not discovery exclusions. Keep public-access, robots, URL-safety and evidence boundaries; never bypass authentication, paywalls, CAPTCHA or technical access controls.
-- Any code change that changes provider order or makes Google/Serper run earlier requires a new explicit Owner decision. No assistant may infer such permission from zero-result searches, provider availability, quotas, or convenience.
-- Tests MUST assert the order and fallback conditions, including that Google is not called when direct search or Serper returns any usable URL.
+Jina Reader is an optional fallback only for sparse client-rendered shells after a successful public target retrieval and robots check. It may not be used to bypass robots, login, paywall, CAPTCHA, 401/403/429, or other technical access restrictions. Record retrieval method and provenance. Never send credentials or private data to the reader.
 
-This rule is higher priority than provider-order descriptions elsewhere in the repository. All ImmoGR docs and runtime orchestration must remain consistent with it.
+Provider leads from selected source hosts do not need locality in the title/snippet/URL. Locality is checked on fetched page content; snippets/URL are discovery hints only. Search Results must still satisfy the five mandatory same-page evidence facts in D-IMMOGR-036/038. Public-access, SSRF, URL-safety, privacy, and no-auth/no-bypass boundaries remain unchanged.
 
 ### SUPERSEDED — broad discovery TESTING MODE (2026-11-30)
 
 The former broad TESTING MODE is superseded by D-IMMOGR-038. User-facing discovery targets apartment/house rental; snippets and URL slugs are provenance only and never admission evidence. The five same-page facts are mandatory. The combined user-search category is removed. Preserve public-source and robots/access-control boundaries.
 
-### IMMOGR SEARCH TIME BUDGET — OWNER HARD RULE (2026-11-29)
+### IMMOGR SEARCH TIME BUDGET — UPDATED BY D-IMMOGR-040 (2026-11-30)
 
-Every search must attempt every Owner-selected source on equal terms, with a hard end-to-end ceiling:
-- **Stage 1: maximum 180 seconds total.** Poll all selected sources in parallel. Each source receives up to 15 seconds of wall-clock time for its first polling attempt, including homepage, robots checks, sitemap and linked-page retrieval/parsing. Do not spend one source's unused time on another source before every selected source has had its first attempt.
-- **Stage 2: maximum 120 additional seconds.** Retry only sources whose Stage 1 outcome was a timeout. Distribute this retry budget fairly across all timed-out sources; do not starve any timed-out source because another is slow. Preserve all partial results from both attempts.
-- **Absolute search deadline: 300 seconds from search start.** The deadline includes queueing, source polling, retries and orchestration overhead. At the deadline, stop outstanding work, return available results and explicit per-source outcomes; never keep the request hanging.
-- Parallelism must be sized to the selected-source count so every selected source can receive its full 15-second first attempt within Stage 1's 180-second ceiling (for example, 32 sources require at least 3 concurrent source workers). A fixed low worker count must not silently leave later sources unpolled.
-- Every selected source must appear exactly once in the Stage 1 outcome ledger, including invalid/missing homepage cases. Record retrieved-with-locality-mentions, retrieved-no-locality-mentions, timeout, failed, or a similarly explicit terminal status. Stage 2 must separately record retry outcome.
-- A timeout is a bounded attempt, not permission to omit a source. Keep partial leads, snippets and provenance already obtained before timeout.
-- Per-source timers must cancel in-flight retrieval work (including fetch/body reads and robots checks) rather than merely racing a timer while background requests continue.
-- The three-minute and two-minute limits are hard caps, not estimates. Do not claim the rule is implemented until code, regression tests and deployed behavior enforce it.
-
-This rule supersedes any conflicting crawl duration, per-page-only timeout, fixed worker-count behavior, or unbounded traversal rule. It does not change the direct → Serper → Gemini provider order or authorize paid provider calls.
+The 180-second first-stage and 120-second retry-stage figures are historical and no longer impose a low fixed worker count or block locality seeds. The 300-second foreground deadline remains a hard maximum. Every selected source must be attempted fairly; workers scale up to 32. Cold source attempts default to 15 seconds; configured locality seeds may receive up to 30 seconds, under the overall deadline. Stop/cancel work on deadline, checkpoint unfinished work for provider-free background continuation, and retain partial observations. Keep queue caps, explicit outcome ledgers and cancellation. Do not use paid providers in background/scheduled sweeps without separate authorization.
 
 ### G5 — Evidence honesty
 
