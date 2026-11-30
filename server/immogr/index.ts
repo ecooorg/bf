@@ -462,7 +462,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
                 directLeads.push({title:String(relevantBlocks[0]?.slice(0,180)||parsed.title||source.name).slice(0,180),url:resultUrl.toString(),host,snippet:String(matchedText||parsed.title+' '+parsed.description).slice(0,900),sourceId:source.id,sourceName:source.name});
               }
             }
-            await recordCrawlPageProgress(requestedUrl,'retrieved','html',fetched.page.statusCode,matchingBlocks.length+structuredBlocks.length,{title:parsed.title.slice(0,180),localityMatch:Boolean(matchingBlocks.length||titleMatches||structuredBlocks.length),contentBlockCount:parsed.contentBlocks?.length||0,structuredBlockCount:structuredBlocks.length});
+            await recordCrawlPageProgress(requestedUrl,'retrieved','html',fetched.page.statusCode,matchingBlocks.length+structuredBlocks.length+(titleMatches?1:0),{title:parsed.title.slice(0,180),localityMatch:Boolean(matchingBlocks.length||titleMatches||structuredBlocks.length),contentBlockCount:parsed.contentBlocks?.length||0,structuredBlockCount:structuredBlocks.length});
             if(item.depth<10)for(const link of parsed.links.sort((a,b)=>{const score=(u:string,t:string)=>((/mieten|rent|rental|immobilien|search|suchen|graubuenden|ort-|location|treffer/i.test(u+' '+t))?3:0)+localePriority(u);return score(b.url,b.text)-score(a.url,a.text);})) {
               if(queue.length>=20000||controller.signal.aborted)break;
               try{
@@ -473,7 +473,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
                 if(!visited.has(nextKey)&&!visited.has(nextUrl)&&!queueKeys.has(nextKey)&&queue.length<5000){queue.push({url:nextUrl,depth:item.depth+1});queueKeys.add(nextKey);linksQueued++;}
               }catch{/* Ignore malformed or out-of-scope links. */}
             }
-          }catch(error){if(controller.signal.aborted)queue.unshift(item);failureReason ||= String((error as Error)?.message||error).slice(0,120);if(controller.signal.aborted)break;}
+          }catch(error){const reason=String((error as Error)?.message||error).slice(0,120);await recordCrawlPageProgress(requestedUrl,controller.signal.aborted?'timeout':'failed','unknown',null,0,{reason});if(controller.signal.aborted)queue.unshift(item);failureReason ||= reason;if(controller.signal.aborted)break;}
         }
       };
       try{
