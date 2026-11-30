@@ -10,7 +10,7 @@ const localities = [{ id: 'chur', name: 'Chur' }];
 const good = { pageType: 'listing_detail', pageTitle: '4.5 Zimmer Wohnung zu vermieten in Chur', candidates: [{
  title: '4.5 Zimmer Wohnung zu vermieten in Chur', url: pageUrl, locality: 'Chur', propertyType: 'apartment', priceAmount: 1850, currency: 'CHF', pricePeriod: 'month', rooms: 4.5, areaSqm: 64, availability: 'Frei ab 1. Dezember 2026', ownerClass: 'private_owner', directContact: 'contact_form',
  evidence: [
-  { field: 'title', quote: '4.5 Zimmer Wohnung zu vermieten in Chur' }, { field: 'locality', quote: 'Wohnung in Chur' }, { field: 'propertyType', quote: '4.5 Zimmer Wohnung' },
+  { field: 'title', quote: '4.5 Zimmer Wohnung zu vermieten in Chur' }, { field: 'locality', quote: 'zu vermieten in Chur' }, { field: 'propertyType', quote: '4.5 Zimmer Wohnung' },
   { field: 'priceAmount', quote: "Nettomiete CHF 1'850 pro Monat" }, { field: 'currency', quote: "CHF 1'850" },
   { field: 'pricePeriod', quote: 'pro Monat' }, { field: 'rooms', quote: '4.5 Zimmer' },
   { field: 'areaSqm', quote: '64 m²' }, { field: 'availability', quote: 'Frei ab 1. Dezember 2026' }, { field: 'ownerClass', quote: 'von privat' }, { field: 'directContact', quote: 'Kontaktformular' }

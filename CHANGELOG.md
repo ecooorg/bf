@@ -1,3 +1,6 @@
+## C132 — P132.4h: exact locality evidence fixture
+- Corrected the strict-gate positive fixture so its locality quote is an exact substring of the fetched page text.
+
 ## C132 — P132.4g: strict detail-page test repair
 - Marked the strict positive fixture as a concrete detail page; synced package and lock patch metadata.
 

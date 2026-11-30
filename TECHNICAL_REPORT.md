@@ -1,3 +1,7 @@
+## C132 — P132.4h
+- **CHANGE:** Aligned the positive test's locality quote with exact page evidence; patch metadata synced.
+- **KNOWN:** 13 tests still assert superseded contracts; CI must be rerun.
+
 ## C132 — P132.4g
 - **CHANGE:** Corrected the positive detail-page fixture and kept package/lock patch identity aligned.
 - **KNOWN:** 14 legacy-contract test failures remain from superseded result rules.
