@@ -1,3 +1,6 @@
+## C132 — P132.2a: lock metadata correction
+- Correct malformed package-lock patch metadata from P132.2; no runtime behavior change.
+
 ## C132 — P132.2: truthful continuation diagnostics
 - Report foreground retry budget as zero and identify provider-free background queue resumption explicitly.
 

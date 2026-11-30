@@ -1,3 +1,7 @@
+## C132 — P132.2a
+- **CHANGE:** Corrected malformed lockfile patch strings after CI install failure; non-product correction.
+- **NOT_RUN:** CI/deploy verification for this correction.
+
 ## C132 — P132.2
 - **CHANGE:** Diagnostics now distinguish deferred provider-free continuation from foreground retries; patch 132.2.
 - **NOT_RUN:** New live UI search; P132.1 CI and deployment were successful.
