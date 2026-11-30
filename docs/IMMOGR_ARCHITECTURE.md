@@ -2,6 +2,9 @@
 
 # ImmoGR — Architecture
 
+> **Current foreground search contract (2026-11-30):** For the Tschiertschen benchmark, the previous discovery → acquisition → extraction → monthly-rent qualification pipeline is retired and unreachable. The sole foreground search is the standalone registered-source crawler in server/immogr/source-first.ts, driven by config/immogr/tschiertschen-benchmark-targets.json. It does not call providers, the legacy parser/extractor/classifier, source registry, listing database or qualification filters. The shared page-fetcher is used only as bounded public HTTP transport for DNS/SSRF, robots, redirects, timeout and response-size controls. Legacy discovery/search routes return 410; old background queue continuation and source-registry polling are removed.
+
+
 ## Strict isolation
 ImmoGR is a clean implementation. Its business logic, adapters, configuration, persistence, runs, diagnostics, and tests are independent. It must not import or query any ImmoFinder source, module, test fixture, setting, cache, or table. Shared infrastructure is limited to BiForge's generic auth, Express host, PostgreSQL connection pool, logging, and provider transport.
 
