@@ -528,7 +528,7 @@ export default function ImmoGR() {
       <div className="immogr-search-title"><div><h2>What are you looking for?</h2><p>Set your search and compare available listings in one place.</p></div></div>
       <label className="immogr-query-label">Search terms<input data-testid="immogr-search-query" value={searchQuery} onChange={(event) => setSearchQuery(event.target.value)} onKeyDown={(event) => { if (event.key === 'Enter') void discover(); }} placeholder="e.g. 3.5 Zimmer Wohnung mieten" /></label>
       <div className="immogr-filter-row">
-        <label>Offer type<select data-testid="immogr-search-category" value={category} onChange={(event) => { setCategory(event.target.value as 'direct_rental' | 'private_owner_prospect' | 'both'); setLeads([]); setSearched(false); }}><option value="both">Both segments together</option><option value="direct_rental">Long-term rental</option><option value="private_owner_prospect">Private owner · seasonal / holiday</option></select></label>
+        <div className="immogr-search-fact"><span>Result criteria</span><strong>3.5–5.5 rooms · CHF 2,000/month max</strong></div>
         <div className="immogr-search-fact"><span>Monthly budget</span><strong>Up to CHF 2,000</strong></div>
         <div className="immogr-search-fact"><span>Area</span><strong>{selectedLocalityIds.length === 1 ? (manualLocalities.find((item) => item.id === selectedLocalityIds[0])?.name || '1 locality') : selectedLocalityIds.length === 0 ? 'Choose localities' : selectedLocalityIds.length + ' localities'}</strong></div>
       </div>
