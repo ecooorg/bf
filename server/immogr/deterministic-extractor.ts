@@ -146,7 +146,7 @@ export function extractImmoGRDetailLinks(input: { page: ParsedHtmlPage; pageUrl:
   const host=url.hostname.toLowerCase().replace(/^www\./,'');
   if(url.protocol!=='https:'||(host!==baseHost&&!host.endsWith('.'+baseHost))||url.username||url.password)continue;
   const path=url.pathname.toLowerCase();
-  if(/(?:trefferliste|search|results|result-list|suchergebnis|filter|\/rent\/[^/]+\/?$|\/mieten\/[^/]+\/?$)/i.test(path))continue;
+  if(/(?:trefferliste|search|results|result-list|suchergebnis|filter|\/ukv\/result\/?$|\/rent\/[^/]+\/?$|\/mieten\/[^/]+\/?$)/i.test(path))continue;
   const realAdvisorDetail=host==='realadvisor.ch'&&/^\/de\/mieten\/wohnung\/(?!$)[a-z0-9][a-z0-9-]{5,}/i.test(path);
    const churTourismusDetail=host==='shop.churtourismus.ch'&&/^\/[^/]+\/ukv\/house\/[^/]+$/i.test(path);
   if(churTourismusDetail){
@@ -182,7 +182,7 @@ export function isImmoGRCatalogPageUrl(value: string): boolean {
   const path=parsed.pathname.toLowerCase().replace(/\/+$/,'');
   const parsedHost=parsed.hostname.toLowerCase().replace(/^www\./,'');
   if(parsedHost==='shop.churtourismus.ch'&&/^\/[^/]+\/ukv\/house\/[^/]+$/i.test(path))return false;
-  if(parsedHost==='shop.churtourismus.ch'&&/^\/[^/]+\/ukv$/i.test(path))return true;
+  if(parsedHost==='shop.churtourismus.ch'&&/^\/[^/]+\/ukv(?:\/result)?$/i.test(path))return true;
   const hasObjectId=/(?:^|[-_/])\d{5,}(?:$|[-_/])/.test(path);
   if(hasObjectId && /\/(?:listing|detail|property|object|objekt|annonce|annunci|immobilienangebot)\//.test(path))return false;
   return /\/(?:rent|rental|mieten|search|results|trefferliste)(?:\/[^/]+)?$/.test(path)
