@@ -1,3 +1,7 @@
+## C132 — P132.4f
+- **CHANGE:** Fixed the lockfile patch mismatch and the positive rental-gate fixture; 14 other failures remain to classify.
+- **NOT_RUN:** Local test execution; hosted CI pending.
+
 ## C132 — P132.4e
 - **CHANGE:** Added `localityId` to the typed search-result card contract; patch 132.4e.
 - **NOT_RUN:** CI/deploy pending.

@@ -1,3 +1,6 @@
+## C132 — P132.4f: CI fixture and lock metadata repair
+- Synced root lock patch metadata and made the strict-gate positive fixture explicitly evidence a rental offer.
+
 ## C132 — P132.4e: strict-result UI typing
 - Added the evidenced locality ID to the result-card type; no runtime change.
 
