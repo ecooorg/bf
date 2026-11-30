@@ -66,7 +66,8 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
         for (const child of childLinks) if (!queued.has(child)) { queued.add(child); queue.push({ url: child, label: 'Detail page discovered from ' + task.label, sourceId: task.sourceId, format: 'html' }); detailLinks++; }
         if (/\/Tschiertschen\/ukv\/?$/i.test(new URL(finalUrl).pathname)) for (const pageNo of [2, 3]) { const next = new URL('/Tschiertschen/ukv/result/?page=' + pageNo, finalUrl).toString(); if (!queued.has(next)) { queued.add(next); queue.push({ url: next, label: 'Catalogue page ' + pageNo, sourceId: task.sourceId, format: 'html' }); } }
       }
-      const facts = priceFacts(text); const rooms = roomCount(text); const locality = localityIn(text);\n      const outsideTargetLocality = /\\b(?:7000\\s+Chur|7063\\s+Praden)\\b/i.test(text);
+      const facts = priceFacts(text); const rooms = roomCount(text); const locality = localityIn(text);
+      const outsideTargetLocality = /\b(?:7000\s+Chur|7063\s+Praden)\b/i.test(text);
       const accommodation = /ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|maien[sä]ss|holiday (?:home|apartment|rental)|vacation rental|appartement|wohnung|haus mieten/i.test(title + ' ' + text.slice(0, 5000));
       const detailPage = /\/ukv\/house\//i.test(new URL(finalUrl).pathname) || (!catalog && accommodation && title.length > 2);
       let cardCreated = false;
