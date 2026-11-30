@@ -42,3 +42,11 @@ No academic benchmark programme or research phase is required. Engineering chang
 ## Audit remediation (2026-11-29)
 - **Implemented in source:** page-type/locality admission; discovery lead/snippet separation; JSON-LD and embedded application/json extraction; observed locality seeds for ImmoScout24, Newhome, RealAdvisor and UrbanHome; prioritized traversal; persistent queue checkpoints, cross-search session reuse and provider-free one-source-per-tick continuation; saved discovery diagnostics/per-source outcomes; bounded foreground response with durable provider-free background continuation; closed-source robots/403 handling.
 - **NOT_RUN:** post-deploy live search and source-yield verification.
+
+
+## Owner-approved discovery reliability requirements (D-IMMOGR-040; OPEN)
+- Verify and expand locality-specific source search seeds for Chur, Tschiertschen and other canonical targets; exact locality routes must precede regional, homepage and sitemap seeds.
+- Prioritize locality-bearing URLs; provide bounded 30-second/two-attempt seed exceptions, fair source scheduling and concurrency up to selected-source count (32 configured).
+- Use eligible Jina Reader fallback for JS-rendered public pages, recording provenance and respecting all access controls.
+- Permit all configured discovery methods in foreground searches, with bounded provider cost/quotas and no paid calls in provider-free scheduled/background sweeps.
+- Add regression tests and verify live source coverage/yield. This is a documented decision, not evidence that the implementation or deployed behavior is complete.
