@@ -195,7 +195,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const encoded = encodeURIComponent(locality.locality);
         const searchTerms = ['Ferienwohnung', 'Ferienhaus mieten', 'Unterkunft privat', 'Wohnung mieten'];
         seeds.push({ label: 'Chur Tourismus — ' + locality.locality, url: 'https://shop.churtourismus.ch/' + encoded + '/ukv/search?globalReset=1', sourceId: 'chur_tourismus', format: 'html' });
-        for (const term of searchTerms) seeds.push({ label: 'Web search — ' + locality.locality + ' ' + term, url: ' + 'https://html.duckduckgo.com/html/?q=' + encodeURIComponent(locality.locality + ' Graubünden ' + term), sourceId: 'web_search_html', format: 'html' });
+        for (const term of searchTerms) seeds.push({ label: 'Web search — ' + locality.locality + ' ' + term, url: 'https://html.duckduckgo.com/html/?q=' + encodeURIComponent(locality.locality + ' Graubünden ' + term), sourceId: 'web_search_html', format: 'html' });
         seeds.push({ label: 'Graubünden tourism search — ' + locality.locality, url: 'https://www.graubuenden.ch/en/search?search=' + encoded, sourceId: 'graubuenden_tourism', format: 'html' });
       }
       const runtimeSeeds: RegisteredTarget[] = seeds.map((seed, index) => ({
