@@ -1,3 +1,6 @@
+## C132 — P132.4e: strict-result UI typing
+- Added the evidenced locality ID to the result-card type; no runtime change.
+
 ## C132 — P132.4d: rental signal regex correction
 - Corrected rental-title signal word boundaries; no other behavior change.
 

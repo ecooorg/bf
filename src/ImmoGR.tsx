@@ -3,7 +3,7 @@ import { extractSchemaFactsFromJsonLd, normalizeLocalityLabel } from './immogr/l
 import { inspectLocalHtmlDocument, type LocalPageInspection } from './immogr/local-page-inspector.ts';
 import { downloadAllLogs } from './allLogs.ts';
 type ImmoGRStatus = { product: string; stage: string; liveDiscoveryEnabled: boolean; liveSearchEnabled: boolean; listingQualificationEnabled: boolean; message: string; resultCategories: string[]; urlContextConfigured?: boolean; remotePageAcquisitionEnabled?: boolean };
-type DiscoveryLead = { title: string; url: string; host: string; snippet?: string; verification: string; freshness?: string; lastCheckedAt?: string | null; availabilityState?: string; locality?: string | null; propertyType?: string; priceAmount?: number | null; rooms?: number | null; currency?: string | null; pricePeriod?: string; ownerClass?: string; qualification?: string; confidence?: string; sourceName?: string; evidence?: Array<{ field: string; quote: string }> };
+type DiscoveryLead = { title: string; url: string; host: string; snippet?: string; verification: string; freshness?: string; lastCheckedAt?: string | null; availabilityState?: string; locality?: string | null; localityId?: string | null; propertyType?: string; priceAmount?: number | null; rooms?: number | null; currency?: string | null; pricePeriod?: string; ownerClass?: string; qualification?: string; confidence?: string; sourceName?: string; evidence?: Array<{ field: string; quote: string }> };
 type LocalityOption = { id: string; name: string; canton: 'GR'; group: 0 | 1 | 2 };
 type GroupMode = 'group1' | 'group2' | 'both' | 'chur';
 type ManualSource = { id: string; name: string; category: string; ownerSignal: string; homepageUrl?: string };

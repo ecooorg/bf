@@ -1,3 +1,7 @@
+## C132 — P132.4e
+- **CHANGE:** Added `localityId` to the typed search-result card contract; patch 132.4e.
+- **NOT_RUN:** CI/deploy pending.
+
 ## C132 — P132.4d
 - **CHANGE:** Corrected regex word-boundary escaping in the explicit rental-title gate; patch 132.4d.
 - **NOT_RUN:** CI/deploy pending.
