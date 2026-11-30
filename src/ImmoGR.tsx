@@ -515,9 +515,9 @@ export default function ImmoGR() {
         {uiSnapshotStatus && <p data-testid="immogr-ui-snapshot-status" role="status" style={{ color: '#9aadc5', fontSize: 12 }}>{uiSnapshotStatus}</p>}
         {leads.length > 0 && <div className="immogr-results-count">{leads.length} <span>found</span></div>}
       </div>
-      {searched && Array.isArray(searchDiagnostics?.fallbackLocalityIds) && searchDiagnostics.fallbackLocalityIds.length > 0 && <p style={{ color: '#9aadc5', fontSize: 13 }}>Exact primary localities were prioritized; nearby Graubünden alternatives were included in separate fallback queries. Alternative cards are labelled.</p>}
-      {searched && leads.length > 0 && <div className="immogr-result-summary"><span>{leads.filter((lead) => lead.priceAmount != null && lead.priceAmount <= 2000).length} with a listed price up to CHF 2,000</span><span>{leads.filter((lead) => lead.ownerClass === 'private_owner').length} marked private owner</span><span>{leads.filter((lead) => lead.locality).length} with a known locality</span></div>}
-      {searched && leads.length === 0 && !searching && <div className="immogr-empty-state"><h3>No listings found yet</h3><p>Try a broader search phrase or include more localities and sources.</p></div>}
+      
+      
+      {searched && leads.length === 0 && !searching && <div className="immogr-empty-state"><h3>No source cards were created</h3><p>Check source retrieval diagnostics to see whether pages were blocked, unavailable, or not property detail pages.</p></div>}
       {searched && searchError && leads.length > 0 && <p className="immogr-friendly-error" role="status">Some parts of the search did not finish. The {leads.length} listings already found are still shown below.</p>}
       {leads.length > 0 && <div className="immogr-lead-list" data-testid="immogr-candidate-cards">{leads.map((lead) => <article className="immogr-lead-card" key={lead.url}>
         <div className="immogr-listing-copy"><h3><a href={lead.url} target="_blank" rel="noopener noreferrer">{lead.title || lead.host}</a></h3><p className="immogr-listing-snippet">{lead.snippet || "No text excerpt available from the fetched public page."}</p></div>
@@ -534,7 +534,7 @@ export default function ImmoGR() {
       {searchDiagnostics && <details className="immogr-technical-details" data-testid="immogr-search-diagnostics"><summary>Source retrieval diagnostics</summary><pre style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere' }}>{JSON.stringify({ summary: searchDiagnostics, observations: sourceFirstReport?.observations || [] }, null, 2)}</pre></details>}
       <div className="immogr-results-tools"><button type="button" onClick={() => void downloadSearchDiagnostics()} disabled={diagnosticsDownloading}>{diagnosticsDownloading ? 'Preparing report…' : 'Download logs'}</button></div>
     </section>
-    <details className="immogr-advanced">
+    <details className="immogr-advanced" hidden>
       <summary>Research tools and source management</summary>
     <section className="immogr-panel" style={{ ...panel, marginBottom: 18 }} data-testid="immogr-manual-research">
       <h2 style={{ marginTop: 0 }}>Personal manual research notebook · {sources.length || 32} sources</h2>
