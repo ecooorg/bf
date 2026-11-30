@@ -153,6 +153,10 @@ async function fetchJinaReadable(target:URL, options:FetcherOptions, fetchImpl:t
   return {html:body.text,bytes:body.bytes};
  }catch{return null;}finally{clearTimeout(timer);options.signal?.removeEventListener('abort',abortFromParent);}
 }
+function looksLikeAccessGate(html:string):boolean{
+ const visible=html.replace(/<script[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<style[^>]*>[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+ return /(captcha|recaptcha|hcaptcha|turnstile|verify you are human|robot check|access denied|cloudflare challenge|login required|please log in|sign in|anmelden|einloggen|subscription required|paywall)/i.test(visible);
+}
 function sparseClientRenderedHtml(html:string):boolean{
  const visible=html.replace(/<script[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<style[^>]*>[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/gi,'&').replace(/\s+/g,' ').trim();
  return visible.length<350&&(/<script[^>]*src=/i.test(html)||/__NEXT_DATA__|__NUXT__|data-reactroot|ng-version/i.test(html));
@@ -200,7 +204,7 @@ export async function fetchImmoGRPage(value: string, options: FetcherOptions = {
       const body = await readBounded(response, maxBytes);
       const html = body.text;
       let finalHtml=html,finalBytes=body.bytes,retrievalMethod:'direct_http'|'jina_reader'='direct_http';
-      if(options.useJinaFallback&&sparseClientRenderedHtml(html)&&!controller.signal.aborted){
+      if(options.useJinaFallback&&sparseClientRenderedHtml(html)&&!looksLikeAccessGate(html)&&!controller.signal.aborted){
         const readable=await fetchJinaReadable(current,options,fetchImpl,resolver,timeoutMs,maxBytes);
         if(readable){finalHtml=readable.html;finalBytes=readable.bytes;retrievalMethod='jina_reader';}
       }
