@@ -1,3 +1,6 @@
+## C132 — P132.2: truthful continuation diagnostics
+- Report foreground retry budget as zero and identify provider-free background queue resumption explicitly.
+
 ## C132 — P132.1: Live testing reliability
 - Bound foreground discovery to one 15-second attempt per selected source (16 concurrent workers); timed-out queues remain checkpointed for provider-free background continuation.
 - Product version raised to 132; real-source outcome validation remains open.

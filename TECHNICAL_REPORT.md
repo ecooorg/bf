@@ -1,3 +1,7 @@
+## C132 — P132.2
+- **CHANGE:** Diagnostics now distinguish deferred provider-free continuation from foreground retries; patch 132.2.
+- **NOT_RUN:** New live UI search; P132.1 CI and deployment were successful.
+
 ## C132 — P132.1
 - **CHANGE:** Foreground discovery now makes a bounded first pass; unfinished queues remain checkpointed for provider-free continuation. Version 132.
 - **NOT_RUN:** Core CI, production build, Render deploy and live search validation.

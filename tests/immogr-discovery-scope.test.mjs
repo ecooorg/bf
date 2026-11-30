@@ -161,6 +161,8 @@ test('foreground discovery makes one bounded pass and leaves unfinished queues t
  const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
  assert.match(s,/One 15-second attempt per source/);
  assert.match(s,/directPollRetryStageDurationMs=0/);
+ assert.match(s,/directPollRetryBudgetMs:0/);
+ assert.match(s,/directPollRetryPolicy:'provider_free_background_continuation'/);
  assert.doesNotMatch(s,/pollOneSource\(entry,'retry'/);
  assert.match(s,/backgroundCrawlTimer/);
  assert.match(s,/__backgroundResume:true/);
