@@ -77,7 +77,7 @@ test('ImmoGR source retrieval diagnostics expose per-URL failures and a JSON rep
   const page = read('src/ImmoGR.tsx');
   const engine = read('server/immogr/index.ts');
   assert.match(page, /new Blob\(\[JSON\.stringify\(report/);
-  assert.match(page, /Export source report/);
+  assert.match(page, /Экспортировать отчёт JSON/);
   assert.doesNotMatch(page, /Last search diagnostics/);
   assert.match(page, /Отчёт о поиске по источникам/);
   assert.match(page, /report\.observations/);
