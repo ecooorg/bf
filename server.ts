@@ -455,7 +455,7 @@ registerProjectRoutes(app, {
 });
 
 // ImmoGR property-search routes.
-const runImmoGRScheduledSourceMonitorTick = registerImmoGRRoutes(app, { searchClient: pooledGeminiClient(), searchModels: registryForGeminiCascade('LIGHT').map((entry) => entry.modelId), appAuthEnabled: APP_AUTH_ENABLED, authenticated, pilotEnabled: Boolean(IMMOGR_PILOT_TOKEN) });
+const runImmoGRKeepAliveCallback = registerImmoGRRoutes(app, { appAuthEnabled: APP_AUTH_ENABLED, authenticated });
 
 
 const BASE_SYSTEM = `You are BiForge's language-model interface. The current user request and task-specific prompt define what to do. Answer that request using the supplied conversation, attachments, retrieved evidence and tools when relevant. Follow the requested output schema exactly. Preserve relevant facts, numbers, units, dates, caveats and source-supported details. Do not invent facts or claim searches, tool calls or verification that did not occur. Distinguish evidence from assumptions when material. Respect safety requirements and the user's language. Answer in the user's language; do not cite or rely on state-controlled outlets of Russia and Belarus; prefer international and regional sources.`;
@@ -2829,7 +2829,7 @@ async function start() {
   httpServer = app.listen(PORT, () => {
     console.log(`BiForge v${APP_VERSION} (${buildCommit()}) on :${PORT} (${NODE_ENV})`);
     // Render free tier: имитация визитов живого пользователя, чтобы сервис не засыпал.
-    if (NODE_ENV === 'production') stopKeepAlive = startKeepAlive({ onScheduledVisit: runImmoGRScheduledSourceMonitorTick });
+    if (NODE_ENV === 'production') stopKeepAlive = startKeepAlive({ onScheduledVisit: runImmoGRKeepAliveCallback });
   });
 }
 
