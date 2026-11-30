@@ -193,6 +193,54 @@
       "urls": [
         "https://www.ronorp.ch/"
       ]
+    },
+    {
+      "sourceId": "chur_tourismus",
+      "urls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv"
+      ]
+    },
+    {
+      "sourceId": "amantes_owner_sites",
+      "urls": [
+        "https://amantes.ch/"
+      ]
+    },
+    {
+      "sourceId": "ferienwohnung_tschiertschen",
+      "urls": [
+        "https://ferienwohnung-tschiertschen.ch/"
+      ]
+    },
+    {
+      "sourceId": "aux_losanges",
+      "urls": [
+        "https://www.aux-losanges.ch/"
+      ]
+    },
+    {
+      "sourceId": "enderdorf55",
+      "urls": [
+        "https://enderdorf55.ch/"
+      ]
+    },
+    {
+      "sourceId": "guedahof",
+      "urls": [
+        "https://xn--gdahof-3ya.ch/"
+      ]
+    },
+    {
+      "sourceId": "tschiertschen_municipality",
+      "urls": [
+        "https://tschiertschen-praden.ch/"
+      ]
+    },
+    {
+      "sourceId": "expydoc_archive",
+      "urls": [
+        "https://expydoc.com/"
+      ]
     }
   ]
 }
