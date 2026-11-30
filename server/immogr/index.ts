@@ -429,8 +429,12 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       queueKeys=new Set(queue.map(item=>crawlUrlKey(item.url)));
       if(!queue.length&&pagesVisited===0){
         const slug=(name:string)=>name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-        const seeds=[...new Set([...(source.searchUrlTemplates||[]).flatMap(template=>localityNames.map(name=>template.replaceAll('{slug}',slug(name)))),...localityIds.flatMap(id=>source.searchUrlTemplatesByLocality?.[String(id)]||[])])];
-        queue=[{url:source.homepageUrl,depth:0},...seeds.map(url=>({url,depth:1})),{url:new URL('/sitemap.xml',homepage).toString(),depth:1},{url:new URL('/sitemap_index.xml',homepage).toString(),depth:1}];
+        const localitySeeds=localityIds.flatMap(id=>source.searchUrlTemplatesByLocality?.[String(id)]||[]);
+        const templateSeeds=(source.searchUrlTemplates||[]).flatMap(template=>localityNames.map(name=>template.replaceAll('{slug}',slug(name))));
+        const seeds=[...new Set([...localitySeeds,...templateSeeds])].filter(url=>{try{const u=new URL(url);const seedHost=u.hostname.toLowerCase().replace(/^www\./,'');return u.protocol==='https:'&&!u.username&&!u.password&&(seedHost===host||seedHost.endsWith('.'+host));}catch{return false;}});
+        const regionalSeeds=seeds.map(url=>({url,depth:1}));
+        const fallbackSeeds=[{url:source.homepageUrl,depth:2},{url:new URL('/sitemap.xml',homepage).toString(),depth:3},{url:new URL('/sitemap_index.xml',homepage).toString(),depth:3}];
+        queue=[...regionalSeeds,...fallbackSeeds];
         for(const seed of queue)await recordCrawlPageProgress(seed.url,'queued','seed',null,0,{depth:seed.depth,seed:true});
       }
       const crawl=async()=>{
