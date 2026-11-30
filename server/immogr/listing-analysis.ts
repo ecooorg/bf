@@ -26,7 +26,7 @@ function quoteSupports(field: string, value: unknown, quote: string): boolean {
    if (value === 'apartment') return /wohnung|apartment|flat|appartement|appartamento/.test(q);
    if (value === 'house') return /haus|house|maison|casa/.test(q);
    if (value === 'chalet') return /chalet/.test(q);
-   if (value === 'room') return /zimmer|room|einzelzimmer|camera|pieces?/.test(q);
+   if (value === 'room') return /zimmer|room|einzelzimmer|camera|pieces?|pièces?|locali|camere|stanze/.test(q);
    return value === 'other' && /immobilie|property|objekt/.test(q);
   case 'priceAmount': return numberMatches(value);
   case 'currency': return value === 'CHF' ? /\bchf\b/i.test(quote) : value === 'EUR' && /\beur\b|€/i.test(quote);
@@ -105,7 +105,8 @@ function isSpecificPropertyDetailUrl(value: string): boolean {
   if (!path) return false;
   // Positive detail-page identity comes from the fetched-page classifier and exact final-URL match,
   // never from a positive URL slug/ID heuristic. These patterns only reject known catalogue routes.
-  return !(/\/(?:rent|rental|mieten|search|results|trefferliste)(?:\/[^/]+)?$/.test(path)
+  return !(/\/(?:buchen|unterkuenfte|langzeitvermieter)(?:\/|$)/.test(path)
+   || /\/(?:rent|rental|mieten|search|results|trefferliste)(?:\/[^/]+)?$/.test(path)
    || /\/properties\/(?:rent|rental)\//.test(path)
    || /\/(?:de\/)?mieten\/(?:kanton-[^/]+|\d{4}-[^/]+)(?:\/(?:wohnung|haus|zimmer))?$/.test(path)
    || /\/(?:de\/)?mieten\/[^/]+\/(?:wohnung|haus|zimmer)$/.test(path)

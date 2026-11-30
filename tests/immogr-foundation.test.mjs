@@ -396,6 +396,14 @@ test('ImmoGR migration backfills historical rental cards from UI snapshots witho
   assert.match(migration, /on conflict \(canonical_url\)/);
 });
 
+test('legacy snapshot backfills are archived as discovery leads, never published listing rows',()=>{
+ const sql=read('migrations/056_immogr_archive_snapshot_backfills.sql');
+ assert.match(sql,/INSERT INTO immogr_discovery_leads/);
+ assert.match(sql,/historical_snapshot_import/);
+ assert.match(sql,/status='unverified'/);
+ assert.match(sql,/DELETE FROM immogr_listings/);
+});
+
 test('ImmoGR migration retires saved catalogue false positives and feed excludes rejected records', () => {
   const migration=read('migrations/045_immogr_catalogue_cleanup_like.sql').toLowerCase();
   const routes=read('server/immogr/index.ts');

@@ -43,7 +43,7 @@ test('visible-text adapter parses Swiss thousands separators and monthly price',
  const pageText=[page.title,page.description,page.text].join(' ');
  const result=normalizeImmoGRListingAnalysis(raw,{pageUrl,sourceHost:'flatfox.ch',pageText,category:'direct_rental',localities,allowedLinks:[]});
  assert.equal(result.candidates[0].priceAmount,1750);
- assert.equal(result.candidates[0].qualification,'qualified_candidate');
+ assert.equal(result.candidates[0].qualification,'qualified_candidate',JSON.stringify(result.candidates[0]));
  assert.equal(raw.candidates[0].extractionMethod,'source_adapter');
 });
 test('weekly rent is never converted into monthly rent',()=>{
@@ -88,13 +88,13 @@ test('French and Italian public listings retain localized rental and price evide
  assert.equal(frenchResult.candidates[0].priceAmount,1750);
  assert.equal(frenchResult.candidates[0].pricePeriod,'month');
  assert.equal(frenchResult.candidates[0].propertyType,'apartment');
- assert.equal(frenchResult.candidates[0].qualification,'qualified_candidate');
+ assert.equal(frenchResult.candidates[0].qualification,'qualified_candidate',JSON.stringify(frenchResult.candidates[0]));
  const italian={...french,title:'Appartamento a Chur',text:'Appartamento in affitto a Chur. CHF 1.750 al mese. Disponibile dal 1 dicembre. 4.5 locali.'};
  const italianRaw=extractImmoGRDeterministicCandidates({page:italian,pageUrl,localities:['Chur']});
  const italianResult=normalizeImmoGRListingAnalysis(italianRaw,{pageUrl,sourceHost:'flatfox.ch',pageText:[italian.title,italian.text].join(' '),category:'direct_rental',localities,allowedLinks:[]});
  assert.equal(italianResult.candidates[0].priceAmount,1750);
  assert.equal(italianResult.candidates[0].pricePeriod,'month');
- assert.equal(italianResult.candidates[0].qualification,'qualified_candidate');
+ assert.equal(italianResult.candidates[0].qualification,'qualified_candidate',JSON.stringify(italianResult.candidates[0]));
 });
 
 test('French and Italian public listings retain localized rent and private-owner evidence',()=>{
