@@ -103,7 +103,9 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(routes, /fetchImmoGRPage\(requestedUrl/);
   assert.match(routes, /direct_source_poll/);
   assert.match(routes, /Foreground methods are additive/);
-  assert.ok(routes.indexOf('const directPollStartedAt') < routes.indexOf('if (!req.body?.__backgroundResume && !result && serperEnabled'));
+  assert.ok(routes.indexOf('const directPollStartedAt') >= 0);
+  assert.ok(routes.indexOf('const directPollStartedAt') < routes.indexOf('const pollOneSource'));
+  assert.match(routes, /const searchDeadlineAt = directPollStartedAt \+ IMMOGR_SEARCH_TOTAL_BUDGET_MS/);
   assert.match(routes, /status:'discovery_empty'/);
   assert.match(routes, /const recheckSources = selectedSources/);
   assert.doesNotMatch(routes, /source\.searchMode/);
