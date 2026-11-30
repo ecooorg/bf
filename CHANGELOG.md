@@ -1,3 +1,7 @@
+## C132 — P132.4: fail-closed rental result gate
+- Search cards now require all five Owner criteria; unverified leads stay internal and non-matching saved rows are excluded.
+- Added migration 054 and boundary regression coverage.
+
 ## C132 — P132.3c: snapshot and regression alignment
 - Tablet snapshots now capture the same four card facts and original link instead of removed title/badge elements.
 - Scope the card regression assertion to rendered JSX rather than legacy CSS class definitions.

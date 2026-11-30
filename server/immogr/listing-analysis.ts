@@ -82,7 +82,7 @@ export function buildImmoGRListingPrompt(input: { pageUrl: string; pageTitle: st
   'Only return a listing URL if it is the page URL or one of the supplied links. Do not invent paths or transform search URLs into detail URLs.',
   'Do not extract personal names, phone numbers or email addresses. Only classify the contact method if explicitly shown.',
   'Do not treat a portal, agency, property manager or holiday operator as a private owner. Do not convert weekly/nightly/season prices to monthly prices. Do not assume availability or a minimum rental term.',
-  'Target category: ' + input.category + '. Direct Rental requires a specific long-term rental in a supplied locality at no more than CHF 2,000 per month. Private Owner Prospect requires explicit private ownership and contact evidence; never infer willingness to rent for three years.',
+  'Target category: ' + input.category + '. Search-result admission requires a concrete apartment or house for rent, an exact supplied locality, 3.5 to 5.5 rooms inclusive, explicit CHF monthly rent <= 2,000, and a direct URL to that single property detail page. All five conditions and their page evidence are mandatory. Unknown or missing values fail closed.',
   'Target localities (exact label matching only): ' + input.localityNames.join(', '),
   'Page URL: ' + input.pageUrl, 'Page title: ' + input.pageTitle,
   'LINK INVENTORY JSON: ' + JSON.stringify(input.links.slice(0, 100)),
@@ -169,12 +169,16 @@ export function normalizeImmoGRListingAnalysis(raw: Record<string, unknown>, con
   if (!title || !url) reasons.push('No evidenced title or approved detail-page URL.');
   if (!locality) reasons.push('Target locality is not explicitly evidenced or does not exactly match the owner-defined locality list.');
   if (context.category === 'direct_rental') {
-   if (priceAmount === null || !currency || pricePeriod === 'unknown') reasons.push('Rent amount, currency or billing period is not fully evidenced.');
-   else if (currency !== 'CHF' || pricePeriod !== 'month' || priceAmount > 2000) { reasons.push('Does not meet the CHF 2,000/month Direct Rental ceiling.'); qualification = 'rejected'; }
-   if (!availability) reasons.push('Current availability is not explicitly evidenced.');
-   if (ownerClass !== 'private_owner') reasons.push('Private-owner status is not explicitly evidenced; agency and intermediary offers are not admitted.');
-   if (ownerClass === 'private_owner' && (directContact === 'unknown' || directContact === 'none')) reasons.push('A direct owner contact route is not explicitly evidenced.');
-   if (qualification !== 'rejected' && title && url && locality && priceAmount !== null && currency === 'CHF' && pricePeriod === 'month' && priceAmount <= 2000 && availability && ownerClass === 'private_owner' && directContact !== 'unknown' && directContact !== 'none' && (pageType === 'listing_detail' || url !== context.pageUrl)) qualification = 'qualified_candidate';
+   const propertyKindAllowed = propertyType === 'apartment' || propertyType === 'house';
+   const roomsAllowed = rooms !== null && rooms >= 3.5 && rooms <= 5.5;
+   const priceAllowed = priceAmount !== null && currency === 'CHF' && pricePeriod === 'month' && priceAmount <= 2000;
+   if (!propertyKindAllowed) reasons.push('Property must be explicitly evidenced as an apartment or house.');
+   if (!roomsAllowed) reasons.push('Room count must be explicitly evidenced between 3.5 and 5.5 inclusive.');
+   if (!locality) reasons.push('Locality must exactly match one of the 45 owner-defined Graubünden targets.');
+   if (!priceAllowed) reasons.push('Monthly CHF rent must be explicitly evidenced and no higher than CHF 2,000.');
+   if (!url || !isSpecificPropertyDetailUrl(url) || (pageType !== 'listing_detail' && url === context.pageUrl)) reasons.push('A direct URL to this specific property detail page is required.');
+   if (propertyKindAllowed && roomsAllowed && locality && priceAllowed && title && url && isSpecificPropertyDetailUrl(url) && (pageType === 'listing_detail' || url !== context.pageUrl)) qualification = 'qualified_candidate';
+   else qualification = 'rejected';
   } else {
    let monthlyEquivalent: number | null = null;
    if (priceAmount !== null && currency === 'CHF') {

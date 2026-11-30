@@ -377,7 +377,7 @@ export default function ImmoGR() {
       }
       const discoveredLeads = Array.isArray(discovery.leads) ? discovery.leads.map((item: any) => ({ ...item, firstSeenAt: item.firstSeenAt || discovery.generatedAt || new Date().toISOString(), host: (() => { try { return new URL(item.url).hostname; } catch { return ''; } })(), verification: 'unverified' })) : [];
       if (discovery.status === 'no_search_adapter') { setSearchDiagnostics({ ...(discovery.diagnostics || {}), status: 'no_search_adapter' }); setSearched(true); return; }
-      setLeads(discoveredLeads);
+      setLeads([]);
       setSearched(true);
       const discoveryDiagnostics = { ...(discovery.diagnostics || {}), requestId: discovery.requestId, status: discovery.status === 'discovery_empty' ? 'discovery_empty' : 'discovery_complete', provider: discovery.diagnostics?.provider, queries: Array.isArray(discovery.queries) ? discovery.queries : [], discovered: discoveredLeads.length, stage: 'page_acquisition_pending' };
       setSearchDiagnostics(discoveryDiagnostics);
@@ -394,13 +394,13 @@ export default function ImmoGR() {
         throw new Error(body.error || ('Page acquisition failed (' + response.status + ')'));
       }
       const extracted: DiscoveryLead[] = Array.isArray(body.candidates) ? body.candidates.map((item: any) => ({ ...item, host: (() => { try { return new URL(item.url).hostname; } catch { return ''; } })(), verification: item.qualification || 'needs_review' })) : [];
-      const extractedByUrl = new Map<string, DiscoveryLead>(extracted.map((item: DiscoveryLead) => [item.url, item] as const));
-      const freshLeads = discoveredLeads.map((lead) => ({ ...lead, ...(extractedByUrl.get(lead.url) || {}) })).concat(extracted.filter((item: DiscoveryLead) => !discoveredLeads.some((lead) => lead.url === item.url)));
-      setLeads((current) => {
-        const merged = new Map<string, DiscoveryLead>();
-        for (const item of [...current, ...freshLeads]) merged.set(item.url, { ...merged.get(item.url), ...item });
-        return [...merged.values()].sort((a: any, b: any) => Date.parse(b.publishedAt || b.firstSeenAt || b.lastSeenAt || '') - Date.parse(a.publishedAt || a.firstSeenAt || a.lastSeenAt || ''));
-      });
+      const strictMatches = extracted.filter((item) => item.qualification === 'qualified_candidate' &&
+        (item.propertyType === 'apartment' || item.propertyType === 'house') &&
+        typeof item.rooms === 'number' && item.rooms >= 3.5 && item.rooms <= 5.5 &&
+        item.currency === 'CHF' && item.pricePeriod === 'month' &&
+        typeof item.priceAmount === 'number' && item.priceAmount <= 2000 &&
+        Boolean(item.localityId) && Boolean(item.url) && item.verification === 'qualified_candidate');
+      setLeads(strictMatches);
       setSearchDiagnostics({ ...discoveryDiagnostics, httpStatus: response.status, runId: body.runId, status: body.status === 'succeeded' && discovery.status === 'discovery_empty' ? 'completed_without_leads' : body.status, discovered: body.discovered, staleRechecks: body.staleRechecks, attempted: body.attempted, fetched: body.fetched, failed: body.failed, publicIndexOnly: body.publicIndexOnly, candidateCount: body.candidateCount, stage: 'complete' });
       setSearching(false);
       await saveUiSnapshot(String(body.runId || runId), requestBody);

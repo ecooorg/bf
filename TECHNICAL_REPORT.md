@@ -1,3 +1,8 @@
+## C132 — P132.4
+- **CHANGE:** Enforced five-condition rental admission, removed unverified leads from result cards, and marked historical non-matches rejected; version 132.4.
+- **OBSERVED:** Production listing table contained 64 rows; inspected rows had no normalized room/rent pair, so none could be confirmed as matching.
+- **NOT_RUN:** CI, production migration/deploy, and 41-card-specific live review; DB connector is read-only.
+
 ## C132 — P132.3c
 - **CHANGE:** Updated UI snapshot extraction for the four-field card; corrected regression assertion scope.
 - **NOT_RUN:** CI and deployment for this correction.

@@ -61,3 +61,11 @@
 
 - After each completed page-acquisition run, the client persists a bounded, authenticated UI layout snapshot linked to the same runId; it captures Android/browser viewport metrics, scroll, filters, expanded sections and visible result-card geometry.
 - The snapshot can be retrieved by run ID, contains no raw HTML or listing-page text, and clearly distinguishes unavailable physical screenshots from structured layout evidence.
+
+## Mandatory search-result admission gate (Owner decision 2026-11-30)
+
+- Every displayed search result simultaneously proves: apartment/house rental, one of the 45 exact target localities, 3.5–5.5 rooms, CHF monthly rent <= 2,000, and a direct specific-property detail URL.
+- Any unknown/missing/ambiguous fact rejects the card from the results list.
+- Discovery leads may be retained internally but are not rendered as result cards before page-level qualification.
+- Saved-listings API returns only rows satisfying every gate; historical non-matching rows are marked rejected, not physically deleted.
+- Regression tests cover each boundary and prove unverified discovery leads never render as results.

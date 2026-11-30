@@ -45,3 +45,7 @@ Manual research observations must be explicitly labelled `human_observed` and in
 The remote page fetcher checks robots.txt before each origin, including redirect targets, and fails closed on denied or unavailable policy. It rejects private, reserved and non-global IPv6 targets. A successful detail-page fetch updates `last_checked_at`; a stale listing is eligible for a bounded recheck on later searches. Only explicit page removal (404/410) changes availability to unavailable. Rate limits, robots denial and access-control responses remain distinct failure reasons.
 
 Cross-source deduplication requires evidenced identity anchors and preserves all source-page/evidence provenance. If anchors are insufficient or conflict, keep records separate rather than risk merging different homes.
+
+## Hard result gate (Owner decision 2026-11-30)
+
+No search-result card is returned or rendered unless the same concrete public detail page evidences all five facts: rental of an apartment or house; one of the exact 45 Graubünden targets; 3.5–5.5 rooms inclusive; CHF rent per month <= 2,000; and a direct detail URL for that property. Unknown or unsupported fields fail closed. Search snippets, catalogue pages, locality pages, category pages, sale offers and discovery leads cannot appear as results. Do not add private-owner or direct-contact requirements to this gate; the Owner's five criteria are exhaustive for search-result admission.

@@ -5,14 +5,14 @@ import { buildImmoGRListingPrompt, normalizeImmoGRListingAnalysis, parseImmoGRMo
 import { parseImmoGRHtml, extractImmoGRStructuredLocalityBlocks } from '../server/immogr/page-parser.ts';
 import { extractImmoGRDeterministicCandidates } from '../server/immogr/deterministic-extractor.ts';
 const pageUrl = 'https://portal.example.ch/listing/123';
-const pageText = "2.5 Zimmer Wohnung in Chur. Nettomiete CHF 1'850 pro Monat. Frei ab 1. Dezember 2026. 2.5 Zimmer, 64 m². von privat. Kontaktformular.";
+const pageText = "4.5 Zimmer Wohnung in Chur. Nettomiete CHF 1'850 pro Monat. Frei ab 1. Dezember 2026. 4.5 Zimmer, 64 m². von privat. Kontaktformular.";
 const localities = [{ id: 'chur', name: 'Chur' }];
-const good = { pageType: 'listing_detail', pageTitle: '2.5 Zimmer Wohnung in Chur', candidates: [{
- title: '2.5 Zimmer Wohnung in Chur', url: pageUrl, locality: 'Chur', propertyType: 'apartment', priceAmount: 1850, currency: 'CHF', pricePeriod: 'month', rooms: 2.5, areaSqm: 64, availability: 'Frei ab 1. Dezember 2026', ownerClass: 'private_owner', directContact: 'contact_form',
+const good = { pageType: 'listing_detail', pageTitle: '4.5 Zimmer Wohnung in Chur', candidates: [{
+ title: '4.5 Zimmer Wohnung in Chur', url: pageUrl, locality: 'Chur', propertyType: 'apartment', priceAmount: 1850, currency: 'CHF', pricePeriod: 'month', rooms: 4.5, areaSqm: 64, availability: 'Frei ab 1. Dezember 2026', ownerClass: 'private_owner', directContact: 'contact_form',
  evidence: [
-  { field: 'title', quote: '2.5 Zimmer Wohnung in Chur' }, { field: 'locality', quote: 'Wohnung in Chur' }, { field: 'propertyType', quote: 'Wohnung' },
+  { field: 'title', quote: '4.5 Zimmer Wohnung in Chur' }, { field: 'locality', quote: 'Wohnung in Chur' }, { field: 'propertyType', quote: 'Wohnung' },
   { field: 'priceAmount', quote: "Nettomiete CHF 1'850 pro Monat" }, { field: 'currency', quote: "CHF 1'850" },
-  { field: 'pricePeriod', quote: 'pro Monat' }, { field: 'rooms', quote: '2.5 Zimmer' },
+  { field: 'pricePeriod', quote: 'pro Monat' }, { field: 'rooms', quote: '4.5 Zimmer' },
   { field: 'areaSqm', quote: '64 m²' }, { field: 'availability', quote: 'Frei ab 1. Dezember 2026' }, { field: 'ownerClass', quote: 'von privat' }, { field: 'directContact', quote: 'Kontaktformular' }
  ]}], notes: [] };
 test('Gemini JSON parser accepts plain JSON and rejects malformed shapes', () => {
@@ -26,7 +26,7 @@ test('extractor keeps exact source quotes and exact owner-defined locality', () 
  assert.equal(card.qualification, 'qualified_candidate'); assert.ok(card.evidence.length >= 7);
 });
 test('invented URLs, unsupported locality and fabricated quotes cannot qualify', () => {
- const result = normalizeImmoGRListingAnalysis({ ...good, candidates: [{ ...good.candidates[0], url: 'https://portal.example.ch/listing/fabricated', locality: 'Sankt Moritz', evidence: [{ field: 'title', quote: '2.5 Zimmer Wohnung in Chur' }, { field: 'priceAmount', quote: 'CHF 9999' }] }] },
+ const result = normalizeImmoGRListingAnalysis({ ...good, candidates: [{ ...good.candidates[0], url: 'https://portal.example.ch/listing/fabricated', locality: 'Sankt Moritz', evidence: [{ field: 'title', quote: '4.5 Zimmer Wohnung in Chur' }, { field: 'priceAmount', quote: 'CHF 9999' }] }] },
  { pageUrl, sourceHost: 'portal.example.ch', pageText, category: 'direct_rental', localities, allowedLinks: [] });
  const card = result.candidates[0]; assert.equal(card.url, ''); assert.equal(card.localityId, null); assert.equal(card.priceAmount, null); assert.equal(card.qualification, 'needs_review');
 });
@@ -116,7 +116,7 @@ test('remote URL Context UI is available for registered sources and keeps result
 
 
 test('evidence quote matching is case-insensitive and whitespace-normalized', () => {
- const mixedCasePage = "2.5 ZIMMER WOHNUNG IN CHUR. NETTOMIETE CHF 1'850 PRO MONAT. FREI AB 1. DEZEMBER 2026. 2.5 ZIMMER, 64 M².";
+ const mixedCasePage = "4.5 ZIMMER WOHNUNG IN CHUR. NETTOMIETE CHF 1'850 PRO MONAT. FREI AB 1. DEZEMBER 2026. 4.5 ZIMMER, 64 M².";
  const result = normalizeImmoGRListingAnalysis(good, { pageUrl, sourceHost: 'portal.example.ch', pageText: mixedCasePage, category: 'direct_rental', localities, allowedLinks: [] });
  assert.equal(result.candidates.length, 1);
  assert.ok(result.candidates[0].evidence.length >= 7);
@@ -124,12 +124,14 @@ test('evidence quote matching is case-insensitive and whitespace-normalized', ()
 });
 
 
-test('search UI publishes discovery leads before starting page acquisition', () => {
+test('search UI never publishes unverified discovery leads as result cards', () => {
  const ui = readFileSync(new URL('../src/ImmoGR.tsx', import.meta.url), 'utf8');
  const discovery = ui.indexOf("fetch('/api/immogr/discovery'");
- const publish = ui.indexOf('setLeads(discoveredLeads)', discovery);
+ const publish = ui.indexOf('setLeads([])', discovery);
  const acquire = ui.indexOf("fetch('/api/immogr/search'", publish);
  assert.ok(discovery >= 0 && publish > discovery && acquire > publish);
+ assert.doesNotMatch(ui, /setLeads\\(discoveredLeads\\)/);
+ assert.match(ui, /qualification === 'qualified_candidate'/);
  assert.match(ui, /discoveryLeads: discoveredLeads/);
  const server = readFileSync(new URL('../server/immogr/index.ts', import.meta.url), 'utf8');
  assert.match(server, /Array\.isArray\(req\.body\?\.discoveryLeads\)/);
@@ -187,3 +189,16 @@ test('sanitized Newhome __NEXT_DATA__ sample is parsed into independent locality
 
 
 test('discovery snippet evidence stays explicitly unverified and separate from listing evidence',()=>{const sql=readFileSync(new URL('../migrations/048_immogr_discovery_evidence.sql',import.meta.url),'utf8');assert.match(sql,/verification_state text NOT NULL DEFAULT 'unverified'/);assert.match(sql,/REFERENCES immogr_discovery_leads/);assert.doesNotMatch(sql,/REFERENCES immogr_listings/);});
+
+test('C132 strict search gate requires apartment or house, 3.5–5.5 rooms, target locality, CHF monthly rent <= 2000 and a concrete detail URL',()=>{
+ const base=good.candidates[0];
+ const valid={...base,rooms:4.5,propertyType:'apartment',evidence:[...base.evidence.filter(e=>e.field!=='rooms'&&e.field!=='propertyType'),{field:'rooms',quote:'4.5 Zimmer'},{field:'propertyType',quote:'Wohnung'}]};
+ const text=pageText+' 4.5 Zimmer Wohnung';
+ const pass=normalizeImmoGRListingAnalysis({...good,candidates:[valid]},{pageUrl,sourceHost:'portal.example.ch',pageText:text,category:'direct_rental',localities,allowedLinks:[]});
+ assert.equal(pass.candidates[0].qualification,'qualified_candidate');
+ for(const patch of [{rooms:3},{rooms:6},{propertyType:'chalet'},{priceAmount:2001},{pricePeriod:'week'},{currency:'EUR'},{locality:'Zurich'},{url:'https://portal.example.ch/rent/search'}]){
+  const changed={...valid,...patch};
+  const result=normalizeImmoGRListingAnalysis({...good,candidates:[changed]},{pageUrl,sourceHost:'portal.example.ch',pageText:text+' CHF 2001 per month 3 Zimmer 6 Zimmer chalet Zurich',category:'direct_rental',localities,allowedLinks:[]});
+  assert.notEqual(result.candidates[0]?.qualification,'qualified_candidate',JSON.stringify(patch));
+ }
+});

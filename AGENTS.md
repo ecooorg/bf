@@ -429,3 +429,7 @@ The Owner explicitly authorizes background continuation of unfinished ImmoGR pub
 
 ## ImmoGR operational delivery note (2026-11-30)
 For discovery changes, persist source/page diagnostics incrementally and apply selected-locality relevance to every provider result before it can be returned or stored. Keep changes in small, coherent commits; the owner-authorized Core CI must run core tests and a production build on each push. Never claim pre-push local verification when only hosted CI was run.
+
+## Owner hard override — ImmoGR search results (2026-11-30)
+
+The temporary ImmoGR discovery test mode above is superseded **for user-facing result admission only** by D-IMMOGR-033. Discovery may still collect unverified URLs internally, but no such lead may be rendered as a result card. A result must simultaneously evidence an apartment or house rental, one of the exact 45 Graubünden localities, 3.5–5.5 rooms inclusive, CHF monthly rent <= 2,000, and a direct detail URL to that one property. Unknown/missing/ambiguous values fail closed. The five conditions are exhaustive: do not add private-owner or direct-contact gates. Update implementation, API, tests and canonical ImmoGR docs to preserve this rule. Historical rows may be retained but must not be exposed as matching results.

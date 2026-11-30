@@ -46,3 +46,7 @@ The user can review concrete rental opportunities and credible private-owner pro
 ### Short-term private-owner prospects
 
 Seasonal, weekly and nightly offers may appear in the separate Private Owner Prospect category when the advertiser is explicitly evidenced as a private owner and a direct contact route exists. A three-year commitment is not required or implied; the UI must state that long-term conversion requires owner confirmation. The budget gate uses a conservative monthly equivalent for CHF prices (weekly × 4.345, nightly × 30.4375) and admits only values at or below CHF 2,000/month. Unknown currency, period or price remains review-only.
+
+## Owner hard rule — search-result admission (2026-11-30)
+
+A card may enter the user-facing search-results list only when **all** conditions are positively established from the specific property's own public detail page: (1) apartment or house offered for rent; (2) exactly one of the 45 owner-defined Graubünden localities; (3) 3.5–5.5 rooms inclusive; (4) explicit CHF monthly rent no higher than CHF 2,000; and (5) a direct URL to that one property's detail page. Missing, ambiguous, inferred, catalogue, search/feed, sale, other property type, out-of-area, out-of-range room count, unknown/non-monthly/non-CHF price, or over-budget facts fail closed. Discovery URLs/snippets remain internal acquisition leads and are never search-result cards. Private-owner identity and contact-route status are not additional gates under this newer Owner rule.
