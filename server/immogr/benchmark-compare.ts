@@ -9,7 +9,7 @@ function normalize(value: string): string {
 function score(a: string, b: string): number {
   const na = normalize(a), nb = normalize(b);
   if (!na || !nb) return 0;
-  if (na === nb || na.includes(nb) || nb.includes(na)) return 1;
+  if (na === nb) return 1;
   const aa = new Set(na.split(/\s+/).filter(x => x.length > 1));
   const bb = new Set(nb.split(/\s+/).filter(x => x.length > 1));
   const intersection = [...aa].filter(x => bb.has(x)).length;
@@ -17,7 +17,7 @@ function score(a: string, b: string): number {
   return union ? intersection / union : 0;
 }
 /** Offline evaluation only: targets are labels and are never passed into the crawler. */
-export function compareSourceCardsToBenchmark(targets: readonly BenchmarkTarget[], cards: readonly BenchmarkCard[], threshold = 0.38): { targetCount: number; cardCount: number; matchedCount: number; recall: number; matches: BenchmarkMatch[]; extraCards: BenchmarkCard[] } {
+export function compareSourceCardsToBenchmark(targets: readonly BenchmarkTarget[], cards: readonly BenchmarkCard[], threshold = 0.30): { targetCount: number; cardCount: number; matchedCount: number; recall: number; matches: BenchmarkMatch[]; extraCards: BenchmarkCard[] } {
   const candidates = targets.flatMap(target => cards.map(card => ({ target, card, score: score(target.benchmarkTitle, card.title) }))).filter(item => item.score >= threshold).sort((a,b)=>b.score-a.score);
   const usedTargets = new Set<string>(), usedCards = new Set<string>();
   const assigned = new Map<string, { card: BenchmarkCard; score: number }>();
