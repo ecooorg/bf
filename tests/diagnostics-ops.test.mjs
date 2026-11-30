@@ -76,11 +76,11 @@ test('ImmoFinder runtime, restore artifacts and diagnostic snapshots are absent'
 test('ImmoGR source retrieval diagnostics expose per-URL failures and a JSON report export', () => {
   const page = read('src/ImmoGR.tsx');
   const engine = read('server/immogr/index.ts');
-  assert.match(page, /new Blob\(\[JSON\.stringify\(sourceFirstReport/);
+  assert.match(page, /new Blob\(\[JSON\.stringify\(report/);
   assert.match(page, /Export source report/);
   assert.doesNotMatch(page, /Last search diagnostics/);
-  assert.match(page, /Source retrieval diagnostics/);
-  assert.match(page, /sourceFirstReport\?\.observations/);
+  assert.match(page, /Отчёт о поиске по источникам/);
+  assert.match(page, /report\.observations/);
   assert.match(engine, /legacySearchInvoked: false/);
   assert.match(engine, /SOURCE_FIRST_BENCHMARK_FAILED/);
   assert.match(engine, /LEGACY_SEARCH_DISABLED/);
