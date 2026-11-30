@@ -121,7 +121,6 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       const accommodation = /ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|maien[sä]ss|holiday (?:home|apartment|rental)|vacation rental|appartement|wohnung|haus mieten/i.test(title + ' ' + text.slice(0, 5000));
       const utilityPage = /(?:preise|pricing|price|kontakt|contact|booking|buchen|belegung|availability|galerie|gallery|downloads?|impressum|agb|terms|datenschutz|privacy)(?:\.html)?(?:\/|$)/i.test(new URL(finalUrl).pathname) || /(?:preise|mietpreise|kontakt|buchen|belegungskalender|galerie|downloads|impressum|datenschutz)/i.test(title);
       const detailPage = /\/ukv\/house\//i.test(new URL(finalUrl).pathname) || (!catalog && !utilityPage && accommodation && title.length > 2 && (locality !== null || /tschiertschen|praden/i.test(finalUrl) || /(?:\/listing\/|\/property\/|\/ferienwohnung|\/ferienhaus|\/unterkunft)/i.test(new URL(finalUrl).pathname)));
-      let cardCreated = false;
       if (detailPage && title && !outsideTargetLocality && !catalog) {
         const id = canonicalSourceUrl(finalUrl).replace(/\/$/, '');
         const propertyKey = normalizedPropertyKey(title);
