@@ -49,6 +49,14 @@ test('AGENTS.md binds test category rule and hard gates', () => {
   assert.match(agents, /category suite|TEST_MAP|per-patch/i);
 });
 
+test('repository language policy exempts all data/ content from English-only checks', () => {
+  const agents = read('AGENTS.md');
+  const lint = read('scripts/lint-copy.mjs');
+  assert.match(agents, /Language-policy exception — `data\/`/);
+  assert.match(agents, /Russian, German, French, Italian, Romansh, Ukrainian/);
+  assert.match(lint, /rel\.startsWith\('data\/'\)/);
+});
+
 test('TEST_MAP.md exists and lists category suites', () => {
   assert.ok(existsSync(path.join(root, 'docs/TEST_MAP.md')));
   const map = read('docs/TEST_MAP.md');
