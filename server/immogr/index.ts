@@ -22,6 +22,18 @@ const validOwnerClasses = new Set(['private_owner', 'agency', 'management_compan
 const validPricePeriods = new Set(['month', 'week', 'night', 'season', 'unknown']);
 const validPropertyTypes = new Set(['apartment', 'house', 'chalet', 'room', 'other', 'unknown']);
 const validAccessOutcomes = new Set(['reviewed', 'in_progress', 'request_failed', 'no_relevant_inventory']);
+const rentalDiscoveryCategories = new Set([
+  'property_portal','classified_marketplace','local_classified_marketplace','property_marketplace',
+  'aggregator','agency_portal','licensed_data_feed','first_hand_marketplace',
+  'replacement_tenant_marketplace','mixed_classifieds_aggregator','property_reference_api','discovery_feed',
+]);
+const rentalDiscoveryExcludedIds = new Set(['facebook_public','wgzimmer','students','happyholiday','ferienhausmiete','discover_swiss','stnet_openbooking','edomizil','graubuenden_tourism']);
+const isRentalDiscoverySource = (source:ManualSource) => rentalDiscoveryCategories.has(source.category) && !rentalDiscoveryExcludedIds.has(source.id);
+const isClearlyNonRentalSearchCandidate = (source:any) => {
+  const text=String(source.title||'')+' '+String(source.snippet||'')+' '+String(source.url||'');
+  return /(?:\\b(?:kaufen|buy|verkauf|for sale|sale|parking|parkplatz|garage|gewerbe|commercial|büro|office|wg[- ]zimmer|student(?:en)?zimmer|room for rent|hotel|tourismus|tourist|ferienwohnung|ferienhaus|holiday rental|vacation rental|ski(?:ferien)?|press(?:e)?|blog|immobilienpreise|preis(?:e)? pro m2|price per m2)\\b)/iu.test(text);
+};
+
 
 /** Owner-scoped discovery and evidence-backed public-page acquisition pipeline. */
 export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependencies = {}): () => Promise<void> {
@@ -359,7 +371,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const userQuery = typeof req.body?.query === 'string' ? req.body.query.trim().slice(0, 240) : '';
     // Each foreground click owns a fresh search-run ID and durable session ID.
     // Only provider-free background continuation may resume an existing session.
-    const searchableSources = sourceScope.sources;
+    const searchableSources = sourceScope.sources.filter((scope) => { const source=sourceRegistry.sources.find((item) => item.id===scope.id); return Boolean(source&&isRentalDiscoverySource(source)); });
     const backgroundResume = Boolean(req.body?.__backgroundResume);
     const suppliedSearchRunId = typeof req.body?.searchRunId === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(req.body.searchRunId) ? req.body.searchRunId : null;
     const searchRunId = backgroundResume ? null : (suppliedSearchRunId || randomUUID());
@@ -379,7 +391,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const searchDeadlineAt = directPollStartedAt + IMMOGR_SEARCH_TOTAL_BUDGET_MS;
     const firstStageDeadlineAt = directPollStartedAt + IMMOGR_FIRST_STAGE_BUDGET_MS;
     const sourceTimeoutMs = IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS;
-    const directPollSources = sourceScope.sources.map((scope) => ({
+    const directPollSources = searchableSources.map((scope) => ({
       scope,
       source: sourceRegistry.sources.find((source) => source.id === scope.id) || null,
     }));
@@ -569,9 +581,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const title=String(source.title||'').slice(0,180),url=String(source.url||'');
         const localityRelevant=pageMentionsSelectedLocality(title+' '+String(source.snippet||'')+' '+url,localityNames);
         const facebookProfile=isFacebookPersonalProfileUrl(url);
-        if(facebookProfile){
+        if(facebookProfile||isClearlyNonRentalSearchCandidate(source)){
           let safeUrl='';try{const parsed=new URL(url);safeUrl=parsed.origin+parsed.pathname;}catch{}
-          providerRelevanceRejections.push({title,url:safeUrl,reason:'facebook_personal_profile'});
+          providerRelevanceRejections.push({title,url:safeUrl,reason:facebookProfile?'facebook_personal_profile':'clearly_not_long_term_rental'});
           continue;
         }
         accepted.push(source);
@@ -598,7 +610,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     if (!req.body?.__backgroundResume && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
       serperPrimaryAttempted = true;
       const localityTerms = localityNames.join(' OR ');
-      const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' (' + localityTerms + ')');
+      const localityTerms = localityNames.map((name)=>'"'+name+'"').join(' OR ');
+      const localityPostcodes=localityIds.flatMap((id)=>({chur:['7000','7001'],tschiertschen:['7064'],praden:['7064']} as Record<string,string[]>)[id]||[]);
+      const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' (' + localityTerms + (localityPostcodes.length?' OR '+localityPostcodes.map(code=>'"'+code+'"').join(' OR '):'') + ') ("Wohnung mieten" OR "Haus mieten" OR Mietwohnung) -kaufen -parkplatz -WG -hotel -ferien');
       const primary = await fetchSerperDigestMulti({
         apiKey: process.env.SERPER_API_KEY as string,
         userText, today, timeoutMs: Math.max(1000, Math.min(25_000, searchDeadlineAt - Date.now())), num: 10,
@@ -625,7 +639,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
 
     const durationMs = Date.now() - startedAt;
     const directCandidateSources=directLeads.map(lead=>({title:lead.title,url:lead.url,snippet:lead.snippet,sourceId:lead.sourceId,discoveryMethod:'direct_source_poll'}));
-    const providerCandidateSources=[...serperCandidateSources,...(result?.sources||[])];
+    const providerCandidateSources=[...serperCandidateSources,...(result?.model==='direct_source_poll'?[]:(result?.sources||[]))];
     const candidateSources=[...directCandidateSources,...providerCandidateSources];
     const mergedByCanonical=new Map<string,any>();
     for(const source of candidateSources){try{const u=new URL(source.url);u.hash='';const key=u.toString();const previous=mergedByCanonical.get(key);const methods=[...(previous?.discoveryMethods||[]),...(source.discoveryMethods||[]),source.discoveryMethod||(!source.sourceId?'provider_unknown':'direct_source_poll')];if(previous){previous.discoveryMethods=[...new Set(methods)];continue;}mergedByCanonical.set(key,{...source,discoveryMethods:[...new Set(methods)]});}catch{}}
@@ -686,7 +700,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const host=u.hostname.toLowerCase().replace(/^www\\./,'');
         const source=sourceRegistry.sources.find(item=>{try{const h=new URL(item.homepageUrl||'').hostname.toLowerCase().replace(/^www\\./,'');return host===h||host.endsWith('.'+h);}catch{return false;}});
         const snippet=String((lead as any).snippet||'').replace(/\\s+/g,' ').trim().slice(0,900);
-        const localityId=localityIds.find(id=>{const name=IMMOGR_LOCALITIES.find(item=>item.id===id)?.name||'';return name.length>2&&snippet.toLowerCase().includes(name.toLowerCase());})||null;
+        const localityId=localityIds.find(id=>{const name=IMMOGR_LOCALITIES.find(item=>item.id===id)?.name||'';return name.length>2&&pageMentionsSelectedLocality(String(lead.title||'')+' '+snippet+' '+u.pathname,[name]);})||null;
         const savedLead=await statePool.query("INSERT INTO immogr_discovery_leads(discovery_request_id,source_id,canonical_url,page_title,snippet,snippet_quote,locality_id,discovery_stage,status) VALUES($1,$2,$3,$4,$5,$6,$7,$8,'unverified') ON CONFLICT(discovery_request_id,canonical_url) DO UPDATE SET snippet=EXCLUDED.snippet,snippet_quote=EXCLUDED.snippet_quote,locality_id=COALESCE(EXCLUDED.locality_id,immogr_discovery_leads.locality_id),updated_at=now() RETURNING id",
           [requestId,source?.id||null,u.origin+u.pathname,String((lead as any).title||'').slice(0,180),snippet,snippet||null,localityId,Array.isArray((lead as any).discoveryMethods)?(lead as any).discoveryMethods.join('+'):String((lead as any).discoveryMethod||provider)]);
         if(snippet&&savedLead.rows[0]?.id)await statePool.query("INSERT INTO immogr_discovery_evidence(discovery_lead_id,field_name,quote,source_url,evidence_kind,verification_state) VALUES($1,'snippet',$2,$3,'search_snippet','unverified') ON CONFLICT(discovery_lead_id,field_name) DO UPDATE SET quote=EXCLUDED.quote,source_url=EXCLUDED.source_url,observed_at=now(),verification_state='unverified'",
