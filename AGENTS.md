@@ -116,7 +116,7 @@ Before delivering a change that alters agent **entry**, **mounting**, **routing*
 
 This is a binding, fail-closed execution rule. It supersedes any conflicting implementation note, provider convenience, previous assistant suggestion, or historical design:
 
-1. **FIRST — simple/direct search:** poll every Owner-selected source directly, beginning at its homepage and publicly linked catalogue, search, category and feed sections; source-mode labels must never exclude a selected source. This is the primary retrieval method and must be attempted before any external search provider.
+1. **FIRST — simple/direct search:** poll every Owner-selected source directly, beginning with configured exact-locality and source search/category/feed URLs, then the homepage and publicly linked catalogue/feed sections as fallbacks; source-mode labels must never exclude a selected source. This is the primary retrieval method and must be attempted before any external search provider.
 2. **SECOND — Serper:** invoke Serper only if the direct stage completed and produced zero usable candidate URLs. If direct search produced one or more candidate URLs, retain and show them; do not invoke Serper merely to supplement or replace them.
 3. **THIRD AND LAST — Google Search via Gemini:** invoke Google Search grounding only if both the direct stage and Serper completed and produced zero usable candidate URLs. Google is the final fallback, never the primary or second method.
 
@@ -450,3 +450,8 @@ The five-minute D-IMMOGR-030 budget applies to one foreground HTTP request only.
 - Every foreground search gets a fresh run UUID and new durable session UUID; only background continuation resumes the originating session.
 - Acquisition verifies the foreground run ID against its session.
 - Pending queues are capped globally at 20,000 URLs and 5,000 per source; checkpoint writes serialize through a transaction advisory lock. Sessions stale for seven days are deactivated without deleting audit records.
+
+
+### IMMOGR LOCALITY SEARCH SEED ORDER (Owner decision 2026-11-30)
+
+When a source has configured public locality/search entry points, queue exact locality routes first, reusable source/regional search pages next, and the homepage plus sitemap indexes only as fallback seeds. Never make the homepage the first crawl target when a configured search page exists. Expand locality templates using the selected locality's canonical ID/name, enforce credential-free HTTPS and same-registered-host checks, and preserve robots/authentication/paywall/CAPTCHA/access-control gates. Do not invent site-specific query parameters or represent an unverified route as locality-filtered. See D-IMMOGR-039 and docs/IMMOGR_SOURCE_REGISTRY.md.
