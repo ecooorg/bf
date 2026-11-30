@@ -1,3 +1,6 @@
+## C132 — P132.4r: reconcile roadmap and data model
+- Updated the active roadmap and data model to reflect the sole five-condition result gate, optional owner/contact metadata, separate discovery/manual research entities and asynchronous foreground/background execution.
+
 ## C132 — P132.4q: bind qualification to deterministic page classification
 - The normalizer now receives the independently classified page type for both deterministic and model extraction; a model cannot promote a catalogue by returning `listing_detail`.
 - The LLM interpretation fallback is restricted to actual detail pages with missing mandatory facts/evidence; it does not run on catalogue pages or already disproven over-budget/out-of-range candidates.

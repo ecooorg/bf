@@ -2,7 +2,9 @@
 
 ## C132 — Live testing (in progress)
 - **P132.3:** Minimal result cards: locality, price, room count, original listing link only. Room count is persisted and returned by the listings API.
-- **ACCEPTANCE OPEN:** Owner-triggered live search; confirm cards have exactly four fields and no catalogue pages are presented as property listings.
+- **P132.4:** Strict five-condition qualification, same-page evidence, direct detail URL, exact 45-locality allowlist, owner/contact gate removal, historical snapshot archival, and database qualification-state alignment.
+- **P132.4q:** The independent fetched-page classifier is authoritative for deterministic and model extraction; title is not an admission condition.
+- **ACCEPTANCE OPEN:** Verify the latest exact-commit Render deployment and migration application. A real user-triggered search remains separately authorized.
 
 
 ## C132 — Live testing (in progress)
@@ -22,7 +24,7 @@
 - Provider queries, provider/model status and live page-acquisition events are visible in the search diagnostics/journal.
 - Conservative cross-source deduplication with provenance preservation, last-check timestamps, stale rechecks and 404/410 unavailability state.
 - Optional Gemini interpretation only for incomplete or ambiguous page results.
-- Evidence quote validation, separate Direct Rental and Private Owner Prospect rules, PostgreSQL persistence and run history.
+- Evidence quote validation, one five-condition Search Result gate, optional owner/contact metadata, PostgreSQL persistence and run history.
 - Authenticated live event journal streamed to the UI.
 - Exactly 45 owner-selected localities and 32 registered sources, including ImmoScout24, Ron Orp and public Facebook Marketplace/group discovery.
 
@@ -38,5 +40,5 @@ No academic benchmark programme or research phase is required. Engineering chang
 
 
 ## Audit remediation (2026-11-29)
-- **Implemented in source:** page-type/locality admission; discovery lead/snippet separation; JSON-LD and embedded application/json extraction; observed locality seeds for ImmoScout24, Newhome, RealAdvisor and UrbanHome; prioritized traversal; persistent queue checkpoints, cross-search session reuse and provider-free one-source-per-tick continuation; saved discovery diagnostics/per-source outcomes; shared five-minute deadline; closed-source robots/403 handling.
+- **Implemented in source:** page-type/locality admission; discovery lead/snippet separation; JSON-LD and embedded application/json extraction; observed locality seeds for ImmoScout24, Newhome, RealAdvisor and UrbanHome; prioritized traversal; persistent queue checkpoints, cross-search session reuse and provider-free one-source-per-tick continuation; saved discovery diagnostics/per-source outcomes; bounded foreground response with durable provider-free background continuation; closed-source robots/403 handling.
 - **NOT_RUN:** post-deploy live search and source-yield verification.

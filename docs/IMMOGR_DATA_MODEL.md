@@ -16,13 +16,15 @@
 | immogr_localities | Exact owner-selected Graubünden localities keyed by stable locality ID and assigned to group 1 or 2. |
 | immogr_sources | Source identity, canonical domain, category, technical health, source adapter version and measured yield. |
 | immogr_source_pages | Fetched page observations: requested/final URL, HTTP status, content type, fetch time, content fingerprint, retrieval outcome, parser version. |
-| immogr_listings | Canonical property record, result category, locality ID, property type, normalized price/period, owner class, qualification state, cross-source `dedup_key`, last successful check and observed availability state. |
-| immogr_owners | Evidence-backed owner or advertiser identity and entity class; unknown remains valid. |
-| immogr_contacts | Direct contact route and entity attribution, source URL, verification status, retention metadata. |
+| immogr_listings | Search-result property record, exact locality ID, apartment/house type, monthly CHF rent, room count, qualification state, canonical detail URL, cross-source `dedup_key`, last successful check and observed availability state. Main-feed rows must satisfy the five-condition evidence gate. |
+| immogr_owners | Optional research metadata: evidence-backed owner or advertiser identity and entity class; unknown remains valid and never blocks a Search Result. |
+| immogr_contacts | Optional research metadata: contact route and entity attribution, source URL, verification status and retention metadata. Contact is never a Search Result admission gate. |
 | immogr_evidence | Field-level quote/JSON-LD path, page block, method, timestamp, confidence, and conflict group. |
 | immogr_runs | Search-run configuration snapshot, stages, budgets, counters, provider usage, errors, and completion state. |
 | immogr_events | Append-only run/listing state transitions and operator actions. |
 | immogr_reviews | Human review decisions, correction labels, reviewer notes, and timestamps. |
+
+The sole Search Result gate requires an apartment or house explicitly offered for rent, one exact allowlisted locality, 3.5–5.5 rooms, CHF monthly rent <= 2,000 and a direct URL to that same fetched `listing_detail` page. Each fact has its own exact evidence record from the same retrieved source-page ID; the source-page final URL equals the canonical listing URL. Owner identity, contact route, seasonal classification and minimum lease term are optional metadata only. Discovery leads and manual research observations are separate entities and cannot appear in the Search Results feed.
 
 The active search scope is exactly 45 owner-selected targets in `config/immogr/localities.csv`: 44 named localities (22 important in group 1 and 22 secondary in group 2) plus Chur as the 45th target. The single search selector includes all 45; the optional priority groups do not exclude Chur from the full scope. All unlisted localities are out of scope. Municipalities are not a proxy for localities: one municipality may contain several advertised localities. Listings therefore use `locality_id`; the historical `commune_id` field remains only for schema compatibility and must not broaden search scope.
 

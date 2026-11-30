@@ -1,3 +1,8 @@
+## C132 — P132.4r
+- **DOCS:** Reconciled the ImmoGR roadmap and data model with the current owner-approved five-condition contract and D-IMMOGR-037 async execution model.
+- **VERSION:** 132.4r.
+- **PENDING:** Current commit Core CI and exact Render deployment/migration verification.
+
 ## C132 — P132.4q
 - **SECURITY/QUALIFICATION:** The independent page classifier is now authoritative for deterministic and LLM normalization. Model output cannot relabel catalogue pages as listing details.
 - **PIPELINE:** Model interpretation is considered only for detail pages with missing facts/evidence; clear hard failures do not trigger extra model calls.
