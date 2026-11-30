@@ -164,6 +164,21 @@ export default function ImmoGR() {
         </div>}
       </section>
 
+      {report?.benchmarkComparison && <section style={{ ...panelStyle, marginBottom: 24 }} data-testid="immogr-benchmark-comparison">
+        <h2 style={{ marginTop: 0 }}>Сравнение с эталоном — только проверка после поиска</h2>
+        <p style={{ color: '#9aadc5' }}>Сопоставление по названиям. Эталон не использовался для запуска поиска или создания карточек.</p>
+        <div style={{ display: 'flex', gap: 18, flexWrap: 'wrap', marginBottom: 12 }}>
+          <strong>Совпало: {report.benchmarkComparison.matchedCount} / {report.benchmarkComparison.targetCount}</strong>
+          <strong>Полнота: {Math.round(report.benchmarkComparison.recall * 100)}%</strong>
+          <strong>Дополнительные карточки: {report.benchmarkComparison.extraCards.length}</strong>
+        </div>
+        <div style={{ display: 'grid', gap: 6 }}>
+          {report.benchmarkComparison.matches.map(item => <div key={item.benchmarkId} style={{ borderTop: '1px solid #29435f', padding: '8px 0', display: 'grid', gridTemplateColumns: 'minmax(0,1fr) minmax(0,1fr) 65px', gap: 8 }}>
+            <span>{item.benchmarkTitle}</span><span style={{ color: item.status === 'matched' ? '#b6dfc0' : '#ffd0bd' }}>{item.matchedCardTitle || 'НЕ НАЙДЕНО'}</span><span>{Math.round(item.score * 100)}%</span>
+          </div>)}
+          {report.benchmarkComparison.extraCards.map(card => <div key={card.url} style={{ borderTop: '1px solid #29435f', padding: '8px 0' }}>Дополнительный кандидат: <a href={card.url} target="_blank" rel="noopener noreferrer" style={{ color: '#9fc9ed' }}>{card.title}</a></div>)}
+        </div>
+      </section>}
       {report && <section data-testid="immogr-search-diagnostics" style={panelStyle}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
           <h2 style={{ margin: 0, fontSize: 18 }}>Отчёт о поиске по источникам</h2>
