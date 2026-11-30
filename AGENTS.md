@@ -373,7 +373,7 @@ Bulk compression of past history requires **explicit Navigator approval** in tha
 
 - **Canonical prose under docs/ (allowlist):** IMMOGR_PRODUCT_SPECIFICATION.md, IMMOGR_ARCHITECTURE.md, IMMOGR_SOURCE_REGISTRY.md, IMMOGR_DATA_MODEL.md, IMMOGR_QUALITY_STANDARD.md, IMMOGR_ACCEPTANCE_CRITERIA.md, IMMOGR_DECISIONS.md, IMMOGR_KNOWLEDGE_EXTRACTION.md, IMMOGR_ROADMAP.md, and the Owner-supplied `audit.md` input document, `ARCHITECTURE.md`, `API_CONTRACTS.md`, `TESTING_AND_ACCEPTANCE.md`, `USER_VALUE_EVALUATION.md`, `SECURITY_AND_PRIVACY.md`, `OPERATIONS_AND_RELEASES.md`, `DATA_AND_ARTIFACTS.md`, `DECISIONS.md`, `TEST_MAP.md`, `MODEL_REGISTRY.md`, `VIX-CONCEPT.md` (open VIX only on explicit Navigator request).  
 - **Machine artifacts under `docs/`:** `generated-*.json`, `schema-*.json`, `architecture-*.json`, `verification-manifest.json`, `p120-acceptance-record.json` (and future generated inventories).  
-- **MUST NOT** add new cycle/audit/report markdown (`C12x_*`, diagnostic/audit reports, one-off remediation analyses) under `docs/`; the existing Owner-supplied `docs/audit.md` is a permitted input artifact and is not a generated report. New facts go into the canonical files, `TECHNICAL_REPORT.md`, `CHANGELOG.md`, or `docs/DECISIONS.md`.  
+- **MUST NOT** add new cycle/audit/report markdown (`C12x_*`, diagnostic/audit reports, one-off remediation analyses) under `docs/`; the Owner-supplied `docs/audit.md` and `docs/audit301126.md` are permitted input artifacts and is not a generated report. New facts go into the canonical files, `TECHNICAL_REPORT.md`, `CHANGELOG.md`, or `docs/DECISIONS.md`.  
 - **MUST NOT** create nested folders under `docs/`.  
 - `scripts/docs-integrity.mjs` enforces required markers and absence of retired competing documents.
 
