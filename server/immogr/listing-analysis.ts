@@ -1,5 +1,5 @@
 function normalizeLocalityLabel(value: string): string {
- return value.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').replace(/ß/g, 'ss').toLocaleLowerCase('de-CH').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\\s+/g, ' ');
+ return value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLocaleLowerCase('de-CH').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
 }
 function localityLabelsMatch(a:string,b:string):boolean {
  const normalize=normalizeLocalityLabel;
