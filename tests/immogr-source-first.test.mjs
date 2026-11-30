@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { crawlRegisteredSources } from '../server/immogr/source-first.ts';
+import { compareSourceCardsToBenchmark } from '../server/immogr/benchmark-compare.ts';
 
 test('Tschiertschen manifest defines 28 source targets and only retrieval URLs', async () => {
   const manifest = JSON.parse(await readFile(new URL('../config/immogr/tschiertschen-benchmark-targets.json', import.meta.url), 'utf8'));
@@ -121,4 +122,23 @@ test('utility pages such as booking and pricing are not turned into cards', asyn
     fetchPage:async url=>({ok:true,page:{requestedUrl:url,finalUrl:url,statusCode:200,contentType:'text/html',fetchedAt:'2026-11-30T00:00:00Z',html:'<html><body><h1>Ferienwohnung Jucker</h1><p>Ferienwohnung in Tschiertschen. CHF 100 pro Nacht.</p></body></html>',bytes:200,contentFingerprint:'test',redirectCount:0,retrievalMethod:'direct_http'}})
   });
   assert.equal(report.cards.length,0);
+});
+
+test('benchmark comparison is post-search matching only and reports misses plus extra cards', () => {
+  const targets = [
+    { benchmarkId: 'ref-1', benchmarkTitle: 'Ferienhaus Montalin' },
+    { benchmarkId: 'ref-2', benchmarkTitle: 'Ferienwohnung Speranza' },
+    { benchmarkId: 'ref-3', benchmarkTitle: 'Ferienwohnung Bazar' },
+  ];
+  const cards = [
+    { id: 'live-1', title: 'Montalin', url: 'https://actual.example/montalin' },
+    { id: 'live-2', title: 'Ferienwohnung Speranza', url: 'https://actual.example/speranza' },
+    { id: 'extra', title: 'Unlisted Apartment', url: 'https://actual.example/extra' },
+  ];
+  const comparison = compareSourceCardsToBenchmark(targets, cards);
+  assert.equal(comparison.matchedCount, 2);
+  assert.equal(comparison.recall, 2 / 3);
+  assert.equal(comparison.matches.find(x => x.benchmarkId === 'ref-3').status, 'missing');
+  assert.equal(comparison.extraCards[0].id, 'extra');
+  assert.equal(cards.length, 3, 'comparison does not mutate or create crawler cards');
 });
