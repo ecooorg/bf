@@ -24,6 +24,26 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   };
   console.info('[ImmoGR] source-first routes ready', { localityCount: IMMOGR_LOCALITIES.length, providerSearch: false });
 
+  const retiredForegroundPaths = [
+    /^\/api\/immogr\/localities$/,
+    /^\/api\/immogr\/sources$/,
+    /^\/api\/immogr\/manual-reviews$/,
+    /^\/api\/immogr\/runs(?:\/|$)/,
+    /^\/api\/immogr\/listings$/,
+    /^\/api\/immogr\/source-scorecard$/,
+    /^\/api\/immogr\/analyze-url$/,
+    /^\/api\/immogr\/analyze-local-page$/,
+    /^\/api\/immogr\/discovery$/,
+    /^\/api\/immogr\/search$/,
+    /^\/api\/immogr\/pilot$/,
+  ];
+  app.use((req, res, next) => {
+    if (!retiredForegroundPaths.some((pattern) => pattern.test(req.path))) return next();
+    if (!requireOwner(req, res)) return;
+    return res.status(410).json({ success: false, code: 'LEGACY_IMMOGR_DISABLED', error: 'This legacy ImmoGR endpoint is retired. The only active search is the standalone registered-source benchmark.' });
+  });
+
+
   app.get('/api/immogr/localities', (req, res) => {
     const rawMode = String(req.query.groupMode || 'both');
     const groupMode = isImmoGRGroupMode(rawMode) ? rawMode : 'both';
