@@ -73,10 +73,10 @@ test('ImmoFinder runtime, restore artifacts and diagnostic snapshots are absent'
 });
 
 
-test('ImmoGR source retrieval diagnostics expose per-URL failures and a direct ZIP download', () => {
+test('ImmoGR source retrieval diagnostics expose per-URL failures and a JSON report export', () => {
   const page = read('src/ImmoGR.tsx');
   const engine = read('server/immogr/index.ts');
-  assert.match(page, /downloadAllLogs/);
+  assert.match(page, /new Blob\(\[JSON\.stringify\(sourceFirstReport/);
   assert.match(page, /Export source report/);
   assert.doesNotMatch(page, /Last search diagnostics/);
   assert.match(page, /Source retrieval diagnostics/);
