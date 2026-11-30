@@ -1,23 +1,29 @@
-# ImmoGR — Standalone source-first search
+# ImmoGR — Independent source-first research
 
-## Current owner directive (2026-11-30)
+## Active search contract
 
-The earlier source-first implementation was only an extra button alongside the legacy search and was therefore insufficient. It has been replaced by a single foreground search flow.
+The foreground Search button calls only `POST /api/immogr/source-first-benchmark`.
 
-- The primary Search button calls only POST /api/immogr/source-first-benchmark.
-- The route reads only config/immogr/tschiertschen-benchmark-targets.json (28 benchmark targets and their explicitly recorded source URLs).
-- The engine fetches the registered URLs live, then expands the Chur Tourismus catalogue to same-host property-detail links and its known pagination.
-- Each card uses the actual fetched page's title, URL, visible text, locality, price and rooms when present. Unknown facts stay unknown.
-- No benchmark title is used as a card title. No result is loaded from the manifest itself.
-- No Serper, Gemini, Jina, old discovery handler, old /api/immogr/search, old deterministic extractor, old page classifier, old source registry, old database listing table or monthly-rent gate is invoked.
-- The shared page fetcher is used only as a public HTTP safety transport: DNS/SSRF validation, robots.txt, same-host redirects, timeout and response-size bounds. Jina fallback is explicitly off.
-- All legacy /api/immogr source, locality, manual-review, run-history, saved-listing, scorecard, LLM-analysis, discovery, search and pilot endpoints return HTTP 410. Legacy source-registry polling and background queue continuation are removed.
-- PDF files are surfaced as unsupported; the crawler must not pretend they were parsed.
+Runtime retrieval starts from `config/immogr/tschiertschen-source-seeds.json`, a registry of independent locality/catalogue pages and public search-result pages. It does **not** load the 28 benchmark object URLs or titles as search seeds. Sources currently include the Chur Tourismus accommodation catalogue/search pages, locality/tourism pages, owner websites, public portals and public DuckDuckGo result pages for locality-based queries.
 
-## Card semantics
+Crawler behavior:
+- fetch registered sources live under SSRF/DNS checks, robots.txt, bounded redirects, timeouts, byte limits and host pacing;
+- expand catalogues to public property/detail links, including the Chur Tourismus result pagination;
+- follow relevant external listing links discovered from public catalogue/search pages;
+- retrieve bounded PDF documents and extract text plus links; textual accommodation records in a retrieved brochure may become evidence cards;
+- cards use page-derived title/text/locality/price/rooms only. Missing price, rooms, term, availability or owner facts remain unknown and do not hide a discovery;
+- merge duplicates and retain source URL evidence. When a live detail page is later found, prefer it over a brochure as the primary card URL;
+- utility pages (prices, contact, booking, calendar, gallery, downloads, etc.) are evidence pages, not standalone property cards;
+- the old search engine/provider path is retired and must never be invoked.
 
-A card means: a public property-detail page was fetched successfully in the current run and its actual page content identifies accommodation/property detail. It does not mean the object is currently available for long-term rent or meets a CHF/monthly budget. Those facts are shown only when present on the page.
+## Benchmark isolation and evaluation
 
-## Operational truth
+`config/immogr/tschiertschen-benchmark-targets.json` is an evaluation set only. After live retrieval finishes, benchmark titles are compared with the independently created cards and a coverage report shows matched targets, missing targets, similarity scores and extra cards. The manifest's target URLs and titles must not be passed into the crawl, used to create cards, or used to fill gaps.
 
-A successful build or HTTP 200 is not proof that 28 objects were found. The run's per-URL observations and actual card count are the evidence. Failed, blocked, unsupported, catalogue and fetched-detail outcomes remain distinguishable.
+A benchmark match is an evaluation signal, not proof of an exact object identity. Each match must be reviewable against the card's retrieved title and source evidence. Extra candidates must remain visible.
+
+## Result semantics
+
+A card is a candidate supported by public page content retrieved during this run. It is not a claim of long-term rental availability, current vacancy, private ownership, or qualification. The crawler does not require monthly price, room count, rental period, owner identity, or a long-term lease in order to discover a candidate.
+
+A successful build, HTTP 200, or number of fetched pages is not proof of benchmark coverage. Per-URL observations and the post-run comparison are the acceptance evidence.
