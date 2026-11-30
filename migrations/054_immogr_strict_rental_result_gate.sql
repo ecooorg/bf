@@ -6,7 +6,7 @@ WHERE l.category IS DISTINCT FROM 'direct_rental'
    OR l.property_type NOT IN ('apartment','house')
    OR l.rooms IS NULL OR l.rooms < 3.5 OR l.rooms > 5.5
    OR l.locality_id IS NULL
-   OR NOT EXISTS (SELECT 1 FROM immogr_localities x WHERE x.locality_id=l.locality_id AND x.canton='GR')
+   OR NOT EXISTS (SELECT 1 FROM immogr_localities x WHERE x.locality_id=l.locality_id AND x.canton_code='GR')
    OR l.monthly_rent_chf IS NULL OR l.monthly_rent_chf > 2000
    OR l.price_period IS DISTINCT FROM 'month'
    OR NOT (l.canonical_url ~* '/(listing|detail|property|object|annonce|annunci|expose)/|(^|[-_/])[0-9]{5,}([/?#._-]|$)');

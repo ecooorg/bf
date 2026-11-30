@@ -1,3 +1,7 @@
+## C132 — P132.4b
+- **CHANGE:** Aligned the five-condition locality check with the live `immogr_localities.canton_code` schema; patch 132.4b.
+- **NOT_RUN:** CI/deploy pending.
+
 ## C132 — P132.4a
 - **CHANGE:** Aligned regression evidence quotes with minimum evidence validation; patch 132.4a.
 - **NOT_RUN:** CI/deploy pending.

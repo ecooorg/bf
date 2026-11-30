@@ -1,3 +1,6 @@
+## C132 — P132.4b: locality schema alignment
+- Match the strict admission query and migration to the production locality column `canton_code`.
+
 ## C132 — P132.4a: evidence fixture alignment
 - Corrected property-type evidence fixtures for the strict five-condition rental gate; no runtime change.
 
