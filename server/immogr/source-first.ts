@@ -64,13 +64,20 @@ function normalizedPropertyKey(title: string): string {
 function roomCount(text: string): number | null { const match = text.match(/(\d+(?:[.,]\d+)?)\s*(?:Zimmer|Zimmerwohnung|rooms?|pi[eè]ces|vani)\b/i); if (!match) return null; const value = Number(match[1].replace(',', '.')); return Number.isFinite(value) ? value : null; }
 
 
+
 function pdfLocalAccommodationEntries(text: string): Array<{title:string;excerpt:string}> {
   const lines = text.split(/\r?\n/).map(line => line.replace(/\s+/g, ' ').trim()).filter(Boolean);
   const entries: Array<{title:string;excerpt:string}> = [];
+  let inTargetSection = false;
   for (let i = 0; i < lines.length; i++) {
-    if (!/\b7064\s+(?:Tschiertschen|Praden)\b/i.test(lines[i])) continue;
-    const candidates = [lines[i - 1], lines[i - 2], lines[i - 3]].filter(Boolean) as string[];
-    let raw = candidates.find(line => !/^[A-Z]\d{1,3}$/.test(line) && /[A-Za-zÄÖÜäöüß]{3,}/.test(line) && !/^(?:W|H|EZ|DZ|ferienwohnungen|apartment)$/i.test(line));
+    if (/^(?:TSCHIERTSCHEN|Tschiertschen|Praden)$/i.test(lines[i])) { inTargetSection = true; continue; }
+    if (/^(?:Chur|Arosa|Maladers|Peist|Langwies|Pagig|St\. Peter(?:-Pagig)?|Furna|Fideris|Litzirüti|Valbella|St\. Antönien|Schiers|Jenaz|Davos|Klosters|Fläsch|Malans|Maienfeld|Zizers)$/i.test(lines[i])) { inTargetSection = false; continue; }
+    if (!inTargetSection && !/\b7064\s+(?:Tschiertschen|Praden)\b/i.test(lines[i])) continue;
+    const postalMatch = /\b7064\s+(?:Tschiertschen|Praden)\b/i.test(lines[i]);
+    const gridMarker = /^[A-Z]\d{1,3}$/.test(lines[i]);
+    if (!postalMatch && !gridMarker) continue;
+    const candidates = postalMatch ? [lines[i - 1], lines[i - 2], lines[i - 3]] : [lines[i + 1], lines[i + 2]];
+    let raw = candidates.find(line => Boolean(line) && !/^[A-Z]\d{1,3}$/.test(line!) && /[A-Za-zÄÖÜäöüß]{3,}/.test(line!) && !/^(?:W|H|EZ|DZ|ferienwohnungen|apartment)$/i.test(line!));
     if (!raw) continue;
     raw = raw.replace(/^[A-Z]\d{1,3}\s+/, '').trim();
     const tokens = raw.split(/\s+/);
@@ -81,7 +88,7 @@ function pdfLocalAccommodationEntries(text: string): Array<{title:string;excerpt
     else if (/^(?:Aux)$/i.test(tokens[0] || '')) title = tokens.slice(0, 2).join(' ');
     title = title.replace(/[.,;:]+$/, '').trim();
     if (title.length < 3) continue;
-    const excerpt = lines.slice(Math.max(0, i - 2), Math.min(lines.length, i + 4)).join(' ').slice(0, 360);
+    const excerpt = lines.slice(Math.max(0, postalMatch ? i - 2 : i), Math.min(lines.length, i + 7)).join(' ').slice(0, 360);
     if (!entries.some(item => normalizedPropertyKey(item.title) === normalizedPropertyKey(title))) entries.push({title,excerpt});
   }
   return entries;
