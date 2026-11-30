@@ -196,7 +196,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       // Post-run evaluation only. Benchmark titles/URLs never feed retrieval or card extraction.
       const benchmarkPath = path.resolve(process.cwd(), 'config/immogr/tschiertschen-benchmark-targets.json');
       const benchmarkManifest = JSON.parse(readFileSync(benchmarkPath, 'utf8')) as { targets: Array<{benchmarkId:string;benchmarkTitle:string}> };
-      const benchmarkComparison = compareSourceCardsToBenchmark(benchmarkManifest.targets.map(target => ({ benchmarkId: target.benchmarkId, benchmarkTitle: target.benchmarkTitle })), report.cards);
+      const benchmarkComparison = compareSourceCardsToBenchmark(benchmarkManifest.targets.map(target => ({ benchmarkId: target.benchmarkId, benchmarkTitle: target.benchmarkTitle })), report.cards.map(card => ({ id: card.id, title: card.title, url: card.url, description: card.excerpt })));
       return res.json({
         success: true, mode: 'independent_source_research', localityId, startedAt,
         completedAt: new Date().toISOString(), summary: report.summary, cards: report.cards, observations: report.observations, benchmarkComparison,
