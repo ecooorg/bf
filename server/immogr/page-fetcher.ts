@@ -24,6 +24,7 @@ type FetcherOptions = {
   allowedHosts?: string[];
   respectRobots?: boolean;
   signal?: AbortSignal;
+  useJinaFallback?: boolean;
 };
 function isPrivateAddress(value: string): boolean {
   const ip = value.toLowerCase().split('%')[0];
