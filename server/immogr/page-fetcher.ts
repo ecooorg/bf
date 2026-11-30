@@ -129,6 +129,33 @@ async function checkRobots(url:URL,options:FetcherOptions,fetchImpl:typeof fetch
  }finally{clearTimeout(timer);options.signal?.removeEventListener('abort',abortFromParent);}
 }
 
+async function fetchJinaReadable(target:URL, options:FetcherOptions, fetchImpl:typeof fetch, resolver:typeof lookup, timeoutMs:number, maxBytes:number):Promise<{html:string;bytes:number}|null>{
+ let base=String(process.env.JINA_READER_BASE_URL||'https://r.jina.ai').trim();
+ while(base.endsWith('/'))base=base.slice(0,-1);
+ let reader:URL;try{reader=new URL(base);}catch{return null;}
+ if(reader.protocol!=='https:'||reader.username||reader.password||!reader.hostname)return null;
+ const readerHost=reader.hostname.toLowerCase();
+ if(readerHost==='localhost'||readerHost.endsWith('.local')||(isIP(readerHost)&&isPrivateAddress(readerHost)))return null;
+ try{await assertPublicTarget(reader,resolver);}catch{return null;}
+ const controller=new AbortController();const abortFromParent=()=>controller.abort();
+ if(options.signal?.aborted)controller.abort();else options.signal?.addEventListener('abort',abortFromParent,{once:true});
+ const timer=setTimeout(()=>controller.abort(),Math.min(timeoutMs,12000));
+ try{
+  const readerUrl=new URL(base+'/'+target.toString());
+  const response=await fetchImpl(readerUrl,{method:'GET',redirect:'manual',signal:controller.signal,headers:{'user-agent':options.userAgent||'ImmoGR/1.0 (+personal property research)',accept:'text/plain'}});
+  if(response.status>=300&&response.status<400)return null;
+  if(!response.ok)return null;
+  const type=response.headers.get('content-type')||'';
+  if(type&&!type.includes('text/plain')&&!type.includes('text/markdown')&&!type.includes('text/html'))return null;
+  const body=await readBounded(response,Math.min(maxBytes,1_000_000));
+  if(body.text.trim().length<250)return null;
+  return {html:body.text,bytes:body.bytes};
+ }catch{return null;}finally{clearTimeout(timer);options.signal?.removeEventListener('abort',abortFromParent);}
+}
+function sparseClientRenderedHtml(html:string):boolean{
+ const visible=html.replace(/<script[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<style[^>]*>[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/gi,'&').replace(/\s+/g,' ').trim();
+ return visible.length<350&&(/<script[^>]*src=/i.test(html)||/__NEXT_DATA__|__NUXT__|data-reactroot|ng-version/i.test(html));
+}
 export async function fetchImmoGRPage(value: string, options: FetcherOptions = {}): Promise<PageFetchResult> {
   const fetchImpl = options.fetchImpl || fetch;
   const resolver = options.lookupImpl || lookup;
@@ -171,10 +198,15 @@ export async function fetchImmoGRPage(value: string, options: FetcherOptions = {
       if (!/text\/html|application\/xhtml\+xml|application\/xml|text\/xml/i.test(contentType)) return { ok: false, requestedUrl, code: 'unsupported_content_type', statusCode: response.status, detail: contentType.slice(0,120) };
       const body = await readBounded(response, maxBytes);
       const html = body.text;
+      let finalHtml=html,finalBytes=body.bytes,retrievalMethod:'direct_http'|'jina_reader'='direct_http';
+      if(options.useJinaFallback&&sparseClientRenderedHtml(html)&&!controller.signal.aborted){
+        const readable=await fetchJinaReadable(current,options,fetchImpl,resolver,timeoutMs,maxBytes);
+        if(readable){finalHtml=readable.html;finalBytes=readable.bytes;retrievalMethod='jina_reader';}
+      }
       return { ok: true, page: {
-        requestedUrl, finalUrl: current.toString(), statusCode: response.status, contentType,
-        fetchedAt: new Date().toISOString(), html, bytes: body.bytes,
-        contentFingerprint: createHash('sha256').update(html).digest('hex'), redirectCount: hop,
+        requestedUrl, finalUrl: current.toString(), statusCode: response.status, contentType: retrievalMethod==='jina_reader'?'text/plain; charset=utf-8':contentType,
+        fetchedAt: new Date().toISOString(), html:finalHtml, bytes:finalBytes,
+        contentFingerprint: createHash('sha256').update(finalHtml).digest('hex'), redirectCount: hop,retrievalMethod,
       }};
     } catch (error) {
       const detail = String((error as Error)?.message || error).slice(0,160);
