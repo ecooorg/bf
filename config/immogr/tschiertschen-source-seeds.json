@@ -62,6 +62,24 @@
       "url": "https://enderdorf55.ch/",
       "sourceId": "enderdorf55",
       "format": "html"
+    },
+    {
+      "label": "Web-Suche — Tschiertschen Ferienwohnung",
+      "url": "https://html.duckduckgo.com/html/?q=Tschiertschen%20Ferienwohnung",
+      "sourceId": "web_search_html",
+      "format": "html"
+    },
+    {
+      "label": "Web-Suche — Tschiertschen Ferienhaus mieten",
+      "url": "https://html.duckduckgo.com/html/?q=Tschiertschen%20Ferienhaus%20mieten",
+      "sourceId": "web_search_html",
+      "format": "html"
+    },
+    {
+      "label": "Web-Suche — Tschiertschen Unterkunft privat",
+      "url": "https://html.duckduckgo.com/html/?q=Tschiertschen%20Unterkunft%20privat",
+      "sourceId": "web_search_html",
+      "format": "html"
     }
   ]
 }
