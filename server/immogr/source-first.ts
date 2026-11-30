@@ -1,8 +1,8 @@
-import { fetchImmoGRPage } from './page-fetcher.ts';
+import { fetchImmoGRPage } from './page-fetcher.ts';\nimport { extractLinks, extractText, getDocumentProxy } from 'unpdf';
 
 export type RegisteredSource = { label: string; url: string; sourceId: string; format: 'html' | 'pdf' };
 export type RegisteredTarget = { benchmarkId: string; benchmarkTitle: string; sourceUrls: RegisteredSource[] };
-export type SourceCard = { id: string; title: string; url: string; host: string; locality: string | null; priceText: string | null; priceAmount: number | null; currency: string | null; pricePeriod: string | null; rooms: number | null; excerpt: string; sourceId: string; httpStatus: number; fetchedAt: string };
+export type SourceCard = { id: string; title: string; url: string; host: string; locality: string | null; priceText: string | null; priceAmount: number | null; currency: string | null; pricePeriod: string | null; rooms: number | null; excerpt: string; sourceId: string; httpStatus: number; fetchedAt: string; sourceUrls: string[] };
 export type SourceObservation = { requestedUrl: string; finalUrl?: string; sourceId: string; label: string; status: 'retrieved' | 'failed' | 'unsupported'; reason?: string; httpStatus?: number; pageTitle?: string; textLength?: number; discoveredDetailUrls?: number; cardCreated?: boolean };
 
 function decode(value: string): string {
@@ -33,7 +33,7 @@ function linksFrom(html: string, baseUrl: string): string[] {
       const accommodationHint = /ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|holiday home|rental|mieten|tschiertschen|praden/i.test(anchorText + ' ' + url.pathname);
       const sameHostDetail = url.hostname.toLowerCase() === sourceHost && /\/ukv\/house\//i.test(url.pathname);
       const externalResult = url.hostname.toLowerCase() !== sourceHost && !/(duckduckgo|google|bing|facebook|instagram|youtube|linkedin)\./i.test(url.hostname) && accommodationHint;
-      const localListingPath = url.hostname.toLowerCase() === sourceHost && /(?:ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|haus-mieten|rooms?)/i.test(url.pathname);
+      const localListingPath = url.hostname.toLowerCase() === sourceHost && /(?:\\/ukv\\/house\\/|ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|haus-mieten|rooms?|\\/listing\\/|\\/property\\/)/i.test(url.pathname);
       if (url.protocol === 'https:' && (sameHostDetail || localListingPath || externalResult)) found.add(canonicalSourceUrl(url.toString()));
     } catch { /* malformed or non-public result link */ }
   }
@@ -98,7 +98,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
         const id = canonicalSourceUrl(finalUrl).replace(/\/$/, '');
         const propertyKey = normalizedPropertyKey(title);
         const duplicate = cards.some(card => card.id === id || (propertyKey.length >= 5 && normalizedPropertyKey(card.title) === propertyKey && card.locality === locality));
-        if (!duplicate) { cards.push({ id, title, url: canonicalSourceUrl(finalUrl), host, locality, ...facts, rooms, excerpt: text.slice(0, 520), sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt }); cardCreated = true; }
+        if (!duplicate) { cards.push({ id, title, url: canonicalSourceUrl(finalUrl), host, locality, ...facts, rooms, excerpt: text.slice(0, 520), sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)] }); cardCreated = true; } else { const existing = cards.find(card => card.id === id || (propertyKey.length >= 5 && normalizedPropertyKey(card.title) === propertyKey && card.locality === locality)); if (existing) { if (!existing.sourceUrls.includes(canonicalSourceUrl(finalUrl))) existing.sourceUrls.push(canonicalSourceUrl(finalUrl)); if (!existing.priceText && facts.priceText) Object.assign(existing, facts); if (existing.rooms == null && rooms != null) existing.rooms = rooms; if (text.length > existing.excerpt.length) existing.excerpt = text.slice(0, 520); } }
       }
       observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'retrieved', httpStatus: result.page.statusCode, pageTitle: title || '(no title in fetched HTML)', textLength: text.length, discoveredDetailUrls: childLinks.length, cardCreated });
     }
