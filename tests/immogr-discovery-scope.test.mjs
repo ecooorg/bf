@@ -149,11 +149,11 @@ test('incremental discovery page journal is persisted per source URL and bounded
  assert.match(migration,/CREATE INDEX IF NOT EXISTS immogr_discovery_page_progress_updated_idx/);
 });
 
-test('provider lead relevance is checked before persistence and rejected leads stay out of the result list', () => {
+test('provider locality snippets are diagnostic only; fetched-page evidence qualifies listing candidates', () => {
  const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
- assert.match(s,/pageMentionsSelectedLocality\(String\(source\.title\|\|''\)\+' '\+String\(source\.snippet\|\|''\)\+' '\+String\(source\.url\|\|''\),localityNames\)/);
- assert.match(s,/isFacebookPersonalProfileUrl/);
- assert.match(s,/no_selected_locality_mention/);
+ assert.match(s,/const localityRelevant=pageMentionsSelectedLocality\(String\(source\.title\|\|''\)\+' '\+String\(source\.snippet\|\|''\)\+' '\+String\(source\.url\|\|''\),localityNames\)/);
+ assert.match(s,/const accepted = inSelectedScope && !duplicate && !facebookProfile/);
+ assert.doesNotMatch(s,/no_selected_locality_mention/);
  assert.match(s,/facebook_personal_profile/);
 });
 
