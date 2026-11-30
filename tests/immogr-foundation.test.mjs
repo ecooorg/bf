@@ -462,6 +462,24 @@ test('ImmoGR normalizer refuses catalogue and informational pages as individual 
 });
 
 
+test('long-term rental discovery excludes holiday and non-rental sources and noisy provider candidates',()=>{
+ const routes=read('server/immogr/index.ts');
+ assert.match(routes,/rentalDiscoveryCategories/);
+ assert.match(routes,/rentalDiscoveryExcludedIds/);
+ assert.match(routes,/isRentalDiscoverySource/);
+ assert.match(routes,/isClearlyNonRentalSearchCandidate/);
+ assert.match(routes,/clearly_not_long_term_rental/);
+ assert.match(routes,/\("Wohnung mieten" OR "Haus mieten" OR Mietwohnung\)/);
+ assert.match(routes,/-kaufen -parkplatz -WG -hotel -ferien/);
+});
+test('frontend expands sparse localities and labels nearby qualified alternatives',()=>{
+ const ui=read('src/ImmoGR.tsx');
+ assert.match(ui,/expandImmoGRNearbyLocalities\(selectedLocalityIds\)/);
+ assert.match(ui,/fallbackLocalityIds/);
+ assert.match(ui,/nearbyAlternative/);
+ assert.match(ui,/Nearby alternative/);
+ assert.match(ui,/primaryLocalityIds/);
+});
 test('discovery evidence migration is additive and keeps snippets unverified',()=>{const sql=read('migrations/048_immogr_discovery_evidence.sql');assert.match(sql,/CREATE TABLE IF NOT EXISTS immogr_discovery_evidence/);assert.match(sql,/verification_state.*unverified/);assert.match(sql,/REFERENCES immogr_discovery_leads/);});
 
 
