@@ -15,6 +15,7 @@ type SourceCard = {
   sourceId: string;
   httpStatus: number;
   fetchedAt: string;
+  sourceUrls?: string[];
 };
 type SourceObservation = {
   requestedUrl: string;
@@ -39,6 +40,7 @@ type SourceFirstReport = {
   startedAt: string;
   completedAt: string;
   disclaimer: string;
+  benchmarkComparison?: { targetCount:number; cardCount:number; matchedCount:number; recall:number; matches:Array<{benchmarkId:string;benchmarkTitle:string;matchedCardTitle:string|null;score:number;status:'matched'|'missing'}>; extraCards:Array<{title:string;url:string}> };
 };
 
 const panelStyle = {
@@ -157,7 +159,7 @@ export default function ImmoGR() {
               <span style={{ background: '#172b41', borderRadius: 20, padding: '5px 9px', fontSize: 12 }}>{card.rooms == null ? 'Комнаты не указаны' : card.rooms + ' Zimmer'}</span>
             </div>
             <p style={{ color: '#c6d4e3', fontSize: 14, lineHeight: 1.55, margin: '0 0 10px', whiteSpace: 'pre-wrap' }}>{card.excerpt}</p>
-            <div style={{ color: '#8fa6bf', fontSize: 11 }}>Источник: {card.host} · HTTP {card.httpStatus} · {new Date(card.fetchedAt).toLocaleString()}</div>
+            <div style={{ color: '#8fa6bf', fontSize: 11 }}>Источник: {card.host} · HTTP {card.httpStatus} · {new Date(card.fetchedAt).toLocaleString()}</div>{card.sourceUrls && card.sourceUrls.length > 1 && <div style={{ marginTop: 8, color: '#8fa6bf', fontSize: 12 }}>Дополнительные источники: {card.sourceUrls.slice(1).map((source, i) => <div key={source}><a href={source} target="_blank" rel="noopener noreferrer" style={{ color: '#9fc9ed' }}>Источник {i + 2}</a></div>)}</div>}
           </article>)}
         </div>}
       </section>
