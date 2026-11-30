@@ -160,7 +160,7 @@ test('provider lead relevance is checked before persistence and rejected leads s
 
 test('foreground discovery makes one bounded pass and leaves unfinished queues to provider-free continuation',()=>{
  const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
- assert.match(s,/One 15-second attempt per source/);
+ assert.match(s,/One bounded pass per source; locality seed exceptions are 30 seconds/);
  assert.match(s,/directPollRetryStageDurationMs=0/);
  assert.match(s,/directPollRetryBudgetMs:0/);
  assert.match(s,/directPollRetryPolicy:'provider_free_background_continuation'/);
@@ -234,3 +234,6 @@ test('verified additional locality entry points are configured for Flatli, Lookm
 
 
 test('discovery stage records each candidate source method, including merged duplicates',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/discoveryMethods:source\.discoveryMethods\|\|\[source\.discoveryMethod\|\|provider\]/);assert.match(s,/discoveryMethods\)\?\(lead as any\)\.discoveryMethods\.join\('\+'\):String\(\(lead as any\)\.discoveryMethod\|\|provider\)/);assert.match(s,/serperCandidateSources\.push/);});
+
+
+test('locality URL ranking includes configured Chur and Tschiertschen postcodes',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/chur:\['7000','7001'\],tschiertschen:\['7064'\]/);assert.match(s,/postcodes\.some\(postcode=>text\.includes\(postcode\)\)/);});
