@@ -74,65 +74,7 @@ export default function ImmoGR() {
       .catch(() => setManualLocalities([]));
   }, []);
   useEffect(() => { if (!manualLocalities.length) return; try { localStorage.setItem('immogr.searchLocalityIds.test.v2', JSON.stringify(selectedLocalityIds)); } catch { /* Browser storage may be unavailable. */ } }, [selectedLocalityIds, manualLocalities]);
-  useEffect(() => {
-    fetch('/api/immogr/sources', { credentials: 'same-origin' })
-      .then(async (response) => { const body = await response.json().catch(() => ({})); if (!response.ok) throw new Error(body.error || 'Source registry unavailable'); return body; })
-      .then((body) => { const next = Array.isArray(body.sources) ? body.sources : []; setSources(next); setSelectedSourceIds(next.map((source: ManualSource) => source.id)); })
-      .catch((reason) => setManualMessage(reason instanceof Error ? reason.message : 'Source registry unavailable'));
-  }, []);
-  useEffect(() => {
-    if (!sources.length) return;
-    try { localStorage.setItem('immogr.searchSourceIds.test.v2', JSON.stringify(selectedSourceIds)); } catch { /* Browser storage may be unavailable. */ }
-  }, [selectedSourceIds, sources]);
-  useEffect(() => {
-    if (sources.length) setSelectedSourceIds((current) => current.filter((id) => sources.some((source) => source.id === id)));
-  }, [sources]);
-  useEffect(() => {
-    if (!selectedSourceId) { setManualReviews([]); return; }
-    fetch('/api/immogr/manual-reviews?sourceId=' + encodeURIComponent(selectedSourceId), { credentials: 'same-origin' })
-      .then(async (response) => { const body = await response.json().catch(() => ({})); if (!response.ok) throw new Error(body.error || 'Could not load saved notes'); return body; })
-      .then((body) => setManualReviews(Array.isArray(body.reviews) ? body.reviews : []))
-      .catch(() => setManualReviews([]));
-  }, [selectedSourceId]);
-  useEffect(() => {
-    fetch('/api/immogr/source-scorecard', { credentials: 'same-origin' })
-      .then(async (response) => response.ok ? response.json().catch(() => null) : null)
-      .then((body) => setSourceScorecard(Array.isArray(body?.sources) ? body.sources : []))
-      .catch(() => setSourceScorecard([]));
-    fetch('/api/immogr/runs', { credentials: 'same-origin' })
-      .then(async (response) => response.ok ? response.json().catch(() => null) : null)
-      .then((body) => setRecentRuns(Array.isArray(body?.runs) ? body.runs : []))
-      .catch(() => setRecentRuns([]));
-  }, []);
-  useEffect(() => {
-    fetch('/api/immogr/status', { credentials: 'same-origin' })
-      .then(async (response) => { const body = await response.json().catch(() => ({})); if (!response.ok) throw new Error(body.error || ('Status unavailable (' + response.status + ')')); return body as ImmoGRStatus; })
-      .then(setStatus).catch((reason) => setSearchError(reason instanceof Error ? reason.message : 'Status unavailable'));
-  }, []);
-  useEffect(() => {
-    fetch('/api/immogr/listings?limit=100', { credentials: 'same-origin' })
-      .then(async (response) => { if (!response.ok) return null; return response.json().catch(() => null); })
-      .then((body) => {
-        const saved = Array.isArray(body?.listings) ? body.listings : [];
-        if (!saved.length) return;
-        setLeads(saved.map((item: any) => {
-          const evidence = Array.isArray(item.evidence) ? item.evidence : [];
-          const url = String(item.url || '');
-          return {
-            ...item,
-            title: item.title || item.displayTitle || evidence.find((entry: any) => entry.field === 'title')?.quote || url,
-            host: (() => { try { return new URL(url).hostname; } catch { return ''; } })(),
-            priceAmount: item.priceAmount == null ? null : Number(item.priceAmount),
-            publishedAt: item.publishedAt || null,
-            firstSeenAt: item.firstSeenAt || null,
-            verification: item.qualification || 'needs_review',
-          };
-        }));
-        setSearched(true);
-        setSearchDiagnostics({ source: 'saved_search_results', resultCount: saved.length });
-      })
-      .catch(() => {});
-  }, []);
+  // The standalone source-first search does not hydrate legacy source registry, saved listings or run tables.
   function changeGroupMode(value: GroupMode) {
     setGroupMode(value); setLeads([]); setSearched(false);
     try { localStorage.setItem('immogr.groupMode', value); } catch { /* selection remains usable for this session */ }
