@@ -74,7 +74,7 @@ test('search pipeline runs deterministic extraction and exposes an authenticated
  assert.doesNotMatch(server,/source\.searchMode/);
  const ui=readFileSync(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  assert.ok(ui.includes('no_search_adapter'));
- assert.ok(ui.includes('Not checked yet'));
+ assert.ok(!ui.includes('Not checked yet'));
  assert.ok(ui.includes('staleRechecks'));
  assert.ok(ui.includes('Technical search details'));
  assert.ok(ui.includes('discovery_provider_result'));

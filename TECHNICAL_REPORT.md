@@ -1,3 +1,7 @@
+## C132 — P132.3b
+- **CHANGE:** Aligned legacy UI assertions with the four-field card contract; patch 132.3b.
+- **NOT_RUN:** CI and deployment for this test correction.
+
 ## C132 — P132.3a
 - **CHANGE:** Corrected price expression precedence so cards show e.g. CHF 1’850, not currency alone.
 - **NOT_RUN:** CI and deployment for this correction.

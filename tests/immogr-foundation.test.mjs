@@ -291,10 +291,11 @@ test('ImmoGR discovery and local research render separate, category-aware candid
   assert.match(ui, /category, sourceIds: selectedSourceIds/);
   assert.match(ui, /data-testid="immogr-candidate-cards"/);
   assert.match(ui, /canonicalUrl: current\.canonicalUrl \|\| importedSourceUrl/);
-  assert.match(ui, /Matches your search/);
-  assert.match(ui, /Details to check/);
-  assert.match(ui, /What we know about this listing/);
-  assert.match(ui, /immogr-listing-price/);
+  assert.match(ui, /immogr-listing-facts/);
+  assert.match(ui, /lead\.locality \|\| '—'/);
+  assert.match(ui, /lead\.rooms != null/);
+  assert.match(ui, /Open listing ↗/);
+  assert.doesNotMatch(ui, /Matches your search|Details to check|What we know about this listing|immogr-listing-price/);
   assert.match(routes, /\/api\/immogr\/search/);
   assert.match(ui, /data-testid="immogr-manual-category"/);
   assert.match(ui, /data-testid="immogr-local-research-card"/);
@@ -440,7 +441,9 @@ test('per-source crawl outcome migration persists structured last attempt',()=>{
 
 test('ImmoGR result cards show only locality, price, rooms and the original listing link',()=>{
  const ui=read('src/ImmoGR.tsx');
- const card=ui.slice(ui.indexOf('data-testid="immogr-candidate-cards"'),ui.indexOf('{searching && <p className="immogr-search-progress"'));
+ const cardStart=ui.indexOf('<article className="immogr-lead-card"');
+ const cardEnd=ui.indexOf('</article>)}</div>}',cardStart);
+ const card=ui.slice(cardStart,cardEnd);
  assert.match(ui,/rooms\?: number \| null/);
  assert.match(card,/lead\.locality \|\| '—'/);
  assert.match(card,/lead\.priceAmount != null/);

@@ -1,3 +1,6 @@
+## C132 — P132.3b: card contract test alignment
+- Updated UI regression tests to enforce the new four-field card contract and remove obsolete assertions for deleted card metadata.
+
 ## C132 — P132.3a: card price formatting correction
 - Ensure the currency and numeric amount render together in the minimal card.
 
