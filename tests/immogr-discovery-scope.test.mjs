@@ -237,3 +237,6 @@ test('discovery stage records each candidate source method, including merged dup
 
 
 test('locality URL ranking includes configured Chur and Tschiertschen postcodes',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/chur:\['7000','7001'\],tschiertschen:\['7064'\]/);assert.match(s,/postcodes\.some\(postcode=>text\.includes\(postcode\)\)/);});
+
+
+test('Jina fallback explicitly excludes login and challenge/access-gate pages',()=>{const s=readFileSync(new URL('../server/immogr/page-fetcher.ts',import.meta.url),'utf8');assert.match(s,/looksLikeAccessGate/);assert.match(s,/captcha\|recaptcha\|hcaptcha\|turnstile/);assert.match(s,/sparseClientRenderedHtml\(html\)&&!looksLikeAccessGate\(html\)/);});
