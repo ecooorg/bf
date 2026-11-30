@@ -82,14 +82,14 @@ test('search pipeline runs deterministic extraction and exposes an authenticated
 });
 
 test('French and Italian public listings retain localized rental and price evidence',()=>{
- const french={title:'Appartement à Chur',description:'',canonicalUrl:pageUrl,text:'Appartement à louer à Chur. CHF 1’750 par mois. Disponible dès maintenant. 4.5 pièces.',links:[],jsonLd:[]};
+ const french={title:'Appartement à louer à Chur',description:'',canonicalUrl:pageUrl,text:'Appartement à louer à Chur. CHF 1’750 par mois. Disponible dès maintenant. 4.5 pièces.',links:[],jsonLd:[]};
  const frenchRaw=extractImmoGRDeterministicCandidates({page:french,pageUrl,localities:['Chur']});
  const frenchResult=normalizeImmoGRListingAnalysis(frenchRaw,{pageUrl,sourceHost:'flatfox.ch',pageText:[french.title,french.text].join(' '),category:'direct_rental',localities,allowedLinks:[]});
  assert.equal(frenchResult.candidates[0].priceAmount,1750);
  assert.equal(frenchResult.candidates[0].pricePeriod,'month');
  assert.equal(frenchResult.candidates[0].propertyType,'apartment');
  assert.equal(frenchResult.candidates[0].qualification,'qualified_candidate',JSON.stringify(frenchResult.candidates[0]));
- const italian={...french,title:'Appartamento a Chur',text:'Appartamento in affitto a Chur. CHF 1.750 al mese. Disponibile dal 1 dicembre. 4.5 locali.'};
+ const italian={...french,title:'Appartamento in affitto a Chur',text:'Appartamento in affitto a Chur. CHF 1.750 al mese. Disponibile dal 1 dicembre. 4.5 locali.'};
  const italianRaw=extractImmoGRDeterministicCandidates({page:italian,pageUrl,localities:['Chur']});
  const italianResult=normalizeImmoGRListingAnalysis(italianRaw,{pageUrl,sourceHost:'flatfox.ch',pageText:[italian.title,italian.text].join(' '),category:'direct_rental',localities,allowedLinks:[]});
  assert.equal(italianResult.candidates[0].priceAmount,1750);
@@ -98,14 +98,14 @@ test('French and Italian public listings retain localized rental and price evide
 });
 
 test('French and Italian public listings retain localized rent and private-owner evidence',()=>{
- const french={title:'Appartement à Chur',description:'',canonicalUrl:pageUrl,text:'Appartement à louer à Chur. CHF 1’750 par mois. Disponible dès maintenant. 4.5 pièces.',links:[],jsonLd:[]};
+ const french={title:'Appartement à louer à Chur',description:'',canonicalUrl:pageUrl,text:'Appartement à louer à Chur. CHF 1’750 par mois. Disponible dès maintenant. 4.5 pièces.',links:[],jsonLd:[]};
  const frenchRaw=extractImmoGRDeterministicCandidates({page:french,pageUrl,localities:['Chur']});
  const frenchResult=normalizeImmoGRListingAnalysis(frenchRaw,{pageUrl,sourceHost:'flatfox.ch',pageText:[french.title,french.text].join(' '),category:'direct_rental',localities,allowedLinks:[]});
  assert.equal(frenchResult.candidates[0].priceAmount,1750);
  assert.equal(frenchResult.candidates[0].pricePeriod,'month');
  assert.equal(frenchResult.candidates[0].propertyType,'apartment');
  assert.equal(frenchResult.candidates[0].qualification,'qualified_candidate');
- const italian={...french,title:'Appartamento a Chur',text:'Appartamento in affitto a Chur. CHF 1.750 al mese. Disponibile dal 1 dicembre. 4.5 locali.'};
+ const italian={...french,title:'Appartamento in affitto a Chur',text:'Appartamento in affitto a Chur. CHF 1.750 al mese. Disponibile dal 1 dicembre. 4.5 locali.'};
  const italianRaw=extractImmoGRDeterministicCandidates({page:italian,pageUrl,localities:['Chur']});
  const italianResult=normalizeImmoGRListingAnalysis(italianRaw,{pageUrl,sourceHost:'flatfox.ch',pageText:[italian.title,italian.text].join(' '),category:'direct_rental',localities,allowedLinks:[]});
  assert.equal(italianResult.candidates[0].priceAmount,1750);

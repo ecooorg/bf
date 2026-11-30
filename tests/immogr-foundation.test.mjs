@@ -400,7 +400,7 @@ test('legacy snapshot backfills are archived as discovery leads, never published
  const sql=read('migrations/056_immogr_archive_snapshot_backfills.sql');
  assert.match(sql,/INSERT INTO immogr_discovery_leads/);
  assert.match(sql,/historical_snapshot_import/);
- assert.match(sql,/status='unverified'/);
+ assert.match(sql,/'historical_snapshot_import','unverified'/);
  assert.match(sql,/DELETE FROM immogr_listings/);
 });
 
