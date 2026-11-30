@@ -32,6 +32,8 @@ export default function ImmoGR() {
   const [searching, setSearching] = useState(false);
   const [searchError, setSearchError] = useState('');
   const [searchDiagnostics, setSearchDiagnostics] = useState<Record<string, unknown> | null>(null);
+  const [sourceFirstBusy, setSourceFirstBusy] = useState(false);
+  const [sourceFirstReport, setSourceFirstReport] = useState<any>(null);
   const [uiSnapshotStatus, setUiSnapshotStatus] = useState('');
   const [liveRunEvents, setLiveRunEvents] = useState<Array<{ id?: number | string; eventType: string; payload?: Record<string, unknown>; createdAt?: string; message?: string }>>([]);
   const [diagnosticsDownloading, setDiagnosticsDownloading] = useState(false);
@@ -360,6 +362,16 @@ export default function ImmoGR() {
     } catch { setUiSnapshotStatus('Tablet layout could not be saved'); }
   }
 
+  async function runSourceFirstBenchmark() {
+    setSourceFirstBusy(true); setSearchError(''); setSourceFirstReport(null);
+    try {
+      const response = await fetch('/api/immogr/source-first-benchmark', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ benchmarkId: 'tschiertschen' }) });
+      const body = await response.json().catch(() => ({}));
+      if (!response.ok || !body.success) throw new Error(body.error || ('Source-first crawl failed (' + response.status + ')'));
+      setSourceFirstReport(body);
+    } catch (reason) { setSearchError(reason instanceof Error ? reason.message : 'Source-first crawl failed'); }
+    finally { setSourceFirstBusy(false); }
+  }
   async function discover() {
     let eventStream: EventSource | null = null;
     setSearching(true); setSearchError(''); setSearchDiagnostics(null); setUiSnapshotStatus(''); setLiveRunEvents([{ id: 'discovery-start', eventType: 'discovery_started', payload: { sourceCount: selectedSourceIds.length, localityCount: selectedLocalityIds.length } }]);
@@ -540,8 +552,10 @@ export default function ImmoGR() {
         </div>
       </details>
       <div className="immogr-search-actions"><button type="button" className="immogr-primary-search" onClick={() => void discover()} disabled={!status?.liveDiscoveryEnabled || searching || !selectedSourceIds.length || !selectedLocalityIds.length}>{searching ? 'Searching listings…' : 'Search homes'}</button></div>
+      <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: 10 }}><button type="button" onClick={() => void runSourceFirstBenchmark()} disabled={sourceFirstBusy} style={{ border: '1px solid #4b7597', borderRadius: 9, background: '#10243a', color: '#dcecff', padding: '10px 16px', fontWeight: 700 }}>{sourceFirstBusy ? 'Checking registered source pages…' : 'Run source-first Tschiertschen check'}</button></div>
       {searchError && <p className="immogr-friendly-error" role="alert">The search could not be completed: {searchError}</p>}
     </section>
+    {sourceFirstReport && <section data-testid="immogr-source-first-report" className="immogr-results-section"><h2>Source-first crawl · Tschiertschen</h2><p>Live source observations; benchmark names are targets, not preloaded results.</p><pre style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', maxHeight: 900, overflow: 'auto', background: '#0b192a', padding: 12, borderRadius: 8 }}>{JSON.stringify(sourceFirstReport, null, 2)}</pre></section>}
     <section className="immogr-results-section" aria-live="polite">
       <div className="immogr-results-heading"><div><h2>{searched ? 'Search results' : 'Your search results'}</h2><p>{searching ? 'Finding listings and checking their details…' : searched ? (leads.length + ' listings found') : 'Your matching listings will appear here.'}</p></div>
         {uiSnapshotStatus && <p data-testid="immogr-ui-snapshot-status" role="status" style={{ color: '#9aadc5', fontSize: 12 }}>{uiSnapshotStatus}</p>}
