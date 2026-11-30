@@ -363,65 +363,28 @@ export default function ImmoGR() {
   }
 
   async function runSourceFirstBenchmark() {
-    setSourceFirstBusy(true); setSearchError(''); setSourceFirstReport(null);
+    setSourceFirstBusy(true); setSearching(true); setSearchError(''); setSearchDiagnostics(null); setSourceFirstReport(null); setLeads([]); setSearched(false);
     try {
       const response = await fetch('/api/immogr/source-first-benchmark', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ benchmarkId: 'tschiertschen' }) });
       const body = await response.json().catch(() => ({}));
-      if (!response.ok || !body.success) throw new Error(body.error || ('Source-first crawl failed (' + response.status + ')'));
+      if (!response.ok || !body.success) throw new Error(body.error || ('Source retrieval failed (' + response.status + ')'));
+      const cards = Array.isArray(body.cards) ? body.cards : [];
+      setLeads(cards.map((item: any) => ({
+        title: String(item.title || 'Untitled source page'), url: String(item.url || ''), host: String(item.host || ''),
+        locality: item.locality || null, priceAmount: typeof item.priceAmount === 'number' ? item.priceAmount : null,
+        currency: item.currency || null, pricePeriod: item.pricePeriod || 'unknown',
+        rooms: typeof item.rooms === 'number' ? item.rooms : null, snippet: String(item.excerpt || ''),
+        verification: 'source_observed', sourceName: String(item.sourceId || 'registered source'),
+      })));
       setSourceFirstReport(body);
-    } catch (reason) { setSearchError(reason instanceof Error ? reason.message : 'Source-first crawl failed'); }
-    finally { setSourceFirstBusy(false); }
-  }
-  async function discover() {
-    let eventStream: EventSource | null = null;
-    setSearching(true); setSearchError(''); setSearchDiagnostics(null); setUiSnapshotStatus(''); setLiveRunEvents([{ id: 'discovery-start', eventType: 'discovery_started', payload: { sourceCount: selectedSourceIds.length, localityCount: selectedLocalityIds.length } }]);
-    try {
-      if (!selectedSourceIds.length) throw new Error('Select at least one source.');
-      if (!selectedLocalityIds.length) throw new Error('Select at least one locality.');
-      const runId = crypto.randomUUID();
-      const localityExpansion = expandImmoGRNearbyLocalities(selectedLocalityIds);
-      const requestBody = { localityIds: localityExpansion.localityIds, selectedLocalityIds, fallbackLocalityIds: localityExpansion.fallbackLocalityIds, category, sourceIds: selectedSourceIds, query: searchQuery.trim(), searchRunId: runId };
-      const discoveryResponse = await fetch('/api/immogr/discovery', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(requestBody) });
-      const discovery = await discoveryResponse.json().catch(() => ({}));
-      if (!discoveryResponse.ok || !discovery.success) {
-        const diagnostics = discovery.diagnostics && typeof discovery.diagnostics === 'object' ? discovery.diagnostics : { httpStatus: discoveryResponse.status, code: discovery.code || null, providerStatus: discovery.providerStatus || null, reason: discovery.reason || null };
-        setSearchDiagnostics(diagnostics);
-        throw new Error(discovery.error || ('Discovery failed (' + discoveryResponse.status + ')'));
-      }
-      const discoveredLeads = Array.isArray(discovery.leads) ? discovery.leads.map((item: any) => ({ ...item, firstSeenAt: item.firstSeenAt || discovery.generatedAt || new Date().toISOString(), host: (() => { try { return new URL(item.url).hostname; } catch { return ''; } })(), verification: 'unverified' })) : [];
-      if (discovery.status === 'no_search_adapter') { setSearchDiagnostics({ ...(discovery.diagnostics || {}), status: 'no_search_adapter' }); setSearched(true); return; }
-      setLeads([]);
+      setSearchDiagnostics({ mode: body.mode, legacySearchInvoked: body.legacySearchInvoked, ...(body.summary || {}), observationCount: Array.isArray(body.observations) ? body.observations.length : 0 });
       setSearched(true);
-      const discoveryDiagnostics = { ...(discovery.diagnostics || {}), requestId: discovery.requestId, status: discovery.status === 'discovery_empty' ? 'discovery_empty' : 'discovery_complete', provider: discovery.diagnostics?.provider, queries: Array.isArray(discovery.queries) ? discovery.queries : [], discovered: discoveredLeads.length, stage: 'page_acquisition_pending' };
-      setSearchDiagnostics(discoveryDiagnostics);
-      setLiveRunEvents((current) => [...current, { id: 'discovery-result', eventType: 'discovery_provider_result', payload: { provider: discovery.diagnostics?.provider, providerStatus: discovery.diagnostics?.providerStatus, serperStatus: discovery.diagnostics?.serperStatus, geminiStatus: discovery.diagnostics?.geminiStatus, queryCount: discovery.diagnostics?.queryCount, queries: Array.isArray(discovery.queries) ? discovery.queries : [], discovered: discoveredLeads.length } }].slice(-100));
-      eventStream = new EventSource('/api/immogr/runs/' + runId + '/events/stream');
-      eventStream.onmessage = (event) => { try { const item = JSON.parse(event.data); setLiveRunEvents((current) => [...current, item].slice(-100)); if (item.eventType === 'run_completed' || item.eventType === 'run_failed') eventStream?.close(); } catch { /* Ignore malformed journal frames. */ } };
-      eventStream.onerror = () => { /* Search response remains authoritative if SSE is unavailable. */ };
-      const response = await fetch('/api/immogr/search', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...requestBody, discoveryLeads: discoveredLeads, discoveryRequestId: discovery.requestId, discoveryDiagnostics: discovery.diagnostics || null, maxPages: 5000, runId }) });
-      const body = await response.json().catch(() => ({}));
-      if (!response.ok) {
-        const diagnostics = body.diagnostics && typeof body.diagnostics === 'object' ? body.diagnostics : { requestId: body.requestId || response.headers.get('X-Request-Id') || null, httpStatus: response.status, code: body.code || null, providerStatus: body.providerStatus || null, reason: body.reason || null };
-        setSearchDiagnostics(diagnostics);
-        throw new Error(body.error || ('Page acquisition failed (' + response.status + ')'));
-      }
-      const extracted: DiscoveryLead[] = Array.isArray(body.candidates) ? body.candidates.map((item: any) => ({ ...item, host: (() => { try { return new URL(item.url).hostname; } catch { return ''; } })(), verification: item.qualification || 'needs_review' })) : [];
-      const strictMatches = extracted.filter((item) => item.qualification === 'qualified_candidate' &&
-        (item.propertyType === 'apartment' || item.propertyType === 'house') &&
-        typeof item.rooms === 'number' && item.rooms >= 3.5 && item.rooms <= 5.5 &&
-        item.currency === 'CHF' && item.pricePeriod === 'month' &&
-        typeof item.priceAmount === 'number' && item.priceAmount <= 2000 &&
-        Boolean(item.localityId) && Boolean(item.url) && item.verification === 'qualified_candidate')
-        .map((item)=>({...item,nearbyAlternative:localityExpansion.fallbackLocalityIds.includes(String(item.localityId))}));
-      setLeads(strictMatches);
-      setSearchDiagnostics({ ...discoveryDiagnostics, primaryLocalityIds: selectedLocalityIds, fallbackLocalityIds: localityExpansion.fallbackLocalityIds, expandedLocalityIds: localityExpansion.localityIds, httpStatus: response.status, runId: body.runId, status: body.status === 'succeeded' && discovery.status === 'discovery_empty' ? 'completed_without_leads' : body.status, discovered: body.discovered, staleRechecks: body.staleRechecks, attempted: body.attempted, fetched: body.fetched, failed: body.failed, publicIndexOnly: body.publicIndexOnly, candidateCount: body.candidateCount, stage: 'complete' });
-      setSearching(false);
-      await saveUiSnapshot(String(body.runId || runId), { ...requestBody, localityIds: selectedLocalityIds });
-      fetch('/api/immogr/source-scorecard', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setSourceScorecard(Array.isArray(data?.sources) ? data.sources : [])).catch(() => {});
-      fetch('/api/immogr/runs', { credentials: 'same-origin' }).then((r) => r.ok ? r.json() : null).then((data) => setRecentRuns(Array.isArray(data?.runs) ? data.runs : [])).catch(() => {});
-    } catch (reason) { setSearchError(reason instanceof Error ? reason.message : 'Discovery failed'); }
-    finally { setSearching(false); if (eventStream) window.setTimeout(() => eventStream?.close(), 2500); }
-  }  return <main className="shell immogr-shell" data-testid="immogr-root" style={{ maxWidth: 1440, width: '100%', margin: '0 auto', padding: 'clamp(12px, 2.5vw, 28px)' }}>
+    } catch (reason) {
+      setSearchError(reason instanceof Error ? reason.message : 'Source retrieval failed');
+      setSearched(true);
+    } finally { setSourceFirstBusy(false); setSearching(false); }
+  }
+  return <main className="shell immogr-shell" data-testid="immogr-root" style={{ maxWidth: 1440, width: '100%', margin: '0 auto', padding: 'clamp(12px, 2.5vw, 28px)' }}>
     <style>{`
       .immogr-shell { box-sizing: border-box; color: #eef4ff; }
       .immogr-app-header { margin: 12px 0 24px; }
@@ -538,26 +501,17 @@ export default function ImmoGR() {
       <div><p className="immogr-eyebrow">PERSONAL PROPERTY SEARCH · GRAUBÜNDEN</p><h1>Find your next home</h1><p>Search rental listings across the 45 localities of Graubünden.</p></div>
     </header>
     <section className="immogr-search-hero" data-testid="immogr-search">
-      <div className="immogr-search-title"><div><h2>What are you looking for?</h2><p>Set your search and compare available listings in one place.</p></div></div>
-      <label className="immogr-query-label">Search terms<input data-testid="immogr-search-query" value={searchQuery} onChange={(event) => setSearchQuery(event.target.value)} onKeyDown={(event) => { if (event.key === 'Enter') void discover(); }} placeholder="e.g. 3.5 Zimmer Wohnung mieten" /></label>
-      <div className="immogr-filter-row">
-        <div className="immogr-search-fact"><span>Result criteria</span><strong>3.5–5.5 rooms · CHF 2,000/month max</strong></div>
-        <div className="immogr-search-fact"><span>Monthly budget</span><strong>Up to CHF 2,000</strong></div>
-        <div className="immogr-search-fact"><span>Area</span><strong>{selectedLocalityIds.length === 1 ? (manualLocalities.find((item) => item.id === selectedLocalityIds[0])?.name || '1 locality') : selectedLocalityIds.length === 0 ? 'Choose localities' : selectedLocalityIds.length + ' localities'}</strong></div>
+      <div className="immogr-search-title"><div><h2>Tschiertschen · Direct source search</h2><p>Searches only registered public source pages and their linked property detail pages. No legacy search providers or qualification filters are used.</p></div></div>
+      <div className="immogr-filter-row" style={{ marginTop: 18 }}>
+        <div className="immogr-search-fact"><span>Retrieval mode</span><strong>Direct public pages only</strong></div>
+        <div className="immogr-search-fact"><span>Registered benchmark</span><strong>28 reference objects</strong></div>
+        <div className="immogr-search-fact"><span>Result rule</span><strong>Show fetched source pages</strong></div>
       </div>
-      <details className="immogr-more-filters"><summary>More search settings <span>{selectedSourceIds.length} sources · {selectedLocalityIds.length} localities</span></summary>
-        <div className="immogr-settings-grid">
-          <div><h3>Search area</h3><div className="immogr-selection-actions"><button type="button" onClick={() => setSelectedLocalityIds(manualLocalities.map((item) => item.id))}>All 45 localities</button><button type="button" onClick={() => setSelectedLocalityIds(manualLocalities.filter((item) => item.id === 'chur').map((item) => item.id))}>Chur only</button><button type="button" onClick={() => setSelectedLocalityIds([])}>Clear</button></div><div className="immogr-locality-grid">{manualLocalities.map((item) => <label className="immogr-source-toggle" key={item.id}><input type="checkbox" checked={selectedLocalityIds.includes(item.id)} onChange={(event) => setSelectedLocalityIds((current) => event.target.checked ? [...current, item.id] : current.filter((id) => id !== item.id))} /><span>{item.name}</span></label>)}</div></div>
-          <div><h3>Listing sources</h3><div className="immogr-selection-actions"><button type="button" onClick={() => setSelectedSourceIds(sources.map((source) => source.id))}>All sources</button><button type="button" onClick={() => setSelectedSourceIds([])}>Clear</button></div><div className="immogr-source-grid">{sources.map((source) => <label className="immogr-source-toggle" key={source.id}><input type="checkbox" checked={selectedSourceIds.includes(source.id)} onChange={(event) => setSelectedSourceIds((current) => event.target.checked ? [...current, source.id] : current.filter((id) => id !== source.id))} /><span>{source.name}</span></label>)}</div></div>
-        </div>
-      </details>
-      <div className="immogr-search-actions"><button type="button" className="immogr-primary-search" onClick={() => void discover()} disabled={!status?.liveDiscoveryEnabled || searching || !selectedSourceIds.length || !selectedLocalityIds.length}>{searching ? 'Searching listings…' : 'Search homes'}</button></div>
-      <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: 10 }}><button type="button" onClick={() => void runSourceFirstBenchmark()} disabled={sourceFirstBusy} style={{ border: '1px solid #4b7597', borderRadius: 9, background: '#10243a', color: '#dcecff', padding: '10px 16px', fontWeight: 700 }}>{sourceFirstBusy ? 'Checking registered source pages…' : 'Run source-first Tschiertschen check'}</button></div>
-      {searchError && <p className="immogr-friendly-error" role="alert">The search could not be completed: {searchError}</p>}
+      <div className="immogr-search-actions"><button type="button" className="immogr-primary-search" data-testid="immogr-source-first-search" onClick={() => void runSourceFirstBenchmark()} disabled={sourceFirstBusy}>{sourceFirstBusy ? 'Fetching source pages…' : 'Search registered sources'}</button></div>
+      {searchError && <p className="immogr-friendly-error" role="alert">{searchError}</p>}
     </section>
-    {sourceFirstReport && <section data-testid="immogr-source-first-report" className="immogr-results-section"><h2>Source-first crawl · Tschiertschen</h2><p>Live source observations; benchmark names are targets, not preloaded results.</p><pre style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', maxHeight: 900, overflow: 'auto', background: '#0b192a', padding: 12, borderRadius: 8 }}>{JSON.stringify(sourceFirstReport, null, 2)}</pre></section>}
     <section className="immogr-results-section" aria-live="polite">
-      <div className="immogr-results-heading"><div><h2>{searched ? 'Search results' : 'Your search results'}</h2><p>{searching ? 'Finding listings and checking their details…' : searched ? (leads.length + ' listings found') : 'Your matching listings will appear here.'}</p></div>
+      <div className="immogr-results-heading"><div><h2>{searched ? 'Search results' : 'Your search results'}</h2><p>{searching ? 'Fetching registered source pages…' : searched ? (leads.length + ' source cards created from live pages') : 'Run the registered-source search to retrieve pages.'}</p></div>
         {uiSnapshotStatus && <p data-testid="immogr-ui-snapshot-status" role="status" style={{ color: '#9aadc5', fontSize: 12 }}>{uiSnapshotStatus}</p>}
         {leads.length > 0 && <div className="immogr-results-count">{leads.length} <span>found</span></div>}
       </div>
@@ -566,17 +520,18 @@ export default function ImmoGR() {
       {searched && leads.length === 0 && !searching && <div className="immogr-empty-state"><h3>No listings found yet</h3><p>Try a broader search phrase or include more localities and sources.</p></div>}
       {searched && searchError && leads.length > 0 && <p className="immogr-friendly-error" role="status">Some parts of the search did not finish. The {leads.length} listings already found are still shown below.</p>}
       {leads.length > 0 && <div className="immogr-lead-list" data-testid="immogr-candidate-cards">{leads.map((lead) => <article className="immogr-lead-card" key={lead.url}>
+        <div className="immogr-listing-copy"><h3><a href={lead.url} target="_blank" rel="noopener noreferrer">{lead.title || lead.host}</a></h3><p className="immogr-listing-snippet">{lead.snippet || "No text excerpt available from the fetched public page."}</p></div>
         <div className="immogr-listing-facts" style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
           {lead.nearbyAlternative && <span className="immogr-card-badge">Nearby alternative</span>}
           <span>{lead.locality || '—'}</span>
-          <span>{lead.priceAmount != null ? (lead.currency || 'CHF') + ' ' + lead.priceAmount.toLocaleString('de-CH', { maximumFractionDigits: 2 }) : '—'}</span>
-          <span>{lead.rooms != null ? lead.rooms.toLocaleString('de-CH') + ' rooms' : '—'}</span>
+          <span>{lead.priceAmount != null ? (lead.currency || 'CHF') + ' ' + lead.priceAmount.toLocaleString('de-CH', { maximumFractionDigits: 2 }) + (lead.pricePeriod ? ' / ' + lead.pricePeriod : '') : 'Price unknown'}</span>
+          <span>{lead.rooms != null ? lead.rooms.toLocaleString('de-CH') + ' rooms' : 'Rooms unknown'}</span>
         </div>
-        <a href={lead.url} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', marginTop: 10 }}>Open listing ↗</a>
+        <p className="immogr-card-meta">Fetched from {lead.host} · {lead.sourceName || "registered source"}</p>
       </article>)}</div>}
-      {searching && <p className="immogr-search-progress" role="status">Checking public property pages. Only fully verified matches appear in Search Results.</p>}
+      {searching && <p className="immogr-search-progress" role="status">Fetching registered public source pages. Cards show live retrieved pages; price and room details may remain unknown.</p>}
       {liveRunEvents.length > 0 && <details className="immogr-technical-details" data-testid="immogr-live-event-journal"><summary>Search activity · {liveRunEvents.length} updates</summary><ol>{liveRunEvents.map((event,index) => <li key={event.id || index}><strong>{event.eventType.replaceAll('_',' ')}</strong>{event.payload?.sourceName ? ' · ' + String(event.payload.sourceName) : ''}{event.payload?.reason ? ' · ' + String(event.payload.reason) : ''}{event.payload?.candidateCount != null ? ' · ' + String(event.payload.candidateCount) + ' listings' : ''}</li>)}</ol></details>}
-      {searchDiagnostics && <details className="immogr-technical-details" data-testid="immogr-search-diagnostics"><summary>Technical search details</summary><p>Provider: {String(searchDiagnostics.provider || 'unknown')} · Status: {String(searchDiagnostics.providerStatus || searchDiagnostics.status || 'unknown')} · Serper: {String(searchDiagnostics.serperStatus || 'not reported')} · Gemini: {String(searchDiagnostics.geminiStatus || 'not reported')}</p><p>Queries: {String(searchDiagnostics.queryCount ?? (Array.isArray(searchDiagnostics.queries) ? searchDiagnostics.queries.length : 0))} · Leads: {String(searchDiagnostics.returnedLeadCount ?? searchDiagnostics.discovered ?? 0)} · Public-index-only sources: {Array.isArray(searchDiagnostics.publicIndexOnlySourceIds) ? searchDiagnostics.publicIndexOnlySourceIds.join(', ') : 'none'} · Feed-only sources: {Array.isArray(searchDiagnostics.manualOnlySourceIds) ? searchDiagnostics.manualOnlySourceIds.join(', ') : 'none'}</p><p>Model: {String(searchDiagnostics.successfulModel || (Array.isArray(searchDiagnostics.attemptedModels) ? searchDiagnostics.attemptedModels.join(', ') : 'not used'))} · Grounded sources: {String(searchDiagnostics.groundedSourceCount ?? '—')} · Accepted URL leads: {String(searchDiagnostics.acceptedCandidateCount ?? '—')}</p>{searchDiagnostics.serperReason && <p>Search provider note: {String(searchDiagnostics.serperReason)}</p>}{searchDiagnostics.geminiReason && <p>Fallback provider note: {String(searchDiagnostics.geminiReason)}</p>}</details>}
+      {searchDiagnostics && <details className="immogr-technical-details" data-testid="immogr-search-diagnostics"><summary>Source retrieval diagnostics</summary><pre style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere' }}>{JSON.stringify({ summary: searchDiagnostics, observations: sourceFirstReport?.observations || [] }, null, 2)}</pre></details>}
       <div className="immogr-results-tools"><button type="button" onClick={() => void downloadSearchDiagnostics()} disabled={diagnosticsDownloading}>{diagnosticsDownloading ? 'Preparing report…' : 'Download logs'}</button></div>
     </section>
     <details className="immogr-advanced">
