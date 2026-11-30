@@ -1035,7 +1035,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           acquisitionAbortController.signal.addEventListener('abort',abortFetchListener,{once:true});
         });
         const fetched = await Promise.race([
-          fetchImmoGRPage(lead.url, { allowedHosts: [new URL(source.homepageUrl || '').hostname], signal:acquisitionAbortController.signal, timeoutMs:Math.max(1000,Math.min(12000,requestDeadlineAt-Date.now())) }),
+          fetchImmoGRPage(lead.url, { allowedHosts: [new URL(source.homepageUrl || '').hostname], signal:acquisitionAbortController.signal, timeoutMs:Math.max(1000,Math.min(12000,requestDeadlineAt-Date.now())),useJinaFallback:true }),
           abortFetchPromise,
         ]);
         if(abortFetchListener)acquisitionAbortController.signal.removeEventListener('abort',abortFetchListener);
