@@ -45,3 +45,10 @@ The main Search Result card has exactly four elements: locality, price, room cou
 
 ## Manual research
 Manual observations and local-page imports remain authenticated, explicitly human-observed and separate from automated Search Results. Preserve original URL, capture time, reviewer provenance and user edits. Never label user-entered facts as server-fetched or machine-verified.
+
+
+## Run isolation and discovery evidence
+- A new foreground search always creates a fresh run/session pair. Historical session leads are not reused as new links.
+- Snippets and URL slugs cannot establish locality. Locality must be evidenced on the fetched property page.
+- WG, parking, hotel/hospitality, price-statistics and catalogue routes are rejected before property extraction.
+- Foreground/background diagnostics report fresh links, historical rows loaded, fetched pages, verified detail pages and qualified listings separately.

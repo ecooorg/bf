@@ -202,3 +202,17 @@ test('C132 strict search gate requires apartment or house, 3.5–5.5 rooms, targ
   assert.notEqual(result.candidates[0]?.qualification,'qualified_candidate',JSON.stringify(patch));
  }
 });
+
+test('locality evidence cannot pass on a substring of a different locality name',()=>{
+ const result=normalizeImmoGRListingAnalysis({pageType:'listing_detail',pageTitle:'Rental',candidates:[{title:'Rental',url:pageUrl,locality:'Chur',propertyType:'apartment',priceAmount:1850,currency:'CHF',pricePeriod:'month',rooms:4.5,rentalOffer:true,evidence:[
+ {field:'title',quote:'4.5 Zimmer Wohnung zu vermieten in Chur'},
+ {field:'rentalOffer',quote:'zu vermieten'},
+ {field:'locality',quote:'Apartment in Tschiertschen'},
+ {field:'propertyType',quote:'Wohnung'},
+ {field:'rooms',quote:'4.5 Zimmer'},
+ {field:'priceAmount',quote:"CHF 1'850"},
+ {field:'currency',quote:'CHF 1’850'},
+ {field:'pricePeriod',quote:'pro Monat CHF 1’850'}
+ ]}]},{pageUrl,pageText:'4.5 Zimmer Wohnung zu vermieten in Chur. CHF 1’850 pro Monat. Apartment in Tschiertschen.',sourceHost:'portal.example.ch',category:'direct_rental',localities,allowedLinks:[]});
+ assert.notEqual(result.candidates[0]?.qualification,'qualified_candidate');
+});

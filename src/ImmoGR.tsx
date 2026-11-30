@@ -27,8 +27,8 @@ export default function ImmoGR() {
   const [localities, setLocalities] = useState<LocalityOption[]>([]);
   const [manualLocalities, setManualLocalities] = useState<LocalityOption[]>([]);
   const [selectedLocalityIds, setSelectedLocalityIds] = useState<string[]>(() => { try { const saved = JSON.parse(localStorage.getItem('immogr.searchLocalityIds.test.v2') || '[]'); return Array.isArray(saved) ? saved.filter((id): id is string => typeof id === 'string') : []; } catch { return []; } });
-  const [category, setCategory] = useState<'direct_rental' | 'private_owner_prospect' | 'both'>('both');
-  const [searchQuery, setSearchQuery] = useState('3.5 Zimmer Wohnung mieten');
+  const category: 'direct_rental' = 'direct_rental';
+  const [searchQuery, setSearchQuery] = useState('Wohnung oder Haus mieten, 3.5–5.5 Zimmer, höchstens CHF 2’000 pro Monat');
   const [leads, setLeads] = useState<DiscoveryLead[]>([]);
   const [searching, setSearching] = useState(false);
   const [searchError, setSearchError] = useState('');
@@ -367,7 +367,8 @@ export default function ImmoGR() {
     try {
       if (!selectedSourceIds.length) throw new Error('Select at least one source.');
       if (!selectedLocalityIds.length) throw new Error('Select at least one locality.');
-      const requestBody = { localityIds: selectedLocalityIds, category, sourceIds: selectedSourceIds, query: searchQuery.trim() };
+      const runId = crypto.randomUUID();
+      const requestBody = { localityIds: selectedLocalityIds, category, sourceIds: selectedSourceIds, query: searchQuery.trim(), searchRunId: runId };
       const discoveryResponse = await fetch('/api/immogr/discovery', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(requestBody) });
       const discovery = await discoveryResponse.json().catch(() => ({}));
       if (!discoveryResponse.ok || !discovery.success) {
@@ -382,7 +383,6 @@ export default function ImmoGR() {
       const discoveryDiagnostics = { ...(discovery.diagnostics || {}), requestId: discovery.requestId, status: discovery.status === 'discovery_empty' ? 'discovery_empty' : 'discovery_complete', provider: discovery.diagnostics?.provider, queries: Array.isArray(discovery.queries) ? discovery.queries : [], discovered: discoveredLeads.length, stage: 'page_acquisition_pending' };
       setSearchDiagnostics(discoveryDiagnostics);
       setLiveRunEvents((current) => [...current, { id: 'discovery-result', eventType: 'discovery_provider_result', payload: { provider: discovery.diagnostics?.provider, providerStatus: discovery.diagnostics?.providerStatus, serperStatus: discovery.diagnostics?.serperStatus, geminiStatus: discovery.diagnostics?.geminiStatus, queryCount: discovery.diagnostics?.queryCount, queries: Array.isArray(discovery.queries) ? discovery.queries : [], discovered: discoveredLeads.length } }].slice(-100));
-      const runId = crypto.randomUUID();
       eventStream = new EventSource('/api/immogr/runs/' + runId + '/events/stream');
       eventStream.onmessage = (event) => { try { const item = JSON.parse(event.data); setLiveRunEvents((current) => [...current, item].slice(-100)); if (item.eventType === 'run_completed' || item.eventType === 'run_failed') eventStream?.close(); } catch { /* Ignore malformed journal frames. */ } };
       eventStream.onerror = () => { /* Search response remains authoritative if SSE is unavailable. */ };

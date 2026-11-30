@@ -1,20 +1,22 @@
 import type { ParsedHtmlPage } from './page-parser.ts';
 import { isImmoGRCatalogPageUrl } from './deterministic-extractor.ts';
 export type ImmoGRPageType='homepage'|'catalog'|'listing_detail'|'login_gate'|'profile'|'other';
-const normalize=(value:string)=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const norm=(s:string)=>s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLocaleLowerCase('de-CH').replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
+function hasLocality(text:string,names:string[]){const h=' '+norm(text)+' ';return names.some(n=>{const v=norm(n);return v.length>2&&h.includes(' '+v+' ');});}
+function flatten(v:unknown,out:string[]=[]):string[]{if(Array.isArray(v)){for(const x of v)flatten(x,out);}else if(v&&typeof v==='object'){const r=v as Record<string,unknown>;out.push(JSON.stringify(r));for(const k of ['@graph','mainEntity','item','itemOffered','offers','address','itemListElement'])if(r[k]!==undefined)flatten(r[k],out);}return out;}
 export function classifyImmoGRPage(input:{page:ParsedHtmlPage;pageUrl:string;localityNames:string[]}):ImmoGRPageType{
- const url=new URL(input.pageUrl),path=url.pathname.toLowerCase();
- const text=[input.page.title,input.page.description,input.page.text,...(input.page.contentBlocks||[])].join(' ').slice(0,20000);
- if(/log in|sign in|login|anmelden|connexion|accedi|you must log in|must be logged in|register to continue/i.test(text.slice(0,5000)))return 'login_gate';
- if(/\/(?:profile|user|users|member|members|account|login)(?:\/|$)/i.test(path))return 'profile';
- if(path==='/'||path==='')return 'homepage';
- if(isImmoGRCatalogPageUrl(input.pageUrl)||path==='/graubuenden'||/(?:suchergebnisse|trefferliste|search results|immobilien mieten in)/i.test(input.page.title))return 'catalog';
- const hasLocality=input.localityNames.some(name=>name.length>2&&normalize(text).includes(normalize(name)));
- const json=JSON.stringify(input.page.jsonLd||[]).toLowerCase();
- const structured=/realestatelisting|apartment|singlefamilyresidence|residence|accommodation|lodgingbusiness/.test(json);
- const detailPath=/\/(?:listing|detail|property|object|objekt|annonce|annunci|immobilienangebot)\/[^/]+/i.test(path)||/\/(?:mieten|rent|location)\/[^/]+\/[^/]+/i.test(path);
- const listingText=/(?:wohnung|apartment|appartement|haus|house|chalet|zimmer|room).{0,120}(?:mieten|rent|CHF|Fr\.)|(?:CHF|Fr\.).{0,80}(?:monat|month|woche|week|nacht|night)/i.test(text);
- if(hasLocality&&(detailPath||(structured&&listingText)))return 'listing_detail';
- if(hasLocality&&input.page.jsonLd.length&&/(?:itemlist|offer|realestate)/i.test(json))return 'catalog';
- return 'other';
+ let u:URL;try{u=new URL(input.pageUrl);}catch{return 'other';}
+ const p=u.pathname.toLowerCase().replace(/\/+$/,'')||'/',title=String(input.page.title||'').toLowerCase();
+ const body=String(input.page.text||''),blocks=(input.page.contentBlocks||[]).join(' ');
+ const ld=flatten(input.page.jsonLd||[]).map(x=>x.toLowerCase()),content=[body,blocks,ld.join(' ')].join(' ').slice(0,40000);
+ if(/log in|sign in|login|anmelden|connexion|accedi|you must log in|register to continue/i.test(content.slice(0,5000)))return 'login_gate';
+ if(/\/(?:profile|user|users|member|members|account|login)(?:\/|$)/i.test(p))return 'profile';
+ if(p==='/')return 'homepage';
+ if(/wg-zimmer|wohngemeinschaft|parkplatz|stellplatz|parking|gastfreundschaft|hospitality|hotelzimmer|guesthouse|gasthof|immobilienpreise|preisstatistik|preis-pro-m2|price-per-square-meter|mietpreise/i.test(p)||/\bwg[- ]zimmer\b|wohngemeinschaft|parkplatz mieten|parking space|hotelzimmer|guesthouse|gasthof|immobilienpreise|preisstatistik|preis pro m[²2]/i.test(title))return 'catalog';
+ if(/\/(?:de\/)?mieten\/[^/]+\/(?:wohnung|haus|zimmer|parkplatz|wg-zimmer|gastfreundschaft)$/.test(p)||/\/(?:de\/)?mieten\/\d{4}-[^/]+(?:\/(?:wohnung|haus|zimmer|parkplatz|wg-zimmer))?$/.test(p)||/\/(?:de\/)?immobilienpreise-pro-m2(?:\/|$)/.test(p)||isImmoGRCatalogPageUrl(input.pageUrl)||p==='/graubuenden'||/suchergebnisse|trefferliste|search results|immobilien mieten in/i.test(title))return 'catalog';
+ if(!hasLocality(content,input.localityNames))return 'other';
+ if(ld.some(x=>/itemlist|searchresultspage|collectionpage/.test(x)))return 'catalog';
+ const structured=ld.some(x=>/"@type"\s*:\s*"(?:apartment|house|singlefamilyresidence)"/i.test(x)&&/"offers"\s*:/.test(x)&&/"address"\s*:/.test(x)&&/"numberofrooms"|"numberofbedrooms"/.test(x));
+ const detail=/\/(?:listing|detail|property|object|objekt|annonce|annunci|immobilienangebot)\/[^/]+$/i.test(p)||/\/(?:de\/)?mieten\/\d{4}-[^/]+\/(?:wohnung|haus)\/[^/]+$/i.test(p)||/\/(?:rent|rental|location)\/[^/]+\/[^/]+\/[^/]+$/i.test(p);
+ return structured||detail?'listing_detail':'other';
 }

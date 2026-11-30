@@ -44,11 +44,11 @@ export function isDiscoveryUrlInScope(value: string, sources: readonly Discovery
   return sources.some((source) => host === source.host || host.endsWith('.' + source.host));
 }
 
-/** Test-mode match: only a selected locality mention is required. */
+/** Exact locality token matching; never infer locality from URL fragments. */
 export function pageMentionsSelectedLocality(pageText: string, localityNames: readonly string[]): boolean {
- const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
- const haystack = normalize(pageText);
- return localityNames.some((name) => { const needle = normalize(name.trim()); return needle.length > 0 && haystack.includes(needle); });
+ const normalize=(v:string)=>v.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLocaleLowerCase('de-CH').replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
+ const hay=' '+normalize(pageText)+' ';
+ return localityNames.some(name=>{const needle=normalize(name.trim());return needle.length>2&&hay.includes(' '+needle+' ');});
 }
 
 /** Extract same-source HTTPS URLs from a public XML sitemap or sitemap index. */

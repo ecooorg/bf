@@ -82,10 +82,10 @@ test('observed locality search seeds are configured for source adapters',async()
 test('crawl state persists and background continuation suppresses paid provider fallbacks',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/immogr_source_crawl_state/);assert.match(s,/backgroundCrawlTimer/);assert.match(s,/!req.body\?\.__backgroundResume/);});
 
 
-test('a later user search resumes an active locality crawl and shares its refreshed deadline',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/SELECT id FROM immogr_discovery_sessions WHERE active=true AND locality_ids/);assert.match(s,/last_user_started_at/);assert.match(s,/SELECT canonical_url,page_title,snippet,source_id FROM immogr_discovery_leads/);});
+test('each foreground search gets a new run ID and never loads historical session leads',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.doesNotMatch(s,/SELECT id FROM immogr_discovery_sessions WHERE active=true AND locality_ids/);assert.doesNotMatch(s,/SELECT canonical_url,page_title,snippet,source_id FROM immogr_discovery_leads/);assert.match(s,/search_run_id/);assert.match(s,/searchRunId/);assert.match(s,/freshLinksFound/);assert.match(s,/historicalRowsLoaded/);assert.match(s,/DO NOTHING RETURNING id/);});
 
 
-test('discovery and acquisition read the same user-started session deadline',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');const ui=readFileSync(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');assert.match(s,/SELECT last_user_started_at FROM immogr_discovery_sessions WHERE id=\$1/);assert.match(s,/requestStartedAt=new Date\(session\.rows\[0\]\.last_user_started_at\)/);assert.match(ui,/discoveryRequestId: discovery\.requestId/);});
+test('foreground run ID is created before discovery and bound to a fresh session',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');const ui=readFileSync(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');assert.match(s,/SELECT created_at,search_run_id FROM immogr_discovery_sessions WHERE id=\$1/);assert.match(s,/DISCOVERY_RUN_MISMATCH/);assert.match(ui,/const runId = crypto\.randomUUID\(\)/);assert.ok(ui.indexOf('const runId = crypto.randomUUID()')<ui.indexOf("fetch('/api/immogr/discovery'"));assert.match(ui,/searchRunId: runId/);});
 
 
 test('source crawl collapses language variants and prioritizes German rental links',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/const crawlUrlKey=/);assert.match(s,/localePriority/);assert.match(s,/fetchImmoGRPage\(requestedUrl/);assert.match(s,/visited\.has\(key\)\|\|visited\.has\(requestedUrl\)/);});
@@ -166,4 +166,32 @@ test('foreground discovery makes one bounded pass and leaves unfinished queues t
  assert.doesNotMatch(s,/pollOneSource\(entry,'retry'/);
  assert.match(s,/backgroundCrawlTimer/);
  assert.match(s,/__backgroundResume:true/);
+});
+
+test('queue budget enforces the global remainder and per-source ceiling',async()=>{
+ const {limitImmoGRQueue,IMMOGR_GLOBAL_QUEUE_LIMIT,IMMOGR_PER_SOURCE_QUEUE_LIMIT}=await import('../server/immogr/discovery-queue-budget.ts');
+ assert.equal(IMMOGR_GLOBAL_QUEUE_LIMIT,20000);assert.equal(IMMOGR_PER_SOURCE_QUEUE_LIMIT,5000);
+ assert.equal(limitImmoGRQueue(Array.from({length:6000},(_,i)=>i),9000).length,5000);
+ assert.equal(limitImmoGRQueue(Array.from({length:5000},(_,i)=>i),750).length,750);
+ assert.equal(limitImmoGRQueue([1,2],0).length,0);
+});
+
+test('page classifier rejects WG, parking, hospitality, price-statistics and catalogue URLs',async()=>{
+ const {classifyImmoGRPage}=await import('../server/immogr/page-classifier.ts');
+ const page=(title,text='')=>({title,description:'',text,contentBlocks:[],jsonLd:[],links:[],metadata:[],microdata:[]});
+ const cases=[
+ ['https://realadvisor.ch/de/mieten/gemeinde-tschiertschen-praden/wg-zimmer','WG-Zimmer in Tschiertschen'],
+ ['https://realadvisor.ch/de/mieten/gemeinde-tschiertschen-praden/parkplatz','Parkplatz mieten in Tschiertschen'],
+ ['https://realadvisor.ch/de/mieten/7064-tschiertschen/gastfreundschaft','Gastfreundschaft Tschiertschen'],
+ ['https://realadvisor.ch/de/immobilienpreise-pro-m2/7064-tschiertschen','Immobilienpreise pro m2 Tschiertschen'],
+ ['https://realadvisor.ch/de/mieten/7064-tschiertschen/wohnung','Wohnung mieten Tschiertschen']
+ ];
+ for(const [url,title] of cases)assert.equal(classifyImmoGRPage({page:page(title,title),pageUrl:url,localityNames:['Tschiertschen']}),'catalog',url);
+});
+test('page classifier requires locality in fetched content, not URL or title',async()=>{
+ const {classifyImmoGRPage}=await import('../server/immogr/page-classifier.ts');
+ const base={title:'Tschiertschen apartment',description:'',text:'4.5 Zimmer Wohnung zu vermieten. CHF 1’800 pro Monat.',contentBlocks:[],jsonLd:[],links:[],metadata:[],microdata:[]};
+ const url='https://realadvisor.ch/de/mieten/7064-tschiertschen/wohnung/12345';
+ assert.equal(classifyImmoGRPage({page:base,pageUrl:url,localityNames:['Tschiertschen']}),'other');
+ assert.equal(classifyImmoGRPage({page:{...base,text:base.text+' in Tschiertschen'},pageUrl:url,localityNames:['Tschiertschen']}),'listing_detail');
 });

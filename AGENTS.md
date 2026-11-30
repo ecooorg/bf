@@ -130,9 +130,9 @@ This is a binding, fail-closed execution rule. It supersedes any conflicting imp
 
 This rule is higher priority than provider-order descriptions elsewhere in the repository. All ImmoGR docs and runtime orchestration must remain consistent with it.
 
-### ImmoGR TEMPORARY OWNER-APPROVED DISCOVERY TEST MODE (2026-11-29)
+### SUPERSEDED — broad discovery TESTING MODE (2026-11-30)
 
-For the current source-testing period, direct discovery must poll every selected source, with no searchMode/eligibility exclusion. Start from each selected source homepage and traverse its public catalogue, category, search and feed links, and import URLs from public XML sitemaps and sitemap indexes. Current operational crawl ceiling: depth 10 and 5,000 fetched pages per selected source; the queue may hold 20,000 URLs per source. Every selected source is processed even if earlier sources produced many leads. Return pages only when an individual semantic content block mentions a selected locality; for feeds, retain only matching article/card/list-item blocks and never combine text from unrelated blocks. Discovery ignores rental wording, property type, offer segment, price, owner, availability and listing qualification. Public access, robots, URL safety, same-source boundaries and bounded resource protection remain mandatory; no authentication/paywall/CAPTCHA/access-control bypass. Results are unverified leads, never admitted listings. Defaults: Tschiertschen, all sources and both offer segments. Do not end this mode or restore strict filters/defaults until the Owner explicitly says so.
+The former broad TESTING MODE is superseded by D-IMMOGR-038. User-facing discovery targets apartment/house rental; snippets and URL slugs are provenance only and never admission evidence. The five same-page facts are mandatory. The combined user-search category is removed. Preserve public-source and robots/access-control boundaries.
 
 ### IMMOGR SEARCH TIME BUDGET — OWNER HARD RULE (2026-11-29)
 
@@ -445,3 +445,8 @@ Private-owner identity, advertiser class, direct contact route, seasonal/holiday
 ## Owner decision — asynchronous search execution (2026-11-30; D-IMMOGR-037)
 
 The five-minute D-IMMOGR-030 budget applies to one foreground HTTP request only. It does not cap durable provider-free background continuation. Foreground search returns bounded partial results and explicit diagnostics; the persisted per-source crawl queue continues in bounded, checkpointed ticks. Background continuation must never invoke Serper or Gemini, bypass access restrictions, or publish unverified discovery leads. The direct → Serper → Gemini order and all existing provider budget/authorization restrictions remain unchanged.
+
+### CURRENT IMMOGR RUN ISOLATION AND QUEUE LIMITS (2026-11-30)
+- Every foreground search gets a fresh run UUID and new durable session UUID; only background continuation resumes the originating session.
+- Acquisition verifies the foreground run ID against its session.
+- Pending queues are capped globally at 20,000 URLs and 5,000 per source; checkpoint writes serialize through a transaction advisory lock. Sessions stale for seven days are deactivated without deleting audit records.

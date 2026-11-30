@@ -1,3 +1,9 @@
+## C132 — P132.4s: isolate foreground runs and bound background discovery
+- Each user search receives a fresh run ID bound to a separate durable discovery session; historical leads are never replayed into a new run.
+- Removed broad TESTING MODE and combined user-search category. Discovery targets apartment/house rental; final admission remains the five-condition same-page gate.
+- Hardened page classification for WG, parking, hospitality, price-statistics and catalogue routes; locality matching uses exact tokens from fetched page content.
+- Added a transaction-serialized global 20,000-URL queue cap, 5,000-URL per-source cap, seven-day stale-session cleanup and migration 058.
+
 ## C132 — P132.4r: reconcile roadmap and data model
 - Updated the active roadmap and data model to reflect the sole five-condition result gate, optional owner/contact metadata, separate discovery/manual research entities and asynchronous foreground/background execution.
 

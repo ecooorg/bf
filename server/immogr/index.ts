@@ -14,6 +14,7 @@ import { IMMOGR_FIRST_STAGE_BUDGET_MS, IMMOGR_SEARCH_TOTAL_BUDGET_MS, IMMOGR_SOU
 import { parseImmoGRHtml, extractImmoGRPublicationDate, extractImmoGRStructuredLocalityBlocks } from './page-parser.ts';
 import { extractImmoGRDeterministicCandidates, extractImmoGRDetailLinks, isImmoGRCatalogPageUrl } from './deterministic-extractor.ts';
 import { classifyImmoGRPage } from './page-classifier.ts';
+import { limitImmoGRQueue, IMMOGR_GLOBAL_QUEUE_LIMIT } from './discovery-queue-budget.ts';
 type ImmoGRDependencies = { searchClient?: SearchClientLike | null; searchModels?: string[]; appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; pilotEnabled?: boolean };
 type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; searchUrlTemplatesByLocality?: Record<string,string[]>; manualReview?: Record<string, unknown> };
 const sourceRegistry = JSON.parse(readFileSync(path.resolve(process.cwd(), 'config/immogr/sources.json'), 'utf8')) as { sources: ManualSource[] };
@@ -356,17 +357,19 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     if (!localityIds.length || localityIds.length > IMMOGR_LOCALITIES.length || selectedLocalities.length !== localityIds.length) return res.status(400).json({ success: false, code: 'INVALID_DISCOVERY_INPUT', error: 'Select one or more of the 45 owner-defined ImmoGR localities.' });
     const localityNames = selectedLocalities.map((item) => item.name);
     const userQuery = typeof req.body?.query === 'string' ? req.body.query.trim().slice(0, 240) : '';
-    // Temporary source-testing mode includes every selected source, including manual/feed-labelled sources.
+    // Each foreground click owns a fresh search-run ID and durable session ID.
+    // Only provider-free background continuation may resume an existing session.
     const searchableSources = sourceScope.sources;
-    let requestId = String(req.body?.__resumeSessionId || randomUUID());
+    const backgroundResume = Boolean(req.body?.__backgroundResume);
+    const suppliedSearchRunId = typeof req.body?.searchRunId === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(req.body.searchRunId) ? req.body.searchRunId : null;
+    const searchRunId = backgroundResume ? null : (suppliedSearchRunId || randomUUID());
+    let requestId = backgroundResume && typeof req.body?.__resumeSessionId === 'string' ? req.body.__resumeSessionId : randomUUID();
     try {
       const statePool=await getPool();
-      if(!req.body?.__resumeSessionId&&!req.body?.__backgroundResume){
-        const existing=await statePool.query("SELECT id FROM immogr_discovery_sessions WHERE active=true AND locality_ids=$1::text[] AND source_ids=$2::text[] ORDER BY last_user_started_at DESC LIMIT 1",[localityIds,sourceScope.sources.map(source=>source.id)]);
-        if(existing.rows.length)requestId=String(existing.rows[0].id);
-      }
-      await statePool.query("INSERT INTO immogr_discovery_sessions(id,locality_ids,source_ids,category,active,last_polled_at,last_user_started_at) VALUES($1,$2::text[],$3::text[],$4,true,now(),now()) ON CONFLICT(id) DO UPDATE SET active=true,last_polled_at=now(),last_user_started_at=CASE WHEN $5 THEN immogr_discovery_sessions.last_user_started_at ELSE now() END",
-        [requestId,localityIds,sourceScope.sources.map(source=>source.id),category,Boolean(req.body?.__backgroundResume)]);
+      await statePool.query("UPDATE immogr_discovery_sessions SET active=false,last_polled_at=now() WHERE active=true AND COALESCE(last_polled_at,last_user_started_at,created_at)<now()-interval '7 days'");
+      await statePool.query("UPDATE immogr_source_crawl_state SET queue='[]'::jsonb,status='complete',last_polled_at=now(),updated_at=now() WHERE status='active' AND session_id IN (SELECT id FROM immogr_discovery_sessions WHERE active=false)");
+      await statePool.query("INSERT INTO immogr_discovery_sessions(id,locality_ids,source_ids,category,search_run_id,active,last_polled_at,last_user_started_at) VALUES($1,$2::text[],$3::text[],$4,$5,true,now(),now()) ON CONFLICT(id) DO UPDATE SET active=true,last_polled_at=now(),search_run_id=COALESCE(immogr_discovery_sessions.search_run_id,EXCLUDED.search_run_id),last_user_started_at=CASE WHEN $6 THEN immogr_discovery_sessions.last_user_started_at ELSE now() END",
+        [requestId,localityIds,sourceScope.sources.map(source=>source.id),category,searchRunId,backgroundResume]);
     } catch(error) { console.warn('[ImmoGR] crawl session persistence failed',String((error as Error)?.message||error).slice(0,120)); }
     const directPollStartedAt = Number(req.body?.__searchStartedAt) || Date.now();
     const searchDeadlineAt = directPollStartedAt + IMMOGR_SEARCH_TOTAL_BUDGET_MS;
@@ -497,10 +500,20 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const outcome={sourceId:scope.id,status:timedOut?'timeout':blocked?'blocked':matchingPages?'retrieved_with_locality_mentions':pagesVisited?'retrieved_no_locality_mentions':'failed',reason:timedOut?'source_timeout':blocked?'access_restricted':failureReason||(pagesVisited&&!matchingPages?'no_locality_mentions':undefined),httpStatus:firstHttpStatus,pagesVisited,matchingPages,linksQueued,durationMs:Date.now()-started,attempt};
       try {
         const statePool=await getPool();
-        await statePool.query(`INSERT INTO immogr_source_crawl_state(session_id,source_id,locality_ids,queue,visited,pages_visited,status,last_outcome,last_polled_at)
-          VALUES($1,$2,$3::text[],$4::jsonb,$5::jsonb,$6,$7,$8::jsonb,now())
-          ON CONFLICT(session_id,source_id) DO UPDATE SET queue=EXCLUDED.queue,visited=EXCLUDED.visited,pages_visited=EXCLUDED.pages_visited,status=EXCLUDED.status,last_outcome=EXCLUDED.last_outcome,last_polled_at=now(),updated_at=now()`,
-          [requestId,scope.id,localityIds,JSON.stringify(queue),JSON.stringify([...visited]),pagesVisited,(queue.length&&pagesVisited<5000)?'active':'complete',JSON.stringify(outcome)]);
+        const client=await statePool.connect();
+        try {
+          await client.query('BEGIN');
+          await client.query('SELECT pg_advisory_xact_lock(741203007)');
+          const others=await client.query("SELECT COALESCE(SUM(jsonb_array_length(queue)),0)::int AS queued FROM immogr_source_crawl_state WHERE status='active' AND NOT(session_id=$1 AND source_id=$2)",[requestId,scope.id]);
+          const remaining=Math.max(0,IMMOGR_GLOBAL_QUEUE_LIMIT-Number(others.rows[0]?.queued||0));
+          const boundedQueue=limitImmoGRQueue(queue,remaining);
+          await client.query(`INSERT INTO immogr_source_crawl_state(session_id,source_id,locality_ids,queue,visited,pages_visited,status,last_outcome,last_polled_at)
+            VALUES($1,$2,$3::text[],$4::jsonb,$5::jsonb,$6,$7,$8::jsonb,now())
+            ON CONFLICT(session_id,source_id) DO UPDATE SET queue=EXCLUDED.queue,visited=EXCLUDED.visited,pages_visited=EXCLUDED.pages_visited,status=EXCLUDED.status,last_outcome=EXCLUDED.last_outcome,last_polled_at=now(),updated_at=now()`,
+            [requestId,scope.id,localityIds,JSON.stringify(boundedQueue),JSON.stringify([...visited]),pagesVisited,(boundedQueue.length&&pagesVisited<5000)?'active':'complete',JSON.stringify({...outcome,queueCapped:boundedQueue.length<queue.length,globalQueueLimit:IMMOGR_GLOBAL_QUEUE_LIMIT})]);
+          await client.query('COMMIT'); queue=boundedQueue; queueKeys=new Set(queue.map(item=>crawlUrlKey(item.url)));
+        } catch(error) { await client.query('ROLLBACK').catch(()=>undefined); throw error; }
+        finally { client.release(); }
       } catch(error) { console.warn('[ImmoGR] crawl checkpoint write failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
       return outcome;
     };
@@ -556,30 +569,17 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     let result: Awaited<ReturnType<typeof fetchWebSearchDigest>> | null = directLeads.length
       ? {status:'used',digest:directLeads.map((lead)=>lead.title+' '+lead.url).join('\n').slice(0,12000),sources:directLeads.map((lead)=>({title:lead.title,url:lead.url,snippet:lead.snippet,sourceId:lead.sourceId})),queries:[],model:'direct_source_poll'}
       : null;
-    let persistedDirectLeadsFound=false;
-    try {
-      const statePool=await getPool();
-      const persisted=await statePool.query("SELECT canonical_url,page_title,snippet,source_id FROM immogr_discovery_leads WHERE discovery_request_id=$1 ORDER BY created_at ASC LIMIT 500",[requestId]);
-      if(persisted.rows.length){
-        const stored=persisted.rows.map((row:any)=>({title:row.page_title,url:row.canonical_url,snippet:row.snippet,sourceId:row.source_id||'',}));
-        if(result?.status==='used')result={...result,sources:[...result.sources,...stored]};
-        else result={status:'used',digest:stored.map((item:any)=>item.title+' '+item.url).join('\n').slice(0,12000),sources:stored,queries:[],model:'persisted_direct_source_poll'};
-        persistedDirectLeadsFound=true;
-      }
-    } catch(error) { console.warn('[ImmoGR] persisted crawl leads lookup failed',String((error as Error)?.message||error).slice(0,120)); }
+    const historicalRowsLoaded = 0; // Old session rows are never replayed into a new foreground run.
     let geminiStatus = searchClient && searchModels.length ? 'not_attempted' : 'not_configured';
     let geminiReason: string | null = null;
     let provider = directLeads.length ? 'direct_source_poll' : serperEnabled ? 'serper' : searchClient && searchModels.length ? 'gemini_google_search' : 'none';
-    if(persistedDirectLeadsFound)provider='direct_source_poll';
     let serperPrimaryAttempted = false;
     let serperFallbackAttempted = false;
     let serperStatus = serperEnabled ? 'not_attempted' : 'not_configured';
     let serperReason: string | null = null;
-    const intent = category === 'both' ? 'both long-term rental and private-owner seasonal/holiday segments' : category === 'direct_rental'
-      ? 'apartment or house rental in a target locality, 3.5–5.5 rooms and CHF monthly rent no higher than CHF 2,000; private ownership and contact are not filters'
-      : 'any public page in a target locality; discovery does not filter by season, ownership, contact, rental, property type or price';
+    const intent = 'Find apartment or house rental offers in selected Graubünden localities. Prioritize 3.5–5.5 rooms and monthly CHF rent at or below CHF 2,000. The fetched specific property detail page must independently prove every admission fact. Private-owner identity and contact are not filters.';
     const selectedSourceInstructions = searchableSources.map((source) => source.name + ' (' + source.host + ')').join('; ');
-    const userText = 'TESTING MODE: find ANY publicly indexed page on selected source domains that mentions a selected locality: ' + localityNames.join(', ') + '. Do not filter by rental wording, property type, offer segment, price, ownership, page type or availability. Segment: ' + intent + '. User terms: ' + userQuery + '. Selected domains: ' + selectedSourceInstructions + '. Return matching page URLs and snippets, up to 500. Never invent URLs.';
+    const userText = intent + ' Localities: ' + localityNames.join(', ') + '. User terms: ' + userQuery + '. Selected domains: ' + selectedSourceInstructions + '. Return specific apartment/house rental URLs where available; do not return WG, parking, hotel/hospitality, price-statistics or catalogue pages as property details. Never invent URLs.';
     // Retrieval order: direct source polling first, Serper second, Gemini Google Search last.
     if (!req.body?.__backgroundResume && !result && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
       serperPrimaryAttempted = true;
@@ -641,7 +641,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       return { title: String(source.title || '').slice(0, 180), url: safeUrl, host, inSelectedScope, duplicate, localityRelevant, facebookProfile, decision: accepted ? 'accepted' : 'rejected', reason: !inSelectedScope ? 'outside_selected_source_domains' : facebookProfile ? 'facebook_personal_profile' : !localityRelevant ? 'no_selected_locality_mention' : duplicate ? 'duplicate_url' : null };
     });
     const diagnosticDetails = {
-      category, query: userQuery, localityCount: selectedLocalities.length, localityIds, localities: localityNames,
+      category, query: userQuery, localityCount: selectedLocalities.length, localityIds, localities: localityNames, freshLinksFound: acceptedCandidates.length, historicalRowsLoaded,
       sourceCount: sourceScope.sources.length, sourceIds: sourceScope.sources.map((source) => source.id),
       searchableSourceIds: searchableSources.map((source) => source.id),
       selectedHosts: [...selectedHosts],
@@ -693,7 +693,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       } catch(error) { console.warn('[ImmoGR] empty discovery diagnostics persistence failed',String((error as Error)?.message||error).slice(0,120)); }
       const reason = result?.reason || geminiReason || serperReason || 'Direct source polling, Serper and Gemini returned no usable URLs.';
       void recordApplicationLog({level:'warn',component:'immogr',event:'discovery_empty',requestId,message:'All ImmoGR discovery stages completed without candidate URLs',details:{...diagnosticDetails,reason:String(reason).slice(0,240)}}).catch(()=>{});
-      return res.json({success:true,status:'discovery_empty',category,localities:localityNames,localityIds,generatedAt:new Date().toISOString(),requestId,diagnostics:diagnosticDetails,leads:[],queries:[],listingAdmissionEnabled:false,pageAcquisitionPerformed:false,disclaimer:'No candidate URLs were found. Source and provider outcomes are shown for diagnosis; no listing was verified.'});
+      return res.json({success:true,status:'discovery_empty',category,localities:localityNames,localityIds,generatedAt:new Date().toISOString(),requestId,searchRunId,diagnostics:diagnosticDetails,leads:[],queries:[],listingAdmissionEnabled:false,pageAcquisitionPerformed:false,disclaimer:'No candidate URLs were found. Source and provider outcomes are shown for diagnosis; no listing was verified.'});
     }
     console.info('[ImmoGR] discovery completed', { requestId, ...diagnosticDetails });
     const leads = acceptedCandidates.slice(0, 500).map((source) => {
@@ -703,7 +703,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     });
     return res.json({
       success: true, status: 'discovery_only', category, localities: localityNames, localityIds,
-      generatedAt: new Date().toISOString(), requestId, diagnostics: { ...diagnosticDetails, returnedLeadCount: leads.length }, leads, queries: result.queries,
+      generatedAt: new Date().toISOString(), requestId, searchRunId, diagnostics: { ...diagnosticDetails, returnedLeadCount: leads.length, freshLinksReturned: leads.length, historicalRowsLoaded }, leads, queries: result.queries,
       listingAdmissionEnabled: false, pageAcquisitionPerformed: false,
       disclaimer: 'Broad search-engine candidate URLs only, capped at 100. Results are unverified and are restricted to the selected source domains. No source listing pages were fetched or parsed; review candidate relevance and evidence before treating it as a listing.',
     });
@@ -863,11 +863,16 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
 
   app.post('/api/immogr/search', async (req, res) => {
     if (!requireOwner(req, res)) return;
-    let requestStartedAt=Date.now();
+    const requestedRunId = typeof req.body?.runId === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(req.body.runId) ? req.body.runId : randomUUID();
     const discoveryRequestId=typeof req.body?.discoveryRequestId==='string'?req.body.discoveryRequestId:'';
-    if(discoveryRequestId){
-      try{const sessionPool=await getPool();const session=await sessionPool.query('SELECT last_user_started_at FROM immogr_discovery_sessions WHERE id=$1',[discoveryRequestId]);if(session.rows.length)requestStartedAt=new Date(session.rows[0].last_user_started_at).getTime();}catch(error){console.warn('[ImmoGR] shared search deadline lookup failed',String((error as Error)?.message||error).slice(0,120));}
-    }
+    if(!discoveryRequestId)return res.status(400).json({success:false,code:'DISCOVERY_SESSION_REQUIRED',error:'A fresh discovery session is required for each user search.'});
+    let requestStartedAt=Date.now();
+    try{
+      const sessionPool=await getPool();
+      const session=await sessionPool.query('SELECT created_at,search_run_id FROM immogr_discovery_sessions WHERE id=$1',[discoveryRequestId]);
+      if(!session.rows.length||String(session.rows[0].search_run_id||'')!==requestedRunId)return res.status(409).json({success:false,code:'DISCOVERY_RUN_MISMATCH',error:'Discovery links do not belong to this foreground search run. Start a new search.'});
+      requestStartedAt=new Date(session.rows[0].created_at).getTime();
+    }catch(error){console.warn('[ImmoGR] isolated search session lookup failed',String((error as Error)?.message||error).slice(0,120));return res.status(503).json({success:false,code:'DISCOVERY_SESSION_UNAVAILABLE',error:'Could not verify the current discovery session.'});}
     const requestDeadlineAt=requestStartedAt+IMMOGR_SEARCH_TOTAL_BUDGET_MS;
     const acquisitionAbortController=new AbortController();
     let deadlinePartialPayload:any=null;
@@ -875,7 +880,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       acquisitionAbortController.abort();
       if(!res.headersSent)res.status(200).json(deadlinePartialPayload||{success:true,status:'partial',code:'SEARCH_DEADLINE_REACHED',runId:null,discovered:0,fetched:0,failed:0,candidateCount:0,candidates:[],pages:[],generatedAt:new Date().toISOString()});
     },Math.max(0,requestDeadlineAt-Date.now()));
-    let runId: string | null = null;
+    let runId: string | null = requestedRunId;
     let pool: any = null;
     let emitRunEvent: (eventType: string, payload?: Record<string, unknown>, listingId?: string | null) => Promise<void> = async () => {};
     try {
@@ -913,12 +918,10 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       return res.status(mockResponse.statusCode || 502).json(mockResponse.payload || { success: false, code: 'DISCOVERY_FAILED' });
     }
     const allDiscoveryLeads = (mockResponse.payload.leads || []).slice(0, 10000);
-    deadlinePartialPayload={success:true,status:'partial',code:'SEARCH_DEADLINE_REACHED',runId:null,discovered:allDiscoveryLeads.length,discoveryDiagnostics:mockResponse.payload.diagnostics||null,fetched:0,failed:0,candidateCount:0,candidates:[],pages:[],generatedAt:new Date().toISOString()};
+    deadlinePartialPayload={success:true,status:'partial',code:'SEARCH_DEADLINE_REACHED',runId:requestedRunId,discovered:allDiscoveryLeads.length,freshLinks:allDiscoveryLeads.length,historicalDiscoveryRowsLoaded:0,discoveryDiagnostics:mockResponse.payload.diagnostics||null,fetched:0,fetchedPages:0,verifiedDetailPages:0,qualifiedListings:0,failed:0,candidateCount:0,candidates:[],pages:[],generatedAt:new Date().toISOString()};
     if(res.headersSent)return;
     const discoveryLeadCount = allDiscoveryLeads.length;
     let leads = allDiscoveryLeads.slice(0, maxPages);
-    const requestedRunId = typeof req.body?.runId === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(req.body.runId) ? req.body.runId : null;
-    runId = requestedRunId || randomUUID();
     const startedAt = new Date();
     if(Date.now()>=requestDeadlineAt)return res.status(200).json(deadlinePartialPayload);
     pool = await getPool();
@@ -927,8 +930,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       try { await pool.query('INSERT INTO immogr_events (run_id,listing_id,event_type,payload) VALUES ($1,$2,$3,$4::jsonb)',[runId,listingId,eventType,JSON.stringify(payload)]); }
       catch (error) { console.warn('[ImmoGR] event journal write failed',eventType,String((error as Error)?.message || error).slice(0,100)); }
     };
-    const category = req.body?.category === 'both' ? 'both' : req.body?.category === 'private_owner_prospect' ? 'private_owner_prospect' : 'direct_rental';
-    const extractionCategory = category === 'both' ? 'direct_rental' : category;
+    const category = 'direct_rental' as const;
+    const extractionCategory = 'direct_rental' as const;
     const localityIds = Array.isArray(req.body?.localityIds) ? req.body.localityIds.map(String) : [];
     const selectedSources = sourceRegistry.sources.filter((source) => (req.body?.sourceIds || []).includes(source.id));
     const recheckSources = selectedSources;
@@ -961,7 +964,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const source=selectedSources.find(item=>{try{const h=new URL(item.homepageUrl||'').hostname.toLowerCase().replace(/^www\\./,'');return host===h||host.endsWith('.'+h);}catch{return false;}});
       const snippet=String(lead.snippet||'').replace(/\\s+/g,' ').trim().slice(0,900);
       const locality=IMMOGR_LOCALITIES.filter(item=>localityIds.includes(item.id)).find(item=>{const token=item.name.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();return token.length>2&&(String(lead.title||'')+' '+snippet).normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().includes(token);});
-      const savedLead=await pool.query("INSERT INTO immogr_discovery_leads(run_id,discovery_request_id,source_id,canonical_url,page_title,snippet,snippet_quote,locality_id,discovery_stage,status) VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9,'unverified') ON CONFLICT(discovery_request_id,canonical_url) DO UPDATE SET run_id=EXCLUDED.run_id,snippet=EXCLUDED.snippet,snippet_quote=EXCLUDED.snippet_quote,locality_id=COALESCE(EXCLUDED.locality_id,immogr_discovery_leads.locality_id),updated_at=now() RETURNING id",
+      const savedLead=await pool.query("INSERT INTO immogr_discovery_leads(run_id,discovery_request_id,source_id,canonical_url,page_title,snippet,snippet_quote,locality_id,discovery_stage,status) VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9,'unverified') ON CONFLICT(discovery_request_id,canonical_url) DO NOTHING RETURNING id",
         [runId,discoveryRequestId,source?.id||null,u.origin+u.pathname,String(lead.title||'').slice(0,180),snippet,snippet||null,locality?.id||null,String(mockResponse.payload.diagnostics?.provider||'direct_source_poll')]);
       if(snippet&&savedLead.rows[0]?.id)await pool.query("INSERT INTO immogr_discovery_evidence(discovery_lead_id,field_name,quote,source_url,evidence_kind,verification_state) VALUES($1,'snippet',$2,$3,'search_snippet','unverified') ON CONFLICT(discovery_lead_id,field_name) DO UPDATE SET quote=EXCLUDED.quote,source_url=EXCLUDED.source_url,observed_at=now(),verification_state='unverified'",
         [savedLead.rows[0].id,snippet,u.origin+u.pathname]);
@@ -1161,12 +1164,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const failedCount = pageResults.filter((item) => item.status === 'failed').length;
     const timedOutCount = pageResults.filter((item) => item.status === 'timeout').length;
     const finalStatus = timedOutCount > 0 || failedCount > 0 ? (fetchedCount > 0 || timedOutCount > 0 ? 'partial' : 'failed') : 'succeeded';
-    await pool.query("UPDATE immogr_runs SET status=$2,finished_at=now(),counters=$3::jsonb WHERE id=$1", [runId, finalStatus, JSON.stringify({ discovered: discoveryLeadCount + detailLinksDiscovered, discoverySaved: discoverySavedCount, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, timedOut:timedOutCount, publicIndexOnly: publicIndexOnlyCount, analyzed: pageResults.filter((item) => item.status === 'analyzed').length, candidates: candidates.length })]);
+    const verifiedDetailPages=pageResults.filter((item:any)=>item.status==='analyzed'&&item.pageType==='listing_detail').length;
+    const qualifiedListings=candidates.filter((item:any)=>item.qualification==='qualified_candidate').length;
+    await pool.query("UPDATE immogr_runs SET status=$2,finished_at=now(),counters=$3::jsonb WHERE id=$1", [runId, finalStatus, JSON.stringify({ discovered: discoveryLeadCount + detailLinksDiscovered, freshLinks: discoveryLeadCount + detailLinksDiscovered, historicalDiscoveryRowsLoaded:0, discoverySaved: discoverySavedCount, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, fetchedPages:fetchedCount, verifiedDetailPages, failed: failedCount, timedOut:timedOutCount, publicIndexOnly: publicIndexOnlyCount, analyzed: pageResults.filter((item) => item.status === 'analyzed').length, candidates: candidates.length, qualifiedListings })]);
     await emitRunEvent(finalStatus === 'failed' ? 'run_failed' : 'run_completed',{status:finalStatus,discovered:discoveryLeadCount + detailLinksDiscovered,detailLinksDiscovered,staleRechecks:staleRecheckCount,attempted:leads.length,fetched:fetchedCount,failed:failedCount,timedOut:timedOutCount,publicIndexOnly:publicIndexOnlyCount,candidateCount:candidates.length});
     void recordApplicationLog({ level: finalStatus === 'failed' ? 'error' : 'info', component: 'immogr', event: 'search_pipeline_completed', message: 'ImmoGR discovery, acquisition and extraction pipeline completed', details: { runId, status: finalStatus, discovered: discoveryLeadCount + detailLinksDiscovered, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, timedOut:timedOutCount, candidates: candidates.length, durationMs: Date.now() - startedAt.getTime() } }).catch(() => {});
-    deadlinePartialPayload={success:finalStatus!=='failed',runId,status:finalStatus,discovered:discoveryLeadCount+detailLinksDiscovered,detailLinksDiscovered,staleRechecks:staleRecheckCount,attempted:leads.length,fetched:fetchedCount,failed:failedCount,publicIndexOnly:publicIndexOnlyCount,candidateCount:candidates.length,discoverySaved:discoverySavedCount,candidates,pages:pageResults,generatedAt:new Date().toISOString()};
+    deadlinePartialPayload={success:finalStatus!=='failed',runId,status:finalStatus,discovered:discoveryLeadCount+detailLinksDiscovered,freshLinks:discoveryLeadCount+detailLinksDiscovered,historicalDiscoveryRowsLoaded:0,detailLinksDiscovered,staleRechecks:staleRecheckCount,attempted:leads.length,fetched:fetchedCount,fetchedPages:fetchedCount,verifiedDetailPages,failed:failedCount,publicIndexOnly:publicIndexOnlyCount,candidateCount:candidates.length,qualifiedListings,discoverySaved:discoverySavedCount,candidates,pages:pageResults,generatedAt:new Date().toISOString()};
     if(res.headersSent)return;
-    return res.json({ success: finalStatus !== 'failed', runId, status: finalStatus, discovered: discoveryLeadCount + detailLinksDiscovered, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, failed: failedCount, timedOut:timedOutCount, publicIndexOnly: publicIndexOnlyCount, candidateCount: candidates.length, discoverySaved: discoverySavedCount, candidates, pages: pageResults, generatedAt: new Date().toISOString() });
+    return res.json({ success: finalStatus !== 'failed', runId, status: finalStatus, discovered: discoveryLeadCount + detailLinksDiscovered, freshLinks:discoveryLeadCount+detailLinksDiscovered, historicalDiscoveryRowsLoaded:0, detailLinksDiscovered, staleRechecks: staleRecheckCount, attempted: leads.length, fetched: fetchedCount, fetchedPages:fetchedCount, verifiedDetailPages, failed: failedCount, timedOut:timedOutCount, publicIndexOnly: publicIndexOnlyCount, candidateCount: candidates.length, qualifiedListings, discoverySaved: discoverySavedCount, candidates, pages: pageResults, generatedAt: new Date().toISOString() });
     } catch (error) {
       if (runId && pool) {
         try {

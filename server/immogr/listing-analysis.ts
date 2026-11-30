@@ -21,7 +21,7 @@ function quoteSupports(field: string, value: unknown, quote: string): boolean {
  switch (field) {
   case 'title': return q.includes(v) || v.includes(q);
   case 'rentalOffer': return value === true && /(?:\b(?:miet\w*|vermiet\w*|rent(?:al)?|affitto|locazione)\b|\bto\s+let\b|\bfor\s+rent\b|\bzu\s+vermieten\b|à\s+louer|a\s+louer)/iu.test(quote);
-  case 'locality': return q.includes(v);
+  case 'locality': return (' '+normalizeLocalityLabel(quote)+' ').includes(' '+normalizeLocalityLabel(String(value))+' ');
   case 'propertyType':
    if (value === 'apartment') return /wohnung|apartment|flat|appartement|appartamento/.test(q);
    if (value === 'house') return /haus|house|maison|casa/.test(q);
