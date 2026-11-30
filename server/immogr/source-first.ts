@@ -24,8 +24,18 @@ function canonicalSourceUrl(value: string): string {
 }
 function linksFrom(html: string, baseUrl: string): string[] {
   const found = new Set<string>();
-  for (const match of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>/gi)) {
-    try { const url = new URL(decode(match[1]), baseUrl); if (url.protocol === 'https:' && url.hostname === new URL(baseUrl).hostname && (/\/ukv\/house\//i.test(url.pathname) || /(?:ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|haus-mieten|rooms?)/i.test(url.pathname))) found.add(canonicalSourceUrl(url.toString())); } catch { /* malformed link */ }
+  const sourceHost = new URL(baseUrl).hostname.toLowerCase();
+  for (const match of html.matchAll(/<a\\b[^>]*href=["']([^"']+)["'][^>]*>([\\s\\S]*?)<\\/a>/gi)) {
+    try {
+      let url = new URL(decode(match[1]), baseUrl);
+      if (/duckduckgo\\.com$/i.test(url.hostname) && url.searchParams.has('uddg')) url = new URL(url.searchParams.get('uddg')!);
+      const anchorText = decode(match[2].replace(/<[^>]+>/g, ' ')).replace(/\\s+/g, ' ').trim();
+      const accommodationHint = /ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|holiday home|rental|mieten|tschiertschen|praden/i.test(anchorText + ' ' + url.pathname);
+      const sameHostDetail = url.hostname.toLowerCase() === sourceHost && /\\/ukv\\/house\\//i.test(url.pathname);
+      const externalResult = url.hostname.toLowerCase() !== sourceHost && !/(duckduckgo|google|bing|facebook|instagram|youtube|linkedin)\\./i.test(url.hostname) && accommodationHint;
+      const localListingPath = url.hostname.toLowerCase() === sourceHost && /(?:ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|haus-mieten|rooms?)/i.test(url.pathname);
+      if (url.protocol === 'https:' && (sameHostDetail || localListingPath || externalResult)) found.add(canonicalSourceUrl(url.toString()));
+    } catch { /* malformed or non-public result link */ }
   }
   return [...found];
 }
