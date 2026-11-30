@@ -19,7 +19,7 @@ function pageTitle(html: string): string {
 function canonicalSourceUrl(value: string): string {
   const url = new URL(value);
   url.hash = '';
-  if (/\\/ukv\\/house\\//i.test(url.pathname)) url.searchParams.delete('lang');
+  if (/\/ukv\/house\//i.test(url.pathname)) url.searchParams.delete('lang');
   return url.toString();
 }
 function linksFrom(html: string, baseUrl: string): string[] {
