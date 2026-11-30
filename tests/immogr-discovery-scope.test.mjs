@@ -215,3 +215,6 @@ test('configured locality search routes stay on the registered HTTPS source host
 
 
 test('verified regional and locality search routes are configured for the observed Swiss portals',()=>{const c=JSON.parse(readFileSync(new URL('../config/immogr/sources.json',import.meta.url),'utf8'));const expected={ferienhausmiete:'https://www.ferienhausmiete.de/ferienwohnung-ferienhaus-urlaub/tschiertschen/r21673',flatfox:'https://flatfox.ch/c/de/wohnung-mieten/',tutti:'https://www.tutti.ch/de/immobilien',anibis:'https://www.anibis.ch/de/immobilien',immobilier:'https://www.immobilier.ch/de/mieten/wohnung-haus/graubunden/seite-1'};for(const [id,url] of Object.entries(expected)){const source=c.sources.find(s=>s.id===id);assert.ok(source);assert.ok((source.searchUrlTemplates||[]).includes(url)||Object.values(source.searchUrlTemplatesByLocality||{}).flat().includes(url),id);}});
+
+
+test('Flatradar starts from its dedicated search route, not its marketing homepage',()=>{const c=JSON.parse(readFileSync(new URL('../config/immogr/sources.json',import.meta.url),'utf8'));assert.ok(c.sources.find(s=>s.id==='flatradar_ch').searchUrlTemplates.includes('https://flatradar.ch/en/search'));});
