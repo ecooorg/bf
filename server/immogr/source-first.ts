@@ -75,7 +75,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
   const worker = async () => {
     while (cursor < queue.length && cursor < maxPages && !options.signal?.aborted) {
       const task = queue[cursor++];
-      if (task.format === 'pdf') { unsupported++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'unsupported', reason: 'pdf_text_extraction_not_enabled' }); continue; }
+      // PDF documents are retrieved and text-extracted below; scanned/image-only PDFs remain evidence-only.
       let url: URL; try { url = new URL(task.url); if (url.protocol !== 'https:' || url.username || url.password || url.port) throw new Error('unsafe_url'); } catch { failed++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'failed', reason: 'invalid_or_unsafe_url' }); continue; }
       const host = url.hostname.toLowerCase(); const scheduledAt = Math.max(Date.now(), hostNextStartAt.get(host) || 0); hostNextStartAt.set(host, scheduledAt + 650); const wait = scheduledAt - Date.now(); if (wait > 0) await pause(wait);
       const result = await fetchPage(url.toString(), { allowedHosts: [host], timeoutMs, maxBytes: 1_500_000, maxRedirects: 4, respectRobots: true, useJinaFallback: false, signal: options.signal });
@@ -100,7 +100,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
         const duplicate = cards.some(card => card.id === id || (propertyKey.length >= 5 && normalizedPropertyKey(card.title) === propertyKey && card.locality === locality));
         if (!duplicate) { cards.push({ id, title, url: canonicalSourceUrl(finalUrl), host, locality, ...facts, rooms, excerpt: text.slice(0, 520), sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)] }); cardCreated = true; } else { const existing = cards.find(card => card.id === id || (propertyKey.length >= 5 && normalizedPropertyKey(card.title) === propertyKey && card.locality === locality)); if (existing) { if (!existing.sourceUrls.includes(canonicalSourceUrl(finalUrl))) existing.sourceUrls.push(canonicalSourceUrl(finalUrl)); if (!existing.priceText && facts.priceText) Object.assign(existing, facts); if (existing.rooms == null && rooms != null) existing.rooms = rooms; if (text.length > existing.excerpt.length) existing.excerpt = text.slice(0, 520); } }
       }
-      observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'retrieved', httpStatus: result.page.statusCode, pageTitle: title || '(no title in fetched HTML)', textLength: text.length, discoveredDetailUrls: childLinks.length, cardCreated });
+      observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'retrieved', httpStatus: result.page.statusCode, pageTitle: title || (pdfTextExtracted ? '(PDF text extracted)' : '(no title in fetched HTML)'), textLength: text.length, discoveredDetailUrls: childLinks.length, cardCreated, reason: pdfTextExtracted ? 'pdf_text_extracted' : undefined });
     }
   };
   await Promise.all(Array.from({ length: concurrency }, () => worker()));
