@@ -48,3 +48,8 @@ Foreground searches may use all configured and approved search methods, includin
 
 ## Implemented discovery behavior (D-IMMOGR-040/041)
 Configured exact locality routes are prioritized, then reusable/regional seeds, then homepage and sitemap. Source templates support locality slug/name/canonical ID. Locality-bearing URLs receive queue priority. Seed attempts have a bounded 30-second exception; ordinary source attempts remain 15 seconds. Selected-source workers scale to 32. Sparse JS shells may use Jina Reader only after direct public fetch and robots approval, and the retrieval method is recorded. Foreground discovery methods are additive; selected-source URL leads are not discarded merely because snippets omit locality. Locality is verified on acquired page content before evidence extraction. CI and production live search validation are pending.
+
+
+## Additional verified locality seeds (2026-11-30)
+
+The registry now includes public Chur entry points for Flatli, Lookmove (both duplicate registry IDs share the same public portal), and WGZimmer, plus the public Tschiertschen destination page for e-domizil. Lookmove and Flatli also have Graubünden-wide rental/category seeds. These are search/category pages, not qualifying listing evidence. WGZimmer is a room-share source and e-domizil is holiday inventory; the downstream rental/detail-page classifier rejects non-target categories. The remaining sources without verified locality routes use their homepage/sitemap fallback and configured Serper/Gemini domain queries; route coverage is tracked as open work, and unverified URL conventions are not guessed.
