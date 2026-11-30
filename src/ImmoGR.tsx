@@ -34,7 +34,7 @@ export default function ImmoGR() {
   const [searchError, setSearchError] = useState('');
   const [searchDiagnostics, setSearchDiagnostics] = useState<Record<string, unknown> | null>(null);
   const [uiSnapshotStatus, setUiSnapshotStatus] = useState('');
-  const [liveRunEvents, setLiveRunEvents] = useState<Array<{ id?: number; eventType: string; payload?: Record<string, unknown>; createdAt?: string; message?: string }>>([]);
+  const [liveRunEvents, setLiveRunEvents] = useState<Array<{ id?: number | string; eventType: string; payload?: Record<string, unknown>; createdAt?: string; message?: string }>>([]);
   const [diagnosticsDownloading, setDiagnosticsDownloading] = useState(false);
   const [searched, setSearched] = useState(false);
   const [sources, setSources] = useState<ManualSource[]>([]);
@@ -391,8 +391,8 @@ export default function ImmoGR() {
         setSearchDiagnostics(diagnostics);
         throw new Error(body.error || ('Page acquisition failed (' + response.status + ')'));
       }
-      const extracted = Array.isArray(body.candidates) ? body.candidates.map((item: any) => ({ ...item, host: (() => { try { return new URL(item.url).hostname; } catch { return ''; } })(), verification: item.qualification || 'needs_review' })) : [];
-      const extractedByUrl = new Map(extracted.map((item: DiscoveryLead) => [item.url, item]));
+      const extracted: DiscoveryLead[] = Array.isArray(body.candidates) ? body.candidates.map((item: any) => ({ ...item, host: (() => { try { return new URL(item.url).hostname; } catch { return ''; } })(), verification: item.qualification || 'needs_review' })) : [];
+      const extractedByUrl = new Map<string, DiscoveryLead>(extracted.map((item: DiscoveryLead) => [item.url, item] as const));
       const freshLeads = discoveredLeads.map((lead) => ({ ...lead, ...(extractedByUrl.get(lead.url) || {}) })).concat(extracted.filter((item: DiscoveryLead) => !discoveredLeads.some((lead) => lead.url === item.url)));
       setLeads((current) => {
         const merged = new Map<string, DiscoveryLead>();
