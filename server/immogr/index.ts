@@ -218,7 +218,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       });
     } catch (error) {
       console.error('[ImmoGR] independent source research failed', String((error as Error)?.message || error).slice(0, 160));
-      return res.status(502).json({ success: false, code: 'SOURCE_RESEARCH_FAILED', error: 'Could not execute independent public-source research.' });
+      return res.status(502).json({ success: false, code: 'SOURCE_FIRST_BENCHMARK_FAILED', error: 'Could not execute independent public-source research.' });
     }
   });
 
