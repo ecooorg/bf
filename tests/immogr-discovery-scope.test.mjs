@@ -128,13 +128,14 @@ test('large sitemap queues use bounded Set-based deduplication and yield to the 
 test('KeepAlive uses the dedicated public liveness endpoint before the locality source probe',()=>{const keep=readFileSync(new URL('../server/keepAlive.ts',import.meta.url),'utf8');const routes=readFileSync(new URL('../server/healthRoutes.ts',import.meta.url),'utf8');assert.match(keep,/request\('\/health', 'api', home, budget\.signal\)/);assert.match(routes,/app\.get\('\/health'/);assert.match(keep,/options\.onScheduledVisit\(\)/);});
 
 
-test('provider candidates require an individual selected-locality mention and exclude identifiable Facebook profiles', async () => {
- const { pageMentionsSelectedLocality, isFacebookPersonalProfileUrl } = await import('../server/immogr/discovery-scope.ts');
- assert.equal(pageMentionsSelectedLocality('Wohnung in Chur · CHF 1,850', ['Chur']), true);
- assert.equal(pageMentionsSelectedLocality('Apartment in Zurich · CHF 1,850', ['Chur']), false);
+test('provider leads are locality hints and personal Facebook profile URLs are rejected', async () => {
+ const { isFacebookPersonalProfileUrl } = await import('../server/immogr/discovery-scope.ts');
  assert.equal(isFacebookPersonalProfileUrl('https://www.facebook.com/profile.php?id=123456789'), true);
  assert.equal(isFacebookPersonalProfileUrl('https://www.facebook.com/people/Jane-Doe/123456789'), true);
  assert.equal(isFacebookPersonalProfileUrl('https://www.facebook.com/immobilien-example'), false);
+ const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
+ assert.match(s,/const accepted = inSelectedScope && !duplicate && !facebookProfile/);
+ assert.doesNotMatch(s,/no_selected_locality_mention/);
 });
 
 test('incremental discovery page journal is persisted per source URL and bounded by the crawl page ceiling', () => {
