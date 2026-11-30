@@ -107,3 +107,18 @@ test('same named accommodation from two registered hosts is represented by one c
   assert.equal(report.cards.length, 1);
   assert.equal(report.cards[0].title, 'Ferienhaus Montalin');
 });
+
+test('independent source registry does not contain benchmark target titles or detail URLs', async () => {
+  const registry = JSON.parse(await readFile(new URL('../config/immogr/tschiertschen-source-seeds.json', import.meta.url), 'utf8'));
+  assert.equal(registry.policy.benchmarkTargetsNotRuntimeInputs, true);
+  assert.ok(registry.seeds.length >= 5);
+  assert.ok(registry.seeds.every(seed => !/\\/ukv\\/house\\//i.test(seed.url)));
+});
+test('utility pages such as booking and pricing are not turned into cards', async () => {
+  const pages = ['https://owner.example/pricing.html','https://owner.example/booking.html','https://owner.example/contact.html'];
+  const report = await crawlRegisteredSources([{benchmarkId:'test',benchmarkTitle:'unused',sourceUrls:pages.map((url,i)=>({label:'page',url,sourceId:'owner',format:'html'}))}],{
+    concurrency:1,
+    fetchPage:async url=>({ok:true,page:{requestedUrl:url,finalUrl:url,statusCode:200,contentType:'text/html',fetchedAt:'2026-11-30T00:00:00Z',html:'<html><body><h1>Ferienwohnung Jucker</h1><p>Ferienwohnung in Tschiertschen. CHF 100 pro Nacht.</p></body></html>',bytes:200,contentFingerprint:'test',redirectCount:0,retrievalMethod:'direct_http'}})
+  });
+  assert.equal(report.cards.length,0);
+});
