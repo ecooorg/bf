@@ -465,7 +465,13 @@ test('ImmoGR normalizer refuses catalogue and informational pages as individual 
 });
 
 
-test('Serper query list prioritizes selected locality before nearby alternatives',()=>{\n const routes=read('server/immogr/index.ts');\n assert.match(routes,/const primaryQueries=searchableSources\.map/);\n assert.match(routes,/const fallbackQueries=fallbackLocalityTerms\?fallbackSources\.map/);\n assert.match(routes,/const extraQueries=\[\.\.\.primaryQueries,\.\.\.fallbackQueries\]\.slice\(0,32\)/);\n});\ntest('long-term rental discovery excludes holiday and non-rental sources and noisy provider candidates',()=>{
+test('Serper query list prioritizes selected locality before nearby alternatives',()=>{
+ const routes=read('server/immogr/index.ts');
+ assert.match(routes,/const primaryQueries=searchableSources\.map/);
+ assert.match(routes,/const fallbackQueries=fallbackLocalityTerms\?fallbackSources\.map/);
+ assert.match(routes,/const extraQueries=\[\.\.\.primaryQueries,\.\.\.fallbackQueries\]\.slice\(0,32\)/);
+});
+test('long-term rental discovery excludes holiday and non-rental sources and noisy provider candidates',()=>{
  const routes=read('server/immogr/index.ts');
  assert.match(routes,/rentalDiscoveryCategories/);
  assert.match(routes,/rentalDiscoveryExcludedIds/);
