@@ -1,5 +1,5 @@
 export type BenchmarkTarget = { benchmarkId: string; benchmarkTitle: string };
-export type BenchmarkCard = { id: string; title: string; url: string };
+export type BenchmarkCard = { id: string; title: string; url: string; description?: string };
 export type BenchmarkMatch = { benchmarkId: string; benchmarkTitle: string; matchedCardId: string | null; matchedCardTitle: string | null; score: number; status: 'matched' | 'missing' };
 function normalize(value: string): string {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
@@ -18,7 +18,7 @@ function score(a: string, b: string): number {
 }
 /** Offline evaluation only: targets are labels and are never passed into the crawler. */
 export function compareSourceCardsToBenchmark(targets: readonly BenchmarkTarget[], cards: readonly BenchmarkCard[], threshold = 0.30): { targetCount: number; cardCount: number; matchedCount: number; recall: number; matches: BenchmarkMatch[]; extraCards: BenchmarkCard[] } {
-  const candidates = targets.flatMap(target => cards.map(card => ({ target, card, score: score(target.benchmarkTitle, card.title) }))).filter(item => item.score >= threshold).sort((a,b)=>b.score-a.score);
+  const candidates = targets.flatMap(target => cards.map(card => ({ target, card, score: score(target.benchmarkTitle, card.title + ' ' + (card.description || '')) }))).filter(item => item.score >= threshold).sort((a,b)=>b.score-a.score);
   const usedTargets = new Set<string>(), usedCards = new Set<string>();
   const assigned = new Map<string, { card: BenchmarkCard; score: number }>();
   for (const candidate of candidates) { if (usedTargets.has(candidate.target.benchmarkId) || usedCards.has(candidate.card.id)) continue; usedTargets.add(candidate.target.benchmarkId); usedCards.add(candidate.card.id); assigned.set(candidate.target.benchmarkId,{card:candidate.card,score:candidate.score}); }
