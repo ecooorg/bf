@@ -61,31 +61,28 @@ test('Commit badge is wired for all shells that show ModeMenu', () => {
   assert.match(read('src/ProjectMode.tsx'), /CommitBadge/);
 });
 
-test('ImmoGR is the only active property-search entry and its live search uses the acquisition pipeline', () => {
+test('ImmoGR foreground search uses only the standalone registered-source engine', () => {
   const app = read('src/App.tsx');
   const main = read('src/main.tsx');
   const page = read('src/ImmoGR.tsx');
   const server = read('server.ts');
   const engine = read('server/immogr/index.ts');
+  const sourceFirst = read('server/immogr/source-first.ts');
   assert.match(app, /data-testid="start-immogr"/);
   assert.match(main, /path === '\/immogr'/);
-  assert.match(page, /data-testid="immogr-search"/);
-  assert.doesNotMatch(page, /Search engine status|Verified listing admission: disabled|Automated source-page acquisition: disabled/);
+  assert.match(page, /data-testid="immogr-source-first-search"/);
+  assert.match(page, /fetch\('\/api\/immogr\/source-first-benchmark'/);
+  assert.doesNotMatch(page, /fetch\('\/api\/immogr\/(?:discovery|search|listings|sources|source-scorecard)'/);
   assert.match(server, /registerImmoGRRoutes\(app,/);
-  assert.match(server, /registerImmoGRRoutes\(app, \{ searchClient: pooledGeminiClient\(\)/);
-  assert.doesNotMatch(server, /registerImmoGRRoutes\(app, \{ searchClient: ai as any/);
-  assert.match(engine, /liveSearchEnabled: liveDiscoveryEnabled/);
-  assert.match(engine, /\/api\/immogr\/discovery/);
-  assert.match(engine, /fetchWebSearchDigest/);
-  assert.match(engine, /status: 'discovery_only'/);
-  assert.match(engine, /\/api\/immogr\/search/);
-  assert.match(engine, /fetchImmoGRPage/);
-  assert.match(engine, /parseImmoGRHtml/);
-  assert.match(engine, /INSERT INTO immogr_listings/);
-  assert.doesNotMatch(engine, /immofinder/i);
-  assert.match(engine, /fetchSerperDigestMulti/);
-  assert.match(engine, /fetchPages: false/);
-  assert.match(page, /data-testid="immogr-search"/);
+  assert.match(engine, /app\.post\('\/api\/immogr\/discovery'.*status\(410\)/);
+  assert.match(engine, /app\.post\('\/api\/immogr\/search'.*status\(410\)/);
+  assert.match(engine, /app\.post\('\/api\/immogr\/pilot'.*status\(410\)/);
+  assert.match(engine, /app\.get\('\/api\/immogr\/sources'.*status\(410\)/);
+  assert.doesNotMatch(engine, /setInterval/);
+  assert.match(sourceFirst, /crawlRegisteredSources/);
+  assert.doesNotMatch(sourceFirst, /page-parser|deterministic-extractor|page-classifier|discovery-scope|fetchSerper|fetchWebSearchDigest|Gemini|Jina/);
+  assert.match(sourceFirst, /respectRobots: true/);
+  assert.match(sourceFirst, /useJinaFallback: false/);
   assert.doesNotMatch(main, /import\('\.\/ImmoFinder\.tsx'\)/);
   assert.doesNotMatch(server, /registerImmoFinderRoutes|callImmoLlm|stopImmoFinderWorker/);
 });
