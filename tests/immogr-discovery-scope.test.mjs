@@ -44,6 +44,19 @@ test('temporary discovery includes any page mentioning a selected locality', asy
  assert.equal(pageMentionsSelectedLocality('A page about Chur only', ['Tschiertschen']), false);
 });
 
+test('nearby locality expansion gives sparse Tschiertschen a Chur-area fallback',async()=>{
+ const {expandImmoGRNearbyLocalities}=await import('../server/immogr/localities.ts');
+ const expanded=expandImmoGRNearbyLocalities(['tschiertschen']);
+ assert.deepEqual(expanded.localityIds,['tschiertschen','chur','churwalden','malix','praden','st-peter']);
+ assert.deepEqual(expanded.fallbackLocalityIds,['chur','churwalden','malix','praden','st-peter']);
+ assert.deepEqual(expandImmoGRNearbyLocalities(['chur']).fallbackLocalityIds,['churwalden','malix','praden','trimmis','zizers','landquart']);
+});
+test('page locality evidence accepts the Tschiertschen-Praden municipal alias',async()=>{
+ const {pageMentionsSelectedLocality}=await import('../server/immogr/discovery-scope.ts');
+ assert.equal(pageMentionsSelectedLocality('Wohnung in Gemeinde Tschiertschen-Praden',['Tschiertschen']),true);
+ assert.equal(pageMentionsSelectedLocality('Wohnung in Gemeinde Tschiertschen-Praden',['Praden']),true);
+ assert.equal(pageMentionsSelectedLocality('Wohnung in Gemeinde Churwalden',['Tschiertschen']),false);
+});
 test('feed extraction keeps locality-matched cards separate instead of mixing feed text', async () => {
  const { parseImmoGRHtml } = await import('../server/immogr/page-parser.ts');
  const { pageMentionsSelectedLocality } = await import('../server/immogr/discovery-scope.ts');
