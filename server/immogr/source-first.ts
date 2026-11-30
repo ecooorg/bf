@@ -44,9 +44,9 @@ function priceFacts(text: string): { priceText: string | null; priceAmount: numb
   return { priceText: match[0].slice(0, 90), priceAmount: Number.isFinite(amount) ? amount : null, currency: /CHF|Fr/i.test(match[0]) ? 'CHF' : null, pricePeriod: period };
 }
 function normalizedPropertyKey(title: string): string {
-  return decode(title).normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase()
-    .replace(/\\b(?:ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|maien[sä]ss|apartment|appartement|holiday home|holiday apartment)\\b/gi, ' ')
-    .replace(/\\b(?:tschiertschen|praden)\\b/gi, ' ')
+  return decode(title).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/\b(?:ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|maien[sä]ss|apartment|appartement|holiday home|holiday apartment)\b/gi, ' ')
+    .replace(/\b(?:tschiertschen|praden)\b/gi, ' ')
     .replace(/[^a-z0-9]+/g, ' ').trim();
 }
 function roomCount(text: string): number | null { const match = text.match(/(\d+(?:[.,]\d+)?)\s*(?:Zimmer|Zimmerwohnung|rooms?|pi[eè]ces|vani)\b/i); if (!match) return null; const value = Number(match[1].replace(',', '.')); return Number.isFinite(value) ? value : null; }
@@ -85,7 +85,9 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       let cardCreated = false;
       if (detailPage && title && !outsideTargetLocality) {
         const id = canonicalSourceUrl(finalUrl).replace(/\/$/, '');
-        const propertyKey = normalizedPropertyKey(title);\n        const duplicate = cards.some(card => card.id === id || (propertyKey.length >= 5 && normalizedPropertyKey(card.title) === propertyKey && card.locality === locality));\n        if (!duplicate) { cards.push({ id, title, url: canonicalSourceUrl(finalUrl), host, locality, ...facts, rooms, excerpt: text.slice(0, 520), sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt }); cardCreated = true; }
+        const propertyKey = normalizedPropertyKey(title);
+        const duplicate = cards.some(card => card.id === id || (propertyKey.length >= 5 && normalizedPropertyKey(card.title) === propertyKey && card.locality === locality));
+        if (!duplicate) { cards.push({ id, title, url: canonicalSourceUrl(finalUrl), host, locality, ...facts, rooms, excerpt: text.slice(0, 520), sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt }); cardCreated = true; }
       }
       observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'retrieved', httpStatus: result.page.statusCode, pageTitle: title || '(no title in fetched HTML)', textLength: text.length, discoveredDetailUrls: childLinks.length, cardCreated });
     }
