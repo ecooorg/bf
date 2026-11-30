@@ -28,8 +28,9 @@ function safeUrl(value: string): URL | null {
  */
 export async function crawlSourceFirstTargets(
   targets: readonly SourceFirstTarget[],
-  options: { concurrency?: number; timeoutMs?: number; signal?: AbortSignal } = {},
+  options: { concurrency?: number; timeoutMs?: number; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {},
 ): Promise<{ results: SourceFirstResult[]; summary: Record<string, number> }> {
+  const fetchPage = options.fetchPage || fetchImmoGRPage;
   const tasks = targets.flatMap((target) => target.sourceUrls.map((source) => ({ target, source })));
   const concurrency = Math.max(1, Math.min(6, Math.floor(options.concurrency || 4)));
   const timeoutMs = Math.max(3000, Math.min(20000, options.timeoutMs || 12000));
@@ -56,7 +57,7 @@ export async function crawlSourceFirstTargets(
         const since = Date.now() - (hostLastStarted.get(host) || 0);
         if (since < 500) await pause(500 - since);
         hostLastStarted.set(host, Date.now());
-        const fetched = await fetchImmoGRPage(url.toString(), {
+        const fetched = await fetchPage(url.toString(), {
           allowedHosts: [host], timeoutMs, maxBytes: 1500000, useJinaFallback: true,
           signal: options.signal,
         });
