@@ -1,3 +1,11 @@
+## C132 — P132.4m
+- **CHANGE:** Replaced positive URL-pattern proof with fetched page classification plus exact final-URL identity; catalogues remain explicitly rejected.
+- **CHANGE:** Archived historical UI-snapshot backfills as unverified discovery leads and removed their placeholder listing rows.
+- **CHANGE:** Clarified D-IMMOGR-030 as superseded by D-IMMOGR-037; foreground timeout and durable background continuation are separate.
+- **TEST:** Added French/Italian room-unit evidence and snapshot archival coverage.
+- **VERSION:** 132.4m.
+- **PENDING:** Core CI and exact-commit Render deployment verification.
+
 ## C132 — P132.4l
 - **TEST:** Aligned deterministic extraction and legacy foundation tests with the five-condition admission contract.
 - **POLICY:** Preserved provider-free `core-ci.yml` push checks and restored full `ci.yml` to manual dispatch only.

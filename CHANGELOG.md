@@ -1,3 +1,8 @@
+## C132 — P132.4m: finish evidence, archival and async policy alignment
+- Detail-page classification, not URL slug heuristics, is the positive proof of a specific listing; direct candidate URL must equal the fetched final URL.
+- French/Italian room and rental evidence matching fixed; legacy snapshot cards migrate into the unverified discovery queue, not listings.
+- Clarified the five-minute foreground budget versus durable provider-free background continuation.
+
 ## C132 — P132.4l: align legacy fixtures with strict result contract
 - Updated deterministic extractor fixtures to explicit rental wording, 3.5–5.5 rooms and apartment/house-only results; seasonal/chalet and non-monthly examples now reject.
 - Updated foundation assertions for four-field cards, separate saved result loading and strict SQL gate; restored the full CI workflow to manual dispatch only while the provider-free Core CI remains push-triggered.
