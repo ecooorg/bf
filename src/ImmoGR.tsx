@@ -29,7 +29,7 @@ export default function ImmoGR() {
   const [manualLocalities, setManualLocalities] = useState<LocalityOption[]>([]);
   const [selectedLocalityIds, setSelectedLocalityIds] = useState<string[]>(() => { try { const saved = JSON.parse(localStorage.getItem('immogr.searchLocalityIds.test.v2') || '[]'); return Array.isArray(saved) ? saved.filter((id): id is string => typeof id === 'string') : []; } catch { return []; } });
   const category: 'direct_rental' = 'direct_rental';
-  const [searchQuery, setSearchQuery] = useState('Wohnung oder Haus mieten, 3.5–5.5 Zimmer, höchstens CHF 2’000 pro Monat');
+  const [searchQuery, setSearchQuery] = useState('Discover all accommodation in Tschiertschen: Ferienwohnungen, Ferienhäuser, chalets, private owner websites, holiday rentals and historic accommodation. Do not require monthly price or long-term availability at discovery stage.');
   const [leads, setLeads] = useState<DiscoveryLead[]>([]);
   const [searching, setSearching] = useState(false);
   const [searchError, setSearchError] = useState('');
