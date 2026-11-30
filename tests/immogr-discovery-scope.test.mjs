@@ -120,3 +120,6 @@ test('scheduled ImmoGR monitor sweeps one source at a time for Chur and Tschiert
  assert.match(migration,/CREATE TABLE IF NOT EXISTS immogr_scheduled_source_monitor_state/);
  assert.match(migration,/CREATE TABLE IF NOT EXISTS immogr_scheduled_source_monitor_runs/);
 });
+
+
+test('large sitemap queues use bounded Set-based deduplication and yield to the event loop',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');const d=readFileSync(new URL('../server/immogr/discovery-scope.ts',import.meta.url),'utf8');assert.match(s,/let queueKeys=new Set<string>\(\)/);assert.match(s,/!queueKeys\.has\(key\)/);assert.match(s,/queue\.length<5000/);assert.match(s,/sitemapIndex%250===0\)await new Promise<void>\(resolve=>setImmediate\(resolve\)\)/);assert.doesNotMatch(s,/queue\.some\(\(entry\)=>crawlUrlKey\(entry\.url\)/);assert.match(d,/Math\.min\(maxUrls, 5000\)/);});

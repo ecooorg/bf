@@ -63,7 +63,7 @@ export function extractImmoGRSitemapUrls(xml: string, sourceHost: string, maxUrl
       if (url.protocol !== 'https:' || url.username || url.password || !(host === baseHost || host.endsWith('.' + baseHost))) continue;
       url.hash = '';
       found.add(url.toString());
-      if (found.size >= Math.max(1, maxUrls)) break;
+      if (found.size >= Math.max(1, Math.min(maxUrls, 5000))) break;
     } catch { /* Ignore malformed sitemap entries. */ }
   }
   return [...found];

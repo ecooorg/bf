@@ -391,13 +391,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const localePriority=(value:string)=>{try{const path=new URL(value).pathname.toLowerCase();if(path==='/de'||path.startsWith('/de/'))return 2;if(['/fr','/it','/en'].some(prefix=>path===prefix||path.startsWith(prefix+'/')))return -1;return 1;}catch{return 0;}};
       let queue:Array<{url:string;depth:number}>=[];
       let visited=new Set<string>();
+      let queueKeys=new Set<string>();
       let pagesVisited=0;
       try {
         const statePool=await getPool();
         const saved=await statePool.query('SELECT queue,visited,pages_visited FROM immogr_source_crawl_state WHERE session_id=$1 AND source_id=$2',[requestId,scope.id]);
         if(saved.rows.length){queue=Array.isArray(saved.rows[0].queue)?saved.rows[0].queue:[];visited=new Set(Array.isArray(saved.rows[0].visited)?saved.rows[0].visited:[]);pagesVisited=Number(saved.rows[0].pages_visited)||0;}
       } catch(error) { console.warn('[ImmoGR] crawl checkpoint read failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
-      if(queue.length){queue.sort((a,b)=>localePriority(b.url)-localePriority(a.url));const queueKeys=new Set<string>();queue=queue.filter(item=>{const key=crawlUrlKey(item.url);if(visited.has(key)||visited.has(item.url)||queueKeys.has(key))return false;queueKeys.add(key);return true;});}
+      if(queue.length){queue.sort((a,b)=>localePriority(b.url)-localePriority(a.url));queue=queue.filter(item=>{const key=crawlUrlKey(item.url);if(visited.has(key)||visited.has(item.url)||queueKeys.has(key))return false;queueKeys.add(key);return true;});}
       if(!queue.length&&pagesVisited===0){
         const slug=(name:string)=>name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
         const seeds=[...new Set([...(source.searchUrlTemplates||[]).flatMap(template=>localityNames.map(name=>template.replaceAll('{slug}',slug(name)))),...localityIds.flatMap(id=>source.searchUrlTemplatesByLocality?.[String(id)]||[])])];
@@ -421,10 +422,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             if(fetched.ok===false){if(controller.signal.aborted){queue.unshift(item);break;}visited.add(key);failureReason ||= fetched.code;continue;}
             visited.add(key);pagesVisited++;firstHttpStatus ||= fetched.page.statusCode;
             if(/xml/i.test(fetched.page.contentType)||/<(?:urlset|sitemapindex)\b/i.test(fetched.page.html)){
-              const sitemapUrls=extractImmoGRSitemapUrls(fetched.page.html,host,20000);
-              for(const sitemapUrl of sitemapUrls){
-                if(queue.length>=20000)break;
-                if(!visited.has(crawlUrlKey(sitemapUrl))&&!queue.some((entry)=>crawlUrlKey(entry.url)===crawlUrlKey(sitemapUrl))){queue.push({url:sitemapUrl,depth:item.depth+1});linksQueued++;}
+              const sitemapUrls=extractImmoGRSitemapUrls(fetched.page.html,host,5000);
+              const localityTokens=localityNames.map((name:string)=>name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')).filter(Boolean);
+              sitemapUrls.sort((a,b)=>Number(localityTokens.some(token=>a.toLowerCase().includes(token)))-Number(localityTokens.some(token=>b.toLowerCase().includes(token))));
+              for(let sitemapIndex=0;sitemapIndex<sitemapUrls.length&&queue.length<5000;sitemapIndex++){
+                const sitemapUrl=sitemapUrls[sitemapIndex];
+                const key=crawlUrlKey(sitemapUrl);
+                if(!visited.has(key)&&!queueKeys.has(key)){queue.push({url:sitemapUrl,depth:item.depth+1});queueKeys.add(key);linksQueued++;}
+                if(sitemapIndex>0&&sitemapIndex%250===0)await new Promise<void>(resolve=>setImmediate(resolve));
               }
               continue;
             }

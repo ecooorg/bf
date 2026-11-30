@@ -27,3 +27,6 @@ The Owner controls source participation exclusively through the source checkboxe
 ## Scheduled two-locality source coverage
 
 An Owner-authorized provider-free monitor runs every 10–12 minutes as part of the Render KeepAlive visit. It polls one source at a time in round-robin order across the complete 32-source registry, with the fixed locality scope Chur + Tschiertschen and category `both`. The scheduled cursor advances on every tick to guarantee a first-pass poll of all sources in approximately 5.3–6.4 hours. Unfinished queues are continued separately by the provider-free one-source-at-a-time queue worker. Per-run outcomes are retained for coverage and yield analysis. The monitor never invokes Serper/Gemini and remains subject to the same public-access, robots, authentication and anti-bypass rules as manual discovery.
+
+
+Sitemap expansion is bounded to 5,000 queued URLs per source checkpoint, uses canonical Set-based deduplication, prioritizes locality-bearing URLs, and yields to the event loop every 250 entries. Migration 051 deactivates the audited stalled session and clears its persisted queue.
