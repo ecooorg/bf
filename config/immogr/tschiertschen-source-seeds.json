@@ -104,6 +104,30 @@
       "url": "https://html.duckduckgo.com/html/?q=Tschiertschen%20Unterkunft%20privat",
       "sourceId": "web_search_html",
       "format": "html"
+    },
+    {
+      "label": "DuckDuckGo — Ferienwohnungen Tschiertschen",
+      "url": "https://html.duckduckgo.com/html/?q=ferienwohnung+tschiertschen",
+      "sourceId": "search_public",
+      "format": "html"
+    },
+    {
+      "label": "DuckDuckGo — Ferienhaus Tschiertschen mieten",
+      "url": "https://html.duckduckgo.com/html/?q=ferienhaus+tschiertschen+mieten",
+      "sourceId": "search_public",
+      "format": "html"
+    },
+    {
+      "label": "DuckDuckGo — Unterkunft Tschiertschen Praden",
+      "url": "https://html.duckduckgo.com/html/?q=unterkunft+tschiertschen+praden",
+      "sourceId": "search_public",
+      "format": "html"
+    },
+    {
+      "label": "DuckDuckGo — Maiensäss Tschiertschen",
+      "url": "https://html.duckduckgo.com/html/?q=maiensass+tschiertschen+mieten",
+      "sourceId": "search_public",
+      "format": "html"
     }
   ]
 }
