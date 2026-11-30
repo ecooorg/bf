@@ -399,6 +399,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         if(saved.rows.length){queue=Array.isArray(saved.rows[0].queue)?saved.rows[0].queue:[];visited=new Set(Array.isArray(saved.rows[0].visited)?saved.rows[0].visited:[]);pagesVisited=Number(saved.rows[0].pages_visited)||0;}
       } catch(error) { console.warn('[ImmoGR] crawl checkpoint read failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
       if(queue.length){queue.sort((a,b)=>localePriority(b.url)-localePriority(a.url));queue=queue.filter(item=>{const key=crawlUrlKey(item.url);if(visited.has(key)||visited.has(item.url)||queueKeys.has(key))return false;queueKeys.add(key);return true;});}
+      queueKeys=new Set(queue.map(item=>crawlUrlKey(item.url)));
       if(!queue.length&&pagesVisited===0){
         const slug=(name:string)=>name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
         const seeds=[...new Set([...(source.searchUrlTemplates||[]).flatMap(template=>localityNames.map(name=>template.replaceAll('{slug}',slug(name)))),...localityIds.flatMap(id=>source.searchUrlTemplatesByLocality?.[String(id)]||[])])];
@@ -424,7 +425,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
             if(/xml/i.test(fetched.page.contentType)||/<(?:urlset|sitemapindex)\b/i.test(fetched.page.html)){
               const sitemapUrls=extractImmoGRSitemapUrls(fetched.page.html,host,5000);
               const localityTokens=localityNames.map((name:string)=>name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')).filter(Boolean);
-              sitemapUrls.sort((a,b)=>Number(localityTokens.some(token=>a.toLowerCase().includes(token)))-Number(localityTokens.some(token=>b.toLowerCase().includes(token))));
+              sitemapUrls.sort((a,b)=>Number(localityTokens.some(token=>b.toLowerCase().includes(token)))-Number(localityTokens.some(token=>a.toLowerCase().includes(token))));
               for(let sitemapIndex=0;sitemapIndex<sitemapUrls.length&&queue.length<5000;sitemapIndex++){
                 const sitemapUrl=sitemapUrls[sitemapIndex];
                 const key=crawlUrlKey(sitemapUrl);
