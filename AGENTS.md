@@ -138,6 +138,8 @@ Before delivering a change that alters agent **entry**, **mounting**, **routing*
 
 **MUST NOT** ship “behavior fixed, e2e later” for that class of change.
 
+> **SUPERSEDED 2026-11-30 by D-IMMOGR-046:** The foreground provider discovery policy below is historical and must not be used by the Tschiertschen benchmark search. The only foreground path is the standalone registered-source crawler.
+
 ### IMMOGR DISCOVERY POLICY — D-IMMOGR-040 (2026-11-30)
 
 Foreground searches use all configured and approved discovery mechanisms rather than fallback exclusion: direct public source polling, Serper, Google Search grounding via Gemini, and other enabled search integrations. Run configured methods independently within the foreground deadline, merge and deduplicate candidate URLs while preserving source/method provenance, and never allow one method's results to suppress another. Paid provider calls are user-initiated and cost/quota-bounded; provider-free scheduled/background sweeps never invoke paid methods unless separately approved.
