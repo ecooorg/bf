@@ -15,6 +15,7 @@ import { parseImmoGRHtml, extractImmoGRPublicationDate, extractImmoGRStructuredL
 import { extractImmoGRDeterministicCandidates, extractImmoGRDetailLinks, isImmoGRCatalogPageUrl } from './deterministic-extractor.ts';
 import { classifyImmoGRPage } from './page-classifier.ts';
 import { limitImmoGRQueue, IMMOGR_GLOBAL_QUEUE_LIMIT } from './discovery-queue-budget.ts';
+import { crawlSourceFirstTargets, type SourceFirstTarget } from './source-first.ts';
 type ImmoGRDependencies = { searchClient?: SearchClientLike | null; searchModels?: string[]; appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; pilotEnabled?: boolean };
 type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; searchUrlTemplatesByLocality?: Record<string,string[]>; discoveryDefault?: boolean; manualReview?: Record<string, unknown> };
 const sourceRegistry = JSON.parse(readFileSync(path.resolve(process.cwd(), 'config/immogr/sources.json'), 'utf8')) as { sources: ManualSource[] };
@@ -181,6 +182,33 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     } catch (error) {
       console.error('[ImmoGR] listing search unavailable', String((error as Error)?.message || error).slice(0,160));
       return res.status(503).json({ error: 'ImmoGR saved listings are unavailable. Check database connectivity and migrations.' });
+    }
+  });
+
+  // Source-first benchmark crawl: fetch only the public URLs explicitly listed in the
+  // owner-maintained benchmark manifest. It is independent of long-term-rent qualification.
+  app.post('/api/immogr/source-first-benchmark', async (req, res) => {
+    if (!requireOwner(req, res)) return;
+    const benchmarkId = String(req.body?.benchmarkId || 'tschiertschen').trim();
+    if (benchmarkId !== 'tschiertschen') return res.status(400).json({ success: false, code: 'UNKNOWN_BENCHMARK', error: 'Only the registered Tschiertschen source-first benchmark is enabled.' });
+    res.setHeader('Cache-Control', 'no-store');
+    const manifestPath = path.resolve(process.cwd(), 'config/immogr/tschiertschen-benchmark-targets.json');
+    try {
+      const manifest = JSON.parse(readFileSync(manifestPath, 'utf8')) as { schemaVersion: number; targets: SourceFirstTarget[] };
+      if (manifest.schemaVersion !== 1 || !Array.isArray(manifest.targets) || manifest.targets.length !== 28) {
+        return res.status(503).json({ success: false, code: 'BENCHMARK_MANIFEST_INVALID', error: 'The source-first benchmark manifest is invalid.' });
+      }
+      const startedAt = new Date().toISOString();
+      const report = await crawlSourceFirstTargets(manifest.targets, { concurrency: 4, timeoutMs: 12000 });
+      return res.json({
+        success: true, mode: 'source_first_benchmark', benchmarkId, startedAt,
+        completedAt: new Date().toISOString(), summary: report.summary, results: report.results,
+        qualificationApplied: false,
+        disclaimer: 'These are live observations from the registered public source URLs, not preloaded benchmark listings and not qualified long-term rentals. Robots and access controls are respected; unsupported documents remain visible as such.',
+      });
+    } catch (error) {
+      console.error('[ImmoGR] source-first benchmark failed', String((error as Error)?.message || error).slice(0, 160));
+      return res.status(502).json({ success: false, code: 'SOURCE_FIRST_BENCHMARK_FAILED', error: 'Could not execute the source-first public-page crawl.' });
     }
   });
 
