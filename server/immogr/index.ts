@@ -1,20 +1,12 @@
 import type { Express } from 'express';
 import { randomUUID } from 'node:crypto';
-import { buildImmoGRDedupKey, classifyImmoGRAvailability } from './deduplication.ts';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { getPool } from '../database.ts';
 import { recordApplicationLog } from '../projectDiagnostics.ts';
-import { fetchSerperDigestMulti, fetchWebSearchDigest, type SearchClientLike } from '../webSearch.ts';
 import { IMMOGR_LOCALITIES, isImmoGRGroupMode, localitiesForMode } from './localities.ts';
-import { isDiscoveryUrlInScope, resolveDiscoverySourceScope, pageMentionsSelectedLocality, extractImmoGRSitemapUrls, isFacebookPersonalProfileUrl } from './discovery-scope.ts';
 import { buildImmoGRListingPrompt, normalizeImmoGRListingAnalysis, parseImmoGRModelJson } from './listing-analysis.ts';
-import { fetchImmoGRPage } from './page-fetcher.ts';
-import { IMMOGR_FIRST_STAGE_BUDGET_MS, IMMOGR_SEARCH_TOTAL_BUDGET_MS, IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS, sourcePollConcurrency } from './source-poll-budget.ts';
-import { parseImmoGRHtml, extractImmoGRPublicationDate, extractImmoGRStructuredLocalityBlocks } from './page-parser.ts';
-import { extractImmoGRDeterministicCandidates, extractImmoGRDetailLinks, isImmoGRCatalogPageUrl } from './deterministic-extractor.ts';
-import { classifyImmoGRPage } from './page-classifier.ts';
-import { limitImmoGRQueue, IMMOGR_GLOBAL_QUEUE_LIMIT } from './discovery-queue-budget.ts';
+import type { SearchClientLike } from '../webSearch.ts';
 import { crawlRegisteredSources, type RegisteredTarget } from './source-first.ts';
 type ImmoGRDependencies = { searchClient?: SearchClientLike | null; searchModels?: string[]; appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; pilotEnabled?: boolean };
 type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; searchUrlTemplatesByLocality?: Record<string,string[]>; discoveryDefault?: boolean; manualReview?: Record<string, unknown> };
@@ -23,20 +15,6 @@ const validOwnerClasses = new Set(['private_owner', 'agency', 'management_compan
 const validPricePeriods = new Set(['month', 'week', 'night', 'season', 'unknown']);
 const validPropertyTypes = new Set(['apartment', 'house', 'chalet', 'room', 'other', 'unknown']);
 const validAccessOutcomes = new Set(['reviewed', 'in_progress', 'request_failed', 'no_relevant_inventory']);
-const rentalDiscoveryCategories = new Set([
-  'property_portal','classified_marketplace','local_classified_marketplace','property_marketplace',
-  'aggregator','agency_portal','licensed_data_feed','first_hand_marketplace',
-  'replacement_tenant_marketplace','mixed_classifieds_aggregator','property_reference_api','discovery_feed',
-  'holiday_rental','holiday_rental_data_exchange','holiday_rental_partner_feed','tourism_provider_directory','tourism_data_api','public_document_archive','municipal_public_records',
-]);
-const rentalDiscoveryExcludedIds = new Set(['facebook_public','wgzimmer','students']);
-const isRentalDiscoverySource = (source:ManualSource) => rentalDiscoveryCategories.has(source.category) && !rentalDiscoveryExcludedIds.has(source.id);
-const isClearlyNonRentalSearchCandidate = (source:any) => {
-  const text=String(source.title||'')+' '+String(source.snippet||'')+' '+String(source.url||'');
-  return /\b(?:kaufen|buy|verkauf|for sale|sale|parking|parkplatz|garage|gewerbe|commercial|büro|office|wg[- ]zimmer|student(?:en)?zimmer|room for rent|press(?:e)?|blog|immobilienpreise|preis(?:e)? pro m2|price per m2)\b/iu.test(text);
-};
-
-
 /** Owner-scoped discovery and evidence-backed public-page acquisition pipeline. */
 export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependencies = {}): () => Promise<void> {
   const searchModels = (dependencies.searchModels || []).filter(Boolean).slice(0, 2);
