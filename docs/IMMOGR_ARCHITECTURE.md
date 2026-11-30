@@ -2,7 +2,7 @@
 
 # ImmoGR — Architecture
 
-> **Current foreground search contract (2026-11-30):** For the Tschiertschen benchmark, the previous discovery → acquisition → extraction → monthly-rent qualification pipeline is retired and unreachable. The sole foreground search is the standalone registered-source crawler in server/immogr/source-first.ts, driven by config/immogr/tschiertschen-benchmark-targets.json. It does not call providers, the legacy parser/extractor/classifier, source registry, listing database or qualification filters. The shared page-fetcher is used only as bounded public HTTP transport for DNS/SSRF, robots, redirects, timeout and response-size controls. Legacy discovery/search routes return 410; old background queue continuation and source-registry polling are removed.
+> **Current foreground search contract (2026-11-30):** For the Tschiertschen benchmark, the previous discovery → acquisition → extraction → monthly-rent qualification pipeline is retired and unreachable. The sole foreground search is the standalone registered-source crawler in server/immogr/source-first.ts, driven by config/immogr/tschiertschen-benchmark-targets.json. It does not call providers, the legacy parser/extractor/classifier, source registry, listing database or qualification filters. The shared page-fetcher is used only as bounded public HTTP transport for DNS/SSRF, robots, redirects, timeout and response-size controls. All legacy source, locality, manual-review, run-history, saved-listing, scorecard, LLM-analysis, discovery, search and pilot routes return 410; old background queue continuation and source-registry polling are removed.
 
 
 ## Strict isolation
