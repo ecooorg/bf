@@ -111,6 +111,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       const childLinks = [...new Set([...linksFrom(html, finalUrl), ...pdfLinks])];
       const pdfEntries = pdfTextExtracted ? pdfLocalAccommodationEntries(text) : [];
       const catalog = isCatalogue(finalUrl) || pdfEntries.length >= 3 || (childLinks.length >= 3 && /unterk[uü]nfte|ferienwohnungen|tschiertschen/i.test(title + ' ' + text.slice(0, 800)));
+      let cardCreated = pdfEntries.length > 0;
       if (catalog) {
         catalogues++;
         for (const entry of pdfEntries) { const propertyKey = normalizedPropertyKey(entry.title); const id = 'pdf-' + propertyKey.replace(/[^a-z0-9]+/g, '-').slice(0,70); if (!cards.some(card => normalizedPropertyKey(card.title) === propertyKey)) cards.push({ id, title: entry.title, url: canonicalSourceUrl(finalUrl), host: new URL(finalUrl).hostname, locality: 'Tschiertschen', priceText: null, priceAmount: null, currency: null, pricePeriod: null, rooms: roomCount(entry.excerpt), excerpt: entry.excerpt, sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)] }); }
