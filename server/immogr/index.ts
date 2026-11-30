@@ -351,7 +351,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   const discoveryHandler = async (req: any, res: any) => {
     const localityIds = Array.isArray(req.body?.localityIds) ? [...new Set(req.body.localityIds.filter((id: unknown) => typeof id === 'string'))] : [];
     const selectedLocalities = localityIds.map((id: string) => IMMOGR_LOCALITIES.find((item) => item.id === id)).filter((item): item is NonNullable<typeof item> => Boolean(item));
-    const category = req.body?.category === 'both' ? 'both' : req.body?.category === 'private_owner_prospect' ? 'private_owner_prospect' : 'direct_rental';
+    const category = 'direct_rental' as const;
     const sourceScope = resolveDiscoverySourceScope(req.body?.sourceIds, sourceRegistry.sources);
     if ('error' in sourceScope) return res.status(400).json({ success: false, code: 'INVALID_DISCOVERY_INPUT', error: sourceScope.error });
     if (!localityIds.length || localityIds.length > IMMOGR_LOCALITIES.length || selectedLocalities.length !== localityIds.length) return res.status(400).json({ success: false, code: 'INVALID_DISCOVERY_INPUT', error: 'Select one or more of the 45 owner-defined ImmoGR localities.' });

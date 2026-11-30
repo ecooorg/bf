@@ -276,6 +276,8 @@ test('ImmoGR discovery is bounded to 500 candidate URLs and retains selected-dom
   assert.match(routes, /site:' \+ source\.host/);
   assert.doesNotMatch(routes, /TESTING MODE: find ANY publicly indexed page/);
   assert.match(routes, /Find apartment or house rental offers/);
+  assert.doesNotMatch(routes, /req\.body\?\.category === 'both'/);
+  assert.match(routes, /const category = 'direct_rental' as const/);
   assert.match(routes, /freshLinksFound/);
   assert.match(routes, /historicalRowsLoaded/);
   assert.match(search, /maxQueries\?: number/);
