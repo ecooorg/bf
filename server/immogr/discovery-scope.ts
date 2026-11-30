@@ -46,7 +46,7 @@ export function isDiscoveryUrlInScope(value: string, sources: readonly Discovery
 
 /** Locality aliases allow Tschiertschen-Praden while retaining exact token checks. */
 export function pageMentionsSelectedLocality(pageText: string, localityNames: readonly string[]): boolean {
- const normalize=(v:string)=>v.normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/ß/g,'ss').toLocaleLowerCase('de-CH').replace(/[^a-z0-9]+/g,' ').trim().replace(/\\s+/g,' ');
+ const normalize=(v:string)=>v.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLocaleLowerCase('de-CH').replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
  const hay=' '+normalize(pageText)+' ';
  const aliases:Record<string,string[]>={tschiertschen:['tschiertschen praden'],praden:['tschiertschen praden']};
  return localityNames.some(name=>[normalize(name.trim()),...(aliases[normalize(name.trim())]||[])].some(needle=>needle.length>2&&hay.includes(' '+needle+' ')));
