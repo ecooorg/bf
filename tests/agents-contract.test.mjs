@@ -80,7 +80,7 @@ test('ImmoGR foreground search uses only the standalone registered-source engine
   assert.match(engine, /app\.get\('\/api\/immogr\/sources'.*status\(410\)/);
   assert.doesNotMatch(engine, /setInterval/);
   assert.match(sourceFirst, /crawlRegisteredSources/);
-  assert.doesNotMatch(sourceFirst, /page-parser|deterministic-extractor|page-classifier|discovery-scope|fetchSerper|fetchWebSearchDigest|Gemini|Jina/);
+  assert.doesNotMatch(sourceFirst, /page-parser|deterministic-extractor|page-classifier|discovery-scope|fetchSerper|fetchWebSearchDigest|Gemini/);
   assert.match(sourceFirst, /respectRobots: true/);
   assert.match(sourceFirst, /useJinaFallback: false/);
   assert.doesNotMatch(main, /import\('\.\/ImmoFinder\.tsx'\)/);
