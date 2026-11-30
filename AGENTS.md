@@ -26,6 +26,18 @@ If any other note, chat summary, or prior assistant message conflicts with this 
 - Locality scope is exactly 45 owner-supplied targets, including Chur as one target in the unified user-facing selector. Keep the canonical runtime, configuration and database seed data aligned; group metadata must not split Chur into a separate search mode.
 - Preserve historical reports and logs, but do not retain executable source, configuration, test, script, migration, or restore artifacts from the retired system.
 
+## SOURCE-FIRST SEARCH RESET — OWNER DECISION 2026-11-30
+
+The Owner has superseded the former single-stage ImmoGR search contract for the Tschiertschen 28-object benchmark.
+
+- The benchmark must use the independent source-first crawler and `config/immogr/tschiertschen-benchmark-targets.json`; do not use the old broad discovery pipeline as its only retrieval path.
+- The manifest contains source URLs and target labels only. Every source URL must be fetched live during the run. Never preload benchmark facts, fabricate result cards, or count manifest titles as discoveries.
+- Discovery records public accommodation/rental source observations even when price period, room count, availability, or long-term suitability is unknown.
+- The former monthly-rent / room-count / seven-evidence gate applies only to the separate long-term-rental qualification stage. It MUST NOT suppress source discovery or source-observation output.
+- Source retrieval must remain public, bounded, owner-authenticated, robots-aware, same-host scoped, SSRF-safe, and must not bypass login, CAPTCHA, paywall, 401/403/429 or other access controls.
+- PDF targets must be reported explicitly as unsupported until bounded PDF text extraction is implemented; do not claim those historical targets were retrieved.
+- Preserve per-URL retrieval outcomes and raw source-page evidence. Do not infer that a target was found merely because it appears in the manifest.
+
 ## OWNER TASK PRECEDENCE — NEWEST EXPLICIT TASK WINS (binding)
 
 When the Owner gives a new, specific task, that task immediately supersedes every older Owner instruction, project decision, AGENTS.md rule, documentation requirement, technical preference, and prior assistant commitment that conflicts with it. The newest explicit task is the governing project requirement for the conflicting scope.
