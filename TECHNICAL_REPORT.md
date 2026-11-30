@@ -1,3 +1,8 @@
+## C132 — P132.4n
+- **FIX:** Added French and Italian room-unit support to evidence verification so extracted room counts are not silently discarded.
+- **VERSION:** 132.4n.
+- **PENDING:** Core CI, migration and exact-commit Render deployment verification.
+
 ## C132 — P132.4m
 - **CHANGE:** Replaced positive URL-pattern proof with fetched page classification plus exact final-URL identity; catalogues remain explicitly rejected.
 - **CHANGE:** Archived historical UI-snapshot backfills as unverified discovery leads and removed their placeholder listing rows.

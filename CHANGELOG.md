@@ -1,3 +1,6 @@
+## C132 — P132.4n: complete multilingual room evidence and version alignment
+- Room evidence validation now recognizes French `pièces` and Italian `locali`, matching the deterministic extractor's localized room parsing.
+
 ## C132 — P132.4m: finish evidence, archival and async policy alignment
 - Detail-page classification, not URL slug heuristics, is the positive proof of a specific listing; direct candidate URL must equal the fetched final URL.
 - French/Italian room and rental evidence matching fixed; legacy snapshot cards migrate into the unverified discovery queue, not listings.

@@ -35,7 +35,7 @@ function quoteSupports(field: string, value: unknown, quote: string): boolean {
    if (value === 'week') return /woche|weekly|per week|pro woche|semaine|settimana|\/week/.test(q);
    if (value === 'night') return /nacht|nightly|per night|pro nacht|nuit|notte|\/night/.test(q);
    return value === 'season' && /saison|season|stagione/.test(q);
-  case 'rooms': return /zimmer|räume|rooms?|pieces?/.test(q) && numberMatches(value);
+  case 'rooms': return /zimmer|räume|rooms?|pieces?|pi[èe]ces?|locali|camere|stanze/.test(q) && numberMatches(value);
   case 'areaSqm': return /(m²|m2|qm|quadr(at)?meter|mtk)/.test(q) && numberMatches(value);
   case 'availability': return q.includes(v) || v.includes(q);
   case 'ownerClass':
