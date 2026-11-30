@@ -6,6 +6,7 @@ import { getPool } from '../database.ts';
 import { recordApplicationLog } from '../projectDiagnostics.ts';
 import { IMMOGR_LOCALITIES, isImmoGRGroupMode, localitiesForMode } from './localities.ts';
 import { crawlRegisteredSources, type RegisteredTarget } from './source-first.ts';
+import { compareSourceCardsToBenchmark } from './benchmark-compare.ts';
 type ImmoGRDependencies = { appAuthEnabled?: boolean; authenticated?: (req: any) => boolean };
 type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; searchUrlTemplatesByLocality?: Record<string,string[]>; discoveryDefault?: boolean; manualReview?: Record<string, unknown> };
 const sourceRegistry = { sources: [] as ManualSource[] }; // Legacy source registry is intentionally not loaded by the active search runtime.
@@ -192,11 +193,15 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       }));
       const startedAt = new Date().toISOString();
       const report = await crawlRegisteredSources(runtimeSeeds, { concurrency: 5, timeoutMs: 14000, maxPages: 120 });
+      // Post-run evaluation only. Benchmark titles/URLs never feed retrieval or card extraction.
+      const benchmarkPath = path.resolve(process.cwd(), 'config/immogr/tschiertschen-benchmark-targets.json');
+      const benchmarkManifest = JSON.parse(readFileSync(benchmarkPath, 'utf8')) as { targets: Array<{benchmarkId:string;benchmarkTitle:string}> };
+      const benchmarkComparison = compareSourceCardsToBenchmark(benchmarkManifest.targets.map(target => ({ benchmarkId: target.benchmarkId, benchmarkTitle: target.benchmarkTitle })), report.cards);
       return res.json({
         success: true, mode: 'independent_source_research', localityId, startedAt,
-        completedAt: new Date().toISOString(), summary: report.summary, cards: report.cards, observations: report.observations,
-        qualificationApplied: false, legacySearchInvoked: false, benchmarkTargetsLoaded: false,
-        disclaimer: 'Search starts from independent locality/catalogue source seeds. Benchmark target titles and URLs are not loaded at runtime. Cards are based on pages retrieved live during this run; qualification filters are not applied.'
+        completedAt: new Date().toISOString(), summary: report.summary, cards: report.cards, observations: report.observations, benchmarkComparison,
+        qualificationApplied: false, legacySearchInvoked: false, benchmarkTargetsUsedForSearch: false, benchmarkTitlesLoadedForEvaluationOnly: true,
+        disclaimer: 'Search starts from independent locality/catalogue source seeds. Benchmark titles are loaded only after retrieval for a similarity report; benchmark URLs and titles never seed the crawl or create cards. Cards are based on pages retrieved live during this run; qualification filters are not applied.'
       });
     } catch (error) {
       console.error('[ImmoGR] independent source research failed', String((error as Error)?.message || error).slice(0, 160));
