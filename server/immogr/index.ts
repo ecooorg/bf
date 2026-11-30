@@ -579,7 +579,6 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     };
     const today = new Date().toISOString().slice(0, 10);
     const serperCandidateSources:any[]=[];
-    const serperCandidateSources:any[]=[];
     let result: Awaited<ReturnType<typeof fetchWebSearchDigest>> | null = directLeads.length
       ? {status:'used',digest:directLeads.map((lead)=>lead.title+' '+lead.url).join('\n').slice(0,12000),sources:directLeads.map((lead)=>({title:lead.title,url:lead.url,snippet:lead.snippet,sourceId:lead.sourceId})),queries:[],model:'direct_source_poll'}
       : null;
