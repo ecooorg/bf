@@ -100,6 +100,8 @@ test('scheduled ImmoGR monitor sweeps one source at a time for Chur and Tschiert
  const server=readFileSync(new URL('../server.ts',import.meta.url),'utf8');
  const migration=readFileSync(new URL('../migrations/050_immogr_scheduled_source_monitor.sql',import.meta.url),'utf8');
  assert.match(s,/monitorLocalityIds = \['chur', 'tschiertschen'\]/);
+ assert.match(s,/while \(backgroundCrawlBusy && Date\.now\(\) < backgroundWaitDeadline\)/);
+ assert.match(s,/if\(backgroundCrawlBusy\|\|scheduledMonitorBusy\)return/);
  assert.match(s,/sourceIds: \[sourceId\]/);
  assert.match(s,/__backgroundResume: true/);
  assert.match(s,/immogr_scheduled_source_monitor_runs/);

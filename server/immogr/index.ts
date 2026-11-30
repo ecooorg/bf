@@ -694,6 +694,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   const runScheduledSourceMonitorTick = async (): Promise<void> => {
     if (scheduledMonitorBusy || !sourceRegistry.sources.length) return;
     scheduledMonitorBusy = true;
+    const backgroundWaitDeadline = Date.now() + 65_000;
+    while (backgroundCrawlBusy && Date.now() < backgroundWaitDeadline) await new Promise((resolve) => setTimeout(resolve, 250));
+    if (backgroundCrawlBusy) { scheduledMonitorBusy = false; console.warn('[ImmoGR] scheduled source monitor deferred: crawl worker still busy'); return; }
     let requestId: string | null = null;
     let sourceId: string | null = null;
     try {
@@ -753,7 +756,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   // Provider-free background continuation of unfinished public crawl queues from Owner searches.
   let backgroundCrawlBusy=false;
   const backgroundCrawlTimer=setInterval(async()=>{
-    if(backgroundCrawlBusy)return;
+    if(backgroundCrawlBusy||scheduledMonitorBusy)return;
     backgroundCrawlBusy=true;
     try{
       const pool=await getPool();
