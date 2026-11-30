@@ -1,5 +1,10 @@
 # ImmoGR — Engineering Roadmap
 
+## Owner Prospects and Tschiertschen benchmark (D-IMMOGR-044 to 047) — status 2026-11-30
+- **In source (OBSERVED in code):** standalone source-first crawler; independent seed registry; post-run benchmark comparison; PDF text extraction; legacy endpoints return 410.
+- **OPEN (Owner-approved by D-IMMOGR-047):** `origin` labels on seeds; per-identity report categories (independent / benchmark-derived / not found / historical-only / commercial); owner, contact and owner-type fields on prospect cards; manual review list for live objects outside the 28; enrichment of reference data from fetched pages; second-locality generalization check.
+- **NOT_RUN:** live benchmark run on the exact deployed commit. No benchmark-completion claim until then.
+
 ## C132 — Live testing (in progress)
 - **P132.3:** Minimal result cards: locality, price, room count, original listing link only. Room count is persisted and returned by the listings API.
 - **P132.4:** Strict five-condition qualification, same-page evidence, direct detail URL, exact 45-locality allowlist, owner/contact gate removal, historical snapshot archival, and database qualification-state alignment.

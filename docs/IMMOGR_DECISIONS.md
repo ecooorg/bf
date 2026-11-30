@@ -116,6 +116,8 @@ Direct crawl progress is persisted URL-by-URL during the crawl, not only at requ
 
 ## D-IMMOGR-036 — Five-condition fail-closed search-result gate (2026-11-30)
 
+> **Scope note (D-IMMOGR-047, 2026-11-30):** this decision governs the long-term-rental surface (Surface B) and the retired legacy engine only. It does not govern the source-first Owner Prospect search (Surface A).
+
 The Owner supersedes the temporary unqualified-lead display rule and all conflicting Direct Rental/Prospect admission rules for the user-facing search-results list. A result is admitted only when its own specific public detail page proves: apartment or house rental; one of exactly 45 owner-defined Graubünden localities; 3.5–5.5 rooms inclusive; CHF monthly rent <= 2,000; and a direct URL to that specific property. All five are mandatory simultaneously; unknown facts fail closed. Discovery leads remain internal only. Private-owner identity, direct-contact route and separate seasonal-prospect classification are not extra search-result gates under this decision. Historical rows are retained but excluded/rejected.
 
 
@@ -124,6 +126,8 @@ The Owner supersedes the temporary unqualified-lead display rule and all conflic
 A user-initiated search must return a bounded foreground response with explicit partial/complete source diagnostics rather than waiting for every deep crawl page or retry. Persisted per-source crawl queues continue in separate provider-free background ticks, with bounded work per tick, checkpointed progress and no duplicate URL processing. Background continuation must never call paid providers, bypass source access controls, or convert unverified leads into Search Results. The old D-IMMOGR-030 parallel first-attempt plus foreground retry budget is superseded. Foreground discovery methods run independently within budget and merge candidates; scheduled/background continuation stays provider-free. Search Results still require the D-IMMOGR-036 five-fact, same-page evidence gate.
 
 ## D-IMMOGR-038 — Strict rental search and isolated foreground runs (2026-11-30)
+
+> **Scope note (D-IMMOGR-047, 2026-11-30):** this decision governs the long-term-rental surface (Surface B) and the retired legacy engine only. It does not govern the source-first Owner Prospect search (Surface A).
 
 The Owner supersedes D-IMMOGR-002, D-IMMOGR-022 and any temporary broad TESTING MODE for user-facing search. The search has one category: apartment or house offered for rent. A Search Result requires one exact member of the 45-locality allowlist, 3.5–5.5 rooms inclusive, monthly CHF rent <= 2,000, and a direct URL to the same specific fetched detail page; all five facts require same-page evidence. WG, parking, hotel/hospitality, price-statistics and catalogue pages are not listing details. Locality in a search snippet or URL slug is not sufficient.
 
@@ -144,6 +148,8 @@ D-IMMOGR-039 route inventory addendum: Flatradar's dedicated `/en/search` interf
 
 
 ## D-IMMOGR-040 — Fast locality-first discovery, richer retrieval, and tool coverage (2026-11-30)
+
+> **Scope note (D-IMMOGR-047, 2026-11-30):** this decision governs the long-term-rental surface (Surface B) and the retired legacy engine only. It does not govern the source-first Owner Prospect search (Surface A).
 
 The Owner directs improving discovery so it finds the same publicly accessible, relevant listing pages a human can locate in a browser. This supersedes D-IMMOGR-039's crawl-seed/time-budget implementation details and D-IMMOGR-026's provider-order restriction where conflicting, but does not change the strict Search Result evidence gate in D-IMMOGR-036/038 or any access/safety gate.
 
@@ -166,6 +172,8 @@ The D-IMMOGR-040 runtime changes are committed: locality seeds are prioritized o
 Verified public locality routes added for Flatli and Lookmove (Chur); a regional rental route is added for each; WGZimmer Chur and e-domizil Tschiertschen are configured as discovery seeds. Category scope remains downstream: WGZimmer and holiday-rental destination pages are discovery-only and cannot pass the Search Result classifier. Seed coverage for the remaining registry sources remains open; do not invent route formats.
 
 ## D-IMMOGR-043 — Empty-result postmortem and recovery (2026-11-30)
+
+> **Scope note (D-IMMOGR-047, 2026-11-30):** this decision governs the long-term-rental surface (Surface B) and the retired legacy engine only. It does not govern the source-first Owner Prospect search (Surface A).
 Production run evidence showed discovery was not empty: 58 candidate URLs were queued and attempted; 24 pages retrieved; 34 failed; 24 retrieved pages parsed into 10 catalog pages, 7 other pages, 5 login gates and 2 homepages; all 10 catalogs came from RealAdvisor and yielded zero detail links because its `/de/mieten/wohnung/<listing-slug>` route was not recognized. The provider returned noisy non-rental URLs, and Gemini was exhausted by quota; Serper supplied candidates. Several portals denied/blocked public retrieval (403 or robots-denied/unavailable). The run therefore had zero verified detail pages and zero qualified listings.
 
 Recovery implementation: restrict automated long-term rental discovery to eligible rental/marketplace/property sources; exclude holiday/tourism/social/room-share sources from this pipeline; filter clearly non-rental provider hits; issue locality/postcode + explicit rental-intent Serper queries; recognize RealAdvisor individual listing URLs and expand locality catalog links; recognize Tschiertschen-Praden as a locality alias; deduplicate direct crawl results correctly. For sparse targets, search nearby owner-defined GR localities in lower-priority fallback queries after exact primary locality queries, and visibly label qualified fallback cards, and retain the exact five-fact/CHF/month/room gate. This is a coverage improvement, not a guarantee that live inventory exists. Production build and next live search must verify the changes before claiming success.
@@ -196,6 +204,8 @@ Acceptance is measured against the 28 benchmark identities by fresh discovery pr
 
 **Supersedes for the Tschiertschen benchmark:** the assumption that broad provider discovery plus strict monthly-rent qualification is the only route to a visible result. The existing strict qualification rules remain valid only for the long-term rental category.
 
+> **Correction (D-IMMOGR-047):** "driven by the 28-object reference register" is superseded. The crawl input is the independent seed registry `config/immogr/tschiertschen-source-seeds.json`; the 28-object manifest is used after the crawl for comparison only (D-IMMOGR-044).
+
 ## D-IMMOGR-046 — Retire the old foreground engine; source-first becomes the only search (2026-11-30)
 
 **Owner decision:** The previous change that merely added a second source-first button was insufficient. The old engine must not remain the primary search path or run in the background.
@@ -205,3 +215,26 @@ Acceptance is measured against the 28 benchmark identities by fresh discovery pr
 **Safety boundary:** The shared page-fetcher remains only as bounded public HTTP transport for DNS/SSRF, robots, redirect, timeout and response-size checks; Jina is disabled. No login, paywall, CAPTCHA or access-control bypass is allowed.
 
 **Acceptance:** The foreground UI must not call /api/immogr/discovery or /api/immogr/search. A visible source card must be based on a page fetched in that run, never on a benchmark label. The live per-URL report, not CI alone, determines how many benchmark objects are actually found.
+
+> **Correction (D-IMMOGR-047):** "uses only the 28-object benchmark source manifest" is inaccurate against the code (`server/immogr/index.ts` loads `tschiertschen-source-seeds.json`; benchmark titles/URLs are loaded for evaluation only). PDF sources are text-extracted with a bounded extractor; unreadable PDFs are reported as unsupported.
+
+## D-IMMOGR-047 — Product purpose, two result surfaces and benchmark integrity (2026-11-30)
+
+**Owner statement.** The 28 objects in `data/tschiertschen_rentals.md` are the original target list of valuable results. The Owner's goal is to persuade owners who rent accommodation short-term to offer it on long-term leases. This clarifies D-IMMOGR-002, D-IMMOGR-008, D-IMMOGR-044 and D-IMMOGR-045; it does not change any access, security or evidence boundary.
+
+**1. Two result surfaces.**
+- **Surface A — Owner Prospects (primary; active for the Tschiertschen objective).** A card is built from a public accommodation detail page fetched during the current run: holiday home or apartment, chalet, Maiensäss, private accommodation site, tourism-directory card, or an entry extracted from a public brochure/municipal document. Nightly, weekly, seasonal or on-request pricing is expected. Unknown price, price period, rooms, availability or rental term are displayed as unknown and never suppress a card. Hotels/commercial resorts and historical-only references are kept but labelled as such. This is the surface formerly called Private Owner Prospect.
+- **Surface B — Long-term rentals.** Apartment or house for rent, one of the 45 localities, 3.5–5.5 rooms, CHF monthly rent <= 2,000, direct detail URL, same-page evidence (D-IMMOGR-036/038), unchanged. Separate list; never mixed with Surface A. This is the surface formerly called Direct Rental. The D-IMMOGR-022 private-owner gate remains retired.
+
+**2. Storing public information.** The Owner confirms that information found on public pages may be stored in the database and in the repository, including owner names, phone numbers and e-mail addresses published on those pages. Conditions: public pages only; no login, paywall, CAPTCHA, robots or other access-control bypass; no secrets or credentials; every stored item keeps its source URL and fetch time. Automated outreach or contact remains prohibited. Older text that limits personal contact data applies to Surface B cards and to `biforge-control` diagnostics (D-IMMOGR-020, unchanged); for Surface A, publicly published owner/contact data is a purpose-bound field.
+
+**3. Benchmark integrity.**
+- The benchmark is evaluation material only (D-IMMOGR-044). Runtime input is the seed registry; benchmark labels never become card titles.
+- A seed that is a benchmark object's own page (owner sites amantes.ch, aux-losanges.ch, ferienwohnung-tschiertschen.ch, enderdorf55.ch, xn--gdahof-3ya.ch, and the Expydoc brochure) may stay as a retrieval seed only when labelled `origin: benchmark_derived`. These supersede the blanket "never inject benchmark targets into crawl seeds" wording of the acceptance criteria only to that extent.
+- Per-identity report categories: (a) found from independent seeds, (b) found only from benchmark-derived seeds, (c) not found, (d) historical-only (#7, #10, #19), (e) commercial/hotel (#17). Only (a) supports the claim that ImmoGR independently rediscovers an object. Report each of the 28 identities, never only a total.
+- Live objects found outside the 28 (the seed registry describes the Chur Tourismus search list as 33 entries) go to a manual review list. The Owner decides whether to add them to the benchmark; they are not errors.
+- Fields the reference file marks as unknown (rooms, capacity, price) may be enriched from fetched public pages. Enrichment never changes the list of 28 identities.
+
+**4. Scope of older decisions.** D-IMMOGR-036/038 (five-fact gate), D-IMMOGR-040/041/043 (multi-provider discovery, 32-source registry, `config/immogr/sources.json`) and D-IMMOGR-037 (legacy queue continuation) apply to Surface B and the retired legacy engine. They do not govern the source-first search. D-IMMOGR-046 remains in force: legacy endpoints return 410, providers and Jina are not used in the source-first path.
+
+**5. Status.** This decision is documentation only. OPEN and NOT_RUN: seed `origin` labels; per-identity report categories; owner/contact/owner-type fields on Surface A cards (the current `SourceCard` has none); reference-data enrichment; second-locality generalization check; a live run on the exact deployed commit under the AGENTS.md G5 recency gate. No benchmark-completion claim is permitted before that run.

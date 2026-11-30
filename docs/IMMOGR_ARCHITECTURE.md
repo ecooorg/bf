@@ -2,6 +2,8 @@
 
 # ImmoGR — Architecture
 
+> **Status 2026-11-30 (D-IMMOGR-046/047):** the foreground search for the Tschiertschen objective is the standalone source-first crawler (`server/immogr/source-first.ts`, seeds `config/immogr/tschiertschen-source-seeds.json`, endpoint `POST /api/immogr/source-first-benchmark`). The pipeline, provider-order, 32-source and scheduled-sweep sections below describe the retired legacy engine and the long-term-rental surface (Surface B). They are historical for the foreground search and are not current behaviour unless the Owner revives that surface. See the section "Source-first engine" at the end.
+
 > **Current foreground search contract (2026-11-30):** For the Tschiertschen benchmark, the previous discovery → acquisition → extraction → monthly-rent qualification pipeline is retired and unreachable. The sole foreground search is the standalone registered-source crawler in server/immogr/source-first.ts, driven by config/immogr/tschiertschen-benchmark-targets.json. It does not call providers, the legacy parser/extractor/classifier, source registry, listing database or qualification filters. The shared page-fetcher is used only as bounded public HTTP transport for DNS/SSRF, robots, redirects, timeout and response-size controls. All legacy source, locality, manual-review, run-history, saved-listing, scorecard, LLM-analysis, discovery, search and pilot routes return 410; old background queue continuation and source-registry polling are removed.
 
 
@@ -89,3 +91,9 @@ For JS-rendered public pages, configured Jina Reader fallback may be used when o
 
 ## Discovery retrieval changes (D-IMMOGR-040/041)
 Direct discovery queues locality-specific seeds ahead of regional, homepage and sitemap fallback. Locality terms in URL paths/queries rank ahead of generic crawl noise. Configured locality seeds receive bounded 30-second attempts; cold sources remain at 15 seconds, and selected-source worker concurrency is capped at 32. Sparse JS shells can invoke Jina Reader only after ordinary public retrieval and robots validation; retrieval-method provenance is journaled. Foreground direct/Serper/Gemini candidate leads are merged with source provenance and locality is validated from fetched pages rather than requiring snippet text. Background and scheduled sweeps remain provider-free. All strict qualification/security gates remain intact.
+
+
+## Source-first engine (D-IMMOGR-046/047; OBSERVED in code, live behaviour NOT_RUN)
+Flow: seed registry → bounded public fetch (shared page fetcher: DNS/SSRF checks, robots.txt, redirects, timeout, response size; Jina disabled) → catalogue expansion to same-host detail links and result pages → card built from the fetched page → duplicate merge by normalized property name with all source URLs kept → post-run comparison with the benchmark manifest.
+Observed limits in `source-first.ts`: concurrency at most 8, 650 ms pacing per host, per-page timeout 4–20 s, at most 160 pages per run, HTTPS only, no credentials or ports in URLs, PDF text extraction (at most 40 pages) with an explicit "unsupported" outcome on failure. No provider, Serper, Gemini, legacy parser, classifier or qualification gate is used.
+The benchmark comparison runs after the crawl and cannot create cards. Owner/contact/owner-type extraction for Surface A cards is OPEN (the current card type has no such fields).

@@ -2,6 +2,8 @@
 
 # ImmoGR — Quality and Evidence Standard
 
+> **Scope (D-IMMOGR-047, 2026-11-30):** the five-fact admission rules below govern Surface B (long-term rentals) only. Surface A (Owner Prospects) has its own section at the end. Evidence coverage and precision are reported per surface and never combined.
+
 ## Five mandatory admission facts
 A Search Result is valid only when the same fetched, specific public property detail page independently evidences all of the following:
 1. An apartment or house explicitly offered for rent.
@@ -28,7 +30,7 @@ Private-owner identity, agency status, advertiser identity, contact method, seas
 - Search snippets, page boilerplate, menus, footers and unrelated feed blocks are not listing evidence.
 - Conflicting values remain unresolved; do not silently choose one.
 - LLM output is a hypothesis until independently checked against the retrieved page.
-- Do not extract or expose personal contact data unnecessarily.
+- Surface B: do not extract or expose personal contact data unnecessarily. Surface A: owner and contact data published on the fetched public page is a purpose-bound field (D-IMMOGR-047).
 
 ## Result presentation
 The main Search Result card has exactly four elements: locality, price, room count and direct property link. It must contain no title, source, badge, owner/contact details, availability, score, evidence text or prose. Unverified discovery leads and manual research notes are separate entities and surfaces.
@@ -52,3 +54,12 @@ Manual observations and local-page imports remain authenticated, explicitly huma
 - Snippets and URL slugs cannot establish locality. Locality must be evidenced on the fetched property page.
 - WG, parking, hotel/hospitality, price-statistics and catalogue routes are rejected before property extraction.
 - Foreground/background diagnostics report fresh links, historical rows loaded, fetched pages, verified detail pages and qualified listings separately.
+
+## Surface A — Owner Prospect quality (D-IMMOGR-047)
+- A card exists only for a page actually fetched in the current run; its title, locality and URL come from that page. Benchmark labels, manifest URLs and historical rows are never card sources.
+- Price is stored as published (text, amount, currency) with a normalized period: night, week, month, season, on request or unknown. A nightly or weekly price is never converted into a monthly rent.
+- Rooms, capacity, owner name, phone, e-mail and owner type are stored only when the fetched page states them; otherwise unknown. Owner type (private, agency, platform) needs page evidence.
+- Public information may be stored in the database and repository with source URL and fetch time. No login, paywall, CAPTCHA, robots or other access-control bypass; no secrets; no automated outreach.
+- Classify each card as live, historical-only (brochure or archive entry) or commercial/hotel; do not drop historical or commercial entries silently.
+- Duplicates merge and keep every source URL. Same-name objects with different owners, phones or house numbers do not merge (for example "Panoramablick" and "Panoramablick-Galerie").
+- Metrics, reported per benchmark identity: found from independent seeds, found only from benchmark-derived seeds, not found, historical-only, commercial/hotel. Also report precision (cards that are real objects in the target locality), extra live objects outside the reference, and how many cards carry owner, contact and price period. Retrieval failures and access denials are reported, never counted as found.

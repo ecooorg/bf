@@ -1,5 +1,7 @@
 # ImmoGR — Source Inventory
 
+> **Status 2026-11-30 (D-IMMOGR-046/047):** `config/immogr/sources.json` (32 sources) belongs to the retired legacy engine and Surface B; the source-first search does not read it. Tschiertschen seeds for Surface A live in `config/immogr/tschiertschen-source-seeds.json` (20 seeds: Chur Tourismus catalogue and search pages, Tschiertschen tourism pages, e-domizil, municipality, Expydoc brochure archive, five public owner sites, seven public web-search result pages). Seeds that are a benchmark object's own page must be labelled `origin: benchmark_derived` (OPEN). The sections below describe the legacy registry unless they say otherwise.
+
 This document describes the source inventory as technical input to the search engine. The structured inventory is maintained in `config/immogr/sources.json`.
 
 Each entry identifies a source, its category, canonical homepage and known product characteristics. The inventory is extensible: new sources can be added with technical metadata. Source usefulness is determined by repeatable technical retrieval and extraction tests, with results recorded as observations.
