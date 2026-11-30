@@ -266,3 +266,266 @@
 ## 2026-11-27 — ImmoGR WP2 owner decisions and manual research mode
 - Approved all-29-source user-initiated manual research independent of automation eligibility; documented “Ручной просмотр”, structured capture, provenance and no-bypass boundaries.
 - Added owner-approved rule-conflict escalation to AGENTS.md and expanded WP2 acceptance, data and architecture contracts.
+
+## C132 — P132.4r: reconcile roadmap and data model
+- Updated the active roadmap and data model to reflect the sole five-condition result gate, optional owner/contact metadata, separate discovery/manual research entities and asynchronous foreground/background execution.
+
+## C132 — P132.4q: bind qualification to deterministic page classification
+- The normalizer now receives the independently classified page type for both deterministic and model extraction; a model cannot promote a catalogue by returning `listing_detail`.
+- The LLM interpretation fallback is restricted to actual detail pages with missing mandatory facts/evidence; it does not run on catalogue pages or already disproven over-budget/out-of-range candidates.
+- Listing title is no longer a hidden admission condition; only the five owner-approved facts gate publication.
+
+## C132 — P132.4p: align database qualification-state constraint
+- Added the missing `qualified_candidate` state to the database CHECK constraint; without it, valid strict-gate candidates could fail at persistence even after passing extraction.
+
+## C132 — P132.4o: make historical discovery archival FK-safe
+- Legacy snapshot leads are copied to the unverified discovery queue; the original placeholder listing rows are marked rejected rather than deleted, preserving foreign-key audit history.
+
+## C132 — P132.4n: complete multilingual room evidence and version alignment
+- Room evidence validation now recognizes French `pièces` and Italian `locali`, matching the deterministic extractor's localized room parsing.
+
+## C132 — P132.4m: finish evidence, archival and async policy alignment
+- Detail-page classification, not URL slug heuristics, is the positive proof of a specific listing; direct candidate URL must equal the fetched final URL.
+- French/Italian room and rental evidence matching fixed; legacy snapshot cards migrate into the unverified discovery queue, not listings.
+- Clarified the five-minute foreground budget versus durable provider-free background continuation.
+
+## C132 — P132.4l: align legacy fixtures with strict result contract
+- Updated deterministic extractor fixtures to explicit rental wording, 3.5–5.5 rooms and apartment/house-only results; seasonal/chalet and non-monthly examples now reject.
+- Updated foundation assertions for four-field cards, separate saved result loading and strict SQL gate; restored the full CI workflow to manual dispatch only while the provider-free Core CI remains push-triggered.
+
+## C132 — P132.4k: deterministic rental-offer evidence
+- Added a page-grounded `rentalOffer` evidence quote to visible-text, microdata and JSON-LD extraction so deterministic candidates can satisfy the same five-fact gate without relying on owner/contact metadata.
+
+## C132 — P132.4j: close type contract and run Core CI on push
+- Added the missing `rentalOffer` value to normalized candidate output, made empty-evidence candidates fail closed, aligned regression tests with the five-condition rule and enabled the authorized Core CI on main pushes.
+
+## C132 — P132.4i: align publication contract and evidence integrity
+- Fixed the locality schema reference, required all five same-page evidence facts and exact fetched detail URL, removed owner/contact gates, and separated discovery from Search Results.
+- Reconciled normative specifications, decision IDs, regression fixtures and package patch metadata.
+
+## C132 — P132.4h: exact locality evidence fixture
+- Corrected the strict-gate positive fixture so its locality quote is an exact substring of the fetched page text.
+
+## C132 — P132.4g: strict detail-page test repair
+- Marked the strict positive fixture as a concrete detail page; synced package and lock patch metadata.
+
+## C132 — P132.4f: CI fixture and lock metadata repair
+- Synced root lock patch metadata and made the strict-gate positive fixture explicitly evidence a rental offer.
+
+## C132 — P132.4e: strict-result UI typing
+- Added the evidenced locality ID to the result-card type; no runtime change.
+
+## C132 — P132.4d: rental signal regex correction
+- Corrected rental-title signal word boundaries; no other behavior change.
+
+## C132 — P132.4b: locality schema alignment
+- Match the strict admission query and migration to the production locality column `canton_code`.
+
+## C132 — P132.4a: evidence fixture alignment
+- Corrected property-type evidence fixtures for the strict five-condition rental gate; no runtime change.
+
+## C132 — P132.4: fail-closed rental result gate
+- Search cards now require all five Owner criteria; unverified leads stay internal and non-matching saved rows are excluded.
+- Added migration 054 and boundary regression coverage.
+
+## C132 — P132.3c: snapshot and regression alignment
+- Tablet snapshots now capture the same four card facts and original link instead of removed title/badge elements.
+- Scope the card regression assertion to rendered JSX rather than legacy CSS class definitions.
+
+## C132 — P132.3b: card contract test alignment
+- Updated UI regression tests to enforce the new four-field card contract and remove obsolete assertions for deleted card metadata.
+
+## C132 — P132.3a: card price formatting correction
+- Ensure the currency and numeric amount render together in the minimal card.
+
+## C132 — P132.3: minimal listing cards
+- Result cards now contain exactly locality, price, room count and the original listing link; removed title, snippets, property type, advertiser, freshness, status and evidence from cards.
+- Persist and return the already-extracted room count through PostgreSQL and the listings API.
+
+## C132 — P132.2a: lock metadata correction
+- Correct malformed package-lock patch metadata from P132.2; no runtime behavior change.
+
+## C132 — P132.2: truthful continuation diagnostics
+- Report foreground retry budget as zero and identify provider-free background queue resumption explicitly.
+
+## C132 — P132.1: Live testing reliability
+- Bound foreground discovery to one 15-second attempt per selected source (16 concurrent workers); timed-out queues remain checkpointed for provider-free background continuation.
+- Product version raised to 132; real-source outcome validation remains open.
+
+## 2026-11-30 — Scheduled ImmoGR source coverage sweep
+- Replaced the health-only KeepAlive visit with one provider-free direct-public source probe every 10–12 minutes, round-robin across all 32 sources for Chur and Tschiertschen; unfinished source queues resume before advancing.
+
+## 2026-11-29 — ImmoGR audit recommendations 1–7
+- **CHANGE:** Separate unverified discovery leads/snippets from listing rows; add page-type/locality admission, structured catalogue handling, observed locality seeds for ImmoScout24/Newhome/RealAdvisor/UrbanHome, prioritized traversal, persistent crawl checkpoints, cross-search session reuse, provider-free continuation and diagnostics.
+- **NOT_RUN:** post-deploy live search and source-yield verification.
+
+## P131.31 — 2026-11-29
+- Reject locality/canton catalogue and informational pages as listing candidates; require a specific property-detail URL.
+- Hide previously saved catalogue false positives from the live feed and mark known historical catalogue rows rejected during migration.
+- Add regression tests for RealAdvisor, Homegate, ImmoScout24 and Graubünden Tourism catalogue pages.
+
+## P131.30 — 2026-11-29
+- Extract publication dates from listing metadata and structured data; use first-seen date only when no publication date is provided.
+
+## P131.29 — 2026-11-29
+- Backfill rental cards from earlier saved ImmoGR UI snapshots during migration, excluding sale-result pages.
+
+## P131.28 — 2026-11-29
+- Persist every accepted discovery URL immediately, including public-index-only results and pages that cannot be fetched.
+- Restore up to 100 saved results after restart and keep prior cards visible when a new search returns fewer results.
+- Sort by publication date when available, otherwise by first-seen date.
+
+## 2026-11-29 — ImmoGR detail-link expansion and single-column results (P131.27)
+- Expand locality rental catalogues into bounded same-host detail-page fetches; prevent catalogue content from supplying listing facts. Force results into a vertical one-column list.
+
+## 2026-11-29 — Direct-first ImmoGR discovery (P131.26)
+- Added robots-compliant direct source polling before Serper and Gemini; partial candidate URLs remain visible, and empty discovery is recorded instead of aborting.
+
+## 2026-11-29 — Persist Android/browser layout snapshots for ImmoGR runs (P131.25)
+- Added authenticated, run-linked UI layout snapshot storage and retrieval; captures viewport/device metrics, filters, scroll, expanded sections and visible card geometry without raw HTML.
+- Explicitly marks physical screenshot capture unavailable in the browser-only flow.
+
+## 2026-11-29 — Unified locality selection and per-commit Core CI (P131.24)
+- Removed group labels from the locality controls; all 45 targets remain available in one collapsed checkbox list.
+- Added provider-free Core CI on every `main` push; preserved KeepAlive and Render Auto-Deploy.
+
+## 2026-11-29 — Add a regression guard for manual-only automation (P131.23b)
+- **CHANGE:** Added a category-suite assertion that every GitHub Actions workflow has only the `workflow_dispatch` trigger; scheduled, push, PR and other automatic workflow events are rejected.
+- **OBSERVED:** Current repository contains four workflow YAML files; all expose manual dispatch only. Dependabot's weekly dependency-update schedule is separate from Actions workflows and does not run provider search jobs.
+- **NOT_RUN:** Local test suite, hosted CI, external GitHub App/bot status and Render auto-deploy disablement.
+
+## 2026-11-29 — Remove retired property-search implementation; disable automatic workflows (P131.23a)
+- Removed legacy executable code, UI, configuration, scripts, tests, migrations, and restore fragments; retained historical diagnostic reports only.
+- Made repository workflows manual-dispatch only; removed scheduled and push/PR triggers.
+- Removed stale runtime guards, migration exclusions, generated inventories and documentation references; preserved existing database tables unchanged.
+- Render auto-deploy state remains a separate platform setting and must be verified independently.
+
+## 2026-11-27 — ImmoGR evidence validation hardening (P131.22)
+- Require a listing-detail URL for qualified private-owner prospects.
+- Remove personal phone numbers, email addresses and person-addressed contact lines from evidence quotations.
+- Validate field values against the content of their own evidence quotations.
+
+## 2026-11-27 — ImmoGR evidence-backed AI listing analysis (P131.21)
+- Added Gemini analysis for user-selected local page copies; one source page can produce multiple individual listing cards.
+- Validated populated facts against exact source quotations and detail URLs against observed same-domain links.
+- Added conservative Direct Rental / Private Owner Prospect qualification, reason codes, confidence and owner-reviewed transfer into the notebook.
+
+## 2026-11-27 — ImmoGR candidate and local research cards (P131.20)
+- Added category-aware discovery cards, local-copy research previews and saved evidence-labelled research cards; discovery leads remain unverified and unadmitted.
+- Persisted the Direct Rental / Private Owner Prospect distinction for owner-captured records; fixed the UI to submit the selected search category.
+
+## 2026-11-27 — ImmoGR Gemini key isolation and search diagnostics (P131.19)
+- Removed model-wide quota parking: each Gemini key now cools down independently per model, so a 429 from one Google project cannot suppress other project keys.
+- Restricted ImmoGR discovery candidates to the selected source domains and deduplicated normalized listing URLs before returning them.
+- Added a per-candidate decision journal with title, sanitized URL, host, scope decision and duplicate reason.
+- Aligned migration health diagnostics with the active runner by excluding archived ImmoFinder migrations from pending checks.
+
+## 2026-11-27 — Load dotenv before production migrations (P131.18a)
+- Fixed startup ordering: load the environment file before checking DATABASE_URL, apply migrations before starting the server, and stop on migration failure.
+
+## 2026-11-27 — ImmoGR local structured fact suggestions (P131.15)
+- Added client-side JSON-LD extraction for local HTML pages; title, type, price, currency, explicit rental period, locality and availability are editable suggestions, never auto-verified.
+- Switching source resets capture fields to prevent cross-listing contamination. No remote page fetch is introduced.
+
+## 2026-11-27 — Complete ImmoGR source navigation (P131.14)
+- Added verified homepage links for the remaining three registered sources; all 29 sources now have direct homepage navigation.
+- Tightened the ImmoGR foundation test to require a valid HTTPS homepage for every source.
+
+## 2026-11-27 — ImmoGR WP2 personal notebook improvements (P131.13)
+- Fixed CI copy-lint and ImmoGR manual-import assertions; full verification DAG passed (18/18 stages, zero failures/timeouts).
+- Added official homepage navigation for 26 registered sources and browser-local import for HTML/HTM/TXT/MD/PDF/DOCX/XLSX/PPTX/CSV/TSV/JSON (5 MB limit).
+- Aligned owner decisions, data model, source registry, acceptance criteria and product documentation with the private local-copy workflow; no separate database-capture gate.
+
+## 2026-11-27 — ImmoGR WP2 manual research activation (P131.12)
+- Activated the WP2 manual-research UI/API stage and made its locality selector independent of discovery filters.
+
+## 2026-11-27 — ImmoGR notebook privacy hardening (P131.12)
+
+## 2026-11-27 — ImmoGR personal research notebook (P131.12)
+- Added all-source manual review UI, local HTML/HTM/TXT import, validated personal-note persistence, and additive migration 034.
+
+## 2026-11-27 — ImmoGR locality scope correction
+- Replaced municipality targeting with the owner's exact 44 localities, split into two independently selectable groups; added API validation and additive locality persistence.
+
+## 2026-11-27 — ImmoFinder retired; ImmoGR WP1 started
+- Retired ImmoFinder UI/API/workflows and removed legacy live-acceptance automation; preserved historical source and data read-only.
+- Established isolated ImmoGR product entry, API status, configuration/data namespace, specifications, source research, and acceptance gates.
+
+---
+
+> **Property-search status — owner decision 2026-11-27:** ImmoFinder is permanently retired and must not be run, developed, or used. Any ImmoFinder material below is historical archive only: it is not a current requirement, roadmap, technical instruction, or source of decisions. ImmoGR is the sole active property-search project; its current authority is the docs/IMMOGR_*.md document set.
+
+## P131.9a — locality pre-filter + 410 demotion + G6 push integrity (2026-11-26)
+- **Problem:** last live run 0 kept (82 locality prefilter, 19 outside_target, UrbanHome 410s); connector truncation took live.ts offline.
+- **Change:** `liveFilters.ts` (titleHint locality gate, tourist skip, 410 weight/block); entity-safe plainText; G6 in OPERATIONS.
+- **Scope:** ImmoFinder source-first path only; hard gates unchanged.
+
+## P131.9 production yield/diagnostics correction
+- Correct preview kept flags after no-contact-route rejection; add authoritative accepted-level/provider availability counters; base CI threshold on persisted kept counts; poll completed diagnostics by runId.
+
+## P131.9 live acceptance deploy identity
+- Wait for the exact pushed commit to appear in production `/health` before starting the bounded live search.
+
+## P131.9 — manual automation trigger
+- Allow explicit `manualRun:true` for the existing secret-authenticated run endpoint to bypass only the schedule-due check; normal secret requests remain schedule ticks.
+
+## P131.9 live trigger correction
+- Distinguish explicit secret-authenticated manual automation from schedule ticks so CI can start a real production search while the scheduler remains disabled.
+
+## P131.9 follow-up — CI contract migration
+- Update the workflow contract test to validate the new CI-gated production live-acceptance job instead of the retired issue-comment workflow.
+
+## P131.9 — live acceptance in Core CI
+- Bound production live search to Core CI behind an explicit commit marker; report sanitized counts and provider-call evidence only.
+
+## P131.9 owner-name chrome filter
+- Stop contact-page UI labels (e.g. Kontaktformular) from being appended to extracted owner names on Flatfox detail pages.
+
+## P131.9 half-room parser
+- Accept Swiss `3 ½ Zimmer` with whitespace before the half-mark in the production room regex.
+
+## P131.9 source-first CI alignment
+- Align category tests to the C131 source-first runner; retire automated legacy-search payload restoration.
+
+## P131.8w — ImmoFinder audit and CI reconciliation
+- Reconciled module, architecture, API, test and user-value status; patch/lock/repair stamps aligned.
+
+## P131.8v — Bounded discovery and owner-evidence assist
+- Rotating Serper discovery for Flatfox/Anibis/Tutti; Gemini LIGHT for borderline L1 with contact route; budget ceiling ~$0.024/run.
+
+## P131.8u — Actionable evidence gate and pilot revalidation
+- Require actionable contact route; hide pilot rows pending fresh fetch; Flatfox direct adapter; Anibis/Tutti paused after 403.
+
+## P131.8t — Flatfox source expansion
+- Flatfox direct rental search for Graubünden with price/room/advertiser extraction.
+
+## P131.8s — Production quality correction
+- Token locality matching; Swiss half-room parsing; agency/seeker/placeholder-phone gates; HappyHoliday meta descriptions.
+
+## P131.8r — Full-canton source expansion
+- 100 official communes + aliases; Anibis/Tutti adapters; classifier postcode and room fixes.
+
+## P131.8q — Source-first production path
+- Direct HappyHoliday/Ferienhausmiete indexes → bounded detail fetch → C131 gates; Serper/LLM/Jina disabled for search.
+
+## P131.8p — Classifier and contact gates
+- Deterministic rooms/locality/agency/for_sale gates; contact-route required for keep.
+
+## P131.8o — Diagnostics and preview reporting
+- Per-run diagnostics JSON; rejection taxonomy; preview of examined pages.
+
+## P131.8n — UrbanHome / swiss-classified adapter
+- Shared classified adapter for UrbanHome and related portals.
+
+## P131.8m — HappyHoliday / Ferienhausmiete adapters
+- Direct index scrape and detail extract for Graubünden holiday rentals.
+
+## P131.7a — Closed reject taxonomy and source-yield audit
+- qualityAudit on every run report; R7 codes closed. RELIABILITY.
+
+## Session governance and documentation consolidation
+- AGENTS.md, ROADMAP, TECHNICAL_REPORT, CHANGELOG remain single source of truth; append-only history.
+
+## 2026-11-27 — ImmoGR WP2 owner decisions and manual research mode
+- Approved all-29-source user-initiated manual research independent of automation eligibility; documented “Ручной просмотр”, structured capture, provenance and no-bypass boundaries.
+- Added owner-approved rule-conflict escalation to AGENTS.md and expanded WP2 acceptance, data and architecture contracts.

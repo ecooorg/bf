@@ -353,3 +353,351 @@ This report records implementation and verification state only. It does not assi
 ## 2026-11-27 — ImmoGR WP2 scope and manual research decision
 - **CHANGE:** Documented all-29-source manual research regardless of automation status; separated manual observations from fetched pages; specified user-initiated review/capture, provenance, evidence and access boundaries. Added AGENTS owner-confirmed rule-amendment process.
 - **NOT_RUN:** Manual inspection of 29 sources, five-page samples, implementation tests, CI for this commit, and production deployment verification.
+
+## C132 — P132.4r
+- **DOCS:** Reconciled the ImmoGR roadmap and data model with the current owner-approved five-condition contract and D-IMMOGR-037 async execution model.
+- **VERSION:** 132.4r.
+- **PENDING:** Current commit Core CI and exact Render deployment/migration verification.
+
+## C132 — P132.4q
+- **SECURITY/QUALIFICATION:** The independent page classifier is now authoritative for deterministic and LLM normalization. Model output cannot relabel catalogue pages as listing details.
+- **PIPELINE:** Model interpretation is considered only for detail pages with missing facts/evidence; clear hard failures do not trigger extra model calls.
+- **FIX:** Removed title presence as an undocumented sixth admission condition.
+- **VERSION:** 132.4q.
+- **PENDING:** Core CI and exact Render deployment verification.
+
+## C132 — P132.4p
+- **SCHEMA FIX:** Migration 057 extends `immogr_listings.qualification_state` CHECK to allow `qualified_candidate`, the exact state used by the strict normalizer and public result query.
+- **TEST:** Added migration contract regression coverage.
+- **VERSION:** 132.4p.
+- **PENDING:** CI and Render deploy/migration verification.
+
+## C132 — P132.4o
+- **MIGRATION:** Historical snapshot imports are copied to `immogr_discovery_leads` as unverified leads; source placeholder rows are marked rejected (not deleted) to preserve event/review foreign-key history. Invalid locality IDs are nulled before insert.
+- **VERSION:** 132.4o.
+- **PENDING:** Core CI and production migration/deploy verification.
+
+## C132 — P132.4n
+- **FIX:** Added French and Italian room-unit support to evidence verification so extracted room counts are not silently discarded.
+- **VERSION:** 132.4n.
+- **PENDING:** Core CI, migration and exact-commit Render deployment verification.
+
+## C132 — P132.4m
+- **CHANGE:** Replaced positive URL-pattern proof with fetched page classification plus exact final-URL identity; catalogues remain explicitly rejected.
+- **CHANGE:** Archived historical UI-snapshot backfills as unverified discovery leads and removed their placeholder listing rows.
+- **CHANGE:** Clarified D-IMMOGR-030 as superseded by D-IMMOGR-037; foreground timeout and durable background continuation are separate.
+- **TEST:** Added French/Italian room-unit evidence and snapshot archival coverage.
+- **VERSION:** 132.4m.
+- **PENDING:** Core CI and exact-commit Render deployment verification.
+
+## C132 — P132.4l
+- **TEST:** Aligned deterministic extraction and legacy foundation tests with the five-condition admission contract.
+- **POLICY:** Preserved provider-free `core-ci.yml` push checks and restored full `ci.yml` to manual dispatch only.
+- **VERSION:** 132.4l.
+- **PENDING:** Latest Core CI outcome and exact Render deployment verification.
+
+## C132 — P132.4k
+- **CHANGE:** Deterministic text, microdata and structured-data extraction now emits an exact page quote and boolean for the rental-offer fact required by the strict result gate.
+- **VERSION:** 132.4k.
+- **PENDING:** Core CI and Render build/deploy verification.
+
+## C132 — P132.4j
+- **FIX:** Completed the typed candidate contract for the `rentalOffer` evidence field; empty evidence now rejects rather than remaining review-only.
+- **TEST:** Replaced obsolete owner/contact and weekly/nightly prospect assertions; added room-boundary coverage.
+- **CI:** Enabled provider-secret-free Core CI on every push to main plus manual dispatch.
+- **VERSION:** 132.4j.
+- **PENDING:** Hosted Core CI and Render deploy verification.
+
+## C132 — P132.4i
+- **CHANGE:** Corrected `canton_code`; strict API publication now requires all seven field-evidence records from one retrieved `listing_detail` source page whose final URL equals the listing URL.
+- **CHANGE:** Qualification checks rental evidence anywhere on the fetched page, exact locality, apartment/house, 3.5–5.5 rooms and CHF/month <= 2,000; owner/contact/seasonal metadata are not gates.
+- **CHANGE:** Replaced contradictory normative specs, corrected duplicate decision ID, simplified search UI categories and added owner/contact independence plus room-boundary tests.
+- **VERSION:** 132.4i.
+- **PENDING:** Hosted CI and exact-commit Render verification; no paid provider calls or live search run.
+
+## C132 — P132.4h
+- **CHANGE:** Aligned the positive test's locality quote with exact page evidence; patch metadata synced.
+- **KNOWN:** 13 tests still assert superseded contracts; CI must be rerun.
+
+## C132 — P132.4g
+- **CHANGE:** Corrected the positive detail-page fixture and kept package/lock patch identity aligned.
+- **KNOWN:** 14 legacy-contract test failures remain from superseded result rules.
+
+## C132 — P132.4f
+- **CHANGE:** Fixed the lockfile patch mismatch and the positive rental-gate fixture; 14 other failures remain to classify.
+- **NOT_RUN:** Local test execution; hosted CI pending.
+
+## C132 — P132.4e
+- **CHANGE:** Added `localityId` to the typed search-result card contract; patch 132.4e.
+- **NOT_RUN:** CI/deploy pending.
+
+## C132 — P132.4d
+- **CHANGE:** Corrected regex word-boundary escaping in the explicit rental-title gate; patch 132.4d.
+- **NOT_RUN:** CI/deploy pending.
+
+## C132 — P132.4b
+- **CHANGE:** Aligned the five-condition locality check with the live `immogr_localities.canton_code` schema; patch 132.4b.
+- **NOT_RUN:** CI/deploy pending.
+
+## C132 — P132.4a
+- **CHANGE:** Aligned regression evidence quotes with minimum evidence validation; patch 132.4a.
+- **NOT_RUN:** CI/deploy pending.
+
+## C132 — P132.4
+- **CHANGE:** Enforced five-condition rental admission, removed unverified leads from result cards, and marked historical non-matches rejected; version 132.4.
+- **OBSERVED:** Production listing table contained 64 rows; inspected rows had no normalized room/rent pair, so none could be confirmed as matching.
+- **NOT_RUN:** CI, production migration/deploy, and 41-card-specific live review; DB connector is read-only.
+
+## C132 — P132.3c
+- **CHANGE:** Updated UI snapshot extraction for the four-field card; corrected regression assertion scope.
+- **NOT_RUN:** CI and deployment for this correction.
+
+## C132 — P132.3b
+- **CHANGE:** Aligned legacy UI assertions with the four-field card contract; patch 132.3b.
+- **NOT_RUN:** CI and deployment for this test correction.
+
+## C132 — P132.3a
+- **CHANGE:** Corrected price expression precedence so cards show e.g. CHF 1’850, not currency alone.
+- **NOT_RUN:** CI and deployment for this correction.
+
+## C132 — P132.3
+- **CHANGE:** Reduced ImmoGR result cards to the four requested fields; added additive rooms persistence/API field. Product patch 132.3.
+- **NOT_RUN:** CI, production build, deployment and visual browser verification.
+
+## C132 — P132.2a
+- **CHANGE:** Corrected malformed lockfile patch strings after CI install failure; non-product correction.
+- **NOT_RUN:** CI/deploy verification for this correction.
+
+## C132 — P132.2
+- **CHANGE:** Diagnostics now distinguish deferred provider-free continuation from foreground retries; patch 132.2.
+- **NOT_RUN:** New live UI search; P132.1 CI and deployment were successful.
+
+## C132 — P132.1
+- **CHANGE:** Foreground discovery now makes a bounded first pass; unfinished queues remain checkpointed for provider-free continuation. Version 132.
+- **NOT_RUN:** Core CI, production build, Render deploy and live search validation.
+
+## 2026-11-29 — ImmoGR audit recommendations 1–7
+- **CHANGE:** Discovery lead separation, page/locality admission, locality seeds for ImmoScout24/Newhome/RealAdvisor/UrbanHome, resumable queue checkpoints, cross-search session reuse, provider-free continuation and run diagnostics implemented in source.
+- **NOT_RUN:** post-deploy live search and real-source yield validation. No paid provider calls initiated.
+
+## 2026-11-29 — ImmoGR detail-page extraction and vertical result list (P131.27)
+- **CHANGE:** Catalogues enqueue locality-matched same-host detail URLs within the run page budget; catalogue pages are not extracted as listings. Result cards use one column.
+- **NOT_RUN:** Core CI, production build, Render deployment and live search.
+
+## 2026-11-29 — ImmoGR direct-first discovery (P131.26)
+- **CHANGE:** Added bounded direct polling of selected source homepages before Serper and Gemini; preserved partial leads and returned diagnosable empty results.
+- **NOT_RUN:** Core CI, production build, hosted deployment, and live search result verification.
+
+## 2026-11-29 — ImmoGR run-linked tablet UI snapshot (P131.25)
+- **CHANGE:** Added immogr_ui_snapshots, authenticated run-scoped write/read endpoints, and client capture after page-acquisition completion. Snapshot is bounded to 48 KB and stores structured viewport/layout metadata and visible card geometry only.
+- **LIMITATION:** Browser-side capture does not produce a physical Android screenshot; the snapshot explicitly records that no screenshot was captured.
+- **NOT_RUN:** Core tests, production build, hosted CI, database migration on Render, and live Android tablet verification.
+
+## 2026-11-29 — Unified locality selection and authorized Core CI (P131.24)
+- **CHANGE:** Removed locality group labels from the manual selector; the collapsed checkbox menu continues to expose all 45 targets. KeepAlive unchanged.
+- **NOT_RUN:** Core CI, full tests/build and browser/mobile smoke pending workflow activation.
+
+## 2026-11-29 — Automation shutdown regression guard (P131.23b)
+- **OBSERVED:** Render workspace inventory contains one web service (`immogr`), no Render Workflows, and no additional services/cron jobs in the accessible workspace. ImmoGR service is live; `autoDeploy=yes` remains enabled.
+- **OBSERVED:** Repository workflow inventory contains four YAML workflows; all are manual-dispatch only. The only repository `schedule:` match is weekly Dependabot dependency updates, not a provider-consuming workflow.
+- **CHANGE:** Added a regression test requiring every workflow's only top-level trigger to be `workflow_dispatch`.
+- **NOT_RUN / NOT_VERIFIABLE:** External `biforge-control` GitHub App or Render service outside the accessible workspace; cannot assert that external bot commits are disabled. Render service auto-deploy setting cannot be changed with the available Render actions. Tests/build/CI not run.
+
+## 2026-11-29 — Retired property-search cleanup and workflow shutdown
+- **CHANGE:** Removed legacy executable property-search files and database migration files 020–030; preserved historical diagnostic run reports and the archived log ZIP. Removed stale runtime/UI/API references and refreshed generated inventories.
+- **CHANGE:** GitHub workflows are manual-dispatch only; no push, pull-request, or schedule triggers remain in the workflow definitions.
+- **DATABASE:** Existing legacy tables were not queried, changed, or dropped.
+- **NOT_RUN:** Local tests/build, hosted CI, production deploy, and Render auto-deploy disablement. Render service metadata still reported `autoDeploy=yes` at inspection time.
+
+## 2026-11-27 — ImmoGR candidate and local research cards
+- **CHANGE:** Discovery now renders category-aware unverified candidate cards; locally imported pages preview editable human-observed facts and saved notes render as research cards. Added category persistence migration 036.
+- **NOT_RUN:** CI, migration 036 on production PostgreSQL, browser/mobile smoke, live user-value validation and production deploy.
+
+## 2026-11-27 — Production startup migration ordering
+- **OBSERVED:** Render build succeeded but app exited because jobs was missing; schema_migrations was absent, confirming the migration runner never started.
+- **CHANGE:** Startup now loads dotenv before environment validation and migration, then starts the server only after migrations succeed.
+- **NOT_RUN:** CI and production deploy verification pending.
+
+## 2026-11-27 — Local JSON-LD extraction
+- **CI PASS:** run `45991635659`, commit `acd1629cea85b466f17cf8fbe99ac8ce46ea9866`; verification DAG success, secret scan success and evidence gate success.
+- **CHANGE:** `src/immogr/local-schema.ts` parses local `application/ld+json` blocks into editable candidate facts. The Owner must review every suggestion; unknowns remain unknown. Manual capture resets when changing source.
+- **NOT_RUN:** live production PostgreSQL migration, authenticated browser/mobile end-to-end smoke, scanned-image OCR and production deploy verification.
+
+## 2026-11-27 — Complete 29-source navigation
+- **CHANGE:** All 29 source registry entries now include verified HTTPS homepage links; the manual research UI exposes the direct source-homepage action for every source.
+- **TEST:** Added an exact 29/29 HTTPS homepage assertion. CI run to be verified after this commit.
+
+## 2026-11-27 — ImmoGR CI recovery and WP2 local import
+- **CI PASS:** run `45990529842`, commit `8441df5397bdcdded7d3d66b355a851eb6707519`; verification DAG 18 PASS, 0 FAIL, 0 TIMEOUT, 0 BLOCKED, 0 policy skips. `lint:copy` and `test:core` passed; secret scan passed; evidence gate passed.
+- **CHANGE:** manual research UI now has verified source homepage links for 26 sources and client-side extraction for HTML/HTM/TXT/MD/PDF/DOCX/XLSX/PPTX/CSV/TSV/JSON. The original file is not uploaded; selected notes are saved explicitly.
+- **NOT_RUN:** live PostgreSQL migration 034, authenticated browser/mobile end-to-end smoke, OCR for scanned images, and production deploy verification.
+
+## 2026-11-27 — ImmoGR WP2 activation
+- **CHANGE:** UI/API now report `WP2_MANUAL_RESEARCH`; manual capture exposes all 44 target localities independently of discovery filters.
+- **NOT_RUN:** CI/typecheck, migration 034 on PostgreSQL, browser smoke and deployment verification.
+
+## 2026-11-27 — ImmoGR notebook follow-up
+- **CHANGE:** Notebook routes now fail closed without app authentication; source-specific saved-note history is visible in the UI.
+- **NOT_RUN:** CI, typecheck, live migration, browser smoke and deployment verification.
+
+## 2026-11-27 — ImmoGR personal research notebook
+- **CHANGE:** Added source registry API, manual capture UI/API, browser-side local HTML/HTM/TXT extraction (5 MB cap), and `immogr_manual_reviews` migration 034; Owner clarified private local-copy processing scope.
+- **NOT_RUN:** Typecheck, test suite, migration against live PostgreSQL, browser/mobile smoke, hosted CI and production deploy verification.
+
+## 2026-11-27 — ImmoGR owner-defined locality scope
+- **CHANGE:** Added 22+22 exact locality groups, browser-persisted group selection, locality-only discovery validation, CSV authority, and additive migration 033; retired the municipality priority sheet/runtime catalogue.
+- **NOT_RUN:** Local/hosted tests, exact-commit Render deployment, and production migration 033.
+
+## 2026-11-27 — ImmoFinder decommission and ImmoGR WP1 foundation
+- **CHANGE:** ImmoFinder manual/scheduled execution and production routes have been retired; old code/data remain read-only archive. ImmoGR receives an isolated namespace and sole active property-search authority.
+- **OBSERVED:** Render service bf is configured for auto-deploy from main; exact-commit deployment and CI must be verified after this change.
+
+---
+
+> **Property-search status — owner decision 2026-11-27:** ImmoFinder is permanently retired and must not be run, developed, or used. Any ImmoFinder material below is historical archive only: it is not a current requirement, roadmap, technical instruction, or source of decisions. ImmoGR is the sole active property-search project; its current authority is the docs/IMMOGR_*.md document set.
+
+## P131.9 production run d13257a3 — below acceptance
+- **OBSERVED:** Completed production run: 9 index pages, 87 candidates, 19 fetched detail pages, 2 kept, 0 new, 2 updated, 0 Serper calls, 2 Gemini calls, 0 infra failures. HappyHoliday 90 hits/62 candidates/12 fetched/0 kept; Ferienhausmiete 69 hits/25 candidates/7 fetched/2 kept; Flatfox index 1/hits 0; remaining portals 0 queries. Rejections: locality mismatch 28, below rooms 9, no contact route 6, unknown rooms 1, agency 1.
+- **OBSERVED:** Preview showed 8 kept=true rows while authoritative counts.kept=2 because no-contact-route rejection did not update preview. Diagnostics endpoint returns only completed reports and has no result.status; CI's terminal-status poll therefore waits forever.
+- **INFERRED:** Serper not invoked (0 calls), likely SERPER_API_KEY absent/disabled. Direct source run produced no new records.
+- **CHANGE PLANNED:** Fix preview rejection state, add accepted L1/L2/provider-availability counters, use counts.kept for CI threshold, poll completed diagnostics by runId only. Do not relax contact, locality or room gates.
+- **NOT_RUN:** post-fix run with Serper, >=3 accepted unique records, owner review and actual billing spend.
+
+## P131.9 live acceptance deployment gate
+- **OBSERVED:** A generic production health HTTP 200 can come from the previous Render revision while the new commit is still deploying; it is not sufficient release identity evidence.
+- **CHANGE PLANNED:** Gate the live job on `/health.commit == GITHUB_SHA[0:7]` before posting `manualRun:true`.
+- **NOT_RUN:** post-fix CI, exact-commit health match, production search, provider calls and leads.
+
+## P131.9 live trigger correction implemented
+- **CHANGE:** Secret-authenticated automation may request `manualRun:true` to run as manual; secret calls without this flag remain schedule ticks. The CI live job now sends the flag and still requires 202 + runId. Scheduler remains `manual`.
+- **NOT_RUN:** post-fix CI/live job, provider calls, accepted L1/L2 records and owner review.
+
+## P131.9 live trigger — schedule/manual auth mismatch
+- **OBSERVED:** Core CI #45867166358: Verification DAG SUCCESS. Production `/health` HTTP 200. The CI live job POST received HTTP 200 `{success:true, skipped:manual_only}`; Render logs show the secret-auth request was classified as `trigger=schedule` and skipped because schedule mode is manual. No runId, no search execution, no provider spend.
+- **CHANGE PLANNED:** Distinguish secret-authorized manual automation (`manualRun:true`) from schedule ticks; update the CI request and route contract tests.
+- **NOT_RUN:** actual production search, provider availability/calls, quality leads and owner review.
+
+## P131.9 follow-up — 962a00b CI evidence
+- **OBSERVED:** Core CI #45865962339 on d5abb14 SUCCESS. Core CI #45866668380 on 962a00b failed one test-only contract: it still read the deleted `.github/workflows/immofinder-test-search.yml`. The conditional live job was correctly skipped because its `needs: check-and-build` dependency failed.
+- **CHANGE:** Update the contract test to assert the new `ci.yml` live-acceptance job, explicit commit marker, production service URL, run secret and removal of the old workflow.
+- **NOT_RUN:** live production run via the new CI job.
+
+## P131.9 — Technical CI green, live acceptance pending
+- **OBSERVED:** Core CI #45865962339 on d5abb14 SUCCESS. Render deploy `dep-dc46hmq9lscs73dukgn0` LIVE. The issue-comment live-run workflow did not execute from the connector-created comment and has zero-job push failures.
+- **CHANGE PLANNED:** Replace it with a bounded live acceptance job in Core CI, gated by an explicit commit marker and dependent on Core CI success. Report only sanitized listing evidence, result counts and actual provider-call counters.
+- **NOT_RUN:** post-change live run, >=3 unique L1/L2 leads, owner review and actual billing spend.
+
+## P131.9 follow-up — 4bb7de3 CI evidence
+- **OBSERVED:** Core CI #45865555998 passed all checks except the Flatfox owner-name assertion: parser returned `Herr Max Muster Kontaktformular` instead of `Herr Max Muster`. The Swiss `3 ½ Zimmer` parser regression passed. Production build for 4bb7de3 succeeded; deployment is rolling out.
+- **CHANGE:** Add a negative stop-token boundary for contact-page chrome in owner-name extraction; retain exact page-grounded name extraction.
+- **NOT_RUN:** CI on this correction and live production search.
+
+## P131.9 follow-up — 316b476 CI evidence
+- **OBSERVED:** Core CI #45865131559 passed all checks except one `test:core` assertion: Flatfox's fetched detail had one candidate and one successful detail fetch, but classifier returned `rooms_unknown` for the Swiss half-room form `3 ½ Zimmer`. Other live adapter tests (HappyHoliday, Anibis SERP-only, dry-run, Gemini) passed.
+- **CHANGE:** Extend the production room regex to accept whitespace before `½`; add an explicit classifier regression test. Remove the conditional from the workflow's push no-op so it always has a successful non-production job.
+- **NOT_RUN:** CI on this correction and live production search.
+
+## P131.9 follow-up — 6afd6a0 CI evidence
+- **OBSERVED:** Core CI #45864768627: docs-integrity passed; test:core failed on two undefined test imports, one test's missing fetched binding and a default source-toggle assertion. The Anibis SERP-only test passed. Render build for 6afd6a0 succeeded; deploy is in progress.
+- **CHANGE:** Add explicit test imports and local diagnostics, correct the dry-run binding and default source-count expectation; make the production-run workflow's push event a successful no-op.
+- **NOT_RUN:** CI on this correction and live production source search.
+
+## P131.9 follow-up — bcfb7f9 CI and production deployment
+- **OBSERVED:** Render deploy `dep-dc46a58ae00c73d9km40` is LIVE; build and server TypeScript compilation succeeded, 30 DB migrations were already applied. Core CI #45863548736: 16/18 checks PASS; docs-integrity and test:core FAIL. Exact failures are recorded in the run log; do not report CI green.
+- **CHANGE:** restore canonical docs sections, correct canonical URL fixtures and SERP-only Anibis test, detect natural-language seeker intent, and expose provider-call counts for live diagnostics.
+- **NOT_RUN:** CI on the follow-up commit and live production search.
+
+## P131.9 — C131 source-first CI and recovery retirement
+- **OBSERVED:** #45862026277 on d8aa670: 15 ImmoFinder failures; 17 other DAG stages passed. Render `bf` is auto-deploy-on-push from `main`.
+- **CHANGE:** align current category tests to the production source-first path; remove automated legacy-search payload restoration and backup artifacts.
+- **NOT_RUN:** post-change CI, live source workflow, production health identity, provider spend and >=3 owner-reviewed leads.
+
+## P131.8w — ImmoFinder audit and CI reconciliation
+- **OBSERVED:** Core CI run 45857907223 failed at 5875c9a on a stale Davos assertion and lock patch mismatch; both are corrected on main @ d8298f1.
+- **CHANGE:** Reconciled module, architecture, API, test and user-value status; patch/lock/repair stamps aligned to 131.8w.
+- **NOT_RUN:** hosted CI on d8298f1 and this commit; P131.8v deployment, provider spend, post-change yield and owner review.
+
+## P131.8v — Bounded discovery and owner-evidence assist
+- Live runner adds rotating Serper discovery for Flatfox, Anibis and Tutti. Six communes are selected per run from the persisted full 121-locality scope; at most 18 queries/run with a minimum 3s interval. Only detail URLs passing the portal allowlist and configured detail pattern are fetched.
+- Gemini LIGHT review is limited to 3 borderline L1 candidates/run, only when an actionable contact route already exists. An L2 promotion requires an exact quote present in the fetched page and a deterministic private-owner phrase check.
+- Estimated maximum per-run provider cost: $0.018 Serper + $0.006 Gemini = $0.024. This is a configured estimate, not an observed charge. Schedule and notifications remain off.
+- **Deployment/live result:** PENDING. **Yield acceptance:** OPEN until at least 3 unique L1/L2 listings are reviewed. **Hosted Core CI:** NOT_CONFIRMED; no workflow status is available through the current connector.
+
+## P131.8u — Actionable evidence gate and pilot revalidation
+- Earlier live runs exposed weak rows: 14 cards were visible but included title/navigation-only HappyHoliday shells, placeholder phone numbers and wrong locality/room counts. These are not counted as quality leads.
+- P131.8u hides all exploratory rows pending fresh fetch, clears their seen-cache, and only allows recovery when the new detail passes classifier and write-time hard gates. The new pipeline also requires an actionable direct or platform contact route.
+- Added named-host extraction, platform enquiry/contact-details recognition, parsed price/currency storage and UI display; fixed "Schlafzimmer" being parsed as total rooms; added Flatfox direct rental adapter.
+- Active sources: HappyHoliday, Ferienhausmiete, Flatfox. Anibis/Tutti and all unsupported legacy/paid sources disabled. Serper/LLM/Jina calls remain 0; local browser fallback capped at 3 pages/run.
+- Render `KEEP_ALIVE=false` confirmed in production logs; schedule manual and delivery off.
+- **P131.8u live revalidation:** PENDING after deploy. **Hosted Core CI:** NOT_CONFIRMED; GitHub status connector returns no check statuses. Do not mark WP5 acceptance complete yet.
+
+## P131.8t — Flatfox source expansion
+- Added Flatfox direct rental index/detail adapter, price/rooms/advertiser parsing and host allowlist. Active direct sources are now HappyHoliday, Ferienhausmiete and Flatfox; Anibis/Tutti paused after 403.
+- Manual-only, no delivery, no Serper/LLM/Jina. Local Chromium cap 3 renders/run on allowlisted hosts only.
+- **Flatfox live pilot:** NOT_RUN at report time. **Second full-canton revalidation run:** pending. **Hosted Core CI:** NOT_CONFIRMED; connector reports no check statuses.
+
+## P131.8s — Production quality correction
+- **P131.8r live run:** 87 candidates, 24 detail fetches, 16 rows written hidden by write-time quality rules; 0 visible verified leads. HappyHoliday 12/12 classifier-kept but hidden by quality repair (holiday/locality/room reasons); Ferienhausmiete 4/4 classifier-kept but hidden (three false seeker flags, one agency/list page). Anibis and Tutti both HTTP 403; no detail fetches. Estimated paid-provider cost: $0.00.
+- Reviewed records exposed locality substring errors (Solavers/Avers, Haus Katrin/Trin, Tga Davos Nord/Savognin), Swiss half-room parsing and a placeholder phone number. No bad rows were presented as visible leads.
+- P131.8s fixes token-aware locality in both classifiers and write-time gates, prioritizes description locality, parses 2 1/2 and 4 1/2 rooms, requires substantive page detail, rejects agency listings and placeholder numbers, and removes the generic seeker-nav false positive.
+- HappyHoliday/Flatfox short pages can use at most 3 local Chromium renders per run; only those two hosts are allowlisted. Fresh defaults and migration enable only HappyHoliday/Ferienhausmiete/Flatfox; Serper, LLM, Jina, recurring schedules and all notifications remain disabled. Anibis/Tutti paused after 403.
+- **Second live run:** NOT_RUN at report time. **Hosted Core CI:** NOT_CONFIRMED; GitHub status connector returned no check statuses. Render build/TypeScript succeeded for P131.8r.
+
+## P131.8r — Full-canton source expansion
+- Configured all 100 official Graubünden municipalities (14.09.2026 list) plus 19 locality aliases. Saved production settings are migrated once to full scope, 2+ rooms, all configured sources enabled, manual schedule and delivery disabled.
+- Fixed locality matching for Swiss postcode commas, hyphenated Zimmer labels and broad false agency matches. Paid search/LLM/Jina/browser fallback remains off.
+- Production deployment, real source fetchability, accepted lead yield, hosted CI: NOT_RUN at report time.
+
+## P131.8q — Source-first production path (EXPERIMENT)
+- Added bounded live runner in `server/immofinder/live.ts`; production route now uses it. Only direct HappyHoliday/Ferienhausmiete source adapters; no Serper, LLM, Jina or browser fallback. Strict fetched-page evidence, locality/rooms/agency/seeker gates; max 12 detail fetches and 180s/run; recent results cached and blocked sources stopped early.
+- Runtime GitHub commits disabled; DB/Render logs remain. Diagnostics/health Actions manual-only; health commits use `[skip render] [skip ci]`. Idle worker polling reduced to 15s. Production deployment and CI/user-value: NOT_RUN at report time.
+
+## P131.8p — Preflight immutability
+- **OBSERVED in source:** Preflight patched `immofinderRepair.ts` and invoked a test-restoration script. Both mutations removed; regression guard added. Hosted CI: NOT_RUN.
+
+## P131.8o — Single roadmap
+- **CHANGE:** `docs/ROADMAP_C131.md` retired from the allowlists; `ROADMAP.md` is the only roadmap.
+- **NOT_RUN:** hosted CI after the manual deletion.
+
+## P131.8n — Roadmap consolidation
+- **CHANGE:** C131 log and ordered quality plan recorded in `ROADMAP.md`; version metadata 131.8n.
+- **NOT_RUN:** hosted CI for 131.8j–131.8n; Render commit identity; live yield (last short tests: 0 kept).
+
+## P131.8m — SERP pipelining
+- **OBSERVED:** run `d470cbb4`: 12/17 queries, 0 kept; resolve latency fixed 15-23 s per goto query; P131.8l parallel resolve not confirmed as cause of the gain.
+- **CHANGE:** next Serper call prefetched during candidate processing.
+- **NOT_RUN:** live re-measure; hosted CI.
+
+## P131.8l — Parallel Serper resolve
+- **OBSERVED:** run `b8e86208` (c78fa4e): resolve ≈93 s of 142.6 s, 8/17 queries, 0 kept; HappyHoliday 82/82 geo skips, no early stop.
+- **CHANGE:** per-row parallel `/resolve`.
+- **NOT_RUN:** live re-measure; hosted CI.
+
+## P131.8k — Early-stop streak excludes prefetch geo skips
+- **OBSERVED:** HappyHoliday 738 candidates / 20 fetched / 0 kept over 4 runs; early stop after 14 skips.
+- **CHANGE:** URL/title geo skips no longer count toward `consecutiveBad`.
+- **NOT_RUN:** live yield change; hosted CI.
+
+## C131 state snapshot (docs only)
+- **OBSERVED:** WP0 done; WP1-WP4 partial; WP5-WP7 not started; new engine under `server/immofinder/` exists but legacy is live.
+- **CHANGE:** roadmap status and open-work list recorded in `docs/ROADMAP_C131.md`.
+- **NOT_RUN:** hosted CI and production deploy identity on main @ 0413898.
+
+## CURRENT EVIDENCE NOTE
+Evidence is run-scoped and labelled OBSERVED / INFERRED / NOT_RUN. Hosted CI, live search yield and owner review are reported separately from local unit results.
+
+## Evidence boundary
+This report records implementation and verification state only. It does not assign the next session task and does not claim user value from green unit tests alone.
+
+## P131.8g — Source-first HappyHoliday pilot
+- **OBSERVED:** index `happyholiday.ch/area/graubuenden/` → 25 unique detail URLs; 6 fetched; new engine kept 4 (2× L2 private+direct Lenzerheide, 2× L1). Seeker false-positive from «suchen/Suche» chrome fixed.
+- **CHANGE:** tighter SEEKER_RE; `scripts/immofinder-source-pilot.mjs`; patch 131.8g.
+- **NOT_RUN:** hosted Core CI green on this head; production deploy; Serper-backed discovery.
+
+## P131.8d — Preflight exception for server/immofinder/
+- **OBSERVED:** test:models flagged WP3 paths as nested folders.
+- **CHANGE:** allow server/immofinder and sources; delete empty placeholder.
+
+## 2026-11-27 — ImmoGR WP2 scope and manual research decision
+- **CHANGE:** Documented all-29-source manual research regardless of automation status; separated manual observations from fetched pages; specified user-initiated review/capture, provenance, evidence and access boundaries. Added AGENTS owner-confirmed rule-amendment process.
+- **NOT_RUN:** Manual inspection of 29 sources, five-page samples, implementation tests, CI for this commit, and production deployment verification.
