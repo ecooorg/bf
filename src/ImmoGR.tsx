@@ -101,11 +101,11 @@ export default function ImmoGR() {
       <section data-testid="immogr-search" style={{ ...panelStyle, background: 'linear-gradient(135deg,#10243a,#0b192a)', marginBottom: 24 }}>
         <h2 style={{ margin: '0 0 8px', fontSize: 23 }}>Поиск непосредственно по источникам</h2>
         <p style={{ color: '#b7c8db', lineHeight: 1.55, margin: '0 0 18px' }}>
-          Агент начинает с независимого реестра каталогов и публичных источников, самостоятельно раскрывает найденные каталоги и переходит к страницам объектов. Реестр источниковные названия и URL объектов не участвуют в поиске.
+          Агент начинает с независимого реестра каталогов и публичных источников, самостоятельно раскрывает найденные каталоги и переходит к страницам объектов. Эталонные названия и URL объектов не участвуют в поиске.
           Цена, период аренды и количество комнат не являются фильтрами обнаружения.
         </p>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(160px,1fr))', gap: 10, marginBottom: 18 }}>
-          <div style={panelStyle}><div style={{ color: '#9aadc5', fontSize: 12 }}>Эталон</div><strong style={{ fontSize: 22 }}>Реестр источников</strong></div>
+          <div style={panelStyle}><div style={{ color: '#9aadc5', fontSize: 12 }} >Стартовые источники</div><strong style={{ fontSize: 22 }}>Публичные каталоги</strong></div>
           <div style={panelStyle}><div style={{ color: '#9aadc5', fontSize: 12 }}>Источники</div><strong style={{ fontSize: 22 }}>Каталоги и публичные страницы</strong></div>
           <div style={panelStyle}><div style={{ color: '#9aadc5', fontSize: 12 }}>Старый поиск</div><strong style={{ fontSize: 22 }}>Отключён</strong></div>
         </div>
