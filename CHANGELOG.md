@@ -1,3 +1,6 @@
+## C132 — P132.4p: align database qualification-state constraint
+- Added the missing `qualified_candidate` state to the database CHECK constraint; without it, valid strict-gate candidates could fail at persistence even after passing extraction.
+
 ## C132 — P132.4o: make historical discovery archival FK-safe
 - Legacy snapshot leads are copied to the unverified discovery queue; the original placeholder listing rows are marked rejected rather than deleted, preserving foreign-key audit history.
 

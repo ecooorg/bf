@@ -396,6 +396,13 @@ test('ImmoGR migration backfills historical rental cards from UI snapshots witho
   assert.match(migration, /on conflict \(canonical_url\)/);
 });
 
+test('qualification-state schema permits the strict qualified_candidate publication state',()=>{
+ const sql=read('migrations/057_immogr_qualification_state_contract.sql');
+ assert.match(sql,/DROP CONSTRAINT IF EXISTS immogr_listings_qualification_state_check/);
+ assert.match(sql,/qualified_candidate/);
+ assert.match(sql,/rejected/);
+});
+
 test('legacy snapshot backfills are archived as discovery leads, never published listing rows',()=>{
  const sql=read('migrations/056_immogr_archive_snapshot_backfills.sql');
  assert.match(sql,/INSERT INTO immogr_discovery_leads/);

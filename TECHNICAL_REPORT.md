@@ -1,3 +1,9 @@
+## C132 — P132.4p
+- **SCHEMA FIX:** Migration 057 extends `immogr_listings.qualification_state` CHECK to allow `qualified_candidate`, the exact state used by the strict normalizer and public result query.
+- **TEST:** Added migration contract regression coverage.
+- **VERSION:** 132.4p.
+- **PENDING:** CI and Render deploy/migration verification.
+
 ## C132 — P132.4o
 - **MIGRATION:** Historical snapshot imports are copied to `immogr_discovery_leads` as unverified leads; source placeholder rows are marked rejected (not deleted) to preserve event/review foreign-key history. Invalid locality IDs are nulled before insert.
 - **VERSION:** 132.4o.
