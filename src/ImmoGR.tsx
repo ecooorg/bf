@@ -3,7 +3,7 @@ import { extractSchemaFactsFromJsonLd, normalizeLocalityLabel } from './immogr/l
 import { inspectLocalHtmlDocument, type LocalPageInspection } from './immogr/local-page-inspector.ts';
 import { downloadAllLogs } from './allLogs.ts';
 type ImmoGRStatus = { product: string; stage: string; liveDiscoveryEnabled: boolean; liveSearchEnabled: boolean; listingQualificationEnabled: boolean; message: string; resultCategories: string[]; urlContextConfigured?: boolean; remotePageAcquisitionEnabled?: boolean };
-type DiscoveryLead = { title: string; url: string; host: string; snippet?: string; verification: string; freshness?: string; lastCheckedAt?: string | null; availabilityState?: string; locality?: string | null; propertyType?: string; priceAmount?: number | null; currency?: string | null; pricePeriod?: string; ownerClass?: string; qualification?: string; confidence?: string; sourceName?: string; evidence?: Array<{ field: string; quote: string }> };
+type DiscoveryLead = { title: string; url: string; host: string; snippet?: string; verification: string; freshness?: string; lastCheckedAt?: string | null; availabilityState?: string; locality?: string | null; propertyType?: string; priceAmount?: number | null; rooms?: number | null; currency?: string | null; pricePeriod?: string; ownerClass?: string; qualification?: string; confidence?: string; sourceName?: string; evidence?: Array<{ field: string; quote: string }> };
 type LocalityOption = { id: string; name: string; canton: 'GR'; group: 0 | 1 | 2 };
 type GroupMode = 'group1' | 'group2' | 'both' | 'chur';
 type ManualSource = { id: string; name: string; category: string; ownerSignal: string; homepageUrl?: string };
@@ -548,15 +548,12 @@ export default function ImmoGR() {
       {searched && leads.length === 0 && !searching && <div className="immogr-empty-state"><h3>No listings found yet</h3><p>Try a broader search phrase or include more localities and sources.</p></div>}
       {searched && searchError && leads.length > 0 && <p className="immogr-friendly-error" role="status">Some parts of the search did not finish. The {leads.length} listings already found are still shown below.</p>}
       {leads.length > 0 && <div className="immogr-lead-list" data-testid="immogr-candidate-cards">{leads.map((lead) => <article className="immogr-lead-card" key={lead.url}>
-        <div className="immogr-listing-main"><div className="immogr-listing-copy">
-          <span className={lead.qualification === 'qualified_candidate' ? 'immogr-card-badge immogr-badge-good' : 'immogr-card-badge'}>{lead.qualification === 'qualified_candidate' ? 'Matches your search' : 'Details to check'}</span>
-          <h3><a href={lead.url} target="_blank" rel="noopener noreferrer">{lead.title || lead.host}</a></h3>
-          <p className="immogr-listing-location">{lead.locality || 'Location not confirmed'} · {lead.propertyType && lead.propertyType !== 'unknown' ? lead.propertyType : 'Property type not confirmed'}</p>
-          {lead.snippet && <p className="immogr-listing-snippet">{lead.snippet}</p>}
-          <div className="immogr-listing-tags"><span>{lead.ownerClass === 'private_owner' ? 'Private owner' : lead.ownerClass === 'agency' ? 'Agency' : 'Advertiser not confirmed'}</span><span>{lead.freshness === 'fresh' ? 'Recently checked' : lead.freshness === 'stale' ? 'Needs an update' : 'Not checked yet'}</span></div>
-        </div><div className="immogr-listing-price">{lead.priceAmount != null ? <><strong>{lead.currency || 'CHF'} {lead.priceAmount.toLocaleString()}</strong><span>/ {lead.pricePeriod === 'month' ? 'month' : lead.pricePeriod || 'period not stated'}</span></> : <><strong>Price unknown</strong><span>Open listing to check</span></>}</div></div>
-        <div className="immogr-listing-footer"><span>{lead.sourceName || lead.host}{lead.availabilityState === 'observed' ? ' · Availability stated' : ''}</span><a href={lead.url} target="_blank" rel="noopener noreferrer">View original listing ↗</a></div>
-        {(lead.evidence?.length || lead.confidence || lead.availabilityState) && <details className="immogr-listing-evidence"><summary>What we know about this listing</summary><p>Availability: {lead.availabilityState === 'unavailable' ? 'Source page unavailable' : lead.availabilityState === 'observed' ? 'Mentioned on the source page' : 'Not confirmed'} · Data confidence: {lead.confidence || 'Not assessed'}</p>{lead.evidence?.slice(0,3).map((item,index) => <p key={index}><strong>{item.field}:</strong> “{item.quote}”</p>)}</details>}
+        <div className="immogr-listing-facts" style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
+          <span>{lead.locality || '—'}</span>
+          <span>{lead.priceAmount != null ? lead.currency || 'CHF' + ' ' + lead.priceAmount.toLocaleString('de-CH', { maximumFractionDigits: 2 }) : '—'}</span>
+          <span>{lead.rooms != null ? lead.rooms.toLocaleString('de-CH') + ' rooms' : '—'}</span>
+        </div>
+        <a href={lead.url} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', marginTop: 10 }}>Open listing ↗</a>
       </article>)}</div>}
       {searching && <p className="immogr-search-progress" role="status">New results will appear here as they are discovered.</p>}
       {liveRunEvents.length > 0 && <details className="immogr-technical-details" data-testid="immogr-live-event-journal"><summary>Search activity · {liveRunEvents.length} updates</summary><ol>{liveRunEvents.map((event,index) => <li key={event.id || index}><strong>{event.eventType.replaceAll('_',' ')}</strong>{event.payload?.sourceName ? ' · ' + String(event.payload.sourceName) : ''}{event.payload?.reason ? ' · ' + String(event.payload.reason) : ''}{event.payload?.candidateCount != null ? ' · ' + String(event.payload.candidateCount) + ' listings' : ''}</li>)}</ol></details>}

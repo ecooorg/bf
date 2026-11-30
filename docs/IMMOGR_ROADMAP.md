@@ -1,6 +1,11 @@
 # ImmoGR — Engineering Roadmap
 
 ## C132 — Live testing (in progress)
+- **P132.3:** Minimal result cards: locality, price, room count, original listing link only. Room count is persisted and returned by the listings API.
+- **ACCEPTANCE OPEN:** Owner-triggered live search; confirm cards have exactly four fields and no catalogue pages are presented as property listings.
+
+
+## C132 — Live testing (in progress)
 - **P132.1 DEPLOYED:** Foreground discovery makes one bounded attempt per selected source (16 concurrent workers); unfinished queues resume in the provider-free background worker.
 - **P132.2:** Diagnostics explicitly report deferred continuation, not a foreground retry budget.
 - **ACCEPTANCE OPEN:** Owner-triggered production search must show partial results without `502`; verify continued queue progress and persisted new leads. No paid provider calls are part of this validation.

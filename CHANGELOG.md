@@ -1,3 +1,7 @@
+## C132 — P132.3: minimal listing cards
+- Result cards now contain exactly locality, price, room count and the original listing link; removed title, snippets, property type, advertiser, freshness, status and evidence from cards.
+- Persist and return the already-extracted room count through PostgreSQL and the listings API.
+
 ## C132 — P132.2a: lock metadata correction
 - Correct malformed package-lock patch metadata from P132.2; no runtime behavior change.
 

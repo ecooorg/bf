@@ -1,3 +1,7 @@
+## C132 — P132.3
+- **CHANGE:** Reduced ImmoGR result cards to the four requested fields; added additive rooms persistence/API field. Product patch 132.3.
+- **NOT_RUN:** CI, production build, deployment and visual browser verification.
+
 ## C132 — P132.2a
 - **CHANGE:** Corrected malformed lockfile patch strings after CI install failure; non-product correction.
 - **NOT_RUN:** CI/deploy verification for this correction.

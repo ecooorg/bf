@@ -436,3 +436,19 @@ test('discovery evidence migration is additive and keeps snippets unverified',()
 
 
 test('per-source crawl outcome migration persists structured last attempt',()=>{const sql=read('migrations/049_immogr_source_outcomes.sql');assert.match(sql,/ADD COLUMN IF NOT EXISTS last_outcome jsonb/);});
+
+
+test('ImmoGR result cards show only locality, price, rooms and the original listing link',()=>{
+ const ui=read('src/ImmoGR.tsx');
+ const card=ui.slice(ui.indexOf('data-testid="immogr-candidate-cards"'),ui.indexOf('{searching && <p className="immogr-search-progress"'));
+ assert.match(ui,/rooms\?: number \| null/);
+ assert.match(card,/lead\.locality \|\| '—'/);
+ assert.match(card,/lead\.priceAmount != null/);
+ assert.match(card,/lead\.rooms != null/);
+ assert.match(card,/Open listing ↗/);
+ assert.doesNotMatch(card,/lead\.title|lead\.snippet|lead\.ownerClass|lead\.freshness|lead\.sourceName|lead\.evidence|lead\.propertyType|What we know about this listing|Price unknown|Details to check/);
+ const routes=read('server/immogr/index.ts');
+ assert.match(routes,/l\.rooms AS rooms/);
+ assert.match(routes,/rooms=COALESCE\(\$11,rooms\)/);
+ assert.match(routes,/rooms=COALESCE\(EXCLUDED\.rooms,immogr_listings\.rooms\)/);
+});
