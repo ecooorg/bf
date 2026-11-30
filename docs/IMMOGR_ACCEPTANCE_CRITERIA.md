@@ -2,7 +2,13 @@
 
 # ImmoGR — Acceptance Criteria
 
-## A. Search-result admission (all mandatory)
+## A0. Source discovery observation (separate from qualification)
+
+A publicly retrieved accommodation or rental page may be reported as a discovery observation when its source URL is registered and the page is successfully fetched under the public-access rules. Discovery observations MUST preserve unknown values. Missing monthly price, room count, rental term, availability, or owner identity is not a reason to hide the source observation.
+
+For the Tschiertschen benchmark, the source-first manifest is a list of retrieval targets, not preloaded results. A target counts as observed only after a successful live fetch in the current run. Report every source URL outcome, including blocked, failed and unsupported PDF targets. Never count the benchmark title or expected facts as a discovered result.
+
+## A. Long-term rental qualification (all mandatory; not a discovery gate)
 A Search Result is admitted only if its own successfully fetched public detail page proves:
 - apartment or house;
 - explicitly offered for rent;
