@@ -1,3 +1,8 @@
+## C132 — P132.4k
+- **CHANGE:** Deterministic text, microdata and structured-data extraction now emits an exact page quote and boolean for the rental-offer fact required by the strict result gate.
+- **VERSION:** 132.4k.
+- **PENDING:** Core CI and Render build/deploy verification.
+
 ## C132 — P132.4j
 - **FIX:** Completed the typed candidate contract for the `rentalOffer` evidence field; empty evidence now rejects rather than remaining review-only.
 - **TEST:** Replaced obsolete owner/contact and weekly/nightly prospect assertions; added room-boundary coverage.

@@ -1,3 +1,6 @@
+## C132 — P132.4k: deterministic rental-offer evidence
+- Added a page-grounded `rentalOffer` evidence quote to visible-text, microdata and JSON-LD extraction so deterministic candidates can satisfy the same five-fact gate without relying on owner/contact metadata.
+
 ## C132 — P132.4j: close type contract and run Core CI on push
 - Added the missing `rentalOffer` value to normalized candidate output, made empty-evidence candidates fail closed, aligned regression tests with the five-condition rule and enabled the authorized Core CI on main pushes.
 

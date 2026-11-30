@@ -45,6 +45,7 @@ function textCandidate(page: ParsedHtmlPage, pageUrl: string, localities: string
   const rent = /(?:CHF|Fr\.?|EUR|€)\s*([0-9][0-9'’.,\s]{0,12})\s*(?:\/\s*|pro\s+|per\s+|par\s+|al\s+|a\s+)?(monat(?:lich)?|month(?:ly)?|mois|mese|mensile|woche|week|semaine|settimana|nacht|night|nuit|notte|saison|season)\b/iu.exec(body);
   const property = /(wohnung|apartment|flat|appartement|appartamento|haus|house|maison|casa|chalet|zimmer|room|camera)\b/iu.exec(body);
   const availability = /(frei\s+ab|verfügbar\s+ab|available\s+from|ab\s+sofort|sofort\s+verfügbar|disponible\s+dès|libre\s+dès|disponibile\s+dal|libero\s+da)[^.!?]{0,90}/iu.exec(body);
+  const rentalOfferMatch = /miet|vermiet|zu\s+vermieten|rent|rental|to\s+let|for\s+rent|à\s+louer|a\s+louer|affitto|locazione/iu.exec(body);
   const privateOwner = /(von\s+privat|privatvermieter|private\s+owner|private\s+landlord|privater\s+vermieter|propriétaire\s+privé|proprietario\s+privato|da\s+privato|directement\s+du\s+propriétaire)/iu.exec(body);
   const contact = /(kontaktformular|contact\s+form|nachricht\s+senden|message\s+seller|formulaire\s+de\s+contact|contatta|contacter|scrivi\s+al\s+venditore)/iu.exec(body);
   const title = page.title || (property ? snippetAround(body,property.index,property[0].length) : '');
@@ -52,6 +53,7 @@ function textCandidate(page: ParsedHtmlPage, pageUrl: string, localities: string
   const evidence: Evidence[] = [];
   const add = (field: string, quote: string) => { if (quote && quote.length >= 8 && !evidence.some((entry) => entry.field === field)) evidence.push({field,quote:quote.slice(0,230)}); };
   if (title) add('title',title);
+  if (rentalOfferMatch) add('rentalOffer',snippetAround(body,rentalOfferMatch.index,rentalOfferMatch[0].length));
   if (locality && localityAt >= 0) add('locality',snippetAround(body,localityAt,locality.length));
   if (property) add('propertyType',snippetAround(body,property.index,property[0].length));
   let amount: number | null = null, currency: string | null = null, period = 'unknown';
@@ -68,7 +70,7 @@ function textCandidate(page: ParsedHtmlPage, pageUrl: string, localities: string
   const area = /\b([0-9]+(?:[.,][0-9]+)?)\s*(?:m²|m2|qm)\b/iu.exec(body);
   if (area) add('areaSqm',snippetAround(body,area.index,area[0].length));
   const propertyType = property ? (/wohnung|apartment|flat|appartement|appartamento/i.test(property[0]) ? 'apartment' : /haus|house|maison|casa/i.test(property[0]) ? 'house' : /chalet/i.test(property[0]) ? 'chalet' : 'room') : 'unknown';
-  return { pageType:'listing_detail',pageTitle:page.title,candidates:[{title,url:pageUrl,locality:locality||null,propertyType,priceAmount:amount,currency,pricePeriod:period,rooms:room?normalizeNumber(room[1]):null,areaSqm:area?normalizeNumber(area[1]):null,availability:availability?.[0]||null,ownerClass:privateOwner?'private_owner':'unknown',directContact:contact?(/kontaktformular|contact\s+form|formulaire\s+de\s+contact/i.test(contact[0])?'contact_form':'platform_message'):'unknown',minTermYears:null,evidence,extractionMethod:'source_adapter'}],notes:['Deterministic visible-text extraction; unknown fields remain unknown.']};
+  return { pageType:'listing_detail',pageTitle:page.title,candidates:[{title,url:pageUrl,locality:locality||null,propertyType,priceAmount:amount,currency,pricePeriod:period,rooms:room?normalizeNumber(room[1]):null,areaSqm:area?normalizeNumber(area[1]):null,availability:availability?.[0]||null,rentalOffer:Boolean(rentalOfferMatch),ownerClass:privateOwner?'private_owner':'unknown',directContact:contact?(/kontaktformular|contact\s+form|formulaire\s+de\s+contact/i.test(contact[0])?'contact_form':'platform_message'):'unknown',minTermYears:null,evidence,extractionMethod:'source_adapter'}],notes:['Deterministic visible-text extraction; unknown fields remain unknown.']};
 }
 
 /** Extract conservative listing facts from public JSON-LD and visible page text without an LLM. */
@@ -95,17 +97,18 @@ function microdataCandidate(page: ParsedHtmlPage, pageUrl: string): RawCandidate
   const period=/month|monthly|monat|mois|mese|mensile|p1m/i.test(unit)?'month':/week|weekly|woche|semaine|settimana|p1w/i.test(unit)?'week':/night|nightly|nacht|nuit|notte|p1n/i.test(unit)?'night':/season|saison/i.test(unit)?'season':'unknown';
   const availability=asText(availabilityEntry?.value);
   const rooms=normalizeNumber(roomsEntry?.value),area=normalizeNumber(areaEntry?.value);
+  const rentalOfferMatch=/miet|vermiet|zu\s+vermieten|rent|rental|to\s+let|for\s+rent|à\s+louer|a\s+louer|affitto|locazione/iu.exec(body);
   const ownerMatch=/(von\s+privat|privatvermieter|private\s+owner|private\s+landlord|privater\s+vermieter|propriétaire\s+privé|proprietario\s+privato|da\s+privato|directement\s+du\s+propriétaire)/iu.exec(body);
   const contactMatch=/(kontaktformular|contact\s+form|nachricht\s+senden|message\s+seller|formulaire\s+de\s+contact|contatta|contacter|scrivi\s+al\s+venditore)/iu.exec(body);
   if(!name||(!locality&&amount===null&&propertyType==='unknown'))return null;
   const evidence:Evidence[]=[];
   const add=(field:string,quote:string)=>{if(quote&&quote.length>=8&&!evidence.some((item)=>item.field===field))evidence.push({field,quote:quote.slice(0,230)});};
-  add('title',nameEntry?.quote||name);add('locality',localityEntry?.quote||locality);if(typeEntry)add('propertyType',typeEntry.quote);
+  add('title',nameEntry?.quote||name);add('locality',localityEntry?.quote||locality);if(typeEntry)add('propertyType',typeEntry.quote);if(rentalOfferMatch)add('rentalOffer',snippetAround(body,rentalOfferMatch.index,rentalOfferMatch[0].length));
   if(amount!==null)add('priceAmount',priceEntry?.quote||'');if(currency==='CHF'||currency==='EUR')add('currency',currencyEntry?.quote||'');
   if(period!=='unknown')add('pricePeriod',periodEntry?.quote||'');if(availability)add('availability',availabilityEntry?.quote||'');
   if(rooms!==null)add('rooms',roomsEntry?.quote||'');if(area!==null)add('areaSqm',areaEntry?.quote||'');
   if(ownerMatch)add('ownerClass',ownerMatch[0]);if(contactMatch)add('directContact',contactMatch[0]);
-  return {pageType:'listing_detail',pageTitle:page.title,candidates:[{title:name,url:pageUrl,locality:locality||null,propertyType,priceAmount:amount,currency:currency==='CHF'||currency==='EUR'?currency:null,pricePeriod:period,rooms,areaSqm:area,availability:availability||null,ownerClass:ownerMatch?'private_owner':'unknown',directContact:contactMatch?(/kontaktformular|contact\s+form|formulaire\s+de\s+contact/i.test(contactMatch[0])?'contact_form':'platform_message'):'unknown',minTermYears:null,evidence,extractionMethod:page.microdata?.length?'microdata':'structured_data'}],notes:['Microdata and Open Graph extraction; unsupported fields remain unknown.']};
+  return {pageType:'listing_detail',pageTitle:page.title,candidates:[{title:name,url:pageUrl,locality:locality||null,propertyType,priceAmount:amount,currency:currency==='CHF'||currency==='EUR'?currency:null,pricePeriod:period,rooms,areaSqm:area,availability:availability||null,rentalOffer:Boolean(rentalOfferMatch),ownerClass:ownerMatch?'private_owner':'unknown',directContact:contactMatch?(/kontaktformular|contact\s+form|formulaire\s+de\s+contact/i.test(contactMatch[0])?'contact_form':'platform_message'):'unknown',minTermYears:null,evidence,extractionMethod:page.microdata?.length?'microdata':'structured_data'}],notes:['Microdata and Open Graph extraction; unsupported fields remain unknown.']};
 }
 export type ImmoGRAdapterProfile='portal_structured_first'|'classified_visible_text'|'community_visible_text'|'public_social_only'|'generic_public_page';
 export function resolveImmoGRSourceAdapter(sourceId:string,host=''):ImmoGRAdapterProfile{
@@ -194,6 +197,7 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     const floor = asRecord(property.floorSize) || asRecord(property.floorArea);
     const area = normalizeNumber(first(floor?.value,property.floorSize,property.floorArea));
     const ownerText = asText(first(property.description,item.description)) + ' ' + input.page.text;
+    const rentalOfferMatch=/miet|vermiet|zu\s+vermieten|rent|rental|to\s+let|for\s+rent|à\s+louer|a\s+louer|affitto|locazione/iu.exec([name,ownerText].join(' '));
     const ownerMatch = /(von\s+privat|privatvermieter|private\s+owner|private\s+landlord|privater\s+vermieter)/i.exec(ownerText);
     const contactMatch = /(kontaktformular|contact\s+form|nachricht\s+senden|message\s+seller)/i.exec(input.page.text);
     const propertyJson = JSON.stringify(property);
@@ -207,7 +211,7 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     const availabilityQuote = jsonQuote(offerJson,'availabilityStarts') || jsonQuote(offerJson,'availability') || jsonQuote(offerJson,'validFrom');
     const evidence: Evidence[] = [];
     const add = (field:string,quote:string) => { if(quote && quote.length>=8 && !evidence.some((entry)=>entry.field===field)) evidence.push({field,quote:quote.slice(0,230)}); };
-    add('title',titleQuote); add('locality',localityQuote);
+    add('title',titleQuote); add('locality',localityQuote); if(rentalOfferMatch)add('rentalOffer',snippetAround([name,ownerText].join(' '),rentalOfferMatch.index,rentalOfferMatch[0].length));
     if (/apartment|flat/i.test(propertyType) || /house|singlefamily/i.test(propertyType) || /chalet/i.test(propertyType)) add('propertyType',propertyQuote);
     if(amount!==null && (currency==='CHF'||currency==='EUR')) { add('priceAmount',priceQuote); add('currency',currencyQuote); }
     if(period!=='unknown') add('pricePeriod',periodQuote);
@@ -233,7 +237,7 @@ export function extractImmoGRDeterministicCandidates(input: { page: ParsedHtmlPa
     const key = candidateUrl.replace(/[?#].*$/,'');
     if(seen.has(key)) continue;
     seen.add(key);
-    candidates.push({title:name,url:candidateUrl,locality:locality||null,propertyType:/apartment|flat|appartement|appartamento/i.test(propertyType)?'apartment':/house|singlefamily|maison|casa/i.test(propertyType)?'house':/chalet/i.test(propertyType)?'chalet':'unknown',priceAmount:amount,currency:currency==='CHF'||currency==='EUR'?currency:null,pricePeriod:period,rooms,areaSqm:area,availability:availability||null,ownerClass:ownerMatch?'private_owner':'unknown',directContact:contactMatch?/kontaktformular|formulaire\s+de\s+contact/i.test(contactMatch[0])?'contact_form':'platform_message':'unknown',minTermYears:null,evidence,extractionMethod:'structured_data'});
+    candidates.push({title:name,url:candidateUrl,locality:locality||null,propertyType:/apartment|flat|appartement|appartamento/i.test(propertyType)?'apartment':/house|singlefamily|maison|casa/i.test(propertyType)?'house':/chalet/i.test(propertyType)?'chalet':'unknown',rentalOffer:Boolean(rentalOfferMatch),priceAmount:amount,currency:currency==='CHF'||currency==='EUR'?currency:null,pricePeriod:period,rooms,areaSqm:area,availability:availability||null,ownerClass:ownerMatch?'private_owner':'unknown',directContact:contactMatch?/kontaktformular|formulaire\s+de\s+contact/i.test(contactMatch[0])?'contact_form':'platform_message':'unknown',minTermYears:null,evidence,extractionMethod:'structured_data'});
     if(candidates.length>=15) break;
   }
   const normalizeLocality=(value:string)=>value.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().trim();
