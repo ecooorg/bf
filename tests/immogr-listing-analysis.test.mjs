@@ -28,7 +28,7 @@ test('extractor keeps exact source quotes and exact owner-defined locality', () 
 test('invented URLs, unsupported locality and fabricated quotes cannot qualify', () => {
  const result = normalizeImmoGRListingAnalysis({ ...good, candidates: [{ ...good.candidates[0], url: 'https://portal.example.ch/listing/fabricated', locality: 'Sankt Moritz', evidence: [{ field: 'title', quote: '4.5 Zimmer Wohnung zu vermieten in Chur' }, { field: 'priceAmount', quote: 'CHF 9999' }] }] },
  { pageUrl, sourceHost: 'portal.example.ch', pageText, category: 'direct_rental', localities, allowedLinks: [] });
- const card = result.candidates[0]; assert.equal(card.url, ''); assert.equal(card.localityId, null); assert.equal(card.priceAmount, null); assert.equal(card.qualification, 'needs_review');
+ const card = result.candidates[0]; assert.equal(card.url, ''); assert.equal(card.localityId, null); assert.equal(card.priceAmount, null); assert.equal(card.qualification, 'rejected');
 });
 test('weekly prices and rents above CHF 2,000 are rejected', () => {
  for (const [priceAmount, pricePeriod] of [[450, 'week'], [2100, 'month']]) {
@@ -60,7 +60,7 @@ test('numeric values must match the numbers inside their own currency quote', ()
  const candidate = { ...good.candidates[0], priceAmount: 1800 };
  const result = normalizeImmoGRListingAnalysis({ ...good, candidates: [candidate] }, { pageUrl, sourceHost: 'portal.example.ch', pageText, category: 'direct_rental', localities, allowedLinks: [] });
  assert.equal(result.candidates[0].priceAmount, null);
- assert.equal(result.candidates[0].qualification, 'needs_review');
+ assert.equal(result.candidates[0].qualification, 'rejected');
 });
 
 test('server endpoint is owner-authenticated and never fetches the remote page', () => {

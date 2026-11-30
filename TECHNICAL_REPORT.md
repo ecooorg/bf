@@ -1,3 +1,9 @@
+## C132 — P132.4l
+- **TEST:** Aligned deterministic extraction and legacy foundation tests with the five-condition admission contract.
+- **POLICY:** Preserved provider-free `core-ci.yml` push checks and restored full `ci.yml` to manual dispatch only.
+- **VERSION:** 132.4l.
+- **PENDING:** Latest Core CI outcome and exact Render deployment verification.
+
 ## C132 — P132.4k
 - **CHANGE:** Deterministic text, microdata and structured-data extraction now emits an exact page quote and boolean for the rental-offer fact required by the strict result gate.
 - **VERSION:** 132.4k.

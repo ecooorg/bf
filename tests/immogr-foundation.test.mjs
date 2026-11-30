@@ -287,7 +287,8 @@ test('ImmoGR discovery and local research render separate, category-aware candid
   const ui = read('src/ImmoGR.tsx');
   const routes = read('server/immogr/index.ts');
   const migration = read('migrations/036_immogr_research_category.sql');
-  assert.match(ui, /data-testid="immogr-search-category"/);
+  assert.doesNotMatch(ui, /data-testid="immogr-search-category"/);
+  assert.match(ui, /immogr-search-fact/);
   assert.match(ui, /category, sourceIds: selectedSourceIds/);
   assert.match(ui, /data-testid="immogr-candidate-cards"/);
   assert.match(ui, /canonicalUrl: current\.canonicalUrl \|\| importedSourceUrl/);
@@ -303,8 +304,8 @@ test('ImmoGR discovery and local research render separate, category-aware candid
   assert.match(ui, /Human-observed · unverified/);
   assert.match(routes, /resultCategory = String\(body\.resultCategory \|\| 'direct_rental'\)/);
   assert.match(routes, /result_category, page_title/);
-  assert.match(routes, /published monthly rent no higher than CHF 2,000/);
-  assert.match(routes, /long-term rental of three years or more/);
+  assert.match(routes, /3.5–5.5 rooms/);
+  assert.doesNotMatch(routes, /private-owner evidence and direct contact evidence/);
   assert.match(migration, /ADD COLUMN IF NOT EXISTS result_category/);
   assert.match(migration, /DEFAULT 'unknown'/);
   assert.match(migration, /private_owner_prospect/);
@@ -379,7 +380,7 @@ test('ImmoGR persists discovery URLs before page fetch and sorts by publication 
   assert.ok(routes.includes('l.listing_title AS title'));
   assert.ok(ui.includes("fetch('/api/immogr/listings?limit=100'"));
   assert.ok(ui.includes('item.title || item.displayTitle'));
-  assert.ok(ui.includes('setLeads((current) =>'));
+  assert.ok(ui.includes('setLeads(saved.map((item: any) =>'));
   assert.ok(ui.includes('publishedAt || b.firstSeenAt'));
 });
 
@@ -402,7 +403,9 @@ test('ImmoGR migration retires saved catalogue false positives and feed excludes
   assert.match(migration,/homegate/);
   assert.match(migration,/immoscout24/);
   assert.match(migration,/graubuenden/);
-  assert.ok(routes.includes("l.qualification_state <> 'rejected'"));
+  assert.ok(routes.includes("l.qualification_state='qualified_candidate'"));
+  assert.ok(routes.includes("allowed.canton_code='GR'"));
+  assert.ok(routes.includes("e.field_name IN ('rentalOffer','locality','propertyType','rooms','priceAmount','currency','pricePeriod')"));
 });
 
 test('ImmoGR recognizes locality-specific and canton-wide rental catalogues', () => {

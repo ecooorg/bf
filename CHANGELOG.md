@@ -1,3 +1,7 @@
+## C132 — P132.4l: align legacy fixtures with strict result contract
+- Updated deterministic extractor fixtures to explicit rental wording, 3.5–5.5 rooms and apartment/house-only results; seasonal/chalet and non-monthly examples now reject.
+- Updated foundation assertions for four-field cards, separate saved result loading and strict SQL gate; restored the full CI workflow to manual dispatch only while the provider-free Core CI remains push-triggered.
+
 ## C132 — P132.4k: deterministic rental-offer evidence
 - Added a page-grounded `rentalOffer` evidence quote to visible-text, microdata and JSON-LD extraction so deterministic candidates can satisfy the same five-fact gate without relying on owner/contact metadata.
 
