@@ -2,12 +2,15 @@
 
 # ImmoGR — Product Specification
 
+> **Current benchmark search UI override (Owner decision 2026-11-30):** The user-facing Tschiertschen search is now source-first, not a long-term-rental filter. It renders cards from actual public property-detail pages fetched in the current run. Unknown price, price period, rooms or rental term never suppress a source card. The old strict five-condition result contract below is retired for this benchmark and may not be called by the foreground search.
+
+
 **Status:** Owner-approved search-result contract, 2026-11-30.
 
 ## Purpose
 ImmoGR discovers public property pages from Owner-selected sources and publishes only evidence-backed rental listings that satisfy the exact five-condition contract below. Discovery, acquisition, qualification and publication are separate stages.
 
-## Sole user-facing result category
+## Historical long-term-rental qualification category (not used by benchmark foreground search)
 The main Search Results list contains only apartments or houses offered for rent. A listing is admitted if and only if its own fetched public detail page proves all five conditions simultaneously:
 
 1. The property is an apartment or house and is explicitly offered for rent.
@@ -20,7 +23,7 @@ Every condition is mandatory. Missing, ambiguous, inferred, conflicting or unsup
 
 Private-owner identity, advertiser identity, contact route, seasonal classification and minimum rental term are not additional admission conditions. They may be retained as separate research metadata where lawfully and appropriately available, but must never promote, demote or block an otherwise qualifying listing.
 
-## Exact Search Result card
+## Historical exact long-term-rental card
 Each card contains exactly four elements and no other text:
 - Locality
 - Price
