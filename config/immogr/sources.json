@@ -39,7 +39,12 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.ferienhausmiete.de/"
+      "homepageUrl": "https://www.ferienhausmiete.de/",
+      "searchUrlTemplatesByLocality": {
+        "tschiertschen": [
+          "https://www.ferienhausmiete.de/ferienwohnung-ferienhaus-urlaub/tschiertschen/r21673"
+        ]
+      }
     },
     {
       "id": "flatfox",
@@ -98,7 +103,15 @@
       "homepageUrl": "https://www.immoscout24.ch/",
       "searchUrlTemplates": [
         "https://www.immoscout24.ch/de/immobilien/mieten/ort-{slug}"
-      ]
+      ],
+      "searchUrlTemplatesByLocality": {
+        "tschiertschen": [
+          "https://www.immoscout24.ch/de/immobilien/mieten/ort-tschiertschen"
+        ],
+        "chur": [
+          "https://www.immoscout24.ch/de/immobilien/mieten/ort-chur"
+        ]
+      }
     },
     {
       "id": "facebook_public",
@@ -140,7 +153,18 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.homegate.ch/"
+      "homepageUrl": "https://www.homegate.ch/",
+      "searchUrlTemplates": [
+        "https://www.homegate.ch/mieten/wohnung/ort-{slug}/trefferliste"
+      ],
+      "searchUrlTemplatesByLocality": {
+        "tschiertschen": [
+          "https://www.homegate.ch/mieten/wohnung/ort-tschiertschen/trefferliste"
+        ],
+        "chur": [
+          "https://www.homegate.ch/mieten/wohnung/ort-chur/trefferliste"
+        ]
+      }
     },
     {
       "id": "newhome",
@@ -185,7 +209,10 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://www.comparis.ch/immobilien/default"
+      "homepageUrl": "https://www.comparis.ch/immobilien/default",
+      "searchUrlTemplates": [
+        "https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten"
+      ]
     },
     {
       "id": "housenet",
@@ -375,6 +402,9 @@
       "searchUrlTemplatesByLocality": {
         "tschiertschen": [
           "https://realadvisor.ch/de/mieten/7064-tschiertschen"
+        ],
+        "chur": [
+          "https://realadvisor.ch/de/mieten/7000-chur"
         ]
       }
     },
@@ -390,7 +420,12 @@
         "notes": "Manual research observations are stored separately.",
         "personalNotebookCaptureStatus": "enabled"
       },
-      "homepageUrl": "https://homematch.ch/en"
+      "homepageUrl": "https://homematch.ch/en",
+      "searchUrlTemplatesByLocality": {
+        "chur": [
+          "https://homematch.ch/de/mieten/immobilien/gemeinde-chur"
+        ]
+      }
     },
     {
       "id": "wgzimmer",
@@ -517,5 +552,18 @@
     ],
     "localProcessingLimitBytes": 5242880,
     "fileUploadToServer": false
+  },
+  "discoverySeedPolicy": {
+    "strategy": "locality_search_first",
+    "priorityOrder": [
+      "exact_locality_search_pages",
+      "locality_template_pages",
+      "regional_search_pages",
+      "homepage",
+      "sitemap"
+    ],
+    "homepageFallback": true,
+    "localityKeysUseCanonicalIds": true,
+    "notes": "Configured locality-specific and regional search pages are queued before homepage and sitemap fallbacks. Do not invent query parameters or claim an unverified route is locality-filtered."
   }
 }
