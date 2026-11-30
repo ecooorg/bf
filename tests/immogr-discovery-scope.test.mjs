@@ -108,6 +108,7 @@ test('scheduled ImmoGR monitor sweeps one source at a time for Chur and Tschiert
  assert.match(s,/sourceRegistry\.sources\[nextIndex\]\.id/);
  assert.match(keep,/MIN_GAP_MS = 10 \* 60_000/);
  assert.match(keep,/MAX_GAP_MS = 12 \* 60_000/);
+ assert.match(keep,/cadence 10–12 min/);
  assert.match(keep,/options\.onScheduledVisit\(\)/);
  assert.match(server,/startKeepAlive\(\{ onScheduledVisit: runImmoGRScheduledSourceMonitorTick \}\)/);
  assert.match(migration,/CREATE TABLE IF NOT EXISTS immogr_scheduled_source_monitor_state/);

@@ -2,7 +2,7 @@
  * Keep-alive for Render free tier (sleeps after ~15 min without inbound HTTP).
  *
  * Strategy:
- *  - schedule the *next* ping on a hard timer (11–13 min), never blocked by a hung visit;
+ *  - schedule the *next* ping on a hard timer (10–12 min), never blocked by a hung visit;
  *  - each visit has a short AbortSignal timeout so /api/health cannot stall the loop;
  *  - first ping 20–60s after boot;
  *  - on failure, retry in 30–60s without postponing the regular cadence forever;
@@ -157,7 +157,7 @@ export function startKeepAlive(options: { onScheduledVisit?: () => Promise<void>
     timer.unref?.();
   };
 
-  console.log(`[KeepAlive] started, target: ${baseUrl}, cadence 11–13 min (health + scheduled ImmoGR source probe)`);
+  console.log(`[KeepAlive] started, target: ${baseUrl}, cadence 10–12 min (health + scheduled ImmoGR source probe)`);
   schedule(rnd(FIRST_PING_MIN_MS, FIRST_PING_MAX_MS));
 
   return () => {
