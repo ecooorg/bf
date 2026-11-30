@@ -67,7 +67,7 @@ test('search pipeline runs deterministic extraction and exposes an authenticated
  assert.ok(server.includes('events/stream'));
  assert.match(server,/INSERT INTO immogr_events/);
  assert.match(server,/run_completed/);
- assert.ok(server.includes('directPollSources = sourceScope.sources'));
+ assert.ok(server.includes('directPollSources = searchableSources.map'));
  assert.ok(server.includes('const recheckSources = selectedSources;'));
  assert.doesNotMatch(server,/source\.searchMode/);
  const ui=readFileSync(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
@@ -170,6 +170,20 @@ test('catalog expansion returns only same-host detail URLs matching the selected
  assert.equal(isImmoGRCatalogPageUrl('https://flatli.ch/en/rent/chur'),true);
  assert.equal(isImmoGRCatalogPageUrl('https://flatli.ch/en/listing/flatfox-86588799/calvenweg-4-chur'),false);
 });
+
+test('RealAdvisor locality catalogue links expand into same-host individual rental detail pages',()=>{
+ const page={title:'Wohnung mieten in Tschiertschen (7064) | RealAdvisor',description:'Wohnung mieten in Tschiertschen',text:'Wohnung mieten in Tschiertschen',links:[
+  {text:'4.5 Zimmer Wohnung, 7064 Tschiertschen',url:'https://realadvisor.ch/de/mieten/wohnung/4-5-zimmer-7064-tschiertschen-ABCD-1234'},
+  {text:'3.5 Zimmer Wohnung, 7000 Chur',url:'https://realadvisor.ch/de/mieten/wohnung/35-zimmer-7000-chur-EFGH-5678'},
+  {text:'Wohnungen mieten',url:'https://realadvisor.ch/de/mieten/7064-tschiertschen/wohnung'},
+  {text:'4.5 Zimmer, Tschiertschen',url:'https://other.example/de/mieten/wohnung/45-zimmer-7064-tschiertschen'}
+ ]};
+ const links=extractImmoGRDetailLinks({page,pageUrl:'https://realadvisor.ch/de/mieten/7064-tschiertschen/wohnung',sourceHost:'realadvisor.ch',localities:['Tschiertschen']});
+ assert.equal(links.length,2);
+ assert.equal(links[0].url,'https://realadvisor.ch/de/mieten/wohnung/4-5-zimmer-7064-tschiertschen-ABCD-1234');
+ assert.equal(links[1].url,'https://realadvisor.ch/de/mieten/wohnung/35-zimmer-7000-chur-EFGH-5678');
+});
+
 test('catalog link expansion rejects pages without rental context',()=>{
  const page={title:'Buy properties',description:'Properties for sale',text:'Buy properties in Chur',links:[{text:'Apartment in Chur',url:'https://flatli.ch/en/listing/flatfox-12345678/chur'}]};
  assert.deepEqual(extractImmoGRDetailLinks({page,pageUrl:'https://flatli.ch/en/buy/chur',sourceHost:'flatli.ch',localities:['Chur']}),[]);
