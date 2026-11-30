@@ -97,12 +97,12 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(routes, /req\.body\?\.localityIds/);
   assert.match(routes, /selectedLocalities/);
   assert.match(routes, /localityNames\.join/);
-  assert.match(routes, /maxQueries: Math\.min\(45, searchableSources\.length\)/);
-  assert.match(routes, /const searchableSources = sourceScope\.sources/);
-  assert.match(routes, /const directPollSources = sourceScope\.sources/);
+  assert.match(routes, /maxQueries: Math\.min\(32, searchableSources\.length\)/);
+  assert.match(routes, /const searchableSources = sourceScope\.sources\.filter/);
+  assert.match(routes, /const directPollSources = searchableSources\.map/);
   assert.match(routes, /fetchImmoGRPage\(requestedUrl/);
   assert.match(routes, /direct_source_poll/);
-  assert.match(routes, /Retrieval order: direct source polling first, Serper second, Gemini Google Search last/);
+  assert.match(routes, /Foreground methods are additive/);
   assert.ok(routes.indexOf('const directPollStartedAt') < routes.indexOf('if (!req.body?.__backgroundResume && !result && serperEnabled'));
   assert.match(routes, /status:'discovery_empty'/);
   assert.match(routes, /const recheckSources = selectedSources/);
@@ -323,7 +323,7 @@ test('every registered source is eligible for owner-selected direct polling',()=
  assert.ok(registry.sources.every(source=>source.homepageUrl));
  assert.ok(registry.sources.every(source=>!Object.hasOwn(source,'searchMode')));
  const routes=read('server/immogr/index.ts');
- assert.match(routes,/const directPollSources = sourceScope\.sources\.map/);
+ assert.match(routes,/const directPollSources = searchableSources\.map/);
  assert.doesNotMatch(routes,/source\.searchMode/);
 });
 
