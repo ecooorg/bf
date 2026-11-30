@@ -613,10 +613,16 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     // Foreground methods are additive; each enabled method runs independently within the shared deadline.
     if (!req.body?.__backgroundResume && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
       serperPrimaryAttempted = true;
-      const localityTerms = localityNames.map((name)=>'"'+name+'"').join(' OR ');
+      const primaryLocalityTerms=primaryLocalityNames.map((name)=>'"'+name+'"').join(' OR ');
+      const fallbackLocalityTerms=fallbackLocalityNames.map((name)=>'"'+name+'"').join(' OR ');
       const localityPostcodes:Record<string,string[]>={chur:['7000','7001'],tschiertschen:['7064'],praden:['7064']};
-      const localityPostcodeTerms=localityIds.flatMap((id:string)=>localityPostcodes[id]||[]);
-      const extraQueries = searchableSources.map((source) => 'site:' + source.host + ' (' + localityTerms + (localityPostcodeTerms.length?' OR '+localityPostcodeTerms.map(code=>'"'+code+'"').join(' OR '):'') + ') ("Wohnung mieten" OR "Haus mieten" OR Mietwohnung) -kaufen -parkplatz -WG -hotel -ferien');
+      const primaryPostcodes=primaryLocalityIds.flatMap((id:string)=>localityPostcodes[id]||[]);
+      const fallbackPostcodes=fallbackLocalityIds.flatMap((id:string)=>localityPostcodes[id]||[]);
+      const rentalQueryTerms='("Wohnung mieten" OR "Haus mieten" OR Mietwohnung) -kaufen -parkplatz -WG -hotel -ferien';
+      const primaryQueries=searchableSources.map((source) => 'site:' + source.host + ' (' + primaryLocalityTerms + (primaryPostcodes.length?' OR '+primaryPostcodes.map(code=>'"'+code+'"').join(' OR '):'') + ') '+rentalQueryTerms);
+      const fallbackSources=searchableSources.filter((source)=>['realadvisor','flatli','homegate','immoscout24','newhome','lookmove_portal','lookmove_api','flatfox'].includes(source.id));
+      const fallbackQueries=fallbackLocalityTerms?fallbackSources.map((source) => 'site:' + source.host + ' (' + fallbackLocalityTerms + (fallbackPostcodes.length?' OR '+fallbackPostcodes.map(code=>'"'+code+'"').join(' OR '):'') + ') '+rentalQueryTerms):[];
+      const extraQueries=[...primaryQueries,...fallbackQueries].slice(0,32);
       const primary = await fetchSerperDigestMulti({
         apiKey: process.env.SERPER_API_KEY as string,
         userText, today, timeoutMs: Math.max(1000, Math.min(25_000, searchDeadlineAt - Date.now())), num: 10,
