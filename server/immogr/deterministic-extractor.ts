@@ -150,7 +150,7 @@ export function extractImmoGRDetailLinks(input: { page: ParsedHtmlPage; pageUrl:
   const realAdvisorDetail=host==='realadvisor.ch'&&/^\/de\/mieten\/wohnung\/(?!$)[a-z0-9][a-z0-9-]{5,}/i.test(path);
   const genericDetail=/(?:\/listing\/|\/detail\/|\/property\/|\/object\/|\/objekt\/|\/annonce\/|\/annunci\/)[a-z0-9][a-z0-9._~-]{2,}/i.test(path)
    || /\/(?:immobilien|immobilier)\/(?:rent|mieten|location)\/.+\/(?:[a-z0-9-]*\d{5,}|\d{5,})\/?$/i.test(path);
-  if(!realAdvisorDetail&&!genericDetail)continue;
+  if(!realAdvisorDetail&&!churTourismusDetail&&!genericDetail)continue;
   const linkText=String(link.text||'');
   const searchable=normalizeLocality(linkText+' '+url.pathname+' '+url.search);
   const linkIsLocal=localityTokens.some(token=>searchable.includes(token))||postcodes.some(postcode=>searchable.includes(postcode));

@@ -201,3 +201,18 @@ test('publication date extraction prefers explicit listing publication metadata'
     metadata: [], microdata: [], jsonLd: [{ dateModified: '2026-11-29T00:00:00Z' }]
   }), null);
 });
+
+
+test('Chur Tourismus Tschiertschen catalogue expands individual UKV accommodation detail pages',()=>{
+ const page={title:'Unterkünfte in Tschiertschen',description:'Ferienwohnungen und Ferienhäuser in Tschiertschen',text:'Unterkünfte in Tschiertschen 7064',links:[
+  {text:'Ferienwohnung Bazar',url:'https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262'},
+  {text:'Ferienhaus Streja',url:'https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012431349479'},
+  {text:'Other locality',url:'https://shop.churtourismus.ch/Davos/ukv/house/TDS00020012336911262'},
+  {text:'Catalogue',url:'https://shop.churtourismus.ch/Tschiertschen/ukv'}
+ ]};
+ const links=extractImmoGRDetailLinks({page,pageUrl:'https://shop.churtourismus.ch/Tschiertschen/ukv',sourceHost:'shop.churtourismus.ch',localities:['Tschiertschen']});
+ assert.equal(links.length,2);
+ assert.equal(links[0].url,'https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262');
+ assert.equal(isImmoGRCatalogPageUrl('https://shop.churtourismus.ch/Tschiertschen/ukv'),true);
+ assert.equal(isImmoGRCatalogPageUrl(links[0].url),false);
+});

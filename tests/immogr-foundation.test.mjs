@@ -97,7 +97,7 @@ test('ImmoGR exposes locality groups and UI submits locality-scoped discovery', 
   assert.match(routes, /req\.body\?\.localityIds/);
   assert.match(routes, /selectedLocalities/);
   assert.match(routes, /localityNames: selectedLocalities\.map/);
-  assert.match(routes, /maxQueries: Math\.min\(32, searchableSources\.length\)/);
+  assert.match(routes, /maxQueries: Math\.min\(45, searchableSources\.length\)/);
   assert.match(routes, /const searchableSources = sourceScope\.sources\.filter/);
   assert.match(routes, /const directPollSources = searchableSources\.map/);
   assert.match(routes, /fetchImmoGRPage\(requestedUrl/);
@@ -173,7 +173,7 @@ test('ImmoGR personal notebook exposes all sources and validates owner-submitted
   assert.match(ui, /Image OCR is not available yet/);
   assert.match(ui, /new DOMParser\(\)/);
   assert.match(ui, /file itself was not uploaded|original file was not uploaded/);
-  assert.equal(registry.sources.length, 32);
+  assert.equal(registry.sources.length, 40);
   assert.ok(registry.sources.every((source) => source.manualReview?.personalNotebookCaptureStatus === 'enabled'));
   assert.equal(registry.sources.filter((source) => source.homepageUrl).length, 32);
   assert.ok(registry.sources.every((source) => source.homepageUrl && new URL(source.homepageUrl).protocol === 'https:'));
@@ -471,18 +471,25 @@ test('Serper query list prioritizes selected locality before nearby alternatives
  const routes=read('server/immogr/index.ts');
  assert.match(routes,/const primaryQueries=searchableSources\.map/);
  assert.match(routes,/const fallbackQueries=fallbackLocalityTerms\?fallbackSources\.map/);
- assert.match(routes,/const extraQueries=\[\.\.\.primaryQueries,\.\.\.fallbackQueries\]\.slice\(0,32\)/);
+ assert.match(routes,/const extraQueries=\[\.\.\.primaryQueries,\.\.\.fallbackQueries\]\.slice\(0,45\)/);
 });
-test('long-term rental discovery excludes holiday and non-rental sources and noisy provider candidates',()=>{
- const routes=read('server/immogr/index.ts');
- assert.match(routes,/rentalDiscoveryCategories/);
- assert.match(routes,/rentalDiscoveryExcludedIds/);
- assert.match(routes,/isRentalDiscoverySource/);
- assert.match(routes,/isClearlyNonRentalSearchCandidate/);
- assert.match(routes,/clearly_not_long_term_rental/);
- assert.match(routes,/\("Wohnung mieten" OR "Haus mieten" OR Mietwohnung\)/);
- assert.match(routes,/-kaufen -parkplatz -WG -hotel -ferien/);
+test('Tschiertschen benchmark discovery includes tourism and owner-accommodation sources without relaxing listing admission',()=>{
+  const routes=read('server/immogr/index.ts');
+  const registry=JSON.parse(read('config/immogr/sources.json'));
+  assert.match(routes,/rentalDiscoveryCategories/);
+  assert.match(routes,/holiday_rental/);
+  assert.match(routes,/tourism_provider_directory/);
+  assert.match(routes,/public_document_archive/);
+  assert.match(routes,/municipal_public_records/);
+  assert.match(routes,/isRentalDiscoverySource/);
+  assert.match(routes,/clearly_not_relevant_accommodation/);
+  assert.match(routes,/Ferienwohnung/);
+  assert.doesNotMatch(routes,/-hotel -ferien/);
+  assert.ok(registry.sources.some(source=>source.id==='chur_tourismus'&&source.homepageUrl==='https://shop.churtourismus.ch/Tschiertschen/ukv'));
+  for(const id of ['amantes_owner_sites','ferienwohnung_tschiertschen','aux_losanges','enderdorf55','guedahof','tschiertschen_municipality','expydoc_archive']) assert.ok(registry.sources.some(source=>source.id===id&&source.discoveryDefault));
+  assert.match(read('docs/IMMOGR_ACCEPTANCE_CRITERIA.md'),/five mandatory|five.*facts/i);
 });
+
 test('frontend expands sparse localities and labels nearby qualified alternatives',()=>{
  const ui=read('src/ImmoGR.tsx');
  assert.match(ui,/expandImmoGRNearbyLocalities\(selectedLocalityIds\)/);

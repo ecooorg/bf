@@ -563,6 +563,131 @@
         "personalNotebookCaptureStatus": "enabled"
       },
       "homepageUrl": "https://alpinemarket.ch/developers"
+    },
+    {
+      "id": "chur_tourismus",
+      "name": "Chur Tourismus accommodation catalogue",
+      "category": "tourism_provider_directory",
+      "ownerSignal": "Public destination catalogue with individual holiday-apartment and house detail pages; discovery leads only.",
+      "homepageUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv",
+      "searchUrlTemplatesByLocality": {
+        "tschiertschen": [
+          "https://shop.churtourismus.ch/Tschiertschen/ukv"
+        ]
+      },
+      "discoveryDefault": true,
+      "manualReview": {
+        "status": "not_started",
+        "inspectedPageCount": 0,
+        "lastReviewedAt": null,
+        "notes": "Automated discovery is public-only; findings remain unverified until the original page is fetched.",
+        "personalNotebookCaptureStatus": "enabled"
+      }
+    },
+    {
+      "id": "amantes_owner_sites",
+      "name": "Amantes public accommodation websites",
+      "category": "holiday_rental",
+      "ownerSignal": "Public accommodation site; property and owner pages are discovery leads only.",
+      "homepageUrl": "https://amantes.ch/",
+      "discoveryDefault": true,
+      "manualReview": {
+        "status": "not_started",
+        "inspectedPageCount": 0,
+        "lastReviewedAt": null,
+        "notes": "Automated discovery is public-only; findings remain unverified until the original page is fetched.",
+        "personalNotebookCaptureStatus": "enabled"
+      }
+    },
+    {
+      "id": "ferienwohnung_tschiertschen",
+      "name": "Ferienwohnung Tschiertschen",
+      "category": "holiday_rental",
+      "ownerSignal": "Public holiday-apartment website; discovery leads only until long-term terms are confirmed.",
+      "homepageUrl": "https://ferienwohnung-tschiertschen.ch/",
+      "discoveryDefault": true,
+      "manualReview": {
+        "status": "not_started",
+        "inspectedPageCount": 0,
+        "lastReviewedAt": null,
+        "notes": "Automated discovery is public-only; findings remain unverified until the original page is fetched.",
+        "personalNotebookCaptureStatus": "enabled"
+      }
+    },
+    {
+      "id": "aux_losanges",
+      "name": "Aux Losanges",
+      "category": "holiday_rental",
+      "ownerSignal": "Public accommodation website; property pages are discovery leads only.",
+      "homepageUrl": "https://www.aux-losanges.ch/",
+      "discoveryDefault": true,
+      "manualReview": {
+        "status": "not_started",
+        "inspectedPageCount": 0,
+        "lastReviewedAt": null,
+        "notes": "Automated discovery is public-only; findings remain unverified until the original page is fetched.",
+        "personalNotebookCaptureStatus": "enabled"
+      }
+    },
+    {
+      "id": "enderdorf55",
+      "name": "Enderdorf 55",
+      "category": "holiday_rental",
+      "ownerSignal": "Public holiday-apartment website; property pages are discovery leads only.",
+      "homepageUrl": "https://enderdorf55.ch/",
+      "discoveryDefault": true,
+      "manualReview": {
+        "status": "not_started",
+        "inspectedPageCount": 0,
+        "lastReviewedAt": null,
+        "notes": "Automated discovery is public-only; findings remain unverified until the original page is fetched.",
+        "personalNotebookCaptureStatus": "enabled"
+      }
+    },
+    {
+      "id": "guedahof",
+      "name": "Güdahof Maiensäss",
+      "category": "holiday_rental",
+      "ownerSignal": "Public farm and alpine-accommodation website; discovery leads only.",
+      "homepageUrl": "https://xn--gdahof-3ya.ch/",
+      "discoveryDefault": true,
+      "manualReview": {
+        "status": "not_started",
+        "inspectedPageCount": 0,
+        "lastReviewedAt": null,
+        "notes": "Automated discovery is public-only; findings remain unverified until the original page is fetched.",
+        "personalNotebookCaptureStatus": "enabled"
+      }
+    },
+    {
+      "id": "tschiertschen_municipality",
+      "name": "Tschiertschen-Praden municipality public records",
+      "category": "municipal_public_records",
+      "ownerSignal": "Public municipal records and address-reference documents; contextual evidence only.",
+      "homepageUrl": "https://tschiertschen-praden.ch/",
+      "discoveryDefault": true,
+      "manualReview": {
+        "status": "not_started",
+        "inspectedPageCount": 0,
+        "lastReviewedAt": null,
+        "notes": "Automated discovery is public-only; findings remain unverified until the original page is fetched.",
+        "personalNotebookCaptureStatus": "enabled"
+      }
+    },
+    {
+      "id": "expydoc_archive",
+      "name": "Public accommodation brochure archive",
+      "category": "public_document_archive",
+      "ownerSignal": "Publicly indexed historic accommodation brochures; historic discovery evidence only.",
+      "homepageUrl": "https://expydoc.com/",
+      "discoveryDefault": true,
+      "manualReview": {
+        "status": "not_started",
+        "inspectedPageCount": 0,
+        "lastReviewedAt": null,
+        "notes": "Automated discovery is public-only; findings remain unverified until the original page is fetched.",
+        "personalNotebookCaptureStatus": "enabled"
+      }
     }
   ],
   "manualResearch": {

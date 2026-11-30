@@ -16,7 +16,7 @@ import { extractImmoGRDeterministicCandidates, extractImmoGRDetailLinks, isImmoG
 import { classifyImmoGRPage } from './page-classifier.ts';
 import { limitImmoGRQueue, IMMOGR_GLOBAL_QUEUE_LIMIT } from './discovery-queue-budget.ts';
 type ImmoGRDependencies = { searchClient?: SearchClientLike | null; searchModels?: string[]; appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; pilotEnabled?: boolean };
-type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; searchUrlTemplatesByLocality?: Record<string,string[]>; manualReview?: Record<string, unknown> };
+type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; searchUrlTemplatesByLocality?: Record<string,string[]>; discoveryDefault?: boolean; manualReview?: Record<string, unknown> };
 const sourceRegistry = JSON.parse(readFileSync(path.resolve(process.cwd(), 'config/immogr/sources.json'), 'utf8')) as { sources: ManualSource[] };
 const validOwnerClasses = new Set(['private_owner', 'agency', 'management_company', 'tour_operator', 'intermediary', 'unknown']);
 const validPricePeriods = new Set(['month', 'week', 'night', 'season', 'unknown']);
@@ -26,12 +26,13 @@ const rentalDiscoveryCategories = new Set([
   'property_portal','classified_marketplace','local_classified_marketplace','property_marketplace',
   'aggregator','agency_portal','licensed_data_feed','first_hand_marketplace',
   'replacement_tenant_marketplace','mixed_classifieds_aggregator','property_reference_api','discovery_feed',
+  'holiday_rental','holiday_rental_data_exchange','holiday_rental_partner_feed','tourism_provider_directory','tourism_data_api','public_document_archive','municipal_public_records',
 ]);
-const rentalDiscoveryExcludedIds = new Set(['facebook_public','wgzimmer','students','happyholiday','ferienhausmiete','discover_swiss','stnet_openbooking','edomizil','graubuenden_tourism']);
+const rentalDiscoveryExcludedIds = new Set(['facebook_public','wgzimmer','students']);
 const isRentalDiscoverySource = (source:ManualSource) => rentalDiscoveryCategories.has(source.category) && !rentalDiscoveryExcludedIds.has(source.id);
 const isClearlyNonRentalSearchCandidate = (source:any) => {
   const text=String(source.title||'')+' '+String(source.snippet||'')+' '+String(source.url||'');
-  return /(?:\\b(?:kaufen|buy|verkauf|for sale|sale|parking|parkplatz|garage|gewerbe|commercial|büro|office|wg[- ]zimmer|student(?:en)?zimmer|room for rent|hotel|tourismus|tourist|ferienwohnung|ferienhaus|holiday rental|vacation rental|ski(?:ferien)?|press(?:e)?|blog|immobilienpreise|preis(?:e)? pro m2|price per m2)\\b)/iu.test(text);
+  return /\b(?:kaufen|buy|verkauf|for sale|sale|parking|parkplatz|garage|gewerbe|commercial|büro|office|wg[- ]zimmer|student(?:en)?zimmer|room for rent|press(?:e)?|blog|immobilienpreise|preis(?:e)? pro m2|price per m2)\b/iu.test(text);
 };
 
 
@@ -61,7 +62,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   app.get('/api/immogr/sources', (req, res) => {
     if (!requireOwner(req, res)) return;
     res.setHeader('Cache-Control', 'no-store');
-    res.json({ sources: sourceRegistry.sources.map(({ id, name, category, ownerSignal, homepageUrl, manualReview }) => ({ id, name, category, ownerSignal, homepageUrl, manualReview })) });
+    res.json({ sources: sourceRegistry.sources.map(({ id, name, category, ownerSignal, homepageUrl, manualReview, discoveryDefault }) => ({ id, name, category, ownerSignal, homepageUrl, manualReview, discoveryDefault: Boolean(discoveryDefault) })) });
   });
 
   app.get('/api/immogr/manual-reviews', async (req, res) => {
@@ -585,7 +586,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const facebookProfile=isFacebookPersonalProfileUrl(url);
         if(facebookProfile||isClearlyNonRentalSearchCandidate(source)){
           let safeUrl='';try{const parsed=new URL(url);safeUrl=parsed.origin+parsed.pathname;}catch{}
-          providerRelevanceRejections.push({title,url:safeUrl,reason:facebookProfile?'facebook_personal_profile':'clearly_not_long_term_rental'});
+          providerRelevanceRejections.push({title,url:safeUrl,reason:facebookProfile?'facebook_personal_profile':'clearly_not_relevant_accommodation'});
           continue;
         }
         accepted.push(source);
@@ -605,11 +606,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     let serperFallbackAttempted = false;
     let serperStatus = serperEnabled ? 'not_attempted' : 'not_configured';
     let serperReason: string | null = null;
-    const intent = 'Find apartment or house rental offers in selected Graubünden localities. Prioritize 3.5–5.5 rooms and monthly CHF rent at or below CHF 2,000. The fetched specific property detail page must independently prove every admission fact. Private-owner identity and contact are not filters.';
+    const intent = 'Discover individual accommodation objects physically located in selected Graubünden localities, including private holiday apartments, Ferienwohnungen, Ferienhäuser, chalets, houses, serviced apartments and long-term rentals. This is inventory discovery: nightly, weekly and seasonal offers are valid unverified discovery leads, not proof of long-term availability. Search German and English wording, retain original public URLs, and prioritize public owner-operated sites. Never invent URLs.';
     const selectedSourceInstructions = searchableSources.map((source) => source.name + ' (' + source.host + ')').join('; ');
     const primaryLocalityNames=primaryLocalityIds.map((id)=>IMMOGR_LOCALITIES.find((item)=>item.id===id)?.name||id);
     const fallbackLocalityNames=fallbackLocalityIds.map((id)=>IMMOGR_LOCALITIES.find((item)=>item.id===id)?.name||id);
-    const userText = intent + ' Primary target localities: ' + primaryLocalityNames.join(', ') + (fallbackLocalityNames.length ? '. Nearby alternative localities, searched after primary targets: '+fallbackLocalityNames.join(', ') : '') + '. User terms: ' + userQuery + '. Selected rental domains: ' + selectedSourceInstructions + '. Return individual apartment/house rental detail URLs with locality, room count and monthly rent visible in the page when possible. If only a locality-specific rental catalogue exists, return that catalogue URL as a secondary fallback. Exclude sale, parking, commercial, WG/room, hotel/holiday, tourism, press, statistics, agency and home pages. Never invent URLs.';
+    const userText = intent + ' Primary target localities: ' + primaryLocalityNames.join(', ') + (fallbackLocalityNames.length ? '. Nearby alternative localities, searched after primary targets: '+fallbackLocalityNames.join(', ') : '') + '. User terms: ' + userQuery + '. Selected public source domains: ' + selectedSourceInstructions + '. Return individual accommodation detail pages, holiday-rental cards, owner websites, locality catalogues and public historic accommodation documents that mention the selected locality. Include Ferienwohnung, Ferienhaus, Chalet, Unterkunft, Apartment, holiday apartment, Langzeitmiete and auf Anfrage variants. Hotel/aparthotel pages may be retained as discovery leads if they describe a specific accommodation property. Exclude sale, parking, commercial, WG/room-share, press, blogs and price-statistics pages. Never invent URLs.';
     // Foreground methods are additive; each enabled method runs independently within the shared deadline.
     if (!req.body?.__backgroundResume && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
       serperPrimaryAttempted = true;
@@ -618,16 +619,16 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const localityPostcodes:Record<string,string[]>={chur:['7000','7001'],tschiertschen:['7064'],praden:['7064']};
       const primaryPostcodes=primaryLocalityIds.flatMap((id:string)=>localityPostcodes[id]||[]);
       const fallbackPostcodes=fallbackLocalityIds.flatMap((id:string)=>localityPostcodes[id]||[]);
-      const rentalQueryTerms='("Wohnung mieten" OR "Haus mieten" OR Mietwohnung) -kaufen -parkplatz -WG -hotel -ferien';
+      const rentalQueryTerms='("Ferienwohnung" OR "Ferienhaus" OR Chalet OR Unterkunft OR Apartment OR "Wohnung mieten" OR "Haus mieten" OR Langzeitmiete OR "auf Anfrage") -kaufen -verkauf -parkplatz -garage -gewerbe -büro -WG';
       const primaryQueries=searchableSources.map((source) => 'site:' + source.host + ' (' + primaryLocalityTerms + (primaryPostcodes.length?' OR '+primaryPostcodes.map(code=>'"'+code+'"').join(' OR '):'') + ') '+rentalQueryTerms);
       const fallbackSources=searchableSources.filter((source)=>['realadvisor','flatli','homegate','immoscout24','newhome','lookmove_portal','lookmove_api','flatfox'].includes(source.id));
       const fallbackQueries=fallbackLocalityTerms?fallbackSources.map((source) => 'site:' + source.host + ' (' + fallbackLocalityTerms + (fallbackPostcodes.length?' OR '+fallbackPostcodes.map(code=>'"'+code+'"').join(' OR '):'') + ') '+rentalQueryTerms):[];
-      const extraQueries=[...primaryQueries,...fallbackQueries].slice(0,32);
+      const extraQueries=[...primaryQueries,...fallbackQueries].slice(0,45);
       const primary = await fetchSerperDigestMulti({
         apiKey: process.env.SERPER_API_KEY as string,
         userText, today, timeoutMs: Math.max(1000, Math.min(25_000, searchDeadlineAt - Date.now())), num: 10,
         fetchPages: false, maxPages: 1, extraQueries,
-        maxQueries: Math.min(32, searchableSources.length), maxSources: 500, extraQueriesFirst: true,
+        maxQueries: Math.min(45, searchableSources.length), maxSources: 500, extraQueriesFirst: true,
       });
       serperStatus = primary.status;
       serperReason = primary.reason || null;

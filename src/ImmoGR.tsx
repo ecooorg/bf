@@ -7,7 +7,7 @@ type ImmoGRStatus = { product: string; stage: string; liveDiscoveryEnabled: bool
 type DiscoveryLead = { title: string; url: string; host: string; snippet?: string; verification: string; freshness?: string; lastCheckedAt?: string | null; availabilityState?: string; locality?: string | null; localityId?: string | null; propertyType?: string; priceAmount?: number | null; rooms?: number | null; currency?: string | null; pricePeriod?: string; ownerClass?: string; qualification?: string; confidence?: string; sourceName?: string; nearbyAlternative?: boolean; evidence?: Array<{ field: string; quote: string }> };
 type LocalityOption = { id: string; name: string; canton: 'GR'; group: 0 | 1 | 2 };
 type GroupMode = 'group1' | 'group2' | 'both' | 'chur';
-type ManualSource = { id: string; name: string; category: string; ownerSignal: string; homepageUrl?: string };
+type ManualSource = { id: string; name: string; category: string; ownerSignal: string; homepageUrl?: string; discoveryDefault?: boolean };
 type ManualDraft = { resultCategory: 'direct_rental' | 'private_owner_prospect'; canonicalUrl: string; localityId: string; pageTitle: string; propertyType: string; priceAmount: string; currency: string; pricePeriod: string; ownerClass: string; availability: string; accessOutcome: string; notes: string };
 type ProbeBatchResult = { sourceId: string; sourceName: string; status: string; reason?: string; requestCount?: number | null; reportPath?: string | null };
 type ProbeBatchReport = { generatedAt: string; sourceCount: number; requestsSentByThisBatch: number | null; summary: Record<string, number>; results: ProbeBatchResult[] };
@@ -77,7 +77,7 @@ export default function ImmoGR() {
   useEffect(() => {
     fetch('/api/immogr/sources', { credentials: 'same-origin' })
       .then(async (response) => { const body = await response.json().catch(() => ({})); if (!response.ok) throw new Error(body.error || 'Source registry unavailable'); return body; })
-      .then((body) => { const next = Array.isArray(body.sources) ? body.sources : []; setSources(next); try { if (localStorage.getItem('immogr.searchSourceIds.test.v2') === null) setSelectedSourceIds(next.map((source: ManualSource) => source.id)); } catch { /* Browser storage may be unavailable. */ } })
+      .then((body) => { const next = Array.isArray(body.sources) ? body.sources : []; setSources(next); const defaults = next.filter((source: ManualSource) => source.discoveryDefault).map((source: ManualSource) => source.id); try { if (localStorage.getItem('immogr.searchSourceIds.test.v2') === null) setSelectedSourceIds(next.map((source: ManualSource) => source.id)); else setSelectedSourceIds((current) => [...new Set([...current, ...defaults])]); } catch { setSelectedSourceIds((current) => [...new Set([...current, ...defaults])]); } })
       .catch((reason) => setManualMessage(reason instanceof Error ? reason.message : 'Source registry unavailable'));
   }, []);
   useEffect(() => {
