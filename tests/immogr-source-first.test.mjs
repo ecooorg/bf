@@ -142,6 +142,8 @@ test('benchmark comparison is post-search matching only and reports misses plus 
   assert.equal(comparison.recall, 3 / 4);
   assert.equal(comparison.matches.find(x => x.benchmarkId === 'ref-3').status, 'missing');
   assert.equal(comparison.matches.find(x => x.benchmarkId === 'ref-4').matchedCardTitle, 'Bächli');
+  assert.equal(comparison.matches.find(x => x.benchmarkId === 'ref-4').matchedCardUrl, 'https://actual.example/brochure.pdf');
+  assert.match(comparison.matches.find(x => x.benchmarkId === 'ref-4').matchedCardEvidence, /Held-Fili/);
   assert.equal(comparison.extraCards[0].id, 'extra');
   assert.equal(cards.length, 4, 'comparison does not mutate or create crawler cards');
 });
