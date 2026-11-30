@@ -69,3 +69,7 @@ immogr_ui_snapshots stores one bounded JSON layout snapshot per search run (run_
 
 - `immogr_scheduled_source_monitor_state`: round-robin cursor and latest operational status for the fixed Chur/Tschiertschen coverage sweep.
 - `immogr_scheduled_source_monitor_runs`: per-source scheduled run history, continuation status and sanitized diagnostics, linked to the corresponding discovery session.
+
+
+### Incremental discovery page journal (2026-11-30)
+`immogr_discovery_page_progress` stores one bounded row per seeded or visited URL and source/session. The row is updated as a page moves from queued to retrieved/failed/timeout and records HTTP status, coarse page type, locality-matching candidate count, queue counters, and sanitized diagnostics. It stores no raw HTML or full page text. This makes source and seed-page progress visible even if the overall discovery request later times out.

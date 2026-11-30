@@ -68,3 +68,14 @@ export function extractImmoGRSitemapUrls(xml: string, sourceHost: string, maxUrl
   }
   return [...found];
 }
+
+/** Reject only clearly identifiable Facebook personal-profile URLs, not public business pages. */
+export function isFacebookPersonalProfileUrl(value: string): boolean {
+  try {
+    const url = new URL(value);
+    const host = url.hostname.toLowerCase().replace(/^www\./, '');
+    if (host !== 'facebook.com' && !host.endsWith('.facebook.com')) return false;
+    const path = url.pathname.toLowerCase();
+    return path === '/profile.php' || path === '/user.php' || path.startsWith('/people/') || /^\/\d{6,}(?:\/|$)/.test(path) || url.searchParams.has('profile_id');
+  } catch { return false; }
+}

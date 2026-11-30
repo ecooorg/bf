@@ -7,7 +7,7 @@ import { getPool } from '../database.ts';
 import { recordApplicationLog } from '../projectDiagnostics.ts';
 import { fetchSerperDigestMulti, fetchWebSearchDigest, type SearchClientLike } from '../webSearch.ts';
 import { IMMOGR_LOCALITIES, isImmoGRGroupMode, localitiesForMode } from './localities.ts';
-import { isDiscoveryUrlInScope, resolveDiscoverySourceScope, pageMentionsSelectedLocality, extractImmoGRSitemapUrls } from './discovery-scope.ts';
+import { isDiscoveryUrlInScope, resolveDiscoverySourceScope, pageMentionsSelectedLocality, extractImmoGRSitemapUrls, isFacebookPersonalProfileUrl } from './discovery-scope.ts';
 import { buildImmoGRListingPrompt, normalizeImmoGRListingAnalysis, parseImmoGRModelJson } from './listing-analysis.ts';
 import { fetchImmoGRPage } from './page-fetcher.ts';
 import { IMMOGR_FIRST_STAGE_BUDGET_MS, IMMOGR_RETRY_STAGE_BUDGET_MS, IMMOGR_SEARCH_TOTAL_BUDGET_MS, IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS, sourcePollConcurrency } from './source-poll-budget.ts';
@@ -393,8 +393,20 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       let visited=new Set<string>();
       let queueKeys=new Set<string>();
       let pagesVisited=0;
+      let crawlProgressPool:any=null;
+      const recordCrawlPageProgress=async(url:string,status:'queued'|'retrieved'|'failed'|'timeout',pageType:string,httpStatus:number|null,candidateCount:number,details:Record<string,unknown>={})=>{
+        if(!crawlProgressPool)return;
+        try{await crawlProgressPool.query(`INSERT INTO immogr_discovery_page_progress(session_id,source_id,canonical_url,status,page_type,http_status,pages_visited,candidate_count,links_queued,details,last_seen_at)
+          SELECT $1,$2,$3,$4,$5,$6,$7,$8,$9,$10::jsonb,now()
+          WHERE EXISTS(SELECT 1 FROM immogr_discovery_page_progress WHERE session_id=$1 AND source_id=$2 AND canonical_url=$3)
+             OR (SELECT count(*) FROM immogr_discovery_page_progress WHERE session_id=$1 AND source_id=$2)<500
+          ON CONFLICT(session_id,source_id,canonical_url) DO UPDATE SET status=EXCLUDED.status,page_type=EXCLUDED.page_type,http_status=COALESCE(EXCLUDED.http_status,immogr_discovery_page_progress.http_status),pages_visited=EXCLUDED.pages_visited,candidate_count=EXCLUDED.candidate_count,links_queued=EXCLUDED.links_queued,details=EXCLUDED.details,last_seen_at=now()`,
+          [requestId,scope.id,url,status,pageType,httpStatus,pagesVisited,candidateCount,linksQueued,JSON.stringify(details)]);
+        }catch(error){console.warn('[ImmoGR] incremental page journal write failed',scope.id,String((error as Error)?.message||error).slice(0,100));}
+      };
       try {
         const statePool=await getPool();
+        crawlProgressPool=statePool;
         const saved=await statePool.query('SELECT queue,visited,pages_visited FROM immogr_source_crawl_state WHERE session_id=$1 AND source_id=$2',[requestId,scope.id]);
         if(saved.rows.length){queue=Array.isArray(saved.rows[0].queue)?saved.rows[0].queue:[];visited=new Set(Array.isArray(saved.rows[0].visited)?saved.rows[0].visited:[]);pagesVisited=Number(saved.rows[0].pages_visited)||0;}
       } catch(error) { console.warn('[ImmoGR] crawl checkpoint read failed',scope.id,String((error as Error)?.message||error).slice(0,100)); }
@@ -404,6 +416,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const slug=(name:string)=>name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
         const seeds=[...new Set([...(source.searchUrlTemplates||[]).flatMap(template=>localityNames.map(name=>template.replaceAll('{slug}',slug(name)))),...localityIds.flatMap(id=>source.searchUrlTemplatesByLocality?.[String(id)]||[])])];
         queue=[{url:source.homepageUrl,depth:0},...seeds.map(url=>({url,depth:1})),{url:new URL('/sitemap.xml',homepage).toString(),depth:1},{url:new URL('/sitemap_index.xml',homepage).toString(),depth:1}];
+        for(const seed of queue)await recordCrawlPageProgress(seed.url,'queued','seed',null,0,{depth:seed.depth,seed:true});
       }
       const crawl=async()=>{
         while(queue.length&&pagesVisited<5000&&!controller.signal.aborted&&Date.now()<hardDeadlineAt){
@@ -420,7 +433,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           if(visited.has(key)||visited.has(requestedUrl))continue;
           try{
             const fetched=await fetchImmoGRPage(requestedUrl,{allowedHosts:[host],signal:controller.signal,timeoutMs:Math.min(12_000,Math.max(1000,hardDeadlineAt-Date.now()))});
-            if(fetched.ok===false){if(controller.signal.aborted){queue.unshift(item);break;}visited.add(key);failureReason ||= fetched.code;continue;}
+            if(fetched.ok===false){await recordCrawlPageProgress(requestedUrl,controller.signal.aborted?'timeout':'failed','unknown',fetched.statusCode||null,0,{reason:fetched.code,detail:fetched.detail||null});if(controller.signal.aborted){queue.unshift(item);break;}visited.add(key);failureReason ||= fetched.code;continue;}
             visited.add(key);pagesVisited++;firstHttpStatus ||= fetched.page.statusCode;
             if(/xml/i.test(fetched.page.contentType)||/<(?:urlset|sitemapindex)\b/i.test(fetched.page.html)){
               const sitemapUrls=extractImmoGRSitemapUrls(fetched.page.html,host,5000);
@@ -432,6 +445,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
                 if(!visited.has(key)&&!queueKeys.has(key)){queue.push({url:sitemapUrl,depth:item.depth+1});queueKeys.add(key);linksQueued++;}
                 if(sitemapIndex>0&&sitemapIndex%250===0)await new Promise<void>(resolve=>setImmediate(resolve));
               }
+              await recordCrawlPageProgress(requestedUrl,'retrieved','sitemap',fetched.page.statusCode,0,{sitemapUrlCount:sitemapUrls.length,queueLength:queue.length});
               continue;
             }
             const parsed=parseImmoGRHtml(fetched.page.html,fetched.page.finalUrl);
@@ -448,6 +462,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
                 directLeads.push({title:String(relevantBlocks[0]?.slice(0,180)||parsed.title||source.name).slice(0,180),url:resultUrl.toString(),host,snippet:String(matchedText||parsed.title+' '+parsed.description).slice(0,900),sourceId:source.id,sourceName:source.name});
               }
             }
+            await recordCrawlPageProgress(requestedUrl,'retrieved','html',fetched.page.statusCode,matchingBlocks.length+structuredBlocks.length,{title:parsed.title.slice(0,180),localityMatch:Boolean(matchingBlocks.length||titleMatches||structuredBlocks.length),contentBlockCount:parsed.contentBlocks?.length||0,structuredBlockCount:structuredBlocks.length});
             if(item.depth<10)for(const link of parsed.links.sort((a,b)=>{const score=(u:string,t:string)=>((/mieten|rent|rental|immobilien|search|suchen|graubuenden|ort-|location|treffer/i.test(u+' '+t))?3:0)+localePriority(u);return score(b.url,b.text)-score(a.url,a.text);})) {
               if(queue.length>=20000||controller.signal.aborted)break;
               try{
@@ -536,6 +551,22 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const directPollDurationMs = Date.now() - directPollStartedAt;
     const startedAt = Date.now();
     const attemptedModels: string[] = [];
+    const providerRelevanceRejections:Array<{title:string;url:string;reason:string}>=[];
+    const filterProviderCandidates=(sources:any[])=>{
+      const accepted:any[]=[];
+      for(const source of sources){
+        const title=String(source.title||'').slice(0,180),url=String(source.url||'');
+        const localityRelevant=pageMentionsSelectedLocality(title+' '+String(source.snippet||'')+' '+url,localityNames);
+        const facebookProfile=isFacebookPersonalProfileUrl(url);
+        if(!localityRelevant||facebookProfile){
+          let safeUrl='';try{const parsed=new URL(url);safeUrl=parsed.origin+parsed.pathname;}catch{}
+          providerRelevanceRejections.push({title,url:safeUrl,reason:facebookProfile?'facebook_personal_profile':'no_selected_locality_mention'});
+          continue;
+        }
+        accepted.push(source);
+      }
+      return accepted;
+    };
     const today = new Date().toISOString().slice(0, 10);
     let result: Awaited<ReturnType<typeof fetchWebSearchDigest>> | null = directLeads.length
       ? {status:'used',digest:directLeads.map((lead)=>lead.title+' '+lead.url).join('\n').slice(0,12000),sources:directLeads.map((lead)=>({title:lead.title,url:lead.url,snippet:lead.snippet,sourceId:lead.sourceId})),queries:[],model:'direct_source_poll'}
@@ -577,7 +608,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       });
       serperStatus = primary.status;
       serperReason = primary.reason || null;
-      if (primary.status === 'used') result = primary;
+      if (primary.status === 'used') { const relevantSources=filterProviderCandidates(primary.sources); result={...primary,sources:relevantSources,digest:relevantSources.map((source:any)=>String(source.title||'')+' '+String(source.url||'')).join('\n').slice(0,12000)}; }
     }
 
     if (!req.body?.__backgroundResume && (!result || result.status !== 'used' || !result.sources?.length) && searchClient && searchModels.length && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
@@ -590,7 +621,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       });
       geminiStatus = result.status;
       geminiReason = result.reason || null;
-      if (result.status === 'used') provider = 'gemini_google_search';
+      if (result.status === 'used') { const relevantSources=filterProviderCandidates(result.sources); result={...result,sources:relevantSources,digest:relevantSources.map((source:any)=>String(source.title||'')+' '+String(source.url||'')).join('\\n').slice(0,12000)}; provider = 'gemini_google_search'; }
     }
 
     const durationMs = Date.now() - startedAt;
@@ -618,9 +649,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const inSelectedScope = isDiscoveryUrlInScope(source.url, searchableSources);
       const duplicate = Boolean(canonicalUrl && seenCandidateUrls.has(canonicalUrl));
       if (canonicalUrl && !duplicate) seenCandidateUrls.add(canonicalUrl);
-      const accepted = inSelectedScope && !duplicate;
+      const localityRelevant=pageMentionsSelectedLocality(String(source.title||'')+' '+String(source.snippet||'')+' '+String(source.url||''),localityNames);
+      const facebookProfile=isFacebookPersonalProfileUrl(String(source.url||''));
+      const accepted = inSelectedScope && !duplicate && localityRelevant && !facebookProfile;
       if (accepted) acceptedCandidates.push(source);
-      return { title: String(source.title || '').slice(0, 180), url: safeUrl, host, inSelectedScope, duplicate, decision: accepted ? 'accepted' : 'rejected', reason: !inSelectedScope ? 'outside_selected_source_domains' : duplicate ? 'duplicate_url' : null };
+      return { title: String(source.title || '').slice(0, 180), url: safeUrl, host, inSelectedScope, duplicate, localityRelevant, facebookProfile, decision: accepted ? 'accepted' : 'rejected', reason: !inSelectedScope ? 'outside_selected_source_domains' : facebookProfile ? 'facebook_personal_profile' : !localityRelevant ? 'no_selected_locality_mention' : duplicate ? 'duplicate_url' : null };
     });
     const diagnosticDetails = {
       category, query: userQuery, localityCount: selectedLocalities.length, localityIds, localities: localityNames,
@@ -632,7 +665,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       directPollSourceCount: directPollSources.length, directPollResultCount: directLeads.length, directPollPageLimitPerSource: 5000, directPollDepthLimit: 10, directPollStartedAt: new Date(directPollStartedAt).toISOString(), directPollDurationMs, directPollFirstStageDurationMs, directPollRetryStageDurationMs, directPollOutcomes, directPollRetryOutcomes, buildCommit: process.env.RENDER_GIT_COMMIT || process.env.COMMIT_SHA || null, directPollBudgetMs:IMMOGR_SEARCH_TOTAL_BUDGET_MS, directPollFirstStageBudgetMs:IMMOGR_FIRST_STAGE_BUDGET_MS, directPollRetryBudgetMs:IMMOGR_RETRY_STAGE_BUDGET_MS, directPollPerSourceTimeoutMs:IMMOGR_SOURCE_ATTEMPT_TIMEOUT_MS,
       geminiStatus: geminiStatus === 'not_attempted' && searchDeadlineAt-Date.now() < 1000 ? 'skipped_search_deadline' : geminiStatus, geminiReason: geminiReason || (Date.now() >= searchDeadlineAt ? 'The five-minute search deadline was reached.' : null), serperPrimaryAttempted, serperFallbackAttempted, serperStatus: serperStatus === 'not_attempted' && searchDeadlineAt-Date.now() < 8000 ? 'skipped_search_deadline' : serperStatus, serperReason: serperReason || (Date.now() >= searchDeadlineAt ? 'The five-minute search deadline was reached.' : null),
       reason: String(result?.reason || '').slice(0, 240), queryCount: result?.queries.length || 0,
-      groundedSourceCount: candidateSources.length, acceptedCandidateCount: acceptedCandidates.length,
+      groundedSourceCount: candidateSources.length, acceptedCandidateCount: acceptedCandidates.length, providerRelevanceRejectedCount:providerRelevanceRejections.length, providerRelevanceRejections:providerRelevanceRejections.slice(0,100),
       rejectedOutsideSelectedHostCount: candidateDecisions.filter((item) => item.reason === 'outside_selected_source_domains').length,
       duplicateCandidateCount: candidateDecisions.filter((item) => item.duplicate).length,
       resultHostCount: resultHosts.length,

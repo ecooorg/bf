@@ -126,3 +126,32 @@ test('large sitemap queues use bounded Set-based deduplication and yield to the 
 
 
 test('KeepAlive uses the dedicated public liveness endpoint before the locality source probe',()=>{const keep=readFileSync(new URL('../server/keepAlive.ts',import.meta.url),'utf8');const routes=readFileSync(new URL('../server/healthRoutes.ts',import.meta.url),'utf8');assert.match(keep,/request\('\/health', 'api', home, budget\.signal\)/);assert.match(routes,/app\.get\('\/health'/);assert.match(keep,/options\.onScheduledVisit\(\)/);});
+
+
+test('provider candidates require an individual selected-locality mention and exclude identifiable Facebook profiles', async () => {
+ const { pageMentionsSelectedLocality, isFacebookPersonalProfileUrl } = await import('../server/immogr/discovery-scope.ts');
+ assert.equal(pageMentionsSelectedLocality('Wohnung in Chur · CHF 1,850', ['Chur']), true);
+ assert.equal(pageMentionsSelectedLocality('Apartment in Zurich · CHF 1,850', ['Chur']), false);
+ assert.equal(isFacebookPersonalProfileUrl('https://www.facebook.com/profile.php?id=123456789'), true);
+ assert.equal(isFacebookPersonalProfileUrl('https://www.facebook.com/people/Jane-Doe/123456789'), true);
+ assert.equal(isFacebookPersonalProfileUrl('https://www.facebook.com/immobilien-example'), false);
+});
+
+test('incremental discovery page journal is persisted per source URL and bounded by the crawl page ceiling', () => {
+ const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
+ const migration=readFileSync(new URL('../migrations/052_immogr_incremental_page_progress_and_lead_relevance.sql',import.meta.url),'utf8');
+ assert.match(s,/INSERT INTO immogr_discovery_page_progress/);
+ assert.match(s,/recordCrawlPageProgress\(seed.url,'queued','seed'/);
+ assert.match(s,/recordCrawlPageProgress\(requestedUrl,'retrieved','html'/);
+ assert.match(s,/recordCrawlPageProgress\(requestedUrl,'retrieved','sitemap'/);
+ assert.match(migration,/PRIMARY KEY \(session_id,source_id,canonical_url\)/);
+ assert.match(migration,/CREATE INDEX IF NOT EXISTS immogr_discovery_page_progress_updated_idx/);
+});
+
+test('provider lead relevance is checked before persistence and rejected leads stay out of the result list', () => {
+ const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
+ assert.match(s,/pageMentionsSelectedLocality\(String\(source\.title\|\|''\)\+' '\+String\(source\.snippet\|\|''\)\+' '\+String\(source\.url\|\|''\),localityNames\)/);
+ assert.match(s,/isFacebookPersonalProfileUrl/);
+ assert.match(s,/no_selected_locality_mention/);
+ assert.match(s,/facebook_personal_profile/);
+});

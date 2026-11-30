@@ -111,3 +111,7 @@ Sitemap URL expansion is capped at 5,000 queued URLs per source checkpoint, dedu
 
 ## D-IMMOGR-034 — KeepAlive liveness and scheduled source coverage (2026-11-30)
 KeepAlive first checks the dedicated public `/health` liveness endpoint, then performs the Chur/Tschiertschen provider-free source probe on its 10–12 minute cadence. Render's platform health-check path should be `/health` (liveness only, not database readiness); it must remain independent of the scheduled crawl so a slow source cannot mask a dead process or cause restarts for transient database readiness failures.
+
+
+## D-IMMOGR-035 — Incremental page diagnostics and locality-gated provider leads (2026-11-30)
+Direct crawl progress is persisted URL-by-URL during the crawl, not only at request completion. Each source seed and fetched page records status, HTTP status, coarse page type, locality-match candidate count, queue counters, and sanitized details. Serper and Gemini candidate URLs are usable only when that individual result title/snippet mentions at least one selected locality and the URL is not an identifiable Facebook personal-profile URL; preserve source provenance and never infer locality from unrelated results. This relevance gate does not add rental/property/price filters. Existing obvious root-page and personal-profile noise is marked rejected additively; evidence-backed detail pages are not changed. No provider calls are added or made by this decision.

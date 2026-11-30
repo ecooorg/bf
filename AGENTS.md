@@ -425,3 +425,7 @@ Working rules and hard gates: **this file**.
 
 ### Owner authorization — provider-free crawl continuation (2026-11-29)
 The Owner explicitly authorizes background continuation of unfinished ImmoGR public crawl queues from a user-initiated search session. Continuations may only resume persisted URLs on Owner-selected source domains and selected localities. They must obey robots.txt, SSRF/public-DNS, redirect, size and timeout protections and must never invoke Serper/Gemini. Discovery snippets remain unverified leads. No new paid provider usage is authorized. This supersedes the previous blanket ban on background automation only for this narrow crawl-continuation scope.
+
+
+## ImmoGR operational delivery note (2026-11-30)
+For discovery changes, persist source/page diagnostics incrementally and apply selected-locality relevance to every provider result before it can be returned or stored. Keep changes in small, coherent commits; the owner-authorized Core CI must run core tests and a production build on each push. Never claim pre-push local verification when only hosted CI was run.
