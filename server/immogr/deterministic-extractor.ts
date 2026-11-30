@@ -154,7 +154,7 @@ export function extractImmoGRDetailLinks(input: { page: ParsedHtmlPage; pageUrl:
   const linkText=String(link.text||'');
   const searchable=normalizeLocality(linkText+' '+url.pathname+' '+url.search);
   const linkIsLocal=localityTokens.some(token=>searchable.includes(token))||postcodes.some(postcode=>searchable.includes(postcode));
-  const explicitPlace=/(?:\\bin\\s+|\\bnear\\s+|\\bbei\\s+|à\\s+|\\ba\\s+)([a-z][a-z\\s'-]{1,35})$/i.exec(normalizeLocality(linkText));
+  const explicitPlace=/(?:\bin\s+|\bnear\s+|\bbei\s+|à\s+|\ba\s+)([a-z][a-z\s'-]{1,35})$/i.exec(normalizeLocality(linkText));
   const selectedNames=localityTokens.map(token=>token.trim());
   if(explicitPlace&&!selectedNames.includes(explicitPlace[1].trim())&&!postcodes.some(postcode=>searchable.includes(postcode)))continue;
   // A locality-specific catalogue may link to detail slugs that omit the town;
