@@ -269,7 +269,7 @@ test('ImmoGR tablet page viewer keeps photo loading opt-in and source selection 
 test('ImmoGR discovery is bounded to 500 candidate URLs and retains selected-domain boundaries', () => {
   const routes = read('server/immogr/index.ts');
   const search = read('server/webSearch.ts');
-  assert.match(routes, /maxQueries: Math\\.min\\(45, searchableSources\\.length\\)/);
+  assert.match(routes, /maxQueries: Math\.min\(45, searchableSources\.length\)/);
   assert.match(routes, /maxSources: 500/);
   assert.match(routes, /acceptedCandidates\.slice\(0, 500\)/);
   assert.match(routes, /outsideSelectedHostCount/);
@@ -487,7 +487,7 @@ test('Tschiertschen benchmark discovery includes tourism and owner-accommodation
   assert.doesNotMatch(routes,/-hotel -ferien/);
   assert.ok(registry.sources.some(source=>source.id==='chur_tourismus'&&source.homepageUrl==='https://shop.churtourismus.ch/Tschiertschen/ukv'));
   for(const id of ['amantes_owner_sites','ferienwohnung_tschiertschen','aux_losanges','enderdorf55','guedahof','tschiertschen_municipality','expydoc_archive']) assert.ok(registry.sources.some(source=>source.id===id&&source.discoveryDefault));
-  assert.match(read('docs/IMMOGR_ACCEPTANCE_CRITERIA.md'),/five mandatory|five.*facts/i);
+  assert.match(read('docs/IMMOGR_ACCEPTANCE_CRITERIA.md'),/all mandatory|Each mandatory fact/i);
 });
 
 test('frontend expands sparse localities and labels nearby qualified alternatives',()=>{
