@@ -65,3 +65,8 @@ Flatli, Lookmove, WGZimmer and e-domizil seeds were added after verifying public
 
 ## Superseded discovery filters
 The old D-IMMOGR-035 requirement that provider result title/snippet/URL mention a selected locality is removed for discovery leads. Candidates from selected registered hosts are retained (except identifiable personal Facebook profiles and scope/safety rejections); fetched page content must independently establish locality. This does not relax Search Result qualification.
+
+## Empty-result recovery implementation (2026-11-30)
+A production run had 58 URLs attempted, 24 retrieved, 14 non-listing pages rejected, 10 catalog pages with zero detail links, 34 retrieval failures, zero verified detail pages and zero qualified listings. All 10 retrieved catalog pages were RealAdvisor; its listing route pattern was missing from the catalog-link adapter. Provider candidates included non-rental categories, and Gemini was quota-exhausted.
+Implemented code changes: long-term-rental source/category eligibility, explicit rental-intent/locality/postcode search terms, rejection of obvious sale/parking/WG/tourism/press/statistics noise, RealAdvisor detail-link expansion, Tschiertschen-Praden locality alias, deduplication of direct crawl candidates, and nearby owner-defined locality fallback with UI labels. Strict result criteria remain unchanged.
+**Open validation:** tests and production build are still to be run; the next live search must confirm detail pages and qualified candidates. Results cannot be guaranteed if current listings do not meet the selected criteria.
