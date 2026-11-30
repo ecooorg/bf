@@ -32,10 +32,11 @@ function linksFrom(html: string, baseUrl: string): string[] {
       if (/duckduckgo\.com$/i.test(url.hostname) && url.searchParams.has('uddg')) url = new URL(url.searchParams.get('uddg')!);
       const anchorText = decode(match[2].replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
       const accommodationHint = /ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|holiday home|rental|mieten|tschiertschen|praden/i.test(anchorText + ' ' + url.pathname);
+      const brochurePdf = /\\.pdf(?:$|[?#])/i.test(url.pathname) && /download|pdf|brosch|unterkunft|ferien/i.test(anchorText + ' ' + url.pathname);
       const sameHostDetail = url.hostname.toLowerCase() === sourceHost && /\/ukv\/house\//i.test(url.pathname);
       const externalResult = url.hostname.toLowerCase() !== sourceHost && !/(duckduckgo|google|bing|facebook|instagram|youtube|linkedin)\./i.test(url.hostname) && accommodationHint;
       const localListingPath = url.hostname.toLowerCase() === sourceHost && /ukv|ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|haus-mieten|rooms?|listing|property/i.test(url.pathname);
-      if (url.protocol === 'https:' && (sameHostDetail || localListingPath || externalResult)) found.add(canonicalSourceUrl(url.toString()));
+      if (url.protocol === 'https:' && (sameHostDetail || localListingPath || externalResult || brochurePdf)) found.add(canonicalSourceUrl(url.toString()));
     } catch { /* malformed or non-public result link */ }
   }
   return [...found];
@@ -80,7 +81,7 @@ function pdfLocalAccommodationEntries(text: string): Array<{title:string;excerpt
     else if (/^(?:Aux)$/i.test(tokens[0] || '')) title = tokens.slice(0, 2).join(' ');
     title = title.replace(/[.,;:]+$/, '').trim();
     if (title.length < 3) continue;
-    const excerpt = lines.slice(Math.max(0, i - 3), Math.min(lines.length, i + 8)).join(' ').slice(0, 650);
+    const excerpt = lines.slice(Math.max(0, i - 2), Math.min(lines.length, i + 4)).join(' ').slice(0, 360);
     if (!entries.some(item => normalizedPropertyKey(item.title) === normalizedPropertyKey(title))) entries.push({title,excerpt});
   }
   return entries;
@@ -125,7 +126,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
         const id = canonicalSourceUrl(finalUrl).replace(/\/$/, '');
         const propertyKey = normalizedPropertyKey(title);
         const duplicate = cards.some(card => card.id === id || (propertyKey.length >= 5 && normalizedPropertyKey(card.title) === propertyKey && card.locality === locality));
-        if (!duplicate) { cards.push({ id, title, url: canonicalSourceUrl(finalUrl), host, locality, ...facts, rooms, excerpt: text.slice(0, 520), sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)] }); cardCreated = true; } else { const existing = cards.find(card => card.id === id || (propertyKey.length >= 5 && normalizedPropertyKey(card.title) === propertyKey && card.locality === locality)); if (existing) { if (!existing.sourceUrls.includes(canonicalSourceUrl(finalUrl))) existing.sourceUrls.push(canonicalSourceUrl(finalUrl)); if (/\\.pdf(?:$|[?#])/i.test(existing.url) && !/\\.pdf(?:$|[?#])/i.test(finalUrl)) { existing.url = canonicalSourceUrl(finalUrl); existing.host = new URL(finalUrl).hostname; existing.title = title.length > existing.title.length ? title : existing.title; existing.sourceId = task.sourceId; existing.httpStatus = result.page.statusCode; } if (!existing.priceText && facts.priceText) Object.assign(existing, facts); if (existing.rooms == null && rooms != null) existing.rooms = rooms; if (text.length > existing.excerpt.length) existing.excerpt = text.slice(0, 520); } }
+        if (!duplicate) { cards.push({ id, title, url: canonicalSourceUrl(finalUrl), host, locality, ...facts, rooms, excerpt: text.slice(0, 520), sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)] }); cardCreated = true; } else { const existing = cards.find(card => card.id === id || (propertyKey.length >= 5 && normalizedPropertyKey(card.title) === propertyKey && card.locality === locality)); if (existing) { if (!existing.sourceUrls.includes(canonicalSourceUrl(finalUrl))) existing.sourceUrls.push(canonicalSourceUrl(finalUrl)); if (existing.url.toLowerCase().includes('.pdf') && !finalUrl.toLowerCase().includes('.pdf')) { existing.url = canonicalSourceUrl(finalUrl); existing.host = new URL(finalUrl).hostname; existing.title = title.length > existing.title.length ? title : existing.title; existing.sourceId = task.sourceId; existing.httpStatus = result.page.statusCode; } if (!existing.priceText && facts.priceText) Object.assign(existing, facts); if (existing.rooms == null && rooms != null) existing.rooms = rooms; if (text.length > existing.excerpt.length) existing.excerpt = text.slice(0, 520); } }
       }
       observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'retrieved', httpStatus: result.page.statusCode, pageTitle: title || (pdfTextExtracted ? '(PDF text extracted)' : '(no title in fetched HTML)'), textLength: text.length, discoveredDetailUrls: childLinks.length, cardCreated, reason: pdfTextExtracted ? 'pdf_text_extracted' : undefined });
     }
