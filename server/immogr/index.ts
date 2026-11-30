@@ -703,7 +703,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const pending = await pool.query(`SELECT r.request_id,r.source_id
         FROM immogr_scheduled_source_monitor_runs r
         JOIN immogr_discovery_sessions s ON s.id=r.request_id
-        WHERE r.status IN ('active','running') AND s.active=true
+        WHERE r.status IN ('active','running','failed') AND s.active=true
         ORDER BY r.started_at ASC LIMIT 1`);
       if (pending.rows.length) {
         requestId = String(pending.rows[0].request_id);
@@ -738,7 +738,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     } catch (error) {
       if (requestId) {
         const pool = await getPool().catch(() => null);
-        if (pool) await pool.query("UPDATE immogr_scheduled_source_monitor_runs SET status='failed',last_polled_at=now(),finished_at=now(),diagnostics=$2::jsonb WHERE request_id=$1", [requestId, JSON.stringify({ error: String((error as Error)?.message || error).slice(0, 180) })]).catch(() => undefined);
+        if (pool) {
+          const session = await pool.query("SELECT active FROM immogr_discovery_sessions WHERE id=$1", [requestId]).catch(() => ({ rows: [] as any[] }));
+          const resumable = Boolean(session.rows[0]?.active);
+          const status = resumable ? 'active' : 'failed';
+          const diagnostics = { error: String((error as Error)?.message || error).slice(0, 180), resumable };
+          await pool.query("UPDATE immogr_scheduled_source_monitor_runs SET status=$2,last_polled_at=now(),finished_at=CASE WHEN $2='active' THEN NULL ELSE now() END,diagnostics=$3::jsonb WHERE request_id=$1", [requestId, status, JSON.stringify(diagnostics)]).catch(() => undefined);
+          await pool.query("UPDATE immogr_scheduled_source_monitor_state SET last_source_id=$2,last_request_id=$3,last_status=$4,last_finished_at=now(),updated_at=now() WHERE monitor_id=$1", [monitorId, sourceId, status]).catch(() => undefined);
+        }
       }
       console.warn('[ImmoGR] scheduled source monitor tick failed', { sourceId, error: String((error as Error)?.message || error).slice(0, 140) });
     } finally { scheduledMonitorBusy = false; }
