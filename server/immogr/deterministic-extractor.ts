@@ -149,6 +149,12 @@ export function extractImmoGRDetailLinks(input: { page: ParsedHtmlPage; pageUrl:
   if(/(?:trefferliste|search|results|result-list|suchergebnis|filter|\/rent\/[^/]+\/?$|\/mieten\/[^/]+\/?$)/i.test(path))continue;
   const realAdvisorDetail=host==='realadvisor.ch'&&/^\/de\/mieten\/wohnung\/(?!$)[a-z0-9][a-z0-9-]{5,}/i.test(path);
    const churTourismusDetail=host==='shop.churtourismus.ch'&&/^\/[^/]+\/ukv\/house\/[^/]+$/i.test(path);
+  if(churTourismusDetail){
+   const pathLocality=/^\/([^/]+)\/ukv\/house\/[^/]+$/i.exec(path)?.[1]||'';
+   const normalizeSlug=(value:string)=>normalized(value).replace(/\s+/g,'-');
+   const selectedSlugs=input.localities.flatMap(name=>localityAliases(name).map(normalizeSlug));
+   if(!selectedSlugs.includes(normalizeSlug(pathLocality)))continue;
+  }
   const genericDetail=/(?:\/listing\/|\/detail\/|\/property\/|\/object\/|\/objekt\/|\/annonce\/|\/annunci\/)[a-z0-9][a-z0-9._~-]{2,}/i.test(path)
    || /\/(?:immobilien|immobilier)\/(?:rent|mieten|location)\/.+\/(?:[a-z0-9-]*\d{5,}|\d{5,})\/?$/i.test(path);
   if(!realAdvisorDetail&&!churTourismusDetail&&!genericDetail)continue;
