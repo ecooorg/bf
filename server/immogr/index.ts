@@ -403,6 +403,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const timer=setTimeout(()=>controller.abort(),budget);
       let matchingPages=0,linksQueued=0,firstHttpStatus:number|undefined,failureReason:string|undefined;
       const homepage=new URL(source.homepageUrl);
+      const localityPostcodes:Record<string,string[]>={chur:['7000','7001'],tschiertschen:['7064']};
       const crawlUrlKey=(value:string)=>{const url=new URL(value);url.hash='';const parts=url.pathname.split('/');if(['de','fr','it','en'].includes((parts[1]||'').toLowerCase()))parts.splice(1,1);url.pathname=parts.join('/')||'/';url.searchParams.delete('lang');url.searchParams.delete('language');return url.toString();};
       const localityUrlPriority=(value:string)=>{try{const u=new URL(value);const text=(u.pathname+' '+u.search).toLowerCase();return localityNames.some((name:string)=>{const token=name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');const postcodes=localityPostcodes[String(localityIds[localityNames.indexOf(name)]||'')]||[];return token.length>2&&text.includes(token)||postcodes.some(postcode=>text.includes(postcode));})?100:0;}catch{return 0;}};
       const localePriority=(value:string)=>{try{const path=new URL(value).pathname.toLowerCase();if(path==='/de'||path.startsWith('/de/'))return 2;if(['/fr','/it','/en'].some(prefix=>path===prefix||path.startsWith(prefix+'/')))return -1;return 1;}catch{return 0;}};
@@ -432,7 +433,6 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       if(!queue.length&&pagesVisited===0){
         const slug=(name:string)=>name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
         const localitySeeds=localityIds.flatMap(id=>source.searchUrlTemplatesByLocality?.[String(id)]||[]);
-        const localityPostcodes:Record<string,string[]>={chur:['7000','7001'],tschiertschen:['7064']};
         const templateSeeds=(source.searchUrlTemplates||[]).flatMap(template=>localityNames.map((name,index)=>template.replaceAll('{slug}',slug(name)).replaceAll('{locality}',encodeURIComponent(name)).replaceAll('{id}',String(localityIds[index]||slug(name))).replaceAll('{postcode}',(localityPostcodes[String(localityIds[index])]||[])[0]||'')));
         const seeds=[...new Set([...localitySeeds,...templateSeeds])].filter(url=>{try{const u=new URL(url);const seedHost=u.hostname.toLowerCase().replace(/^www\./,'');return u.protocol==='https:'&&!u.username&&!u.password&&(seedHost===host||seedHost.endsWith('.'+host));}catch{return false;}});
         const exactLocalitySeeds=seeds.filter(url=>localityNames.some((name:string)=>{const token=slug(name);const id=String(localityIds[localityNames.indexOf(name)]||'');const u=new URL(url);const text=(u.pathname+' '+u.search).toLowerCase();const postcodeTokens=localityPostcodes[String(localityIds[localityNames.indexOf(name)]||id)]||[];return (token.length>2&&text.includes(token))||(id.length>2&&text.includes(id))||postcodeTokens.some(postcode=>text.includes(postcode));}));
