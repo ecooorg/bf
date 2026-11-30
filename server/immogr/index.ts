@@ -368,6 +368,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     if ('error' in sourceScope) return res.status(400).json({ success: false, code: 'INVALID_DISCOVERY_INPUT', error: sourceScope.error });
     if (!localityIds.length || localityIds.length > IMMOGR_LOCALITIES.length || selectedLocalities.length !== localityIds.length) return res.status(400).json({ success: false, code: 'INVALID_DISCOVERY_INPUT', error: 'Select one or more of the 45 owner-defined ImmoGR localities.' });
     const localityNames = selectedLocalities.map((item) => item.name);
+    const primaryLocalityIds = Array.isArray(req.body?.selectedLocalityIds) ? req.body.selectedLocalityIds.map(String).filter((id:string)=>localityIds.includes(id)) : localityIds;
+    const fallbackLocalityIds = Array.isArray(req.body?.fallbackLocalityIds) ? req.body.fallbackLocalityIds.map(String).filter((id:string)=>localityIds.includes(id)&&!primaryLocalityIds.includes(id)) : [];
     const userQuery = typeof req.body?.query === 'string' ? req.body.query.trim().slice(0, 240) : '';
     // Each foreground click owns a fresh search-run ID and durable session ID.
     // Only provider-free background continuation may resume an existing session.
@@ -605,7 +607,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     let serperReason: string | null = null;
     const intent = 'Find apartment or house rental offers in selected Graubünden localities. Prioritize 3.5–5.5 rooms and monthly CHF rent at or below CHF 2,000. The fetched specific property detail page must independently prove every admission fact. Private-owner identity and contact are not filters.';
     const selectedSourceInstructions = searchableSources.map((source) => source.name + ' (' + source.host + ')').join('; ');
-    const userText = intent + ' Exact target localities: ' + localityNames.join(', ') + '. User terms: ' + userQuery + '. Selected rental domains: ' + selectedSourceInstructions + '. Return individual apartment/house rental detail URLs with locality, room count and monthly rent visible in the page when possible. If only a locality-specific rental catalogue exists, return that catalogue URL as a secondary fallback. Exclude sale, parking, commercial, WG/room, hotel/holiday, tourism, press, statistics, agency and home pages. Never invent URLs.;
+    const primaryLocalityNames=primaryLocalityIds.map((id)=>IMMOGR_LOCALITIES.find((item)=>item.id===id)?.name||id);
+    const fallbackLocalityNames=fallbackLocalityIds.map((id)=>IMMOGR_LOCALITIES.find((item)=>item.id===id)?.name||id);
+    const userText = intent + ' Primary target localities: ' + primaryLocalityNames.join(', ') + (fallbackLocalityNames.length ? '. Nearby alternatives to include only when primary locality inventory is sparse: '+fallbackLocalityNames.join(', ') : '') + '. User terms: ' + userQuery + '. Selected rental domains: ' + selectedSourceInstructions + '. Return individual apartment/house rental detail URLs with locality, room count and monthly rent visible in the page when possible. If only a locality-specific rental catalogue exists, return that catalogue URL as a secondary fallback. Exclude sale, parking, commercial, WG/room, hotel/holiday, tourism, press, statistics, agency and home pages. Never invent URLs.;
     // Foreground methods are additive; each enabled method runs independently within the shared deadline.
     if (!req.body?.__backgroundResume && serperEnabled && searchableSources.length && searchDeadlineAt - Date.now() >= 8000) {
       serperPrimaryAttempted = true;
@@ -674,7 +678,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       return { title: String(source.title || '').slice(0, 180), url: safeUrl, host, inSelectedScope, duplicate, localityRelevant, facebookProfile, discoveryMethods:source.discoveryMethods||[source.discoveryMethod||provider], decision: accepted ? 'accepted' : 'rejected', reason: !inSelectedScope ? 'outside_selected_source_domains' : facebookProfile ? 'facebook_personal_profile' : duplicate ? 'duplicate_url' : null };
     });
     const diagnosticDetails = {
-      category, query: userQuery, localityCount: selectedLocalities.length, localityIds, localities: localityNames, freshLinksFound: acceptedCandidates.length, historicalRowsLoaded,
+      category, query: userQuery, localityCount: selectedLocalities.length, localityIds, primaryLocalityIds, fallbackLocalityIds, expandedLocalityIds: localityIds, localities: localityNames, freshLinksFound: acceptedCandidates.length, historicalRowsLoaded,
       sourceCount: sourceScope.sources.length, sourceIds: sourceScope.sources.map((source) => source.id),
       searchableSourceIds: searchableSources.map((source) => source.id),
       selectedHosts: [...selectedHosts],
@@ -985,7 +989,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     }
     await pool.query(
       "INSERT INTO immogr_runs (id,mode,category,status,config_snapshot,counters) VALUES ($1,'source_acquisition',$2,'running',$3::jsonb,$4::jsonb)",
-      [runId, category, JSON.stringify({ localityIds, sourceIds: selectedSources.map((source) => source.id), category, maxPages, staleRecheckCount, discoveryRequestId: mockResponse.payload.requestId || req.body?.discoveryRequestId || null, discoveryDiagnostics: mockResponse.payload.diagnostics || null, discoveryStartedAt: requestStartedAt, deadlineAt: requestDeadlineAt }), JSON.stringify({ discovered: discoveryLeadCount, staleRechecks: staleRecheckCount, queued: leads.length, discoverySourceOutcomes: mockResponse.payload.diagnostics?.directPollOutcomes || [], discoveryRetryOutcomes: mockResponse.payload.diagnostics?.directPollRetryOutcomes || [] })],
+      [runId, category, JSON.stringify({ localityIds, primaryLocalityIds: Array.isArray(req.body?.selectedLocalityIds) ? req.body.selectedLocalityIds : localityIds, fallbackLocalityIds: Array.isArray(req.body?.fallbackLocalityIds) ? req.body.fallbackLocalityIds : [], sourceIds: selectedSources.map((source) => source.id), category, maxPages, staleRecheckCount, discoveryRequestId: mockResponse.payload.requestId || req.body?.discoveryRequestId || null, discoveryDiagnostics: mockResponse.payload.diagnostics || null, discoveryStartedAt: requestStartedAt, deadlineAt: requestDeadlineAt }), JSON.stringify({ discovered: discoveryLeadCount, staleRechecks: staleRecheckCount, queued: leads.length, discoverySourceOutcomes: mockResponse.payload.diagnostics?.directPollOutcomes || [], discoveryRetryOutcomes: mockResponse.payload.diagnostics?.directPollRetryOutcomes || [] })],
     );
     // Discovery snippets are unverified leads; never create a listing row from a URL/snippet alone.
     let discoverySavedCount=0;
