@@ -1,3 +1,6 @@
+## C132 — P132.4a: evidence fixture alignment
+- Corrected property-type evidence fixtures for the strict five-condition rental gate; no runtime change.
+
 ## C132 — P132.4: fail-closed rental result gate
 - Search cards now require all five Owner criteria; unverified leads stay internal and non-matching saved rows are excluded.
 - Added migration 054 and boundary regression coverage.

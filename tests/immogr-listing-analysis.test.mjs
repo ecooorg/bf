@@ -10,7 +10,7 @@ const localities = [{ id: 'chur', name: 'Chur' }];
 const good = { pageType: 'listing_detail', pageTitle: '4.5 Zimmer Wohnung in Chur', candidates: [{
  title: '4.5 Zimmer Wohnung in Chur', url: pageUrl, locality: 'Chur', propertyType: 'apartment', priceAmount: 1850, currency: 'CHF', pricePeriod: 'month', rooms: 4.5, areaSqm: 64, availability: 'Frei ab 1. Dezember 2026', ownerClass: 'private_owner', directContact: 'contact_form',
  evidence: [
-  { field: 'title', quote: '4.5 Zimmer Wohnung in Chur' }, { field: 'locality', quote: 'Wohnung in Chur' }, { field: 'propertyType', quote: 'Wohnung' },
+  { field: 'title', quote: '4.5 Zimmer Wohnung in Chur' }, { field: 'locality', quote: 'Wohnung in Chur' }, { field: 'propertyType', quote: '4.5 Zimmer Wohnung' },
   { field: 'priceAmount', quote: "Nettomiete CHF 1'850 pro Monat" }, { field: 'currency', quote: "CHF 1'850" },
   { field: 'pricePeriod', quote: 'pro Monat' }, { field: 'rooms', quote: '4.5 Zimmer' },
   { field: 'areaSqm', quote: '64 m²' }, { field: 'availability', quote: 'Frei ab 1. Dezember 2026' }, { field: 'ownerClass', quote: 'von privat' }, { field: 'directContact', quote: 'Kontaktformular' }
@@ -192,7 +192,7 @@ test('discovery snippet evidence stays explicitly unverified and separate from l
 
 test('C132 strict search gate requires apartment or house, 3.5–5.5 rooms, target locality, CHF monthly rent <= 2000 and a concrete detail URL',()=>{
  const base=good.candidates[0];
- const valid={...base,rooms:4.5,propertyType:'apartment',evidence:[...base.evidence.filter(e=>e.field!=='rooms'&&e.field!=='propertyType'),{field:'rooms',quote:'4.5 Zimmer'},{field:'propertyType',quote:'Wohnung'}]};
+ const valid={...base,rooms:4.5,propertyType:'apartment',evidence:[...base.evidence.filter(e=>e.field!=='rooms'&&e.field!=='propertyType'),{field:'rooms',quote:'4.5 Zimmer'},{field:'propertyType',quote:'4.5 Zimmer Wohnung'}]};
  const text=pageText+' 4.5 Zimmer Wohnung';
  const pass=normalizeImmoGRListingAnalysis({...good,candidates:[valid]},{pageUrl,sourceHost:'portal.example.ch',pageText:text,category:'direct_rental',localities,allowedLinks:[]});
  assert.equal(pass.candidates[0].qualification,'qualified_candidate');

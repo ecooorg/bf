@@ -1,3 +1,7 @@
+## C132 — P132.4a
+- **CHANGE:** Aligned regression evidence quotes with minimum evidence validation; patch 132.4a.
+- **NOT_RUN:** CI/deploy pending.
+
 ## C132 — P132.4
 - **CHANGE:** Enforced five-condition rental admission, removed unverified leads from result cards, and marked historical non-matches rejected; version 132.4.
 - **OBSERVED:** Production listing table contained 64 rows; inspected rows had no normalized room/rent pair, so none could be confirmed as matching.
