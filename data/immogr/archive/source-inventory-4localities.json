@@ -124,8 +124,8 @@
       "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-01T17:36:49.467Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-01T17:39:48.407Z",
       "lastError": "Invalid PDF structure.",
       "failureClass": "transient"
     },
