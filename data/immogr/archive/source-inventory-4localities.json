@@ -465,9 +465,12 @@
       "title": "State Archive digital photo collection N10 Hurler, Tschiertschen and Wiesen (1915–ca. 1950)",
       "url": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/fotosammlungen/Documents/N10%20Hurler%20Richard%20Findmittel.pdf",
       "period": "Finding aid for 751 photographs, primarily landscapes and village views of Tschiertschen, Wiesen and Arosa; includes portraits and event photographs.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "catalogue_enumerated",
+      "fullCaptureStatus": "metadata_only",
+      "rightsReview": "Free inspection; reproduction rights held by State Archive; use rights marked internal",
+      "sourceId": "src-tsch-manual-hurler-n10-finding-aid",
+      "metadataCapturedAt": "2026-12-01T17:06:08.637Z",
+      "captureReason": "52 Tschiertschen-related item descriptions indexed from public finding aid; image files not retained."
     },
     {
       "recordId": "tschiertschen-extra-05-porta-cultura-fn-xxii-086-hotel-pension-br-esch-with",

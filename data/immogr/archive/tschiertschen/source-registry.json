@@ -254,9 +254,10 @@
       "sourceType": "public_source",
       "discoveryStatus": "metadata_captured",
       "retrievedAt": "2026-12-01T17:01:51.442Z",
-      "status": "metadata_only",
-      "rightsStatus": "link only; copyright/access terms review pending",
-      "notes": "Finding aid for 751 photographs; mainly landscape and village views of Tschiertschen, Wiesen and Arosa, with portraits and event images. Some of Graubünden's earliest autochromes are included."
+      "status": "metadata_captured",
+      "rightsStatus": "Free inspection; reproduction rights held by State Archive; use rights marked internal",
+      "notes": "State Archive collection StAGR N10: Richard Hurler (1879–1957), Tschiertschen and Wiesen photographer. Finding aid covers 751 photos from 1915–ca. 1950; Hurler lived in Tschiertschen 1916–1926 and operated Hotel Weisshorn and a postcard outlet near Café Weisshorn. This structured subset indexes 52 catalogue items explicitly or probably connected to Tschiertschen, including village panoramas, Urdenalp/Urdental, Hotel Alpina, Café Weisshorn, Walser houses, village streets, church, fountain, winter scenes and sledders. Original images are not included; use rights are marked internal. Catalogue subset path: data/immogr/archive/tschiertschen/catalogues/n10-hurler-tschiertschen-items.json",
+      "lastCheckedAt": "2026-12-01T17:06:08.637Z"
     },
     {
       "sourceId": "src-tsch-manual-hurler-n10-online",

@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "localityId": "tschiertschen",
+  "collectionId": "StAGR N10",
+  "collectionTitle": "Richard Hurler (1879–1957), Tschiertschen und Wiesen, photographer",
+  "institution": "Staatsarchiv Graubünden",
+  "period": "1915–ca. 1950",
+  "totalCollectionItems": 751,
+  "catalogueSource": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/fotosammlungen/Documents/N10%20Hurler%20Richard%20Findmittel.pdf",
+  "cataloguePages": "84-page finding aid; relevant item references span printed pages 40–65",
+  "extractionDate": "2026-12-01T17:06:05.710Z",
+  "access": {
+    "publicInspection": true,
+    "protectionPeriodYears": 0,
+    "reproductionRights": "Staatsarchiv Graubünden; rights of use marked internal",
+    "binaryImagesStored": false
+  },
+  "selectionMethod": "Item titles explicitly identify Tschiertschen; one item N10.459 is retained as probable rather than certain locality attribution.",
+  "items": [
+    {
+      "reference": "N10.359",
+      "title": "Tschiertschen, Hinterdorf, group portrait of sledders in winter, houses and stables behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.369",
+      "title": "Tschiertschen, in winter, view from the south",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.370",
+      "title": "Tschiertschen, above village in winter; Gromserkopf, Hochwang and Ratoserstein behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.371",
+      "title": "Tschiertschen, panorama toward Dreibündenstein, Spundisköpfe, Brambrüesch, Oberalpstock, Vorab and Taminser Calanda",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.372",
+      "title": "Tschiertschen, Hüenerchöpf; Zenjifluh, Schiahorn, Weissfluh, Strelapass and Chüpfenfluh behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.373",
+      "title": "Tschiertschen, view toward Felsberger and Haldensteiner Calanda",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.374",
+      "title": "Tschiertschen, winter view with Weisshorn behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.397",
+      "title": "Tschiertschen, above village in winter, Calfreisen and Castiel behind; Anton Hurler with skis",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.444",
+      "title": "Tschiertschen, Äussere Urdenalp from the south; Hochwang and Ratoserstein behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.445",
+      "title": "Tschiertschen, Äussere Urdenalp with cows",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.446",
+      "title": "Tschiertschen, Alp Innerurden; Tschirpen behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.447",
+      "title": "Tschiertschen, Äussere Urden Alp; Güdaspitz behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.448",
+      "title": "Tschiertschen, Äussere Urden Alp; Güdaspitz and Wallagrind behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.451",
+      "title": "Tschiertschen, Urdental; Weisshorn in the middle",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.453",
+      "title": "Tschiertschen, Urdental from the east; Tschirpen and Parpaner Schwarzhorn behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.454",
+      "title": "Tschiertschen, Urdensee in winter; Hörnli and Plattenhorn",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.455",
+      "title": "Tschiertschen, group of houses with Tschirpen behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.458",
+      "title": "Tschiertschen, Innerurden; Augstberg and Tschirpen behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.459",
+      "title": "Group of houses and stables in winter, probably Tschiertschen",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "probable",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.471",
+      "title": "Tschiertschen from the south; rear Schanfigg and Maladerser Heuberge behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.472",
+      "title": "Tschiertschen from the north; Gürgaletsch behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.473",
+      "title": "Tschiertschen from the south; Haldensteiner Calanda behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.476",
+      "title": "Tschiertschen, Urdental and Innere Urdenalp from the northwest; Plattenhorn behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.497",
+      "title": "Tschiertschen, Café Weisshorn",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.498",
+      "title": "Tschiertschen, Café Weisshorn in winter; Gürgaletsch behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.499",
+      "title": "Tschiertschen, Café Weisshorn in winter",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.500",
+      "title": "Tschiertschen, Café Weisshorn",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.501",
+      "title": "Tschiertschen, Züribänkli on hill north of village; Anna Hurler-Braun and three children",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.503",
+      "title": "Tschiertschen, Café Weisshorn",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.504",
+      "title": "Tschiertschen, Café Weisshorn",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.546",
+      "title": "Tschiertschen church from the south",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.547",
+      "title": "Tschiertschen village and church from the southwest",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.548",
+      "title": "Tschiertschen village from the south; St. Peter behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.549",
+      "title": "Tschiertschen village from the south with a herd of goats",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.550",
+      "title": "Tschiertschen, sawmill on Urdenbach from the north; Alpstein behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.551",
+      "title": "Tschiertschen, path with church behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.552",
+      "title": "Tschiertschen village from the east; Gromserkopf and Fulberg behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.553",
+      "title": "Tschiertschen village from the south; Ratoserstein and Cunggel",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.554",
+      "title": "Tschiertschen church from the southeast",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.555",
+      "title": "Tschiertschen road with horse-drawn carriage; Montalin and Gromserchopf behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.556",
+      "title": "Tschiertschen, houses and stable",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.557",
+      "title": "Tschiertschen, house with church behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.558",
+      "title": "Tschiertschen, Züribänkli toward outer Schanfigg; St. Peter and Mattlishorn behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.560",
+      "title": "Tschiertschen village section with Hotel Alpina behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.563",
+      "title": "Tschiertschen, Walser house; Fulberg and Ratoserstein behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.564",
+      "title": "Tschiertschen, sawmill on Urdenbach from the north",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.565",
+      "title": "Tschiertschen village from the east; Hotel Alpina behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.566",
+      "title": "Tschiertschen village from the southeast; Montalin behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.567",
+      "title": "Tschiertschen village from the east; Hotel Alpina to the left",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.572",
+      "title": "Tschiertschen village fountain with houses",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.575",
+      "title": "Tschiertschen, rear Schanfigg; Mattlishorn behind",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    },
+    {
+      "reference": "N10.583",
+      "title": "Tschiertschen village from the southeast, road and Hotel Alpina to the left",
+      "period": "ca. 1920–ca. 1950",
+      "type": "photograph",
+      "locationConfidence": "explicit",
+      "provenance": "Richard Hurler (1879–1957), Tschiertschen and Wiesen"
+    }
+  ],
+  "coverage": {
+    "indexedTschiertschenItems": 52,
+    "ocrOfImages": false,
+    "originalImageDownloads": 0,
+    "completeness": "Partial catalogue subset from the full 751-item finding aid; additional items may be relevant and require full page-by-page review."
+  }
+}
