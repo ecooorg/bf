@@ -11,7 +11,7 @@ test('foreground ImmoGR search is wired only to the standalone source-first engi
   assert.doesNotMatch(ui, /fetch\('\/api\/immogr\/(?:discovery|search|listings|sources|source-scorecard|runs)'/);
   assert.match(ui, /data-testid="immogr-source-first-search"/);
   assert.match(routes, /source-first-diagnostics\/latest/);
-  assert.match(routes, /persistImmoGRRun\(diagnosticSnapshot\)/);
+  assert.match(routes, /persistImmoGRRun\(diagnosticSnapshot\)/);\n  assert.match(routes, /persistImmoGRRunToGitHub\(diagnosticSnapshot\)/);\n  assert.match(routes, /diagnosticsSavedToGitHub: githubDiagnostics\.saved/);
   assert.match(routes, /diagnosticsSaved: true/);
   assert.match(routes, /app\.post\('\/api\/immogr\/discovery'.*status\(410\)/);
   assert.match(routes, /app\.post\('\/api\/immogr\/search'.*status\(410\)/);

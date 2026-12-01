@@ -1,3 +1,6 @@
+## C132 — P132.4u: repair GitHub diagnostics CI assertion
+- Correct the credential-missing assertion and enforce route-level GitHub archival wiring.
+
 ## C132 — P132.4t: save ImmoGR diagnostics to GitHub
 - Commit each complete run snapshot, latest JSON and readable log to GitHub; return upload status.
 
