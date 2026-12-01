@@ -2347,6 +2347,18 @@
       "lastCheckedAt": "2026-12-01T23:15:55.372Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a858d59d510fae9d",
+      "localityId": "tschiertschen",
+      "name": "Schweizer Hotel-Revue = Revue suisse des hotels 41",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&f:journal=htr-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-01T23:16:33.982Z",
+      "lastCheckedAt": "2026-12-01T23:16:33.982Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
