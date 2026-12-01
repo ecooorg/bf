@@ -1907,6 +1907,18 @@
       "lastCheckedAt": "2026-12-01T23:41:00.171Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e860325b266dced4",
+      "localityId": "praden",
+      "name": "Schweizerische Landesbibliothek 8",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Schweizerische%20Landesbibliothek",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:41:45.076Z",
+      "lastCheckedAt": "2026-12-01T23:41:45.076Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
