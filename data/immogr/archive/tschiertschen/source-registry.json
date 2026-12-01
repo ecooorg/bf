@@ -608,6 +608,62 @@
       "status": "metadata_only",
       "rightsStatus": "Free to view; digital use copy; use rights marked internal",
       "notes": "State Archive paper positive by Christian Meisser; village section, Reformed church, fences and fog; freely viewable, digital use copy."
+    },
+    {
+      "sourceId": "src-tsch-eperiodica-gudasptiz-1924",
+      "localityId": "tschiertschen",
+      "sourceFamily": "historical_geography_and_topography",
+      "title": "Von der Güdaspitz und anderem von Tschiertschen",
+      "url": "https://www.e-periodica.ch/cntmng?pid=ngg-002%3A1924%3A64%3A%3A464#page=2",
+      "dateRange": "1924",
+      "sourceType": "public_source",
+      "discoveryStatus": "metadata_captured",
+      "retrievedAt": "2026-12-01T17:07:45.391Z",
+      "status": "metadata_only",
+      "rightsStatus": "Metadata and brief summary only; publication copyright/access terms pending",
+      "notes": "Article by Prof. Dr. Chr. Tarnuzzer describing the Güdaspitz and surrounding alpine landscape above Tschiertschen; includes topographic, natural-history and walking-route context."
+    },
+    {
+      "sourceId": "src-tsch-eperiodica-tschiertschen-valzeina-1983",
+      "localityId": "tschiertschen",
+      "sourceFamily": "historical_demography_and_social_history",
+      "title": "Tschiertschen und Valzeina — marriage patterns and social networks",
+      "url": "https://www.e-periodica.ch/cntmng?pid=jgb-003%3A1983%3A55%3A%3A695#page=12",
+      "dateRange": "1983",
+      "sourceType": "public_source",
+      "discoveryStatus": "metadata_captured",
+      "retrievedAt": "2026-12-01T17:07:45.391Z",
+      "status": "metadata_only",
+      "rightsStatus": "Metadata and brief summary only; publication copyright/access terms pending",
+      "notes": "Scholarly social-history article compares marriage patterns 1850–1970, local endogamy and social ties across the Plessur; discusses alpine seasonal contacts and funerary customs."
+    },
+    {
+      "sourceId": "src-tsch-eperiodica-hadrian-aureus-1941",
+      "localityId": "tschiertschen",
+      "sourceFamily": "archaeology_and_historical_findings",
+      "title": "Roman aureus of Hadrian found below Tschiertschen cemetery",
+      "url": "https://www.e-periodica.ch/cntmng?pid=jas-002%3A1940%3A32%3A%3A338#page=38",
+      "dateRange": "1941",
+      "sourceType": "public_source",
+      "discoveryStatus": "metadata_captured",
+      "retrievedAt": "2026-12-01T17:07:45.391Z",
+      "status": "metadata_only",
+      "rightsStatus": "Metadata and brief summary only; publication copyright/access terms pending",
+      "notes": "Archaeological note reports a Hadrian aureus discovered in a field below the cemetery at Tschiertschen; cites the 1939 annual report of the Historical-Antiquarian Society of Graubünden."
+    },
+    {
+      "sourceId": "src-tsch-eperiodica-gemeindeverfassung-1929",
+      "localityId": "tschiertschen",
+      "sourceFamily": "historical_municipal_documents",
+      "title": "Verfassung der Gemeinde Tschiertschen (1929) — bibliographic notice",
+      "url": "https://www.e-periodica.ch/cntmng?pid=bmb-001%3A1933%3A0%3A%3A541#page=3",
+      "dateRange": "1929; bibliographic notice 1933",
+      "sourceType": "public_source",
+      "discoveryStatus": "metadata_captured",
+      "retrievedAt": "2026-12-01T17:07:45.391Z",
+      "status": "metadata_only",
+      "rightsStatus": "Metadata and brief summary only; publication copyright/access terms pending",
+      "notes": "1933 bibliography records Jean de Tscharner, Verfassung der Gemeinde Tschiertschen, Chur 1929; a lead to an earlier municipal constitutional document whose original copy remains to be located."
     }
   ]
 }

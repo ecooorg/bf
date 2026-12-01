@@ -735,6 +735,50 @@
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-030",
+      "locality": "tschiertschen",
+      "family": "historical_geography_and_topography",
+      "title": "Von der Güdaspitz und anderem von Tschiertschen (1924)",
+      "url": "https://www.e-periodica.ch/cntmng?pid=ngg-002%3A1924%3A64%3A%3A464#page=2",
+      "period": "Article by Prof. Dr. Chr. Tarnuzzer on Güdaspitz and the surrounding Tschiertschen alpine landscape; historical geography and natural history.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-031",
+      "locality": "tschiertschen",
+      "family": "historical_demography_and_social_history",
+      "title": "Tschiertschen und Valzeina — marriage patterns and social networks (1983)",
+      "url": "https://www.e-periodica.ch/cntmng?pid=jgb-003%3A1983%3A55%3A%3A695#page=12",
+      "period": "Scholarly article analyses marriage patterns 1850–1970, local endogamy, links across the Plessur and alpine seasonal contacts.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-032",
+      "locality": "tschiertschen",
+      "family": "archaeology_and_historical_findings",
+      "title": "Roman aureus of Hadrian found below Tschiertschen cemetery (1941 report)",
+      "url": "https://www.e-periodica.ch/cntmng?pid=jas-002%3A1940%3A32%3A%3A338#page=38",
+      "period": "Archaeological note reports a Hadrian aureus found in a field below the cemetery at Tschiertschen; cites 1939 annual report of the Historical-Antiquarian Society of Graubünden.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-033",
+      "locality": "tschiertschen",
+      "family": "historical_municipal_documents",
+      "title": "Bibliographic notice: Verfassung der Gemeinde Tschiertschen (1929)",
+      "url": "https://www.e-periodica.ch/cntmng?pid=bmb-001%3A1933%3A0%3A%3A541#page=3",
+      "period": "1933 Bündner Monatsblatt bibliography lists Jean de Tscharner, Verfassung der Gemeinde Tschiertschen, Chur 1929; leads to an earlier municipal constitutional document.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage."
