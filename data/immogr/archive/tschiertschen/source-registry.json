@@ -537,6 +537,76 @@
       "status": "metadata_only",
       "rightsStatus": "Copyright: Staatsarchiv Graubünden; free to view; reproduction restricted",
       "notes": "Josef Schmidli glass negative, black-and-white view toward Castiel and Calfreisen; free to view, reproduction copyright reserved."
+    },
+    {
+      "sourceId": "src-tsch-porta-fnxii-05219a",
+      "localityId": "tschiertschen",
+      "sourceFamily": "museum_and_photo_archives",
+      "title": "FN XII 18/24 Nr. 05219a/A Tschiertschen view from hill below",
+      "url": "https://portacultura.gr.ch/api/records/3cf03c121a974e61994d038712f5d8ed/export/",
+      "dateRange": "1908",
+      "sourceType": "public_source",
+      "discoveryStatus": "metadata_captured",
+      "retrievedAt": "2026-12-01T17:04:46.415Z",
+      "status": "metadata_only",
+      "rightsStatus": "Free to view; digital use copy; use rights marked internal",
+      "notes": "State Archive paper positive by Christian Meisser; view of Tschiertschen from a hill below; freely viewable, digital use copy."
+    },
+    {
+      "sourceId": "src-tsch-porta-fnxii-05240",
+      "localityId": "tschiertschen",
+      "sourceFamily": "museum_and_photo_archives",
+      "title": "FN XII 18/24 Nr. 05240 Tschiertschen stables and houses along street",
+      "url": "https://portacultura.gr.ch/api/records/9f1d48820f214f55ab8560eedd049464/export/",
+      "dateRange": "1908",
+      "sourceType": "public_source",
+      "discoveryStatus": "metadata_captured",
+      "retrievedAt": "2026-12-01T17:04:46.415Z",
+      "status": "metadata_only",
+      "rightsStatus": "Free to view; digital use copy; use rights marked internal",
+      "notes": "State Archive glass negative by Christian and Hans Leonhard Meisser; stables and houses along a street; freely viewable, digital use copy."
+    },
+    {
+      "sourceId": "src-tsch-porta-fnxii-05246a",
+      "localityId": "tschiertschen",
+      "sourceFamily": "museum_and_photo_archives",
+      "title": "FN XII 18/24 Nr. 05246/A Tschiertschen Oberdorf view toward St. Peter",
+      "url": "https://portacultura.gr.ch/api/records/5f0ba49fc9c044c290c40ae2e2a8097e/export/",
+      "dateRange": "1908",
+      "sourceType": "public_source",
+      "discoveryStatus": "metadata_captured",
+      "retrievedAt": "2026-12-01T17:04:46.415Z",
+      "status": "metadata_only",
+      "rightsStatus": "Free to view; digital use copy; use rights marked internal",
+      "notes": "State Archive paper positive by Christian Meisser; view from Oberdorf toward St. Peter; freely viewable, digital use copy."
+    },
+    {
+      "sourceId": "src-tsch-porta-fnxii-05228",
+      "localityId": "tschiertschen",
+      "sourceFamily": "museum_and_photo_archives",
+      "title": "FN XII 18/24 Nr. 05228 Tschiertschen village entrance, church and parsonage",
+      "url": "https://portacultura.gr.ch/api/records/7188de5b26f64a278b1840ec309f3b57/export/",
+      "dateRange": "1908",
+      "sourceType": "public_source",
+      "discoveryStatus": "metadata_captured",
+      "retrievedAt": "2026-12-01T17:04:46.415Z",
+      "status": "metadata_only",
+      "rightsStatus": "Free to view; digital use copy; use rights marked internal",
+      "notes": "State Archive glass negative by Christian and Hans Leonhard Meisser; village entrance, Reformed church, parsonage and surroundings; freely viewable, digital use copy."
+    },
+    {
+      "sourceId": "src-tsch-porta-fnxii-05218a",
+      "localityId": "tschiertschen",
+      "sourceFamily": "museum_and_photo_archives",
+      "title": "FN XII 18/24 Nr. 05218a/A Tschiertschen village section, church, fences and fog",
+      "url": "https://portacultura.gr.ch/api/records/396d4926201a4f6583d6102e56aeb7da/export/",
+      "dateRange": "1908",
+      "sourceType": "public_source",
+      "discoveryStatus": "metadata_captured",
+      "retrievedAt": "2026-12-01T17:04:46.415Z",
+      "status": "metadata_only",
+      "rightsStatus": "Free to view; digital use copy; use rights marked internal",
+      "notes": "State Archive paper positive by Christian Meisser; village section, Reformed church, fences and fog; freely viewable, digital use copy."
     }
   ]
 }

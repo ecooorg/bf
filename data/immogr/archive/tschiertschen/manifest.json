@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T17:03:37.914Z",
+  "updatedAt": "2026-12-01T17:04:46.415Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -116,20 +116,20 @@
       "label": "museum and photo archives",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 21,
-      "documentCount": 21,
+      "sourceCount": 26,
+      "documentCount": 26,
       "note": "Metadata-only capture; full source enumeration and rights/OCR review pending."
     }
   ],
   "totals": {
-    "sources": 40,
-    "documents": 41,
+    "sources": 45,
+    "documents": 46,
     "pages": 10,
     "entries": 31,
     "propertyRecords": 32
   },
   "completeness": {
-    "assessedAt": "2026-12-01T17:03:37.914Z",
+    "assessedAt": "2026-12-01T17:04:46.415Z",
     "complete": false,
     "unresolvedFamilies": [
       "historical_accommodation_catalogues",
@@ -154,7 +154,8 @@
       "Current Montalin listing distinguishes upper/lower apartments. Historical 2015/16 evidence is for the whole house; it is not attributed to individual units.",
       "SWA Hotel Pension Jäger dossier (1945–46): public bibliographic metadata, Public Domain Mark, DOI and 10-page PDF extent recorded; Render fetch was HTTP 403, so original PDF and OCR remain pending.",
       "Added metadata-only records from the State Archive FN XXII Schmidli finding aid, N10 Hurler (751 photos, 1915–ca. 1950), Porta Cultura individual photo records, the 2017 municipal village-history PDF and a 1956 Hotel-Pension Jäger periodical advertisement. Original binaries/images not retained; OCR and rights review pending.",
-      "Added six additional item-level State Archive records from the Hurler N10 and Schmidli FN XXII series, including 1908 landscape, 1920–1950 village/hinterdorf images, 1953 village views and an aerial photograph. Metadata only; original images not retained; use restrictions recorded."
+      "Added six additional item-level State Archive records from the Hurler N10 and Schmidli FN XXII series, including 1908 landscape, 1920–1950 village/hinterdorf images, 1953 village views and an aerial photograph. Metadata only; original images not retained; use restrictions recorded.",
+      "Added five additional 1908 Meisser photographic records: village view from below, street/stables, Oberdorf toward St. Peter, village entrance/church/parsonage, and church/fences/fog. Metadata only; image files and rights review pending."
     ]
   }
 }

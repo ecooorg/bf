@@ -677,6 +677,61 @@
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-025",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "FN XII 18/24 Nr. 05219a/A Tschiertschen view from hill below (1908)",
+      "url": "https://portacultura.gr.ch/api/records/3cf03c121a974e61994d038712f5d8ed/export/",
+      "period": "State Archive paper positive by Christian Meisser; view of Tschiertschen from a hill below; freely viewable, digital use copy.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-026",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "FN XII 18/24 Nr. 05240 Tschiertschen stables and houses along street (1908)",
+      "url": "https://portacultura.gr.ch/api/records/9f1d48820f214f55ab8560eedd049464/export/",
+      "period": "State Archive glass negative by Christian and Hans Leonhard Meisser; stables and houses along a street; freely viewable, digital use copy.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-027",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "FN XII 18/24 Nr. 05246/A Tschiertschen Oberdorf view toward St. Peter (1908)",
+      "url": "https://portacultura.gr.ch/api/records/5f0ba49fc9c044c290c40ae2e2a8097e/export/",
+      "period": "State Archive paper positive by Christian Meisser; view from Oberdorf toward St. Peter; freely viewable, digital use copy.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-028",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "FN XII 18/24 Nr. 05228 Tschiertschen village entrance, church and parsonage (1908)",
+      "url": "https://portacultura.gr.ch/api/records/7188de5b26f64a278b1840ec309f3b57/export/",
+      "period": "State Archive glass negative by Christian and Hans Leonhard Meisser; village entrance, Reformed church, parsonage and surroundings; freely viewable, digital use copy.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-029",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "FN XII 18/24 Nr. 05218a/A Tschiertschen village section, church, fences and fog (1908)",
+      "url": "https://portacultura.gr.ch/api/records/396d4926201a4f6583d6102e56aeb7da/export/",
+      "period": "State Archive paper positive by Christian Meisser; village section, Reformed church, fences and fog; freely viewable, digital use copy.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage."
