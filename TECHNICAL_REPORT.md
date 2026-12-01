@@ -1,3 +1,5 @@
+> **ImmoGR historical record notice — current directive D-IMMOGR-049:** Entries below document earlier implementation and crawler experiments. Their run counts, benchmark matches, portal/agency source yields, old qualification rules, and source-first technical behavior are historical diagnostics only. They do not define the current product mission, do not prove owner/contact research, and must not be used as seeds, hints, validation, or current acceptance evidence. Current mission/method: `docs/IMMOGR_MISSION_AND_METHOD.md`. Do not infer current implementation status from these historical entries; inspect code and current live evidence.
+
 ## C132 — P132.7
 - **OBSERVED:** Run `08ba47e2` fetched 108/120 pages, created 13 cards, matched 11/28 benchmark labels and left 3,144 URLs pending; `resumedUrls=0`.
 - **CHANGE:** Persist cumulative cards/visited/pending state on `immogr-data`; preserve prior UI cards, skip recent seeds and raise the bounded page cap to 160.
