@@ -564,9 +564,13 @@
       "title": "Porta Cultura FN XXII/050 Pension Brüesch hall (ca. 1953)",
       "url": "https://portacultura.gr.ch/records/f7ae7acca7464313a8f3a39ab72e5997",
       "period": "State Archive negative; hall with set tables; freely viewable, reproduction copyright reserved.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T19:10:28.033Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-08-porta-cultura-fn-xxii-053-pension-br-esch-hall-ca-19",
