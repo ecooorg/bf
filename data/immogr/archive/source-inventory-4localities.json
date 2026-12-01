@@ -170,9 +170,15 @@
       "title": "Dorfverein Praden history PDF link",
       "url": "https://www.dorfverein-tschiertschen.ch/dorf_infos/dorfgeschichte_tschiertschen",
       "period": "Praden PDF is linked; download/extract pending.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-d1dd066281230f0a",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:12:31.368Z",
+      "finalUrl": "https://www.dorfverein-tschiertschen.ch/dorf_infos/dorfgeschichte_tschiertschen",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:12:31.368Z"
     },
     {
       "recordId": "praden-0",
@@ -2047,6 +2053,6 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:12:24.223Z"
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:12:31.368Z"
 }

@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-01T21:11:52.408Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d1dd066281230f0a",
+      "localityId": "praden",
+      "name": "Dorfverein Praden history PDF link",
+      "canonicalUrl": "https://www.dorfverein-tschiertschen.ch/dorf_infos/dorfgeschichte_tschiertschen",
+      "canonicalDomain": "www.dorfverein-tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:12:31.368Z",
+      "lastCheckedAt": "2026-12-01T21:12:31.368Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
