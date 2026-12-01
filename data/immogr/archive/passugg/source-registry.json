@@ -2075,6 +2075,18 @@
       "lastCheckedAt": "2026-12-01T23:56:07.076Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-32723939fe24c67c",
+      "localityId": "passugg",
+      "name": "Brief an die Infanteristen, Kavalleristen und Einwohner von Pathyris 88 v. Chr.? Gebelein/Pathyris Basel, Universitätsbibliothek , UBH P.Bas. 30",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522732205501?sid=268671537",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T23:57:23.971Z",
+      "lastCheckedAt": "2026-12-01T23:57:23.971Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

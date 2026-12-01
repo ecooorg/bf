@@ -1,0 +1,181 @@
+Brief an die Infanteristen, Kavalleristen und Einwohner von Pathyris 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Brief an die Infanteristen, Ka... 
+
+ Brief an die Infanteristen, Kavalleristen und Einwohner von Pathyris
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Bestellen via eBooks on Demand (EOD). Basel, Universitätsbibliothek 
+
+ Kurzformat 
+
+ Brief an die Infanteristen, Kavalleristen und Einwohner von Pathyris / Gebelein/Pathyris , 88 v. Chr.? 
+
+ 3 Fragmentstreifen : 7 x 3cm; 10 x 3,5 cm; 6 x 0,7 cm - Papyrus 
+
+ Basel, Universitätsbibliothek , UBH P.Bas. 30 
+
+ LEADER 
+ 00000ntmaa22000007c 4500 
+
+ 001 
+ 991170522732205501 
+
+ 005 
+ 20251208094109.0 
+
+ 007 
+ cr#||||||||||| 
+
+ 008 
+ 131018s0088 ua 00| | grc d 
+
+ 019 
+
+ |a  Rekatalogisierungsgrad teil 
+ |5  HAN 
+
+ 019 
+
+ |a  Exemplarspezifische Aufnahme, gesperrt für Veränderungen und das Anhängen von Signaturen. 
+ |5  HAN/11.11.2020/bmt 
+
+ 024 
+ 7 
+
+ |a  10.7891/e-manuscripta-188282 
+ |2  doi 
+
+ 035 
+
+ |a  (HAN)000225738DSV05 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170522732205501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972437951505504 
+ |9  (41SLSP_UBS)9972437951505504 
+
+ 040 
+
+ |a  CH-001880-7 
+ |b  ger 
+ |e  HAN-Katalogisierungsregeln 
+
+ 046 
+
+ |a  s 
+ |b  0088 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Brief an die Infanteristen, Kavalleristen und Einwohner von Pathyris 
+
+ 264 
+
+ 0 
+
+ |a  Gebelein/Pathyris 
+ |c  88 v. Chr.? 
+
+ 300 
+
+ |a  3 Fragmentstreifen 
+ |c  7 x 3cm; 10 x 3,5 cm; 6 x 0,7 cm 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 337 
+
+ |b  c 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 338 
+
+ |b  cr 
+ |2  rdacarrier 
+
+ 340 
+
+ |a  Papyrus 
+
+ 490 
+ 1 
+
+ |a  Abteilung P.Bas.: Papyri 
+ |v  30 
+
+ 5
