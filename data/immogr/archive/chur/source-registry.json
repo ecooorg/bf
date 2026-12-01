@@ -1487,6 +1487,18 @@
       "lastCheckedAt": "2026-12-01T23:54:14.671Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7be6fee66a5cf973",
+      "localityId": "chur",
+      "name": "Sitzungen",
+      "canonicalUrl": "https://www.chur.ch/index.php/politikstadtrat/78256",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:54:49.275Z",
+      "lastCheckedAt": "2026-12-01T23:54:49.275Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
