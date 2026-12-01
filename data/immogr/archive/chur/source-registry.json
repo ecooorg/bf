@@ -1319,6 +1319,18 @@
       "lastCheckedAt": "2026-12-01T23:12:39.174Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-648d693d7a1d6b49",
+      "localityId": "chur",
+      "name": "Über Chur",
+      "canonicalUrl": "https://www.chur.ch/index.php/ueberchur",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:13:18.771Z",
+      "lastCheckedAt": "2026-12-01T23:13:18.771Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
