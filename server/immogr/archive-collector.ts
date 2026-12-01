@@ -104,9 +104,15 @@ async function fetchPublicWithRedirects(start:URL,headers:Record<string,string>,
   throw new Error('TOO_MANY_REDIRECTS');
 }
 async function apiRequest(path:string,method='GET',body?:unknown):Promise<any>{
-  const response=await fetch(API+'/'+REPOSITORY+path,{method,headers:{Authorization:'Bearer '+TOKEN,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(7000)});
-  if(!response.ok)throw new Error('GITHUB_'+method+'_'+response.status+':'+(await response.text()).slice(0,180));
-  return response.json();
+  for(let attempt=0;attempt<3;attempt++){
+    const response=await fetch(API+'/'+REPOSITORY+path,{method,headers:{Authorization:'Bearer '+TOKEN,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(7000)});
+    if(response.ok)return response.json();
+    const message=(await response.text()).slice(0,180);const rateLimited=(response.status===403||response.status===429)&&(/rate limit|secondary rate|abuse/i.test(message)||response.headers.get('x-ratelimit-remaining')==='0');
+    const retryable=rateLimited||response.status===429||response.status>=500;
+    if(!retryable||attempt===2)throw new Error('GITHUB_'+method+'_'+response.status+':'+message);
+    const retryAfter=Number(response.headers.get('retry-after')||0);const delay=Math.min(20_000,Math.max(retryAfter*1000,1000*2**attempt));await new Promise(resolve=>setTimeout(resolve,delay));
+  }
+  throw new Error('GITHUB_RETRY_EXHAUSTED');
 }
 function decodeBlob(value:any):string{return Buffer.from(String(value.content||''),'base64').toString('utf8');}
 async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;discoveredLinks?:Array<{url:string;label:string;rightsReview?:string}>;originalBase64?:string;originalSha256?:string;originalSizeBytes?:number;originalExtension?:string}>{
