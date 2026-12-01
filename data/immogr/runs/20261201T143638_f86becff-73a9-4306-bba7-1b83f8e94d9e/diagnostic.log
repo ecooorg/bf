@@ -6,6 +6,8 @@ Completed: 2026-12-01T14:36:38.023Z
 Commit: 9ee39bedcc82b979683de33b4610785bddf71428
 Summary: {"registeredTargets":0,"uniqueSourceUrls":0,"attemptedUrls":0,"fetchedPages":0,"failedPages":0,"unsupportedDocuments":0,"cataloguesExpanded":0,"cataloguePages":0,"discoveredDetailUrls":0,"sourceCards":0,"qualificationRejected":0,"pdfDocumentsRetrieved":0,"pdfPagesRead":0,"pdfEntryCandidates":0,"pagesWithText":0,"pagesWithPartialText":0,"pagesWithCards":0,"maxPages":160,"maxQueuedUrls":300,"queueLimitDrops":0,"coverageComplete":0,"discoveryQueries":8,"discoveryQueriesSucceeded":0,"discoveryQueriesFailed":0,"discoveryUrls":0}
 Cards: 0
-URL observations: 0
+Provider discovery queries: 0
+
+Provider discovery diagnostics:
 
 URL diagnostics:

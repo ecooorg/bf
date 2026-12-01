@@ -1,0 +1,622 @@
+{
+  "schemaVersion": 1,
+  "runId": "33e99f30-4017-4a4b-a744-00de32eddaff",
+  "localityId": "tschiertschen",
+  "localityName": "Tschiertschen",
+  "buildCommit": "ae000b89a7c802736d661e42aad17b992d36d58f",
+  "startedAt": "2026-12-01T14:51:43.593Z",
+  "completedAt": "2026-12-01T14:51:49.852Z",
+  "request": {
+    "concurrency": 5,
+    "timeoutMs": 14000,
+    "maxPages": 160,
+    "seedCount": 16
+  },
+  "seeds": [
+    {
+      "label": "Tschiertschen — historical accommodation directory — Unterkunftsverzeichnis",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterkunftsverzeichnis%202006-2026",
+      "sourceId": "historical_accommodation_directory",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — historical accommodation directory — Ferienwohnungsverzeichnis",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnungsverzeichnis%202006-2026",
+      "sourceId": "historical_accommodation_directory",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — historical accommodation brochure — Unterkunftsbroschüre",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterkunftsbrosch%C3%BCre%202006-2026",
+      "sourceId": "historical_brochure",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — historical accommodation brochure — Ferienwohnungen Broschüre",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnungen%20Brosch%C3%BCre%202006-2026",
+      "sourceId": "historical_brochure",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — historical public PDF — Ferienwohnung PDF",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20PDF%202006-2026",
+      "sourceId": "public_historical_pdf",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — historical public PDF — Unterkünfte historisch PDF",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterk%C3%BCnfte%20historisch%20PDF%202006-2026",
+      "sourceId": "public_historical_pdf",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — municipal and tourism archive — Gemeinde Tourismus Unterkünfte Archiv",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Gemeinde%20Tourismus%20Unterk%C3%BCnfte%20Archiv%202006-2026",
+      "sourceId": "municipal_tourism_archive",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — municipal and tourism archive — Tourismus Ferienwohnungen Archiv",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Tourismus%20Ferienwohnungen%20Archiv%202006-2026",
+      "sourceId": "municipal_tourism_archive",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — independent owner websites and older pages — Ferienwohnung privat früher",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20privat%20fr%C3%BCher%202006-2026",
+      "sourceId": "owner_website_history",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — independent owner websites and older pages — Ferienhaus Vermieter Website",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienhaus%20Vermieter%20Website%202006-2026",
+      "sourceId": "owner_website_history",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — local classified and publication archive — Ferienwohnung Kleinanzeige",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20Kleinanzeige%202006-2026",
+      "sourceId": "local_classified_archive",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — local classified and publication archive — Ferienhaus Inserat",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienhaus%20Inserat%202006-2026",
+      "sourceId": "local_classified_archive",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — web archive snapshots — Ferienwohnung Webarchiv",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20Webarchiv%202006-2026",
+      "sourceId": "web_archive",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — web archive snapshots — Unterkunft archivierte Website",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterkunft%20archivierte%20Website%202006-2026",
+      "sourceId": "web_archive",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — historical rental offer — Ferienwohnung mieten alte Anzeige",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20mieten%20alte%20Anzeige%202006-2026",
+      "sourceId": "historic_rental_offer",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — historical rental offer — Ferienhaus saisonal vermieten",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienhaus%20saisonal%20vermieten%202006-2026",
+      "sourceId": "historic_rental_offer",
+      "format": "html"
+    }
+  ],
+  "discoverySearches": [
+    {
+      "sourceId": "historical_accommodation_directory",
+      "label": "Tschiertschen — historical accommodation directory — Unterkunftsverzeichnis",
+      "query": "(\"Tschiertschen\" Unterkunftsverzeichnis 2006-2026) OR (\"Tschiertschen\" Ferienwohnungsverzeichnis 2006-2026)",
+      "status": "no_grounding",
+      "provider": "serper",
+      "reason": "serper_empty",
+      "chain": [
+        {
+          "provider": "serper",
+          "outcome": "no_grounding",
+          "detail": "serper_empty",
+          "latencyMs": 753
+        },
+        {
+          "provider": "gemini",
+          "outcome": "failed",
+          "detail": "gemini_pool_exhausted:quota",
+          "latencyMs": 2517
+        }
+      ],
+      "sources": []
+    },
+    {
+      "sourceId": "public_historical_pdf",
+      "label": "Tschiertschen — historical public PDF — Ferienwohnung PDF",
+      "query": "(\"Tschiertschen\" Ferienwohnung PDF 2006-2026) OR (\"Tschiertschen\" Unterkünfte historisch PDF 2006-2026)",
+      "status": "no_grounding",
+      "provider": "serper",
+      "reason": "serper_empty",
+      "chain": [
+        {
+          "provider": "serper",
+          "outcome": "no_grounding",
+          "detail": "serper_empty",
+          "latencyMs": 562
+        },
+        {
+          "provider": "gemini",
+          "outcome": "failed",
+          "detail": "gemini_pool_exhausted:quota",
+          "latencyMs": 2633
+        }
+      ],
+      "sources": []
+    },
+    {
+      "sourceId": "historical_brochure",
+      "label": "Tschiertschen — historical accommodation brochure — Unterkunftsbroschüre",
+      "query": "(\"Tschiertschen\" Unterkunftsbroschüre 2006-2026) OR (\"Tschiertschen\" Ferienwohnungen Broschüre 2006-2026)",
+      "status": "no_grounding",
+      "provider": "serper",
+      "reason": "serper_empty",
+      "chain": [
+        {
+          "provider": "serper",
+          "outcome": "no_grounding",
+          "detail": "serper_empty",
+          "latencyMs": 3583
+        },
+        {
+          "provider": "gemini",
+          "outcome": "skipped",
+          "detail": "circuit_open"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "sourceId": "municipal_tourism_archive",
+      "label": "Tschiertschen — municipal and tourism archive — Gemeinde Tourismus Unterkünfte Archiv",
+      "query": "(\"Tschiertschen\" Gemeinde Tourismus Unterkünfte Archiv 2006-2026) OR (\"Tschiertschen\" Tourismus Ferienwohnungen Archiv 2006-2026)",
+      "status": "no_grounding",
+      "provider": "serper",
+      "reason": "serper_empty",
+      "chain": [
+        {
+          "provider": "serper",
+          "outcome": "no_grounding",
+          "detail": "serper_empty",
+          "latencyMs": 907
+        },
+        {
+          "provider": "gemini",
+          "outcome": "skipped",
+          "detail": "circuit_open"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "sourceId": "owner_website_history",
+      "label": "Tschiertschen — independent owner websites and older pages — Ferienwohnung privat früher",
+      "query": "(\"Tschiertschen\" Ferienwohnung privat früher 2006-2026) OR (\"Tschiertschen\" Ferienhaus Vermieter Website 2006-2026)",
+      "status": "no_grounding",
+      "provider": "serper",
+      "reason": "serper_empty",
+      "chain": [
+        {
+          "provider": "serper",
+          "outcome": "no_grounding",
+          "detail": "serper_empty",
+          "latencyMs": 836
+        },
+        {
+          "provider": "gemini",
+          "outcome": "skipped",
+          "detail": "circuit_open"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "sourceId": "web_archive",
+      "label": "Tschiertschen — web archive snapshots — Ferienwohnung Webarchiv",
+      "query": "(\"Tschiertschen\" Ferienwohnung Webarchiv 2006-2026) OR (\"Tschiertschen\" Unterkunft archivierte Website 2006-2026)",
+      "status": "no_grounding",
+      "provider": "serper",
+      "reason": "serper_empty",
+      "chain": [
+        {
+          "provider": "serper",
+          "outcome": "no_grounding",
+          "detail": "serper_empty",
+          "latencyMs": 841
+        },
+        {
+          "provider": "gemini",
+          "outcome": "skipped",
+          "detail": "circuit_open"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "sourceId": "local_classified_archive",
+      "label": "Tschiertschen — local classified and publication archive — Ferienwohnung Kleinanzeige",
+      "query": "(\"Tschiertschen\" Ferienwohnung Kleinanzeige 2006-2026) OR (\"Tschiertschen\" Ferienhaus Inserat 2006-2026)",
+      "status": "no_grounding",
+      "provider": "serper",
+      "reason": "serper_empty",
+      "chain": [
+        {
+          "provider": "serper",
+          "outcome": "no_grounding",
+          "detail": "serper_empty",
+          "latencyMs": 1209
+        },
+        {
+          "provider": "gemini",
+          "outcome": "skipped",
+          "detail": "circuit_open"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "sourceId": "historic_rental_offer",
+      "label": "Tschiertschen — historical rental offer — Ferienwohnung mieten alte Anzeige",
+      "query": "(\"Tschiertschen\" Ferienwohnung mieten alte Anzeige 2006-2026) OR (\"Tschiertschen\" Ferienhaus saisonal vermieten 2006-2026)",
+      "status": "no_grounding",
+      "provider": "serper",
+      "reason": "serper_empty",
+      "chain": [
+        {
+          "provider": "serper",
+          "outcome": "no_grounding",
+          "detail": "serper_empty",
+          "latencyMs": 1296
+        },
+        {
+          "provider": "gemini",
+          "outcome": "skipped",
+          "detail": "circuit_open"
+        }
+      ],
+      "sources": []
+    }
+  ],
+  "summary": {
+    "registeredTargets": 0,
+    "uniqueSourceUrls": 0,
+    "attemptedUrls": 0,
+    "fetchedPages": 0,
+    "failedPages": 0,
+    "unsupportedDocuments": 0,
+    "cataloguesExpanded": 0,
+    "cataloguePages": 0,
+    "discoveredDetailUrls": 0,
+    "sourceCards": 0,
+    "qualificationRejected": 0,
+    "pdfDocumentsRetrieved": 0,
+    "pdfPagesRead": 0,
+    "pdfEntryCandidates": 0,
+    "pagesWithText": 0,
+    "pagesWithPartialText": 0,
+    "pagesWithCards": 0,
+    "maxPages": 160,
+    "maxQueuedUrls": 300,
+    "queueLimitDrops": 0,
+    "coverageComplete": 0,
+    "discoveryQueries": 8,
+    "discoveryQueriesAttempted": 8,
+    "discoveryQueriesSucceeded": 0,
+    "discoveryQueriesNoGrounding": 8,
+    "discoveryQueriesFailed": 8,
+    "discoveryQueriesSkipped": 0,
+    "discoverySourcesFound": 0,
+    "discoveryUrls": 0
+  },
+  "cards": [],
+  "observations": [],
+  "flags": {
+    "qualificationApplied": false,
+    "legacySearchInvoked": false,
+    "benchmarkTargetsUsedForSearch": false
+  },
+  "propertyCandidates": [],
+  "publicContactCandidates": [],
+  "benchmarkComparison": {
+    "targetCount": 28,
+    "cardCount": 0,
+    "matchedCount": 0,
+    "recall": 0,
+    "matches": [
+      {
+        "benchmarkId": "tschiertschen-01",
+        "benchmarkTitle": "Ferienhaus Montalin",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-02",
+        "benchmarkTitle": "Ferienhaus Clüsbuel",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-03",
+        "benchmarkTitle": "Ferienwohnung Curdinätsch",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-04",
+        "benchmarkTitle": "Ferienwohnung HERTNER***",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-05",
+        "benchmarkTitle": "Ferienwohnung Jucker",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-06",
+        "benchmarkTitle": "Aux Losanges (Ferienhaus / старый Walserhaus)",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-07",
+        "benchmarkTitle": "Ferienwohnung Rufer",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-08",
+        "benchmarkTitle": "Ferienwohnung Hirt",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-09",
+        "benchmarkTitle": "Ferienwohnung bim fula Stei",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-10",
+        "benchmarkTitle": "Pajüel / Engi-Willi (историческое объявление)",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-11",
+        "benchmarkTitle": "Ferienwohnung Vinzens",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-12",
+        "benchmarkTitle": "Ferienwohnung Held",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-13",
+        "benchmarkTitle": "Ferienwohnung Bazar",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-14",
+        "benchmarkTitle": "Chalet Högger",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-15",
+        "benchmarkTitle": "Maiensäss Spinazmann (хозяйство Güdahof)",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-16",
+        "benchmarkTitle": "Haus Sunnegga (Tschiertschen)",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-17",
+        "benchmarkTitle": "The Alpina Mountain Resort",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-18",
+        "benchmarkTitle": "Ferienwohnung Schaffert-Coray",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-19",
+        "benchmarkTitle": "Ob der Mühle (исторический объект)",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-20",
+        "benchmarkTitle": "Ferienwohnung Tscheppa",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-21",
+        "benchmarkTitle": "Ferienhaus Streja",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-22",
+        "benchmarkTitle": "Ferienhaus Aegerta",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-23",
+        "benchmarkTitle": "Ferienwohnung Casa Irina",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-24",
+        "benchmarkTitle": "Alte Schreinerei Aegerta",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-25",
+        "benchmarkTitle": "Ferienwohnung Uf Aegerta",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-26",
+        "benchmarkTitle": "Ferienwohnung Speranza",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-27",
+        "benchmarkTitle": "Ferienwohnung Panoramablick (Engi)",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-28",
+        "benchmarkTitle": "Ferienwohnung Panoramablick-Galerie",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      }
+    ],
+    "extraCards": []
+  }
+}

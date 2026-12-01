@@ -200,6 +200,7 @@
       "format": "html"
     }
   ],
+  "discoverySearches": [],
   "summary": {
     "registeredTargets": 31,
     "uniqueSourceUrls": 41,

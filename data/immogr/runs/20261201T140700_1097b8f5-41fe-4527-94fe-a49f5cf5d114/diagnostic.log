@@ -6,7 +6,9 @@ Completed: 2026-12-01T14:07:00.880Z
 Commit: d0f7a194cd0ba04d1a2c8d6ed497f6d893cf4ea6
 Summary: {"registeredTargets":16,"uniqueSourceUrls":16,"attemptedUrls":16,"fetchedPages":0,"failedPages":16,"unsupportedDocuments":0,"cataloguesExpanded":0,"cataloguePages":0,"discoveredDetailUrls":0,"sourceCards":0,"qualificationRejected":0,"pdfDocumentsRetrieved":0,"pdfPagesRead":0,"pdfEntryCandidates":0,"pagesWithText":0,"pagesWithPartialText":0,"pagesWithCards":0,"maxPages":160,"maxQueuedUrls":300,"queueLimitDrops":0,"coverageComplete":1}
 Cards: 0
-URL observations: 16
+Provider discovery queries: 0
+
+Provider discovery diagnostics:
 
 URL diagnostics:
 {"url":"https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterkunftsverzeichnis%202006-2026","sourceId":"historical_accommodation_directory","label":"Tschiertschen — historical accommodation directory — Unterkunftsverzeichnis","status":"failed","reason":"async_or_challenge_response","httpStatus":202}

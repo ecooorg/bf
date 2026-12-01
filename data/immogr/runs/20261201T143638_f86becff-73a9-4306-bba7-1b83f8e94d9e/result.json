@@ -110,6 +110,7 @@
       "format": "html"
     }
   ],
+  "discoverySearches": [],
   "summary": {
     "registeredTargets": 0,
     "uniqueSourceUrls": 0,
