@@ -1183,6 +1183,18 @@
       "lastCheckedAt": "2026-12-01T21:49:34.073Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ff40654ebde96a71",
+      "localityId": "tschiertschen",
+      "name": "Broschüre inkl. Pistenplan als PDF herunterladen",
+      "canonicalUrl": "https://www.tschiertschen.ch/sites/tschiertschen/files/2025-09/tschiertschen_winter_broschuere_2025-2026.pdf",
+      "canonicalDomain": "www.tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:50:05.576Z",
+      "lastCheckedAt": "2026-12-01T21:50:05.576Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
