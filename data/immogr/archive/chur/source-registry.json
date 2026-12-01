@@ -83,6 +83,18 @@
       "lastCheckedAt": "2026-12-01T21:27:28.164Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-052991dfd7b3dcda",
+      "localityId": "chur",
+      "name": "Graubünden audiovisual archive portal",
+      "canonicalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kbg/online/av-portal/Seiten/av-portal.aspx",
+      "canonicalDomain": "www.gr.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T21:30:06.032Z",
+      "lastCheckedAt": "2026-12-01T21:30:06.032Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

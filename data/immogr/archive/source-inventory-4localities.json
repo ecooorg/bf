@@ -592,9 +592,15 @@
       "title": "Graubünden audiovisual archive portal",
       "url": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kbg/online/av-portal/Seiten/av-portal.aspx",
       "period": "Search locality Chur for historic audiovisual sources; item-level capture pending.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-052991dfd7b3dcda",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:30:06.032Z",
+      "finalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kbg/online/av-portal/Seiten/av-portal.aspx",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:30:06.032Z"
     },
     {
       "recordId": "chur-0",
@@ -2884,7 +2890,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T21:29:01.504Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T21:30:06.032Z",
   "updatedAt": "2026-12-01T21:27:54.614Z"
 }
