@@ -1,62 +1,59 @@
-# ImmoGR — Independent discovery acceptance criteria
+# ImmoGR — Acceptance Criteria
 
-ImmoFinder and its legacy qualification search are retired. ImmoGR is a single source-first research flow.
+**Governing contract:** `docs/IMMOGR_MISSION_AND_METHOD.md`. These criteria assess the direct-to-owner prospect register, not a current-listing search engine.
 
-## A. Independent search
+## A. Correct business outcome
+- [ ] Output is a register of independent residential properties with rental history and owner/contact intelligence.
+- [ ] Historical-only properties are retained when rental evidence falls within the period.
+- [ ] No current ad, price, room count, capacity, or availability is required.
+- [ ] The report is not dominated by agency/aggregator inventories or URL counts.
 
-- Search starts from the independent locality/source seed registry, not from benchmark object URLs/titles.
-- Registered public catalogue/search pages are fetched live and their links expanded to individual property pages. Explicit same-route pagination is followed after discovered property-detail URLs; sort, language and generic navigation variants are excluded.
-- Pending discovered URLs are checkpointed (maximum 5,000) on the durable `immogr-data` branch and resumed by the next user-initiated search for the same locality; visited seeds are skipped for seven days and refreshed thereafter.
-- Previously fetched cards remain visible across runs and merge by canonical detail URL; new cards retain source/run provenance. A run never erases the cumulative locality catalogue.
-- Public search-result pages and public source directories may be used as seeds.
-- Respect public access policy, robots.txt, SSRF protections, redirect bounds, timeouts, byte limits and pacing.
-- Never inject benchmark targets into cards or search results. A crawl seed that is a benchmark object's own page must carry `origin: benchmark_derived` and is reported separately (D-IMMOGR-047).
-- Keep unknown fields unknown. Missing price, room count, rental term, availability or ownership does not filter a discovery.
+## B. Independent source discovery
+- [ ] Search begins from locality profile and independently discovered source families, not an existing property list, benchmark, or portal-only seed list.
+- [ ] Historical local accommodation brochures/directories, public PDFs, municipal/tourist-office archives, Wayback snapshots, local classifieds, and old owner websites are explicitly searched.
+- [ ] Direct owner websites and property-specific public documents are searched.
+- [ ] Current tourist directories and booking/aggregator portals are supporting sources only.
+- [ ] Each source's dates, page count, pagination, attachments, locality coverage, and retrieval status are recorded.
 
-## B. Card validity
+## C. Complete historical catalogue processing
+- [ ] Every available issue/version in the research period is inventoried.
+- [ ] Every page, section, appendix, and linked public document is accounted for.
+- [ ] Every individual accommodation entry is extracted, not just selected records or entries with live pages.
+- [ ] Each entry maps to a property, duplicate, exclusion, or unresolved lead.
+- [ ] PDF/OCR limitations are reported page-by-page.
 
-A card is based on content actually retrieved during the current run:
-- source title and page text establish that the page describes a named accommodation/property;
-- catalogue, contact, price, booking, calendar, gallery, download and generic pages are not standalone cards;
-- catalogue pages are expanded to child listing/detail links;
-- duplicate records merge while retaining all source URLs; a verified detail URL outranks a brochure/search-result URL as the primary link;
-- PDF text is extracted when available. A brochure can provide source evidence and record-level candidates, but scanned/unreadable PDFs are reported unsupported;
-- no invented card titles, facts or URLs. Benchmark labels are not used as fallback titles;
-- continuation must not alter card admission, card fields, or previously valid discovery semantics; compare card counts and benchmark matches against the pre-change run before claiming a quality gain.
+## D. Property and geography validity
+- [ ] Each card describes one independent self-contained residential unit.
+- [ ] Exact locality is independently verified for each property.
+- [ ] Historical/current addresses are reconciled with public official evidence where available.
+- [ ] Hotel rooms, beds, hostels, and commercial inventory as a whole are excluded; separately rentable apartments marketed by commercial operators remain eligible.
+- [ ] Separate apartments in the same building are not merged without evidence.
 
-## C. Benchmark evaluation (post-search only)
+## E. Owner/contact intelligence
+- [ ] Owner/landlord, host, manager, agency, platform, and tourism-office roles are distinguished.
+- [ ] Every owner attribution has exact evidence and confidence.
+- [ ] Direct public contacts are separated from intermediary contacts.
+- [ ] Unknown owner/contact does not suppress the property.
+- [ ] No automated outreach or non-public personal-data collection occurs.
 
-The 28-object Tschiertschen benchmark is used only after crawling has completed:
-- compare each benchmark label with the live card title and retrieved text;
-- assign each of the 28 identities exactly one category: found from independent seeds, found only from benchmark-derived seeds, not found, historical-only (#7, #10, #19), or commercial/hotel (#17);
-- report matched, missing and extra candidates with similarity scores; extra live objects (for example from the Chur Tourismus list) go to manual review and are not errors;
-- show the retrieved source evidence for every candidate match;
-- a match score is a fuzzy label comparison, not an assertion of identity;
-- evaluation may not modify crawler cards or create missing results.
+## F. Rental history and status
+- [ ] Every rental episode has a date/year or bounded interval, season/format, price period if stated, and source evidence.
+- [ ] Document publication date is not automatically treated as rental date.
+- [ ] Current status is CURRENT_PUBLIC_OFFER_FOUND, HISTORICAL_ONLY_IN_SEARCHED_SOURCES, or CURRENT_STATUS_UNKNOWN.
+- [ ] “No current listing found” is bounded to sources and date actually searched.
 
-## D. Operational report
+## G. Deduplication and reporting
+- [ ] Property identity and offer identity are modelled separately.
+- [ ] One property can have multiple historical/current offers.
+- [ ] Every source entry maps to a property, duplicate, exclusion, or unresolved lead.
+- [ ] Property cards appear before methodology commentary.
+- [ ] Metrics separately count properties, source records, offers, owner attributions, direct contacts, intermediary-only contacts, no-contact cases, unresolved leads, exclusions, duplicates, and pending work.
+- [ ] URL counts are never presented as property counts.
+- [ ] Completeness claims match actual source/page coverage.
 
-Every run exposes:
-- seed and unique URL counts;
-- retrieved, failed, blocked/unsupported, catalogue and detail-link counts;
-- cards created and merged;
-- per-URL status and reason;
-- benchmark coverage per identity and per category above (a total alone is not accepted), missing targets, extra candidates;
-- per card: price period, rooms, owner, contact and owner-type fields, each known or unknown;
-- whether legacy search was invoked (must be false).
-
-A successful build or HTTP 200 alone is not evidence of search quality.
-
-## E. UI and delivery
-
-- Cards are rendered as structured property candidates, never as raw diagnostic text.
-- Each card links to its actual retrieved source and displays unknown price/rooms explicitly.
-- Diagnostics remain behind a collapsible report.
-- The exact deployed commit must pass production build/typecheck before release claims.
-- A real live run must be performed and benchmark comparison inspected before claiming benchmark reproduction.
-
-## F. Generalization check (recommended)
-After tuning on Tschiertschen, run the same method on a second locality that has its own public catalogue seed, without adding locality-specific code, and report recall there. A large drop means the tuning fitted the locality rather than the method.
-
-## G. Surface scope
-These criteria govern Surface A (Owner Prospects). Surface B (long-term rentals) keeps the five-fact acceptance of D-IMMOGR-036/038. Run dates, deployed commit SHA and run IDs follow the AGENTS.md G5 recency gate.
+## H. Prohibited regression
+- [ ] No former Surface A / Surface B split.
+- [ ] No five-fact monthly CHF / 3.5–5.5 room gate.
+- [ ] No portal-first or agency-first strategy.
+- [ ] No benchmark or existing `data/` property list as search seed, hint, enrichment, or validation input.
+- [ ] No current-availability requirement.
