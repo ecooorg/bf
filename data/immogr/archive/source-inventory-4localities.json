@@ -4039,10 +4039,14 @@
       "title": "File:Waldhaus Flims Pavillon 1910.JPG | Public domain | Waldhaus Flims: Pavillon",
       "url": "https://commons.wikimedia.org/wiki/File:Waldhaus_Flims_Pavillon_1910.JPG",
       "period": "Discovered as a linked public archive/document from Wikimedia Commons media search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Public domain",
-      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json"
+      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T22:24:37.773Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-63854f41fdd3c2e3",
@@ -17289,7 +17293,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:24:29.172Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:24:37.773Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
