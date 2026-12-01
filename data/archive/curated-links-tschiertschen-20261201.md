@@ -1,3 +1,5 @@
+> **ARCHIVED URL COLLECTION — NOT A RESEARCH SEED LIST.** This file records URLs gathered during an earlier crawler experiment. It is not a current source registry, approved source priority, or discovery input. Do not use these URLs to seed, prioritize, validate, or benchmark a new ImmoGR search. Discover sources independently from the selected locality under `docs/IMMOGR_MISSION_AND_METHOD.md`.
+
 # Curated rental-housing links — Tschiertschen
 
 - Source run: `3a24f169-7c25-44cc-8a1f-21db57c325e6`
