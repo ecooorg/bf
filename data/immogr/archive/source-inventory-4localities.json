@@ -901,9 +901,13 @@
       "title": "FN XII 18/24 Nr. 05219a/A Tschiertschen view from hill below (1908)",
       "url": "https://portacultura.gr.ch/api/records/3cf03c121a974e61994d038712f5d8ed/export/",
       "period": "State Archive paper positive by Christian Meisser; view of Tschiertschen from a hill below; freely viewable, digital use copy.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:24:36.986Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-026",
@@ -2475,7 +2479,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:24:28.919Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:24:36.986Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }
