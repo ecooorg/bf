@@ -347,6 +347,18 @@
       "lastCheckedAt": "2026-12-01T21:53:57.772Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ddc2af407d2e423a",
+      "localityId": "chur",
+      "name": "Archiv",
+      "canonicalUrl": "https://www.chur.ch/archiv",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:54:24.780Z",
+      "lastCheckedAt": "2026-12-01T21:54:24.780Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
