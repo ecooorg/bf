@@ -1021,9 +1021,13 @@
       "title": "FN XII 18/24 Nr. 05218a/A Tschiertschen village section, church, fences and fog (1908)",
       "url": "https://portacultura.gr.ch/api/records/396d4926201a4f6583d6102e56aeb7da/export/",
       "period": "State Archive paper positive by Christian Meisser; village section, Reformed church, fences and fog; freely viewable, digital use copy.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:28:48.602Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-030",
@@ -2814,7 +2818,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:27:50.946Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:28:48.602Z",
   "updatedAt": "2026-12-01T21:27:54.614Z"
 }
