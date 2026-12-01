@@ -5098,10 +5098,14 @@
       "title": "Archivtektonik",
       "url": "https://swisscollections.ch/Tektonik",
       "period": "Discovered as a linked public archive/document from Swisscollections national library/archive catalogue search: Passugg",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg&type=AllFields&limit=50"
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg&type=AllFields&limit=50",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T22:03:41.596Z",
+      "lastError": "SOURCE_HTTP_404",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-0e15f58ed6576641",
@@ -10348,7 +10352,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T22:03:33.615Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T22:03:41.596Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
