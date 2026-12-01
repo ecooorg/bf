@@ -1151,6 +1151,18 @@
       "lastCheckedAt": "2026-12-01T23:01:35.871Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-34fd8570701f58f7",
+      "localityId": "chur",
+      "name": "Mediengalerie",
+      "canonicalUrl": "https://www.chur.ch/index.php/mediengalerie",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:02:13.681Z",
+      "lastCheckedAt": "2026-12-01T23:02:13.681Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
