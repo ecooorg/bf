@@ -1291,6 +1291,18 @@
       "lastCheckedAt": "2026-12-01T21:57:09.676Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-796b7e52762157f9",
+      "localityId": "tschiertschen",
+      "name": "Memobase CC0 audiovisual heritage search: Tschiertschen",
+      "canonicalUrl": "https://api.memobase.ch/record/search?q=Tschiertschen&size=20",
+      "canonicalDomain": "api.memobase.ch",
+      "sourceFamily": "memobase_audiovisual_discovery",
+      "firstSeenAt": "2026-12-01T22:00:44.821Z",
+      "lastCheckedAt": "2026-12-01T22:00:44.821Z",
+      "rightsStatus": "CC0",
+      "status": "captured_text"
     }
   ]
 }

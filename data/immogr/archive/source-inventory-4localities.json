@@ -3135,17 +3135,22 @@
     },
     {
       "recordId": "src-650d392b-3f576372",
-      "sourceId": "src-650d392b-3f576372",
+      "sourceId": "src-796b7e52762157f9",
       "locality": "tschiertschen",
       "family": "memobase_audiovisual_discovery",
       "title": "Memobase CC0 audiovisual heritage search: Tschiertschen",
       "url": "https://api.memobase.ch/record/search?q=Tschiertschen&size=20",
       "period": "Public archive/bibliographic search",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "CC0",
       "seedType": "discovery_query",
-      "discoveredFrom": "Expanded public Swiss heritage catalogue coverage"
+      "discoveredFrom": "Expanded public Swiss heritage catalogue coverage",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:00:44.821Z",
+      "finalUrl": "https://api.memobase.ch/record/search?q=Tschiertschen&size=20",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:00:44.821Z"
     },
     {
       "recordId": "src-753b8628-2f61dc73",
@@ -9325,7 +9330,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:00:36.688Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:00:44.821Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
