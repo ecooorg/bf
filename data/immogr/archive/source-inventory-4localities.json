@@ -549,9 +549,13 @@
       "title": "Porta Cultura FN XXII/052 Pension Brüesch Stübli, now Hotel Gürgaletsch (ca. 1953)",
       "url": "https://portacultura.gr.ch/records/365da959f7f744cdac4df681b2f557d8",
       "period": "State Archive photograph of the Stübli; freely viewable, reproduction copyright reserved.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T18:57:16.745Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-07-porta-cultura-fn-xxii-050-pension-br-esch-hall-ca-19",
