@@ -1,3 +1,6 @@
+## C132 — P132.7q: synchronize source text extract and record measured archive size (2026-12-01)
+- Synchronize the 2015/16 text file with the compact document extraction; record archive byte measurement from the committed GitHub tree (Git history not measured).
+
 ## C132 — P132.7p: expand Tschiertschen source inventory and correct 31-unit counts (2026-12-01)
 - Add historical HLS/2008 fusion/1956 hotel-ad/1992 tourism concept/2017 village-history sources. Tschiertschen archive reaches 17 source and document records; 31 unit candidates from 31 brochure listings, including two Sunnegga apartments. Correct tests for counts and source-title/extracted text.
 

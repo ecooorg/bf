@@ -12,9 +12,11 @@
   },
   "enforcementStatus": "CI_gate_implemented_pending_successful_run",
   "measurement": {
-    "workingTreeBytes": null,
+    "workingTreeBytes": 109395,
     "gitObjectStoreBytes": null,
-    "measuredAt": null
+    "measuredAt": "2026-12-01",
+    "measurementSource": "GitHub committed tree API; excludes .git history",
+    "note": "Full Git object storage/history not measured; shallow CI checkout pack size is not a repository-history measurement."
   },
   "rules": [
     "Deduplicate using computed SHA-256 hashes.",

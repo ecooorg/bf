@@ -1,3 +1,8 @@
+## P132.7q — Archive size measurement (2026-12-01)
+
+- **CHANGE:** Text extract synchronized with document-level extraction. Current committed archive measured at approximately 105 KB; the storage budget file records exact tree measurement. Git history/object storage not measured in full.
+- **VALIDATION:** Archive budget gate/Core CI and Render deployment for latest data commit pending verification.
+
 ## P132.7p — Archive source-family expansion (2026-12-01)
 
 - **CHANGE:** Tschiertschen has 17 source/document records across historical accommodation, tourism, public documents, local associations and historical articles. The 2015/16 brochure text now records 31 listings and 31 provisional unit candidates (two Sunnegga units); historic phone/contact mailing addresses and legible attributes are retained with provenance. Five contextual sources added (2003 HLS, 2008/09 fusion report, 1956 hotel advertisement, 1992 tourism concept reference, 2017 village history PDF).
