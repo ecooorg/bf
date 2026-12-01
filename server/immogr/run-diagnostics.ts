@@ -56,7 +56,7 @@ export function mergeImmoGRSavedCardBatch(registry:any[],cards:any[],snapshot:{l
   if(existing){
    candidate.sourceUrls=[...new Set([...(existing.sourceUrls||[]),...(card.sourceUrls||[]),card.url])].slice(-IMMOGR_ARCHIVE_POLICY.maxCardSourceUrls);
    map.set(key,candidate);
-   if(Buffer.byteLength(JSON.stringify([...map.values()]))>IMMOGR_ARCHIVE_POLICY.maxSavedCardsJsonBytes){map.set(key,existing);limitReached=true;continue;}
+   if(Buffer.byteLength(JSON.stringify({schemaVersion:1,cards:[...map.values()]}))>IMMOGR_ARCHIVE_POLICY.maxSavedCardsJsonBytes){map.set(key,existing);limitReached=true;continue;}
    updated++;
   }else{
    if(map.size>=IMMOGR_ARCHIVE_POLICY.maxSavedCards){limitReached=true;continue;}
@@ -177,7 +177,7 @@ export async function persistImmoGRRun(snapshot:ImmoGRRunSnapshot,root=dataDir()
  for(const stale of dirs.slice(RETAIN_RUNS))await rm(path.join(runDir,stale),{recursive:true,force:true});
  return {archivePath:path.join(folder,'result.json'),logPath:path.join(folder,'diagnostic.log'),archiveDirectory:folder};
 }
-export type GitHubDiagnosticsResult={saved:boolean;commitSha?:string;branch?:string;paths?:string[];reason?:string};
+export type GitHubDiagnosticsResult={saved:boolean;commitSha?:string;branch?:string;paths?:string[];reason?:string;savedCardCount?:number;savedCardsAdded?:number;savedCardsUpdated?:number;savedCardsLimitReached?:boolean};
 export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,options:{token?:string;repository?:string;branch?:string;fetchImpl?:typeof fetch}={}):Promise<GitHubDiagnosticsResult>{
  const token=options.token??process.env.IMMOGR_GITHUB_TOKEN;if(!token)return {saved:false,reason:'IMMOGR_GITHUB_TOKEN is not configured'};
  const repository=options.repository||process.env.IMMOGR_GITHUB_REPOSITORY||'ecooorg/bf',configuredBranch=options.branch??process.env.IMMOGR_GITHUB_BRANCH,branch=configuredBranch&&configuredBranch!=='main'?configuredBranch:'immogr-data';
