@@ -1,3 +1,9 @@
+## P132.8c — IIIF fallback parser correction (2026-12-01)
+
+- **CI FINDING:** TypeScript caught an over-escaped slash in the e-manuscripta fallback URL ID expression before deployment.
+- **FIX:** Extract the trailing path segment and validate it as numeric before constructing the public IIIF manifest URL. No network/access behavior is broadened.
+- **VERSION:** package metadata synchronized to 132.8c. CI and Render deployment pending.
+
 ## P132.8b — Archive data commit pipeline isolation (2026-12-01)
 
 - **ISSUE:** The first archive checkpoint commit carried Render's `[skip render]` phrase but omitted GitHub Actions `[skip ci]`, so it correctly avoided a Render redeploy but still triggered Core CI.

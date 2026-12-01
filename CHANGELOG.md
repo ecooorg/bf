@@ -1,3 +1,8 @@
+## C132 — P132.8c: IIIF item-ID parser correction (2026-12-01)
+- Correct the e-manuscripta fallback item-ID parser to use path-segment extraction and numeric validation, avoiding over-escaped regular-expression syntax.
+- Keep public IIIF manifest fallback, immediate permanent-error classification and `[skip render] [skip ci]` on data commits.
+- Synchronize package metadata to 132.8c. CI and Render deployment pending.
+
 ## C132 — P132.8b: suppress CI for data-only archive commits (2026-12-01)
 - Add GitHub Actions `[skip ci]` alongside Render `[skip render]` to every collector-generated archive-data commit. This prevents repeated full test/build runs during the 10–12 minute archive collection cadence; application-code commits still run CI and deploy normally.
 - Add a regression assertion for both skip directives. No collection behavior or locality priority change.

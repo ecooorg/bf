@@ -3,7 +3,7 @@
   "description": "BiForge",
   "private": true,
   "version": "132",
-  "patch": "132.8b",
+  "patch": "132.8c",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",

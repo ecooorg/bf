@@ -66,8 +66,8 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
   const requestHeaders={'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public historical source archiving)','Accept':'text/html,application/pdf,application/json;q=0.9,*/*;q=0.5','Accept-Language':'de-CH,de;q=0.9,en;q=0.7'};
   let response=await fetch(start.toString(),{redirect:'follow',headers:requestHeaders,signal:AbortSignal.timeout(9000)});
   if(response.status===403 && start.hostname.endsWith('e-manuscripta.ch')){
-    const itemId=start.pathname.match(/(\\d+)(?:\\/)?$/)?.[1];
-    if(itemId)response=await fetch(new URL('/i3f/v20/'+itemId+'/manifest',start.origin).toString(),{redirect:'follow',headers:requestHeaders,signal:AbortSignal.timeout(9000)});
+    const itemId=start.pathname.split('/').filter(Boolean).pop()||'';
+    if(itemId && /^[0-9]+$/.test(itemId))response=await fetch(new URL('/i3f/v20/'+itemId+'/manifest',start.origin).toString(),{redirect:'follow',headers:requestHeaders,signal:AbortSignal.timeout(9000)});
   }
   const final=safeUrl(response.url||start.toString());
   if(final.hostname!==start.hostname && !final.hostname.endsWith('.'+start.hostname))throw new Error('CROSS_HOST_REDIRECT_BLOCKED');
