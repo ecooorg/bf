@@ -2180,9 +2180,9 @@
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "seedType": "discovery_query",
       "attempts": 2,
-      "lastAttemptAt": "2026-12-01T21:45:37.371Z",
+      "lastAttemptAt": "2026-12-01T21:45:41.854Z",
       "lastError": "SOURCE_HTTP_429",
-      "nextAttemptAt": "2026-12-01T21:55:37.470Z",
+      "nextAttemptAt": "2026-12-01T21:55:41.943Z",
       "failureClass": "transient"
     },
     {
@@ -5383,6 +5383,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:45:37.371Z",
+  "lastCollectionAt": "2026-12-01T21:45:41.854Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
