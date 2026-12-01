@@ -3557,10 +3557,14 @@
       "title": "Wikipedia: Jon Mathieu",
       "url": "https://de.wikipedia.org/wiki/Jon_Mathieu",
       "period": "Discovered as a linked public archive/document from Wikipedia search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Chur%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json"
+      "discoveredFrom": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Chur%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T22:16:10.371Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-4cee5bd99c42ea75",
@@ -15221,7 +15225,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:16:00.675Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:16:10.371Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
