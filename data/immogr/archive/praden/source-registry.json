@@ -575,6 +575,18 @@
       "lastCheckedAt": "2026-12-01T22:13:14.576Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-926329e2d80ad6fa",
+      "localityId": "praden",
+      "name": "Internet Archive: Jao Praden 27 Sep 2017",
+      "canonicalUrl": "https://archive.org/details/JaoPraden27Sep2017",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T22:13:53.073Z",
+      "lastCheckedAt": "2026-12-01T22:13:53.073Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
