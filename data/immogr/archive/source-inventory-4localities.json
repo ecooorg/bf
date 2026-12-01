@@ -7791,10 +7791,15 @@
       "title": "Tschiertschen auf Facebook",
       "url": "https://www.facebook.com/tschiertschen",
       "period": "Discovered as a linked public archive/document from Webcams",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.tschiertschen.ch/de/service/aktuelles/live-bilder-dem-skigebiet-dem-dorf"
+      "discoveredFrom": "https://www.tschiertschen.ch/de/service/aktuelles/live-bilder-dem-skigebiet-dem-dorf",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:17:20.295Z",
+      "finalUrl": "https://www.facebook.com/tschiertschen",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-01T22:17:20.295Z"
     },
     {
       "recordId": "src-781a015855896882",
@@ -15576,7 +15581,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:17:13.882Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:17:20.295Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

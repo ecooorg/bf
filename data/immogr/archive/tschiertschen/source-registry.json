@@ -1507,6 +1507,18 @@
       "lastCheckedAt": "2026-12-01T22:16:47.575Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f5cfa8bfe8371ace",
+      "localityId": "tschiertschen",
+      "name": "Tschiertschen auf Facebook",
+      "canonicalUrl": "https://www.facebook.com/tschiertschen",
+      "canonicalDomain": "www.facebook.com",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T22:17:20.295Z",
+      "lastCheckedAt": "2026-12-01T22:17:20.295Z",
+      "rightsStatus": "pending",
+      "status": "metadata_only"
     }
   ]
 }
