@@ -827,6 +827,18 @@
       "lastCheckedAt": "2026-12-01T22:28:34.783Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-54e2406b89e60603",
+      "localityId": "praden",
+      "name": "Older Posts &rarr;",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/category/fotografie/page/2",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T22:29:05.582Z",
+      "lastCheckedAt": "2026-12-01T22:29:05.582Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
