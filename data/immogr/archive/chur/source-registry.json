@@ -1163,6 +1163,18 @@
       "lastCheckedAt": "2026-12-01T23:02:13.681Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9cc11b3bd36395fd",
+      "localityId": "chur",
+      "name": "Willkommen",
+      "canonicalUrl": "https://www.chur.ch/index.php/willkommen",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:03:17.872Z",
+      "lastCheckedAt": "2026-12-01T23:03:17.872Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
