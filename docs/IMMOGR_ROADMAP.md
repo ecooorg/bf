@@ -42,3 +42,8 @@ This is a target plan. Status per phase:
 - **NOT_IMPLEMENTED:** locality profile storage with verified postal/address history and boundary evidence; archive-specific acquisition adapters; exhaustive brochure entry extraction/OCR with page-level provenance; Property, RentalOffer, Person, ContactPoint and Evidence entities; owner/contact resolution; register UI.
 - **PATCH 2 validation:** pure tests cover query generation, locality/alias/exclusion handling, source-family coverage, historical date window, and exclusion of portal-first seeds. Full CI and deployed smoke must be checked for the exact commit before marking PASS.
 Do not mark a phase complete without code inspection, regression tests and a run on the deployed commit.
+
+
+## PATCH 3 — document coverage observability
+- **IMPLEMENTED:** source observations and run summary expose HTML/PDF text coverage, PDF page counts, locality-filtered extracted-entry candidate counts, catalogue pages, and pages with cards.
+- **PARTIAL:** page/entry coverage is not yet a persisted catalogue ledger with per-page coordinates or issue-level completion; OCR for image-only documents is not implemented.
