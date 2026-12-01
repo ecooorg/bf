@@ -1,3 +1,10 @@
+## P132.8j — Archive growth test baseline correction (2026-12-01)
+
+- **CI FINDING:** Core CI on the concurrent `main` update failed in `tests/immogr-archive-budget.test.mjs`: the fixture asserted exactly 18 Tschiertschen documents, the original baseline, while the archive now contains 52. TypeScript typecheck passed; remaining test suite was stopped by this assertion.
+- **FIX:** Change the documents assertion to `>=18` so source archive enrichment does not require editing the baseline each time. Keep the 32 property-record count exact to preserve the property dataset and mode-isolation guard.
+- **CONCURRENCY FIX:** P132.8i adds a bounded one-retry merge on GitHub non-fast-forward 422, preserving latest-only leads/docs/registry/manifest and never force-pushing. Regression test added.
+- **VERSION:** package metadata synchronized to 132.8j. CI and Render deploy pending.
+
 ## P132.8i — Concurrent GitHub-main update recovery (2026-12-01)
 
 - **OBSERVED RACE:** The second scheduled KeepAlive visit ran while manual archive catalogue commits were advancing GitHub `main`. The collector's expected parent SHA became stale; GitHub correctly rejected the non-force update with HTTP 422 `Update is not a fast forward`. No existing archive data was overwritten; that cycle did not commit and will be retried on a later visit.

@@ -1,3 +1,8 @@
+## C132 — P132.8j: archive-growth-aware test and concurrency retry validation (2026-12-01)
+- Make archive-budget test accept an enriched Tschiertschen documents index (`>=18`) rather than hard-coding the original 18-document baseline; existing property-record isolation assertion remains exact.
+- Retain bounded non-fast-forward retry/merge logic and its regression test from P132.8i.
+- CI initially failed on the stale 18-document fixture after the archive grew to 52 documents; no runtime regression was indicated. Package metadata synchronized to 132.8j. CI and Render deploy pending.
+
 ## C132 — P132.8i: conflict-safe archive commits (2026-12-01)
 - Handle GitHub main advancing between archive read and write. On a non-fast-forward 422, the collector refreshes the current tree, merges newly added source leads/documents/registry entries and manifest counts without dropping concurrent archive updates, then retries the non-force ref update once.
 - Preserve latest-only inventory records and existing property counts during merge; retry remains bounded and idempotent. Data commits continue to use `[skip render] [skip ci]`.
