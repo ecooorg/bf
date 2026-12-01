@@ -1,3 +1,7 @@
+## C132 — P132.7h
+- **ARCHIVE SEARCH:** Local button now searches both normalized property records and full extracted document text (including contained textPath files); document matches remain distinct from property cards.
+- **VERIFICATION:** P132.7g CI and Render deploy passed; full-text enhancement pending CI/deploy.
+
 ## C132 — P132.7g
 - **TEST UPDATE:** Archive-only UI/route contracts replace retired external-search assumptions; reusable legacy page/PDF parser unit tests remain isolated from the active ImmoGR button.
 - **VERIFICATION:** TypeScript passed on P132.7f repair commit; core tests exposed five stale contracts, now updated. Final CI/deploy pending.

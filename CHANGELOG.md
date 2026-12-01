@@ -1,3 +1,6 @@
+## C132 — P132.7h: search full text in local archive documents (2026-12-01)
+- Extend local-only ImmoGR search to extracted document text and safe textPath references; show matching archive documents separately from verified property cards.
+
 ## C132 — P132.7g: align ImmoGR contracts with archive-only button (2026-12-01)
 - Replace obsolete source-first UI/route assertions with archive-only endpoint, coverage and evidence contracts; keep independent Simple Direct/Expert/Project tests in the same core gate.
 

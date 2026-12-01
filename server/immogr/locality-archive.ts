@@ -103,6 +103,20 @@ export async function readLocalityArchiveStatus(localityId: string): Promise<Arc
 function normalize(value: unknown): string {
  return String(value ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('de-CH').replace(/[^a-z0-9@.+-]+/g, ' ').trim();
 }
+async function documentText(localityId: string, document: ArchiveDocument): Promise<string> {
+  if (typeof document.extractedText === 'string' && document.extractedText) return document.extractedText;
+  if (!document.textPath) return '';
+  const localityRoot = path.resolve(ARCHIVE_ROOT, safeLocality(localityId).id);
+  const resolved = path.resolve(localityRoot, document.textPath);
+  if (!resolved.startsWith(localityRoot + path.sep)) return '';
+  try { return await readFile(resolved, 'utf8'); } catch { return ''; }
+}
+function documentExcerpt(content: string, terms: string[]) {
+  const normalized = normalize(content);
+  const first = terms.map(term => normalized.indexOf(term)).filter(index => index >= 0).sort((a,b) => a-b)[0] ?? 0;
+  const start = Math.max(0, first - 180);
+  return content.slice(start, start + 520).replace(/\s+/g, ' ').trim();
+}
 export async function searchLocalityArchive(localityId: string, query = '', limit = 100) {
  const locality = safeLocality(localityId), archive = await readLocalityArchive(localityId), terms = normalize(query).split(/\s+/).filter(Boolean);
  const cards: Array<ArchiveSearchCard & { score: number }> = [];
@@ -125,12 +139,24 @@ export async function searchLocalityArchive(localityId: string, query = '', limi
    score: terms.length ? matched.length / terms.length : 1 });
  }
  cards.sort((a, b) => b.score - a.score || a.title.localeCompare(b.title, 'de-CH'));
+ const documentMatches = (await Promise.all(archive.documents.map(async document => {
+  const content = await documentText(localityId, document);
+  const searchable = normalize([document.title, document.publisher, document.sourceFamily, document.url, document.archiveUrl, content].join(' '));
+  const matched = terms.filter(term => searchable.includes(term));
+  if (terms.length && !matched.length) return null;
+  return { id: document.documentId, title: document.title, url: document.url, archiveUrl: document.archiveUrl || null,
+   publisher: document.publisher || null, sourceFamily: document.sourceFamily, publishedAt: document.publishedAt || null,
+   retrievedAt: document.retrievedAt, excerpt: documentExcerpt(content || document.title, terms),
+   score: terms.length ? matched.length / terms.length : 1 };
+ }))).filter((item): item is NonNullable<typeof item> => Boolean(item));
+ documentMatches.sort((a,b) => b.score - a.score || a.title.localeCompare(b.title, 'de-CH'));
  return { localityId, localityName: locality.name, query,
   summary: { archiveSources: archive.sources.length, archiveDocuments: archive.documents.length, propertyRecords: archive.properties.length,
-   searchMatches: cards.length, sourceFamiliesTotal: archive.manifest.sourceFamilies.length,
+   searchMatches: cards.length, documentMatches: documentMatches.length, sourceFamiliesTotal: archive.manifest.sourceFamilies.length,
    sourceFamiliesCovered: archive.manifest.sourceFamilies.filter(f => ['collected','partially_collected','sources_discovered'].includes(f.status)).length,
    sourceFamiliesUnresolved: archive.manifest.sourceFamilies.filter(f => ['not_started','unavailable','manual_review'].includes(f.status)).length },
-  cards: cards.slice(0, Math.max(1, Math.min(200, Math.floor(limit)))), coverage: archive.manifest.sourceFamilies,
-  completeness: archive.manifest.completeness,
-  disclaimer: 'Results are property records already present in the locality archive. This button makes no web-search or remote-discovery request.' };
+  cards: cards.slice(0, Math.max(1, Math.min(200, Math.floor(limit)))),
+  documentMatches: documentMatches.slice(0, Math.max(1, Math.min(200, Math.floor(limit)))),
+  coverage: archive.manifest.sourceFamilies, completeness: archive.manifest.completeness,
+  disclaimer: 'Results are read locally from the locality archive. Document matches are source material; only separately verified property records appear as property cards. No remote search request is made.' };
 }
