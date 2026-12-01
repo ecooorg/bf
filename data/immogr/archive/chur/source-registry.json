@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-01T21:24:28.919Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a54b2895f15e346b",
+      "localityId": "chur",
+      "name": "State Archive photo collection finding aids",
+      "canonicalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/fotosammlungen/Seiten/Fotosammlung.aspx",
+      "canonicalDomain": "www.gr.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T21:25:50.440Z",
+      "lastCheckedAt": "2026-12-01T21:25:50.440Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

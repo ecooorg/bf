@@ -500,9 +500,15 @@
       "title": "State Archive photo collection finding aids",
       "url": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/fotosammlungen/Seiten/Fotosammlung.aspx",
       "period": "Photo collections include architecture, townscape, tourism and transport; online item-level search pending.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-a54b2895f15e346b",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:25:50.440Z",
+      "finalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/fotosammlungen/Seiten/Fotosammlung.aspx",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:25:50.440Z"
     },
     {
       "recordId": "chur-0",
@@ -2517,7 +2523,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T21:25:37.257Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T21:25:50.440Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }
