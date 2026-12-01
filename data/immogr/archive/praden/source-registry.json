@@ -215,6 +215,18 @@
       "lastCheckedAt": "2026-12-01T21:48:36.078Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-614d8ad0869aa175",
+      "localityId": "praden",
+      "name": "Klingende Kulturgeschichte im Schanfigg",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/t%ca%83l%cb%88f%c9%aak-klingende-kulturgeschichte-im-schanfigg",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T21:49:10.175Z",
+      "lastCheckedAt": "2026-12-01T21:49:10.175Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

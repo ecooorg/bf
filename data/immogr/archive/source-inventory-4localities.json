@@ -2915,10 +2915,15 @@
       "title": "Klingende Kulturgeschichte im Schanfigg",
       "url": "https://pro-tschiertschen-praden.ch/t%ca%83l%cb%88f%c9%aak-klingende-kulturgeschichte-im-schanfigg",
       "period": "Discovered as a linked public archive/document from Pro Tschiertschen-Praden publications",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:49:10.175Z",
+      "finalUrl": "https://pro-tschiertschen-praden.ch/t%ca%83l%cb%88f%c9%aak-klingende-kulturgeschichte-im-schanfigg/",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:49:10.175Z"
     },
     {
       "recordId": "src-72e543534a1257a2",
@@ -7123,7 +7128,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:49:01.872Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:49:10.175Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
