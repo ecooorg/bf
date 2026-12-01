@@ -323,6 +323,18 @@
       "lastCheckedAt": "2026-12-01T21:53:49.683Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-407ac3d657285278",
+      "localityId": "passugg",
+      "name": "Research catalogue: Regionsprofil Arosa Schanfigg",
+      "canonicalUrl": "https://openalex.org/W3162140328",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T21:55:53.782Z",
+      "lastCheckedAt": "2026-12-01T21:55:53.782Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }

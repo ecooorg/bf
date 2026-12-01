@@ -4253,10 +4253,15 @@
       "title": "Research catalogue: Regionsprofil Arosa Schanfigg",
       "url": "https://openalex.org/W3162140328",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Passugg",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Passugg%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Passugg%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:55:53.782Z",
+      "finalUrl": "https://openalex.org/works/W3162140328",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-01T21:55:53.782Z"
     },
     {
       "recordId": "src-6bd7275bca7a1b76",
@@ -8710,7 +8715,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:55:48.778Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:55:53.782Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
