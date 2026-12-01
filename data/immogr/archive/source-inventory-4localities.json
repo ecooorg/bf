@@ -444,9 +444,13 @@
       "title": "Chur postcard collection article",
       "url": "https://www.chur-kultur.ch/en/magazin/postcard-collection-in-the-city-archive-of-chur-chur_A1dDEaU",
       "period": "City archive acquired Zschaler historic postcard collection; collection-level source.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:24:03.711Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "chur-0",
@@ -2449,7 +2453,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T21:23:58.118Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T21:24:03.711Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }
