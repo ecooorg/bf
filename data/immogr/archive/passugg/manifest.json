@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:24:22.104Z",
-  "updatedAt": "2026-12-01T21:24:22.104Z",
+  "updatedAt": "2026-12-01T21:25:37.257Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -19,11 +19,19 @@
       "status": "partially_collected",
       "sourceCount": 1,
       "documentCount": 1
+    },
+    {
+      "id": "local_associations_and_directories",
+      "label": "local_associations_and_directories",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
     }
   ],
   "totals": {
-    "sources": 1,
-    "documents": 1,
+    "sources": 2,
+    "documents": 2,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0

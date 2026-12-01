@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-01T21:24:22.104Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5b758a23e8ee58d4",
+      "localityId": "passugg",
+      "name": "Rätisches Museum searchable collection catalog",
+      "canonicalUrl": "https://raetischesmuseum.gr.ch/de/sammlung/katalog/Seiten/Sammlung.aspx",
+      "canonicalDomain": "raetischesmuseum.gr.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T21:25:37.257Z",
+      "lastCheckedAt": "2026-12-01T21:25:37.257Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
