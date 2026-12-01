@@ -1303,6 +1303,18 @@
       "lastCheckedAt": "2026-12-01T22:00:44.821Z",
       "rightsStatus": "CC0",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-806a174256ca630f",
+      "localityId": "tschiertschen",
+      "name": "Swisscollections national library/archive catalogue search: Tschiertschen",
+      "canonicalUrl": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen&type=AllFields&limit=50",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T22:01:20.177Z",
+      "lastCheckedAt": "2026-12-01T22:01:20.177Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
