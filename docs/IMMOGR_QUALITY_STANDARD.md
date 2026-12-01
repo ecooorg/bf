@@ -1,65 +1,39 @@
-> ImmoFinder was permanently retired on 2026-11-27. ImmoGR is the sole active property-search product.
-
 # ImmoGR — Quality and Evidence Standard
 
-> **Scope (D-IMMOGR-047, 2026-11-30):** the five-fact admission rules below govern Surface B (long-term rentals) only. Surface A (Owner Prospects) has its own section at the end. Evidence coverage and precision are reported per surface and never combined.
+The quality target is a trustworthy **owner-prospect register**, not maximum current listing count.
 
-## Five mandatory admission facts
-A Search Result is valid only when the same fetched, specific public property detail page independently evidences all of the following:
-1. An apartment or house explicitly offered for rent.
-2. One exact member of the canonical 45-locality Graubünden allowlist.
-3. 3.5–5.5 rooms inclusive.
-4. CHF monthly rent <= CHF 2,000.
-5. A direct URL to that same specific property detail page.
+## 1. Property evidence
+A property record requires evidence of an independent self-contained residential unit and evidence that it was offered/used for rent in the requested period. Evidence may come from a historical brochure, archive, individual owner site, tourist directory, public PDF, old classified advertisement, or current property page. A live detail page is not mandatory.
 
-All five facts require separate, exact, page-grounded evidence records linked to the same fetched source-page ID. The source page must have retrieval status `retrieved`, its final URL must equal the listing canonical URL, and its page classification must be `listing_detail`. A field value without matching evidence is unknown. Any missing, ambiguous, contradictory or unsupported mandatory fact means rejection, not a provisional result.
+A search-result snippet or generic locality page alone is insufficient. For catalogue/PDF records, cite the exact entry and page/section; the entire catalogue must be enumerated.
 
-## Explicitly not admission gates
-Private-owner identity, agency status, advertiser identity, contact method, seasonal/holiday classification, availability date, minimum lease term and three-year suitability are not conditions of Search Result admission. These may be optional research metadata only. Never require private ownership or direct contact to qualify an otherwise compliant listing.
+## 2. Owner and contact evidence
+- Attribute legal owner only when a source supports that relationship.
+- Distinguish owner, landlord, host, manager, agency, platform, and tourism office.
+- A public accommodation contact is not automatically the owner.
+- Direct contact requires evidence that the route reaches the owner/landlord or their own letting business.
+- If attribution is uncertain, label HOST_ONLY, MANAGER, AGENCY, PLATFORM, or CONTACT_ROLE_UNCLEAR.
+- Missing owner/contact never excludes the property.
 
-## URL and page integrity
-- A URL-pattern heuristic alone never proves a specific listing.
-- The URL must be fetched successfully; use the final canonical URL after validated redirects.
-- The page classifier must identify a listing detail page, not a catalogue, search, feed, homepage, profile, login or generic locality page.
-- A candidate URL invented by a model, unrelated to the fetched page, outside the registered source boundary or not directly represented by the fetched page is rejected.
-- Evidence from different pages may not be combined to manufacture one qualifying listing.
+## 3. Historical evidence and time
+Record publication date separately from rental date. Record exact rental year/date or bounded interval when supported. A brochure published in 2015 proves publication in 2015; it does not by itself prove the property was rented throughout 2015 unless the entry establishes the offer period. Label pre-period evidence separately.
 
-## Evidence integrity
-- Store exact quotations or structured-data paths for rental offer, locality, property type, rooms, price amount, currency and price period.
-- Normalize values deterministically and verify that quoted numbers, currency, room count and period support the stored values.
-- Search snippets, page boilerplate, menus, footers and unrelated feed blocks are not listing evidence.
-- Conflicting values remain unresolved; do not silently choose one.
-- LLM output is a hypothesis until independently checked against the retrieved page.
-- Surface B: do not extract or expose personal contact data unnecessarily. Surface A: owner and contact data published on the fetched public page is a purpose-bound field (D-IMMOGR-047).
+## 4. Current marketing status
+Use only CURRENT_PUBLIC_OFFER_FOUND, HISTORICAL_ONLY_IN_SEARCHED_SOURCES, or CURRENT_STATUS_UNKNOWN. Never infer universal absence from a finite search. State searched sources and last-check date. Current availability is not an admission gate.
 
-## Result presentation
-The main Search Result card has exactly four elements: locality, price, room count and direct property link. It must contain no title, source, badge, owner/contact details, availability, score, evidence text or prose. Unverified discovery leads and manual research notes are separate entities and surfaces.
+## 5. Source completeness
+For every source, record what was processed: issue/version, pages, sections, entries, pagination, attachments, extraction/OCR status, and failures. A source is not fully processed if pages or entries remain unexamined. OCR confidence and manual visual review must be reported. A blocked source is unknown, not empty.
 
-## Runtime and source quality
-- Zero fabricated facts or URLs.
-- Zero publication of unverified leads.
-- Exact 45-locality allowlist only.
-- 3.5 and 5.5 room boundaries are inclusive; 3.4 and 5.6 fail.
-- CHF monthly rent of exactly CHF 2,000 passes; CHF 2,000.01 fails.
-- Failed sources are isolated and expose a sanitized reason; one failure cannot erase other results.
-- Respect robots, authentication, paywalls, CAPTCHA, SSRF and other access controls.
-- A production-ready release requires CI, production build, exact-commit deployment verification and a separately authorized real public-page test. A green unit suite alone is not proof of useful live results.
+Historical catalogues and direct owner sources outrank generic portal/agency inventory. Portals are supporting sources; their page volume must not crowd out historical processing.
 
-## Manual research
-Manual observations and local-page imports remain authenticated, explicitly human-observed and separate from automated Search Results. Preserve original URL, capture time, reviewer provenance and user edits. Never label user-entered facts as server-fetched or machine-verified.
+## 6. Deduplication
+Deduplicate properties separately from rental offers and source records. Separate units in one building remain separate. Preserve aliases, historical addresses, conflicts, and all evidence. Never merge by name similarity alone.
 
+## 7. Reporting
+Report separate counts for unique properties, source entries, rental episodes, owners/landlords attributed, direct contacts, intermediary-only contacts, no contacts, unresolved candidates, commercial exclusions, duplicates, and pending source/page work. URL counts are never property counts.
 
-## Run isolation and discovery evidence
-- A new foreground search always creates a fresh run/session pair. Historical session leads are not reused as new links.
-- Snippets and URL slugs cannot establish locality. Locality must be evidenced on the fetched property page.
-- WG, parking, hotel/hospitality, price-statistics and catalogue routes are rejected before property extraction.
-- Foreground/background diagnostics report fresh links, historical rows loaded, fetched pages, verified detail pages and qualified listings separately.
+## 8. Non-gates
+Price, price period, rooms, bedrooms, area, capacity, current availability, long-term suitability, owner identity, direct contact, and live page status are not admission gates. They are fields, unknowns, or prioritisation signals.
 
-## Surface A — Owner Prospect quality (D-IMMOGR-047)
-- A card exists only for a page actually fetched in the current run; its title, locality and URL come from that page. Benchmark labels, manifest URLs and historical rows are never card sources.
-- Price is stored as published (text, amount, currency) with a normalized period: night, week, month, season, on request or unknown. A nightly or weekly price is never converted into a monthly rent.
-- Rooms, capacity, owner name, phone, e-mail and owner type are stored only when the fetched page states them; otherwise unknown. Owner type (private, agency, platform) needs page evidence.
-- Public information may be stored in the database and repository with source URL and fetch time. No login, paywall, CAPTCHA, robots or other access-control bypass; no secrets; no automated outreach.
-- Classify each card as live, historical-only (brochure or archive entry) or commercial/hotel; do not drop historical or commercial entries silently.
-- Duplicates merge and keep every source URL. Same-name objects with different owners, phones or house numbers do not merge (for example "Panoramablick" and "Panoramablick-Galerie").
-- Metrics, reported per benchmark identity: found from independent seeds, found only from benchmark-derived seeds, not found, historical-only, commercial/hotel. Also report precision (cards that are real objects in the target locality), extra live objects outside the reference, and how many cards carry owner, contact and price period. Retrieval failures and access denials are reported, never counted as found.
+## 9. Safety
+Use lawful public sources only. Respect robots, access controls, authentication, paywalls, CAPTCHA, rate limits, and technical restrictions. Do not collect sensitive personal data. Do not send messages, calls, enquiries, or automated outreach.
