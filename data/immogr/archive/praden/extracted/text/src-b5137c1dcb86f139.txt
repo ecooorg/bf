@@ -1,0 +1,154 @@
+Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Arosa, Langwies, Peist, St. Pe... 
+
+ Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden: [Ortsplan]
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden : [Ortsplan] - Teufen , 2011 
+
+ 2 Pläne auf 1 Blatt : beidseitig bedruckt, mehrfarbig ; 44 x 57 cm, 44 x 86 cm, auf Blatt 44 x 96 cm, gef. 22 x 10 cm 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 09: 45 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991062654079705501 
+
+ 005 
+ 20201229014429.0 
+
+ 008 
+ 120810s2011 sz | | ger 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  10500 
+ |b  14000 
+ |d  E0093400 
+ |e  E0094300 
+ |f  N0465100 
+ |g  N0464500 
+
+ 035 
+
+ |a  (swissbib)182928233-41slsp_network 
+
+ 035 
+
+ |a  182928233 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)007340216EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991062654079705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990073402160205508 
+ |9  (41SLSP_UZB)990073402160205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden 
+ |b  [Ortsplan] 
+
+ 255 
+
+ |a  1:10 500 und 1:14 000 
+ |c  E 9°34'-E 9°43'/N 46°51'-N 46°45' 
+
+ 264 
+
+ 1 
+
+ |a  Teufen 
+ |b  Gate24 AG 
+ |c  2011 
+
+ 300 
+
+ |a  2 Pläne auf 1 Blatt 
+ |b  beidseitig bedruckt, mehrfarbig 
+ |c  44 x 57 cm, 44 x 86 cm, auf Blatt 44 x 96 cm, gef. 22 x 10 cm 
+
+ 490 
+ 0 
+
+ |a  Map Gate 24 
+
+ 500 
+
+ |a  "Quelle: Amtliche Ve
