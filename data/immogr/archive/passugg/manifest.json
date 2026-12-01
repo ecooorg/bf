@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:24:22.104Z",
-  "updatedAt": "2026-12-01T21:56:51.677Z",
+  "updatedAt": "2026-12-01T21:57:26.578Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -89,8 +89,8 @@
       "label": "memobase_audiovisual_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 2,
+      "documentCount": 2
     },
     {
       "id": "swisscollections_bibliographic_discovery",
@@ -110,8 +110,8 @@
     }
   ],
   "totals": {
-    "sources": 30,
-    "documents": 29,
+    "sources": 31,
+    "documents": 30,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0

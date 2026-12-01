@@ -4860,10 +4860,15 @@
       "title": "Documentation",
       "url": "https://api.memobase.ch/documentation?concept=record",
       "period": "Discovered as a linked public archive/document from Memobase CC0 audiovisual heritage search: Passugg",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "CC0",
-      "discoveredFrom": "https://api.memobase.ch/record/search?q=Passugg&size=20"
+      "discoveredFrom": "https://api.memobase.ch/record/search?q=Passugg&size=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:57:26.578Z",
+      "finalUrl": "https://api.memobase.ch/documentation?concept=record",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:57:26.578Z"
     },
     {
       "recordId": "src-8d686ccc93d3c100",
@@ -9005,7 +9010,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:57:16.675Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:57:26.578Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

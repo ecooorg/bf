@@ -359,6 +359,18 @@
       "lastCheckedAt": "2026-12-01T21:56:51.677Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-927cf7c0ca4fc140",
+      "localityId": "passugg",
+      "name": "Documentation",
+      "canonicalUrl": "https://api.memobase.ch/documentation?concept=record",
+      "canonicalDomain": "api.memobase.ch",
+      "sourceFamily": "memobase_audiovisual_discovery",
+      "firstSeenAt": "2026-12-01T21:57:26.578Z",
+      "lastCheckedAt": "2026-12-01T21:57:26.578Z",
+      "rightsStatus": "CC0",
+      "status": "captured_text"
     }
   ]
 }
