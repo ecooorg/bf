@@ -7,6 +7,8 @@ test('ImmoGR button searches only the checked-in locality archive', async () => 
  const archive=await readFile(new URL('../server/immogr/locality-archive.ts',import.meta.url),'utf8');
  const server=await readFile(new URL('../server.ts',import.meta.url),'utf8');
  const manifest=JSON.parse(await readFile(new URL('../data/immogr/archive/tschiertschen/manifest.json',import.meta.url),'utf8'));
+ const properties=(await readFile(new URL('../data/immogr/archive/tschiertschen/properties.jsonl',import.meta.url),'utf8')).trim().split(/\\r?\\n/).map(line=>JSON.parse(line));
+ const documents=(await readFile(new URL('../data/immogr/archive/tschiertschen/documents.jsonl',import.meta.url),'utf8')).trim().split(/\\r?\\n/).map(line=>JSON.parse(line));
  assert.match(ui,/fetch\('\/api\/immogr\/search'/); assert.match(ui,/Искать в локальном архиве/);
  assert.match(ui,/immogr-archive-coverage/); assert.match(ui,/immogr-archive-documents/); assert.match(ui,/immogr-archive-query/); assert.doesNotMatch(ui,/source-first-benchmark|saved-cards|source-first-diagnostics/);
  assert.match(routes,/searchLocalityArchive\(localityId, query\)/); assert.match(routes,/externalSearchProvidersInvoked: false/);
@@ -14,5 +16,9 @@ test('ImmoGR button searches only the checked-in locality archive', async () => 
  assert.match(archive,/data\/immogr\/archive/); assert.match(archive,/properties\.jsonl/); assert.match(archive,/sourceFamiliesUnresolved/); assert.match(archive,/documentMatches/); assert.match(archive,/documentText\(localityId, document\)/);
  assert.match(server,/registerImmoGRRoutes\(app, \{ appAuthEnabled: APP_AUTH_ENABLED, authenticated \}\)/); assert.doesNotMatch(server,/runImmoGRProviderSearch/);
  assert.equal(manifest.localityId,'tschiertschen'); assert.equal(manifest.completeness.complete,false);
- assert.ok(manifest.sourceFamilies.every(f=>f.status==='not_started'));
+ assert.ok(manifest.sourceFamilies.some(f=>f.status==='partially_collected' || f.status==='sources_discovered'));
+ assert.equal(manifest.totals.propertyRecords,30); assert.equal(properties.length,30);
+ assert.equal(manifest.totals.documents,8); assert.equal(documents.length,8);
+ assert.ok(properties.every(p=>p.localityId==='tschiertschen' && p.evidence?.length && p.evidence[0].sourceId));
+ assert.ok(documents.some(d=>d.documentId==='doc-tsch-2015-directory' && d.extractedText?.includes('Unterkunftsbroschüre')));
 });

@@ -1,3 +1,6 @@
+## C132 — P132.7k: align archive content regression tests and docs allowlist (2026-12-01)
+- Update the repository prose allowlist and archive-only isolation contract to validate the populated Tschiertschen archive (30 provisional records, 8 documents) instead of the former empty-scaffold state.
+
 ## C132 — P132.7j: create 45-locality archive registry (2026-12-01)
 - Add canonical locality IDs/names/groups for all 45 targets, with explicit pending alias/postcode/boundary verification; no invented geography. Only Tschiertschen archive is currently seeded.
 

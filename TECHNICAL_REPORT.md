@@ -1,3 +1,9 @@
+## P132.7k — CI regression repair (2026-12-01)
+
+- **DIAGNOSIS:** Core CI failed on the new archive-storage document not being in the `docs/` prose allowlist, and the archive-isolation test still asserted that every locality source family was `not_started` after research had populated Tschiertschen.
+- **CHANGE:** Add the storage policy document to the allowlist and replace stale empty-archive assertion with checks for incomplete coverage, 30 provisional property records, 8 documents and evidence pointers.
+- **VALIDATION:** TypeScript passed on the failing commit; 130/132 Core tests passed, 2 failed. Repair committed; re-run CI required.
+
 ## P132.7j — 45-locality archive index (2026-12-01)
 
 - **CHANGE:** Added canonical locality index for all 45 target names and groups, marking research state. Tschiertschen seeded; other 44 explicitly empty/not researched. Aliases, postal codes and boundary review pending rather than guessed.
