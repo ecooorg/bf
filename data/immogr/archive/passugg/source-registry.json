@@ -431,6 +431,18 @@
       "lastCheckedAt": "2026-12-01T22:07:55.271Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b40b4a5f8b82ebdc",
+      "localityId": "passugg",
+      "name": "Umgebungskarte von Passugg [190-?] 1 Plan 1:5 000 Zürich, ZB, Kartensammlung , 16 Jh 07: 7 Expl 2 Zürich, ZB, Kartensammlung , 16 Jh 07: 7",
+      "canonicalUrl": "https://swisscollections.ch/Record/991123555019705501?sid=268670759",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T22:08:35.872Z",
+      "lastCheckedAt": "2026-12-01T22:08:35.872Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

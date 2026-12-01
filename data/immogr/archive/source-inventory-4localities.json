@@ -5271,10 +5271,15 @@
       "title": "Umgebungskarte von Passugg [190-?] 1 Plan 1:5 000 Zürich, ZB, Kartensammlung , 16 Jh 07: 7 Expl 2 Zürich, ZB, Kartensammlung , 16 Jh 07: 7",
       "url": "https://swisscollections.ch/Record/991123555019705501?sid=268670759",
       "period": "Discovered as a linked public archive/document from Swisscollections national library/archive catalogue search: Passugg",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg&type=AllFields&limit=50"
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg&type=AllFields&limit=50",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:08:35.872Z",
+      "finalUrl": "https://swisscollections.ch/Record/991123555019705501?sid=268670759",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:08:35.872Z"
     },
     {
       "recordId": "src-885878a3c66ba9f8",
@@ -12259,7 +12264,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T22:08:25.676Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T22:08:35.872Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

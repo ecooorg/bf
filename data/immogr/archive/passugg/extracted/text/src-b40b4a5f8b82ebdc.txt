@@ -1,0 +1,201 @@
+Umgebungskarte von Passugg 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Umgebungskarte von Passugg 
+
+ Umgebungskarte von Passugg
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Umgebungskarte von Passugg / Zürich , [190-?] 
+
+ 1 Plan : mehrfarbig ; 36 x 52 cm 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 07: 7 Expl 2 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 07: 7 
+
+ LEADER 
+ 00000nem a2200000uc 4500 
+
+ 001 
+ 991123555019705501 
+
+ 005 
+ 20241016184031.0 
+
+ 008 
+ 980511s190u sz c || | | ||ger|d 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  5000 
+
+ 035 
+
+ |a  (swissbib)142573094-41slsp_network 
+
+ 035 
+
+ |a  142573094 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)001907290EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991123555019705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990019072900205508 
+ |9  (41SLSP_UZB)990019072900205508 
+
+ 040 
+
+ |a  ZBZ 
+ |b  ger 
+ |e  ETHICS-ISBD 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Umgebungskarte von Passugg 
+
+ 246 
+ 1 
+ 4 
+
+ |a  Kurhaus Passugg bei Chur 
+ |b  829 m über Meer : Umgebungs-Karte 
+
+ 255 
+
+ |a  1:5 000 
+
+ 264 
+
+ 1 
+
+ |a  Zürich 
+ |b  Orell Füssli 
+ |c  [190-?] 
+
+ 300 
+
+ |a  1 Plan 
+ |b  mehrfarbig 
+ |c  36 x 52 cm 
+
+ 500 
+
+ |a  Nebenkarte: Kurhaus mit nächster Umgebung 1:1 250 
+
+ 651 
+
+ 7 
+
+ |a  Passugg 
+ |2  idszbzzk 
+
+ 655 
+
+ 7 
+
+ |a  Stadtplan 
+ |2  gnd-content 
+
+ 852 
+ 4 
+
+ |b  Z04 
+ |c  KM05 
+ |j  16 Jh 07: 7 
+ |9  (41SLSP_UZB)990019072900205508 
+
+ 900 
+
+ |a  IDSZ1ZH 
+
+ 949 
+
+ |c  KM05 
+ |h  16 Jh 07: 7 Expl 2 
+ |p  68 
+ |j  16 Jh 07: 7 
+ |b  Z04 
+ |9  (41SLSP_UZB)990019072900205508 
+
+ 949 
+
+ |c  KM05 
+ |p  68 
+ |j  16 Jh 07: 7 
+ |b  Z04 
+ |9  (41SLSP_UZB)990019072900205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990019072900205508 
+ |9  
