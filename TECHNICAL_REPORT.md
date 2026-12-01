@@ -1,3 +1,8 @@
+## C132 — ImmoGR patches 2–6 documentation correction
+- **CHANGE:** Added locality-profile historical discovery seeds, property/rental-episode candidate extraction, public-contact role classification, and the prospect-register UI with source evidence and coverage filters.
+- **KNOWN:** Candidate records are currently run-report based; migrations 059–060 define durable property/episode/contact tables, but automatic registry persistence and verified owner resolution are not implemented. Contact-page crawling and outreach CRM are also absent.
+- **OBSERVED:** The implementation files and migrations are present on main; this entry records the verified code scope without claiming those pending capabilities.
+
 > **ImmoGR historical record notice — current directive D-IMMOGR-049:** Entries below document earlier implementation and crawler experiments. Their run counts, benchmark matches, portal/agency source yields, old qualification rules, and source-first technical behavior are historical diagnostics only. They do not define the current product mission, do not prove owner/contact research, and must not be used as seeds, hints, validation, or current acceptance evidence. Current mission/method: `docs/IMMOGR_MISSION_AND_METHOD.md`. Do not infer current implementation status from these historical entries; inspect code and current live evidence.
 
 ## C132 — P132.7
