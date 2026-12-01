@@ -4126,10 +4126,15 @@
       "title": "Original image: File:Waldhaus Flims Übersicht.jpg",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Waldhaus_Flims_%C3%9Cbersicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "period": "Discovered as a linked public archive/document from Wikimedia Commons media search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Public domain",
-      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json"
+      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:28:17.878Z",
+      "finalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Waldhaus_Flims_%C3%9Cbersicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "captureReason": "NON_TEXT_SOURCE",
+      "capturedAt": "2026-12-01T22:28:17.878Z"
     },
     {
       "recordId": "src-448284bb170ba8bf",
@@ -18502,7 +18507,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:28:08.076Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:28:17.878Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

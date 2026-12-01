@@ -659,6 +659,18 @@
       "lastCheckedAt": "2026-12-01T22:27:09.374Z",
       "rightsStatus": "Public domain",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-49d0ffe2aaf8817c",
+      "localityId": "chur",
+      "name": "Original image: File:Waldhaus Flims Übersicht.jpg",
+      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Waldhaus_Flims_%C3%9Cbersicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "canonicalDomain": "upload.wikimedia.org",
+      "sourceFamily": "commons_image_discovery",
+      "firstSeenAt": "2026-12-01T22:28:17.878Z",
+      "lastCheckedAt": "2026-12-01T22:28:17.878Z",
+      "rightsStatus": "Public domain",
+      "status": "metadata_only"
     }
   ]
 }
