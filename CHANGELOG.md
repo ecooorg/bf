@@ -1,3 +1,6 @@
+## C132 — P132.7e: count every empty or skipped query as unsuccessful (2026-12-01)
+- Make the aggregate discovery failure counter include no-grounding and skipped queries as well as provider errors; preserve the separate reason counters.
+
 ## C132 — P132.7d: truthful provider discovery diagnostics (2026-12-01)
 - Preserve sanitized per-query search outcomes, provider chains, reasons, latencies and discovered source metadata in immutable run archives and diagnostic logs.
 - Count no-grounding responses as unsuccessful discovery, distinguish provider failures from skipped/circuit-open attempts, and require every planned source family to return usable source material before reporting complete discovery coverage.

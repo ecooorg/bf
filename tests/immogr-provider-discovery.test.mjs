@@ -41,11 +41,11 @@ test('provider failures remain failures and cannot be represented as successful 
 test('empty grounding and quota fallback are preserved as unsuccessful discovery', () => {
  const search={sourceId:'brochure',label:'brochure',query:'historic brochure',status:'no_grounding',reason:'serper_empty',provider:'serper',chain:[{provider:'serper',outcome:'no_grounding',detail:'serper_empty',latencyMs:812},{provider:'gemini',outcome:'failed',detail:'gemini_pool_exhausted:quota',latencyMs:0}],sources:[]};
  assert.equal(classifyProviderDiscoverySearch(search),'no_grounding');
- assert.deepEqual(summarizeProviderDiscovery([search],1),{attempted:1,succeededWithSources:0,noGrounding:1,providerFailed:0,skipped:0,sourcesFound:0,coverageComplete:false});
+ assert.deepEqual(summarizeProviderDiscovery([search],1),{attempted:1,succeededWithSources:0,noGrounding:1,providerFailed:0,skipped:0,unsuccessful:1,sourcesFound:0,coverageComplete:false});
 });
 test('provider errors and circuit-open skips are counted distinctly',()=>{
  const summary=summarizeProviderDiscovery([{sourceId:'a',label:'a',query:'a',status:'failed',reason:'provider_error',sources:[]},{sourceId:'b',label:'b',query:'b',status:'skipped',reason:'circuit_open',sources:[]}],2);
- assert.equal(summary.providerFailed,1);assert.equal(summary.skipped,1);assert.equal(summary.coverageComplete,false);
+ assert.equal(summary.providerFailed,1);assert.equal(summary.skipped,1);assert.equal(summary.unsuccessful,2);assert.equal(summary.coverageComplete,false);
 });
 test('a missing planned source family prevents complete coverage',()=>{
  const summary=summarizeProviderDiscovery([{sourceId:'a',label:'a',query:'a',status:'used',sources:[{title:'A',url:'https://a.example'}]}],2);

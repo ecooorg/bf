@@ -6,7 +6,7 @@ export type ProviderDiscoverySearch = {
 };
 export type ProviderDiscoverySource = { label: string; title: string; url: string; snippet: string; sourceId: string; format: 'html' | 'pdf'; provider: string; query: string };
 export type ProviderDiscoveryOutcome = 'succeeded_with_sources' | 'no_grounding' | 'provider_failed' | 'skipped';
-export type ProviderDiscoverySummary = { attempted:number; succeededWithSources:number; noGrounding:number; providerFailed:number; skipped:number; sourcesFound:number; coverageComplete:boolean };
+export type ProviderDiscoverySummary = { attempted:number; succeededWithSources:number; noGrounding:number; providerFailed:number; skipped:number; unsuccessful:number; sourcesFound:number; coverageComplete:boolean };
 export function classifyProviderDiscoverySearch(search: ProviderDiscoverySearch): ProviderDiscoveryOutcome {
  if ((search.status === 'used' || search.status === 'used_weak') && (search.sources || []).length > 0) return 'succeeded_with_sources';
  if (search.status === 'no_grounding' || ((search.status === 'used' || search.status === 'used_weak') && !(search.sources || []).length)) return 'no_grounding';
@@ -14,9 +14,10 @@ export function classifyProviderDiscoverySearch(search: ProviderDiscoverySearch)
  return 'provider_failed';
 }
 export function summarizeProviderDiscovery(searches: readonly ProviderDiscoverySearch[], plannedQueries = searches.length): ProviderDiscoverySummary {
- const counts:ProviderDiscoverySummary={attempted:searches.length,succeededWithSources:0,noGrounding:0,providerFailed:0,skipped:0,sourcesFound:0,coverageComplete:false};
+ const counts:ProviderDiscoverySummary={attempted:searches.length,succeededWithSources:0,noGrounding:0,providerFailed:0,skipped:0,unsuccessful:0,sourcesFound:0,coverageComplete:false};
  for(const search of searches){const outcome=classifyProviderDiscoverySearch(search);
   if(outcome==='succeeded_with_sources')counts.succeededWithSources++;else if(outcome==='no_grounding')counts.noGrounding++;else if(outcome==='skipped')counts.skipped++;else counts.providerFailed++;
+  counts.unsuccessful=counts.attempted-counts.succeededWithSources;
   counts.sourcesFound+=(search.sources||[]).length;
  }
  counts.coverageComplete=plannedQueries>0&&searches.length===plannedQueries&&counts.succeededWithSources===plannedQueries&&counts.sourcesFound>0;

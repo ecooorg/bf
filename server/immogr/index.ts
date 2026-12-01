@@ -252,7 +252,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const report = await crawlRegisteredSources(runtimeSeeds, { concurrency: 5, timeoutMs: 14000, maxPages: 160, maxQueuedUrls: 300 });
       report.summary = { ...report.summary, discoveryQueries: discoveryQueries.length, discoveryQueriesAttempted: providerDiscovery.attempted,
         discoveryQueriesSucceeded: providerDiscovery.succeededWithSources, discoveryQueriesNoGrounding: providerDiscovery.noGrounding,
-        discoveryQueriesFailed: providerDiscovery.providerFailed + providerDiscovery.skipped, discoveryQueriesSkipped: providerDiscovery.skipped,
+        discoveryQueriesFailed: providerDiscovery.unsuccessful, discoveryQueriesSkipped: providerDiscovery.skipped,
         discoverySourcesFound: providerDiscovery.sourcesFound, discoveryUrls: discoveredSources.length,
         coverageComplete: providerDiscovery.coverageComplete ? report.summary.coverageComplete : 0 };
       const propertyCandidates = buildPropertyIdentityCandidates(report.cards);
