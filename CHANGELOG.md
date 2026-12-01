@@ -1,3 +1,8 @@
+## C132 — P132.8k: typed inventory merge retry (2026-12-01)
+- Fix TypeScript inference in the bounded GitHub non-fast-forward recovery path by explicitly typing the URL map and proposed inventory records.
+- Keep latest-only leads and manual rights/source IDs intact while applying the active lead's capture status. No force push; one CAS retry.
+- Synchronize package metadata to 132.8k. CI and Render deployment pending.
+
 ## C132 — P132.8j: archive-growth-aware test and concurrency retry validation (2026-12-01)
 - Make archive-budget test accept an enriched Tschiertschen documents index (`>=18`) rather than hard-coding the original 18-document baseline; existing property-record isolation assertion remains exact.
 - Retain bounded non-fast-forward retry/merge logic and its regression test from P132.8i.

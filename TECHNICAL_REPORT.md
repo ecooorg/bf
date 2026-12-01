@@ -1,3 +1,9 @@
+## P132.8k — TypeScript correction for concurrent archive merge (2026-12-01)
+
+- **CI FINDING:** TypeScript rejected the first P132.8i implementation because `Map` and the `Array.isArray` narrowing inferred `unknown` for inventory records.
+- **FIX:** Explicitly type the URL map as `Map<string, any>` and the incoming record list as `any[]`; merge behavior is unchanged.
+- **VERSION:** package metadata synchronized to 132.8k. CI and Render deployment pending.
+
 ## P132.8j — Archive growth test baseline correction (2026-12-01)
 
 - **CI FINDING:** Core CI on the concurrent `main` update failed in `tests/immogr-archive-budget.test.mjs`: the fixture asserted exactly 18 Tschiertschen documents, the original baseline, while the archive now contains 52. TypeScript typecheck passed; remaining test suite was stopped by this assertion.

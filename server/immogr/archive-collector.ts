@@ -200,8 +200,8 @@ export function mergeArchiveRecords(base:any[],incoming:any[],keyFields:string[]
 }
 function mergeInventoryAfterConflict(latest:any,proposed:any,leadUrl:string):any {
   const records=Array.isArray(latest.records)?latest.records.map((x:any)=>({...x})):[];
-  const byUrl=new Map(records.map((x:any)=>[String(x.url||''),x]));
-  for(const incoming of (Array.isArray(proposed.records)?proposed.records:[])){
+  const byUrl=new Map<string,any>(records.map((x:any)=>[String(x.url||''),x] as [string,any]));
+  for(const incoming of ((Array.isArray(proposed.records)?proposed.records:[]) as any[])){
     const url=String(incoming.url||'');if(!url)continue;
     const current=byUrl.get(url);
     if(!current){const added={...incoming};records.push(added);byUrl.set(url,added);continue;}
