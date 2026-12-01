@@ -35,7 +35,7 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
  try{
   const ref=await request(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/')),parentSha=ref.object.sha,base=await request(api+'/git/commits/'+parentSha);
   const existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1'),treeItems=existing.tree||[];
-  const archiveIds=new Set(treeItems.map((item:any)=>String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\/(?:result\.json|diagnostic\.log)$/)?.[1]).filter(Boolean));
+  const archiveIds=new Set<string>(treeItems.map((item:any)=>String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\/(?:result\.json|diagnostic\.log)$/)?.[1]).filter((id:any):id is string=>typeof id==='string'));
   const legacyFiles=treeItems.filter((item:any)=>/^data\/immogr\/runs\/[^/]+\.json$/.test(String(item.path||'')));
   const migratedEntries:any[]=[];
   for(const item of legacyFiles){
