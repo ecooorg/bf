@@ -10,7 +10,13 @@
     "publicPagesOnly": true,
     "respectRobotsAndAccessControls": true,
     "retainUnknownFactsAsUnknown": true,
-    "qualificationIsSeparateStage": true
+    "qualificationIsSeparateStage": true,
+    "discoveryInput": false,
+    "seedInput": false,
+    "hintInput": false,
+    "enrichmentInput": false,
+    "validationInput": false,
+    "postHocOnly": true
   },
   "targets": [
     {
@@ -469,5 +475,7 @@
         }
       ]
     }
-  ]
+  ],
+  "status": "EVALUATION_REFERENCE_ONLY_NOT_A_SEARCH_INPUT",
+  "description": "Historical benchmark reference manifest. Never load or consult during discovery, source selection, seeding, enrichment, validation, or result construction. Post-hoc comparison only after independently discovered results are frozen and only when explicitly authorized by the Owner."
 }
