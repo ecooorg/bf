@@ -887,6 +887,18 @@
       "lastCheckedAt": "2026-12-01T22:44:38.281Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6b98f72f6c89e915",
+      "localityId": "chur",
+      "name": "Internet Archive: Some helpes to stirre up to christian duties. 1633",
+      "canonicalUrl": "https://archive.org/details/bim_early-english-books-1475-1640_some-helpes-to-stirre-up_whitfeld-henry_1633",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T22:45:17.777Z",
+      "lastCheckedAt": "2026-12-01T22:45:17.777Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
