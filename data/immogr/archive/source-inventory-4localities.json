@@ -3292,17 +3292,22 @@
     },
     {
       "recordId": "src-3c1fe1f6-6645bbad",
-      "sourceId": "src-3c1fe1f6-6645bbad",
+      "sourceId": "src-8ccd94ff39507a9b",
       "locality": "tschiertschen",
       "family": "graubunden_open_data_discovery",
       "title": "Canton Graubünden open-data catalogue search: Tschiertschen",
       "url": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Tschiertschen&limit=20&offset=0",
       "period": "Public datasets catalogue",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "seedType": "discovery_query",
-      "discoveredFrom": "Public Canton Graubünden OpenDataSoft Explore API"
+      "discoveredFrom": "Public Canton Graubünden OpenDataSoft Explore API",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:02:50.222Z",
+      "finalUrl": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Tschiertschen&limit=20&offset=0",
+      "captureReason": "JSON_SEARCH_NO_RESULTS",
+      "capturedAt": "2026-12-01T22:02:50.222Z"
     },
     {
       "recordId": "src-3c717c17-662b264e",
@@ -9999,7 +10004,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:02:12.172Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:02:50.222Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
