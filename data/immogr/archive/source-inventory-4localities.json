@@ -5882,10 +5882,15 @@
       "title": "Feuerwehr Einsatzberichte",
       "url": "https://www.chur.ch/index.php/feuerwehreinsatzberichte",
       "period": "Discovered as a linked public archive/document from Downloadbilder",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/downloadbilder"
+      "discoveredFrom": "https://www.chur.ch/index.php/downloadbilder",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:08:11.671Z",
+      "finalUrl": "https://www.chur.ch/index.php/feuerwehreinsatzberichte",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:08:11.671Z"
     },
     {
       "recordId": "src-ae639a92d2ecf701",
@@ -37265,7 +37270,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:08:01.072Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:08:11.671Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
