@@ -8184,10 +8184,10 @@
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue",
       "attempts": 0,
-      "lastAttemptAt": "2026-12-01T22:57:31.876Z",
+      "lastAttemptAt": "2026-12-01T22:57:40.780Z",
       "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:editor=Schweizer%20Hotelier-Verein",
       "captureReason": null,
-      "capturedAt": "2026-12-01T22:57:31.876Z"
+      "capturedAt": "2026-12-01T22:57:40.780Z"
     },
     {
       "recordId": "src-f78e1fc565774088",
@@ -32077,6 +32077,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:57:31.876Z",
+  "lastCollectionAt": "2026-12-01T22:57:40.780Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
