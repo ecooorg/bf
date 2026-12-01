@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T17:18:40.727Z",
+  "updatedAt": "2026-12-01T17:20:04.406Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -79,9 +79,9 @@
       "id": "local_associations_and_directories",
       "label": "Local associations and public directories",
       "priority": 3,
-      "status": "sources_discovered",
-      "sourceCount": 2,
-      "documentCount": 2,
+      "status": "partially_collected",
+      "sourceCount": 3,
+      "documentCount": 3,
       "note": "Village-history index discovered; wider association directories not inventoried."
     },
     {
@@ -210,8 +210,8 @@
     }
   ],
   "totals": {
-    "sources": 57,
-    "documents": 61,
+    "sources": 58,
+    "documents": 62,
     "pages": 10,
     "entries": 221,
     "propertyRecords": 32

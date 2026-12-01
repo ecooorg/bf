@@ -1,6 +1,4 @@
 {
-  "schemaVersion": 1,
-  "localityId": "tschiertschen",
   "sources": [
     {
       "sourceId": "src-tsch-2015-accommodation",
@@ -777,6 +775,18 @@
       "status": "metadata_only",
       "rightsStatus": "Public catalogue metadata; full document/image access and rights review pending",
       "notes": "Portal lists external community, district and church archive registers and historical records, including municipal registers up to 1799 and indexes created after 1803."
+    },
+    {
+      "sourceId": "src-73e735b353fd15d1",
+      "localityId": "tschiertschen",
+      "name": "Nossaistorgia 1944 aerial view with Hotel Pension Jäger",
+      "canonicalUrl": "https://nossaistorgia.ch/documents/01k818s9hkvywthhxedq46j1q7",
+      "canonicalDomain": "nossaistorgia.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T17:20:04.406Z",
+      "lastCheckedAt": "2026-12-01T17:20:04.406Z",
+      "rightsStatus": "pending",
+      "status": "metadata_only"
     }
   ]
 }
