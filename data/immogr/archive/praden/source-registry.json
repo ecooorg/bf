@@ -647,6 +647,18 @@
       "lastCheckedAt": "2026-12-01T22:16:57.477Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0182d49d3e064eb8",
+      "localityId": "praden",
+      "name": "Mitteilungen",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/aktivitaeten-tschiertschen-praden/publikationen",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T22:17:57.574Z",
+      "lastCheckedAt": "2026-12-01T22:17:57.574Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
