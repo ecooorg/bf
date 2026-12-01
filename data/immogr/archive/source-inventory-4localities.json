@@ -3591,10 +3591,14 @@
       "title": "Wikipedia: Angelika Kauffmann",
       "url": "https://de.wikipedia.org/wiki/Angelika_Kauffmann",
       "period": "Discovered as a linked public archive/document from Wikipedia search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Chur%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json"
+      "discoveredFrom": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Chur%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T22:17:13.882Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-e7fbcc5b38418c97",
@@ -15572,7 +15576,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:17:06.979Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:17:13.882Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
