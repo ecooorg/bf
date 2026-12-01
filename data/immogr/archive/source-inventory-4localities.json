@@ -202,9 +202,13 @@
       "title": "State Archive register metadata, Praden 1837–1875",
       "url": "https://portacultura.gr.ch/api/records/e961b158ba1545c0a60980094483ff18/export/",
       "period": "Parish register; metadata notes possible Passugg/Araschgen; original access and digital content pending.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:22:52.276Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "praden-0",
@@ -2349,7 +2353,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:22:46.661Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:22:52.276Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }
