@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-01T21:31:09.154Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-3ba24b3a0456bc58",
+      "localityId": "passugg",
+      "name": "E-Periodica journal search: Passugg",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=Passugg",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T21:34:24.276Z",
+      "lastCheckedAt": "2026-12-01T21:34:24.276Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
