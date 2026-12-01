@@ -10480,10 +10480,15 @@
       "title": "Search",
       "url": "https://openalex.org",
       "period": "Discovered as a linked public archive/document from Research catalogue: Italian: The Italian language in education in Switzerland",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://openalex.org/W3011414346"
+      "discoveredFrom": "https://openalex.org/W3011414346",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:54:04.679Z",
+      "finalUrl": "https://openalex.org/",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-01T23:54:04.679Z"
     },
     {
       "recordId": "src-45d9f6e0752aafcc",
@@ -57201,7 +57206,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T23:53:55.273Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T23:54:04.679Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
