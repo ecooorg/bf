@@ -1,6 +1,6 @@
 # Historical property-search roadmap archive
 
-ImmoFinder was permanently retired on 2026-11-27. All entries below this notice are historical records only: they must not be executed, used as requirements, or treated as current status. The sole active property-search roadmap is [`docs/IMMOGR_ROADMAP.md`](docs/IMMOGR_ROADMAP.md). ImmoGR decisions and current acceptance criteria are maintained in the `docs/IMMOGR_*.md` authority set.
+ImmoFinder was permanently retired on 2026-11-27. All entries below this notice are historical records only: they must not be executed, used as requirements, or treated as current status. The sole active property-search roadmap is [`docs/IMMOGR_ROADMAP.md`](docs/IMMOGR_ROADMAP.md). ImmoGR's current mission and method are defined in `docs/IMMOGR_MISSION_AND_METHOD.md`; the current product roadmap is `docs/IMMOGR_ROADMAP.md`. All older ImmoGR portal/agency/benchmark search plans below this notice are historical only and must not be executed or used as current requirements.
 
 ---
 
