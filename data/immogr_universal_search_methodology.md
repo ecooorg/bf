@@ -10,7 +10,7 @@ Self-contained homes (apartments, houses, chalets) that were rented in the resea
 
 ## 3. Algorithm: sources, pages and entries, objects, verified cards
 1. **Source base.** Build a locality profile (exact boundary, postal code, historic names, address changes, languages, research period). Collect sources proven to mention the locality: every available issue of local and regional accommodation brochures and directories, tourist-office and municipal pages and PDFs, local newspapers and classifieds, archive snapshots, owner websites, current tourism directories. Record the proof of locality relevance for each source. Historic brochures are normally the strongest list of rentable homes.
-2. **Pages and entries.** Search only inside the base. Enumerate every page and every entry that mentions the locality. Do not follow links onto outside sites; a link enters the queue only with a locality or property signal.
+2. **Pages and entries.** Search only inside the base. Enumerate every page and every entry that mentions the locality. Do not follow links onto outside sites; a qualifying link may enter a bounded in-memory worklist for the current search only. The worklist is discarded when that search ends; no URL queue is saved or resumed across searches. Each new search starts again from the registered source seeds.
 3. **Cards.** One card per home, built from entries and pages: name, address (current and historic), type, characteristics, price if stated, owner and contacts as published, sources with page references.
 4. **Verify and clean.** Check locality, that it is a self-contained residential unit, rental evidence and period, duplicates and address changes. Reject errors; send doubtful cards to a review list.
 5. **Grow the base.** A new site is validated separately before it joins the base. A good home found on an unregistered source proposes that source.
@@ -34,3 +34,7 @@ A numbered list of cards with the card count in the first line. No essay or over
 
 ## 7. Experiments
 Start from the locality only. Show the card list in chat first when the Owner asks. Compare with a reference list only on explicit Owner request after results are frozen, and fix only general mechanisms.
+
+## Run storage rules
+
+The current persistence contract is defined by `data/immogr/README.md` and enforced by `server/immogr/run-diagnostics.ts`. Keep only the newest 10 per-run result/log folders on the isolated GitHub data branch. Never persist fetched page text, HTML, raw bodies, PDF bytes, pending queues, visited URL lists, or accumulated results from earlier runs. Each search is independent. The in-run URL worklist is temporary and bounded; it is not a durable queue.
