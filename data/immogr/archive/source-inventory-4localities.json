@@ -3697,11 +3697,16 @@
       "title": "Canton archive registers: Praden and Tschiertschen (B 601)",
       "url": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/auswaertigeArchive/Documents/B%20601%20Register%20Gemeinde-%20und%20Kreisarchive%20Findmitt.pdf",
       "period": "Local historical source / public catalogue",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "seedType": "discovery_query",
-      "discoveredFrom": "Curated official and scholarly locality sources"
+      "discoveredFrom": "Curated official and scholarly locality sources",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:56:14.874Z",
+      "lastError": "Invalid PDF structure.",
+      "nextAttemptAt": "2026-12-01T22:01:15.593Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-d892b7737d3712d6",
@@ -8732,7 +8737,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:56:06.687Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:56:14.874Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
