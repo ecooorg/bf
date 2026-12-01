@@ -1,22 +1,19 @@
 # BiForge
 
-BiForge helps users converse, solve expert problems, and turn software goals into validated downloadable artifacts. Product success is judged by real user outcomes; tests and CI are supporting evidence, not substitutes.
+BiForge is the repository containing the active ImmoGR product and other project tooling.
 
-## Canonical project documents
+## Canonical ImmoGR instructions
 
-- `AGENTS.md` — mandatory governance, obligation map, session-start protocol, change permissions, and evidence rules.
-- `TECHNICAL_SPECIFICATION.md` — normative product behavior, technical requirements, and acceptance criteria.
-- `ROADMAP.md` — ordered programme plan, dependencies, completed phases, and current priorities. Every session re-evaluates the next task from the actual repository state.
-- `TECHNICAL_REPORT.md` — factual implementation state, known gaps, verification results, and evidence provenance.
-- `CHANGELOG.md` — patch history, newest first.
+**ImmoGR is a direct-to-owner rental prospecting research system.** It discovers independent residential properties that have been rented historically or currently, then identifies owners/landlords and public direct contact routes so the user can personally propose long-term rental.
 
-Specialist details live in `docs/ARCHITECTURE.md`, `docs/API_CONTRACTS.md`, `docs/TESTING_AND_ACCEPTANCE.md`, `docs/USER_VALUE_EVALUATION.md`, `docs/SECURITY_AND_PRIVACY.md`, `docs/OPERATIONS_AND_RELEASES.md`, `docs/DATA_AND_ARTIFACTS.md`, and `docs/DECISIONS.md`. 
+Read before any ImmoGR task:
+1. `AGENTS.md` — binding assistant/repository rules.
+2. `docs/IMMOGR_MISSION_AND_METHOD.md` — sole binding mission and research method.
+3. `docs/IMMOGR_PRODUCT_SPECIFICATION.md` — product outcome.
+4. `docs/IMMOGR_ACCEPTANCE_CRITERIA.md` — acceptance.
+5. `docs/IMMOGR_ARCHITECTURE.md` and `docs/IMMOGR_DATA_MODEL.md` — target architecture and entities.
+6. `docs/IMMOGR_QUALITY_STANDARD.md` and `docs/IMMOGR_SOURCE_REGISTRY.md` — evidence and source strategy.
+7. `docs/IMMOGR_DECISIONS.md` — history; older conflicting decisions are superseded.
+8. `data/immogr_universal_search_methodology.md` — compatibility pointer to the canonical method.
 
-`docs/VIX-CONCEPT.md` is long-horizon strategic context, not authorization for immediate work. 
-
-Machine schemas and generated inventories are data for tools, not competing prose sources of truth.
-
-
-## Property-search product status
-
-ImmoFinder was permanently retired on 2026-11-27. Its runtime, publisher, encrypted listings snapshot, and scheduled runs are not supported. Historical reports and logs are read-only archive material. ImmoGR is the only active property-search project; its specifications, acceptance criteria, and roadmap are in the `docs/IMMOGR_*.md` documents.
+Historical crawler reports, old prompts, benchmark files, portal registries, and property lists are not search instructions or discovery seeds. Do not use property lists under `data/` as search inputs.
