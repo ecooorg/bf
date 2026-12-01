@@ -1591,6 +1591,18 @@
       "lastCheckedAt": "2026-12-01T22:22:46.678Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d91f4cf3a21ecaa9",
+      "localityId": "tschiertschen",
+      "name": "Ideenformular",
+      "canonicalUrl": "https://www.tschiertschen.ch/sites/tschiertschen/files/2024-05/Ideenformular.pdf",
+      "canonicalDomain": "www.tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T22:24:07.477Z",
+      "lastCheckedAt": "2026-12-01T22:24:07.477Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
