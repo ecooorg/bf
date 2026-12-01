@@ -123,8 +123,8 @@ export default function ImmoGR() {
       </div>}
       {error && <div role="alert" style={{ padding: 10, marginBottom: 12, borderRadius: 8, background: '#38271f', border: '1px solid #79523c', color: '#ffd0bd' }}>{error}</div>}
       {report && <div aria-live="polite" style={{ marginBottom: 12, display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
-        <strong>{localityName}: {cards.length} сохранённых карточек</strong>
-        <span style={{ color: '#9aadc5', fontSize: 12 }}>{report.newCardCount ?? 0} новых в этом запуске · {report.pendingUrlCount ?? 0} URL в очереди · {report.summary.fetchedPages ?? 0} страниц обработано</span>
+        <strong>{localityName}: {cards.length} карточек в текущем поиске</strong>
+        <span style={{ color: '#9aadc5', fontSize: 12 }}>{report.summary.fetchedPages ?? 0} страниц обработано</span>
         {report.benchmarkComparison && <span style={{ color: '#b6dfc0', fontSize: 12 }}>Эталон: {report.benchmarkComparison.matchedCount}/{report.benchmarkComparison.targetCount}</span>}
       </div>}
       {report && cards.length === 0 && <div style={{ ...cardStyle, color: '#c1cfde' }}>Ничего не извлечено. Откройте отчёт диагностики ниже — там причины по каждому источнику.</div>}
