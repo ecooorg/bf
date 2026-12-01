@@ -4,7 +4,7 @@ import path from 'node:path';
 export type ImmoGRRunSnapshot = {
  schemaVersion:1; runId:string; localityId:string; localityName:string; buildCommit:string|null;
  startedAt:string; completedAt:string;
- request:{concurrency:number;timeoutMs:number;maxPages:number;seedCount:number;resumedFromRunId?:string|null};
+ request:{concurrency:number;timeoutMs:number;maxPages:number;seedCount:number};
  seeds:Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}>;
  summary:Record<string,number>; cards:unknown[]; observations:unknown[];
  propertyCandidates?:unknown[]; publicContactCandidates?:unknown[];
@@ -113,7 +113,7 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
  try{
   const ref=await request(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/')),parentSha=ref.object.sha,base=await request(api+'/git/commits/'+parentSha),existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1'),treeItems=existing.tree||[];
   const archiveIds=new Set<string>();
-  for(const item of treeItems){const match=String(item.path||'').match(/^data\\/immogr\\/runs\\/([^/]+)\\/result\\.json$/);if(match)archiveIds.add(match[1]);}
+  for(const item of treeItems){const match=String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\/result\\.json$/);if(match)archiveIds.add(match[1]);}
   archiveIds.add(currentFolder);
   const keepIds=[...archiveIds].sort().reverse().slice(0,RETAIN_RUNS),keepSet=new Set(keepIds);
   const resultByFolder=new Map<string,any>();
@@ -130,7 +130,7 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
   ];
   const deletePaths=treeItems.filter((item:any)=>{
    const pathName=String(item.path||'');
-   if(pathName==='data/immogr/latest-run.json'||pathName==='data/immogr/latest-run.log')return true;
+   if(pathName==='data/immogr/latest-run.json'||pathName==='data/immogr/latest-run.log'||pathName.startsWith('data/immogr/state/'))return true;
    if(/^data\/immogr\/runs\/[^/]+\.json$/.test(pathName))return true;
    const match=pathName.match(/^data\/immogr\/runs\/([^/]+)\//);if(!match)return false;
    if(!keepSet.has(match[1]))return true;
