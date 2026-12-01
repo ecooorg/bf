@@ -635,6 +635,18 @@
       "lastCheckedAt": "2026-12-01T22:23:59.076Z",
       "rightsStatus": "Public domain",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-63854f41fdd3c2e3",
+      "localityId": "chur",
+      "name": "Original image: File:Waldhaus Flims Pavillon 1910.JPG",
+      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Waldhaus_Flims_Pavillon_1910.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "canonicalDomain": "upload.wikimedia.org",
+      "sourceFamily": "commons_image_discovery",
+      "firstSeenAt": "2026-12-01T22:25:09.183Z",
+      "lastCheckedAt": "2026-12-01T22:25:09.183Z",
+      "rightsStatus": "Public domain",
+      "status": "metadata_only"
     }
   ]
 }
