@@ -1097,9 +1097,15 @@
       "title": "Bibliographic notice: Verfassung der Gemeinde Tschiertschen (1929)",
       "url": "https://www.e-periodica.ch/cntmng?pid=bmb-001%3A1933%3A0%3A%3A541#page=3",
       "period": "1933 Bündner Monatsblatt bibliography lists Jean de Tscharner, Verfassung der Gemeinde Tschiertschen, Chur 1929; leads to an earlier municipal constitutional document.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-78087a31b1cf311d",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:33:12.629Z",
+      "finalUrl": "https://www.e-periodica.ch/cntmng?pid=bmb-001%3A1933%3A0%3A%3A541#page=3",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:33:12.629Z"
     },
     {
       "recordId": "tschiertschen-extra-034",
@@ -3104,7 +3110,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:33:05.617Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:33:12.629Z",
   "updatedAt": "2026-12-01T21:27:54.614Z"
 }

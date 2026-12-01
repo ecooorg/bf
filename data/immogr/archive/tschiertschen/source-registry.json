@@ -1111,6 +1111,18 @@
       "lastCheckedAt": "2026-12-01T21:31:42.932Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-78087a31b1cf311d",
+      "localityId": "tschiertschen",
+      "name": "Bibliographic notice: Verfassung der Gemeinde Tschiertschen (1929)",
+      "canonicalUrl": "https://www.e-periodica.ch/cntmng?pid=bmb-001%3A1933%3A0%3A%3A541#page=3",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "historical_municipal_documents",
+      "firstSeenAt": "2026-12-01T21:33:12.629Z",
+      "lastCheckedAt": "2026-12-01T21:33:12.629Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

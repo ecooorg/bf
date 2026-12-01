@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T21:31:42.932Z",
+  "updatedAt": "2026-12-01T21:33:12.629Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -149,7 +149,7 @@
       "label": "historical municipal documents",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "documentCount": 1
     },
     {
@@ -250,7 +250,7 @@
     }
   ],
   "totals": {
-    "sources": 83,
+    "sources": 84,
     "documents": 80,
     "pages": 13,
     "entries": 237,
