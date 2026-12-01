@@ -19,11 +19,12 @@
       "url": "https://www.e-manuscripta.ch/swa/content/titleinfo/2556707",
       "period": "Dossier contains exterior photo, two winter postcards and prospectus; digitized file 2.79 MB, Public Domain Mark. Download and image review pending.",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-01T16:53:12.698Z",
-      "lastError": "SOURCE_HTTP_403"
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-01T16:59:39.563Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-0",
