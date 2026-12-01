@@ -611,6 +611,72 @@
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-019",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "N10.556 Tschiertschen houses and barn (ca. 1920–1950)",
+      "url": "https://portacultura.gr.ch/api/records/6831a2dab41042ac9c8c6546e5ef99e5/export/",
+      "period": "Hurler Richard photo; black-and-white stereo glass slide of village houses and a barn, dated ca. 1920–1950; freely viewable, use rights marked internal.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-020",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "FN XXII/020 Tschiertschen view from below the village (ca. 1953)",
+      "url": "https://portacultura.gr.ch/api/records/0830a9f5227e4191a3b26ac179c011c0/export/",
+      "period": "Josef Schmidli glass negative, black-and-white village view from below; freely viewable, reproduction copyright reserved.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-021",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "FR XXIV/047 Tschiertschen village west aerial photograph",
+      "url": "https://portacultura.gr.ch/api/records/16c6ca50bf734f6d9b789dbf8bc6d8fb/export/",
+      "period": "Undated State Archive aerial/half-total photograph of western village, 65 × 65 cm; copyright Meliorations- und Vermessungsamt Graubünden.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-022",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "FN XII 18/24 Nr. 05221 meadow and forest above Tschiertschen (1908)",
+      "url": "https://portacultura.gr.ch/api/records/5e64c39df8794e0b8454bb14d83cb2ed/export/",
+      "period": "1908 State Archive glass negative of meadow and woodland above village; one 18 × 24 cm photo; freely viewable, digital use copy; rights marked internal.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-023",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "N10.359 Tschiertschen Hinterdorf winter group portrait with sledders (ca. 1920–1950)",
+      "url": "https://portacultura.gr.ch/api/records/8f22a7175b7c4699bb30a56c89b8c7d6/export/",
+      "period": "Hurler Richard film negative; people sledding in Hinterdorf with houses and barns behind; black-and-white, ca. 1920–1950; freely viewable, use rights marked internal.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-024",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "FN XXII/007 Tschiertschen view toward Castiel and Calfreisen (ca. 1953)",
+      "url": "https://portacultura.gr.ch/records/1cd0132bd5634ea99c966ffe00413e34",
+      "period": "Josef Schmidli glass negative, black-and-white landscape/view from Tschiertschen toward Castiel and Calfreisen; freely viewable, reproduction copyright reserved.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage."

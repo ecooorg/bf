@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T17:01:51.442Z",
+  "updatedAt": "2026-12-01T17:03:37.914Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -116,20 +116,20 @@
       "label": "museum and photo archives",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 15,
-      "documentCount": 15,
+      "sourceCount": 21,
+      "documentCount": 21,
       "note": "Metadata-only capture; full source enumeration and rights/OCR review pending."
     }
   ],
   "totals": {
-    "sources": 34,
-    "documents": 35,
+    "sources": 40,
+    "documents": 41,
     "pages": 10,
     "entries": 31,
     "propertyRecords": 32
   },
   "completeness": {
-    "assessedAt": "2026-12-01T17:01:51.442Z",
+    "assessedAt": "2026-12-01T17:03:37.914Z",
     "complete": false,
     "unresolvedFamilies": [
       "historical_accommodation_catalogues",
@@ -153,7 +153,8 @@
       "Selective current tourism directory corroboration: 10 named matches for 11 unit candidates (Sunnegga 2x), current addresses/contacts captured with retrieval date. Current listings do not establish legal ownership or availability.",
       "Current Montalin listing distinguishes upper/lower apartments. Historical 2015/16 evidence is for the whole house; it is not attributed to individual units.",
       "SWA Hotel Pension Jäger dossier (1945–46): public bibliographic metadata, Public Domain Mark, DOI and 10-page PDF extent recorded; Render fetch was HTTP 403, so original PDF and OCR remain pending.",
-      "Added metadata-only records from the State Archive FN XXII Schmidli finding aid, N10 Hurler (751 photos, 1915–ca. 1950), Porta Cultura individual photo records, the 2017 municipal village-history PDF and a 1956 Hotel-Pension Jäger periodical advertisement. Original binaries/images not retained; OCR and rights review pending."
+      "Added metadata-only records from the State Archive FN XXII Schmidli finding aid, N10 Hurler (751 photos, 1915–ca. 1950), Porta Cultura individual photo records, the 2017 municipal village-history PDF and a 1956 Hotel-Pension Jäger periodical advertisement. Original binaries/images not retained; OCR and rights review pending.",
+      "Added six additional item-level State Archive records from the Hurler N10 and Schmidli FN XXII series, including 1908 landscape, 1920–1950 village/hinterdorf images, 1953 village views and an aerial photograph. Metadata only; original images not retained; use restrictions recorded."
     ]
   }
 }
