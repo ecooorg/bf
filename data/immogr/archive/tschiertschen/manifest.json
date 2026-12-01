@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T22:05:54.373Z",
+  "updatedAt": "2026-12-01T22:06:56.540Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -237,7 +237,7 @@
       "label": "periodical archives",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "documentCount": 1
     },
     {
@@ -314,7 +314,7 @@
     }
   ],
   "totals": {
-    "sources": 104,
+    "sources": 105,
     "documents": 96,
     "pages": 34,
     "entries": 237,
