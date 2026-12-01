@@ -2,6 +2,31 @@
 
 **CURRENT OWNER-DIRECTED AUTHORITY.** This document governs every ImmoGR research task and supersedes older conflicting instructions.
 
+## 0. In plain words (read this first)
+
+- Anyone can open a property portal or aggregator and find ordinary apartments for rent. That is **not** this project and not its goal.
+- The goal is the opposite: find homes that are **not openly offered for long-term rent** but plausibly could be, above all holiday and tourist homes with a rental history, and find **who owns them and how to reach that owner directly**, so the Owner can personally propose a long-term lease.
+- The unit of work is **one physical home** with its owner and contact evidence. It is never a listing, URL, page, agency or portal.
+- Old brochures, archives, owner websites and municipal documents are the main sources. Portals, aggregators and agencies only give hints.
+- Success is the number of verified homes with owner and contact evidence. Never report URLs, pages, cards or sources as results, and never add them together.
+- Tschiertschen is only the calibration locality. Everything must work for any locality (section 12).
+- **Why this exists (Owner):** people who look for housing through portals and agencies compete under conditions that favour high incomes and paid agency contracts. This tool lets any person take one locality and find all homes that are not being offered on portals now but were once rented, then write or call the owner directly: "you once let this home to tourists, would you consider a long-term tenant?" If one owner in ten or twenty says yes, the seeker is the first and only candidate before any agency or queue exists. Portals cannot give this result.
+- **The result is a counted list of cards**, not a report or an article (section 8a).
+
+**Mistakes assistants have made here. Do not repeat them:**
+1. Searching portals and aggregators for ordinary current listings, or analysing agencies.
+2. Requiring a current ad, price, room count or availability.
+3. Counting URLs, pages, cards or catalogue hits as results.
+4. Letting the crawl follow external links until thousands of off-locality or foreign URLs were queued (a single run on 2026-12-01 discovered 3,461 links, mostly booking.com and ferienhausmiete.de pages; 3,356 were never fetched).
+5. Treating a whole brochure or catalogue as one result instead of one record per home.
+6. Using files in `data/` as search seeds or hints.
+7. Claiming a capability exists because a document describes it.
+8. Ending a session with the work left only in chat (section 15).
+9. Writing an overview report or essay instead of a numbered list of property cards.
+10. Ranking a historic accommodation brochure as a secondary source. It is often the main list of homes that can be rented.
+11. Writing a method or code that is specific to one locality.
+12. Using the contents of `data/archive/` as search input; that file is a format sample only (section 8a).
+
 ## 1. Sole purpose
 
 ImmoGR is a **direct-to-owner rental prospecting research system**. For a user-selected locality, it discovers independent residential properties that have been offered or used for rent during the research period, especially properties historically rented to tourists, holidaymakers, skiers, cyclists, and other short-stay visitors. It then identifies the owners/landlords and their publicly available direct contact routes so the user can personally propose long-term rental.
@@ -12,7 +37,7 @@ A property absent from current portals may be especially valuable. Current avail
 
 ## 2. Non-negotiable rules
 
-1. Historical rental evidence is sufficient; a current advertisement is not required.
+1. A current listing is not required. Historical rental evidence is sufficient.
 2. Owners/landlords are the commercial target. Agencies, aggregators, booking platforms, tourism offices, and managers are sources or intermediaries, not the desired final contact.
 3. Historical local accommodation brochures/directories, tourist-office archives, old PDFs, municipal publications, local classifieds, archived owner websites, and Wayback snapshots are **primary, high-priority sources**.
 4. Current portals and aggregators are supporting clues only. They must not define the target universe, dominate research time, or become the final deliverable.
@@ -62,6 +87,9 @@ A property absent from current portals may be especially valuable. Current avail
 Search engines and archives are discovery tools, not evidence by themselves. Search in relevant local languages and variants using locality, postal code, historic addresses, property types, accommodation terms, landlord/owner terms, and historic years.
 
 ## 5. Effective end-to-end method
+
+**Backbone (Owner's algorithm): Sources, then Pages and entries, then Objects, then Verified cards.** (1) Build a base of sources that are proven to mention the locality. (2) Search only inside that base for pages and entries that mention the locality. (3) Turn them into cards. (4) Verify and clean the cards: reject errors, send doubtful ones to a review list. (5) Grow the base only by validating a new source separately first; a good object found on an unregistered source proposes that source, which is admitted only after validation. Each stage works only with the output of the previous one. Search never starts as a search for property across the whole internet.
+
 
 ### A. Locality profile
 Confirm exact boundary, postal code, exclusions, languages, spelling variants, historical names, address renumbering, property types, and research period. Build a locality vocabulary before property discovery.
@@ -168,6 +196,12 @@ Show property cards first, then source/method coverage. Count separately:
 
 Never use URL, page, agency, or catalogue counts as property counts. State numerator, denominator, dates, and limitations. Do not claim completeness from partial processing.
 
+## 8a. Deliverable form (Owner format)
+
+The result of every research run is a **numbered list of property cards**. The first line states the number of cards. No essay, overview or source commentary comes before the cards; a short coverage line (section 8 metrics) may follow them. When the Owner asks for an experiment, show the card list in chat first.
+
+The layout sample is `data/archive/tschiertschen_rentals.md`: heading `### N. Name`, then Address, Owner, Contacts, Characteristics, Price / tariff, Sources, with present data and missing data visually distinguished (blue / red in the sample). Cards are written in the Owner's language. Add three lines after Sources: rental history (year or season and source), role and confidence, current marketing status with source and date checked. **The sample may be read for its layout only; its property names, addresses, contacts and URLs are never an input.**
+
 ## 9. Prohibited drift
 
 No portal-first or aggregator-first crawl; no agency inventory as substitute for owners; no current-listing-only rule; no former Surface A/Surface B split; no monthly CHF, room-count, price, capacity, or availability gate; no rejection because owner/contact is unknown; no treating historical brochures as secondary; no treating a host as legal owner; no benchmark or data-folder list as a discovery seed; no invented owner/contact/address/rental period; no automated outreach.
@@ -181,3 +215,30 @@ Use only lawful public sources for this defined purpose. Respect robots, authent
 This document defines the required outcome; it does not prove the current crawler, UI, database, or workflows implement it. Inspect actual code and report each phase as **IMPLEMENTED**, **PARTIAL**, or **NOT_IMPLEMENTED**. An old endpoint, benchmark workflow, saved-card archive, or portal-heavy source registry is not proof of compliance.
 
 If any other ImmoGR document, old decision, archive, prompt, source list, benchmark, or assistant summary conflicts with this document, this document and the latest Owner instruction win.
+
+## 12. Calibration locality and universality
+
+Tschiertschen is the test locality only. No locality-specific name, URL, seed, postal code or special case may appear in algorithms, code or tests; locality knowledge belongs in a locality profile (section 5.A) and in source data. A method counts as accepted only after it also works on a second locality without code changes.
+
+## 13. Crawl discipline (binding for every implementation)
+
+1. **Admission before queue.** A URL enters the fetch queue only if it comes from an approved source family or is a same-site link of an approved page, **and** a locality signal (name, postal code, historic name) or a direct property signal appears in its address, anchor text, title or parent context. Generic words such as holiday home, apartment, rent never qualify on their own. Off-locality, foreign-country, advertising and tracking URLs are dropped before queueing and counted with a reason.
+2. **No onward crawling of external sites.** Pages reached through search-engine results or aggregators are read once; their outgoing links are not followed. Expansion happens only inside an approved catalogue, archive, tourist-office or owner site.
+3. **Three separate queues.** Sources (approved sites and document families), Candidates (discovered links or entries with parent URL, origin and locality evidence), Properties (verified units). A candidate never becomes a property without verification.
+4. **One property at a time.** Take a candidate, confirm locality and that it is a self-contained unit, find its primary page or entry, find other pages and offers of the same unit, attribute owner and contact roles, deduplicate, save the complete record with evidence, then continue. Missing price, rooms or contact never blocks saving.
+5. **Caps and stop rules.** Per-source and global queue caps are mandatory. A source stops after a configured number of consecutive pages with no new property or evidence, and the stop reason is reported.
+6. **Specialised extractors** by source type: catalogue with enumeration and pagination, tourist-office shop, brochure or PDF (entry by entry), owner site, archive snapshot, search-engine results (links only), aggregator (hints only).
+7. **Rotating catalogues.** If a catalogue returns a different subset on each load, re-read it until repeated loads reveal no new entries. Observed on the Chur Tourismus shop on 2026-12-01: two runs saw 24 and 11 detail pages, 27 together.
+8. **Efficiency metrics in every report:** share of queued URLs that are on-locality; new verified properties per 100 fetched pages; yield per source; duplicates merged. These are reported next to, never instead of, the counts in section 8.
+
+## 14. Comparison with a reference list
+
+A reference list in `data/` is never a search input. Only when the Owner explicitly asks, after the result set is frozen, compare results with it and report per reference property: found or not, by which independent path, and why it was missed. A miss may justify a general mechanism fix (for example an unhandled source type), never a rule, seed or URL specific to one property.
+
+## 15. Session end
+
+Before its final message an assistant must deliver its work: commit to `main` when write access works, otherwise a ZIP with only the changed files at their repository paths. Work left only in chat is a failed session. When context is nearly exhausted, export first and summarise afterwards.
+
+## 16. Scope (Owner, 2026-12-01)
+
+Every residential home in the locality that has ever been rented, short-term or long-term, historical or still existing, and is theoretically rentable now. Homes that are advertised today are listed too, with their marketing status, because the register must be complete. Rental history is the eligibility test: a home with no rental evidence at all is outside the scope; note such a lead as LOW_REVIEW and do not research it further.

@@ -35,5 +35,9 @@
 - Current availability filters.
 - Benchmark-driven discovery or optimization to a fixed historical list.
 
-## Implementation status
-This is a target plan, not a statement of shipped capabilities. Assess existing source-first experiments against the phases above. Do not mark a phase complete without code inspection, regression tests, and appropriate live research evidence.
+## Implementation status (code inspected 2026-12-01, `main` 53e2f18)
+This is a target plan. Status per phase:
+- **IMPLEMENTED:** bounded public fetch with robots, redirect, size and SSRF checks; a source-first crawler that builds cards from fetched HTML and PDF text (PDF up to 40 pages); catalogue expansion for the Chur Tourismus shop.
+- **PARTIAL:** cumulative saved discoveries and resumable crawling (unverified against the mission).
+- **NOT_IMPLEMENTED:** locality profile; discovery of historical brochures, archives and Wayback snapshots; entry-by-entry brochure extraction; Property, RentalOffer, Person, ContactPoint and Evidence entities; owner and contact extraction; admission-before-queue and the three queues (run 89ca15fc on build 9d1ba8c discovered 3,461 links and left 3,356 unfetched); register UI.
+Do not mark a phase complete without code inspection, regression tests and a run on the deployed commit.

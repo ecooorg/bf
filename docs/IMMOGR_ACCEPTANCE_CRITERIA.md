@@ -57,3 +57,17 @@
 - [ ] No portal-first or agency-first strategy.
 - [ ] No benchmark or existing `data/` property list as search seed, hint, enrichment, or validation input.
 - [ ] No current-availability requirement.
+
+## Crawl discipline and universality
+- [ ] No URL is queued without a locality or property signal; the report shows the share of queued URLs that are on-locality and the count dropped with reasons.
+- [ ] External pages reached through search engines or aggregators are read once and not crawled onward.
+- [ ] Sources, candidates and verified properties are reported as three separate counts.
+- [ ] The report shows new verified properties per 100 fetched pages and the yield per source.
+- [ ] Rotating catalogues are re-read until repeated loads reveal no new entries.
+- [ ] The same method runs on a second locality without code changes.
+- [ ] A comparison with a reference list, if the Owner asked for one, is made only after results are frozen and lists found, missed and reason per reference property.
+
+## Deliverable form
+- [ ] The output is a numbered list of property cards with the card count in the first line, in the layout of the Owner's sample; there is no essay or overview report.
+- [ ] Homes advertised today are included and flagged; short-term and long-term rental history both qualify.
+- [ ] Output cards carry rental history, role and confidence, and marketing status in addition to the sample fields.

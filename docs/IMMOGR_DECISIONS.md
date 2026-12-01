@@ -1,55 +1,78 @@
-# ImmoGR — Current Owner Decisions
+> ImmoFinder was permanently retired on 2026-11-27. ImmoGR is the sole active property-search product. This document is part of the current ImmoGR authority set.
 
-**This is the current decision ledger, not a complete transcript of superseded history.** Conflicting legacy decision text has been removed from this file to prevent it from being mistaken for active requirements. Git history retains prior versions for audit only. The binding mission and method is `docs/IMMOGR_MISSION_AND_METHOD.md`.
+# ImmoGR — Owner Decisions
+
+> **Only decisions still in force are kept in this file.** Decisions that conflicted with the single mission (D-IMMOGR-049, D-IMMOGR-050) were deleted on 2026-12-01 and must not be reconstructed or applied. Mission: `docs/IMMOGR_MISSION_AND_METHOD.md`.
 
 ## D-IMMOGR-001 — Clean replacement, not ImmoFinder repair (2026-11-27)
-ImmoFinder is permanently stopped and archived. ImmoGR is a separate product with independent code, configuration, data, search processes, UI, API, and tests. Historical ImmoFinder work may be used only for abstract lessons; do not import or depend on its implementation.
+ImmoFinder is permanently stopped and archived. ImmoGR is a new product with independent source code, engine, configuration, data, search processes, UI, API, and tests. Prior work may be studied only to extract abstract lessons; no legacy code or business logic may be imported, copied, or depended upon.
 
 ## D-IMMOGR-003 — Preserve legacy archive; no cross-read (2026-11-27)
-Historical reports and diagnostic evidence may remain read-only. ImmoGR must not load or depend on retired product code, schemas, runtime state, or archived property-search records as operational inputs.
+Keep only historical reports, logs, and diagnostic evidence in Git. Executable source, configuration, migrations, tests, snapshots, and restore fragments are removed. Existing database tables remain untouched and are not accessed by ImmoGR.
+
+## D-IMMOGR-007 — Remove retired executable implementation (2026-11-29)
+
+The Owner directed removal of all retired executable property-search code, UI, configuration, scripts, tests, migrations, and restore artifacts. Only historical reports and diagnostic evidence remain in Git. Existing database tables are left untouched.
+
+## D-IMMOGR-014 — Keep official locality names; add postcodes only (2026-11-27)
+
+The Owner confirms that the existing official names for the 44 target localities are sufficient. Do not expand the locality catalogue with spelling aliases, historical names or language variants. A later additive enrichment may add verified official postal codes to the existing locality records without changing names, IDs, group assignments or search geography.
+
+## D-IMMOGR-019 — One unified selector for all 45 target localities (2026-11-29)
+
+The Owner supersedes D-IMMOGR-009 and D-IMMOGR-015 for user-facing selection. Chur is one of the 45 targets, not a separate selection mode. The UI exposes one unified collapsed checkbox list with no group selectors or group labels; the user may select any single locality or any combination. Historical group metadata may remain in the seed catalogue/database for traceability but must not shape user-facing search controls.
 
 ## D-IMMOGR-020 — Provider-free operational diagnostics (2026-11-29)
-Operational diagnostics must be provider-free by default and least-privilege. Do not send listing contents, owner/contact data, raw page text, secrets, credentials, provider queries/results, or encrypted listing snapshots to diagnostic sinks. This restriction does not define the property research method.
 
-## D-IMMOGR-021 — Owner-defined locality scope (2026-11-29)
-The canonical configured geography is the Owner-defined set of 45 Graubünden localities, including Chur as one selectable target. A research run uses the exact selected locality and its approved boundary. Do not silently expand to neighbouring villages, municipalities, or tourist regions. The current locality configuration remains the technical source of IDs/names; it does not define source priorities or property admission.
+The Owner authorizes repurposing the existing `biforge-control` integration for ImmoGR diagnostics only. The initial implementation is manual-triggered and provider-free, limited to health/build identity, source/config validation, parser/test outcomes, event counters, and sanitized error codes. It must not publish listing contents, personal/contact data, raw page text, secrets, provider queries/results, or encrypted listing snapshots. Scheduled operation and paid Serper/Gemini calls require separate explicit approval, subject to later explicit Owner decisions. Verify app identity and least-privilege permissions before enabling repository writes.
+
+## D-IMMOGR-021 — Final 45-locality scope confirmed (2026-11-29)
+
+The Owner confirms the target scope is exactly 45 localities, with Chur included as one of the 45 in the same unified locality selector. This supersedes any older prose referring to 44 targets plus a separate Chur mode. Keep the existing 45 canonical runtime entries and seed data aligned; do not reopen the count decision.
+
+## D-IMMOGR-024 — Capture Android/browser UI layout after search (2026-11-29)
+
+After each completed ImmoGR search, persist a compact structured snapshot of the actual browser viewport and visible result layout, keyed by the search run ID. Capture viewport/orientation/DPR/zoom/scroll, selected filters, expanded sections, visible card labels/URLs and card geometry. Do not store raw DOM/HTML, full listing text or contact data. Do not claim that browser JavaScript captured a physical screenshot: a screenshot requires a separate explicit screen-capture permission or device-provided image.
+
+## D-IMMOGR-029 — Newest Owner task supersedes conflicting prior rules (2026-11-29)
+
+A new, specific Owner task immediately supersedes older Owner instructions, project decisions, hard rules and documentation wherever they conflict. Assistants must not preserve stale project rules or ask for redundant confirmation when the new task is explicit. Update AGENTS.md and affected authoritative documentation, implementation, configuration and regression tests in the same delivery where practical; preserve unrelated rules and historical records. This precedence governs project requirements only and does not authorize unlawful collection, access-control circumvention, privacy/security violations, secret exposure, unapproved spending or separately gated production/destructive actions.
 
 ## D-IMMOGR-049 — Single direct-to-owner rental prospecting mission (2026-12-01)
 
-**Owner directive. This is the sole current product-purpose and research-method decision. It supersedes all earlier conflicting product, result-surface, source-priority, qualification, benchmark, and search-method decisions.**
+**Owner directive. This decision supersedes every earlier ImmoGR product-purpose, result-surface, source-priority, qualification, benchmark, and search-method decision wherever they conflict.**
 
-ImmoGR discovers independent self-contained residential properties that have been offered or used for rent in the selected locality during the research period, especially tourist, holiday, weekly, seasonal, and short-stay accommodation. It then identifies owner/landlord roles and publicly available direct contact routes so the user can personally propose long-term rental.
+ImmoGR's sole purpose is to discover independent self-contained residential properties that have been offered or used for rent in the selected locality during the research period, especially tourist, holiday, weekly, seasonal, and short-stay accommodation. It must then identify the owner/landlord role and publicly available direct contact routes so the user can personally propose long-term rental.
 
-The deliverable is a deduplicated **Potential Landlord Register**: one record per independent residential unit, rental history/episodes, owner/landlord attribution and confidence, direct public contacts, intermediary contacts separately labelled, exact evidence, bounded current public marketing status, and an outreach-priority hypothesis.
+The deliverable is a deduplicated Potential Landlord Register: one record per independent residential unit, its rental history/episodes, owner/landlord attribution and confidence, direct public contacts, intermediary contacts separately labelled, evidence, bounded current public marketing status, and outreach-priority hypothesis.
 
-### Binding source priority
-1. Historic local accommodation brochures/directories and tourist-office archives, including every available issue/version.
-2. Municipal/public PDFs, old local publications, local classified/newspaper archives, and Wayback snapshots.
-3. Direct owner websites and property-specific public documents.
-4. Municipal/address evidence and local organisations.
-5. Current tourism/accommodation directories and booking catalogues.
-6. Portals, aggregators, agencies, and management companies as supporting clues only.
+**Binding source priority:** (1) historic local accommodation brochures/directories and tourist-office archives; (2) municipal/public PDFs, old local publications, local classified/newspaper archives, Wayback snapshots; (3) direct owner websites and property-specific public documents; (4) municipal/address evidence and local organisations; (5) current tourism/accommodation directories; (6) portals, aggregators, agencies and management companies as supporting clues only. Historical catalogues must be completely enumerated page-by-page and entry-by-entry. A 30-entry brochure is 30 property candidates, not one source result.
 
-Historical catalogues must be completely enumerated page-by-page and entry-by-entry. A 30-entry brochure is 30 property candidates, not one source result.
+**Admission semantics:** current advertisement, availability, price, price period, monthly rent, room count, capacity, owner identity, direct contact, and live page status are not admission gates. Historical-only properties within the requested period remain valid prospects. Missing facts stay unknown. Exclude hotel rooms, beds, hostels, and commercial accommodation inventory as a whole; include independent self-contained apartments/houses even when a commercial operator markets them.
 
-### Binding admission semantics
-Current advertisement, availability, price, price period, monthly rent, room count, capacity, owner identity, direct contact, and live page status are not admission gates. Historical-only properties within the requested period remain valid prospects. Missing facts stay unknown.
+**Entity semantics:** Property, RentalOffer, SourceRecord, Person/Organisation, PropertyRole, ContactPoint, Evidence, and ProspectAssessment are separate. Separate apartments in one building remain separate properties. Owner, landlord, host, manager, agency, platform, and tourism-office roles must never be conflated.
 
-Exclude hotel rooms, beds, hostels, and commercial accommodation inventory as a whole. Include independent self-contained apartments/houses even when a commercial operator markets them.
+**Search independence:** Do not use existing property lists, benchmark manifests, property names, URLs, addresses, or contact values in `data/` as seeds, hints, enrichment, validation, or discovery inputs. Start from locality and independently discovered source families. Any post-hoc comparison requires explicit Owner authorization after the result set is frozen and must not alter discoveries.
 
-### Binding entity semantics
-Property, RentalOffer, SourceRecord, Person/Organisation, PropertyRole, ContactPoint, Evidence, and ProspectAssessment are separate entities. Separate apartments in one building remain separate properties. Owner, landlord, host, manager, agency, platform, and tourism-office roles must never be conflated.
+**Prohibited drift:** no portal-first/aggregator-first strategy; no agency inventory as a substitute for owner research; no current-listing-only result contract; no former Surface A/Surface B split; no former five-fact CHF/month/3.5–5.5 room gate; no automatic exclusion for unknown owner/contact; no automated outreach.
 
-### Search independence
-Do not use existing property lists, benchmark manifests, property names, URLs, addresses, or contact values in `data/` as seeds, hints, enrichment, validation, or discovery inputs. Start from locality and independently discovered source families. Post-hoc comparison requires explicit Owner authorization after the result set is frozen and must not alter discoveries.
+**Research period:** default 20 years; for Tschiertschen use 2006–2026 unless changed by the Owner. Older evidence may support identity/address continuity but must be labelled pre-period.
 
-### Prohibited drift
-No portal-first/aggregator-first strategy; no agency inventory as a substitute for owner research; no current-listing-only contract; no former Surface A/Surface B split; no former five-fact CHF/month/3.5–5.5 room gate; no automatic exclusion for unknown owner/contact; no automated outreach.
+**Safety:** lawful public sources only; respect robots, authentication, paywalls, CAPTCHA, technical access controls, privacy, and retention rules. No sensitive-data inference or automated contact.
 
-### Research period
-Default horizon is 20 years. For Tschiertschen use 2006–2026 unless changed by the Owner. Older evidence may support identity/address continuity but must be labelled pre-period.
+This is a product and methodology decision, not proof of implementation. Existing crawler, endpoint, database, UI, and tests must be independently assessed against the mission; gaps must be reported as NOT_IMPLEMENTED or PARTIAL.
 
-### Safety
-Use lawful public sources only. Respect robots, authentication, paywalls, CAPTCHA, technical access controls, privacy, and retention rules. Do not infer sensitive data. No automated contact.
+## D-IMMOGR-050 — Owner clarifications that prevent assistant drift (2026-12-01)
 
-This is a product/method decision, not proof of implementation. Existing crawler, endpoint, database, UI, and tests must be assessed independently against the mission. Report gaps as NOT_IMPLEMENTED or PARTIAL.
+**Owner directive. Binding together with D-IMMOGR-049.**
+
+1. **Purpose in plain words.** Ordinary rental apartments on any property portal or aggregator are not the problem and not the goal. The goal is homes that are not openly offered for long-term rent but plausibly could be, above all holiday and tourist homes with a rental history, together with their owners and direct public contacts, so the Owner can personally propose a long-term lease. The unit of work is one physical home, never a listing, URL, page, agency or portal.
+2. **Success measure.** The number of verified homes with owner and contact evidence. URLs, pages, cards, sources and catalogue counts are never results and are never added together.
+3. **Calibration locality.** Tschiertschen is only the test locality. Algorithms, code, configuration, tests and documents must work for any locality; locality knowledge lives in a locality profile, not in code. A method is accepted only after it also works on a second locality without code changes.
+4. **Crawl discipline.** A link enters the fetch queue only after a locality or property signal is found in its address, text or parent context; generic words such as holiday home, apartment, rent are never enough. External sites reached through search engines or aggregators are read once and never crawled onward. Sources, candidates and verified properties are separate queues. Work proceeds one property at a time until its record is complete. Details: `docs/IMMOGR_MISSION_AND_METHOD.md` section 13.
+5. **Scope.** Every residential home that has ever been rented, short-term or long-term, historical or existing, and is theoretically rentable now; homes advertised today are included with their marketing status. A home with no rental evidence is outside the scope and is only noted as LOW_REVIEW.
+6. **Deliverable.** A numbered list of property cards in the Owner's sample layout (`data/archive/tschiertschen_rentals.md`, layout only), the card count first, never an essay or overview report.
+7. **Algorithm.** Sources, then pages and entries, then objects, then verified cards; the source base grows only through separate validation of a new source.
+8. **Reference lists.** A reference list is never a search input. When the Owner asks for a comparison after results are frozen, the report states per reference property whether it was found, by which independent path, and why it was missed. A miss justifies a general mechanism fix only, never a rule, seed or URL specific to one property.
+9. **Session end.** An assistant must deliver its work before the final message: commit to `main` when write access works, otherwise a ZIP containing only the changed files at their repository paths. Work left only in chat is a failed session.
+10. **Withdrawn decisions.** D-IMMOGR-002, 008, 009, 015, 017, 018, 022, 023, 025, 026, 027, 028, 030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048 were withdrawn and deleted from this file.

@@ -16,7 +16,7 @@ The only primary deliverable is a deduplicated **Potential Landlord Register**:
 - bounded current public marketing status;
 - outreach-priority hypothesis and uncertainty.
 
-There are no separate Surface A / Surface B contracts. The former five-fact monthly-rent/room-count contract is retired and must never be applied to ImmoGR research.
+There is a single result type, the property record. No result-surface split and no monthly-rent or room-count admission contract exists; never apply such a gate to ImmoGR research.
 
 ## 3. Included properties
 Include independent apartments, self-contained holiday apartments, houses, chalets, and other separately rentable residential units with rental evidence in the requested period. Include such units even when marketed through a commercial operator.
