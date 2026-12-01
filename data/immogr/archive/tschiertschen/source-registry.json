@@ -1159,6 +1159,18 @@
       "lastCheckedAt": "2026-12-01T21:48:27.772Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-de99d64ba7999402",
+      "localityId": "tschiertschen",
+      "name": "Webcams",
+      "canonicalUrl": "https://www.tschiertschen.ch/de/service/aktuelles/live-bilder-dem-skigebiet-dem-dorf",
+      "canonicalDomain": "www.tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:49:01.872Z",
+      "lastCheckedAt": "2026-12-01T21:49:01.872Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

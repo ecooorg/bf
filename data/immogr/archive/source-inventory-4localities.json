@@ -1532,10 +1532,15 @@
       "title": "Webcams",
       "url": "https://www.tschiertschen.ch/de/service/aktuelles/live-bilder-dem-skigebiet-dem-dorf",
       "period": "Discovered as a linked public archive/document from Official Tschiertschen brochure index",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.tschiertschen.ch/de/service/information/broschueren"
+      "discoveredFrom": "https://www.tschiertschen.ch/de/service/information/broschueren",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:49:01.872Z",
+      "finalUrl": "https://www.tschiertschen.ch/de/service/aktuelles/live-bilder-dem-skigebiet-dem-dorf",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:49:01.872Z"
     },
     {
       "recordId": "src-2ed3d0ac1ed3a625",
@@ -7072,6 +7077,32 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.chur.ch/index.php/einsatzberichtearchiv"
+    },
+    {
+      "recordId": "src-f5cfa8bfe8371ace",
+      "sourceId": "src-f5cfa8bfe8371ace",
+      "locality": "tschiertschen",
+      "family": "municipal_and_tourism_archives",
+      "title": "Tschiertschen auf Facebook",
+      "url": "https://www.facebook.com/tschiertschen",
+      "period": "Discovered as a linked public archive/document from Webcams",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.tschiertschen.ch/de/service/aktuelles/live-bilder-dem-skigebiet-dem-dorf"
+    },
+    {
+      "recordId": "src-781a015855896882",
+      "sourceId": "src-781a015855896882",
+      "locality": "tschiertschen",
+      "family": "municipal_and_tourism_archives",
+      "title": "Newsletter",
+      "url": "https://www.tschiertschen.ch/de/service/aktuelles/newsletter",
+      "period": "Discovered as a linked public archive/document from Webcams",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.tschiertschen.ch/de/service/aktuelles/live-bilder-dem-skigebiet-dem-dorf"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -7092,7 +7123,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:48:52.675Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:49:01.872Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
