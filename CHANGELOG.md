@@ -1,3 +1,7 @@
+## C132 — P132.7u: split Montalin into two independently listed units (2026-12-01)
+- Current Chur Tourismus listing describes Montalin upper/lower apartments separately (3.5/2.5 rooms, 65/41 m²). Split into two candidate cards; historic 2015/16 listing remains whole-house only, not unit-specific.
+- Update archive counts to 32 unit records, 12 cross-checked and 20 historical-only.
+
 ## C132 — P132.7t: current-directory cross-checks and status labels (2026-12-01)
 - Add Chur Tourism current directory as supporting source; cross-check 11 historical candidates against current listings (including two Sunnegga units). Capture current rental addresses/contacts while preserving historical contact data. Label cross-checked cards separately; legal owner remains unverified.
 

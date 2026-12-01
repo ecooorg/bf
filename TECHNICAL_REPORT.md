@@ -1,3 +1,9 @@
+## P132.7u — Independent-unit reconciliation (2026-12-01)
+
+- **CHANGE:** Montalin current listing reveals two separate apartments; split the historic whole-house candidate into upper/lower unit cards with current room/area/capacity details. Preserve the historic whole-house rental episode without attributing it to each unit.
+- **COUNTS:** 31 historical directory entries, 32 unit candidate records; 12 cross-checked with current listings, 20 historical-only; 18 source/doc records.
+- **LIMITS:** Legal ownership/current availability unverified; old listing original not visually checked. CI/Render for this batch pending.
+
 ## P132.7t — Historical/current listing cross-check (2026-12-01)
 
 - **CHANGE:** Archive expanded to 18 source/document records. Current Chur Tourism listing index showed 32 results; 10 named matches yielded 11 unit cross-checks (Sunnegga 2 apartments). Current rental addresses and public contacts captured for 10 of the 11 units; Tscheppa street address not shown. UI labels historical-only candidates versus historic/current corroboration.

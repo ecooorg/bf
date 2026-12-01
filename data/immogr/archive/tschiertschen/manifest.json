@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T15:58:00Z",
+  "updatedAt": "2026-12-01T16:02:00Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -117,7 +117,7 @@
     "documents": 18,
     "pages": 0,
     "entries": 31,
-    "propertyRecords": 31
+    "propertyRecords": 32
   },
   "completeness": {
     "assessedAt": "2026-12-01T15:35:00Z",
@@ -141,7 +141,8 @@
       "2GB project archive budget is a policy target only; storage measurement/enforcement not implemented.",
       "OCR text expanded with historic contacts and contact postal addresses. Sunnegga is one directory entry listing two apartment units, so 31 provisional unit candidates. Original verification pending.",
       "Additional 2003 historical statistics, 2008/09 merger report, 1956 Hotel Pension Jäger advertisement, 1992 tourism-concept reference and 2017 village-history PDF identified. Context sources only; not property seeds.",
-      "Selective current tourism directory corroboration: 10 named matches for 11 unit candidates (Sunnegga 2x), current addresses/contacts captured with retrieval date. Current listings do not establish legal ownership or availability."
+      "Selective current tourism directory corroboration: 10 named matches for 11 unit candidates (Sunnegga 2x), current addresses/contacts captured with retrieval date. Current listings do not establish legal ownership or availability.",
+      "Current Montalin listing distinguishes upper/lower apartments. Historical 2015/16 evidence is for the whole house; it is not attributed to individual units."
     ]
   }
 }
