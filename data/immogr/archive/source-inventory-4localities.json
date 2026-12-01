@@ -217,9 +217,13 @@
       "title": "State Archive 1902 alpine-maintenance record incl. Untere Alp",
       "url": "https://portacultura.gr.ch/records/20996f99cb63404dbb9aa13edbd21fe1",
       "period": "Public catalogue record; source item not captured.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:23:16.788Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "praden-0",
@@ -2441,7 +2445,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:23:11.437Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:23:16.788Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }
