@@ -947,6 +947,18 @@
       "lastCheckedAt": "2026-12-01T22:36:38.984Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4ffbb4560111c4f4",
+      "localityId": "praden",
+      "name": "Arosa [1969] 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&#039;56&quot; ; winkeltreue schiefachsige Zylinderprojek",
+      "canonicalUrl": "https://swisscollections.ch/Record/991092594439705501?sid=268671152",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T22:38:34.982Z",
+      "lastCheckedAt": "2026-12-01T22:38:34.982Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
