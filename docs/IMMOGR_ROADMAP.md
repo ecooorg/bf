@@ -35,9 +35,10 @@
 - Current availability filters.
 - Benchmark-driven discovery or optimization to a fixed historical list.
 
-## Implementation status (code inspected 2026-12-01, `main` 53e2f18)
+## Implementation status (PATCH 2, 2026-12-01)
 This is a target plan. Status per phase:
-- **IMPLEMENTED:** bounded public fetch with robots, redirect, size and SSRF checks; a source-first crawler that builds cards from fetched HTML and PDF text (PDF up to 40 pages); catalogue expansion for the Chur Tourismus shop.
-- **PARTIAL:** cumulative saved discoveries and resumable crawling (unverified against the mission).
-- **NOT_IMPLEMENTED:** locality profile; discovery of historical brochures, archives and Wayback snapshots; entry-by-entry brochure extraction; Property, RentalOffer, Person, ContactPoint and Evidence entities; owner and contact extraction; admission-before-queue and the three queues (run 89ca15fc on build 9d1ba8c discovered 3,461 links and left 3,356 unfetched); register UI.
+- **IMPLEMENTED / PARTIAL:** a locality-derived profile carries canonical locality, optional aliases, explicit excluded localities, boundary policy, and research period; the runtime generates historical/local source-family search seeds for accommodation directories, brochures, PDFs, municipal/tourism archives, independent owner sites, classified archives, web archives, and historical rental offers. The existing bounded public fetcher and locality-containment crawler remain in use.
+- **PARTIAL:** source search results are still retrieved via DuckDuckGo HTML; search-provider availability, result pagination/coverage, complete historical issue inventory, and source validation ledger are not yet implemented.
+- **NOT_IMPLEMENTED:** locality profile storage with verified postal/address history and boundary evidence; archive-specific acquisition adapters; exhaustive brochure entry extraction/OCR with page-level provenance; Property, RentalOffer, Person, ContactPoint and Evidence entities; owner/contact resolution; register UI.
+- **PATCH 2 validation:** pure tests cover query generation, locality/alias/exclusion handling, source-family coverage, historical date window, and exclusion of portal-first seeds. Full CI and deployed smoke must be checked for the exact commit before marking PASS.
 Do not mark a phase complete without code inspection, regression tests and a run on the deployed commit.
