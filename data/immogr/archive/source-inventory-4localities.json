@@ -5972,10 +5972,15 @@
       "title": "Stadtlogo I Wappen",
       "url": "https://www.chur.ch/index.php/stadtlogo",
       "period": "Discovered as a linked public archive/document from Downloadbilder",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/downloadbilder"
+      "discoveredFrom": "https://www.chur.ch/index.php/downloadbilder",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:11:58.379Z",
+      "finalUrl": "https://www.chur.ch/index.php/online-schalter/148058/detail",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:11:58.379Z"
     },
     {
       "recordId": "src-dc89060101c7abdd",
@@ -39172,7 +39177,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:11:48.475Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:11:58.379Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

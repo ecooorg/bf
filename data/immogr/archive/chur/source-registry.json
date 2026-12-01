@@ -1295,6 +1295,18 @@
       "lastCheckedAt": "2026-12-01T23:11:15.577Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3d01f9d3178e3017",
+      "localityId": "chur",
+      "name": "Stadtlogo I Wappen",
+      "canonicalUrl": "https://www.chur.ch/index.php/stadtlogo",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:11:58.379Z",
+      "lastCheckedAt": "2026-12-01T23:11:58.379Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
