@@ -5295,10 +5295,15 @@
       "title": "Research catalogue: Vielfalt der Totholkäferfauna in obersubalpinen Lärchen-Arvenwäldern im Avers (Graubünden)",
       "url": "https://openalex.org/W4381706134",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:54:11.081Z",
+      "finalUrl": "https://openalex.org/works/W4381706134",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:54:11.081Z"
     },
     {
       "recordId": "src-98b602afb8f9dcab",
@@ -29746,6 +29751,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:journal=sha-002"
+    },
+    {
+      "recordId": "src-7bc504fcd3ad1734",
+      "sourceId": "src-7bc504fcd3ad1734",
+      "locality": "chur",
+      "family": "openalex_discovery",
+      "title": "Zenodo (CERN European Organization for Nuclear Research)",
+      "url": "https://openalex.org/sources/S4306400562",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Vielfalt der Totholkäferfauna in obersubalpinen Lärchen-Arvenwäldern im Avers (Graubünden)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W4381706134"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -29766,7 +29784,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:54:00.977Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:54:11.081Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

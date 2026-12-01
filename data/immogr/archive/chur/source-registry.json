@@ -1031,6 +1031,18 @@
       "lastCheckedAt": "2026-12-01T22:53:35.471Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-1f82547221c97942",
+      "localityId": "chur",
+      "name": "Research catalogue: Vielfalt der Totholkäferfauna in obersubalpinen Lärchen-Arvenwäldern im Avers (Graubünden)",
+      "canonicalUrl": "https://openalex.org/W4381706134",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T22:54:11.081Z",
+      "lastCheckedAt": "2026-12-01T22:54:11.081Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
