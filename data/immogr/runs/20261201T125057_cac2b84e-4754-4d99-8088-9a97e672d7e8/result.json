@@ -1,0 +1,2554 @@
+{
+  "schemaVersion": 1,
+  "runId": "cac2b84e-4754-4d99-8088-9a97e672d7e8",
+  "localityId": "tschiertschen",
+  "localityName": "Tschiertschen",
+  "buildCommit": "8ca8c7c134824f2611c8b1ce6ef22fd5426744a1",
+  "startedAt": "2026-12-01T12:50:38.762Z",
+  "completedAt": "2026-12-01T12:50:57.628Z",
+  "request": {
+    "concurrency": 5,
+    "timeoutMs": 14000,
+    "maxPages": 160,
+    "seedCount": 31
+  },
+  "seeds": [
+    {
+      "label": "Tschiertschen — historical accommodation directory — Unterkunftsverzeichnis",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterkunftsverzeichnis%202006-2026",
+      "sourceId": "historical_accommodation_directory",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — historical accommodation directory — Ferienwohnungsverzeichnis",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnungsverzeichnis%202006-2026",
+      "sourceId": "historical_accommodation_directory",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — historical accommodation brochure — Unterkunftsbroschüre",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterkunftsbrosch%C3%BCre%202006-2026",
+      "sourceId": "historical_brochure",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — historical accommodation brochure — Ferienwohnungen Broschüre",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnungen%20Brosch%C3%BCre%202006-2026",
+      "sourceId": "historical_brochure",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — historical public PDF — Ferienwohnung PDF",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20PDF%202006-2026",
+      "sourceId": "public_historical_pdf",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — historical public PDF — Unterkünfte historisch PDF",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterk%C3%BCnfte%20historisch%20PDF%202006-2026",
+      "sourceId": "public_historical_pdf",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — municipal and tourism archive — Gemeinde Tourismus Unterkünfte Archiv",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Gemeinde%20Tourismus%20Unterk%C3%BCnfte%20Archiv%202006-2026",
+      "sourceId": "municipal_tourism_archive",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — municipal and tourism archive — Tourismus Ferienwohnungen Archiv",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Tourismus%20Ferienwohnungen%20Archiv%202006-2026",
+      "sourceId": "municipal_tourism_archive",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — independent owner websites and older pages — Ferienwohnung privat früher",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20privat%20fr%C3%BCher%202006-2026",
+      "sourceId": "owner_website_history",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — independent owner websites and older pages — Ferienhaus Vermieter Website",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienhaus%20Vermieter%20Website%202006-2026",
+      "sourceId": "owner_website_history",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — local classified and publication archive — Ferienwohnung Kleinanzeige",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20Kleinanzeige%202006-2026",
+      "sourceId": "local_classified_archive",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — local classified and publication archive — Ferienhaus Inserat",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienhaus%20Inserat%202006-2026",
+      "sourceId": "local_classified_archive",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — web archive snapshots — Ferienwohnung Webarchiv",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20Webarchiv%202006-2026",
+      "sourceId": "web_archive",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — web archive snapshots — Unterkunft archivierte Website",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterkunft%20archivierte%20Website%202006-2026",
+      "sourceId": "web_archive",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — historical rental offer — Ferienwohnung mieten alte Anzeige",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20mieten%20alte%20Anzeige%202006-2026",
+      "sourceId": "historic_rental_offer",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen — historical rental offer — Ferienhaus saisonal vermieten",
+      "url": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienhaus%20saisonal%20vermieten%202006-2026",
+      "sourceId": "historic_rental_offer",
+      "format": "html"
+    },
+    {
+      "label": "Chur Tourismus — öffentliche Suchergebnisliste (33 Einträge)",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/search?globalReset=1",
+      "sourceId": "chur_tourismus",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen Tourismus — Ferienwohnungen",
+      "url": "https://www.tschiertschen.ch/de/ferien-buchen/unterkuenfte/ferienwohnungen",
+      "sourceId": "tschiertschen_tourism",
+      "format": "html"
+    },
+    {
+      "label": "Tschiertschen Tourismus — Unterkunftsübersicht",
+      "url": "https://www.tschiertschen.ch/de/ferien-buchen/unterkuenfte",
+      "sourceId": "tschiertschen_tourism",
+      "format": "html"
+    },
+    {
+      "label": "E-domizil — Tschiertschen Unterkunftssuche",
+      "url": "https://www.e-domizil.ch/ferienhaeuser/ch/chur-und-umgebung/tschiertschen/1375/",
+      "sourceId": "e-domizil",
+      "format": "html"
+    },
+    {
+      "label": "Chur Tourismus Suchergebnisse",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/result/",
+      "sourceId": "chur_tourismus",
+      "format": "html"
+    },
+    {
+      "label": "Gemeinde Tschiertschen-Praden — Unterkunfts-/Adressregister",
+      "url": "https://tschiertschen-praden.ch/",
+      "sourceId": "municipality",
+      "format": "html"
+    },
+    {
+      "label": "Expydoc — Unterkunftsbroschüre Archiv",
+      "url": "https://expydoc.com/doc/5573966/unterkunftsb%C3%BCrosch%C3%BCre",
+      "sourceId": "expydoc_archive",
+      "format": "html"
+    },
+    {
+      "label": "Ferienwohnung Jucker — Website",
+      "url": "https://ferienwohnung-tschiertschen.ch/",
+      "sourceId": "jucker",
+      "format": "html"
+    },
+    {
+      "label": "Web-Suche — Tschiertschen Ferienwohnung",
+      "url": "https://html.duckduckgo.com/html/?q=Tschiertschen%20Ferienwohnung",
+      "sourceId": "web_search_html",
+      "format": "html"
+    },
+    {
+      "label": "Web-Suche — Tschiertschen Ferienhaus mieten",
+      "url": "https://html.duckduckgo.com/html/?q=Tschiertschen%20Ferienhaus%20mieten",
+      "sourceId": "web_search_html",
+      "format": "html"
+    },
+    {
+      "label": "Web-Suche — Tschiertschen Unterkunft privat",
+      "url": "https://html.duckduckgo.com/html/?q=Tschiertschen%20Unterkunft%20privat",
+      "sourceId": "web_search_html",
+      "format": "html"
+    },
+    {
+      "label": "DuckDuckGo — Ferienwohnungen Tschiertschen",
+      "url": "https://html.duckduckgo.com/html/?q=ferienwohnung+tschiertschen",
+      "sourceId": "search_public",
+      "format": "html"
+    },
+    {
+      "label": "DuckDuckGo — Ferienhaus Tschiertschen mieten",
+      "url": "https://html.duckduckgo.com/html/?q=ferienhaus+tschiertschen+mieten",
+      "sourceId": "search_public",
+      "format": "html"
+    },
+    {
+      "label": "DuckDuckGo — Unterkunft Tschiertschen Praden",
+      "url": "https://html.duckduckgo.com/html/?q=unterkunft+tschiertschen+praden",
+      "sourceId": "search_public",
+      "format": "html"
+    },
+    {
+      "label": "DuckDuckGo — Maiensäss Tschiertschen",
+      "url": "https://html.duckduckgo.com/html/?q=maiensass+tschiertschen+mieten",
+      "sourceId": "search_public",
+      "format": "html"
+    }
+  ],
+  "summary": {
+    "registeredTargets": 31,
+    "uniqueSourceUrls": 41,
+    "attemptedUrls": 41,
+    "fetchedPages": 39,
+    "failedPages": 2,
+    "unsupportedDocuments": 0,
+    "cataloguesExpanded": 2,
+    "cataloguePages": 2,
+    "discoveredDetailUrls": 10,
+    "sourceCards": 11,
+    "pdfDocumentsRetrieved": 0,
+    "pdfPagesRead": 0,
+    "pdfEntryCandidates": 0,
+    "pagesWithText": 39,
+    "pagesWithPartialText": 0,
+    "pagesWithCards": 11,
+    "maxPages": 160,
+    "maxQueuedUrls": 300,
+    "queueLimitDrops": 0
+  },
+  "cards": [
+    {
+      "id": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+      "title": "The Alpina Mountain Resort KOMFORT-WOHNUNG Ansprechende Infrastruktur in gutem Zustand Ordentliche, gepflegte Ausstattung mit gutem Komfort Wohnlicher und ansprechender Gesamteindr",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+      "host": "shop.churtourismus.ch",
+      "locality": "Tschiertschen",
+      "priceText": null,
+      "priceAmount": null,
+      "currency": null,
+      "pricePeriod": null,
+      "rooms": null,
+      "excerpt": "The Alpina Mountain Resort Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nThe Alpina Mountain ",
+      "sourceId": "chur_tourismus",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-01T12:50:48.370Z",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285"
+      ]
+    },
+    {
+      "id": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+      "title": "Haus Sunnegga 2x STANDARD-WOHNUNG Zufriedenstellende Infrastruktur Zweckmässige Ausstattung mit mittlerem Komfort Funktionalität im Vordergrund Solider Gesamteindruck Superior-Kate",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+      "host": "shop.churtourismus.ch",
+      "locality": "Tschiertschen",
+      "priceText": "CHF 15.",
+      "priceAmount": 15,
+      "currency": "CHF",
+      "pricePeriod": null,
+      "rooms": null,
+      "excerpt": "Haus Sunnegga Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nHaus Sunnegga\n\n2x\n\nSTANDARD-WOHNU",
+      "sourceId": "chur_tourismus",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-01T12:50:48.527Z",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282"
+      ]
+    },
+    {
+      "id": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+      "title": "Ferienwohnung Steinbachhaus KOMFORT-WOHNUNG Ansprechende Infrastruktur in gutem Zustand Ordentliche, gepflegte Ausstattung mit gutem Komfort Wohnlicher und ansprechender Gesamteind",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+      "host": "shop.churtourismus.ch",
+      "locality": "Tschiertschen",
+      "priceText": null,
+      "priceAmount": null,
+      "currency": null,
+      "pricePeriod": null,
+      "rooms": null,
+      "excerpt": "Ferienwohnung Steinbachhaus Praden | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienwohnung Steinbachhau",
+      "sourceId": "chur_tourismus",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-01T12:50:49.013Z",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741"
+      ]
+    },
+    {
+      "id": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+      "title": "Ferienhaus Clüsbuel",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+      "host": "shop.churtourismus.ch",
+      "locality": "Tschiertschen",
+      "priceText": "CHF 950.",
+      "priceAmount": 950,
+      "currency": "CHF",
+      "pricePeriod": null,
+      "rooms": null,
+      "excerpt": "Ferienhaus Clüsbuel Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienhaus Clüsbuel\n\nTschie",
+      "sourceId": "chur_tourismus",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-01T12:50:49.669Z",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256"
+      ]
+    },
+    {
+      "id": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+      "title": "Kurhaus Praden - Retreat, Yoga- und Gruppenhaus",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+      "host": "shop.churtourismus.ch",
+      "locality": "Tschiertschen",
+      "priceText": null,
+      "priceAmount": null,
+      "currency": null,
+      "pricePeriod": null,
+      "rooms": null,
+      "excerpt": "Kurhaus Praden - Retreat, Yoga- und Gruppenhaus Praden | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nKurhau",
+      "sourceId": "chur_tourismus",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-01T12:50:50.352Z",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143"
+      ]
+    },
+    {
+      "id": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+      "title": "Hotel Edelweiss",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+      "host": "shop.churtourismus.ch",
+      "locality": "Tschiertschen",
+      "priceText": null,
+      "priceAmount": null,
+      "currency": null,
+      "pricePeriod": null,
+      "rooms": null,
+      "excerpt": "Hotel Edelweiss Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nHotel Edelweiss\n\nTschiertschen\n",
+      "sourceId": "chur_tourismus",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-01T12:50:51.089Z",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978"
+      ]
+    },
+    {
+      "id": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+      "title": "Ferienwohnung Schaffert-Coray",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+      "host": "shop.churtourismus.ch",
+      "locality": "Tschiertschen",
+      "priceText": "Fr. 850.00.",
+      "priceAmount": null,
+      "currency": "CHF",
+      "pricePeriod": null,
+      "rooms": 3,
+      "excerpt": "Ferienwohnung Schaffert-Coray Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienwohnung Sch",
+      "sourceId": "chur_tourismus",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-01T12:50:51.374Z",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802"
+      ]
+    },
+    {
+      "id": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+      "title": "Ferienwohnung Held",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+      "host": "shop.churtourismus.ch",
+      "locality": "Tschiertschen",
+      "priceText": null,
+      "priceAmount": null,
+      "currency": null,
+      "pricePeriod": null,
+      "rooms": null,
+      "excerpt": "Ferienwohnung Held Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienwohnung Held\n\nTschiert",
+      "sourceId": "chur_tourismus",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-01T12:50:52.829Z",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060"
+      ]
+    },
+    {
+      "id": "https://ferienwohnung-tschiertschen.ch",
+      "title": "Ihre ruhige Oase in den Alpen",
+      "url": "https://ferienwohnung-tschiertschen.ch/",
+      "host": "ferienwohnung-tschiertschen.ch",
+      "locality": "Tschiertschen",
+      "priceText": null,
+      "priceAmount": null,
+      "currency": null,
+      "pricePeriod": null,
+      "rooms": null,
+      "excerpt": "Ferienwohnung Jucker | Gemütliche Unterkunft in Tschiertschen\n\nFERIENWOHNUNG JUCKER\nTschiertschen\n\nÜbersicht\n\nGalerie\n\nPreise\n\nBuchen\n\nDownloads\n\nJUCKER\nTschiertschen\n\nÜbersicht\n\nGalerie\n\nPreise\n\nBuchen\n\nDownloads\n\nIhre ruhige Oase in den Alpen\n\nErleben Sie den gemütlichen Charme von Tschiertschen in unserer modernen 2-Zimmer-Ferienwohnung.\n\nGemütliches Wohnen. Wunderschöne Berge.\n\nEingebettet im historischen Bergdorf Tschiertschen verbindet unsere Wohnung traditionellen Bündner Holzcharme mit modernem Komfort. Ide",
+      "sourceId": "jucker",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-01T12:50:53.870Z",
+      "sourceUrls": [
+        "https://ferienwohnung-tschiertschen.ch/"
+      ]
+    },
+    {
+      "id": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+      "title": "Ferienwohnung Hirt",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+      "host": "shop.churtourismus.ch",
+      "locality": "Tschiertschen",
+      "priceText": "CHF 7.",
+      "priceAmount": 7,
+      "currency": "CHF",
+      "pricePeriod": null,
+      "rooms": 4.5,
+      "excerpt": "Ferienwohnung Hirt Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienwohnung Hirt\n\nTschiert",
+      "sourceId": "chur_tourismus",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-01T12:50:53.942Z",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015"
+      ]
+    },
+    {
+      "id": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+      "title": "Ferienhaus Aux Losanges",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+      "host": "shop.churtourismus.ch",
+      "locality": "Tschiertschen",
+      "priceText": "CHF 480.",
+      "priceAmount": 480,
+      "currency": "CHF",
+      "pricePeriod": null,
+      "rooms": 5,
+      "excerpt": "Ferienhaus Aux Losanges Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienhaus Aux Losanges",
+      "sourceId": "chur_tourismus",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-01T12:50:57.422Z",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterkunftsverzeichnis%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterkunftsverzeichnis%202006-2026",
+      "sourceId": "historical_accommodation_directory",
+      "label": "Tschiertschen — historical accommodation directory — Unterkunftsverzeichnis",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:38.988Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnungsverzeichnis%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnungsverzeichnis%202006-2026",
+      "sourceId": "historical_accommodation_directory",
+      "label": "Tschiertschen — historical accommodation directory — Ferienwohnungsverzeichnis",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:39.490Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterkunftsbrosch%C3%BCre%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterkunftsbrosch%C3%BCre%202006-2026",
+      "sourceId": "historical_brochure",
+      "label": "Tschiertschen — historical accommodation brochure — Unterkunftsbroschüre",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:40.141Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnungen%20Brosch%C3%BCre%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnungen%20Brosch%C3%BCre%202006-2026",
+      "sourceId": "historical_brochure",
+      "label": "Tschiertschen — historical accommodation brochure — Ferienwohnungen Broschüre",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:40.792Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20PDF%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20PDF%202006-2026",
+      "sourceId": "public_historical_pdf",
+      "label": "Tschiertschen — historical public PDF — Ferienwohnung PDF",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:41.448Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterk%C3%BCnfte%20historisch%20PDF%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterk%C3%BCnfte%20historisch%20PDF%202006-2026",
+      "sourceId": "public_historical_pdf",
+      "label": "Tschiertschen — historical public PDF — Unterkünfte historisch PDF",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:42.092Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Gemeinde%20Tourismus%20Unterk%C3%BCnfte%20Archiv%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Gemeinde%20Tourismus%20Unterk%C3%BCnfte%20Archiv%202006-2026",
+      "sourceId": "municipal_tourism_archive",
+      "label": "Tschiertschen — municipal and tourism archive — Gemeinde Tourismus Unterkünfte Archiv",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:42.739Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Tourismus%20Ferienwohnungen%20Archiv%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Tourismus%20Ferienwohnungen%20Archiv%202006-2026",
+      "sourceId": "municipal_tourism_archive",
+      "label": "Tschiertschen — municipal and tourism archive — Tourismus Ferienwohnungen Archiv",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:43.389Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20privat%20fr%C3%BCher%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20privat%20fr%C3%BCher%202006-2026",
+      "sourceId": "owner_website_history",
+      "label": "Tschiertschen — independent owner websites and older pages — Ferienwohnung privat früher",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:44.042Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienhaus%20Vermieter%20Website%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienhaus%20Vermieter%20Website%202006-2026",
+      "sourceId": "owner_website_history",
+      "label": "Tschiertschen — independent owner websites and older pages — Ferienhaus Vermieter Website",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:44.691Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20Kleinanzeige%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20Kleinanzeige%202006-2026",
+      "sourceId": "local_classified_archive",
+      "label": "Tschiertschen — local classified and publication archive — Ferienwohnung Kleinanzeige",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:45.344Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienhaus%20Inserat%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienhaus%20Inserat%202006-2026",
+      "sourceId": "local_classified_archive",
+      "label": "Tschiertschen — local classified and publication archive — Ferienhaus Inserat",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:45.992Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20Webarchiv%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20Webarchiv%202006-2026",
+      "sourceId": "web_archive",
+      "label": "Tschiertschen — web archive snapshots — Ferienwohnung Webarchiv",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:46.644Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/search?globalReset=1",
+      "finalUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/search?globalReset=1",
+      "sourceId": "chur_tourismus",
+      "label": "Chur Tourismus — öffentliche Suchergebnisliste (33 Einträge)",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Tschiertschen Unterkünfte",
+      "textLength": 7072,
+      "discoveredDetailUrls": 10,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:47.224Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterkunft%20archivierte%20Website%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Unterkunft%20archivierte%20Website%202006-2026",
+      "sourceId": "web_archive",
+      "label": "Tschiertschen — web archive snapshots — Unterkunft archivierte Website",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:47.727Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20mieten%20alte%20Anzeige%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienwohnung%20mieten%20alte%20Anzeige%202006-2026",
+      "sourceId": "historic_rental_offer",
+      "label": "Tschiertschen — historical rental offer — Ferienwohnung mieten alte Anzeige",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:47.924Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://www.tschiertschen.ch/de/ferien-buchen/unterkuenfte/ferienwohnungen",
+      "finalUrl": "https://www.tschiertschen.ch/de/ferien-buchen/unterkuenfte/ferienwohnungen",
+      "sourceId": "tschiertschen_tourism",
+      "label": "Tschiertschen Tourismus — Ferienwohnungen",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Ferienwohnungen",
+      "textLength": 432,
+      "discoveredDetailUrls": 1,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:47.970Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+      "finalUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+      "sourceId": "chur_tourismus",
+      "label": "Local property candidate discovered from Chur Tourismus — öffentliche Suchergebnisliste (33 Einträge)",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "The Alpina Mountain Resort KOMFORT-WOHNUNG Ansprechende Infrastruktur in gutem Zustand Ordentliche, gepflegte Ausstattung mit gutem Komfort Wohnlicher und ansprechender Gesamteindr",
+      "textLength": 7385,
+      "discoveredDetailUrls": 1,
+      "cardCreated": true,
+      "observedAt": "2026-12-01T12:50:48.370Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+      "finalUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+      "sourceId": "chur_tourismus",
+      "label": "Local property candidate discovered from Chur Tourismus — öffentliche Suchergebnisliste (33 Einträge)",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Haus Sunnegga 2x STANDARD-WOHNUNG Zufriedenstellende Infrastruktur Zweckmässige Ausstattung mit mittlerem Komfort Funktionalität im Vordergrund Solider Gesamteindruck Superior-Kate",
+      "textLength": 9780,
+      "discoveredDetailUrls": 1,
+      "cardCreated": true,
+      "observedAt": "2026-12-01T12:50:48.527Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienhaus%20saisonal%20vermieten%202006-2026",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=%22Tschiertschen%22%20Ferienhaus%20saisonal%20vermieten%202006-2026",
+      "sourceId": "historic_rental_offer",
+      "label": "Tschiertschen — historical rental offer — Ferienhaus saisonal vermieten",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:48.590Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+      "finalUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+      "sourceId": "chur_tourismus",
+      "label": "Local property candidate discovered from Chur Tourismus — öffentliche Suchergebnisliste (33 Einträge)",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Ferienwohnung Steinbachhaus KOMFORT-WOHNUNG Ansprechende Infrastruktur in gutem Zustand Ordentliche, gepflegte Ausstattung mit gutem Komfort Wohnlicher und ansprechender Gesamteind",
+      "textLength": 5757,
+      "discoveredDetailUrls": 1,
+      "cardCreated": true,
+      "observedAt": "2026-12-01T12:50:49.013Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+      "finalUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+      "sourceId": "chur_tourismus",
+      "label": "Local property candidate discovered from Chur Tourismus — öffentliche Suchergebnisliste (33 Einträge)",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Ferienhaus Clüsbuel",
+      "textLength": 6302,
+      "discoveredDetailUrls": 1,
+      "cardCreated": true,
+      "observedAt": "2026-12-01T12:50:49.669Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+      "finalUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+      "sourceId": "chur_tourismus",
+      "label": "Local property candidate discovered from Chur Tourismus — öffentliche Suchergebnisliste (33 Einträge)",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Kurhaus Praden - Retreat, Yoga- und Gruppenhaus",
+      "textLength": 7899,
+      "discoveredDetailUrls": 1,
+      "cardCreated": true,
+      "observedAt": "2026-12-01T12:50:50.352Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+      "finalUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+      "sourceId": "chur_tourismus",
+      "label": "Local property candidate discovered from Chur Tourismus — öffentliche Suchergebnisliste (33 Einträge)",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Hotel Edelweiss",
+      "textLength": 4339,
+      "discoveredDetailUrls": 1,
+      "cardCreated": true,
+      "observedAt": "2026-12-01T12:50:51.089Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://www.tschiertschen.ch/de/ferien-buchen/unterkuenfte",
+      "finalUrl": "https://www.tschiertschen.ch/de/ferien-buchen/unterkuenfte",
+      "sourceId": "tschiertschen_tourism",
+      "label": "Tschiertschen Tourismus — Unterkunftsübersicht",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Unterkünfte",
+      "textLength": 400,
+      "discoveredDetailUrls": 1,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:51.217Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+      "finalUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+      "sourceId": "chur_tourismus",
+      "label": "Local property candidate discovered from Chur Tourismus — öffentliche Suchergebnisliste (33 Einträge)",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Ferienwohnung Schaffert-Coray",
+      "textLength": 4675,
+      "discoveredDetailUrls": 1,
+      "cardCreated": true,
+      "observedAt": "2026-12-01T12:50:51.374Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://www.e-domizil.ch/ferienhaeuser/ch/chur-und-umgebung/tschiertschen/1375/",
+      "sourceId": "e-domizil",
+      "label": "E-domizil — Tschiertschen Unterkunftssuche",
+      "status": "failed",
+      "reason": "http_error",
+      "httpStatus": 403
+    },
+    {
+      "requestedUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+      "finalUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+      "sourceId": "chur_tourismus",
+      "label": "Local property candidate discovered from Chur Tourismus — öffentliche Suchergebnisliste (33 Einträge)",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Ferienwohnung Held",
+      "textLength": 3999,
+      "discoveredDetailUrls": 1,
+      "cardCreated": true,
+      "observedAt": "2026-12-01T12:50:52.829Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://expydoc.com/doc/5573966/unterkunftsb%C3%BCrosch%C3%BCre",
+      "sourceId": "expydoc_archive",
+      "label": "Expydoc — Unterkunftsbroschüre Archiv",
+      "status": "failed",
+      "reason": "http_error",
+      "httpStatus": 403
+    },
+    {
+      "requestedUrl": "https://tschiertschen-praden.ch/",
+      "finalUrl": "https://tschiertschen-praden.ch/",
+      "sourceId": "municipality",
+      "label": "Gemeinde Tschiertschen-Praden — Unterkunfts-/Adressregister",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Gemeinde Tschiertschen-Praden",
+      "textLength": 1352,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:53.473Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=Tschiertschen%20Ferienwohnung",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=Tschiertschen%20Ferienwohnung",
+      "sourceId": "web_search_html",
+      "label": "Web-Suche — Tschiertschen Ferienwohnung",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:53.601Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://ferienwohnung-tschiertschen.ch/",
+      "finalUrl": "https://ferienwohnung-tschiertschen.ch/",
+      "sourceId": "jucker",
+      "label": "Ferienwohnung Jucker — Website",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Ihre ruhige Oase in den Alpen",
+      "textLength": 912,
+      "discoveredDetailUrls": 0,
+      "cardCreated": true,
+      "observedAt": "2026-12-01T12:50:53.870Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+      "finalUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+      "sourceId": "chur_tourismus",
+      "label": "Local property candidate discovered from Chur Tourismus — öffentliche Suchergebnisliste (33 Einträge)",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Ferienwohnung Hirt",
+      "textLength": 5973,
+      "discoveredDetailUrls": 1,
+      "cardCreated": true,
+      "observedAt": "2026-12-01T12:50:53.942Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/result/",
+      "finalUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/result/",
+      "sourceId": "chur_tourismus",
+      "label": "Chur Tourismus Suchergebnisse",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Ergebnisseiten Tschiertschen Unterkünfte",
+      "textLength": 3040,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:54.165Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=Tschiertschen%20Ferienhaus%20mieten",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=Tschiertschen%20Ferienhaus%20mieten",
+      "sourceId": "web_search_html",
+      "label": "Web-Suche — Tschiertschen Ferienhaus mieten",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:54.195Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=Tschiertschen%20Unterkunft%20privat",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=Tschiertschen%20Unterkunft%20privat",
+      "sourceId": "web_search_html",
+      "label": "Web-Suche — Tschiertschen Unterkunft privat",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:54.845Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=ferienwohnung+tschiertschen",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=ferienwohnung+tschiertschen",
+      "sourceId": "search_public",
+      "label": "DuckDuckGo — Ferienwohnungen Tschiertschen",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:55.491Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=ferienhaus+tschiertschen+mieten",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=ferienhaus+tschiertschen+mieten",
+      "sourceId": "search_public",
+      "label": "DuckDuckGo — Ferienhaus Tschiertschen mieten",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:56.141Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=unterkunft+tschiertschen+praden",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=unterkunft+tschiertschen+praden",
+      "sourceId": "search_public",
+      "label": "DuckDuckGo — Unterkunft Tschiertschen Praden",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:56.793Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+      "finalUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+      "sourceId": "chur_tourismus",
+      "label": "Local property candidate discovered from Chur Tourismus — öffentliche Suchergebnisliste (33 Einträge)",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "pageTitle": "Ferienhaus Aux Losanges",
+      "textLength": 6792,
+      "discoveredDetailUrls": 2,
+      "cardCreated": true,
+      "observedAt": "2026-12-01T12:50:57.422Z",
+      "coverageStatus": "html_text"
+    },
+    {
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=maiensass+tschiertschen+mieten",
+      "finalUrl": "https://html.duckduckgo.com/html/?q=maiensass+tschiertschen+mieten",
+      "sourceId": "search_public",
+      "label": "DuckDuckGo — Maiensäss Tschiertschen",
+      "status": "retrieved",
+      "httpStatus": 202,
+      "pageTitle": "DuckDuckGo",
+      "textLength": 296,
+      "discoveredDetailUrls": 0,
+      "cardCreated": false,
+      "observedAt": "2026-12-01T12:50:57.447Z",
+      "coverageStatus": "html_text"
+    }
+  ],
+  "flags": {
+    "qualificationApplied": false,
+    "legacySearchInvoked": false,
+    "benchmarkTargetsUsedForSearch": false
+  },
+  "propertyCandidates": [
+    {
+      "propertyKey": "the alpina mountain resort komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteindr|tschiertschen",
+      "displayName": "The Alpina Mountain Resort KOMFORT-WOHNUNG Ansprechende Infrastruktur in gutem Zustand Ordentliche, gepflegte Ausstattung mit gutem Komfort Wohnlicher und ansprechender Gesamteindr",
+      "locality": "Tschiertschen",
+      "identityConfidence": "title_locality_match",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285"
+      ],
+      "rentalEpisodes": [
+        {
+          "sourceId": "chur_tourismus",
+          "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+          "observedAt": "2026-12-01T12:50:48.370Z",
+          "rentalFormat": "unknown",
+          "periodLabel": null,
+          "priceAmount": null,
+          "currency": null,
+          "pricePeriod": null,
+          "evidenceQuote": "The Alpina Mountain Resort Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\n"
+        }
+      ]
+    },
+    {
+      "propertyKey": "haus sunnegga 2x standard wohnung zufriedenstellende infrastruktur zweckmassige ausstattung mit mittlerem komfort funktionalitat im vordergrund solider gesamteindruck superior kate|tschiertschen",
+      "displayName": "Haus Sunnegga 2x STANDARD-WOHNUNG Zufriedenstellende Infrastruktur Zweckmässige Ausstattung mit mittlerem Komfort Funktionalität im Vordergrund Solider Gesamteindruck Superior-Kate",
+      "locality": "Tschiertschen",
+      "identityConfidence": "title_locality_match",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282"
+      ],
+      "rentalEpisodes": [
+        {
+          "sourceId": "chur_tourismus",
+          "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+          "observedAt": "2026-12-01T12:50:48.527Z",
+          "rentalFormat": "unknown",
+          "periodLabel": null,
+          "priceAmount": 15,
+          "currency": "CHF",
+          "pricePeriod": null,
+          "evidenceQuote": "Haus Sunnegga Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nHaus Sunnegga"
+        }
+      ]
+    },
+    {
+      "propertyKey": "steinbachhaus komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteind|tschiertschen",
+      "displayName": "Ferienwohnung Steinbachhaus KOMFORT-WOHNUNG Ansprechende Infrastruktur in gutem Zustand Ordentliche, gepflegte Ausstattung mit gutem Komfort Wohnlicher und ansprechender Gesamteind",
+      "locality": "Tschiertschen",
+      "identityConfidence": "title_locality_match",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741"
+      ],
+      "rentalEpisodes": [
+        {
+          "sourceId": "chur_tourismus",
+          "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+          "observedAt": "2026-12-01T12:50:49.013Z",
+          "rentalFormat": "tourist",
+          "periodLabel": null,
+          "priceAmount": null,
+          "currency": null,
+          "pricePeriod": null,
+          "evidenceQuote": "Ferienwohnung Steinbachhaus Praden | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerien"
+        }
+      ]
+    },
+    {
+      "propertyKey": "clusbuel|tschiertschen",
+      "displayName": "Ferienhaus Clüsbuel",
+      "locality": "Tschiertschen",
+      "identityConfidence": "title_locality_match",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256"
+      ],
+      "rentalEpisodes": [
+        {
+          "sourceId": "chur_tourismus",
+          "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+          "observedAt": "2026-12-01T12:50:49.669Z",
+          "rentalFormat": "tourist",
+          "periodLabel": null,
+          "priceAmount": 950,
+          "currency": "CHF",
+          "pricePeriod": null,
+          "evidenceQuote": "Ferienhaus Clüsbuel Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienh"
+        }
+      ]
+    },
+    {
+      "propertyKey": "kurhaus retreat yoga und gruppenhaus|tschiertschen",
+      "displayName": "Kurhaus Praden - Retreat, Yoga- und Gruppenhaus",
+      "locality": "Tschiertschen",
+      "identityConfidence": "title_locality_match",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143"
+      ],
+      "rentalEpisodes": [
+        {
+          "sourceId": "chur_tourismus",
+          "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+          "observedAt": "2026-12-01T12:50:50.352Z",
+          "rentalFormat": "unknown",
+          "periodLabel": null,
+          "priceAmount": null,
+          "currency": null,
+          "pricePeriod": null,
+          "evidenceQuote": "Kurhaus Praden - Retreat, Yoga- und Gruppenhaus Praden | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund"
+        }
+      ]
+    },
+    {
+      "propertyKey": "hotel edelweiss|tschiertschen",
+      "displayName": "Hotel Edelweiss",
+      "locality": "Tschiertschen",
+      "identityConfidence": "title_locality_match",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978"
+      ],
+      "rentalEpisodes": [
+        {
+          "sourceId": "chur_tourismus",
+          "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+          "observedAt": "2026-12-01T12:50:51.089Z",
+          "rentalFormat": "unknown",
+          "periodLabel": null,
+          "priceAmount": null,
+          "currency": null,
+          "pricePeriod": null,
+          "evidenceQuote": "Hotel Edelweiss Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nHotel Edelw"
+        }
+      ]
+    },
+    {
+      "propertyKey": "schaffert coray|tschiertschen",
+      "displayName": "Ferienwohnung Schaffert-Coray",
+      "locality": "Tschiertschen",
+      "identityConfidence": "title_locality_match",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802"
+      ],
+      "rentalEpisodes": [
+        {
+          "sourceId": "chur_tourismus",
+          "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+          "observedAt": "2026-12-01T12:50:51.374Z",
+          "rentalFormat": "tourist",
+          "periodLabel": null,
+          "priceAmount": null,
+          "currency": "CHF",
+          "pricePeriod": null,
+          "evidenceQuote": "Ferienwohnung Schaffert-Coray Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n"
+        }
+      ]
+    },
+    {
+      "propertyKey": "held|tschiertschen",
+      "displayName": "Ferienwohnung Held",
+      "locality": "Tschiertschen",
+      "identityConfidence": "title_locality_match",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060"
+      ],
+      "rentalEpisodes": [
+        {
+          "sourceId": "chur_tourismus",
+          "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+          "observedAt": "2026-12-01T12:50:52.829Z",
+          "rentalFormat": "tourist",
+          "periodLabel": null,
+          "priceAmount": null,
+          "currency": null,
+          "pricePeriod": null,
+          "evidenceQuote": "Ferienwohnung Held Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienwo"
+        }
+      ]
+    },
+    {
+      "propertyKey": "ihre ruhige oase in den alpen|tschiertschen",
+      "displayName": "Ihre ruhige Oase in den Alpen",
+      "locality": "Tschiertschen",
+      "identityConfidence": "title_locality_match",
+      "sourceUrls": [
+        "https://ferienwohnung-tschiertschen.ch/"
+      ],
+      "rentalEpisodes": [
+        {
+          "sourceId": "jucker",
+          "sourceUrl": "https://ferienwohnung-tschiertschen.ch/",
+          "observedAt": "2026-12-01T12:50:53.870Z",
+          "rentalFormat": "tourist",
+          "periodLabel": null,
+          "priceAmount": null,
+          "currency": null,
+          "pricePeriod": null,
+          "evidenceQuote": "Ferienwohnung Jucker | Gemütliche Unterkunft in Tschiertschen\n\nFERIENWOHNUNG JUCKER\nTschiertschen\n\nÜbersicht\n\nGalerie\n\nPreise\n\nBuchen\n\nDownloads\n\nJUCKER\nTschiertschen\n\nÜbersicht\n\nGalerie\n\nPreise\n\nBuchen\n\nDownloads\n\nIhre ruhige Oase in den Alpen\n\nErleben Sie den gemütlichen Charme von Tschiertschen in unserer modernen 2-Zimmer-Ferienwohnung.\n\nGemütliches Wohnen. Wunderschöne Berge.\n\nEingebettet im historischen Bergdorf Tschiertschen verbindet unsere Wohnung traditionellen Bündner Holzcharme mit m"
+        }
+      ]
+    },
+    {
+      "propertyKey": "hirt|tschiertschen",
+      "displayName": "Ferienwohnung Hirt",
+      "locality": "Tschiertschen",
+      "identityConfidence": "title_locality_match",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015"
+      ],
+      "rentalEpisodes": [
+        {
+          "sourceId": "chur_tourismus",
+          "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+          "observedAt": "2026-12-01T12:50:53.942Z",
+          "rentalFormat": "tourist",
+          "periodLabel": null,
+          "priceAmount": 7,
+          "currency": "CHF",
+          "pricePeriod": null,
+          "evidenceQuote": "Ferienwohnung Hirt Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienwo"
+        }
+      ]
+    },
+    {
+      "propertyKey": "aux losanges|tschiertschen",
+      "displayName": "Ferienhaus Aux Losanges",
+      "locality": "Tschiertschen",
+      "identityConfidence": "title_locality_match",
+      "sourceUrls": [
+        "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262"
+      ],
+      "rentalEpisodes": [
+        {
+          "sourceId": "chur_tourismus",
+          "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+          "observedAt": "2026-12-01T12:50:57.422Z",
+          "rentalFormat": "tourist",
+          "periodLabel": null,
+          "priceAmount": 480,
+          "currency": "CHF",
+          "pricePeriod": null,
+          "evidenceQuote": "Ferienhaus Aux Losanges Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFer"
+        }
+      ]
+    }
+  ],
+  "publicContactCandidates": [
+    {
+      "propertyKey": "the alpina mountain resort komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteindr|tschiertschen",
+      "contactType": "email",
+      "contactValue": "info@churtourismus.ch",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.451Z",
+      "evidenceQuote": "heitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Fra"
+    },
+    {
+      "propertyKey": "the alpina mountain resort komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteindr|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41812521818",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.451Z",
+      "evidenceQuote": "ers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Franken Euro US-D"
+    },
+    {
+      "propertyKey": "the alpina mountain resort komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteindr|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "10111213",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.451Z",
+      "evidenceQuote": "Bewertungen Google Maps +14 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachse"
+    },
+    {
+      "propertyKey": "the alpina mountain resort komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteindr|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "14151617",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.451Z",
+      "evidenceQuote": "gen Google Maps +14 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3"
+    },
+    {
+      "propertyKey": "the alpina mountain resort komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteindr|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "18192021",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.451Z",
+      "evidenceQuote": "oogle Maps +14 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9"
+    },
+    {
+      "propertyKey": "the alpina mountain resort komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteindr|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "22232425",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.451Z",
+      "evidenceQuote": "+14 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13"
+    },
+    {
+      "propertyKey": "the alpina mountain resort komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteindr|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "26272829",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.451Z",
+      "evidenceQuote": "Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17"
+    },
+    {
+      "propertyKey": "the alpina mountain resort komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteindr|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41818688088",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.452Z",
+      "evidenceQuote": "ng und mit Parkplätzen in der Nähe.\" Adresse The Alpina Mountain Resort Tumabüelstrasse 30 7064 Tschiertschen Tel. +41 81 868 80 88 Kontaktformular &raquo; Website &raquo; Auszeichnungen Swisstainable (Level I - committed) Swisstainable ist ein Programm vo"
+    },
+    {
+      "propertyKey": "haus sunnegga 2x standard wohnung zufriedenstellende infrastruktur zweckmassige ausstattung mit mittlerem komfort funktionalitat im vordergrund solider gesamteindruck superior kate|tschiertschen",
+      "contactType": "email",
+      "contactValue": "info@churtourismus.ch",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.453Z",
+      "evidenceQuote": "heitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Fra"
+    },
+    {
+      "propertyKey": "haus sunnegga 2x standard wohnung zufriedenstellende infrastruktur zweckmassige ausstattung mit mittlerem komfort funktionalitat im vordergrund solider gesamteindruck superior kate|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41812521818",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.453Z",
+      "evidenceQuote": "ers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Franken Euro US-D"
+    },
+    {
+      "propertyKey": "haus sunnegga 2x standard wohnung zufriedenstellende infrastruktur zweckmassige ausstattung mit mittlerem komfort funktionalitat im vordergrund solider gesamteindruck superior kate|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "10111213",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.453Z",
+      "evidenceQuote": "g Bewertungen Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachse"
+    },
+    {
+      "propertyKey": "haus sunnegga 2x standard wohnung zufriedenstellende infrastruktur zweckmassige ausstattung mit mittlerem komfort funktionalitat im vordergrund solider gesamteindruck superior kate|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "14151617",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.453Z",
+      "evidenceQuote": "ertungen Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3"
+    },
+    {
+      "propertyKey": "haus sunnegga 2x standard wohnung zufriedenstellende infrastruktur zweckmassige ausstattung mit mittlerem komfort funktionalitat im vordergrund solider gesamteindruck superior kate|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "18192021",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.453Z",
+      "evidenceQuote": "Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9"
+    },
+    {
+      "propertyKey": "haus sunnegga 2x standard wohnung zufriedenstellende infrastruktur zweckmassige ausstattung mit mittlerem komfort funktionalitat im vordergrund solider gesamteindruck superior kate|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "22232425",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.453Z",
+      "evidenceQuote": "aps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13"
+    },
+    {
+      "propertyKey": "haus sunnegga 2x standard wohnung zufriedenstellende infrastruktur zweckmassige ausstattung mit mittlerem komfort funktionalitat im vordergrund solider gesamteindruck superior kate|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "26272829",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.453Z",
+      "evidenceQuote": "Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17"
+    },
+    {
+      "propertyKey": "haus sunnegga 2x standard wohnung zufriedenstellende infrastruktur zweckmassige ausstattung mit mittlerem komfort funktionalitat im vordergrund solider gesamteindruck superior kate|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "793526901",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.521Z",
+      "evidenceQuote": "err Urs Weber-Scheffer Tumabüelstrasse 18 (früher Äegertli 68B, für GPS noch wichtig) 7064 Tschiertschen Tel. +41 (0)79 352 69 01 Mobile +41 79 352 69 01 Kontaktformular &raquo; Auszeichnungen WiFi Kontakt | Impressum | Date"
+    },
+    {
+      "propertyKey": "haus sunnegga 2x standard wohnung zufriedenstellende infrastruktur zweckmassige ausstattung mit mittlerem komfort funktionalitat im vordergrund solider gesamteindruck superior kate|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41793526901",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.521Z",
+      "evidenceQuote": "r Tumabüelstrasse 18 (früher Äegertli 68B, für GPS noch wichtig) 7064 Tschiertschen Tel. +41 (0)79 352 69 01 Mobile +41 79 352 69 01 Kontaktformular &raquo; Auszeichnungen WiFi Kontakt | Impressum | Datenschutz | Drucken powere"
+    },
+    {
+      "propertyKey": "steinbachhaus komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteind|tschiertschen",
+      "contactType": "email",
+      "contactValue": "info@churtourismus.ch",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.521Z",
+      "evidenceQuote": "heitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Fra"
+    },
+    {
+      "propertyKey": "steinbachhaus komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteind|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41812521818",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.521Z",
+      "evidenceQuote": "ers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Franken Euro US-D"
+    },
+    {
+      "propertyKey": "steinbachhaus komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteind|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "10111213",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.521Z",
+      "evidenceQuote": "g Bewertungen Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachse"
+    },
+    {
+      "propertyKey": "steinbachhaus komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteind|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "14151617",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.521Z",
+      "evidenceQuote": "ertungen Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3"
+    },
+    {
+      "propertyKey": "steinbachhaus komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteind|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "18192021",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.521Z",
+      "evidenceQuote": "Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9"
+    },
+    {
+      "propertyKey": "steinbachhaus komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteind|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "22232425",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.521Z",
+      "evidenceQuote": "aps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13"
+    },
+    {
+      "propertyKey": "steinbachhaus komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteind|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "26272829",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.521Z",
+      "evidenceQuote": "Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17"
+    },
+    {
+      "propertyKey": "steinbachhaus komfort wohnung ansprechende infrastruktur in gutem zustand ordentliche gepflegte ausstattung mit gutem komfort wohnlicher und ansprechender gesamteind|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "763800658",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.522Z",
+      "evidenceQuote": "esse Ferienwohnung Steinbachhaus Daniela Röösli-Joos Frau Daniela Röösli-Joos Steinbach 1 7063 Praden Tel. +41 (0)76 380 06 58 Kontaktformular &raquo; Website &raquo; Auszeichnungen WiFi Parkplatz Kon"
+    },
+    {
+      "propertyKey": "clusbuel|tschiertschen",
+      "contactType": "email",
+      "contactValue": "info@churtourismus.ch",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.522Z",
+      "evidenceQuote": "heitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Fra"
+    },
+    {
+      "propertyKey": "clusbuel|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41812521818",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.522Z",
+      "evidenceQuote": "ers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Franken Euro US-D"
+    },
+    {
+      "propertyKey": "clusbuel|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "10111213",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.522Z",
+      "evidenceQuote": "Bewertungen Google Maps +2 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachse"
+    },
+    {
+      "propertyKey": "clusbuel|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "14151617",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.522Z",
+      "evidenceQuote": "ngen Google Maps +2 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3"
+    },
+    {
+      "propertyKey": "clusbuel|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "18192021",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.522Z",
+      "evidenceQuote": "Google Maps +2 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9"
+    },
+    {
+      "propertyKey": "clusbuel|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "22232425",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.522Z",
+      "evidenceQuote": "+2 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13"
+    },
+    {
+      "propertyKey": "clusbuel|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "26272829",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.522Z",
+      "evidenceQuote": "Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17"
+    },
+    {
+      "propertyKey": "clusbuel|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "793190170",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.523Z",
+      "evidenceQuote": "ps Adresse Ferienhaus Clüsbuel Jürg Zinsli Herr Jürg & Ruth Zinsli Clüsstrasse 26 7064 Tschiertschen Tel. +41 (0)79 319 01 70 Kontaktformular &raquo; Auszeichnungen WiFi Parkplatz Kontakt | Impressum"
+    },
+    {
+      "propertyKey": "kurhaus retreat yoga und gruppenhaus|tschiertschen",
+      "contactType": "email",
+      "contactValue": "info@churtourismus.ch",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.523Z",
+      "evidenceQuote": "heitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Fra"
+    },
+    {
+      "propertyKey": "kurhaus retreat yoga und gruppenhaus|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41812521818",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.523Z",
+      "evidenceQuote": "ers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Franken Euro US-D"
+    },
+    {
+      "propertyKey": "kurhaus retreat yoga und gruppenhaus|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "10111213",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.523Z",
+      "evidenceQuote": "Bewertungen Google Maps +21 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachse"
+    },
+    {
+      "propertyKey": "kurhaus retreat yoga und gruppenhaus|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "14151617",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.523Z",
+      "evidenceQuote": "gen Google Maps +21 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3"
+    },
+    {
+      "propertyKey": "kurhaus retreat yoga und gruppenhaus|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "18192021",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.523Z",
+      "evidenceQuote": "oogle Maps +21 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9"
+    },
+    {
+      "propertyKey": "kurhaus retreat yoga und gruppenhaus|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "22232425",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.524Z",
+      "evidenceQuote": "+21 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13"
+    },
+    {
+      "propertyKey": "kurhaus retreat yoga und gruppenhaus|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "26272829",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.524Z",
+      "evidenceQuote": "Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17"
+    },
+    {
+      "propertyKey": "kurhaus retreat yoga und gruppenhaus|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41765071199",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.524Z",
+      "evidenceQuote": "e Kurhaus Praden - Retreat, Yoga- und Gruppenhaus Michele Casale Herr Michele Casale Walaboda 75 7063 Praden Tel. +41 76 507 11 99 Kontaktformular &raquo; Auszeichnungen WiFi Parkplatz Kontakt | Impressum"
+    },
+    {
+      "propertyKey": "hotel edelweiss|tschiertschen",
+      "contactType": "email",
+      "contactValue": "info@churtourismus.ch",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.524Z",
+      "evidenceQuote": "heitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Fra"
+    },
+    {
+      "propertyKey": "hotel edelweiss|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41812521818",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.524Z",
+      "evidenceQuote": "ers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Franken Euro US-D"
+    },
+    {
+      "propertyKey": "hotel edelweiss|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "10111213",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.524Z",
+      "evidenceQuote": "g Bewertungen Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachse"
+    },
+    {
+      "propertyKey": "hotel edelweiss|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "14151617",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.524Z",
+      "evidenceQuote": "ertungen Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3"
+    },
+    {
+      "propertyKey": "hotel edelweiss|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "18192021",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.524Z",
+      "evidenceQuote": "Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9"
+    },
+    {
+      "propertyKey": "hotel edelweiss|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "22232425",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.524Z",
+      "evidenceQuote": "aps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13"
+    },
+    {
+      "propertyKey": "hotel edelweiss|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "26272829",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.524Z",
+      "evidenceQuote": "Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17"
+    },
+    {
+      "propertyKey": "hotel edelweiss|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "813731044",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.525Z",
+      "evidenceQuote": "tes Hotel. Fantastischer Service.\" Adresse Hotel Edelweiss Hermann Wiener Pajuel 4 7064 Tschiertschen Tel. +41 (0)81 373 10 44 Kontaktformular &raquo; Website &raquo; Kontakt | Impressum | Datenschutz | Drucken powered by Holidu Smart Destination"
+    },
+    {
+      "propertyKey": "schaffert coray|tschiertschen",
+      "contactType": "email",
+      "contactValue": "info@churtourismus.ch",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.525Z",
+      "evidenceQuote": "heitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Fra"
+    },
+    {
+      "propertyKey": "schaffert coray|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41812521818",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.525Z",
+      "evidenceQuote": "ers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Franken Euro US-D"
+    },
+    {
+      "propertyKey": "schaffert coray|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "10111213",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.525Z",
+      "evidenceQuote": "Bewertungen Google Maps +5 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachse"
+    },
+    {
+      "propertyKey": "schaffert coray|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "14151617",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.525Z",
+      "evidenceQuote": "ngen Google Maps +5 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3"
+    },
+    {
+      "propertyKey": "schaffert coray|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "18192021",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.525Z",
+      "evidenceQuote": "Google Maps +5 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9"
+    },
+    {
+      "propertyKey": "schaffert coray|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "22232425",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.525Z",
+      "evidenceQuote": "+5 Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13"
+    },
+    {
+      "propertyKey": "schaffert coray|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "26272829",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.525Z",
+      "evidenceQuote": "Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17"
+    },
+    {
+      "propertyKey": "schaffert coray|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41813731179",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.526Z",
+      "evidenceQuote": "8:00 - 10:30 Adresse Ferienwohnung Schaffert-Coray Frau Anna Schaffert-Coray Unterdorf 11 7064 Tschiertschen Tel. +41813731179 Mobile +41796270516 Kontaktformular &raquo; Auszeichnungen Parkplatz Kontakt | Impressum | Dat"
+    },
+    {
+      "propertyKey": "schaffert coray|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41796270516",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.526Z",
+      "evidenceQuote": "Ferienwohnung Schaffert-Coray Frau Anna Schaffert-Coray Unterdorf 11 7064 Tschiertschen Tel. +41813731179 Mobile +41796270516 Kontaktformular &raquo; Auszeichnungen Parkplatz Kontakt | Impressum | Datenschutz | Drucken p"
+    },
+    {
+      "propertyKey": "held|tschiertschen",
+      "contactType": "email",
+      "contactValue": "info@churtourismus.ch",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.526Z",
+      "evidenceQuote": "heitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Fra"
+    },
+    {
+      "propertyKey": "held|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41812521818",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.526Z",
+      "evidenceQuote": "ers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Franken Euro US-D"
+    },
+    {
+      "propertyKey": "held|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "10111213",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.526Z",
+      "evidenceQuote": "g Bewertungen Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachse"
+    },
+    {
+      "propertyKey": "held|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "14151617",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.526Z",
+      "evidenceQuote": "ertungen Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3"
+    },
+    {
+      "propertyKey": "held|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "18192021",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.526Z",
+      "evidenceQuote": "Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9"
+    },
+    {
+      "propertyKey": "held|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "22232425",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.526Z",
+      "evidenceQuote": "aps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13"
+    },
+    {
+      "propertyKey": "held|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "26272829",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.526Z",
+      "evidenceQuote": "Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17"
+    },
+    {
+      "propertyKey": "held|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "813731256",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.527Z",
+      "evidenceQuote": "oogle Maps Adresse Ferienwohnung Held R. + S. Held-Filli Frau Rosa Held Bächli 58 7064 Tschiertschen Tel. +41 (0)81 373 12 56 Kontaktformular &raquo; Auszeichnungen Parkplatz Kontakt | Impressum | Datenschutz | Drucken p"
+    },
+    {
+      "propertyKey": "hirt|tschiertschen",
+      "contactType": "email",
+      "contactValue": "info@churtourismus.ch",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.527Z",
+      "evidenceQuote": "heitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Fra"
+    },
+    {
+      "propertyKey": "hirt|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41812521818",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.527Z",
+      "evidenceQuote": "ers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Franken Euro US-D"
+    },
+    {
+      "propertyKey": "hirt|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "10111213",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.527Z",
+      "evidenceQuote": "g Bewertungen Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachse"
+    },
+    {
+      "propertyKey": "hirt|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "14151617",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.527Z",
+      "evidenceQuote": "ertungen Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3"
+    },
+    {
+      "propertyKey": "hirt|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "18192021",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.527Z",
+      "evidenceQuote": "Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9"
+    },
+    {
+      "propertyKey": "hirt|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "22232425",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.527Z",
+      "evidenceQuote": "aps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13"
+    },
+    {
+      "propertyKey": "hirt|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "26272829",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.527Z",
+      "evidenceQuote": "Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17"
+    },
+    {
+      "propertyKey": "hirt|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "797231389",
+      "role": "host",
+      "directness": "direct_host_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.528Z",
+      "evidenceQuote": "Anreise Google Maps Adresse Ferienwohnung Hirt Cécile & Pascal Hirt Enderdorf 55 7064 Tschiertschen Tel. +41 (0)79 723 13 89 Kontaktformular &raquo; Website &raquo; Auszeichnungen WiFi Haustiere erlaubt Parkplat"
+    },
+    {
+      "propertyKey": "aux losanges|tschiertschen",
+      "contactType": "email",
+      "contactValue": "info@churtourismus.ch",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.528Z",
+      "evidenceQuote": "heitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Fra"
+    },
+    {
+      "propertyKey": "aux losanges|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "+41812521818",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.528Z",
+      "evidenceQuote": "ers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser. info@churtourismus.ch +41 81 252 18 18 deutsch deutsch englisch Warenkorb Webseite Unterkünfte AGB MENÜ Webseite Unterkünfte AGB Währung vor Ort Schweizer Franken Euro US-D"
+    },
+    {
+      "propertyKey": "aux losanges|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "10111213",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.528Z",
+      "evidenceQuote": "g Bewertungen Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachse"
+    },
+    {
+      "propertyKey": "aux losanges|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "14151617",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.528Z",
+      "evidenceQuote": "ertungen Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3"
+    },
+    {
+      "propertyKey": "aux losanges|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "18192021",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.528Z",
+      "evidenceQuote": "Google Maps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9"
+    },
+    {
+      "propertyKey": "aux losanges|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "22232425",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.528Z",
+      "evidenceQuote": "aps Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13"
+    },
+    {
+      "propertyKey": "aux losanges|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "26272829",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.528Z",
+      "evidenceQuote": "Verfügbarkeit prüfen Anreise Abreise Erwachsene 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Kinder 0 1 2 3 4 Belegung öffnen Zimmer/Wohnung 1 2 3 4 5 Mögliche Belegung Zimmer/Wohnung 1 Erwachsene - 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17"
+    },
+    {
+      "propertyKey": "aux losanges|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "787116434",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.529Z",
+      "evidenceQuote": "00 Adresse Ferienhaus Aux Losanges Armin Zink Herr Armin Zink Enderdorfstrasse 33 7064 Tschiertschen Tel. +41 (0)78 711 64 34 Mobile 0787116434 Kontaktformular &raquo; Website &raquo; Auszeichnungen WiFi Parkplatz"
+    },
+    {
+      "propertyKey": "aux losanges|tschiertschen",
+      "contactType": "phone",
+      "contactValue": "0787116434",
+      "role": "owner_landlord",
+      "directness": "direct_owner_contact",
+      "roleConfidence": "explicit_text",
+      "sourceUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+      "sourceId": "chur_tourismus",
+      "observedAt": "2026-12-01T12:50:57.529Z",
+      "evidenceQuote": "us Aux Losanges Armin Zink Herr Armin Zink Enderdorfstrasse 33 7064 Tschiertschen Tel. +41 (0)78 711 64 34 Mobile 0787116434 Kontaktformular &raquo; Website &raquo; Auszeichnungen WiFi Parkplatz Kon"
+    }
+  ],
+  "benchmarkComparison": {
+    "targetCount": 28,
+    "cardCount": 11,
+    "matchedCount": 8,
+    "recall": 0.2857142857142857,
+    "matches": [
+      {
+        "benchmarkId": "tschiertschen-01",
+        "benchmarkTitle": "Ferienhaus Montalin",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-02",
+        "benchmarkTitle": "Ferienhaus Clüsbuel",
+        "matchedCardId": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+        "matchedCardTitle": "Ferienhaus Clüsbuel",
+        "matchedCardUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256",
+        "matchedCardEvidence": "Ferienhaus Clüsbuel Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienhaus Clüsbuel\n\nTschie",
+        "score": 0.6579545454545455,
+        "status": "matched"
+      },
+      {
+        "benchmarkId": "tschiertschen-03",
+        "benchmarkTitle": "Ferienwohnung Curdinätsch",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-04",
+        "benchmarkTitle": "Ferienwohnung HERTNER***",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-05",
+        "benchmarkTitle": "Ferienwohnung Jucker",
+        "matchedCardId": "https://ferienwohnung-tschiertschen.ch",
+        "matchedCardTitle": "Ihre ruhige Oase in den Alpen",
+        "matchedCardUrl": "https://ferienwohnung-tschiertschen.ch/",
+        "matchedCardEvidence": "Ferienwohnung Jucker | Gemütliche Unterkunft in Tschiertschen\n\nFERIENWOHNUNG JUCKER\nTschiertschen\n\nÜbersicht\n\nGalerie\n\nPreise\n\nBuchen\n\nDownloads\n\nJUCKER\nTschiertschen\n\nÜbersicht\n\nGalerie\n\nPreise\n\nBuchen\n\nDownloads\n\nIhre ruhige Oase in den Alpen\n\nErleben Sie den gemütlichen Charme von Tschiertschen in unserer modernen 2-Zimmer-Ferienwohnung.\n\nGemütliches Wohnen. Wunderschöne Berge.\n\nEingebettet im historischen Bergdorf Tschiertschen verbindet unsere Wohnung traditionellen Bündner Holzcharme mit modernem Komfort. Ide",
+        "score": 0.658974358974359,
+        "status": "matched"
+      },
+      {
+        "benchmarkId": "tschiertschen-06",
+        "benchmarkTitle": "Aux Losanges (Ferienhaus / старый Walserhaus)",
+        "matchedCardId": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+        "matchedCardTitle": "Ferienhaus Aux Losanges",
+        "matchedCardUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012336911262",
+        "matchedCardEvidence": "Ferienhaus Aux Losanges Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienhaus Aux Losanges",
+        "score": 0.4488888888888889,
+        "status": "matched"
+      },
+      {
+        "benchmarkId": "tschiertschen-07",
+        "benchmarkTitle": "Ferienwohnung Rufer",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-08",
+        "benchmarkTitle": "Ferienwohnung Hirt",
+        "matchedCardId": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+        "matchedCardTitle": "Ferienwohnung Hirt",
+        "matchedCardUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432317015",
+        "matchedCardEvidence": "Ferienwohnung Hirt Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienwohnung Hirt\n\nTschiert",
+        "score": 0.6579545454545455,
+        "status": "matched"
+      },
+      {
+        "benchmarkId": "tschiertschen-09",
+        "benchmarkTitle": "Ferienwohnung bim fula Stei",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-10",
+        "benchmarkTitle": "Pajüel / Engi-Willi (историческое объявление)",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-11",
+        "benchmarkTitle": "Ferienwohnung Vinzens",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-12",
+        "benchmarkTitle": "Ferienwohnung Held",
+        "matchedCardId": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+        "matchedCardTitle": "Ferienwohnung Held",
+        "matchedCardUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060",
+        "matchedCardEvidence": "Ferienwohnung Held Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienwohnung Held\n\nTschiert",
+        "score": 0.6579545454545455,
+        "status": "matched"
+      },
+      {
+        "benchmarkId": "tschiertschen-13",
+        "benchmarkTitle": "Ferienwohnung Bazar",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-14",
+        "benchmarkTitle": "Chalet Högger",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-15",
+        "benchmarkTitle": "Maiensäss Spinazmann (хозяйство Güdahof)",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-16",
+        "benchmarkTitle": "Haus Sunnegga (Tschiertschen)",
+        "matchedCardId": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+        "matchedCardTitle": "Haus Sunnegga 2x STANDARD-WOHNUNG Zufriedenstellende Infrastruktur Zweckmässige Ausstattung mit mittlerem Komfort Funktionalität im Vordergrund Solider Gesamteindruck Superior-Kate",
+        "matchedCardUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282",
+        "matchedCardEvidence": "Haus Sunnegga Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nHaus Sunnegga\n\n2x\n\nSTANDARD-WOHNU",
+        "score": 0.6612903225806451,
+        "status": "matched"
+      },
+      {
+        "benchmarkId": "tschiertschen-17",
+        "benchmarkTitle": "The Alpina Mountain Resort",
+        "matchedCardId": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+        "matchedCardTitle": "The Alpina Mountain Resort KOMFORT-WOHNUNG Ansprechende Infrastruktur in gutem Zustand Ordentliche, gepflegte Ausstattung mit gutem Komfort Wohnlicher und ansprechender Gesamteindr",
+        "matchedCardUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020016161332285",
+        "matchedCardEvidence": "The Alpina Mountain Resort Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nThe Alpina Mountain ",
+        "score": 0.6733333333333333,
+        "status": "matched"
+      },
+      {
+        "benchmarkId": "tschiertschen-18",
+        "benchmarkTitle": "Ferienwohnung Schaffert-Coray",
+        "matchedCardId": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+        "matchedCardTitle": "Ferienwohnung Schaffert-Coray",
+        "matchedCardUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020015135326802",
+        "matchedCardEvidence": "Ferienwohnung Schaffert-Coray Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienwohnung Sch",
+        "score": 0.6655555555555556,
+        "status": "matched"
+      },
+      {
+        "benchmarkId": "tschiertschen-19",
+        "benchmarkTitle": "Ob der Mühle (исторический объект)",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-20",
+        "benchmarkTitle": "Ferienwohnung Tscheppa",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-21",
+        "benchmarkTitle": "Ferienhaus Streja",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-22",
+        "benchmarkTitle": "Ferienhaus Aegerta",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-23",
+        "benchmarkTitle": "Ferienwohnung Casa Irina",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-24",
+        "benchmarkTitle": "Alte Schreinerei Aegerta",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-25",
+        "benchmarkTitle": "Ferienwohnung Uf Aegerta",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-26",
+        "benchmarkTitle": "Ferienwohnung Speranza",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-27",
+        "benchmarkTitle": "Ferienwohnung Panoramablick (Engi)",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      },
+      {
+        "benchmarkId": "tschiertschen-28",
+        "benchmarkTitle": "Ferienwohnung Panoramablick-Galerie",
+        "matchedCardId": null,
+        "matchedCardTitle": null,
+        "matchedCardUrl": null,
+        "matchedCardEvidence": null,
+        "score": 0,
+        "status": "missing"
+      }
+    ],
+    "extraCards": [
+      {
+        "id": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+        "title": "Ferienwohnung Steinbachhaus KOMFORT-WOHNUNG Ansprechende Infrastruktur in gutem Zustand Ordentliche, gepflegte Ausstattung mit gutem Komfort Wohnlicher und ansprechender Gesamteind",
+        "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012436339741",
+        "description": "Ferienwohnung Steinbachhaus Praden | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nFerienwohnung Steinbachhau"
+      },
+      {
+        "id": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+        "title": "Kurhaus Praden - Retreat, Yoga- und Gruppenhaus",
+        "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012938743143",
+        "description": "Kurhaus Praden - Retreat, Yoga- und Gruppenhaus Praden | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nKurhau"
+      },
+      {
+        "id": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+        "title": "Hotel Edelweiss",
+        "url": "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012338911978",
+        "description": "Hotel Edelweiss Tschiertschen | Tschiertschen Unterkünfte\n\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nSie verwenden einen veralteten Browser. Um Sicherheitslücken Ihres Browsers zu schließen und dessen Nutzerfreundlichkeit zu verbessern updaten Sie bitte ihren Browser.\n\ninfo@churtourismus.ch\n\n+41 81 252 18 18\n\ndeutsch\n\ndeutsch\n\nenglisch\n\nWarenkorb\n\nWebseite\n\nUnterkünfte\n\nAGB\n\nMENÜ\n\nWebseite\nUnterkünfte\nAGB\n\n\r\n\r\n\r\n\r\n\r\nWährung vor Ort \r\nSchweizer Franken \r\nEuro \r\nUS-Dollar \r\nBritische Pfund \r\n\r\n\n\r\n\n\r\n\r\n\nHotel Edelweiss\n\nTschiertschen\n"
+      }
+    ]
+  }
+}
