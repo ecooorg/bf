@@ -191,6 +191,18 @@
       "lastCheckedAt": "2026-12-01T21:46:29.376Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9ff72cba85e5d703",
+      "localityId": "praden",
+      "name": "Aktivitäten",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/publikationen",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T21:47:40.292Z",
+      "lastCheckedAt": "2026-12-01T21:47:40.292Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
