@@ -4004,10 +4004,14 @@
       "title": "File:Waldhaus Flims, Jugendstilhalle.jpg | Public domain | Waldhaus Flims: Jugendstilhalle",
       "url": "https://commons.wikimedia.org/wiki/File:Waldhaus_Flims,_Jugendstilhalle.jpg",
       "period": "Discovered as a linked public archive/document from Wikimedia Commons media search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Public domain",
-      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json"
+      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T22:23:17.978Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-e8b8a83ff9582424",
@@ -16944,7 +16948,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:23:08.579Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:23:17.978Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
