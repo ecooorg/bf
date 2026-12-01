@@ -1147,6 +1147,18 @@
       "lastCheckedAt": "2026-12-01T21:46:54.990Z",
       "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6aa11e8de8fc2f3a",
+      "localityId": "tschiertschen",
+      "name": "ETH Library e-periodica — Tschiertschen full-text search",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=Tschiertschen",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-01T21:48:27.772Z",
+      "lastCheckedAt": "2026-12-01T21:48:27.772Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
