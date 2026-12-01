@@ -1559,6 +1559,18 @@
       "lastCheckedAt": "2026-12-01T23:58:11.273Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a4197f993e49ca98",
+      "localityId": "chur",
+      "name": "Politik",
+      "canonicalUrl": "https://www.chur.ch/index.php/politikuebriges",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:58:48.980Z",
+      "lastCheckedAt": "2026-12-01T23:58:48.980Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
