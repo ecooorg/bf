@@ -1723,6 +1723,18 @@
       "lastCheckedAt": "2026-12-01T22:34:12.373Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-849c04d47fe053a8",
+      "localityId": "tschiertschen",
+      "name": "Jahresrechnung Skiliftanlagen Tschiertschen AG Tschiertschen : Skiliftanlagen Tschiertschen AG Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 703 ( Bei der B",
+      "canonicalUrl": "https://swisscollections.ch/Record/991002995259705501?sid=268671512",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T22:34:47.775Z",
+      "lastCheckedAt": "2026-12-01T22:34:47.775Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

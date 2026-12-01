@@ -10361,10 +10361,15 @@
       "title": "Jahresrechnung Skiliftanlagen Tschiertschen AG Tschiertschen : Skiliftanlagen Tschiertschen AG Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 703 ( Bei der B",
       "url": "https://swisscollections.ch/Record/991002995259705501?sid=268671512",
       "period": "Discovered as a linked public archive/document from Swisscollections national library/archive catalogue search: Tschiertschen",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen&type=AllFields&limit=50"
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen&type=AllFields&limit=50",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:34:47.775Z",
+      "finalUrl": "https://swisscollections.ch/Record/991002995259705501?sid=268671512",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:34:47.775Z"
     },
     {
       "recordId": "src-24eb18d727f048a7",
@@ -20512,7 +20517,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:34:38.971Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:34:47.775Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
