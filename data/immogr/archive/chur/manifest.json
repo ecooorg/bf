@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-01T21:39:45.460Z",
+  "updatedAt": "2026-12-01T21:42:05.882Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -75,11 +75,19 @@
       "status": "partially_collected",
       "sourceCount": 1,
       "documentCount": 1
+    },
+    {
+      "id": "openalex_discovery",
+      "label": "openalex_discovery",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
     }
   ],
   "totals": {
-    "sources": 13,
-    "documents": 13,
+    "sources": 14,
+    "documents": 14,
     "pages": 2,
     "entries": 0,
     "propertyRecords": 0

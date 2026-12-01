@@ -155,6 +155,18 @@
       "lastCheckedAt": "2026-12-01T21:39:45.460Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-83441d9ec3fa98cb",
+      "localityId": "chur",
+      "name": "OpenAlex research catalogue search: Chur",
+      "canonicalUrl": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20",
+      "canonicalDomain": "api.openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T21:42:05.882Z",
+      "lastCheckedAt": "2026-12-01T21:42:05.882Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
