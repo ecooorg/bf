@@ -503,6 +503,18 @@
       "lastCheckedAt": "2026-12-01T22:08:25.676Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1afa6b39168abc98",
+      "localityId": "praden",
+      "name": "Internet Archive: Thairath Cho Praden 14 Aug 2017",
+      "canonicalUrl": "https://archive.org/details/ThairathChoPraden14Aug2017",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T22:09:31.259Z",
+      "lastCheckedAt": "2026-12-01T22:09:31.259Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
