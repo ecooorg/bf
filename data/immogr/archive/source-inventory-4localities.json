@@ -5331,10 +5331,15 @@
       "title": "Research catalogue: Fuchs, Karin: Baden und Trinken in den Bergen. Heilquellen in Graubünden 16. bis 19. Jahrhundert, herausgegeben vom Institut für Kulturforschung Graubünden. Baden, Hier und Jetzt, 2019. 232 S. Ill. CHF 59.–. ISBN 978-3-03919-496-4",
       "url": "https://openalex.org/W3142654323",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:55:56.379Z",
+      "finalUrl": "https://openalex.org/works/W3142654323",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:55:56.379Z"
     },
     {
       "recordId": "src-17b02ee887ee9a1b",
@@ -30755,7 +30760,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:55:47.674Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:55:56.379Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

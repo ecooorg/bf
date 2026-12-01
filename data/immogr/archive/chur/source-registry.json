@@ -1055,6 +1055,18 @@
       "lastCheckedAt": "2026-12-01T22:54:47.175Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-79b2ac3b8b7979d2",
+      "localityId": "chur",
+      "name": "Research catalogue: Fuchs, Karin: Baden und Trinken in den Bergen. Heilquellen in Graubünden 16. bis 19. Jahrhundert, herausgegeben vom Institut für Kulturforschung Graubünden. Baden, Hier und Jetzt, 2019. 232 S. Ill. CHF 59.–. ISBN 978-3-03919-496-4",
+      "canonicalUrl": "https://openalex.org/W3142654323",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T22:55:56.379Z",
+      "lastCheckedAt": "2026-12-01T22:55:56.379Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
