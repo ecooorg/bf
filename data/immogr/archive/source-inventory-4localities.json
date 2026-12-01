@@ -10536,10 +10536,15 @@
       "title": "Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz 2024 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&#039;56&q",
       "url": "https://swisscollections.ch/Record/KBTG877257?sid=268671512",
       "period": "Discovered as a linked public archive/document from Swisscollections national library/archive catalogue search: Tschiertschen",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen&type=AllFields&limit=50"
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen&type=AllFields&limit=50",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:39:02.782Z",
+      "finalUrl": "https://swisscollections.ch/Record/KBTG877257?sid=268671512",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:39:02.782Z"
     },
     {
       "recordId": "src-26cd79a60d1d0641",
@@ -22962,7 +22967,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:38:54.672Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:39:02.782Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
