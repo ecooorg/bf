@@ -6749,10 +6749,10 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.chur.ch/index.php/archiv",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-01T23:29:03.186Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-01T23:34:14.378Z",
       "lastError": "The operation was aborted due to timeout",
-      "nextAttemptAt": "2026-12-01T23:34:12.279Z",
+      "nextAttemptAt": "2026-12-01T23:44:23.385Z",
       "failureClass": "transient"
     },
     {
@@ -49284,7 +49284,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:34:05.280Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:34:14.378Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
