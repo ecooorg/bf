@@ -2,7 +2,8 @@
 
 ## Owner Prospects and Tschiertschen benchmark (D-IMMOGR-044 to 047) — status 2026-11-30
 - **In source (OBSERVED in code):** standalone source-first crawler; independent seed registry; post-run benchmark comparison; PDF text extraction; legacy endpoints return 410.
-- **P132.6 IMPLEMENTED / LIVE YIELD NOT_RUN:** same-route catalogue pagination, detail-first queue ordering, bounded 5,000-URL checkpoints and same-locality continuation on the next user search; card-admission logic unchanged.
+- **P132.6 IMPLEMENTED / LIVE YIELD OBSERVED:** pagination and queue expansion discovered 3,249 links; the 2026-12-01 06:26 run fetched 108/120 pages, produced 13 cards, matched 11/28 benchmark labels and left 3,144 URLs pending. Continuation was not durable because the archive write to `main` triggered Render auto-deploy and the next run did not resume.
+- **P132.7 CODE COMMITTED / VALIDATION PENDING:** cumulative saved cards, durable locality queue/visited state on `immogr-data`, seven-day seed refresh, and 160-page bounded user-triggered continuation. Exact-commit CI/deploy and next live continuation remain pending.
 - **OPEN (Owner-approved by D-IMMOGR-047):** `origin` labels on seeds; per-identity report categories (independent / benchmark-derived / not found / historical-only / commercial); owner, contact and owner-type fields on prospect cards; manual review list for live objects outside the 28; enrichment of reference data from fetched pages; second-locality generalization check.
 - **NOT_RUN:** live benchmark run on the exact deployed commit. No benchmark-completion claim until then.
 

@@ -58,6 +58,9 @@ The Owner may keep local page or screenshot copies and process them with local t
 
 Migration `040_immogr_listing_dedup_freshness.sql` adds `dedup_key`, `last_checked_at` and `availability_state` (`unknown`, `observed`, `unavailable`) and aligns database constraints with the current evidence/qualification vocabulary. Listings not successfully checked in the last seven days are stale and are queued for bounded rechecks on subsequent searches. Confirmed HTTP 404/410 marks a single-source listing unavailable; 403, 429, robots denial and transient errors do not.
 
+## Source-first cumulative state (D-IMMOGR-048)
+The source-first catalogue is locality-scoped and cumulative. Each immutable run retains its own fetched cards and observations; a separate state snapshot retains accumulated cards, canonical visited URLs, pending URL queue, last completed run and seed-refresh timestamp. Cards merge by canonical detail URL and preserve source URLs plus first/last-seen provenance. Pending URLs resume on the next user-initiated search; seed pages refresh after seven days. State and run archives live on the GitHub `immogr-data` branch, not Render's ephemeral filesystem or auto-deploying `main` branch.
+
 ## UI layout diagnostics
 immogr_ui_snapshots stores one bounded JSON layout snapshot per search run (run_id is both primary key and foreign key to immogr_runs). The payload records browser viewport/device metrics, scroll and overflow, selected filters, expanded UI sections, and visible card geometry. It excludes raw HTML, page text and contact values. The row is deleted only with its parent run; snapshots are available through authenticated run-scoped API endpoints.
 

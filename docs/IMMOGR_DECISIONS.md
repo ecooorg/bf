@@ -218,6 +218,10 @@ Acceptance is measured against the 28 benchmark identities by fresh discovery pr
 
 > **Correction (D-IMMOGR-047):** "uses only the 28-object benchmark source manifest" is inaccurate against the code (`server/immogr/index.ts` loads `tschiertschen-source-seeds.json`; benchmark titles/URLs are loaded for evaluation only). PDF sources are text-extracted with a bounded extractor; unreadable PDFs are reported as unsupported.
 
+## D-IMMOGR-048 — Cumulative source-first catalogue and resumable search (2026-12-01)
+
+**Owner decision:** A new search for the same locality continues the prior public-source crawl instead of restarting from the original seeds. Previously fetched cards remain visible as saved discoveries; new cards merge by canonical detail URL and retain first-seen, last-seen, source URL and run provenance. Visited seed URLs are skipped for seven days, pending URLs resume first, and seed pages refresh after seven days. Each run remains separately archived. Persist locality state and immutable run history on the non-deploying GitHub `immogr-data` branch so search archival cannot trigger a Render deployment. No provider credits or paid plans are authorized. This supersedes the D-IMMOGR-046/047 current-run-only foreground display restriction; public access, robots, SSRF and benchmark integrity remain unchanged.
+
 ## D-IMMOGR-047 — Product purpose, two result surfaces and benchmark integrity (2026-11-30)
 
 **Owner statement.** The 28 objects in `data/tschiertschen_rentals.md` are the original target list of valuable results. The Owner's goal is to persuade owners who rent accommodation short-term to offer it on long-term leases. This clarifies D-IMMOGR-002, D-IMMOGR-008, D-IMMOGR-044 and D-IMMOGR-045; it does not change any access, security or evidence boundary.

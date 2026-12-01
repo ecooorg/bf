@@ -6,7 +6,8 @@ ImmoFinder and its legacy qualification search are retired. ImmoGR is a single s
 
 - Search starts from the independent locality/source seed registry, not from benchmark object URLs/titles.
 - Registered public catalogue/search pages are fetched live and their links expanded to individual property pages. Explicit same-route pagination is followed after discovered property-detail URLs; sort, language and generic navigation variants are excluded.
-- Pending discovered URLs are checkpointed (maximum 5,000) and resumed only by a later user-initiated search for the same locality.
+- Pending discovered URLs are checkpointed (maximum 5,000) on the durable `immogr-data` branch and resumed by the next user-initiated search for the same locality; visited seeds are skipped for seven days and refreshed thereafter.
+- Previously fetched cards remain visible across runs and merge by canonical detail URL; new cards retain source/run provenance. A run never erases the cumulative locality catalogue.
 - Public search-result pages and public source directories may be used as seeds.
 - Respect public access policy, robots.txt, SSRF protections, redirect bounds, timeouts, byte limits and pacing.
 - Never inject benchmark targets into cards or search results. A crawl seed that is a benchmark object's own page must carry `origin: benchmark_derived` and is reported separately (D-IMMOGR-047).
