@@ -2906,10 +2906,15 @@
       "title": "Fotos Stadtarchiv Chur",
       "url": "https://www.chur.ch/geschichtechur/85609",
       "period": "Discovered as a linked public archive/document from Official Chur history/Archive pearls/maps index",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/geschichtechur"
+      "discoveredFrom": "https://www.chur.ch/geschichtechur",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:04:48.576Z",
+      "finalUrl": "https://www.chur.ch/geschichtechur/85609",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:04:48.576Z"
     },
     {
       "recordId": "src-b5cd88f6c632618e",
@@ -10859,7 +10864,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:04:39.673Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:04:48.576Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
