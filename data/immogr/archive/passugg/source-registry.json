@@ -1067,6 +1067,18 @@
       "lastCheckedAt": "2026-12-01T22:52:12.576Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f544980a3cb4d09a",
+      "localityId": "passugg",
+      "name": "Schweizerisches Handelsamtsblatt = Feuille officielle suisse du commerce = Foglio ufficiale svizzero di commercio 203",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:journal=sha-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:52:51.072Z",
+      "lastCheckedAt": "2026-12-01T22:52:51.072Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
