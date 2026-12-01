@@ -802,6 +802,18 @@
       "rightsStatus": "Rights statement not present in catalogue result; reproduction permission review pending",
       "status": "metadata_only",
       "notes": "Museum catalogue record H1993.799: Ansichtskarte Tschiertschen, Pension Brüesch; alternative title 'Tschiertschen (1351 m ü. M.) Pension Brüesch Tschiertschen'; dated 1915–1925; technique Lichtdruck; material half-cardboard; image/text postcard, held by Rätisches Museum. Reproduction rights not stated in public record and require review."
+    },
+    {
+      "sourceId": "src-d1dd066281230f0a",
+      "localityId": "tschiertschen",
+      "name": "Dorfverein local history downloads (Tschiertschen and Praden)",
+      "canonicalUrl": "https://www.dorfverein-tschiertschen.ch/dorf_infos/dorfgeschichte_tschiertschen",
+      "canonicalDomain": "www.dorfverein-tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T17:22:52.075Z",
+      "lastCheckedAt": "2026-12-01T17:22:52.075Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
