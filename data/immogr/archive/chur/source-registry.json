@@ -1211,6 +1211,18 @@
       "lastCheckedAt": "2026-12-01T23:05:46.674Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-eb11883aa853ef73",
+      "localityId": "chur",
+      "name": "Polizei und Feuerwehr",
+      "canonicalUrl": "https://www.chur.ch/index.php/polizeifeuerwehrnews",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:06:46.478Z",
+      "lastCheckedAt": "2026-12-01T23:06:46.478Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

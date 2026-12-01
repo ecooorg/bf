@@ -5846,10 +5846,15 @@
       "title": "Polizei und Feuerwehr",
       "url": "https://www.chur.ch/index.php/polizeifeuerwehrnews",
       "period": "Discovered as a linked public archive/document from Fotoalben",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/fotoalbum"
+      "discoveredFrom": "https://www.chur.ch/index.php/fotoalbum",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:06:46.478Z",
+      "finalUrl": "https://www.chur.ch/index.php/polizeieinsatzberichte",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:06:46.478Z"
     },
     {
       "recordId": "src-6474d2a824c6da9d",
@@ -36627,7 +36632,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:06:37.775Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:06:46.478Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
