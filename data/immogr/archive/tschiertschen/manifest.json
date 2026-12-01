@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T15:52:00Z",
+  "updatedAt": "2026-12-01T15:58:00Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -26,8 +26,8 @@
       "label": "Municipal and tourist-office archives",
       "priority": 1,
       "status": "sources_discovered",
-      "sourceCount": 4,
-      "documentCount": 4,
+      "sourceCount": 3,
+      "documentCount": 3,
       "note": "Brochure index, Guest ABC and history index identified; issue downloads not enumerated."
     },
     {
@@ -88,10 +88,10 @@
       "id": "current_tourism_catalogues",
       "label": "Current tourism accommodation catalogues",
       "priority": 4,
-      "status": "sources_discovered",
+      "status": "partially_collected",
       "sourceCount": 1,
       "documentCount": 1,
-      "note": "Current directory noted as supporting source only, not used for candidate discovery."
+      "note": "Index showed 32 current results; 10 names matched 11 historical candidates and were selectively cross-checked; current directory is corroboration, not discovery seed."
     },
     {
       "id": "supporting_property_sources",
@@ -113,8 +113,8 @@
     }
   ],
   "totals": {
-    "sources": 17,
-    "documents": 17,
+    "sources": 18,
+    "documents": 18,
     "pages": 0,
     "entries": 31,
     "propertyRecords": 31
@@ -140,7 +140,8 @@
       "Candidate properties and contact roles are provisional; rental unit addresses and owner identity not verified.",
       "2GB project archive budget is a policy target only; storage measurement/enforcement not implemented.",
       "OCR text expanded with historic contacts and contact postal addresses. Sunnegga is one directory entry listing two apartment units, so 31 provisional unit candidates. Original verification pending.",
-      "Additional 2003 historical statistics, 2008/09 merger report, 1956 Hotel Pension Jäger advertisement, 1992 tourism-concept reference and 2017 village-history PDF identified. Context sources only; not property seeds."
+      "Additional 2003 historical statistics, 2008/09 merger report, 1956 Hotel Pension Jäger advertisement, 1992 tourism-concept reference and 2017 village-history PDF identified. Context sources only; not property seeds.",
+      "Selective current tourism directory corroboration: 10 named matches for 11 unit candidates (Sunnegga 2x), current addresses/contacts captured with retrieval date. Current listings do not establish legal ownership or availability."
     ]
   }
 }

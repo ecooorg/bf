@@ -1,3 +1,8 @@
+## P132.7t — Historical/current listing cross-check (2026-12-01)
+
+- **CHANGE:** Archive expanded to 18 source/document records. Current Chur Tourism listing index showed 32 results; 10 named matches yielded 11 unit cross-checks (Sunnegga 2 apartments). Current rental addresses and public contacts captured for 10 of the 11 units; Tscheppa street address not shown. UI labels historical-only candidates versus historic/current corroboration.
+- **LIMITS:** Current directory is supporting corroboration, not discovery seed; it does not prove legal ownership or availability. Original 2015/16 catalogue remains unverified. 20 of 31 candidates still historic-only; 44 locality archives empty. CI/deploy for this batch pending.
+
 ## P132.7s — Status documentation and measured archive size (2026-12-01)
 
 - **CHANGE:** Refresh archive storage/architecture status to 17 sources/documents, 31 provisional candidates, 45 locality index, and measured archive size 109,395 bytes. CI budget/schema gate implemented. Explicitly note the full Git history is not measured and collector/OCR/44 locality coverage remain outstanding.

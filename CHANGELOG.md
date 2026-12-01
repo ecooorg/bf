@@ -1,3 +1,6 @@
+## C132 — P132.7t: current-directory cross-checks and status labels (2026-12-01)
+- Add Chur Tourism current directory as supporting source; cross-check 11 historical candidates against current listings (including two Sunnegga units). Capture current rental addresses/contacts while preserving historical contact data. Label cross-checked cards separately; legal owner remains unverified.
+
 ## C132 — P132.7s: update archive status documentation (2026-12-01)
 - Document the 17-source/17-document, 31-candidate Tschiertschen archive, 45-locality index, 109,395-byte measurement, CI budget gate, and outstanding collector/OCR/44-locality coverage gaps.
 

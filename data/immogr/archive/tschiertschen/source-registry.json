@@ -214,6 +214,18 @@
       "retrievedAt": "2026-12-01T15:52:00Z",
       "discoveryStatus": "discovered",
       "notes": "Official historical PDF with hotel/pension/tourism history; source linked but full document not stored."
+    },
+    {
+      "sourceId": "src-tsch-current-directory",
+      "localityId": "tschiertschen",
+      "sourceFamily": "current_tourism_catalogues",
+      "title": "Chur Tourismus — current accommodation directory for Tschiertschen",
+      "publisher": "Chur Tourismus / Graubünden Ferien accommodation platform",
+      "url": "https://shop.churtourismus.ch/Tschiertschen/ukv",
+      "sourceType": "current_public_accommodation_directory",
+      "retrievedAt": "2026-12-01T15:58:00Z",
+      "discoveryStatus": "discovered",
+      "notes": "Directory index showed 32 current results. Only matches to the 2015/16 historical candidates were selectively extracted as corroboration; it is not used as the historical property discovery seed."
     }
   ]
 }

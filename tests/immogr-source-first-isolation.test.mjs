@@ -17,11 +17,11 @@ test('ImmoGR button searches only the checked-in locality archive', async () => 
  assert.match(server,/registerImmoGRRoutes\(app, \{ appAuthEnabled: APP_AUTH_ENABLED, authenticated \}\)/); assert.doesNotMatch(server,/runImmoGRProviderSearch/);
  assert.equal(manifest.localityId,'tschiertschen'); assert.equal(manifest.completeness.complete,false);
  assert.equal(manifest.totals.sources,17); assert.equal(manifest.totals.documents,17);
- assert.ok(properties.every(p=>p.status==='provisional_historical_candidate'));
- assert.match(ui,/Исторический кандидат · не проверен/);
+ assert.equal(properties.filter(p=>p.status==='cross_checked_historical_current').length,11); assert.equal(properties.filter(p=>p.status==='provisional_historical_candidate').length,20);
+ assert.match(ui,/Исторический кандидат · не проверен/); assert.match(ui,/Историческая и текущая запись · владелец не подтверждён/);
  assert.ok(manifest.sourceFamilies.some(f=>f.status==='partially_collected' || f.status==='sources_discovered'));
  assert.equal(manifest.totals.propertyRecords,31); assert.equal(properties.length,31);
- assert.equal(manifest.totals.sources,17); assert.equal(manifest.totals.documents,17); assert.equal(documents.length,17); assert.equal(manifest.totals.entries,31);
+ assert.equal(manifest.totals.sources,18); assert.equal(manifest.totals.documents,18); assert.equal(documents.length,18); assert.equal(manifest.totals.entries,31);
  assert.ok(properties.every(p=>p.localityId==='tschiertschen' && p.evidence?.length && p.evidence[0].sourceId));
  assert.ok(documents.some(d=>d.documentId==='doc-tsch-2015-directory' && d.title?.includes('Unterkunftsbroschüre') && d.extractedText?.includes('SOURCE:')));
 });
