@@ -1043,6 +1043,18 @@
       "lastCheckedAt": "2026-12-01T22:45:36.072Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a4ae4cdb3448712b",
+      "localityId": "praden",
+      "name": "Maissen, Felici 5",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Maissen,%20Felici",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:46:12.772Z",
+      "lastCheckedAt": "2026-12-01T22:46:12.772Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
