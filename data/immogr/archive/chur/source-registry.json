@@ -1307,6 +1307,18 @@
       "lastCheckedAt": "2026-12-01T23:11:58.379Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-dc89060101c7abdd",
+      "localityId": "chur",
+      "name": "WebCam",
+      "canonicalUrl": "https://www.chur.ch/index.php/webcamextern",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:12:39.174Z",
+      "lastCheckedAt": "2026-12-01T23:12:39.174Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
