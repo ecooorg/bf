@@ -635,6 +635,18 @@
       "lastCheckedAt": "2026-12-01T22:16:26.087Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-f72a0526ede86618",
+      "localityId": "praden",
+      "name": "Research catalogue: Peer Review #3 of \"Bacterial microbiota composition of Ixodes ricinus ticks: the role of environmental variation, tick characteristics and microbial interactions (v0.1)\"",
+      "canonicalUrl": "https://openalex.org/W2998456993",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T22:16:57.477Z",
+      "lastCheckedAt": "2026-12-01T22:16:57.477Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
