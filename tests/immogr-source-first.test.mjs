@@ -47,7 +47,7 @@ test('standalone crawler builds cards only from live fetched page content, never
   assert.equal(report.observations.find((item) => item.status === 'unsupported').reason, 'pdf_text_extraction_not_enabled');
 });
 
-test('catalogue pages expand to actual same-host detail pages and paginate without old extractor', async () => {
+test('catalogue pages expand to actual same-host detail pages without old extractor and without fetching result variants', async () => {
   const seen = [];
   const targets = [{
     benchmarkId: 'sample-catalogue',
@@ -66,7 +66,7 @@ test('catalogue pages expand to actual same-host detail pages and paginate witho
     },
   });
   assert.ok(seen.some((url) => url.includes('/ukv/house/1')));
-  assert.ok(seen.some((url) => url.includes('page=2')));
+  assert.ok(!seen.some((url) => url.includes('page=2')), 'result-page variants carry no new properties');
   assert.equal(report.cards.length, 1);
   assert.equal(report.cards[0].title, 'Ferienhaus Alpenblick');
 });
@@ -193,4 +193,44 @@ test('runtime seed registry is independent and contains catalogue/search entry p
   assert.ok(seeds.seeds.some(source => /duckduckgo/i.test(source.url)));
   assert.equal(seeds.seeds.some(source => benchmarkUrls.has(source.url)), false);
   assert.equal(seeds.policy.benchmarkTargetsNotRuntimeInputs, true);
+});
+
+const SHOP_PAGE = (url, html) => ({ ok: true, page: { requestedUrl: url, finalUrl: url, statusCode: 200, contentType: 'text/html', fetchedAt: '2026-12-01T00:00:00.000Z', html, bytes: html.length, contentFingerprint: 'test', redirectCount: 0, retrievalMethod: 'direct_http' } });
+
+test('regression 2026-12-01: a /ukv/house/ detail page with several links and the locality name becomes a card, not a catalogue', async () => {
+  const seen = [];
+  const detailHtml = '<html><head><title>Ferienwohnung Hirt</title></head><body><h1>Ferienwohnung Hirt</h1><p>Unterkünfte in Tschiertschen. 4.5 Zimmer. CHF 150 pro Nacht. Chur Tourismus, 7000 Chur.</p>'
+    + '<a href="/Tschiertschen/ukv/contact/TDS1">Kontakt</a><a href="/Tschiertschen/ukv/result/?page=2">Weitere Unterkünfte</a><a href="/Tschiertschen/ukv/house/TDS2">Ferienhaus Montalin</a><a href="/Tschiertschen/ukv/search?lang=en">Suche</a></body></html>';
+  const report = await crawlRegisteredSources([{ benchmarkId: 'x', benchmarkTitle: 'Tschiertschen', sourceUrls: [{ label: 'detail', url: 'https://shop.example/Tschiertschen/ukv/house/TDS1', sourceId: 'shop', format: 'html' }] }], {
+    fetchPage: async (url) => { seen.push(url); return SHOP_PAGE(url, detailHtml); },
+  });
+  assert.equal(report.cards.length, 1, 'the detail page produces a card');
+  assert.equal(report.cards[0].title, 'Ferienwohnung Hirt');
+  assert.equal(report.cards[0].rooms, 4.5);
+  assert.equal(report.observations[0].cardCreated, true);
+  assert.equal(report.summary.cataloguesExpanded, 0, 'a detail page is never counted or expanded as a catalogue');
+  assert.deepEqual(seen, ['https://shop.example/Tschiertschen/ukv/house/TDS1'], 'links on a detail page are not followed');
+});
+
+test('regression 2026-12-01: property detail links are fetched before other discovered links and variants are skipped', async () => {
+  const seen = [];
+  const catalogue = '<html><head><title>Tschiertschen Unterkünfte</title></head><body>'
+    + '<a href="/Tschiertschen/ukv/contact/A">k</a><a href="/Tschiertschen/ukv/result/?map=1">m</a><a href="/Tschiertschen/ukv/ukv_result_order/5">o</a>'
+    + '<a href="https://owner.example/ferienwohnung-tschiertschen">Ferienwohnung Tschiertschen</a>'
+    + '<a href="/Tschiertschen/ukv/house/TDS9">Ferienhaus Neun</a></body></html>';
+  await crawlRegisteredSources([{ benchmarkId: 'x', benchmarkTitle: 'Tschiertschen', sourceUrls: [{ label: 'cat', url: 'https://shop.example/Tschiertschen/ukv/search?globalReset=1', sourceId: 'shop', format: 'html' }] }], {
+    concurrency: 1,
+    fetchPage: async (url) => { seen.push(url); return SHOP_PAGE(url, url.includes('/house/') ? '<html><head><title>Ferienhaus Neun</title></head><body><h1>Ferienhaus Neun</h1><p>Tschiertschen</p></body></html>' : catalogue); },
+  });
+  assert.equal(seen[1], 'https://shop.example/Tschiertschen/ukv/house/TDS9', 'detail page comes right after the catalogue');
+  assert.ok(!seen.some((u) => /contact|map=1|ukv_result_order/.test(u)));
+});
+
+test('regression 2026-12-01: platform index pages such as an Airbnb stays list do not become accommodation cards', async () => {
+  const html = '<html><head><title>Vacation rentals in Tschiertschen</title></head><body><h1>Vacation rentals in Tschiertschen</h1><p>Ferienunterkünfte in Tschiertschen-Praden. 2 rooms.</p></body></html>';
+  const report = await crawlRegisteredSources([{ benchmarkId: 'x', benchmarkTitle: 'Tschiertschen', sourceUrls: [{ label: 'search', url: 'https://www.airbnb.com/tschiertschen-chur-switzerland/stays', sourceId: 'web_search_html', format: 'html' }] }], {
+    fetchPage: async (url) => SHOP_PAGE(url, html),
+  });
+  assert.equal(report.cards.length, 0);
+  assert.equal(report.observations[0].reason, 'aggregator_index_page_no_card');
 });
