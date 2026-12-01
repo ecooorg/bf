@@ -119,6 +119,18 @@
       "lastCheckedAt": "2026-12-01T21:38:34.204Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-778493ab9be4651b",
+      "localityId": "praden",
+      "name": "Internet Archive catalogue search: Praden",
+      "canonicalUrl": "https://archive.org/advancedsearch.php?q=title%3A%22Praden%22%20OR%20description%3A%22Praden%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=mediatype&rows=25&page=1&output=json",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T21:39:03.777Z",
+      "lastCheckedAt": "2026-12-01T21:39:03.777Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
