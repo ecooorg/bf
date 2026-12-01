@@ -4930,10 +4930,15 @@
       "title": "Research catalogue: Tick range expansion to higher elevations: does Borrelia burgdorferi sensu lato facilitate the colonisation of marginal habitats?",
       "url": "https://openalex.org/W4293194920",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Praden",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Praden%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Praden%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:15:51.578Z",
+      "finalUrl": "https://openalex.org/works/W4293194920",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-01T22:15:51.578Z"
     },
     {
       "recordId": "src-4151a69a2466655c",
@@ -15081,7 +15086,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T22:15:42.977Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T22:15:51.578Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
