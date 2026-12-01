@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:24:22.104Z",
-  "updatedAt": "2026-12-01T21:39:11.474Z",
+  "updatedAt": "2026-12-01T21:39:34.779Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -75,11 +75,19 @@
       "status": "partially_collected",
       "sourceCount": 1,
       "documentCount": 1
+    },
+    {
+      "id": "wayback_discovery",
+      "label": "wayback_discovery",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
     }
   ],
   "totals": {
-    "sources": 9,
-    "documents": 9,
+    "sources": 10,
+    "documents": 10,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0

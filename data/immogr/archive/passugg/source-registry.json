@@ -107,6 +107,18 @@
       "lastCheckedAt": "2026-12-01T21:39:11.474Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f974fdd35cf51a0d",
+      "localityId": "passugg",
+      "name": "Wayback Machine public snapshot index: Passugg",
+      "canonicalUrl": "https://web.archive.org/cdx/search/cdx?url=passugg*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=urlkey&limit=100",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-01T21:39:34.779Z",
+      "lastCheckedAt": "2026-12-01T21:39:34.779Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }
