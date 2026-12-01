@@ -207,16 +207,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     res.setHeader('Cache-Control', 'no-store');
     try {
       const seeds: Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}> = [];
-      // Generate independent historical/local discovery queries from the selected locality.
-      // No existing property lists, benchmark names, portal inventories or saved cards are used.
+      // Historical source families are primary discovery targets, not supplementary checks.
       const profile = createImmoGRLocalityProfile(locality, {
         excludedLocalities: IMMOGR_LOCALITIES.filter(item => item.id !== localityId).map(item => item.name),
         researchStartYear: localityId === 'tschiertschen' ? 2006 : new Date().getFullYear() - 20,
         researchEndYear: new Date().getFullYear(),
       });
       seeds.push(...buildHistoricalSourceDiscoverySeeds(profile));
-      const runtimeSeeds: RegisteredTarget[] = seeds.map|'pdf'}> = [];
-      // The Tschiertschen catalogue registry remains a locality-specific source collection.
+      // Retain verified locality-specific source directories as independent source candidates.
       if (localityId === 'tschiertschen') {
         const seedPath = path.resolve(process.cwd(), 'config/immogr/tschiertschen-source-seeds.json');
         const seedRegistry = JSON.parse(readFileSync(seedPath, 'utf8')) as { schemaVersion: number; seeds: Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}> };
@@ -224,15 +222,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
           return res.status(503).json({ success: false, code: 'SOURCE_REGISTRY_INVALID', error: 'The independent source registry is invalid.' });
         }
         seeds.push(...seedRegistry.seeds);
-      } else {
-        const encoded = encodeURIComponent(locality.name);
-        const searchTerms = ['Ferienwohnung', 'Ferienhaus mieten', 'Unterkunft privat', 'Wohnung mieten'];
-        seeds.push({ label: 'Chur Tourismus — ' + locality.name, url: 'https://shop.churtourismus.ch/' + encoded + '/ukv/search?globalReset=1', sourceId: 'chur_tourismus', format: 'html' });
-        for (const term of searchTerms) seeds.push({ label: 'Web search — ' + locality.name + ' ' + term, url: 'https://html.duckduckgo.com/html/?q=' + encodeURIComponent(locality.name + ' Graubünden ' + term), sourceId: 'web_search_html', format: 'html' });
-        seeds.push({ label: 'Graubünden tourism search — ' + locality.name, url: 'https://www.graubuenden.ch/en/search?search=' + encoded, sourceId: 'graubuenden_tourism', format: 'html' });
       }
       const runtimeSeeds: RegisteredTarget[] = seeds.map((seed, index) => ({
-        benchmarkId: 'source-seed-' + index, benchmarkTitle: locality.name + ' source seed', locality: locality.name, localityAliases: [], excludedLocalities: IMMOGR_LOCALITIES.filter(item => item.id !== localityId).map(item => item.name), sourceUrls: [seed],
+        benchmarkId: 'source-seed-' + index,
+        benchmarkTitle: locality.name + ' source seed',
+        locality: locality.name,
+        localityAliases: profile.aliases,
+        excludedLocalities: profile.excludedLocalities,
+        sourceUrls: [seed],
       }));
       const previousRun = await readLatestImmoGRRunFromGitHub() || await readLatestImmoGRRun();
       const sameLocality = previousRun?.localityId === localityId;
