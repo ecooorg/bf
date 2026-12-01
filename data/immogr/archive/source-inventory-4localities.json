@@ -10462,10 +10462,15 @@
       "title": "Data Archiving and Networked Services (DANS)",
       "url": "https://openalex.org/sources/S4306401843",
       "period": "Discovered as a linked public archive/document from Research catalogue: Italian: The Italian language in education in Switzerland",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://openalex.org/W3011414346"
+      "discoveredFrom": "https://openalex.org/W3011414346",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:53:25.879Z",
+      "finalUrl": "https://openalex.org/sources/S4306401843",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:53:25.879Z"
     },
     {
       "recordId": "src-58c9fee61c90142e",
@@ -56867,6 +56872,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=ann-001"
+    },
+    {
+      "recordId": "src-8264554a39eac31e",
+      "sourceId": "src-8264554a39eac31e",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+      "url": "https://openalex.org/works/W3118615836",
+      "period": "Discovered as a linked public archive/document from Data Archiving and Networked Services (DANS)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/sources/S4306401843"
+    },
+    {
+      "recordId": "src-ce55a270f4000725",
+      "sourceId": "src-ce55a270f4000725",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "The European Organization for Research and Treatment of Cancer QLQ-C30: A Quality-of-Life Instrument for Use in International Clinical Trials in Oncology",
+      "url": "https://openalex.org/works/W2167571044",
+      "period": "Discovered as a linked public archive/document from Data Archiving and Networked Services (DANS)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/sources/S4306401843"
+    },
+    {
+      "recordId": "src-514445cee6f24415",
+      "sourceId": "src-514445cee6f24415",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews",
+      "url": "https://openalex.org/works/W3123893780",
+      "period": "Discovered as a linked public archive/document from Data Archiving and Networked Services (DANS)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/sources/S4306401843"
+    },
+    {
+      "recordId": "src-b6995a70aa123081",
+      "sourceId": "src-b6995a70aa123081",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+      "url": "https://openalex.org/works/W3144543375",
+      "period": "Discovered as a linked public archive/document from Data Archiving and Networked Services (DANS)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/sources/S4306401843"
+    },
+    {
+      "recordId": "src-27eac7d92bcbf7aa",
+      "sourceId": "src-27eac7d92bcbf7aa",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "The PRISMA 2020 statement: An updated guideline for reporting systematic reviews",
+      "url": "https://openalex.org/works/W3146142859",
+      "period": "Discovered as a linked public archive/document from Data Archiving and Networked Services (DANS)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/sources/S4306401843"
+    },
+    {
+      "recordId": "src-aa89a567d5cc2d32",
+      "sourceId": "src-aa89a567d5cc2d32",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "Worldwide trends in body-mass index, underweight, overweight, and obesity from 1975 to 2016: a pooled analysis of 2416 population-based measurement studies in 1",
+      "url": "https://openalex.org/works/W2762689525",
+      "period": "Discovered as a linked public archive/document from Data Archiving and Networked Services (DANS)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/sources/S4306401843"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -56887,7 +56970,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T23:53:16.474Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T23:53:25.879Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
