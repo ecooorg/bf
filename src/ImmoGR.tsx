@@ -6,6 +6,9 @@ type SourceCard = {
   pricePeriod: string | null; rooms: number | null; excerpt: string; sourceId: string;
   httpStatus: number; fetchedAt: string; sourceUrls?: string[];
 };
+type RentalEpisodeCandidate = { sourceId:string; sourceUrl:string; observedAt:string; rentalFormat:'tourist'|'seasonal'|'long_term'|'unknown'; periodLabel:string|null; priceAmount:number|null; currency:string|null; pricePeriod:string|null; evidenceQuote:string; };
+type PropertyCandidate = { propertyKey:string; displayName:string; locality:string; identityConfidence:string; sourceUrls:string[]; rentalEpisodes:RentalEpisodeCandidate[]; };
+type PublicContactCandidate = { propertyKey:string; contactType:'email'|'phone'; contactValue:string; role:'owner_landlord'|'host'|'property_manager'|'agency'|'platform'|'tourism_office'|'source_publisher'|'unknown'; directness:'direct_owner_contact'|'direct_host_contact'|'intermediary_contact'|'public_contact_unclassified'; roleConfidence:'explicit_text'|'source_context'|'unknown'; sourceUrl:string; sourceId:string; observedAt:string; evidenceQuote:string; };
 type SourceObservation = {
   requestedUrl: string; finalUrl?: string; sourceId: string; label: string;
   status: 'retrieved' | 'failed' | 'unsupported'; reason?: string; httpStatus?: number;
@@ -13,7 +16,7 @@ type SourceObservation = {
 };
 type SourceFirstReport = {
   success: boolean; mode: string; legacySearchInvoked: false; summary: Record<string, number>;
-  cards: SourceCard[]; accumulatedCards?: SourceCard[]; newCardCount?: number; pendingUrlCount?: number; observations: SourceObservation[]; startedAt: string; completedAt: string;
+  cards: SourceCard[]; propertyCandidates?: PropertyCandidate[]; publicContactCandidates?: PublicContactCandidate[]; accumulatedCards?: SourceCard[]; newCardCount?: number; pendingUrlCount?: number; observations: SourceObservation[]; startedAt: string; completedAt: string;
   disclaimer: string; localityId?: string; localityName?: string;
   benchmarkComparison?: { targetCount:number; cardCount:number; matchedCount:number; recall:number;
     matches:Array<{benchmarkId:string;benchmarkTitle:string;matchedCardTitle:string|null;matchedCardUrl:string|null;matchedCardEvidence:string|null;score:number;status:'matched'|'missing'}>;
@@ -47,6 +50,7 @@ export default function ImmoGR() {
   const [busy, setBusy] = useState(false);
   const [report, setReport] = useState<SourceFirstReport | null>(null);
   const [error, setError] = useState('');
+  const [prospectFilter, setProspectFilter] = useState<'all'|'direct_owner'|'intermediary'|'historical'|'no_contact'>('all');
   useEffect(() => {
     let active = true;
     void fetch('/api/immogr/source-first-diagnostics/latest', { credentials: 'same-origin', cache: 'no-store' })
@@ -73,6 +77,19 @@ export default function ImmoGR() {
     } finally { setBusy(false); }
   }
   const cards = report?.accumulatedCards || report?.cards || [];
+  const propertyCandidates = report?.propertyCandidates || [];
+  const publicContacts = report?.publicContactCandidates || [];
+  const ownerDirectCount = publicContacts.filter(contact => contact.directness === 'direct_owner_contact').length;
+  const intermediaryCount = publicContacts.filter(contact => contact.directness === 'intermediary_contact').length;
+  const historicalCount = propertyCandidates.filter(property => property.rentalEpisodes.some(episode => episode.periodLabel || episode.rentalFormat === 'tourist' || episode.rentalFormat === 'seasonal')).length;
+  const prospectCards = propertyCandidates.filter(property => {
+    const contacts = publicContacts.filter(contact => contact.propertyKey === property.propertyKey);
+    if (prospectFilter === 'direct_owner') return contacts.some(contact => contact.directness === 'direct_owner_contact');
+    if (prospectFilter === 'intermediary') return contacts.some(contact => contact.directness === 'intermediary_contact');
+    if (prospectFilter === 'historical') return property.rentalEpisodes.some(episode => episode.periodLabel || episode.rentalFormat === 'tourist' || episode.rentalFormat === 'seasonal');
+    if (prospectFilter === 'no_contact') return contacts.length === 0;
+    return true;
+  });
   function exportSourceReport() {
     if (!report) return;
     const blob = new Blob([JSON.stringify(report, null, 2)], { type: 'application/json;charset=utf-8' });
@@ -111,6 +128,40 @@ export default function ImmoGR() {
         {report.benchmarkComparison && <span style={{ color: '#b6dfc0', fontSize: 12 }}>Эталон: {report.benchmarkComparison.matchedCount}/{report.benchmarkComparison.targetCount}</span>}
       </div>}
       {report && cards.length === 0 && <div style={{ ...cardStyle, color: '#c1cfde' }}>Ничего не извлечено. Откройте отчёт диагностики ниже — там причины по каждому источнику.</div>}
+      {report && propertyCandidates.length > 0 && <section data-testid="immogr-prospect-register" style={{ margin: '12px 0 16px' }}>
+        <h2 style={{ fontSize: 19, margin: '0 0 8px' }}>Реестр потенциальных арендодателей</h2>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(125px,1fr))', gap: 7, marginBottom: 9 }}>
+          {[['Объекты',propertyCandidates.length],['История аренды',propertyCandidates.reduce((sum,p)=>sum+p.rentalEpisodes.length,0)],['Owner-контакт',ownerDirectCount],['Посредники',intermediaryCount],['Исторические',historicalCount],['Без контакта',propertyCandidates.filter(p=>!publicContacts.some(c=>c.propertyKey===p.propertyKey)).length]].map(([label,value])=><div key={label} style={{ ...cardStyle, padding: 8 }}><div style={{ color:'#8ea8c1',fontSize:11 }}>{label}</div><b style={{ fontSize:19 }}>{value}</b></div>)}
+        </div>
+        <label style={{ display:'block',fontSize:12,color:'#9aadc5',marginBottom:7 }}>Фильтр prospects
+          <select data-testid="immogr-prospect-filter" value={prospectFilter} onChange={event=>setProspectFilter(event.target.value as typeof prospectFilter)} style={{ display:'block',width:'100%',marginTop:4,minHeight:38,borderRadius:7,padding:7,color:'#eef4ff',background:'#14283e',border:'1px solid #52708e' }}>
+            <option value="all">Все объекты</option><option value="direct_owner">Есть контакт с явным owner/landlord</option><option value="intermediary">Только/есть посредник</option><option value="historical">Есть исторические признаки аренды</option><option value="no_contact">Контакт не обнаружен</option>
+          </select>
+        </label>
+        <div style={{ display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,330px),1fr))',gap:8 }}>
+          {prospectCards.map(property=>{
+            const contacts=publicContacts.filter(contact=>contact.propertyKey===property.propertyKey);
+            return <article key={property.propertyKey} data-testid="immogr-property-prospect" style={cardStyle}>
+              <h3 style={{ fontSize:15,margin:'0 0 4px' }}>{property.displayName}</h3>
+              <div style={{ marginBottom:5 }}><span style={chipStyle}>{property.locality}</span><span style={chipStyle}>{property.identityConfidence==='title_locality_match'?'Сопоставление по названию':'Уровень идентичности: '+property.identityConfidence}</span></div>
+              <div style={{ fontSize:12,color:'#b9cadb',marginBottom:5 }}>Rental episodes: {property.rentalEpisodes.length}</div>
+              {property.rentalEpisodes.map((episode,index)=><div key={episode.sourceUrl+index} style={{ borderTop:'1px solid #29435f',padding:'5px 0',fontSize:11 }}>
+                <b>{episode.rentalFormat==='tourist'?'Туристическая':episode.rentalFormat==='seasonal'?'Сезонная':episode.rentalFormat==='long_term'?'Долгосрочная':'Формат не установлен'}</b> · {episode.periodLabel || 'Период не установлен'} · {episode.priceAmount!=null?(episode.currency||'')+' '+episode.priceAmount+'/'+(episode.pricePeriod||'период неизвестен'):'Цена не извлечена'}
+                <div style={{ color:'#8199b2' }}>{episode.evidenceQuote.slice(0,220)}</div><a href={episode.sourceUrl} target="_blank" rel="noopener noreferrer" style={{color:'#91c4eb'}}>Источник эпизода</a>
+              </div>)}
+              <div style={{ marginTop:6,fontSize:12 }}><b>Публичные контакты</b>
+                {contacts.length===0?<div style={{color:'#9aadc5'}}>Контакты пока не обнаружены</div>:contacts.map((contact,index)=><div key={contact.contactValue+contact.sourceUrl+index} style={{borderTop:'1px solid #29435f',padding:'5px 0'}}>
+                  <div><a href={contact.contactType==='email'?'mailto:'+contact.contactValue:'tel:'+contact.contactValue} style={{color:'#b9e0ff'}}>{contact.contactValue}</a></div>
+                  <span style={chipStyle}>{contact.role==='owner_landlord'?'Owner/landlord (явное упоминание)':contact.role==='host'?'Host':contact.role==='property_manager'?'Управляющий':contact.role==='agency'?'Агентство':contact.role==='tourism_office'?'Туристический офис':contact.role==='platform'?'Платформа':contact.role==='source_publisher'?'Издатель источника':'Роль не установлена'}</span>
+                  <span style={chipStyle}>{contact.directness==='direct_owner_contact'?'Прямой owner-контакт':contact.directness==='direct_host_contact'?'Контакт host':contact.directness==='intermediary_contact'?'Посредник':'Не классифицирован'}</span>
+                  <div style={{color:'#8199b2',fontSize:10}}>{contact.evidenceQuote.slice(0,160)} · <a href={contact.sourceUrl} target="_blank" rel="noopener noreferrer" style={{color:'#91c4eb'}}>Источник</a></div>
+                </div>)}
+              </div>
+              {property.sourceUrls.length>0&&<div style={{marginTop:6,fontSize:10,color:'#8199b2'}}>Evidence: {property.sourceUrls.map((url,index)=><a key={url} href={url} target="_blank" rel="noopener noreferrer" style={{color:'#91c4eb',marginRight:5}}>Источник {index+1}</a>)}</div>}
+            </article>;
+          })}
+        </div>
+      </section>
       {cards.length > 0 && <div data-testid="immogr-candidate-cards" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,330px),1fr))', gap: 8, alignItems: 'start' }}>
         {cards.map(card => <article key={card.id} style={cardStyle}>
           <h3 style={{ fontSize: 15, lineHeight: 1.25, margin: '0 0 5px', overflowWrap: 'anywhere' }}>
