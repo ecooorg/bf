@@ -1,6 +1,9 @@
-## C132 — P132.8n follow-up: synchronize lockfile patch (2026-12-01)
-- Correct a stale `package-lock.json` patch value (`132.8l`) to match `package.json` (`132.8n`); no dependency versions changed.
-- The archive link normalization, locality inference and inventory cleanup remain unchanged.
+## C132 — P132.8m: rights-aware original downloads and fuller text capture (2026-12-01)
+- Expand selectable-text extraction from 1,200 to 100,000 characters per source; raise bounded PDF limits to 250 pages and 15 MB per response.
+- Save original PDF/non-text binaries only when the source explicitly declares Public Domain, CC0, CC BY/CC BY-SA or equivalent open reuse rights; retain attribution metadata, byte size and SHA-256. Do not copy NC/ND, internal, restricted or unclear-rights material.
+- Decode HTML entities in discovered download links so file endpoints with query parameters are fetched correctly.
+- Keep one-source-per-cycle resumability, four-locality priority, 500,000,000-byte cap, GitHub-main CAS commits and no property extraction. Adjust existing KeepAlive cadence to 12–14 minutes as directed.
+- Add regression coverage for open-rights retention and entity-decoded links. CI and live deployment verification pending.
 
 ## C132 — P132.8n: archive-link canonicalization and cross-locality assignment (2026-12-01)
 - Normalize discovered HTML links: decode `&amp;`, remove fragments, deduplicate same-page anchors, and infer the target locality from linked filename/URL.

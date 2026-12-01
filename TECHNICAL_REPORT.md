@@ -1,7 +1,10 @@
-## P132.8n follow-up — package metadata consistency (2026-12-01)
+## P132.8m — Rights-aware original capture and expanded text extraction (2026-12-01)
 
-- **CI FINDING:** TypeScript typecheck passed. Core tests failed only in the existing package metadata contract because `package.json` had patch `132.8n` while `package-lock.json` still contained `132.8l`.
-- **FIX:** Synchronize `package-lock.json` and `package.json` to `132.8n`; no dependency graph changes.
+- **AUTOMATED CAPTURE:** The collector now retains original PDF and non-text files only when the source's explicit rights statement permits redistribution (Public Domain Mark, CC0, CC BY or CC BY-SA). NC/ND, internal, restricted and unknown-rights sources remain metadata/text-only or manual review. Original files carry archive path, measured byte count and SHA-256 in the document record.
+- **TEXT EXTRACTION:** Increase retained selectable text to 100,000 characters per source, bounded to 250 PDF pages and 15 MB per response. This materially reduces truncation compared with the former 1,200-character limit.
+- **LINK DISCOVERY:** Decode HTML entities in href attributes before following public document links, fixing common `&amp;` query-string download links.
+- **SCHEDULING:** Keep the existing KeepAlive callback and set its jittered interval to 12–14 minutes (below the Render 15-minute idle threshold); no separate scheduler added.
+- **SAFETY:** Existing locality order, source-only phase, 500,000,000-byte aggregate cap, non-force GitHub-main writes, and isolation of Simple Direct / Expert / Project Mode remain unchanged. CI and Render live SHA must be verified before calling this active.
 
 ## P132.8n — Correct cross-locality link discovery (2026-12-01)
 

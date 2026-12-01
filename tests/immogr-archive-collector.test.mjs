@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality } from '../server/immogr/archive-collector.ts';
 
 test('archive collector strictly prioritizes Tschiertschen then Praden, Passugg, Chur',()=>{
  const rows=['chur','passugg','praden','tschiertschen'].map(locality=>({locality,fullCaptureStatus:'pending',url:'https://example.org/'+locality}));
@@ -53,4 +53,18 @@ test('archive concurrent-write merge preserves latest-only leads and updates mat
 test('HTML archive href attributes decode entities before URL resolution',()=>{
  const parsed=extractArchiveHtml('<a href="/fileservlet?type=file&amp;id=1000081&amp;s=abc">Geschichte_Tschiertschen.pdf</a>');
  assert.equal(parsed.links[0].url,'/fileservlet?type=file&id=1000081&s=abc');
+});
+
+test('original binaries are retained only for explicitly open reuse rights',()=>{
+ assert.equal(mayStoreArchiveOriginal('Public Domain Mark'),true);
+ assert.equal(mayStoreArchiveOriginal('CC BY 4.0'),true);
+ assert.equal(mayStoreArchiveOriginal('CC BY-SA 4.0'),true);
+ assert.equal(mayStoreArchiveOriginal('CC BY-NC-ND 4.0'),false);
+ assert.equal(mayStoreArchiveOriginal('Internal use only'),false);
+ assert.equal(mayStoreArchiveOriginal('pending'),false);
+});
+
+test('HTML archive links decode ampersand entities before URL resolution',()=>{
+ const parsed=extractArchiveHtml('<a href="/fileservlet?id=123&amp;type=file">Download PDF</a>');
+ assert.equal(parsed.links[0].url,'/fileservlet?id=123&type=file');
 });
