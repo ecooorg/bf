@@ -489,9 +489,15 @@
       "title": "Hotel-Pension Jäger advertisement in Swiss Alpine Club periodical (1956)",
       "url": "https://www.e-periodica.ch/cntmng?pid=sac-002%3A1956%3A34%3A%3A341#page=5",
       "period": "Periodical page advertises Hotel-Pension Jäger, Tschiertschen; includes family Thöni, rooms, running water, dormitory, alpine farm and fishing waters.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-29929790fd10caa8",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T18:31:32.321Z",
+      "finalUrl": "https://www.e-periodica.ch/cntmng?pid=sac-002%3A1956%3A34%3A%3A341",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T18:31:32.321Z"
     },
     {
       "recordId": "tschiertschen-extra-03-state-archive-photo-finding-aid-fn-xxii-schmidli-ca-",
