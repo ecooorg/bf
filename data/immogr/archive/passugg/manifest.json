@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:24:22.104Z",
-  "updatedAt": "2026-12-01T21:56:20.801Z",
+  "updatedAt": "2026-12-01T21:56:51.677Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -73,8 +73,8 @@
       "label": "openalex_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 5,
-      "documentCount": 5
+      "sourceCount": 6,
+      "documentCount": 6
     },
     {
       "id": "wayback_discovery",
@@ -110,8 +110,8 @@
     }
   ],
   "totals": {
-    "sources": 29,
-    "documents": 28,
+    "sources": 30,
+    "documents": 29,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0
