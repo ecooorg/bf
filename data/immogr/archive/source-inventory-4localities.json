@@ -10371,10 +10371,10 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen&type=AllFields&limit=50",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-01T22:32:10.782Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-01T22:37:58.275Z",
       "lastError": "SOURCE_HTTP_400",
-      "nextAttemptAt": "2026-12-01T22:37:11.400Z",
+      "nextAttemptAt": "2026-12-01T22:47:58.783Z",
       "failureClass": "transient"
     },
     {
@@ -22347,7 +22347,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:37:49.681Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:37:58.275Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
