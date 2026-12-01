@@ -611,6 +611,18 @@
       "lastCheckedAt": "2026-12-01T22:20:37.275Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b41bec28d4a1f7eb",
+      "localityId": "chur",
+      "name": "Original image: File:Waldhaus Flims Telefonkiosk.JPG",
+      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Waldhaus_Flims_Telefonkiosk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "canonicalDomain": "upload.wikimedia.org",
+      "sourceFamily": "commons_image_discovery",
+      "firstSeenAt": "2026-12-01T22:21:50.202Z",
+      "lastCheckedAt": "2026-12-01T22:21:50.202Z",
+      "rightsStatus": "Public domain",
+      "status": "metadata_only"
     }
   ]
 }
