@@ -1715,6 +1715,18 @@
       "lastCheckedAt": "2026-12-01T23:28:45.172Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e33c5d97a8dc3f82",
+      "localityId": "praden",
+      "name": "Schweizerische Zeitschrift für Forstwesen = Swiss foresty journal = Journal forestier suisse 9",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:journal=szf-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:29:33.380Z",
+      "lastCheckedAt": "2026-12-01T23:29:33.380Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
