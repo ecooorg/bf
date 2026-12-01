@@ -171,11 +171,10 @@ export function extractPdfAccommodationEntries(text: string): Array<{title:strin
 }
 
 /** Standalone source-first retrieval. No legacy discovery, parser, extractor, provider or qualification pipeline is invoked. */
-export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; maxPages?: number; maxQueuedUrls?: number; resumeQueue?: readonly SourceQueueItem[]; skipUrls?: readonly string[]; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; pendingUrls: SourceQueueItem[]; summary: Record<string, number> }> {
+export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; maxPages?: number; maxQueuedUrls?: number; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; pendingUrls: SourceQueueItem[]; summary: Record<string, number> }> {
   const fetchPage = options.fetchPage || fetchImmoGRPage;
   const unique = new Map<string, { label: string; sourceId: string; format: 'html' | 'pdf' }>();
-  const skipUrls = new Set((options.skipUrls || []).map(value => { try { return canonicalSourceUrl(value); } catch { return ''; } }));
-  for (const target of targets) for (const source of target.sourceUrls) { const key = canonicalSourceUrl(source.url); if (!skipUrls.has(key) && !unique.has(key)) unique.set(key, { label: source.label, sourceId: source.sourceId, format: source.format }); }
+  for (const target of targets) for (const source of target.sourceUrls) { const key = canonicalSourceUrl(source.url); if (!unique.has(key)) unique.set(key, { label: source.label, sourceId: source.sourceId, format: source.format }); }
   const localityBySource = new Map<string, { localityName: string; localityAliases: string[]; excludedLocalities: string[] }>();
   for (const target of targets) {
     const names = localityNamesForTarget(target);
@@ -188,24 +187,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
   const queue: SourceQueueItem[] = [...unique.entries()].slice(0, maxQueuedUrls).map(([url, source]) => ({ url, ...source, ...(localityBySource.get(url) || {}) }));
   const queued = new Set(queue.map(item => item.url));
   
-  let resumedUrls = 0; let queueLimitDrops = Math.max(0, unique.size - queue.length); let localityScopeDrops = 0;
-  const registeredHosts = new Set(queue.map(item => { try { return new URL(item.url).hostname.toLowerCase(); } catch { return ''; } }));
-  for (const candidate of options.resumeQueue || []) {
-    if (queue.length >= maxQueuedUrls || !candidate || !['html', 'pdf'].includes(candidate.format) || !candidate.sourceId || !candidate.label) { queueLimitDrops++; continue; }
-    try {
-      const url = canonicalSourceUrl(candidate.url);
-      if (queued.has(url)) continue;
-      const candidateHost = new URL(url).hostname.toLowerCase();
-      const names = [...new Set([candidate.localityName || '', ...(candidate.localityAliases || [])].filter(Boolean))];
-      const excluded = candidate.excludedLocalities || [];
-      const hasLocality = localityMatch(url + ' ' + candidate.label, names) !== null && localityMatch(url + ' ' + candidate.label, excluded) === null;
-      const isRegisteredHost = registeredHosts.has(candidateHost);
-      const resumeCandidate = /ferienwohnung|ferienhaus|unterkunft|chalet|apartment|wohnung|listing|property|rooms?|brosch|pdf/i.test(url + ' ' + candidate.label);
-      if (!isRegisteredHost && !(hasLocality && resumeCandidate)) { localityScopeDrops++; continue; }
-      queue.push({ url, label: String(candidate.label).slice(0, 240), sourceId: String(candidate.sourceId).slice(0, 120), format: candidate.format, localityName: candidate.localityName, localityAliases: candidate.localityAliases, excludedLocalities: candidate.excludedLocalities });
-      queued.add(url); resumedUrls++;
-    } catch { /* discard malformed persisted queue entries */ }
-  }
+  let queueLimitDrops = Math.max(0, unique.size - queue.length);
   const observations: SourceObservation[] = []; const cards: SourceCard[] = [];
   const hostNextStartAt = new Map<string, number>(); let cursor = 0; let fetched = 0; let failed = 0; let unsupported = 0; let catalogues = 0; let detailLinks = 0;
   const concurrency = Math.max(1, Math.min(8, Math.floor(options.concurrency || 6))); const timeoutMs = Math.max(4000, Math.min(20000, options.timeoutMs || 14000)); const maxPages = Math.max(1, Math.min(160, Math.floor(options.maxPages || 120)));
@@ -277,6 +259,5 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
     }
   };
   await Promise.all(Array.from({ length: concurrency }, () => worker()));
-  const pendingUrls = queue.slice(cursor).map(item => ({ ...item }));
-  return { cards, observations, pendingUrls, summary: { registeredTargets: targets.length, uniqueSourceUrls: queue.length, resumedUrls, localityScopeDrops, attemptedUrls: observations.length, fetchedPages: fetched, failedPages: failed, unsupportedDocuments: unsupported, cataloguesExpanded: catalogues, cataloguePages: catalogues, discoveredDetailUrls: detailLinks, sourceCards: cards.length, pdfDocumentsRetrieved: observations.filter(item => item.documentPageCount != null).length, pdfPagesRead: observations.reduce((sum, item) => sum + (item.documentPageCount || 0), 0), pdfEntryCandidates: observations.reduce((sum, item) => sum + (item.extractedEntryCount || 0), 0), pagesWithText: observations.filter(item => item.coverageStatus === 'html_text' || item.coverageStatus === 'pdf_text').length, pagesWithPartialText: observations.filter(item => item.coverageStatus === 'pdf_partial').length, pagesWithCards: observations.filter(item => item.cardCreated).length, maxPages, maxQueuedUrls, pendingUrls: pendingUrls.length, queueLimitDrops, truncatedUrls: pendingUrls.length } };
+  return { cards, observations, summary: { registeredTargets: targets.length, uniqueSourceUrls: queue.length, attemptedUrls: observations.length, fetchedPages: fetched, failedPages: failed, unsupportedDocuments: unsupported, cataloguesExpanded: catalogues, cataloguePages: catalogues, discoveredDetailUrls: detailLinks, sourceCards: cards.length, pdfDocumentsRetrieved: observations.filter(item => item.documentPageCount != null).length, pdfPagesRead: observations.reduce((sum, item) => sum + (item.documentPageCount || 0), 0), pdfEntryCandidates: observations.reduce((sum, item) => sum + (item.extractedEntryCount || 0), 0), pagesWithText: observations.filter(item => item.coverageStatus === 'html_text' || item.coverageStatus === 'pdf_text').length, pagesWithPartialText: observations.filter(item => item.coverageStatus === 'pdf_partial').length, pagesWithCards: observations.filter(item => item.cardCreated).length, maxPages, maxQueuedUrls, queueLimitDrops } };
 }
