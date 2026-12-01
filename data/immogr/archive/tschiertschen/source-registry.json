@@ -1519,6 +1519,18 @@
       "lastCheckedAt": "2026-12-01T22:17:20.295Z",
       "rightsStatus": "pending",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-781a015855896882",
+      "localityId": "tschiertschen",
+      "name": "Newsletter",
+      "canonicalUrl": "https://www.tschiertschen.ch/de/service/aktuelles/newsletter",
+      "canonicalDomain": "www.tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T22:17:48.876Z",
+      "lastCheckedAt": "2026-12-01T22:17:48.876Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

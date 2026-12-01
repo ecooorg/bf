@@ -7816,10 +7816,15 @@
       "title": "Newsletter",
       "url": "https://www.tschiertschen.ch/de/service/aktuelles/newsletter",
       "period": "Discovered as a linked public archive/document from Webcams",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.tschiertschen.ch/de/service/aktuelles/live-bilder-dem-skigebiet-dem-dorf"
+      "discoveredFrom": "https://www.tschiertschen.ch/de/service/aktuelles/live-bilder-dem-skigebiet-dem-dorf",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:17:48.876Z",
+      "finalUrl": "https://www.tschiertschen.ch/de/service/aktuelles/newsletter",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:17:48.876Z"
     },
     {
       "recordId": "src-2de7625121e8d62f",
@@ -15588,7 +15593,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:17:43.178Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:17:48.876Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
