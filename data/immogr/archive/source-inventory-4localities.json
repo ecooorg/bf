@@ -9747,10 +9747,15 @@
       "title": "Research catalogue: Men of Exchange: Creation and Circulation of Knowledge in the Swiss Republics of the 18th Century",
       "url": "https://openalex.org/W2270787245",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Tschiertschen",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Tschiertschen%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Tschiertschen%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:30:11.979Z",
+      "finalUrl": "https://openalex.org/works/W2270787245",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:30:11.979Z"
     },
     {
       "recordId": "src-440053ae317bf3d5",
@@ -18949,7 +18954,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:29:22.382Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:30:11.979Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
