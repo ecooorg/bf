@@ -635,6 +635,18 @@
       "lastCheckedAt": "2026-12-01T22:23:08.579Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8da74df0f07f7a8e",
+      "localityId": "passugg",
+      "name": "Schweizerischer Gehörlosenbund 160",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizerischer%20Geh%C3%B6rlosenbund",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:23:44.378Z",
+      "lastCheckedAt": "2026-12-01T22:23:44.378Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
