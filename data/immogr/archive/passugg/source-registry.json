@@ -1103,6 +1103,18 @@
       "lastCheckedAt": "2026-12-01T22:54:00.977Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-69f2829b30c8e888",
+      "localityId": "passugg",
+      "name": "HTR Hotel-Revue 124",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:journal=htr-005",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:54:37.582Z",
+      "lastCheckedAt": "2026-12-01T22:54:37.582Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
