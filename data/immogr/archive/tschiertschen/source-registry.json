@@ -1555,6 +1555,18 @@
       "lastCheckedAt": "2026-12-01T22:20:05.872Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-de38b21b5f508cf8",
+      "localityId": "tschiertschen",
+      "name": "Jahresbericht der Präsidentin 2025",
+      "canonicalUrl": "https://www.tschiertschen.ch/sites/tschiertschen/files/2026-05/Jahresbericht%20der%20Pr%C3%A4sidentin%202025%20und%20der%20Gruppenleiter.pdf",
+      "canonicalDomain": "www.tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T22:20:45.475Z",
+      "lastCheckedAt": "2026-12-01T22:20:45.475Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
