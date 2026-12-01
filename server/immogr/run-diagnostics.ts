@@ -123,12 +123,12 @@ export async function persistImmoGRRun(snapshot:ImmoGRRunSnapshot,root=dataDir()
  for(const entry of legacyEntries.filter(e=>e.isDirectory()&&!e.name.includes('.tmp-'))){
   if(path.resolve(path.join(runDir,entry.name))===path.resolve(folder))continue;
   const resultPath=path.join(runDir,entry.name,'result.json');
-  try{const old=compactSnapshot(JSON.parse(await readFile(resultPath,'utf8')) as ImmoGRRunSnapshot);await atomicWrite(resultPath,JSON.stringify(old,null,2)+'\n');await atomicWrite(path.join(runDir,entry.name,'diagnostic.log'),diagnosticLog(old));}catch{/* incomplete archives are removed by the retention pass */}
+  try{const old=compactSnapshot(JSON.parse(await readFile(resultPath,'utf8')) as ImmoGRRunSnapshot);await atomicWrite(resultPath,JSON.stringify(old,null,2)+'\n');await atomicWrite(path.join(runDir,entry.name,'diagnostic.log'),diagnosticLog(old));}catch{await rm(path.join(runDir,entry.name),{recursive:true,force:true});}
  }
  // Migrate legacy flat JSON archives into the same result+diagnostic folder shape.
  for(const legacy of legacyEntries.filter(e=>e.isFile()&&/^[-\w]+\.json$/.test(e.name))){
   const legacyPath=path.join(runDir,legacy.name);
-  try{const old=compactSnapshot(JSON.parse(await readFile(legacyPath,'utf8')) as ImmoGRRunSnapshot);if(old?.runId&&old?.completedAt){const oldFolder=path.join(runDir,runFolderName(old));await mkdir(oldFolder,{recursive:true,mode:0o700});await atomicWrite(path.join(oldFolder,'result.json'),JSON.stringify(old,null,2)+'\n');await atomicWrite(path.join(oldFolder,'diagnostic.log'),diagnosticLog(old));}await unlink(legacyPath);}catch{/* keep malformed legacy files out of run retention */}
+  try{const old=compactSnapshot(JSON.parse(await readFile(legacyPath,'utf8')) as ImmoGRRunSnapshot);if(old?.runId&&old?.completedAt){const oldFolder=path.join(runDir,runFolderName(old));await mkdir(oldFolder,{recursive:true,mode:0o700});await atomicWrite(path.join(oldFolder,'result.json'),JSON.stringify(old,null,2)+'\n');await atomicWrite(path.join(oldFolder,'diagnostic.log'),diagnosticLog(old));}await unlink(legacyPath);}catch{await rm(legacyPath,{force:true});}
  }
  const entries=await readdir(runDir,{withFileTypes:true}),dirs=entries.filter(e=>e.isDirectory()&&!e.name.includes('.tmp-')).map(e=>e.name).sort().reverse();
  for(const stale of dirs.slice(RETAIN_RUNS))await rm(path.join(runDir,stale),{recursive:true,force:true});
