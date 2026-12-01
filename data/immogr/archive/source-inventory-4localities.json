@@ -5936,10 +5936,15 @@
       "title": "Amtsblatt",
       "url": "https://www.chur.ch/index.php/amtsblattderstadtchur",
       "period": "Discovered as a linked public archive/document from Downloadbilder",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/downloadbilder"
+      "discoveredFrom": "https://www.chur.ch/index.php/downloadbilder",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:10:32.677Z",
+      "finalUrl": "https://www.chur.ch/index.php/amtsblattderstadtchur",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:10:32.677Z"
     },
     {
       "recordId": "src-c9e601c48d7e159b",
@@ -38352,7 +38357,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:10:22.981Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:10:32.677Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
