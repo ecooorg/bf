@@ -73,17 +73,18 @@ test('ImmoFinder runtime, restore artifacts and diagnostic snapshots are absent'
 });
 
 
-test('ImmoGR source retrieval diagnostics expose per-URL failures and a JSON report export', () => {
+test('ImmoGR diagnostics stay in machine-readable run data, not the user interface', () => {
   const page = read('src/ImmoGR.tsx');
   const engine = read('server/immogr/index.ts');
-  assert.match(page, /new Blob\(\[JSON\.stringify\(report/);
-  assert.match(page, /Экспортировать отчёт JSON/);
-  assert.doesNotMatch(page, /Last search diagnostics/);
-  assert.match(page, /Отчёт о поиске по источникам/);
-  assert.match(page, /report\.observations/);
+  const diagnostics = read('server/immogr/run-diagnostics.ts');
+  assert.doesNotMatch(page, /Экспортировать отчёт JSON/);
+  assert.doesNotMatch(page, /Отчёт о поиске по источникам/);
+  assert.doesNotMatch(page, /report\.observations/);
   assert.match(engine, /legacySearchInvoked: false/);
   assert.match(engine, /SOURCE_FIRST_BENCHMARK_FAILED/);
   assert.match(engine, /LEGACY_SEARCH_DISABLED/);
+  assert.match(diagnostics, /diagnostic\.log/);
+  assert.match(diagnostics, /result\.json/);
 });
 
 test('Google service-account JSON is classified as secret in diagnostics', () => {
