@@ -407,6 +407,18 @@
       "lastCheckedAt": "2026-12-01T22:00:00.493Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-36487dae4fdfa401",
+      "localityId": "chur",
+      "name": "Archivperlen",
+      "canonicalUrl": "https://www.chur.ch/geschichtechur/96637",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T22:00:36.688Z",
+      "lastCheckedAt": "2026-12-01T22:00:36.688Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

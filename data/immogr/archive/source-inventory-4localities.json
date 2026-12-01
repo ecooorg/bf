@@ -2672,10 +2672,15 @@
       "title": "Archivperlen",
       "url": "https://www.chur.ch/geschichtechur/96637",
       "period": "Discovered as a linked public archive/document from City archive research/holdings guide",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/dienstleistungen/19942"
+      "discoveredFrom": "https://www.chur.ch/dienstleistungen/19942",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:00:36.688Z",
+      "finalUrl": "https://www.chur.ch/geschichtechur/96637",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:00:36.688Z"
     },
     {
       "recordId": "src-3d0026f8c61795e1",
@@ -9320,7 +9325,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:00:31.279Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:00:36.688Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
