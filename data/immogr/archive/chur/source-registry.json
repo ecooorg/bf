@@ -575,6 +575,18 @@
       "lastCheckedAt": "2026-12-01T22:12:59.381Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b449e46825c4696b",
+      "localityId": "chur",
+      "name": "Stadtarchiv Chur historical holdings PDF",
+      "canonicalUrl": "https://www.chur.ch/_docn/4076338/Uebersicht_Historisches_Archiv_Verwaltungsakten_2022.pdf",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "city_archive_catalogue",
+      "firstSeenAt": "2026-12-01T22:19:19.576Z",
+      "lastCheckedAt": "2026-12-01T22:19:19.576Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

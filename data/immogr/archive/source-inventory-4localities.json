@@ -3908,17 +3908,22 @@
     },
     {
       "recordId": "src-bc720d9119d7a834",
-      "sourceId": "src-bc720d9119d7a834",
+      "sourceId": "src-b449e46825c4696b",
       "locality": "chur",
       "family": "city_archive_catalogue",
       "title": "Stadtarchiv Chur historical holdings PDF",
       "url": "https://www.chur.ch/_docn/4076338/Uebersicht_Historisches_Archiv_Verwaltungsakten_2022.pdf",
       "period": "Local historical source / public catalogue",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "seedType": "discovery_query",
-      "discoveredFrom": "Curated official and scholarly locality sources"
+      "discoveredFrom": "Curated official and scholarly locality sources",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:19:19.576Z",
+      "finalUrl": "https://www.chur.ch/_docn/4076338/Uebersicht_Historisches_Archiv_Verwaltungsakten_2022.pdf",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:19:19.576Z"
     },
     {
       "recordId": "src-a1034a0a4a6efaf",
@@ -16025,7 +16030,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:19:11.081Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:19:19.576Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
