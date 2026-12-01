@@ -1339,6 +1339,18 @@
       "lastCheckedAt": "2026-12-01T22:04:20.819Z",
       "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-55375b07d11251fe",
+      "localityId": "tschiertschen",
+      "name": "3D-Laserscanning (112)",
+      "canonicalUrl": "https://gebaeudeaufnahme.ch/tags/92/3d-laserscanning.html",
+      "canonicalDomain": "gebaeudeaufnahme.ch",
+      "sourceFamily": "built_heritage_history",
+      "firstSeenAt": "2026-12-01T22:04:59.274Z",
+      "lastCheckedAt": "2026-12-01T22:04:59.274Z",
+      "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
+      "status": "captured_text"
     }
   ]
 }
