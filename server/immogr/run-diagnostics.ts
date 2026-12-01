@@ -45,7 +45,7 @@ function compactCard(value:any){
  };
 }
 function savedCardKey(card:any,localityId:string){return localityId+'|'+String(card.id||card.url||'').slice(0,2048);}
-function mergeSavedCardBatch(registry:any[],cards:any[],snapshot:{localityId:string;runId:string;completedAt:string}){
+export function mergeImmoGRSavedCardBatch(registry:any[],cards:any[],snapshot:{localityId:string;runId:string;completedAt:string}){
  const map=new Map<string,any>(registry.map(item=>[savedCardKey(item,item.localityId),item]));
  let added=0,updated=0,limitReached=false;
  for(const raw of cards){
@@ -213,10 +213,10 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
   }
   // Recover cards from retained archives as well as the persistent register, then merge this run.
   for(const [folder,old] of resultByFolder.entries()){
-   const merged=mergeSavedCardBatch(savedRegistry,old.cards||[],{localityId:old.localityId,runId:old.runId,completedAt:old.completedAt});
+   const merged=mergeImmoGRSavedCardBatch(savedRegistry,old.cards||[],{localityId:old.localityId,runId:old.runId,completedAt:old.completedAt});
    savedRegistry=merged.cards;
   }
-  const savedMerge=mergeSavedCardBatch(savedRegistry,compact.cards||[],{localityId:compact.localityId,runId:compact.runId,completedAt:compact.completedAt});
+  const savedMerge=mergeImmoGRSavedCardBatch(savedRegistry,compact.cards||[],{localityId:compact.localityId,runId:compact.runId,completedAt:compact.completedAt});
   savedRegistry=savedMerge.cards;
   const savedRegistryJson=JSON.stringify({schemaVersion:1,updatedAt:compact.completedAt,count:savedRegistry.length,limitReached:savedMerge.limitReached,cards:savedRegistry},null,2)+'\n';
   const writes:Array<{path:string;content:string}>=[
