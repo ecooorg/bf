@@ -10065,10 +10065,15 @@
       "title": "Rossel, A. 2",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:journal=htr-001",
       "period": "Discovered as a linked public archive/document from Schweizer Hotel-Revue = Revue suisse des hotels 388",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:48:37.078Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:journal=htr-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:48:37.078Z"
     },
     {
       "recordId": "src-1ba5d28ff8758e42",
@@ -55177,6 +55182,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Chapter&expand=journal"
+    },
+    {
+      "recordId": "src-b45bf9ecbcb9a6d4",
+      "sourceId": "src-b45bf9ecbcb9a6d4",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel%2C+A.&lang=de&f:journal=htr-001",
+      "period": "Discovered as a linked public archive/document from Rossel, A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:journal=htr-001"
+    },
+    {
+      "recordId": "src-b6db6b9f2d162004",
+      "sourceId": "src-b6db6b9f2d162004",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel%2C+A.&lang=fr&f:journal=htr-001",
+      "period": "Discovered as a linked public archive/document from Rossel, A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:journal=htr-001"
+    },
+    {
+      "recordId": "src-57f7e866282af8c4",
+      "sourceId": "src-57f7e866282af8c4",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel%2C+A.&lang=en&f:journal=htr-001",
+      "period": "Discovered as a linked public archive/document from Rossel, A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:journal=htr-001"
+    },
+    {
+      "recordId": "src-18c5ce77201f0edb",
+      "sourceId": "src-18c5ce77201f0edb",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Schweizer Hotel-Revue = Revue suisse des hotels",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.",
+      "period": "Discovered as a linked public archive/document from Rossel, A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:journal=htr-001"
+    },
+    {
+      "recordId": "src-db0f822916f832ec",
+      "sourceId": "src-db0f822916f832ec",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Schweizer Hotelier-Verein 2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:editor=Schweizer%20Hotelier-Verein&f:journal=htr-001",
+      "period": "Discovered as a linked public archive/document from Rossel, A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:journal=htr-001"
+    },
+    {
+      "recordId": "src-2338067a3920158b",
+      "sourceId": "src-2338067a3920158b",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:author=Rossel,%20A.&f:journal=htr-001",
+      "period": "Discovered as a linked public archive/document from Rossel, A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:journal=htr-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -55197,7 +55280,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T23:48:27.679Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T23:48:37.078Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

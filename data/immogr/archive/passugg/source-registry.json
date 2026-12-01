@@ -1955,6 +1955,18 @@
       "lastCheckedAt": "2026-12-01T23:47:47.275Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-52c8b62e11c082ed",
+      "localityId": "passugg",
+      "name": "Rossel, A. 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:journal=htr-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:48:37.078Z",
+      "lastCheckedAt": "2026-12-01T23:48:37.078Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
