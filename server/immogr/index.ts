@@ -222,7 +222,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         seeds.push({ label: 'Graubünden tourism search — ' + locality.name, url: 'https://www.graubuenden.ch/en/search?search=' + encoded, sourceId: 'graubuenden_tourism', format: 'html' });
       }
       const runtimeSeeds: RegisteredTarget[] = seeds.map((seed, index) => ({
-        benchmarkId: 'source-seed-' + index, benchmarkTitle: locality.name + ' source seed', sourceUrls: [seed],
+        benchmarkId: 'source-seed-' + index, benchmarkTitle: locality.name + ' source seed', locality: locality.name, localityAliases: [], excludedLocalities: IMMOGR_LOCALITIES.filter(item => item.id !== localityId).map(item => item.name), sourceUrls: [seed],
       }));
       const previousRun = await readLatestImmoGRRunFromGitHub() || await readLatestImmoGRRun();
       const sameLocality = previousRun?.localityId === localityId;

@@ -16,7 +16,7 @@ test('Tschiertschen manifest defines 28 source targets and only retrieval URLs',
 test('standalone crawler builds cards only from live fetched page content, never benchmark labels', async () => {
   const targets = [{
     benchmarkId: 'sample-01',
-    benchmarkTitle: 'THIS EXPECTED TITLE MUST NEVER BECOME A CARD',
+    benchmarkTitle: 'THIS EXPECTED TITLE MUST NEVER BECOME A CARD', locality: 'Tschiertschen',
     sourceUrls: [
       { label: 'public detail', url: 'https://example.com/property/1', sourceId: 'example', format: 'html' },
       { label: 'archive document', url: 'https://example.com/archive.pdf', sourceId: 'example', format: 'pdf' },
@@ -51,7 +51,7 @@ test('catalogue pages expand to actual same-host detail pages without old extrac
   const seen = [];
   const targets = [{
     benchmarkId: 'sample-catalogue',
-    benchmarkTitle: 'Expected title is not used',
+    benchmarkTitle: 'Expected title is not used', locality: 'Tschiertschen',
     sourceUrls: [{ label: 'catalogue', url: 'https://shop.example/Tschiertschen/ukv', sourceId: 'tourism', format: 'html' }],
   }];
   const report = await crawlRegisteredSources(targets, {
@@ -73,7 +73,7 @@ test('catalogue pages expand to actual same-host detail pages without old extrac
 test('detail-page language variants and fragment links collapse to one fetched card', async () => {
   const targets = [{
     benchmarkId: 'language-variants',
-    benchmarkTitle: 'Reference label only',
+    benchmarkTitle: 'Reference label only', locality: 'Tschiertschen',
     sourceUrls: [{ label: 'detail', url: 'https://example.com/Tschiertschen/ukv/house/1', sourceId: 'example', format: 'html' }],
   }];
   const requested = [];
@@ -91,7 +91,7 @@ test('detail-page language variants and fragment links collapse to one fetched c
 test('same named accommodation from two registered hosts is represented by one card', async () => {
   const targets = [{
     benchmarkId: 'cross-source-duplicate',
-    benchmarkTitle: 'Reference title',
+    benchmarkTitle: 'Reference title', locality: 'Tschiertschen',
     sourceUrls: [
       { label: 'tourism detail', url: 'https://tourism.example/Tschiertschen/ukv/house/1', sourceId: 'tourism', format: 'html' },
       { label: 'owner page', url: 'https://owner.example/montalin', sourceId: 'owner', format: 'html' },
@@ -239,7 +239,7 @@ test('regression 2026-12-01: platform index pages such as an Airbnb stays list d
 test('P132.6 catalogue pagination is followed after detail pages while sort and language variants are skipped', async () => {
   const seen = [];
   const base = 'https://shop.example/Tschiertschen/ukv/search?globalReset=1';
-  const report = await crawlRegisteredSources([{ benchmarkId: 'pagination', benchmarkTitle: 'unused', sourceUrls: [{ label: 'catalogue', url: base, sourceId: 'shop', format: 'html' }] }], {
+  const report = await crawlRegisteredSources([{ benchmarkId: 'pagination', benchmarkTitle: 'unused', locality: 'Tschiertschen', sourceUrls: [{ label: 'catalogue', url: base, sourceId: 'shop', format: 'html' }] }], {
     concurrency: 1,
     fetchPage: async (url) => {
       seen.push(url);
@@ -256,18 +256,57 @@ test('P132.6 catalogue pagination is followed after detail pages while sort and 
 });
 
 test('P132.6 pending catalogue discoveries are returned as a bounded checkpoint and can be resumed', async () => {
-  const target = [{ benchmarkId: 'checkpoint', benchmarkTitle: 'unused', sourceUrls: [{ label: 'catalogue', url: 'https://shop.example/Tschiertschen/ukv', sourceId: 'shop', format: 'html' }] }];
+  const target = [{ benchmarkId: 'checkpoint', benchmarkTitle: 'unused', locality: 'Tschiertschen', sourceUrls: [{ label: 'catalogue', url: 'https://shop.example/Tschiertschen/ukv', sourceId: 'shop', format: 'html' }] }];
   const first = await crawlRegisteredSources(target, {
     concurrency: 1, maxPages: 1, maxQueuedUrls: 100,
     fetchPage: async url => SHOP_PAGE(url, '<html><head><title>Tschiertschen Unterkünfte</title></head><body><a href="/Tschiertschen/ukv/house/1">Ferienhaus Eins</a><a href="/Tschiertschen/ukv/house/2">Ferienhaus Zwei</a></body></html>'),
   });
   assert.equal(first.cards.length, 0);
   assert.equal(first.pendingUrls.length, 2);
-  const resumed = await crawlRegisteredSources([{ benchmarkId: 'resume', benchmarkTitle: 'unused', sourceUrls: [] }], {
+  const resumed = await crawlRegisteredSources([{ benchmarkId: 'resume', benchmarkTitle: 'unused', locality: 'Tschiertschen', sourceUrls: [] }], {
     concurrency: 1, maxPages: 10, resumeQueue: first.pendingUrls,
     fetchPage: async url => { const title = url.endsWith('/1') ? 'Ferienhaus Eins' : 'Ferienhaus Zwei'; return SHOP_PAGE(url, '<html><head><title>' + title + '</title></head><body><h1>' + title + '</h1><p>Unterkunft in Tschiertschen.</p></body></html>'); },
   });
   assert.equal(resumed.summary.resumedUrls, 2);
   assert.equal(resumed.cards.length, 2);
   assert.equal(resumed.pendingUrls.length, 0);
+});
+
+test('locality gate blocks fetched detail pages for a different selected settlement', async () => {
+  const report = await crawlRegisteredSources([{ benchmarkId: 'scope', benchmarkTitle: 'scope', locality: 'Tschiertschen', excludedLocalities: ['Malix'], sourceUrls: [{ label: 'detail', url: 'https://owner.example/listing/1', sourceId: 'owner', format: 'html' }] }], {
+    fetchPage: async url => SHOP_PAGE(url, '<html><head><title>Ferienwohnung Malix</title></head><body><h1>Ferienwohnung Malix</h1><p>Apartment in Malix.</p></body></html>'),
+  });
+  assert.equal(report.cards.length, 0);
+  assert.equal(report.observations[0].cardCreated, false);
+});
+
+test('catalogue fan-out keeps target-local direct property pages and drops foreign towns and aggregator indexes', async () => {
+  const seen = [];
+  const catalogue = '<html><head><title>Tschiertschen accommodations</title></head><body><p>Local accommodation in Tschiertschen.</p>'
+    + '<a href="https://owner.example/ferienwohnung-tschiertschen">Ferienwohnung Tschiertschen</a>'
+    + '<a href="https://owner.example/ferienwohnung-malix">Ferienwohnung Malix</a>'
+    + '<a href="https://www.booking.com/search?city=123">Ferienwohnung Tschiertschen</a></body></html>';
+  const report = await crawlRegisteredSources([{ benchmarkId: 'scope', benchmarkTitle: 'scope', locality: 'Tschiertschen', excludedLocalities: ['Malix'], sourceUrls: [{ label: 'catalogue', url: 'https://tourism.example/Tschiertschen/ukv/search', sourceId: 'tourism', format: 'html' }] }], {
+    concurrency: 1,
+    fetchPage: async url => { seen.push(url); return url.includes('owner.example') ? SHOP_PAGE(url, '<html><head><title>Ferienwohnung Tschiertschen</title></head><body><h1>Ferienwohnung Tschiertschen</h1><p>In Tschiertschen.</p></body></html>') : SHOP_PAGE(url, catalogue); },
+  });
+  assert.ok(seen.includes('https://owner.example/ferienwohnung-tschiertschen'));
+  assert.ok(!seen.includes('https://owner.example/ferienwohnung-malix'));
+  assert.ok(!seen.some(url => url.includes('booking.com')));
+  assert.equal(report.cards.length, 1);
+  assert.ok(report.summary.pendingUrls <= 300);
+});
+
+test('resume queue rejects foreign locality candidates and caps the queue', async () => {
+  const report = await crawlRegisteredSources([{ benchmarkId: 'resume-scope', benchmarkTitle: 'resume-scope', locality: 'Tschiertschen', excludedLocalities: ['Malix'], sourceUrls: [{ label: 'seed', url: 'https://seed.example/Tschiertschen/search', sourceId: 'seed', format: 'html' }] }], {
+    maxPages: 1,
+    fetchPage: async url => SHOP_PAGE(url, '<html><body>Local Tschiertschen results.</body></html>'),
+    resumeQueue: [
+      { url: 'https://foreign.example/ferienwohnung-malix', label: 'Ferienwohnung Malix', sourceId: 'foreign', format: 'html', localityName: 'Tschiertschen', excludedLocalities: ['Malix'] },
+      { url: 'https://foreign.example/ferienwohnung-tschiertschen', label: 'Ferienwohnung Tschiertschen', sourceId: 'foreign', format: 'html', localityName: 'Tschiertschen', excludedLocalities: ['Malix'] },
+    ],
+  });
+  assert.equal(report.summary.resumedUrls, 1);
+  assert.equal(report.summary.localityScopeDrops, 1);
+  assert.ok(report.pendingUrls.every(item => item.url.includes('tschiertschen')));
 });

@@ -2,9 +2,9 @@ import { fetchImmoGRPage } from './page-fetcher.ts';
 import { extractLinks, extractText, getDocumentProxy } from 'unpdf';
 
 export type RegisteredSource = { label: string; url: string; sourceId: string; format: 'html' | 'pdf' };
-export type RegisteredTarget = { benchmarkId: string; benchmarkTitle: string; sourceUrls: RegisteredSource[] };
+export type RegisteredTarget = { benchmarkId: string; benchmarkTitle: string; locality?: string; localityAliases?: string[]; excludedLocalities?: string[]; sourceUrls: RegisteredSource[] };
 export type SourceCard = { id: string; title: string; url: string; host: string; locality: string | null; priceText: string | null; priceAmount: number | null; currency: string | null; pricePeriod: string | null; rooms: number | null; excerpt: string; sourceId: string; httpStatus: number; fetchedAt: string; sourceUrls: string[] };
-export type SourceQueueItem = { url: string; label: string; sourceId: string; format: 'html' | 'pdf' };
+export type SourceQueueItem = { url: string; label: string; sourceId: string; format: 'html' | 'pdf'; localityName?: string; localityAliases?: string[]; excludedLocalities?: string[] };
 export type SourceObservation = { requestedUrl: string; finalUrl?: string; sourceId: string; label: string; status: 'retrieved' | 'failed' | 'unsupported'; reason?: string; httpStatus?: number; pageTitle?: string; textLength?: number; discoveredDetailUrls?: number; cardCreated?: boolean; pageText?: string };
 
 function decode(value: string): string {
@@ -24,25 +24,59 @@ function canonicalSourceUrl(value: string): string {
   if (/\/ukv\//i.test(url.pathname)) url.searchParams.delete('lang');
   return url.toString();
 }
-function linksFrom(html: string, baseUrl: string): string[] {
+function normalizedLocality(value: string): string {
+  return value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLocaleLowerCase('de-CH').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
+}
+function localityNamesForTarget(target: RegisteredTarget): string[] {
+  const titleFallback = target.locality ? [] : (/^(?:tschiertschen|praden|churwalden|malix|arosa|langwies|peist|castiel)$/i.test(target.benchmarkTitle.trim()) ? [target.benchmarkTitle] : []);
+  const values = [target.locality, ...titleFallback, ...(target.localityAliases || [])];
+  for (const source of target.sourceUrls) {
+    try {
+      const url = new URL(source.url);
+      const candidates = decode(url.pathname + ' ' + url.search).match(/[a-zäöüß][a-zäöüß-]{2,}/gi) || [];
+      values.push(...candidates.filter(value => /tschiertschen|praden|churwalden|malix|arosa|langwies|peist|castiel/i.test(value)));
+    } catch { /* malformed source */ }
+  }
+  return [...new Set(values.map(value => String(value || '').trim()).filter(value => value.length > 2))];
+}
+function localityMatch(text: string, localityNames: readonly string[]): string | null {
+  const normalized = ' ' + normalizedLocality(text) + ' ';
+  for (const name of localityNames) {
+    const needle = normalizedLocality(name);
+    if (needle.length > 2 && normalized.includes(' ' + needle + ' ')) return name;
+  }
+  const municipalAlias = normalized.includes(' tschiertschen praden ');
+  if (municipalAlias && localityNames.some(name => /tschiertschen|praden/i.test(name))) {
+    return localityNames.find(name => /tschiertschen|praden/i.test(name)) || null;
+  }
+  return null;
+}
+function linksFrom(html: string, baseUrl: string, localityNames: readonly string[], excludedLocalities: readonly string[], parentText: string): string[] {
   const found = new Set<string>();
   const sourceHost = new URL(baseUrl).hostname.toLowerCase();
+  const parentHasLocality = localityMatch(parentText + ' ' + baseUrl, localityNames) !== null;
+  const explicitOtherLocality = (text: string) => localityMatch(text, excludedLocalities) !== null && localityMatch(text, localityNames) === null;
   for (const match of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)) {
     try {
       let url = new URL(decode(match[1]), baseUrl);
       if (/duckduckgo\.com$/i.test(url.hostname) && url.searchParams.has('uddg')) url = new URL(url.searchParams.get('uddg')!);
       const anchorText = decode(match[2].replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
-      const accommodationHint = /ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|holiday home|rental|mieten|tschiertschen|praden/i.test(anchorText + ' ' + url.pathname);
-      const brochurePdf = url.pathname.toLowerCase().endsWith('.pdf') && /download|pdf|brosch|unterkunft|ferien/i.test(anchorText + ' ' + url.pathname);
-      const sameHostDetail = url.hostname.toLowerCase() === sourceHost && /\/ukv\/house\//i.test(url.pathname);
-      const externalResult = url.hostname.toLowerCase() !== sourceHost && !/(duckduckgo|google|bing|facebook|instagram|youtube|linkedin)\./i.test(url.hostname) && accommodationHint;
-      const localListingPath = url.hostname.toLowerCase() === sourceHost && /ukv|ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|haus-mieten|rooms?|listing|property/i.test(url.pathname);
-      if (url.protocol === 'https:' && (sameHostDetail || localListingPath || externalResult || brochurePdf)) found.add(canonicalSourceUrl(url.toString()));
+      const combined = anchorText + ' ' + url.pathname + ' ' + url.search;
+      const accommodationHint = /ferienwohnung|ferienhaus|unterkunft|chalet|maien[sä]ss|apartment|wohnung|holiday home|holiday apartment|vacation rental|rental|mieten|listing|property|rooms?\b/i.test(combined);
+      const localityHint = localityMatch(combined, localityNames) !== null;
+      const otherLocality = explicitOtherLocality(combined);
+      const brochurePdf = url.pathname.toLowerCase().endsWith('.pdf') && /download|pdf|brosch|unterkunft|ferien/i.test(combined) && (localityHint || parentHasLocality) && !otherLocality;
+      const sameHost = url.hostname.toLowerCase() === sourceHost;
+      const sameHostDetail = sameHost && /\/ukv\/house\//i.test(url.pathname) && (localityHint || parentHasLocality) && !otherLocality;
+      const sameHostLocalListing = sameHost && /(?:ferienwohnung|ferienhaus|unterkunft|chalet|apartment|wohnung|listing|property|rooms?)/i.test(url.pathname) && !/\/ukv\/(?:contact|result|search|map|order)/i.test(url.pathname) && (localityHint || parentHasLocality) && !otherLocality;
+      const isSearchOrSocial = /(?:duckduckgo|google|bing|facebook|instagram|youtube|linkedin|booking|airbnb|vrbo|holidu|tripadvisor|fewo-direkt|expedia)\./i.test(url.hostname);
+      const externalDetail = !sameHost && !isSearchOrSocial && accommodationHint && (localityHint || parentHasLocality) && url.pathname.length > 1 && !isAggregatorIndex(url.toString()) && !otherLocality;
+      if (url.protocol === 'https:' && (sameHostDetail || sameHostLocalListing || externalDetail || (brochurePdf && (sameHost || localityHint)))) found.add(canonicalSourceUrl(url.toString()));
     } catch { /* malformed or non-public result link */ }
   }
   return [...found];
 }
-function isCatalogue(url: string): boolean { const parsed = new URL(url); return /\/Tschiertschen\/ukv\/?$/i.test(parsed.pathname) || /\/ukv\/(?:result|search)\//i.test(parsed.pathname) || /\/ukv\/search$/i.test(parsed.pathname); }
+function isCatalogue(url: string): boolean { const parsed = new URL(url); return /\/ukv\/?$/i.test(parsed.pathname) || /\/ukv\/(?:result|search)\//i.test(parsed.pathname) || /\/ukv\/search$/i.test(parsed.pathname); }
 function isDetailPath(url: string): boolean { return /\/ukv\/house\//i.test(new URL(url).pathname); }
 
 /** Follow only explicit next-page links or numbered pages on the same catalogue route. */
@@ -86,10 +120,8 @@ function isAggregatorIndex(url: string): boolean {
   if (!/(?:^|\.)(?:airbnb|vrbo|booking|holidu|tripadvisor|fewo-direkt|expedia)\.[a-z.]+$/.test(host)) return false;
   return !/\/(?:rooms|h|hotel|details?)\/[^/]+/i.test(parsed.pathname);
 }
-function localityIn(text: string): string | null {
-  if (/\bTschiertschen\b/i.test(text)) return 'Tschiertschen';
-  if (/\bPraden\b/i.test(text)) return 'Praden';
-  return null;
+function localityIn(text: string, localityNames: readonly string[]): string | null {
+  return localityMatch(text, localityNames);
 }
 function priceFacts(text: string): { priceText: string | null; priceAmount: number | null; currency: string | null; pricePeriod: string | null } {
   const match = text.match(/(?:CHF|Fr)[^0-9]{0,3}(\d[\d'’.,]*)(?:\s*(?:\/|pro\s+)(Nacht|Woche|Monat|Tag|night|week|month))?/i) || text.match(/(\d[\d'’.,]*)\s*CHF(?:\s*(?:\/|pro\s+)(Nacht|Woche|Monat|Tag))?/i);
@@ -144,16 +176,33 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
   const unique = new Map<string, { label: string; sourceId: string; format: 'html' | 'pdf' }>();
   const skipUrls = new Set((options.skipUrls || []).map(value => { try { return canonicalSourceUrl(value); } catch { return ''; } }));
   for (const target of targets) for (const source of target.sourceUrls) { const key = canonicalSourceUrl(source.url); if (!skipUrls.has(key) && !unique.has(key)) unique.set(key, { label: source.label, sourceId: source.sourceId, format: source.format }); }
-  const queue: SourceQueueItem[] = [...unique.entries()].map(([url, source]) => ({ url, ...source }));
+  const localityBySource = new Map<string, { localityName: string; localityAliases: string[]; excludedLocalities: string[] }>();
+  for (const target of targets) {
+    const names = localityNamesForTarget(target);
+    const localityName = target.locality || names[0] || target.benchmarkTitle;
+    const localityAliases = [...new Set([...(target.localityAliases || []), ...names.filter(name => normalizedLocality(name) !== normalizedLocality(localityName))])];
+    const excludedLocalities = [...new Set(target.excludedLocalities || [])];
+    for (const source of target.sourceUrls) localityBySource.set(canonicalSourceUrl(source.url), { localityName, localityAliases, excludedLocalities });
+  }
+  const maxQueuedUrls = Math.max(50, Math.min(1000, Math.floor(options.maxQueuedUrls || 300)));
+  const queue: SourceQueueItem[] = [...unique.entries()].slice(0, maxQueuedUrls).map(([url, source]) => ({ url, ...source, ...(localityBySource.get(url) || {}) }));
   const queued = new Set(queue.map(item => item.url));
-  const maxQueuedUrls = Math.max(100, Math.min(5000, Math.floor(options.maxQueuedUrls || 5000)));
-  let resumedUrls = 0; let queueLimitDrops = 0;
+  
+  let resumedUrls = 0; let queueLimitDrops = Math.max(0, unique.size - queue.length); let localityScopeDrops = 0;
+  const registeredHosts = new Set(queue.map(item => { try { return new URL(item.url).hostname.toLowerCase(); } catch { return ''; } }));
   for (const candidate of options.resumeQueue || []) {
-    if (queue.length >= maxQueuedUrls || !candidate || !['html', 'pdf'].includes(candidate.format) || !candidate.sourceId || !candidate.label) continue;
+    if (queue.length >= maxQueuedUrls || !candidate || !['html', 'pdf'].includes(candidate.format) || !candidate.sourceId || !candidate.label) { queueLimitDrops++; continue; }
     try {
       const url = canonicalSourceUrl(candidate.url);
       if (queued.has(url)) continue;
-      queue.push({ url, label: String(candidate.label).slice(0, 240), sourceId: String(candidate.sourceId).slice(0, 120), format: candidate.format });
+      const candidateHost = new URL(url).hostname.toLowerCase();
+      const names = [...new Set([candidate.localityName || '', ...(candidate.localityAliases || [])].filter(Boolean))];
+      const excluded = candidate.excludedLocalities || [];
+      const hasLocality = localityMatch(url + ' ' + candidate.label, names) !== null && localityMatch(url + ' ' + candidate.label, excluded) === null;
+      const isRegisteredHost = registeredHosts.has(candidateHost);
+      const resumeCandidate = /ferienwohnung|ferienhaus|unterkunft|chalet|apartment|wohnung|listing|property|rooms?|brosch|pdf/i.test(url + ' ' + candidate.label);
+      if (!isRegisteredHost && !(hasLocality && resumeCandidate)) { localityScopeDrops++; continue; }
+      queue.push({ url, label: String(candidate.label).slice(0, 240), sourceId: String(candidate.sourceId).slice(0, 120), format: candidate.format, localityName: candidate.localityName, localityAliases: candidate.localityAliases, excludedLocalities: candidate.excludedLocalities });
       queued.add(url); resumedUrls++;
     } catch { /* discard malformed persisted queue entries */ }
   }
@@ -181,17 +230,26 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       const html = result.page.html; let text = visibleText(html); let title = pageTitle(html); let pdfTextExtracted = false; let pdfLinks: string[] = [];
       if (isPdf) { try { if (!result.page.rawBytes) throw new Error('pdf_bytes_missing'); const pdf = await getDocumentProxy(result.page.rawBytes, { maxImageSize: 16000000 }); if (pdf.numPages > 40) throw new Error('pdf_page_limit'); const extracted = await extractText(pdf, { mergePages: true }); text = String(extracted.text || '').slice(0, 90000); pdfTextExtracted = text.trim().length > 80; const linkResult = await extractLinks(pdf); pdfLinks = linkResult.links.flat().filter(value => /^https:\/\//i.test(value)); if (!title) title = text.split(/\r?\n/).map(line => line.trim()).find(line => line.length > 5 && line.length < 180) || ''; } catch (error) { unsupported++; observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'unsupported', reason: 'pdf_extraction_failed:' + String((error as Error)?.message || error).slice(0,100), httpStatus: result.page.statusCode }); continue; } }
       const paginationUrls = new Set(paginationLinksFrom(html, finalUrl));
-      const childLinks = [...new Set([...linksFrom(html, finalUrl), ...pdfLinks, ...paginationUrls])];
-      const pdfEntries = pdfTextExtracted ? extractPdfAccommodationEntries(text) : [];
-      const catalog = !isDetailPath(finalUrl) && (isCatalogue(finalUrl) || pdfEntries.length >= 3 || (childLinks.length >= 3 && /unterk[uü]nfte|ferienwohnungen|tschiertschen/i.test(title + ' ' + text.slice(0, 800))));
+      const localityNames = [...new Set([task.localityName || '', ...(task.localityAliases || [])].filter(Boolean))];
+      const excludedLocalities = task.excludedLocalities || [];
+      const childLinks = [...new Set([...linksFrom(html, finalUrl, localityNames, excludedLocalities, text), ...pdfLinks.filter(link => localityMatch(link, localityNames) !== null || localityMatch(text, localityNames) !== null), ...paginationUrls])];
+      const pdfEntries = pdfTextExtracted ? extractPdfAccommodationEntries(text).filter(entry => localityMatch(entry.excerpt, localityNames) !== null) : [];
+      const catalog = !isDetailPath(finalUrl) && (isCatalogue(finalUrl) || pdfEntries.length >= 3 || (childLinks.length >= 3 && /unterk[uü]nfte|ferienwohnungen/i.test(title + ' ' + text.slice(0, 800)) && localityMatch(title + ' ' + text + ' ' + finalUrl, localityNames) !== null));
       let cardCreated = pdfEntries.length > 0;
       if (catalog) {
         catalogues++;
-        for (const entry of pdfEntries) { const propertyKey = normalizedPropertyKey(entry.title); const id = 'pdf-' + propertyKey.replace(/[^a-z0-9]+/g, '-').slice(0,70); if (!cards.some(card => normalizedPropertyKey(card.title) === propertyKey)) cards.push({ id, title: entry.title, url: canonicalSourceUrl(finalUrl), host: new URL(finalUrl).hostname, locality: 'Tschiertschen', priceText: null, priceAmount: null, currency: null, pricePeriod: null, rooms: roomCount(entry.excerpt), excerpt: entry.excerpt, sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)] }); }
+        for (const entry of pdfEntries) { const propertyKey = normalizedPropertyKey(entry.title); const id = 'pdf-' + propertyKey.replace(/[^a-z0-9]+/g, '-').slice(0,70); if (!cards.some(card => normalizedPropertyKey(card.title) === propertyKey)) cards.push({ id, title: entry.title, url: canonicalSourceUrl(finalUrl), host: new URL(finalUrl).hostname, locality: localityIn(entry.excerpt, localityNames), priceText: null, priceAmount: null, currency: null, pricePeriod: null, rooms: roomCount(entry.excerpt), excerpt: entry.excerpt, sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)] }); }
         const frontItems: SourceQueueItem[] = []; const paginationItems: SourceQueueItem[] = []; const backItems: SourceQueueItem[] = [];
+        const externalQueuedPerHost = new Map<string, number>(); let externalCandidateCount = 0;
         for (const child of childLinks) {
           if (queued.has(child) || !isQueueableChild(child, paginationUrls)) continue;
-          const item: SourceQueueItem = { url: child, label: (paginationUrls.has(child) ? 'Catalogue pagination discovered from ' : 'Detail page discovered from ') + task.label, sourceId: task.sourceId, format: 'html' };
+          const childHost = new URL(child).hostname.toLowerCase();
+          if (childHost !== host) {
+            const hostCount = externalQueuedPerHost.get(childHost) || 0;
+            if (externalCandidateCount >= 150 || hostCount >= 30) { queueLimitDrops++; continue; }
+            externalQueuedPerHost.set(childHost, hostCount + 1); externalCandidateCount++;
+          }
+          const item: SourceQueueItem = { url: child, label: (paginationUrls.has(child) ? 'Catalogue pagination discovered from ' : 'Local property candidate discovered from ') + task.label, sourceId: task.sourceId, format: 'html', localityName: task.localityName, localityAliases: task.localityAliases, excludedLocalities: task.excludedLocalities };
           (isDetailPath(child) ? frontItems : paginationUrls.has(child) ? paginationItems : backItems).push(item);
         }
         // Preserve detail-first ordering; verified pagination follows property details and precedes generic discovered links.
@@ -204,11 +262,11 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
         for (const item of acceptedBack) queued.add(item.url);
         queue.push(...acceptedBack); detailLinks += acceptedBack.length;
       }
-      const facts = priceFacts(text); const rooms = roomCount(text); const selectedLocality = targets[0]?.benchmarkTitle || ''; const locality = localityIn(text) || (selectedLocality && text.toLocaleLowerCase().includes(selectedLocality.toLocaleLowerCase()) ? selectedLocality : null);
-      const outsideTargetLocality = /\b7000\s+Chur\b/i.test(text) && locality === null && !/\/Tschiertschen\/ukv\//i.test(finalUrl); const aggregatorIndex = isAggregatorIndex(finalUrl);
+      const facts = priceFacts(text); const rooms = roomCount(text); const locality = localityIn(text + ' ' + finalUrl, localityNames);
+      const outsideTargetLocality = locality === null; const aggregatorIndex = isAggregatorIndex(finalUrl);
       const accommodation = /ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|maien[sä]ss|holiday (?:home|apartment|rental)|vacation rental|appartement|wohnung|haus mieten/i.test(title + ' ' + text.slice(0, 5000));
       const utilityPage = /(?:preise|pricing|price|kontakt|contact|booking|buchen|belegung|availability|galerie|gallery|downloads?|impressum|agb|terms|datenschutz|privacy)(?:\.html)?(?:\/|$)/i.test(new URL(finalUrl).pathname) || /(?:preise|mietpreise|kontakt|buchen|belegungskalender|galerie|downloads|impressum|datenschutz)/i.test(title);
-      const detailPage = /\/ukv\/house\//i.test(new URL(finalUrl).pathname) || (!catalog && !utilityPage && accommodation && title.length > 2 && (locality !== null || /tschiertschen|praden/i.test(finalUrl) || /(?:\/listing\/|\/property\/|\/ferienwohnung|\/ferienhaus|\/unterkunft)/i.test(new URL(finalUrl).pathname)));
+      const detailPage = /\/ukv\/house\//i.test(new URL(finalUrl).pathname) || (!catalog && !utilityPage && accommodation && title.length > 2 && (locality !== null || /(?:\/listing\/|\/property\/|\/ferienwohnung|\/ferienhaus|\/unterkunft)/i.test(new URL(finalUrl).pathname)));
       if (detailPage && title && !outsideTargetLocality && !catalog && !aggregatorIndex) {
         const id = canonicalSourceUrl(finalUrl).replace(/\/$/, '');
         const propertyKey = normalizedPropertyKey(title);
@@ -220,5 +278,5 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
   };
   await Promise.all(Array.from({ length: concurrency }, () => worker()));
   const pendingUrls = queue.slice(cursor).map(item => ({ ...item }));
-  return { cards, observations, pendingUrls, summary: { registeredTargets: targets.length, uniqueSourceUrls: queue.length, resumedUrls, attemptedUrls: observations.length, fetchedPages: fetched, failedPages: failed, unsupportedDocuments: unsupported, cataloguesExpanded: catalogues, discoveredDetailUrls: detailLinks, sourceCards: cards.length, maxPages, maxQueuedUrls, pendingUrls: pendingUrls.length, queueLimitDrops, truncatedUrls: pendingUrls.length } };
+  return { cards, observations, pendingUrls, summary: { registeredTargets: targets.length, uniqueSourceUrls: queue.length, resumedUrls, localityScopeDrops, attemptedUrls: observations.length, fetchedPages: fetched, failedPages: failed, unsupportedDocuments: unsupported, cataloguesExpanded: catalogues, discoveredDetailUrls: detailLinks, sourceCards: cards.length, maxPages, maxQueuedUrls, pendingUrls: pendingUrls.length, queueLimitDrops, truncatedUrls: pendingUrls.length } };
 }
