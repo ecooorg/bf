@@ -2472,10 +2472,15 @@
       "title": "Sommer im Vorratskeller",
       "url": "https://www.chur.ch/index.php/geschichtechur/97516",
       "period": "Discovered as a linked public archive/document from Stadtarchiv Chur institutional page",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/abteilungen/9107"
+      "discoveredFrom": "https://www.chur.ch/index.php/abteilungen/9107",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:52:14.377Z",
+      "finalUrl": "https://www.chur.ch/index.php/geschichtechur/97516",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:52:14.377Z"
     },
     {
       "recordId": "src-fe3c64007545d235",
@@ -8188,7 +8193,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T21:52:06.472Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T21:52:14.377Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
