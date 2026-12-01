@@ -683,6 +683,18 @@
       "lastCheckedAt": "2026-12-01T22:25:38.372Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a30f5a92d095bbf5",
+      "localityId": "passugg",
+      "name": "Geschichte, Geografie 308",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=history,%20geography",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:27:00.571Z",
+      "lastCheckedAt": "2026-12-01T22:27:00.571Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
