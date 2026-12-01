@@ -409,9 +409,15 @@
       "title": "Historic local map and photo holdings discovery",
       "url": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/fotosammlungen/Seiten/Fotosammlung.aspx",
       "period": "Cantonal archive image holdings include architecture/tourism; Passugg finding aids and records pending.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-a54b2895f15e346b",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:27:44.170Z",
+      "finalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/fotosammlungen/Seiten/Fotosammlung.aspx",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:27:44.170Z"
     },
     {
       "recordId": "chur-0",
@@ -2688,7 +2694,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:27:39.358Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:27:44.170Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }

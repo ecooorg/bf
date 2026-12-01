@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:24:22.104Z",
-  "updatedAt": "2026-12-01T21:25:37.257Z",
+  "updatedAt": "2026-12-01T21:27:44.170Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -17,8 +17,8 @@
       "label": "public_documents_and_maps",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 2,
+      "documentCount": 2
     },
     {
       "id": "local_associations_and_directories",
@@ -30,8 +30,8 @@
     }
   ],
   "totals": {
-    "sources": 2,
-    "documents": 2,
+    "sources": 3,
+    "documents": 3,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0

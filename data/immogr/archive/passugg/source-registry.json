@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-01T21:25:37.257Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a54b2895f15e346b",
+      "localityId": "passugg",
+      "name": "Historic local map and photo holdings discovery",
+      "canonicalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/fotosammlungen/Seiten/Fotosammlung.aspx",
+      "canonicalDomain": "www.gr.ch",
+      "sourceFamily": "public_documents_and_maps",
+      "firstSeenAt": "2026-12-01T21:27:44.170Z",
+      "lastCheckedAt": "2026-12-01T21:27:44.170Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
