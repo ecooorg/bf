@@ -3523,10 +3523,14 @@
       "title": "Wikipedia: Joseph Planta",
       "url": "https://de.wikipedia.org/wiki/Joseph_Planta",
       "period": "Discovered as a linked public archive/document from Wikipedia search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Chur%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json"
+      "discoveredFrom": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Chur%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T22:14:43.082Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-fc57a358a3bbc7d5",
@@ -14585,7 +14589,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:14:34.372Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:14:43.082Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
