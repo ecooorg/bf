@@ -14,7 +14,6 @@ const ARCHIVE_BATCH_SIZE = 10;
 const ARCHIVE_BATCH_BUDGET_MS = 180_000;
 const MAX_PDF_PAGES = 250;
 const MAX_TOTAL_BYTES = 500_000_000;
-let cycleInFlight = false;
 let batchInFlight = false;
 
 type Lead = { recordId:string; locality:string; family:string; title:string; url:string; period?:string; discoveryStatus?:string; fullCaptureStatus?:string; rightsReview?:string; attempts?:number; [key:string]:unknown };
@@ -114,15 +113,17 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
       // Wikipedia API search results.
       else if(Array.isArray(json?.query?.search)){for(const item of json.query.search){const title=String(item.title||'');const snippet=String(item.snippet||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();if(title){links.push({url:new URL('/wiki/'+encodeURIComponent(title.replace(/ /g,'_')),final.origin).toString(),label:'Wikipedia: '+title});lines.push(title+(snippet?' | '+snippet:''));}}}
       // Wikidata entity search.
-      else if(Array.isArray(json?.search)){for(const item of json.search){const id=String(item.id||'');const label=String(item.label||item.description||id);if(/^Q\\d+$/.test(id)){links.push({url:'https://www.wikidata.org/wiki/'+id,label:'Wikidata: '+label});lines.push(id+' | '+label+' | '+String(item.description||''));}}}
+      else if(Array.isArray(json?.search)){for(const item of json.search){const id=String(item.id||'');const label=String(item.label||item.description||id);if(/^Q\d+$/.test(id){links.push({url:'https://www.wikidata.org/wiki/'+id,label:'Wikidata: '+label});lines.push(id+' | '+label+' | '+String(item.description||''));}}}
       // Internet Archive advanced-search results.
       else if(Array.isArray(json?.response?.docs)){for(const item of json.response.docs){const id=String(item.identifier||'');const title=String(item.title||id);if(id){links.push({url:'https://archive.org/details/'+encodeURIComponent(id),label:'Internet Archive: '+title});lines.push(title+' | '+id+' | '+String(item.date||'')+' | '+String(item.mediatype||''));}}}
       // Google Books search.
       else if(Array.isArray(json?.items)){for(const item of json.items){const id=String(item.id||'');const info=item.volumeInfo||{};const title=String(info.title||id);if(id){links.push({url:'https://books.google.com/books?id='+encodeURIComponent(id),label:'Book catalogue: '+title});lines.push(title+' | '+String(info.authors||'')+' | '+String(info.publishedDate||'')+' | '+String(info.description||'').slice(0,500));}}}
+      // OpenAlex works search results.
+      else if(Array.isArray(json?.results)){for(const item of json.results){const id=String(item.id||'');const title=String(item.title||id);const doi=String(item.doi||'');if(id){links.push({url:id,label:'Research catalogue: '+title});lines.push(title+' | '+String(item.publication_year||'')+' | '+String(item.type||'')+' | '+doi);}}}
       // Wayback CDX rows (header row followed by snapshot records).
-      else if(Array.isArray(json)&&json.length>1&&Array.isArray(json[0])){for(const row of json.slice(1)){if(row.length>=3&&/^\\d{14}$/.test(String(row[1]))&&/^https?:\\/\\//.test(String(row[2]))){links.push({url:'https://web.archive.org/web/'+row[1]+'/'+row[2],label:'Wayback snapshot '+row[1]+' '+row[2]});}}}
+      else if(Array.isArray(json)&&json.length>1&&Array.isArray(json[0])){for(const row of json.slice(1)){if(row.length>=3&&/^\d{14}$/.test(String(row[1]))&&/^https?:\/\//.test(String(row[2]))){links.push({url:'https://web.archive.org/web/'+row[1]+'/'+row[2],label:'Wayback snapshot '+row[1]+' '+row[2]});}}}
       const normalized=normalizeArchiveDiscoveredLinks(links,final.toString()).slice(0,100);
-      return {status:lines.length>1?'captured_text':'metadata_only',title:lead.title,text:lines.join('\\n').slice(0,MAX_TEXT_CHARS),contentType:type,finalUrl:final.toString(),reason:lines.length>1?undefined:'JSON_SEARCH_NO_RESULTS',discoveredLinks:normalized};
+      return {status:lines.length>1?'captured_text':'metadata_only',title:lead.title,text:lines.join('\n').slice(0,MAX_TEXT_CHARS),contentType:type,finalUrl:final.toString(),reason:lines.length>1?undefined:'JSON_SEARCH_NO_RESULTS',discoveredLinks:normalized};
     }catch(error){throw new Error('JSON_METADATA_PARSE_FAILED:'+String((error as Error)?.message||error).slice(0,100));}
   }
   if(type.includes('pdf') || final.pathname.toLowerCase().endsWith('.pdf') || (bytes[0]===0x25&&bytes[1]===0x50&&bytes[2]===0x44&&bytes[3]===0x46)){
@@ -162,7 +163,7 @@ async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>
     const locality=String(lead.locality);
     const now=new Date().toISOString();
     const sourceId=stableArchiveId(lead.url);
-    let capture:{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;discoveredLinks?:Array<{url:string;label:string}>;originalBase64?:string;originalSha256?:string;originalSizeBytes?:number;originalExtension?:string};
+    let capture:{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;discoveredLinks?:Array<{url:string;label:string;rightsReview?:string}>;originalBase64?:string;originalSha256?:string;originalSizeBytes?:number;originalExtension?:string};
     try{capture=await fetchPublicLead(lead);}
     catch(error){
       const attempts=Number(lead.attempts||0)+1;
@@ -211,12 +212,13 @@ async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>
     const childLinks=normalizedLinks.filter(link=>{try{
       const u=safeUrl(link.url);
       const sameHost=u.hostname===parentHost||u.hostname.endsWith('.'+parentHost);
+      const knownDiscoveryHost=['commons.wikimedia.org','upload.wikimedia.org','wikipedia.org','wikidata.org','archive.org','google.com','openalex.org','e-periodica.ch','e-newspaperarchives.ch','portacultura.gr.ch','web.archive.org'].some(host=>u.hostname===host||u.hostname.endsWith('.'+host));
       const hint=(link.label+' '+u.pathname+' '+u.search).toLowerCase();
       const archiveHint=/(archiv|geschichte|chronik|brosch|katalog|karte|foto|bild|image|iiif|canvas|scan|museum|dokument|prospekt|tourismus|ortsnamen|publikation|wikipedia|wikidata|search|newspaper|periodical|collection|snapshot|book)/i.test(hint)||hint.includes('.pdf');
       const localHint=/(tschiertschen|praden|passugg|chur)/i.test(hint);
       const excluded=/(booking|airbnb|vrbo|ferienwohnung|ferienhaus|unterkunft)/i.test(hint)||hint.includes('/ukv/house');
       const key=stripSlash(u.toString());
-      return !excluded&&(sameHost||localHint)&&archiveHint&&!knownUrls.has(key);
+      return !excluded&&(sameHost||localHint||knownDiscoveryHost)&&archiveHint&&!knownUrls.has(key);
     }catch{return false;}}).slice(0,12);
     for(const link of childLinks){
       const url=canonicalLink(link.url);
