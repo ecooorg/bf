@@ -4215,10 +4215,15 @@
       "title": "Research catalogue: The woodlice of Switzerland (Crustacea, Isopoda, Oniscidea), with 6 new records from heated greenhouses",
       "url": "https://openalex.org/W4300817287",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Passugg",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Passugg%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Passugg%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:53:49.683Z",
+      "finalUrl": "https://openalex.org/works/W4300817287",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-01T21:53:49.683Z"
     },
     {
       "recordId": "src-407ac3d657285278",
@@ -8685,7 +8690,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:53:42.279Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:53:49.683Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

@@ -311,6 +311,18 @@
       "lastCheckedAt": "2026-12-01T21:53:18.976Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d19663d9ae916c1d",
+      "localityId": "passugg",
+      "name": "Research catalogue: The woodlice of Switzerland (Crustacea, Isopoda, Oniscidea), with 6 new records from heated greenhouses",
+      "canonicalUrl": "https://openalex.org/W4300817287",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T21:53:49.683Z",
+      "lastCheckedAt": "2026-12-01T21:53:49.683Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }
