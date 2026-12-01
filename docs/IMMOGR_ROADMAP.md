@@ -59,3 +59,9 @@ Do not mark a phase complete without code inspection, regression tests and a run
 - **IMPLEMENTED:** public email/phone extraction from retrieved text; exact-source association to property candidates; evidence-backed role classification and intermediary/directness labels; timestamps and quote provenance; schema for persisted contact points.
 - **PARTIAL:** no separate contact-page traversal yet; candidate contacts are emitted in run reports but not yet automatically inserted into the registry.
 - **NOT_IMPLEMENTED:** verified owner identity, person/organization resolution, owner-contact validation, outreach status tracking.
+
+
+## PATCH 6 — prospect register and coverage UI
+- **IMPLEMENTED:** separate property prospect register; rental episode history and evidence; source links; contact role/directness display; counts; filters for owner-role direct contact, intermediary, historical, and no-contact.
+- **PARTIAL:** UI reads candidates from the latest run report; durable database-backed prospect list and status editing are not yet wired.
+- **NOT_IMPLEMENTED:** outreach CRM, follow-up state, verified owner contact status, coverage map.
