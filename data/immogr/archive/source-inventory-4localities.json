@@ -10111,10 +10111,15 @@
       "title": "O.A. 2",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=O.A.&f:journal=htr-001",
       "period": "Discovered as a linked public archive/document from Schweizer Hotel-Revue = Revue suisse des hotels 388",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:50:05.971Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=O.A.&f:journal=htr-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:50:05.971Z"
     },
     {
       "recordId": "src-d24f4ed6edb93240",
@@ -55581,6 +55586,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Chapter&f:author=%5Bs.n.%5D"
+    },
+    {
+      "recordId": "src-65e30c04770897ac",
+      "sourceId": "src-65e30c04770897ac",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=O.A.&lang=de&f:journal=htr-001",
+      "period": "Discovered as a linked public archive/document from O.A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=O.A.&f:journal=htr-001"
+    },
+    {
+      "recordId": "src-57f32f98700dd466",
+      "sourceId": "src-57f32f98700dd466",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=O.A.&lang=fr&f:journal=htr-001",
+      "period": "Discovered as a linked public archive/document from O.A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=O.A.&f:journal=htr-001"
+    },
+    {
+      "recordId": "src-d8c4b3013aa8db5b",
+      "sourceId": "src-d8c4b3013aa8db5b",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=O.A.&lang=en&f:journal=htr-001",
+      "period": "Discovered as a linked public archive/document from O.A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=O.A.&f:journal=htr-001"
+    },
+    {
+      "recordId": "src-546f8f90d7db76e0",
+      "sourceId": "src-546f8f90d7db76e0",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Schweizer Hotel-Revue = Revue suisse des hotels",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=O.A.",
+      "period": "Discovered as a linked public archive/document from O.A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=O.A.&f:journal=htr-001"
+    },
+    {
+      "recordId": "src-f792a66d58b43f36",
+      "sourceId": "src-f792a66d58b43f36",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Schweizer Hotelier-Verein 2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=O.A.&f:editor=Schweizer%20Hotelier-Verein&f:journal=htr-001",
+      "period": "Discovered as a linked public archive/document from O.A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=O.A.&f:journal=htr-001"
+    },
+    {
+      "recordId": "src-a403c274d84a8481",
+      "sourceId": "src-a403c274d84a8481",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:author=O.A.&f:journal=htr-001",
+      "period": "Discovered as a linked public archive/document from O.A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=O.A.&f:journal=htr-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -55601,7 +55684,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T23:49:55.179Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T23:50:05.971Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
