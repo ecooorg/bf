@@ -239,6 +239,18 @@
       "lastCheckedAt": "2026-12-01T21:49:18.772Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-046af9e61eb482c8",
+      "localityId": "passugg",
+      "name": "Rubrik 576",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Group",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T21:49:49.876Z",
+      "lastCheckedAt": "2026-12-01T21:49:49.876Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
