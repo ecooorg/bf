@@ -669,9 +669,13 @@
       "title": "Porta Cultura FN XII 13/18 Nr. 02286/A Tschiertschen church and Pension Central (1908)",
       "url": "https://portacultura.gr.ch/api/records/7357465d4ba948e0afcc1369cef30d5f/export/",
       "period": "State Archive photograph of the Reformed church, Pension Central (Calonder) and surroundings, dated 1908.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T20:41:26.247Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-016",
