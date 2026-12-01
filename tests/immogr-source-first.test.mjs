@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { crawlRegisteredSources, extractPdfAccommodationEntries } from '../server/immogr/source-first.ts';
 import { compareSourceCardsToBenchmark } from '../server/immogr/benchmark-compare.ts';
 import { buildHistoricalSourceDiscoverySeeds, createImmoGRLocalityProfile, historicalDiscoverySourceFamilies } from '../server/immogr/locality-profile.ts';
+import { buildPropertyIdentityCandidates, buildPropertyKey, inferRentalEpisode } from '../server/immogr/property-registry.ts';
 
 test('Tschiertschen manifest defines 28 source targets and only retrieval URLs', async () => {
   const manifest = JSON.parse(await readFile(new URL('../config/immogr/tschiertschen-benchmark-targets.json', import.meta.url), 'utf8'));
@@ -357,4 +358,32 @@ test('PATCH 2 discovery profiles preserve canonical locality while aliases are o
   const seeds = buildHistoricalSourceDiscoverySeeds(profile);
   assert.equal(seeds.length, historicalDiscoverySourceFamilies.reduce((n, family) => n + family.queryTerms.length, 0));
   assert.ok(seeds.every(seed => decodeURIComponent(new URL(seed.url).searchParams.get('q')).includes('"Malix"')));
+});
+
+
+test('PATCH 4: stable property key uses normalized name and exact locality, not source URL', () => {
+  assert.equal(buildPropertyKey('Ferienwohnung Montalin', 'Tschiertschen'), buildPropertyKey('Montalin Apartment', 'Tschiertschen'));
+  assert.notEqual(buildPropertyKey('Montalin', 'Tschiertschen'), buildPropertyKey('Montalin', 'Praden'));
+});
+
+test('PATCH 4: separate rental episodes are attached to one property and evidence stays source-specific', () => {
+  const cards = [
+    { id:'a', title:'Ferienwohnung Montalin', url:'https://tourism.example/a', host:'tourism.example', locality:'Tschiertschen', priceText:'CHF 150/night', priceAmount:150, currency:'CHF', pricePeriod:'night', rooms:3.5, excerpt:'Ferienwohnung Montalin in Tschiertschen, winter season 2022/23, CHF 150 per Nacht', sourceId:'tourism', httpStatus:200, fetchedAt:'2026-11-30T00:00:00Z', sourceUrls:['https://tourism.example/a'] },
+    { id:'b', title:'Montalin Apartment', url:'https://owner.example/montalin', host:'owner.example', locality:'Tschiertschen', priceText:'CHF 1200/month', priceAmount:1200, currency:'CHF', pricePeriod:'month', rooms:3.5, excerpt:'Apartment Montalin available for long term rental from 2024, CHF 1200 per month', sourceId:'owner', httpStatus:200, fetchedAt:'2026-12-01T00:00:00Z', sourceUrls:['https://owner.example/montalin'] },
+  ];
+  const candidates=buildPropertyIdentityCandidates(cards);
+  assert.equal(candidates.length,1);
+  assert.equal(candidates[0].sourceUrls.length,2);
+  assert.equal(candidates[0].rentalEpisodes.length,2);
+  assert.equal(candidates[0].rentalEpisodes[0].rentalFormat,'tourist');
+  assert.equal(candidates[0].rentalEpisodes[0].periodLabel,'2022/23');
+  assert.equal(candidates[0].rentalEpisodes[1].rentalFormat,'long_term');
+  assert.equal(candidates[0].rentalEpisodes[1].pricePeriod,'month');
+});
+
+test('PATCH 4: single-source evidence is retained without inferring an exact rental period', () => {
+  const episode=inferRentalEpisode({sourceId:'archive',sourceUrl:'https://archive.example/file.pdf',observedAt:'2026-12-01T00:00:00Z',priceAmount:null,currency:null,pricePeriod:null,excerpt:'Historic accommodation directory entry for a chalet in Tschiertschen'});
+  assert.equal(episode.rentalFormat,'unknown');
+  assert.equal(episode.periodLabel,null);
+  assert.equal(episode.evidenceQuote.includes('Historic accommodation directory'),true);
 });
