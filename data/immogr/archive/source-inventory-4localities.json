@@ -286,8 +286,8 @@
       "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-01T21:12:42.526Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-01T21:22:30.674Z",
       "lastError": "Invalid PDF structure.",
       "failureClass": "transient"
     },
@@ -2339,7 +2339,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:13:12.298Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:22:30.674Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }
