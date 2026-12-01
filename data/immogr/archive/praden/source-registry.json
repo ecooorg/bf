@@ -1403,6 +1403,18 @@
       "lastCheckedAt": "2026-12-01T23:08:33.676Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-91b789c08c114574",
+      "localityId": "praden",
+      "name": "Schweizerische Lehrerzeitung 16",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=slz-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:09:15.873Z",
+      "lastCheckedAt": "2026-12-01T23:09:15.873Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
