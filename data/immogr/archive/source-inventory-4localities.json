@@ -534,9 +534,13 @@
       "title": "Porta Cultura FN XXII/086 Hotel/Pension Brüesch with surroundings (ca. 1953)",
       "url": "https://portacultura.gr.ch/records/f37a79ac1f33470192fbd3bedf8da920",
       "period": "State Archive glass negative; hotel/pension with church tower and neighbouring buildings; freely viewable, reproduction copyright reserved.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T18:43:49.258Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-06-porta-cultura-fn-xxii-052-pension-br-esch-st-bli-now",
