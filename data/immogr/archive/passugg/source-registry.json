@@ -1127,6 +1127,18 @@
       "lastCheckedAt": "2026-12-01T22:55:47.674Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-235e8f6c6312eece",
+      "localityId": "passugg",
+      "name": "Conrad, Paul 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Conrad,%20Paul",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:56:23.277Z",
+      "lastCheckedAt": "2026-12-01T22:56:23.277Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

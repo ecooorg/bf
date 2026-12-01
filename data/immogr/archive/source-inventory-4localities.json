@@ -8133,10 +8133,15 @@
       "title": "Conrad, Paul 3",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Conrad,%20Paul",
       "period": "Discovered as a linked public archive/document from Heft 1’248",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:56:23.277Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Conrad,%20Paul",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:56:23.277Z"
     },
     {
       "recordId": "src-a235a9858e60d2a4",
@@ -31062,6 +31067,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=arts,%20architecture"
+    },
+    {
+      "recordId": "src-fc7d9470169dee8f",
+      "sourceId": "src-fc7d9470169dee8f",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=passugg&f:author=Conrad%2C+Paul&lang=de",
+      "period": "Discovered as a linked public archive/document from Conrad, Paul 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Conrad,%20Paul"
+    },
+    {
+      "recordId": "src-2626c1bd11b30382",
+      "sourceId": "src-2626c1bd11b30382",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=passugg&f:author=Conrad%2C+Paul&lang=fr",
+      "period": "Discovered as a linked public archive/document from Conrad, Paul 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Conrad,%20Paul"
+    },
+    {
+      "recordId": "src-2c39fa8ee562c667",
+      "sourceId": "src-2c39fa8ee562c667",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=passugg&f:author=Conrad%2C+Paul&lang=en",
+      "period": "Discovered as a linked public archive/document from Conrad, Paul 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Conrad,%20Paul"
+    },
+    {
+      "recordId": "src-cb45016bdcc24e8a",
+      "sourceId": "src-cb45016bdcc24e8a",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Typ Heft",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Conrad,%20Paul",
+      "period": "Discovered as a linked public archive/document from Conrad, Paul 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Conrad,%20Paul"
+    },
+    {
+      "recordId": "src-132c9627a0cf5964",
+      "sourceId": "src-132c9627a0cf5964",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Bündner Seminar-Blätter 3",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Conrad,%20Paul&f:journal=bsb-001",
+      "period": "Discovered as a linked public archive/document from Conrad, Paul 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Conrad,%20Paul"
+    },
+    {
+      "recordId": "src-1a9e85488980641c",
+      "sourceId": "src-1a9e85488980641c",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 3",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:type=Issue&f:author=Conrad,%20Paul",
+      "period": "Discovered as a linked public archive/document from Conrad, Paul 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Conrad,%20Paul"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -31082,7 +31165,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T22:56:14.473Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T22:56:23.277Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
