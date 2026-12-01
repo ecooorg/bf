@@ -31,7 +31,7 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
  try{
   const ref=await request(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/')),parentSha=ref.object.sha,base=await request(api+'/git/commits/'+parentSha);
   const existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1'),archivedRunIds=[...new Set((existing.tree||[]).map((item:any)=>String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\/(?:result\.json|diagnostic\.log)$/)?.[1]).filter(Boolean))].sort().reverse();
-  const staleIds=archivedRunIds.filter((id:string)=>id!==runFolderName(snapshot.runId)).slice(RETAIN_RUNS-1),deletions=(existing.tree||[]).filter((item:any)=>staleIds.some((id:string)=>item.path.startsWith('data/immogr/runs/'+id+'/')) .map((item:any)=>({path:item.path,mode:item.mode||'100644',type:item.type||'blob',sha:null}));
+  const staleIds=archivedRunIds.filter((id:string)=>id!==runFolderName(snapshot)).slice(RETAIN_RUNS-1),deletions=(existing.tree||[]).filter((item:any)=>staleIds.some((id:string)=>item.path.startsWith('data/immogr/runs/'+id+'/')) .map((item:any)=>({path:item.path,mode:item.mode||'100644',type:item.type||'blob',sha:null}));
   const blobs=await Promise.all(files.map(file=>request(api+'/git/blobs','POST',{content:file.content,encoding:'utf-8'})));
   const tree=await request(api+'/git/trees','POST',{base_tree:base.tree.sha,tree:[...files.map((file,i)=>({path:file.path,mode:'100644',type:'blob',sha:blobs[i].sha})),...deletions]});
   const commit=await request(api+'/git/commits','POST',{message:'ImmoGR: archive run '+snapshot.runId+' (retain '+RETAIN_RUNS+')',tree:tree.sha,parents:[parentSha]});
