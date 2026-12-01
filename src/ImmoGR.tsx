@@ -49,12 +49,17 @@ export default function ImmoGR() {
   const [selected, setSelected] = useState('tschiertschen');
   const [selectorOpen, setSelectorOpen] = useState(false);
   const [busy, setBusy] = useState(false);
-  const [report, setReport] = useState<SourceFirstReport | null>(null);\n  const [savedCards, setSavedCards] = useState<SavedSourceCard[]>([]);
+  const [report, setReport] = useState<SourceFirstReport | null>(null);
+  const [savedCards, setSavedCards] = useState<SavedSourceCard[]>([]);
   const [error, setError] = useState('');
   const [prospectFilter, setProspectFilter] = useState<'all'|'direct_owner'|'intermediary'|'historical'|'no_contact'>('all');
   useEffect(() => {
     let active = true;
-    void fetch('/api/immogr/saved-cards?localityId=' + encodeURIComponent(selected), { credentials: 'same-origin', cache: 'no-store' })\n      .then(async response => response.ok ? response.json() : null)\n      .then((body: any) => { if (active && body?.success) setSavedCards(Array.isArray(body.cards) ? body.cards : []); })\n      .catch(() => undefined);\n    void fetch('/api/immogr/source-first-diagnostics/latest', { credentials: 'same-origin', cache: 'no-store' })
+    void fetch('/api/immogr/saved-cards?localityId=' + encodeURIComponent(selected), { credentials: 'same-origin', cache: 'no-store' })
+      .then(async response => response.ok ? response.json() : null)
+      .then((body: any) => { if (active && body?.success) setSavedCards(Array.isArray(body.cards) ? body.cards : []); })
+      .catch(() => undefined);
+    void fetch('/api/immogr/source-first-diagnostics/latest', { credentials: 'same-origin', cache: 'no-store' })
       .then(async response => response.ok ? response.json() : null)
       .then((body: any) => { if (active && body?.success !== false && body?.localityId === selected) setReport(body as SourceFirstReport); })
       .catch(() => undefined);
@@ -72,7 +77,10 @@ export default function ImmoGR() {
       });
       const body = await response.json().catch(() => ({}));
       if (!response.ok || !body.success) throw new Error(body.error || ('Search failed (' + response.status + ')'));
-      setReport(body as SourceFirstReport);\n      const savedResponse = await fetch('/api/immogr/saved-cards?localityId=' + encodeURIComponent(selected), { credentials: 'same-origin', cache: 'no-store' });\n      const savedBody = await savedResponse.json().catch(() => null);\n      if (savedResponse.ok && savedBody?.success) setSavedCards(Array.isArray(savedBody.cards) ? savedBody.cards : []);
+      setReport(body as SourceFirstReport);
+      const savedResponse = await fetch('/api/immogr/saved-cards?localityId=' + encodeURIComponent(selected), { credentials: 'same-origin', cache: 'no-store' });
+      const savedBody = await savedResponse.json().catch(() => null);
+      if (savedResponse.ok && savedBody?.success) setSavedCards(Array.isArray(savedBody.cards) ? savedBody.cards : []);
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : 'Search failed');
     } finally { setBusy(false); }
