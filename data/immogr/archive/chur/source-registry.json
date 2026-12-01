@@ -431,6 +431,18 @@
       "lastCheckedAt": "2026-12-01T22:01:07.673Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-14234e506f4877ef",
+      "localityId": "chur",
+      "name": "Sommer im Vorratskeller",
+      "canonicalUrl": "https://www.chur.ch/geschichtechur/97516",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T22:01:39.820Z",
+      "lastCheckedAt": "2026-12-01T22:01:39.820Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
