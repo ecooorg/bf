@@ -1,3 +1,6 @@
+## C132 — P132.7: cumulative cards and durable crawl continuation
+- Preserve prior locality cards, resume pending URLs and skip recently visited seeds; store state on non-deploying `immogr-data` and process up to 160 pages per user search.
+
 ## C132 — P132.6a: correct pagination regressions and lock metadata
 - Give fixture objects distinct identities so conservative dedup does not collapse test cards; align both lockfile patch fields.
 

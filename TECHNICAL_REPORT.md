@@ -1,3 +1,8 @@
+## C132 — P132.7
+- **OBSERVED:** Run `08ba47e2` fetched 108/120 pages, created 13 cards, matched 11/28 benchmark labels and left 3,144 URLs pending; `resumedUrls=0`.
+- **CHANGE:** Persist cumulative cards/visited/pending state on `immogr-data`; preserve prior UI cards, skip recent seeds and raise the bounded page cap to 160.
+- **NOT_RUN:** Post-change CI, deployment and live continuation.
+
 ## C132 — P132.6a
 - **OBSERVED:** P132.6 CI typecheck passed; three Core tests failed (two duplicate-title fixtures, one lockfile patch field).
 - **CHANGE:** Corrected fixtures and synchronized root/package lock metadata; runtime code unchanged.
