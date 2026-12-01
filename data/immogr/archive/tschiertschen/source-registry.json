@@ -1087,6 +1087,18 @@
       "lastCheckedAt": "2026-12-01T21:30:13.523Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cc8651ec773a65d3",
+      "localityId": "tschiertschen",
+      "name": "Tschiertschen und Valzeina — marriage patterns and social networks (1983)",
+      "canonicalUrl": "https://www.e-periodica.ch/cntmng?pid=jgb-003%3A1983%3A55%3A%3A695#page=12",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "historical_demography_and_social_history",
+      "firstSeenAt": "2026-12-01T21:31:21.170Z",
+      "lastCheckedAt": "2026-12-01T21:31:21.170Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
