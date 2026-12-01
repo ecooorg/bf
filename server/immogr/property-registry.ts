@@ -22,9 +22,9 @@ export type PropertyIdentityCandidate = {
 };
 
 function normalize(value: string): string {
-  return String(value || '').normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').replace(/ß/g, 'ss').toLocaleLowerCase('de-CH')
-    .replace(/\\b(?:ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|maien[sä]ss|apartment|appartement|holiday home|holiday apartment|vacation rental)\\b/gi, ' ')
-    .replace(/\\b(?:tschiertschen|praden)\\b/gi, ' ').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\\s+/g, ' ');
+  return String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLocaleLowerCase('de-CH')
+    .replace(/\b(?:ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|maien[sä]ss|apartment|appartement|holiday home|holiday apartment|vacation rental)\b/gi, ' ')
+    .replace(/\b(?:tschiertschen|praden)\b/gi, ' ').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
 }
 
 export function buildPropertyKey(title: string, locality: string): string {
@@ -37,8 +37,8 @@ export function inferRentalEpisode(card: Pick<SourceCard, 'sourceId'|'url'|'fetc
   const rentalFormat = /ferien|holiday|vacation|tourist|gäste|guest|kurzzeit|short.?term|weekend|nacht/i.test(text) ? 'tourist'
     : /saison|winterseason|sommerseason|winter|sommer|seasonal/i.test(text) ? 'seasonal'
     : /langzeit|long.?term|dauervermiet|jährlich|yearly/i.test(text) ? 'long_term' : 'unknown';
-  const yearRange = text.match(/\\b((?:19|20)\\d{2})\\s*[-–/]\\s*(?:(?:19|20)\\d{2}|\\d{2})\\b/);
-  const year = text.match(/\\b(?:19|20)\\d{2}\\b/);
+  const yearRange = text.match(/\b((?:19|20)\d{2})\s*[-–/]\s*(?:(?:19|20)\d{2}|\d{2})\b/);
+  const year = text.match(/\b(?:19|20)\d{2}\b/);
   const periodLabel = yearRange ? yearRange[0] : year ? year[0] : /winter|sommer|season|saison/i.test(text) ? (text.match(/(?:winter|sommer|season|saison)[^.,;]{0,35}/i)?.[0] || null) : null;
   return {
     sourceId: card.sourceId,
