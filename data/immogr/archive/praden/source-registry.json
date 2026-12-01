@@ -1571,6 +1571,18 @@
       "lastCheckedAt": "2026-12-01T23:19:03.383Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5a8669124b141d0d",
+      "localityId": "praden",
+      "name": "Bündner Jahrbuch : Zeitschrift für Kunst, Kultur und Geschichte Graubündens 17",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Article&f:journal=bjb-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:19:42.682Z",
+      "lastCheckedAt": "2026-12-01T23:19:42.682Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
