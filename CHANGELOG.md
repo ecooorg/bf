@@ -1,3 +1,6 @@
+## C132 — P132.7s: update archive status documentation (2026-12-01)
+- Document the 17-source/17-document, 31-candidate Tschiertschen archive, 45-locality index, 109,395-byte measurement, CI budget gate, and outstanding collector/OCR/44-locality coverage gaps.
+
 ## C132 — P132.7r: fix archive test source/document counts (2026-12-01)
 - Update the archive isolation test to assert 17 source/document records and 31 listings/unit candidates; prior test still expected 12 documents.
 

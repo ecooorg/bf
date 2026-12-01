@@ -1,24 +1,29 @@
 # ImmoGR Archive Storage & Collection
 
 ## Approved architecture
-The ImmoGR search button reads only committed locality archives on GitHub `main`. Source discovery and collection are separate from button search; no external provider fallback.
+The ImmoGR search button reads only committed locality archives on GitHub `main`. Source discovery/collection is separate from button search; no external provider fallback.
 
-## Storage budget — target, not enforced
-Project target ceiling: **2,000,000,000 bytes** across 45 locality archives and indexes. Proposed allocations: metadata 100 MB; cleaned text 600 MB; OCR text 400 MB; structured evidence 100 MB; selected originals 700 MB; reserve 100 MB. This is an internal budget, not a GitHub quota guarantee. Measurements are currently unavailable.
+## Storage budget — enforced in CI
+Project ceiling: **2,000,000,000 bytes** across all 45 locality archives and indexes. Allocation target: metadata 100 MB; cleaned text 600 MB; OCR 400 MB; structured evidence 100 MB; selected originals 700 MB; reserve 100 MB. This is an internal project ceiling, not a GitHub quota guarantee.
+- `scripts/immogr-archive-budget.mjs` measures checked-in archive files, validates the 45-locality index and locality manifests/JSONL consistency, and fails over the ceiling.
+- It is included in Core CI and can be run manually via the ImmoGR archive audit workflow.
+- It does not attribute archive files within Git history or measure the full Git object store.
 
 ## Preferred content
-1. Source metadata and coverage ledger.
-2. Compact cleaned text, preferably split by issue/page/entry.
-3. Structured records with evidence references.
-4. OCR only when needed and permitted.
-5. Original binaries only when valuable, lawful to retain, and within budget. Otherwise keep URL/archive URL and checksum only when actually computed.
+1. Source metadata/coverage ledger.
+2. Compact clean text, split by issue/page/entry.
+3. Structured records with evidence/provenance.
+4. OCR only if needed and permitted.
+5. Original binaries selectively; otherwise source/archive URL and checksum only when computed.
 
-Use JSON metadata, JSONL records, plain text and gzip shards; stable IDs; source URLs; retrieval/issue dates; page/entry references; extraction/access/rights notes. Deduplicate by SHA-256 only after calculating it from bytes. Do not store credentials or restricted content. Avoid rewriting large files in Git history.
+Use JSON/JSONL/text/gzip, stable IDs, exact source URL, issue/date, retrieval date, page/entry, extraction/access/rights notes. Deduplicate by computed SHA-256. No restricted content or access-control bypass. Avoid rewriting large committed files.
 
-## Planned collector requirements
-Resumable, idempotent collection; checkpoint page/entry state; locality relevance filters; rate limits; response-size and file-size caps; SSRF protection; deduplication; explicit unavailable/manual-review outcomes; budget check before storing; archive size accounting for both working tree and Git objects/history.
+## Collector requirements still outstanding
+Automated resumable/idempotent source fetcher; checkpoints; locality filters; rate limits; file/response caps; SSRF protection; dedup; budget check before writes; PDF/OCR pipeline; explicit unavailable/manual-review outcomes. Weekly research automation is scheduled, but is not a code-based collector.
 
 ## Current status — 2026-12-01
-- Tschiertschen: 8 source and 8 document records; one historic 2015/16 directory transcription; 30 provisional candidate entries, not verified property/owner matches.
-- 44 other locality archives not populated. Locality registry seed is only Tschiertschen; aliases and boundaries pending verification.
-- No original binaries retained yet. Collector, PDF/OCR pipeline, checkpoints, storage measurement/enforcement and full 45-locality profiles are not implemented.
+- **45 target localities indexed.** Only Tschiertschen populated; remaining 44 archives are empty/not researched.
+- **Tschiertschen:** 17 source records, 17 document records, 31 provisional unit candidates from 31 historic 2015/16 directory listings (including two separate Sunnegga apartments).
+- Directory text transcription includes historical public phone numbers, proprietor/contact postal addresses, map-grid references and partly legible room/area/capacity details. Contact addresses are not treated as property addresses; legal owner and current contact validity remain unverified.
+- Committed archive size: **109,395 bytes** as measured from the GitHub committed tree. Git history/full object storage is not measured. No original PDFs have been retained.
+- Original 2015/16 directory page images have not been visually checked. OCR bed columns are ambiguous; daily rates omitted. Coverage is incomplete; Wayback/Common Crawl and owner-site source families remain unresearched.

@@ -1,3 +1,8 @@
+## P132.7s — Status documentation and measured archive size (2026-12-01)
+
+- **CHANGE:** Refresh archive storage/architecture status to 17 sources/documents, 31 provisional candidates, 45 locality index, and measured archive size 109,395 bytes. CI budget/schema gate implemented. Explicitly note the full Git history is not measured and collector/OCR/44 locality coverage remain outstanding.
+- **VALIDATION:** Core CI for commit P132.7r: typecheck and Core tests passed; public-page smoke passed; production build passed. Render deployment SHA verification pending.
+
 ## P132.7r — CI assertion correction (2026-12-01)
 
 - **DIAGNOSIS:** Core CI failed because the archive-isolation test's document count remained 12 after the source inventory was expanded to 17; property count assertion was already 31.
