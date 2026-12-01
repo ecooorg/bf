@@ -1652,16 +1652,21 @@
     },
     {
       "recordId": "seed-tschiertschen-wikipedia_discovery",
-      "sourceId": "seed-tschiertschen-wikipedia_discovery",
+      "sourceId": "src-d49124dd1f33dcca",
       "locality": "tschiertschen",
       "family": "wikipedia_discovery",
       "title": "Wikipedia search: Tschiertschen",
       "url": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Tschiertschen%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "seedType": "discovery_query"
+      "seedType": "discovery_query",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:53:34.873Z",
+      "finalUrl": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Tschiertschen%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:53:34.873Z"
     },
     {
       "recordId": "seed-tschiertschen-wikidata_discovery",
@@ -8642,6 +8647,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://openalex.org/W3011414346"
+    },
+    {
+      "recordId": "src-d1b72c3498c617e2",
+      "sourceId": "src-d1b72c3498c617e2",
+      "locality": "tschiertschen",
+      "family": "wikipedia_discovery",
+      "title": "Wikipedia: Liste von Rohrleitungsbrücken",
+      "url": "https://de.wikipedia.org/wiki/Liste_von_Rohrleitungsbr%C3%BCcken",
+      "period": "Discovered as a linked public archive/document from Wikipedia search: Tschiertschen",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Tschiertschen%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -8662,7 +8680,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:53:26.072Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:53:34.873Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
