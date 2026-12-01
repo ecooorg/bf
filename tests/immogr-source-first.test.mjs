@@ -234,3 +234,40 @@ test('regression 2026-12-01: platform index pages such as an Airbnb stays list d
   assert.equal(report.cards.length, 0);
   assert.equal(report.observations[0].reason, 'aggregator_index_page_no_card');
 });
+
+
+test('P132.6 catalogue pagination is followed after detail pages while sort and language variants are skipped', async () => {
+  const seen = [];
+  const base = 'https://shop.example/Tschiertschen/ukv/search?globalReset=1';
+  const report = await crawlRegisteredSources([{ benchmarkId: 'pagination', benchmarkTitle: 'unused', sourceUrls: [{ label: 'catalogue', url: base, sourceId: 'shop', format: 'html' }] }], {
+    concurrency: 1,
+    fetchPage: async (url) => {
+      seen.push(url);
+      if (url.includes('page=2')) return SHOP_PAGE(url, '<html><head><title>Tschiertschen Unterkünfte Seite 2</title></head><body><a href="/Tschiertschen/ukv/house/2">Ferienhaus Zwei</a></body></html>');
+      if (url.includes('/house/')) return SHOP_PAGE(url, '<html><head><title>Ferienhaus Objekt</title></head><body><h1>Ferienhaus Objekt</h1><p>Unterkunft in Tschiertschen.</p></body></html>');
+      return SHOP_PAGE(url, '<html><head><title>Tschiertschen Unterkünfte</title></head><body><a href="/Tschiertschen/ukv/house/1">Ferienhaus Eins</a><a rel="next" href="?globalReset=1&amp;page=2">Weiter</a><a href="?globalReset=1&amp;sort=price">Preis sortieren</a><a href="?globalReset=1&amp;lang=en">English</a></body></html>');
+    },
+  });
+  assert.ok(seen.indexOf('https://shop.example/Tschiertschen/ukv/house/1') < seen.indexOf('https://shop.example/Tschiertschen/ukv/search?globalReset=1&page=2'));
+  assert.ok(seen.includes('https://shop.example/Tschiertschen/ukv/search?globalReset=1&page=2'));
+  assert.equal(seen.some(url => /sort=price|lang=en/.test(url)), false);
+  assert.equal(report.cards.length, 2);
+  assert.equal(report.summary.pendingUrls, report.pendingUrls.length);
+});
+
+test('P132.6 pending catalogue discoveries are returned as a bounded checkpoint and can be resumed', async () => {
+  const target = [{ benchmarkId: 'checkpoint', benchmarkTitle: 'unused', sourceUrls: [{ label: 'catalogue', url: 'https://shop.example/Tschiertschen/ukv', sourceId: 'shop', format: 'html' }] }];
+  const first = await crawlRegisteredSources(target, {
+    concurrency: 1, maxPages: 1, maxQueuedUrls: 100,
+    fetchPage: async url => SHOP_PAGE(url, '<html><head><title>Tschiertschen Unterkünfte</title></head><body><a href="/Tschiertschen/ukv/house/1">Ferienhaus Eins</a><a href="/Tschiertschen/ukv/house/2">Ferienhaus Zwei</a></body></html>'),
+  });
+  assert.equal(first.cards.length, 0);
+  assert.equal(first.pendingUrls.length, 2);
+  const resumed = await crawlRegisteredSources([{ benchmarkId: 'resume', benchmarkTitle: 'unused', sourceUrls: [] }], {
+    concurrency: 1, maxPages: 10, resumeQueue: first.pendingUrls,
+    fetchPage: async url => SHOP_PAGE(url, '<html><head><title>Ferienhaus Objekt</title></head><body><h1>Ferienhaus Objekt</h1><p>Unterkunft in Tschiertschen.</p></body></html>'),
+  });
+  assert.equal(resumed.summary.resumedUrls, 2);
+  assert.equal(resumed.cards.length, 2);
+  assert.equal(resumed.pendingUrls.length, 0);
+});

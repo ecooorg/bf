@@ -5,7 +5,8 @@ ImmoFinder and its legacy qualification search are retired. ImmoGR is a single s
 ## A. Independent search
 
 - Search starts from the independent locality/source seed registry, not from benchmark object URLs/titles.
-- Registered public catalogue/search pages are fetched live and their links expanded to individual property pages.
+- Registered public catalogue/search pages are fetched live and their links expanded to individual property pages. Explicit same-route pagination is followed after discovered property-detail URLs; sort, language and generic navigation variants are excluded.
+- Pending discovered URLs are checkpointed (maximum 5,000) and resumed only by a later user-initiated search for the same locality.
 - Public search-result pages and public source directories may be used as seeds.
 - Respect public access policy, robots.txt, SSRF protections, redirect bounds, timeouts, byte limits and pacing.
 - Never inject benchmark targets into cards or search results. A crawl seed that is a benchmark object's own page must carry `origin: benchmark_derived` and is reported separately (D-IMMOGR-047).
@@ -19,7 +20,8 @@ A card is based on content actually retrieved during the current run:
 - catalogue pages are expanded to child listing/detail links;
 - duplicate records merge while retaining all source URLs; a verified detail URL outranks a brochure/search-result URL as the primary link;
 - PDF text is extracted when available. A brochure can provide source evidence and record-level candidates, but scanned/unreadable PDFs are reported unsupported;
-- no invented card titles, facts or URLs. Benchmark labels are not used as fallback titles.
+- no invented card titles, facts or URLs. Benchmark labels are not used as fallback titles;
+- continuation must not alter card admission, card fields, or previously valid discovery semantics; compare card counts and benchmark matches against the pre-change run before claiming a quality gain.
 
 ## C. Benchmark evaluation (post-search only)
 

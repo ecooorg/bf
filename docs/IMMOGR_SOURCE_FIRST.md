@@ -8,11 +8,13 @@ Runtime retrieval starts from `config/immogr/tschiertschen-source-seeds.json`, a
 
 Crawler behavior:
 - fetch registered sources live under SSRF/DNS checks, robots.txt, bounded redirects, timeouts, byte limits and host pacing;
-- expand catalogues to public property/detail links, including the Chur Tourismus result pagination;
+- expand catalogues to public property/detail links; follow only explicit next-page links or numbered pages on the same catalogue route, after detail pages, while skipping sort/language/navigation variants;
+- retain unprocessed discovered URLs in the run archive as a bounded checkpoint (maximum 5,000); the next user-initiated search for the same locality resumes that checkpoint in addition to the registered seeds;
 - follow relevant external listing links discovered from public catalogue/search pages;
 - retrieve bounded PDF documents and extract text plus links; textual accommodation records in a retrieved brochure may become evidence cards;
 - cards use page-derived title/text/locality/price/rooms only. Missing price, rooms, term, availability or owner facts remain unknown and do not hide a discovery;
 - merge duplicates and retain source URL evidence. When a live detail page is later found, prefer it over a brochure as the primary card URL;
+- continuation changes only which public URLs are fetched; it does not change card-admission rules, suppress existing cards, or apply price/room/availability filters;
 - utility pages (prices, contact, booking, calendar, gallery, downloads, etc.) are evidence pages, not standalone property cards;
 - the old search engine/provider path is retired and must never be invoked.
 

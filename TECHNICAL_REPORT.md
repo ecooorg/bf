@@ -1,3 +1,7 @@
+## C132 — P132.6
+- **CHANGE:** Added detail-first pagination and bounded same-locality pending-URL continuation; card admission unchanged.
+- **TEST:** Added pagination, variant-rejection and checkpoint/resume regressions; hosted CI and live yield **NOT_RUN** at commit creation.
+
 ## C132 — P132.5
 - **OBSERVED:** Core CI run #670 failed at TypeScript parsing in `tests/immogr-source-first-isolation.test.mjs:26`; the assertion separator contained literal `\n` text.
 - **CHANGE:** Replaced the escaped text with a real line break; runtime behavior unchanged. Patch 132.5.

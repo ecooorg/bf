@@ -4,6 +4,7 @@ import { extractLinks, extractText, getDocumentProxy } from 'unpdf';
 export type RegisteredSource = { label: string; url: string; sourceId: string; format: 'html' | 'pdf' };
 export type RegisteredTarget = { benchmarkId: string; benchmarkTitle: string; sourceUrls: RegisteredSource[] };
 export type SourceCard = { id: string; title: string; url: string; host: string; locality: string | null; priceText: string | null; priceAmount: number | null; currency: string | null; pricePeriod: string | null; rooms: number | null; excerpt: string; sourceId: string; httpStatus: number; fetchedAt: string; sourceUrls: string[] };
+export type SourceQueueItem = { url: string; label: string; sourceId: string; format: 'html' | 'pdf' };
 export type SourceObservation = { requestedUrl: string; finalUrl?: string; sourceId: string; label: string; status: 'retrieved' | 'failed' | 'unsupported'; reason?: string; httpStatus?: number; pageTitle?: string; textLength?: number; discoveredDetailUrls?: number; cardCreated?: boolean; pageText?: string };
 
 function decode(value: string): string {
@@ -20,7 +21,7 @@ function pageTitle(html: string): string {
 function canonicalSourceUrl(value: string): string {
   const url = new URL(value);
   url.hash = '';
-  if (/\/ukv\/house\//i.test(url.pathname)) url.searchParams.delete('lang');
+  if (/\/ukv\//i.test(url.pathname)) url.searchParams.delete('lang');
   return url.toString();
 }
 function linksFrom(html: string, baseUrl: string): string[] {
@@ -43,8 +44,42 @@ function linksFrom(html: string, baseUrl: string): string[] {
 }
 function isCatalogue(url: string): boolean { const parsed = new URL(url); return /\/Tschiertschen\/ukv\/?$/i.test(parsed.pathname) || /\/ukv\/(?:result|search)\//i.test(parsed.pathname) || /\/ukv\/search$/i.test(parsed.pathname); }
 function isDetailPath(url: string): boolean { return /\/ukv\/house\//i.test(new URL(url).pathname); }
-/** Same-host /ukv/ links are queued only when they are property detail pages; contact, result-variant, ordering and language pages add no new properties. */
-function isQueueableChild(child: string): boolean { const pathname = new URL(child).pathname; return !/\/ukv\//i.test(pathname) || /\/ukv\/house\//i.test(pathname); }
+
+/** Follow only explicit next-page links or numbered pages on the same catalogue route. */
+function paginationLinksFrom(html: string, baseUrl: string): string[] {
+  const source = new URL(baseUrl);
+  if (!isCatalogue(baseUrl)) return [];
+  const found = new Set<string>();
+  const candidates: Array<{ attrs: string; text: string }> = [
+    ...[...html.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)].map(match => ({ attrs: match[1] || '', text: decode((match[2] || '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim() })),
+    ...[...html.matchAll(/<link\b([^>]*)>/gi)].map(match => ({ attrs: match[1] || '', text: '' })),
+  ];
+  const attribute = (attrs: string, name: string): string => {
+    const doubleQuoted = attrs.match(new RegExp(name + '\\s*=\\s*"([^"]*)"', 'i'));
+    const singleQuoted = attrs.match(new RegExp(name + "\\s*=\\s*'([^']*)'", 'i'));
+    return decode(doubleQuoted?.[1] ?? singleQuoted?.[1] ?? '');
+  };
+  for (const candidate of candidates) {
+    const href = attribute(candidate.attrs, 'href');
+    if (!href) continue;
+    try {
+      const url = new URL(href, baseUrl);
+      if (url.protocol !== 'https:' || url.hostname.toLowerCase() !== source.hostname.toLowerCase() || url.pathname !== source.pathname) continue;
+      const numberedPage = [...url.searchParams.entries()].some(([key, value]) =>
+        /^(?:page|pageno|pagenumber|seite)$/i.test(key) && /^\d+$/.test(value) && Number(value) > 1,
+      );
+      const relNext = /(?:^|\s)next(?:\s|$)/i.test(attribute(candidate.attrs, 'rel'));
+      const labelledNext = /^(?:next|weiter|nächste(?: seite)?|suivant|successivo|siguiente)(?:\b|$)/i.test(
+        attribute(candidate.attrs, 'aria-label') + ' ' + candidate.text,
+      );
+      if (numberedPage || relNext || labelledNext) found.add(canonicalSourceUrl(url.toString()));
+    } catch { /* malformed or non-public pagination link */ }
+  }
+  return [...found];
+}
+
+/** Same-host /ukv/ links are queued only when they are property details or verified catalogue pagination. */
+function isQueueableChild(child: string, paginationUrls: ReadonlySet<string>): boolean { const pathname = new URL(child).pathname; return !/\/ukv\//i.test(pathname) || isDetailPath(child) || paginationUrls.has(canonicalSourceUrl(child)); }
 /** Aggregator index pages list many unrelated properties; they are evidence of a platform, not one accommodation. */
 function isAggregatorIndex(url: string): boolean {
   const parsed = new URL(url); const host = parsed.hostname.toLowerCase();
@@ -104,12 +139,23 @@ export function extractPdfAccommodationEntries(text: string): Array<{title:strin
 }
 
 /** Standalone source-first retrieval. No legacy discovery, parser, extractor, provider or qualification pipeline is invoked. */
-export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; maxPages?: number; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; summary: Record<string, number> }> {
+export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; maxPages?: number; maxQueuedUrls?: number; resumeQueue?: readonly SourceQueueItem[]; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; pendingUrls: SourceQueueItem[]; summary: Record<string, number> }> {
   const fetchPage = options.fetchPage || fetchImmoGRPage;
   const unique = new Map<string, { label: string; sourceId: string; format: 'html' | 'pdf' }>();
   for (const target of targets) for (const source of target.sourceUrls) { const key = canonicalSourceUrl(source.url); if (!unique.has(key)) unique.set(key, { label: source.label, sourceId: source.sourceId, format: source.format }); }
-  const queue = [...unique.entries()].map(([url, source]) => ({ url, ...source }));
+  const queue: SourceQueueItem[] = [...unique.entries()].map(([url, source]) => ({ url, ...source }));
   const queued = new Set(queue.map(item => item.url));
+  const maxQueuedUrls = Math.max(100, Math.min(5000, Math.floor(options.maxQueuedUrls || 5000)));
+  let resumedUrls = 0; let queueLimitDrops = 0;
+  for (const candidate of options.resumeQueue || []) {
+    if (queue.length >= maxQueuedUrls || !candidate || !['html', 'pdf'].includes(candidate.format) || !candidate.sourceId || !candidate.label) continue;
+    try {
+      const url = canonicalSourceUrl(candidate.url);
+      if (queued.has(url)) continue;
+      queue.push({ url, label: String(candidate.label).slice(0, 240), sourceId: String(candidate.sourceId).slice(0, 120), format: candidate.format });
+      queued.add(url); resumedUrls++;
+    } catch { /* discard malformed persisted queue entries */ }
+  }
   const observations: SourceObservation[] = []; const cards: SourceCard[] = [];
   const hostNextStartAt = new Map<string, number>(); let cursor = 0; let fetched = 0; let failed = 0; let unsupported = 0; let catalogues = 0; let detailLinks = 0;
   const concurrency = Math.max(1, Math.min(8, Math.floor(options.concurrency || 6))); const timeoutMs = Math.max(4000, Math.min(20000, options.timeoutMs || 14000)); const maxPages = Math.max(1, Math.min(160, Math.floor(options.maxPages || 120)));
@@ -133,22 +179,29 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       fetched++;
       const html = result.page.html; let text = visibleText(html); let title = pageTitle(html); let pdfTextExtracted = false; let pdfLinks: string[] = [];
       if (isPdf) { try { if (!result.page.rawBytes) throw new Error('pdf_bytes_missing'); const pdf = await getDocumentProxy(result.page.rawBytes, { maxImageSize: 16000000 }); if (pdf.numPages > 40) throw new Error('pdf_page_limit'); const extracted = await extractText(pdf, { mergePages: true }); text = String(extracted.text || '').slice(0, 90000); pdfTextExtracted = text.trim().length > 80; const linkResult = await extractLinks(pdf); pdfLinks = linkResult.links.flat().filter(value => /^https:\/\//i.test(value)); if (!title) title = text.split(/\r?\n/).map(line => line.trim()).find(line => line.length > 5 && line.length < 180) || ''; } catch (error) { unsupported++; observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'unsupported', reason: 'pdf_extraction_failed:' + String((error as Error)?.message || error).slice(0,100), httpStatus: result.page.statusCode }); continue; } }
-      const childLinks = [...new Set([...linksFrom(html, finalUrl), ...pdfLinks])];
+      const paginationUrls = new Set(paginationLinksFrom(html, finalUrl));
+      const childLinks = [...new Set([...linksFrom(html, finalUrl), ...pdfLinks, ...paginationUrls])];
       const pdfEntries = pdfTextExtracted ? extractPdfAccommodationEntries(text) : [];
       const catalog = !isDetailPath(finalUrl) && (isCatalogue(finalUrl) || pdfEntries.length >= 3 || (childLinks.length >= 3 && /unterk[uü]nfte|ferienwohnungen|tschiertschen/i.test(title + ' ' + text.slice(0, 800))));
       let cardCreated = pdfEntries.length > 0;
       if (catalog) {
         catalogues++;
         for (const entry of pdfEntries) { const propertyKey = normalizedPropertyKey(entry.title); const id = 'pdf-' + propertyKey.replace(/[^a-z0-9]+/g, '-').slice(0,70); if (!cards.some(card => normalizedPropertyKey(card.title) === propertyKey)) cards.push({ id, title: entry.title, url: canonicalSourceUrl(finalUrl), host: new URL(finalUrl).hostname, locality: 'Tschiertschen', priceText: null, priceAmount: null, currency: null, pricePeriod: null, rooms: roomCount(entry.excerpt), excerpt: entry.excerpt, sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)] }); }
-        const frontItems: typeof queue = []; const backItems: typeof queue = [];
+        const frontItems: SourceQueueItem[] = []; const paginationItems: SourceQueueItem[] = []; const backItems: SourceQueueItem[] = [];
         for (const child of childLinks) {
-          if (queued.has(child) || !isQueueableChild(child)) continue;
-          queued.add(child); detailLinks++;
-          const item = { url: child, label: 'Detail page discovered from ' + task.label, sourceId: task.sourceId, format: 'html' as const };
-          (isDetailPath(child) ? frontItems : backItems).push(item);
+          if (queued.has(child) || !isQueueableChild(child, paginationUrls)) continue;
+          const item: SourceQueueItem = { url: child, label: (paginationUrls.has(child) ? 'Catalogue pagination discovered from ' : 'Detail page discovered from ') + task.label, sourceId: task.sourceId, format: 'html' };
+          (isDetailPath(child) ? frontItems : paginationUrls.has(child) ? paginationItems : backItems).push(item);
         }
-        // Property detail pages are fetched before any other discovered link so the page budget is never spent on variants first.
-        queue.splice(cursor, 0, ...frontItems); queue.push(...backItems);
+        // Preserve detail-first ordering; verified pagination follows property details and precedes generic discovered links.
+        const acceptedFront = [...frontItems, ...paginationItems].slice(0, Math.max(0, maxQueuedUrls - queue.length));
+        queueLimitDrops += frontItems.length + paginationItems.length - acceptedFront.length;
+        for (const item of acceptedFront) queued.add(item.url);
+        queue.splice(cursor, 0, ...acceptedFront); detailLinks += acceptedFront.length;
+        const acceptedBack = backItems.slice(0, Math.max(0, maxQueuedUrls - queue.length));
+        queueLimitDrops += backItems.length - acceptedBack.length;
+        for (const item of acceptedBack) queued.add(item.url);
+        queue.push(...acceptedBack); detailLinks += acceptedBack.length;
       }
       const facts = priceFacts(text); const rooms = roomCount(text); const selectedLocality = targets[0]?.benchmarkTitle || ''; const locality = localityIn(text) || (selectedLocality && text.toLocaleLowerCase().includes(selectedLocality.toLocaleLowerCase()) ? selectedLocality : null);
       const outsideTargetLocality = /\b7000\s+Chur\b/i.test(text) && locality === null && !/\/Tschiertschen\/ukv\//i.test(finalUrl); const aggregatorIndex = isAggregatorIndex(finalUrl);
@@ -165,5 +218,6 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
     }
   };
   await Promise.all(Array.from({ length: concurrency }, () => worker()));
-  return { cards, observations, summary: { registeredTargets: targets.length, uniqueSourceUrls: unique.size, attemptedUrls: observations.length, fetchedPages: fetched, failedPages: failed, unsupportedDocuments: unsupported, cataloguesExpanded: catalogues, discoveredDetailUrls: detailLinks, sourceCards: cards.length, maxPages, truncatedUrls: Math.max(0, queue.length - cursor) } };
+  const pendingUrls = queue.slice(cursor).map(item => ({ ...item }));
+  return { cards, observations, pendingUrls, summary: { registeredTargets: targets.length, uniqueSourceUrls: queue.length, resumedUrls, attemptedUrls: observations.length, fetchedPages: fetched, failedPages: failed, unsupportedDocuments: unsupported, cataloguesExpanded: catalogues, discoveredDetailUrls: detailLinks, sourceCards: cards.length, maxPages, maxQueuedUrls, pendingUrls: pendingUrls.length, queueLimitDrops, truncatedUrls: pendingUrls.length } };
 }
