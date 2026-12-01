@@ -9113,10 +9113,15 @@
       "title": "Geisser, Hannes 1",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:author=Geisser,%20Hannes",
       "period": "Discovered as a linked public archive/document from Rubrik 576",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:15:35.077Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:author=Geisser,%20Hannes",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:15:35.077Z"
     },
     {
       "recordId": "src-f2f61a10546356a7",
@@ -40645,6 +40650,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Article&lang=fr&q=praden"
+    },
+    {
+      "recordId": "src-c50aec4a672eb654",
+      "sourceId": "src-c50aec4a672eb654",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=passugg&f:author=Geisser%2C+Hannes&lang=de",
+      "period": "Discovered as a linked public archive/document from Geisser, Hannes 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:author=Geisser,%20Hannes"
+    },
+    {
+      "recordId": "src-1b9554a5fb53894c",
+      "sourceId": "src-1b9554a5fb53894c",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=passugg&f:author=Geisser%2C+Hannes&lang=fr",
+      "period": "Discovered as a linked public archive/document from Geisser, Hannes 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:author=Geisser,%20Hannes"
+    },
+    {
+      "recordId": "src-114cb2a8be2d789e",
+      "sourceId": "src-114cb2a8be2d789e",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=passugg&f:author=Geisser%2C+Hannes&lang=en",
+      "period": "Discovered as a linked public archive/document from Geisser, Hannes 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:author=Geisser,%20Hannes"
+    },
+    {
+      "recordId": "src-d2bb2b6679645e77",
+      "sourceId": "src-d2bb2b6679645e77",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Typ Rubrik",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Geisser,%20Hannes",
+      "period": "Discovered as a linked public archive/document from Geisser, Hannes 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:author=Geisser,%20Hannes"
+    },
+    {
+      "recordId": "src-5138ab1205120502",
+      "sourceId": "src-5138ab1205120502",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Begleithefte zu Sonderausstellungen des Naturmuseums Olten 1",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:author=Geisser,%20Hannes&f:journal=sno-001",
+      "period": "Discovered as a linked public archive/document from Geisser, Hannes 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:author=Geisser,%20Hannes"
+    },
+    {
+      "recordId": "src-819030154a1f27a7",
+      "sourceId": "src-819030154a1f27a7",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Naturmuseum Olten 1",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:author=Geisser,%20Hannes&f:editor=Naturmuseum%20Olten",
+      "period": "Discovered as a linked public archive/document from Geisser, Hannes 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:author=Geisser,%20Hannes"
+    },
+    {
+      "recordId": "src-f9344a1996988e3b",
+      "sourceId": "src-f9344a1996988e3b",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Naturwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:type=Group&f:author=Geisser,%20Hannes",
+      "period": "Discovered as a linked public archive/document from Geisser, Hannes 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:author=Geisser,%20Hannes"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -40665,7 +40761,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T23:15:25.776Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T23:15:35.077Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
