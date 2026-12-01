@@ -423,7 +423,7 @@ test('P0: a successful search-engine page is discovery-only and can enqueue a di
 });
 
 test('P0: a one-entry historical PDF is treated as a catalogue and its qualified record is retained', async () => {
-  const text='TSCHIERTSCHEN\\nE6\\nBächli Simon Held-Fili\\nBächli 58, 7064 Tschiertschen\\nW\\n4\\n120';
+  const text=`TSCHIERTSCHEN\nE6\nBächli Simon Held-Fili\nBächli 58, 7064 Tschiertschen\nW\n4\n120`;
   const entries=extractPdfAccommodationEntries(text,['Tschiertschen'],[]);
   assert.equal(entries.length,1);
   assert.equal(entries[0].title,'Bächli');

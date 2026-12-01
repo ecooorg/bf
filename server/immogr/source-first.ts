@@ -176,12 +176,14 @@ export function extractPdfAccommodationEntries(text: string, localityNames: read
   const lines = text.split(/\r?\n/).map(line => line.replace(/\s+/g, ' ').trim()).filter(Boolean);
   const entries: Array<{title:string;excerpt:string}> = [];
   let inTargetSection = false;
+  let activeLocality = '';
   for (let i = 0; i < lines.length; i++) {
-    const targetHeader = localityMatch(lines[i], localityNames) !== null && lines[i].split(/\s+/).length <= 4;
+    const sectionLocality = localityMatch(lines[i], localityNames);
+    const targetHeader = sectionLocality !== null && lines[i].split(/\s+/).length <= 4;
     const excludedHeader = localityMatch(lines[i], excludedLocalities) !== null && lines[i].split(/\s+/).length <= 4;
-    if (targetHeader) { inTargetSection = true; continue; }
-    if (excludedHeader) { inTargetSection = false; continue; }
-    const postalMatch = /\b\d{4,5}\s+/.test(lines[i]) && localityMatch(lines[i], localityNames) !== null;
+    if (targetHeader) { inTargetSection = true; activeLocality = sectionLocality || ''; continue; }
+    if (excludedHeader) { inTargetSection = false; activeLocality = ''; continue; }
+    const postalMatch = /\b\d{4,5}\s+/.test(lines[i]) && sectionLocality !== null;
     const gridMarker = /^[A-Z]\d{1,3}$/.test(lines[i]);
     if (!inTargetSection && !postalMatch) continue;
     if (!postalMatch && !gridMarker) continue;
@@ -197,7 +199,7 @@ export function extractPdfAccommodationEntries(text: string, localityNames: read
     else if (/^(?:Aux)$/i.test(tokens[0] || '')) title = tokens.slice(0, 2).join(' ');
     title = title.replace(/[.,;:]+$/, '').trim();
     if (title.length < 3) continue;
-    const excerpt = lines.slice(Math.max(0, postalMatch ? i - 2 : i), Math.min(lines.length, i + 7)).join(' ').slice(0, 360);
+    const excerpt = [activeLocality, ...lines.slice(Math.max(0, postalMatch ? i - 2 : i), Math.min(lines.length, i + 7))].filter(Boolean).join(' ').slice(0, 360);
     if (propertyLocalityEvidence(title, excerpt, localityNames, excludedLocalities) && !entries.some(item => normalizedPropertyKey(item.title) === normalizedPropertyKey(title))) entries.push({title,excerpt});
   }
   return entries;
