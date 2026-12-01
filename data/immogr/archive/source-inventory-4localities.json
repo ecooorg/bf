@@ -9459,10 +9459,15 @@
       "title": "Flüchtige Skizze (wegen drohendem Gewitter) der Gebirgsansicht der Montalin und Hochwang Kette im Schanfigg bis Strelapass und Gürgaletsch : gezeichnet vom Joch",
       "url": "https://swisscollections.ch/Record/991050241469705501?sid=268671152",
       "period": "Discovered as a linked public archive/document from Swisscollections national library/archive catalogue search: Praden",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Praden&type=AllFields&limit=50"
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Praden&type=AllFields&limit=50",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:35:30.772Z",
+      "finalUrl": "https://swisscollections.ch/Record/991050241469705501?sid=268671152",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:35:30.772Z"
     },
     {
       "recordId": "src-7625735ad25e2d2f",
@@ -20953,7 +20958,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T22:35:21.074Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T22:35:30.772Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
