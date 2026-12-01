@@ -7641,10 +7641,15 @@
       "title": "Jahresbericht / Swiss TPH Neu Zuletzt ergänzt 20.10.2026 2015-ff.",
       "url": "https://www.e-periodica.ch/journals/sti-004",
       "period": "Discovered as a linked public archive/document from Alle Zeitschriften",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals"
+      "discoveredFrom": "https://www.e-periodica.ch/journals",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:46:57.272Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/sti-004",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:46:57.272Z"
     },
     {
       "recordId": "src-6e8ff92546bcdb92",
@@ -26076,6 +26081,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F."
+    },
+    {
+      "recordId": "src-44a959b31b844661",
+      "sourceId": "src-44a959b31b844661",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/sti-004?lang=de",
+      "period": "Discovered as a linked public archive/document from Jahresbericht / Swiss TPH Neu Zuletzt ergänzt 20.10.2026 2015-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sti-004"
+    },
+    {
+      "recordId": "src-bf32d4b5db79abeb",
+      "sourceId": "src-bf32d4b5db79abeb",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/sti-004?lang=fr",
+      "period": "Discovered as a linked public archive/document from Jahresbericht / Swiss TPH Neu Zuletzt ergänzt 20.10.2026 2015-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sti-004"
+    },
+    {
+      "recordId": "src-3eb7f111eb8a8981",
+      "sourceId": "src-3eb7f111eb8a8981",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/sti-004?lang=en",
+      "period": "Discovered as a linked public archive/document from Jahresbericht / Swiss TPH Neu Zuletzt ergänzt 20.10.2026 2015-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sti-004"
+    },
+    {
+      "recordId": "src-ef5d277ccc9ff189",
+      "sourceId": "src-ef5d277ccc9ff189",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Annual report / Swiss TPH",
+      "url": "https://www.e-periodica.ch/digbib/volumes?UID=tph-001",
+      "period": "Discovered as a linked public archive/document from Jahresbericht / Swiss TPH Neu Zuletzt ergänzt 20.10.2026 2015-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sti-004"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -26096,7 +26153,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T22:46:48.571Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T22:46:57.272Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
