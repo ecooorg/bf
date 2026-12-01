@@ -1458,17 +1458,21 @@
     },
     {
       "recordId": "src-tsch-hmq-alpina-history",
-      "sourceId": "src-tsch-hmq-alpina-history",
+      "sourceId": "src-9ebdb386669f7e3b",
       "locality": "tschiertschen",
       "family": "built_heritage_history",
       "title": "The Alpina Mountain Resort Tschiertschen — architectural and tourism history",
       "url": "https://gebaeudeaufnahme.ch/news/29/alpina-mountain-resort-tschiertschen.html",
       "period": "1897–2001",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
       "metadataCapturedAt": "2026-12-01T17:42:41.324Z",
-      "captureReason": "Public research portal/local-history metadata indexed; result enumeration and rights review pending."
+      "captureReason": null,
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:46:54.990Z",
+      "finalUrl": "https://gebaeudeaufnahme.ch/news/29/alpina-mountain-resort-tschiertschen.html",
+      "capturedAt": "2026-12-01T21:46:54.990Z"
     },
     {
       "recordId": "src-tsch-newspaper-archive-query",
@@ -6037,6 +6041,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.chur.ch/index.php/neuigkeitenarchiv"
+    },
+    {
+      "recordId": "src-7699ea06a792c8dc",
+      "sourceId": "src-7699ea06a792c8dc",
+      "locality": "tschiertschen",
+      "family": "built_heritage_history",
+      "title": "20130825 NZZ: «Virtual Reality Modell des Hotel Alpina in Tschiertschen»",
+      "url": "https://gebaeudeaufnahme.ch/media/uploads/news/29/documents/nzz-virtual-reality-modell-hotel-alpina-tschiertschen.pdf",
+      "period": "Discovered as a linked public archive/document from The Alpina Mountain Resort Tschiertschen — architectural and tourism history",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
+      "discoveredFrom": "https://gebaeudeaufnahme.ch/news/29/alpina-mountain-resort-tschiertschen.html"
+    },
+    {
+      "recordId": "src-55375b07d11251fe",
+      "sourceId": "src-55375b07d11251fe",
+      "locality": "tschiertschen",
+      "family": "built_heritage_history",
+      "title": "3D-Laserscanning (112)",
+      "url": "https://gebaeudeaufnahme.ch/tags/92/3d-laserscanning.html",
+      "period": "Discovered as a linked public archive/document from The Alpina Mountain Resort Tschiertschen — architectural and tourism history",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
+      "discoveredFrom": "https://gebaeudeaufnahme.ch/news/29/alpina-mountain-resort-tschiertschen.html"
+    },
+    {
+      "recordId": "src-ad0330f7180a1f5d",
+      "sourceId": "src-ad0330f7180a1f5d",
+      "locality": "tschiertschen",
+      "family": "built_heritage_history",
+      "title": "Digitales Geländemodell (20)",
+      "url": "https://gebaeudeaufnahme.ch/tags/85/digitales-gelaendemodell.html",
+      "period": "Discovered as a linked public archive/document from The Alpina Mountain Resort Tschiertschen — architectural and tourism history",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
+      "discoveredFrom": "https://gebaeudeaufnahme.ch/news/29/alpina-mountain-resort-tschiertschen.html"
+    },
+    {
+      "recordId": "src-e19d434de5bb7dac",
+      "sourceId": "src-e19d434de5bb7dac",
+      "locality": "tschiertschen",
+      "family": "built_heritage_history",
+      "title": "Newsletter",
+      "url": "https://gebaeudeaufnahme.ch/newsletter",
+      "period": "Discovered as a linked public archive/document from The Alpina Mountain Resort Tschiertschen — architectural and tourism history",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
+      "discoveredFrom": "https://gebaeudeaufnahme.ch/news/29/alpina-mountain-resort-tschiertschen.html"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -6057,7 +6113,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:46:46.587Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:46:54.990Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

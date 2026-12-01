@@ -1135,6 +1135,18 @@
       "lastCheckedAt": "2026-12-01T21:46:21.700Z",
       "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9ebdb386669f7e3b",
+      "localityId": "tschiertschen",
+      "name": "The Alpina Mountain Resort Tschiertschen — architectural and tourism history",
+      "canonicalUrl": "https://gebaeudeaufnahme.ch/news/29/alpina-mountain-resort-tschiertschen.html",
+      "canonicalDomain": "gebaeudeaufnahme.ch",
+      "sourceFamily": "built_heritage_history",
+      "firstSeenAt": "2026-12-01T21:46:54.990Z",
+      "lastCheckedAt": "2026-12-01T21:46:54.990Z",
+      "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
+      "status": "captured_text"
     }
   ]
 }
