@@ -1807,6 +1807,18 @@
       "lastCheckedAt": "2026-12-01T22:39:37.476Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2fd2faffc5ab9e99",
+      "localityId": "tschiertschen",
+      "name": "Arosa von Joos Cadisch 1919-1921 ; herausgegeben von der Schweiz. Geol. Kommission unter Leitung von Alb. Heim 1922 1 Karte 1:25 000 ; E 9°31&#039;-E 9°43&#039;",
+      "canonicalUrl": "https://swisscollections.ch/Record/991008841159705501?sid=268671512",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T22:40:14.376Z",
+      "lastCheckedAt": "2026-12-01T22:40:14.376Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

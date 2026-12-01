@@ -1,0 +1,180 @@
+Arosa 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Arosa 
+
+ Arosa
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Arosa / von Joos Cadisch 1919-1921 ; herausgegeben von der Schweiz. Geol. Kommission unter Leitung von Alb. Heim - Zürich , 1922 
+
+ 1 Karte : mehrfarbig ; 33 x 53 cm 
+
+ Aarau, Aargauer Kantonsbibliothek , AKB KA 2 CH 72: 94a 
+
+ Zürich, ZB, Kartensammlung , 5 Jh 17: 4: 1 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991008841159705501 
+
+ 005 
+ 20240731112903.0 
+
+ 008 
+ 880219s1922 sz u || | | ||ger|d 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0093100 
+ |e  E0094300 
+ |f  N0465100 
+ |g  N0464600 
+
+ 035 
+
+ |a  (swissbib)130905151-41slsp_network 
+
+ 035 
+
+ |a  130905151 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)000452211EBI01 
+
+ 035 
+
+ |a  (ABN)000817904ABN01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991008841159705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990004522110205508 
+ |9  (41SLSP_UZB)990004522110205508 
+
+ 035 
+
+ |a  (41SLSP_ABN)990008179040108281 
+ |9  (41SLSP_ABN)990008179040108281 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Arosa 
+ |c  von Joos Cadisch 1919-1921 ; herausgegeben von der Schweiz. Geol. Kommission unter Leitung von Alb. Heim 
+
+ 255 
+
+ |a  1:25 000 
+ |c  E 9°31'-E 9°43'/N 46°51'-N 46°46' 
+
+ 264 
+
+ 1 
+
+ |a  Zürich 
+ |b  Hofer & Co. 
+ |c  1922 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  33 x 53 cm 
+
+ 490 
+ 0 
+
+ |a  Geologische Karte von Mittelbünden 
+ |v  Blatt A 
+
+ 490 
+ 1 
+
+ |a  [Geologische Karte der Schweiz. Spezialkarten] 
+ |v  No. 94A 
+
+ 500 
+
+ |a  Topogr. Grundlage: Topogr. Atlas der Schweiz 1:25 000 
+
+ 500 
+
+ |a  Oben rechts: "Verteiler der Aufnahmsgebiete der Karte 94 A-F" 
+
+ 510 
+ 0 
+
+ |a  Buxtorf/Schwarz, H
