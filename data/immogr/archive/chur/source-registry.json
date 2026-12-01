@@ -527,6 +527,18 @@
       "lastCheckedAt": "2026-12-01T22:08:05.478Z",
       "rightsStatus": "CC0",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7c23a5196b33beda",
+      "localityId": "chur",
+      "name": "Swisscollections national library/archive catalogue search: Chur",
+      "canonicalUrl": "https://swisscollections.ch/Search/Results?lookfor=Chur&type=AllFields&limit=50",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T22:08:43.873Z",
+      "lastCheckedAt": "2026-12-01T22:08:43.873Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
