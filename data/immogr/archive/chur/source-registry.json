@@ -1331,6 +1331,18 @@
       "lastCheckedAt": "2026-12-01T23:13:18.771Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cd88caf84d364af6",
+      "localityId": "chur",
+      "name": "Chur in Zahlen",
+      "canonicalUrl": "https://www.chur.ch/index.php/churinzahlen",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:15:05.773Z",
+      "lastCheckedAt": "2026-12-01T23:15:05.773Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
