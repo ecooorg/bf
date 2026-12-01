@@ -18,13 +18,16 @@
       "title": "SWA dossier: Tschiertschen Hotel Pension Jäger, 1945–46",
       "url": "https://www.e-manuscripta.ch/swa/content/titleinfo/2556707",
       "period": "Dossier contains exterior photo, two winter postcards and prospectus; digitized file 2.79 MB, Public Domain Mark. Download and image review pending.",
-      "discoveryStatus": "capture_attempted",
+      "discoveryStatus": "metadata_captured",
       "fullCaptureStatus": "manual_review",
-      "rightsReview": "pending",
+      "rightsReview": "Public Domain Mark",
       "attempts": 2,
       "lastAttemptAt": "2026-12-01T16:59:39.563Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "sourceId": "src-tsch-archive-jaeger-1945",
+      "metadataCapturedAt": "2026-12-01T17:01:01.101Z",
+      "captureReason": "Public metadata captured via web access; Render direct page and IIIF manifest requests returned HTTP 403; original PDF not stored; OCR pending."
     },
     {
       "recordId": "tschiertschen-0",

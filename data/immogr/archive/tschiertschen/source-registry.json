@@ -72,7 +72,10 @@
       "sourceType": "public_source",
       "discoveryStatus": "discovered",
       "retrievedAt": "2026-12-01T15:35:00Z",
-      "notes": "Archive record says photo, postcards and prospectus; 2.79MB digitized file, pre-period lead."
+      "notes": "Public item page inspected; metadata and 10-page PDF cover captured manually. Render direct/IIIF requests HTTP 403; PDF binary/OCR pending. DOI 10.7891/e-manuscripta-89750.",
+      "status": "metadata_only",
+      "rightsStatus": "Public Domain Mark",
+      "lastCheckedAt": "2026-12-01T17:01:01.101Z"
     },
     {
       "sourceId": "src-tsch-village-history",

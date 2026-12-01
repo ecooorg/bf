@@ -1,0 +1,9 @@
+Tschiertschen: Hotel Pension Jäger
+Date: 1945–1946
+Holding institution: Schweizerisches Wirtschaftsarchiv, SWA PA 554 B 560
+Extent: folder; digitized file 2.79 MB; PDF has 10 pages.
+Contents described by the archive: 1 exterior photograph (degraded), 2 winter postcards, 1 prospectus.
+Persistent identifier: https://doi.org/10.7891/e-manuscripta-89750
+IIIF manifest: https://www.e-manuscripta.ch/i3f/v20/2556707/manifest
+Rights: Public Domain Mark; free download. Institution requests source citation and notification/voucher copy for reuse.
+Capture note: The public bibliographic record and PDF cover metadata were inspected through the web-accessible archive page. Render direct fetch and IIIF manifest fallback returned HTTP 403; the PDF binary and image pages have not been retained or OCR-processed. Manual acquisition/OCR remains pending.
