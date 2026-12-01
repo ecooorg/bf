@@ -1831,6 +1831,18 @@
       "lastCheckedAt": "2026-12-01T22:41:06.474Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-99bb3b5e57bd8532",
+      "localityId": "tschiertschen",
+      "name": "Vom Scan zum BIM-Modell: Hotel Belvedere, Grindelwald Neun Geschosse, ein komplexer Bestand, eine verlässliche Planungsgrundlage: Die HMQ AG hat das Hotel Belve",
+      "canonicalUrl": "https://gebaeudeaufnahme.ch/news/696/scan-zum-bim-modell-hotel-belvedere-grindelwald.html",
+      "canonicalDomain": "gebaeudeaufnahme.ch",
+      "sourceFamily": "built_heritage_history",
+      "firstSeenAt": "2026-12-01T22:41:49.872Z",
+      "lastCheckedAt": "2026-12-01T22:41:49.872Z",
+      "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
+      "status": "captured_text"
     }
   ]
 }
