@@ -8,7 +8,6 @@ export type ImmoGRRunSnapshot = {
  seeds:Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}>;
  summary:Record<string,number>; cards:unknown[]; observations:unknown[];
  propertyCandidates?:unknown[]; publicContactCandidates?:unknown[];
-;
  benchmarkComparison?:unknown; accumulatedCards?:unknown[];
  flags:{qualificationApplied:false;legacySearchInvoked:false;benchmarkTargetsUsedForSearch:false};
 };
