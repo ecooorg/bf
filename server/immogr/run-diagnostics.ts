@@ -15,9 +15,10 @@ export async function persistImmoGRRun(snapshot:ImmoGRRunSnapshot,root=dataDir()
  const latestPath=path.join(root,'latest-run.json'),latestLogPath=path.join(root,'latest-run.log');
  await atomicWrite(latestPath,json);await atomicWrite(latestLogPath,log);
  // Preserve and migrate legacy flat JSON run archives before removing old filenames.
- for(const legacy of entries.filter(e=>e.isFile()&&/^[-\\w]+\\.json$/.test(e.name))){
+ const legacyEntries=await readdir(runDir,{withFileTypes:true});
+ for(const legacy of legacyEntries.filter(e=>e.isFile()&&/^[-\\w]+\\.json$/.test(e.name))){
   const legacyPath=path.join(runDir,legacy.name);
-  try{const old=JSON.parse(await readFile(legacyPath,'utf8')) as ImmoGRRunSnapshot;if(old?.runId&&old?.completedAt){const oldDir=path.join(runDir,runFolderName(old));await mkdir(oldDir,{recursive:true,mode:0o700});const oldResult=path.join(oldDir,'result.json');try{await readFile(oldResult,'utf8');}catch{const oldJson=JSON.stringify(old,null,2)+'\\n';await atomicWrite(oldResult,oldJson);await atomicWrite(path.join(oldDir,'diagnostic.log'),diagnosticLog(old,oldJson));}await unlink(legacyPath);}}catch{/* preserve unparseable old archives */}
+  try{const old=JSON.parse(await readFile(legacyPath,'utf8')) as ImmoGRRunSnapshot;if(old?.runId&&old?.completedAt){const oldDir=path.join(runDir,runFolderName(old));await mkdir(oldDir,{recursive:true,mode:0o700});const oldResult=path.join(oldDir,'result.json');try{await readFile(oldResult,'utf8');}catch{const oldJson=JSON.stringify(old,null,2)+'\n';await atomicWrite(oldResult,oldJson);await atomicWrite(path.join(oldDir,'diagnostic.log'),diagnosticLog(old,oldJson));}await unlink(legacyPath);}}catch{/* preserve unparseable old archives */}
  }
  const entries=await readdir(runDir,{withFileTypes:true}),dirs=entries.filter(e=>e.isDirectory()&&!e.name.includes('.tmp-')).map(e=>e.name).sort().reverse();
  for(const stale of dirs.slice(RETAIN_RUNS))await rm(path.join(runDir,stale),{recursive:true,force:true});
