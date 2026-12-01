@@ -155,6 +155,18 @@
       "lastCheckedAt": "2026-12-01T21:43:16.847Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-23b24c48702d0ab4",
+      "localityId": "praden",
+      "name": "Fraktion Tschiertschen als PDF",
+      "canonicalUrl": "https://tschiertschen-praden.ch/wp-content/uploads/2017/05/Geschichte_Tschiertschen.pdf",
+      "canonicalDomain": "tschiertschen-praden.ch",
+      "sourceFamily": "public_documents_and_maps",
+      "firstSeenAt": "2026-12-01T21:43:45.617Z",
+      "lastCheckedAt": "2026-12-01T21:43:45.617Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
