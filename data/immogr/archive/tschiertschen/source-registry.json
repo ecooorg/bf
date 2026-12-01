@@ -2695,6 +2695,18 @@
       "lastCheckedAt": "2026-12-01T23:38:20.778Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8e8dc3bd650c4c06",
+      "localityId": "tschiertschen",
+      "name": "Deutsch",
+      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Advertising&lang=de&q=tschiertschen",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-01T23:39:04.890Z",
+      "lastCheckedAt": "2026-12-01T23:39:04.890Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
