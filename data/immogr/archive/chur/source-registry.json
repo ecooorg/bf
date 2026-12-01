@@ -1427,6 +1427,18 @@
       "lastCheckedAt": "2026-12-01T23:20:01.581Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a6ddc2e94ce93533",
+      "localityId": "chur",
+      "name": "Sehenswürdigkeiten",
+      "canonicalUrl": "https://www.chur.ch/index.php/sehenswuerdigkeiten",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:20:40.377Z",
+      "lastCheckedAt": "2026-12-01T23:20:40.377Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
