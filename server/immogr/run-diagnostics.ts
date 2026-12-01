@@ -5,7 +5,7 @@ const RETAIN_RUNS=30;
 function dataDir(){return path.resolve(process.env.IMMOGR_DATA_DIR||path.join(process.cwd(),'data','immogr'));}
 async function atomicWrite(file:string,data:string){const tmp=file+'.tmp-'+process.pid+'-'+Date.now();await writeFile(tmp,data,{encoding:'utf8',mode:0o600});await rename(tmp,file);}
 function diagnosticLog(snapshot:ImmoGRRunSnapshot,json:string){return ['ImmoGR source-first search diagnostic log','Run: '+snapshot.runId,'Locality: '+snapshot.localityName+' ('+snapshot.localityId+')','Started: '+snapshot.startedAt,'Completed: '+snapshot.completedAt,'Commit: '+(snapshot.buildCommit||'unknown'),'Summary: '+JSON.stringify(snapshot.summary),'Cards: '+snapshot.cards.length,'URL observations: '+snapshot.observations.length,'','Full snapshot follows:',json].join('\n');}
-function runFolderName(snapshot:ImmoGRRunSnapshot){const stamp=snapshot.completedAt.replace(/[-:]/g,'').replace(/\\.\\d+/,'');return stamp+'_'+snapshot.runId.replace(/[^a-zA-Z0-9_-]/g,'_');}
+function runFolderName(snapshot:ImmoGRRunSnapshot){const stamp=snapshot.completedAt.replace(/[-:]/g,'').split('.')[0];return stamp+'_'+snapshot.runId.replace(/[^a-zA-Z0-9_-]/g,'_');}
 export async function persistImmoGRRun(snapshot:ImmoGRRunSnapshot,root=dataDir()){
  const json=JSON.stringify(snapshot,null,2)+'\n',log=diagnosticLog(snapshot,json),runDir=path.join(root,'runs'),folder=path.join(runDir,runFolderName(snapshot));
  await mkdir(runDir,{recursive:true,mode:0o700});
@@ -14,13 +14,13 @@ export async function persistImmoGRRun(snapshot:ImmoGRRunSnapshot,root=dataDir()
  try{await atomicWrite(path.join(stage,'result.json'),json);await atomicWrite(path.join(stage,'diagnostic.log'),log);await rename(stage,folder);}catch(error){await rm(stage,{recursive:true,force:true});throw error;}
  const latestPath=path.join(root,'latest-run.json'),latestLogPath=path.join(root,'latest-run.log');
  await atomicWrite(latestPath,json);await atomicWrite(latestLogPath,log);
- const entries=await readdir(runDir,{withFileTypes:true}),dirs=entries.filter(e=>e.isDirectory()&&!e.name.includes('.tmp-')).map(e=>e.name).sort().reverse();
- for(const stale of dirs.slice(RETAIN_RUNS))await rm(path.join(runDir,stale),{recursive:true,force:true});
  // Preserve and migrate legacy flat JSON run archives before removing old filenames.
  for(const legacy of entries.filter(e=>e.isFile()&&/^[-\\w]+\\.json$/.test(e.name))){
   const legacyPath=path.join(runDir,legacy.name);
   try{const old=JSON.parse(await readFile(legacyPath,'utf8')) as ImmoGRRunSnapshot;if(old?.runId&&old?.completedAt){const oldDir=path.join(runDir,runFolderName(old));await mkdir(oldDir,{recursive:true,mode:0o700});const oldResult=path.join(oldDir,'result.json');try{await readFile(oldResult,'utf8');}catch{const oldJson=JSON.stringify(old,null,2)+'\\n';await atomicWrite(oldResult,oldJson);await atomicWrite(path.join(oldDir,'diagnostic.log'),diagnosticLog(old,oldJson));}await unlink(legacyPath);}}catch{/* preserve unparseable old archives */}
  }
+ const entries=await readdir(runDir,{withFileTypes:true}),dirs=entries.filter(e=>e.isDirectory()&&!e.name.includes('.tmp-')).map(e=>e.name).sort().reverse();
+ for(const stale of dirs.slice(RETAIN_RUNS))await rm(path.join(runDir,stale),{recursive:true,force:true});
  return {latestPath,latestLogPath,archivePath:path.join(folder,'result.json'),logPath:path.join(folder,'diagnostic.log'),archiveDirectory:folder};
 }
 export type GitHubDiagnosticsResult={saved:boolean;commitSha?:string;branch?:string;paths?:string[];reason?:string};
