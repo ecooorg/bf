@@ -1,3 +1,6 @@
+## C132 — P132.7n: fix remaining JSONL newline escape (2026-12-01)
+- Correct the document JSONL line splitter in archive regression test; the property file splitter was fixed in the previous attempt.
+
 ## C132 — P132.7m: fix archive isolation regression test and workflow governance (2026-12-01)
 - Repair JSONL newline parsing and updated document counts in archive tests; budget workflow remains manual-only per governance, while the archive audit is integrated into Core CI.
 

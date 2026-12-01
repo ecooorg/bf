@@ -1,3 +1,8 @@
+## P132.7n — CI test follow-up (2026-12-01)
+
+- **DIAGNOSIS:** Core CI now has one failure: the archive isolation test split property JSONL correctly but left the documents JSONL regex over-escaped.
+- **CHANGE:** Fix both JSONL split expressions. TypeScript passed; other Core tests passed at prior run. Rerun required.
+
 ## P132.7m — CI test repair (2026-12-01)
 
 - **DIAGNOSIS:** CI Core failed because the new budget workflow violated the manual-only workflow policy and the archive isolation test used an escaped literal delimiter and stale 8-document count.

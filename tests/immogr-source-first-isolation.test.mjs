@@ -8,7 +8,7 @@ test('ImmoGR button searches only the checked-in locality archive', async () => 
  const server=await readFile(new URL('../server.ts',import.meta.url),'utf8');
  const manifest=JSON.parse(await readFile(new URL('../data/immogr/archive/tschiertschen/manifest.json',import.meta.url),'utf8'));
  const properties=(await readFile(new URL('../data/immogr/archive/tschiertschen/properties.jsonl',import.meta.url),'utf8')).trim().split(/\r?\n/).map(line=>JSON.parse(line));
- const documents=(await readFile(new URL('../data/immogr/archive/tschiertschen/documents.jsonl',import.meta.url),'utf8')).trim().split(/\\r?\\n/).map(line=>JSON.parse(line));
+ const documents=(await readFile(new URL('../data/immogr/archive/tschiertschen/documents.jsonl',import.meta.url),'utf8')).trim().split(/\r?\n/).map(line=>JSON.parse(line));
  assert.match(ui,/fetch\('\/api\/immogr\/search'/); assert.match(ui,/Искать в локальном архиве/);
  assert.match(ui,/immogr-archive-coverage/); assert.match(ui,/immogr-archive-documents/); assert.match(ui,/immogr-archive-query/); assert.doesNotMatch(ui,/source-first-benchmark|saved-cards|source-first-diagnostics/);
  assert.match(routes,/searchLocalityArchive\(localityId, query\)/); assert.match(routes,/externalSearchProvidersInvoked: false/);
