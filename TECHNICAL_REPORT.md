@@ -1,3 +1,9 @@
+## P132.7i — Initial locality archive research (2026-12-01)
+
+- **CHANGE:** Tschiertschen archive seeded with 8 source records, 8 document records, and 30 provisional entries from a 2015/16 accommodation-directory transcription. Supporting discoveries: official brochure index, tourism law, Guest ABC, resort planning report, village-history index, and archive/antiquarian historical brochure records.
+- **LIMITS:** Text transcription only; original directory issue/images not checked. Candidate names are provisional; property unit/address and owner status are not verified. No full PDFs copied. Source family coverage remains incomplete. The 2 GB storage cap is a policy target and is not yet measured or enforced. Other 44 locality archives are not populated.
+- **VALIDATION:** Search/source review from public text pages completed; tests/CI for this commit NOT_RUN. Render live SHA NOT_VERIFIED.
+
 ## C132 — P132.7h
 - **ARCHIVE SEARCH:** Local button now searches both normalized property records and full extracted document text (including contained textPath files); document matches remain distinct from property cards.
 - **VERIFICATION:** P132.7g CI and Render deploy passed; full-text enhancement pending CI/deploy.

@@ -8,33 +8,36 @@
     "from": 2006,
     "to": 2026
   },
-  "createdAt": "2026-12-01T00:00:00.000Z",
-  "updatedAt": "2026-12-01T00:00:00.000Z",
-  "status": "inventory_started",
+  "createdAt": "2026-12-01T00:00:00Z",
+  "updatedAt": "2026-12-01T15:35:00Z",
+  "status": "collecting",
   "sourceFamilies": [
     {
       "id": "historical_accommodation_catalogues",
       "label": "Historical accommodation catalogues and brochures",
       "priority": 1,
-      "status": "not_started",
-      "sourceCount": 0,
-      "documentCount": 0
+      "status": "partially_collected",
+      "sourceCount": 3,
+      "documentCount": 2,
+      "note": "2015/16 transcription plus pre-period archive/catalogue leads; original and issue coverage incomplete."
     },
     {
       "id": "municipal_and_tourism_archives",
       "label": "Municipal and tourist-office archives",
       "priority": 1,
-      "status": "not_started",
-      "sourceCount": 0,
-      "documentCount": 0
+      "status": "sources_discovered",
+      "sourceCount": 3,
+      "documentCount": 3,
+      "note": "Brochure index, Guest ABC and history index identified; issue downloads not enumerated."
     },
     {
       "id": "public_documents_and_maps",
       "label": "Public PDFs, municipal documents and address records",
       "priority": 1,
-      "status": "not_started",
-      "sourceCount": 0,
-      "documentCount": 0
+      "status": "sources_discovered",
+      "sourceCount": 2,
+      "documentCount": 2,
+      "note": "Tourism act and 2024 resort study found; address-map research pending."
     },
     {
       "id": "historical_newspapers_and_classifieds",
@@ -42,7 +45,8 @@
       "priority": 2,
       "status": "not_started",
       "sourceCount": 0,
-      "documentCount": 0
+      "documentCount": 0,
+      "note": "Not searched."
     },
     {
       "id": "owner_websites",
@@ -50,7 +54,8 @@
       "priority": 2,
       "status": "not_started",
       "sourceCount": 0,
-      "documentCount": 0
+      "documentCount": 0,
+      "note": "Not systematically searched."
     },
     {
       "id": "wayback_snapshots",
@@ -58,7 +63,8 @@
       "priority": 2,
       "status": "not_started",
       "sourceCount": 0,
-      "documentCount": 0
+      "documentCount": 0,
+      "note": "Not searched."
     },
     {
       "id": "common_crawl",
@@ -66,23 +72,26 @@
       "priority": 3,
       "status": "not_started",
       "sourceCount": 0,
-      "documentCount": 0
+      "documentCount": 0,
+      "note": "Not searched."
     },
     {
       "id": "local_associations_and_directories",
       "label": "Local associations and public directories",
       "priority": 3,
-      "status": "not_started",
-      "sourceCount": 0,
-      "documentCount": 0
+      "status": "sources_discovered",
+      "sourceCount": 1,
+      "documentCount": 1,
+      "note": "Village-history index discovered; wider association directories not inventoried."
     },
     {
       "id": "current_tourism_catalogues",
       "label": "Current tourism accommodation catalogues",
       "priority": 4,
-      "status": "not_started",
-      "sourceCount": 0,
-      "documentCount": 0
+      "status": "sources_discovered",
+      "sourceCount": 1,
+      "documentCount": 1,
+      "note": "Current directory noted as supporting source only, not used for candidate discovery."
     },
     {
       "id": "supporting_property_sources",
@@ -90,7 +99,8 @@
       "priority": 5,
       "status": "not_started",
       "sourceCount": 0,
-      "documentCount": 0
+      "documentCount": 0,
+      "note": "Not searched."
     },
     {
       "id": "owner_supplied_public_exports",
@@ -98,18 +108,19 @@
       "priority": 5,
       "status": "not_started",
       "sourceCount": 0,
-      "documentCount": 0
+      "documentCount": 0,
+      "note": "None supplied."
     }
   ],
   "totals": {
-    "sources": 0,
-    "documents": 0,
+    "sources": 8,
+    "documents": 8,
     "pages": 0,
-    "entries": 0,
-    "propertyRecords": 0
+    "entries": 30,
+    "propertyRecords": 30
   },
   "completeness": {
-    "assessedAt": null,
+    "assessedAt": "2026-12-01T15:35:00Z",
     "complete": false,
     "unresolvedFamilies": [
       "historical_accommodation_catalogues",
@@ -125,7 +136,9 @@
       "owner_supplied_public_exports"
     ],
     "notes": [
-      "Initial archive workspace only; source inventory and collection have not yet been performed."
+      "Initial discovery. Directory transcription has not been checked against original issue/page images.",
+      "Candidate properties and contact roles are provisional; rental unit addresses and owner identity not verified.",
+      "2GB project archive budget is a policy target only; storage measurement/enforcement not implemented."
     ]
   }
 }

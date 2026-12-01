@@ -1,5 +1,102 @@
 {
   "schemaVersion": 1,
   "localityId": "tschiertschen",
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-tsch-2015-accommodation",
+      "localityId": "tschiertschen",
+      "sourceFamily": "historical_accommodation_catalogues",
+      "title": "Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16",
+      "url": "https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre",
+      "dateRange": "2015/16",
+      "sourceType": "public_source",
+      "discoveryStatus": "discovered",
+      "retrievedAt": "2026-12-01T15:35:00Z",
+      "notes": "Historical catalogue text transcription found; original issue not inspected."
+    },
+    {
+      "sourceId": "src-tsch-tourism-brochures",
+      "localityId": "tschiertschen",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "title": "Official tourism brochures index",
+      "url": "https://www.tschiertschen.ch/de/service/information/broschueren",
+      "dateRange": "current",
+      "sourceType": "public_source",
+      "discoveryStatus": "discovered",
+      "retrievedAt": "2026-12-01T15:35:00Z",
+      "notes": "Seasonal PDFs/guest ABC index; issue enumeration pending."
+    },
+    {
+      "sourceId": "src-tsch-tourism-law",
+      "localityId": "tschiertschen",
+      "sourceFamily": "public_documents_and_maps",
+      "title": "Tourismusgesetz (2015)",
+      "url": "https://tschiertschen-praden.ch/wp-content/uploads/2025/02/25-11-2015-Tschiertschen-Gesetz-GT-TT-2015-Endfassung_nach-Tourismuskonzept-1.pdf",
+      "dateRange": "2015",
+      "sourceType": "public_source",
+      "discoveryStatus": "discovered",
+      "retrievedAt": "2026-12-01T15:35:00Z",
+      "notes": "Defines holiday apartments and tourist accommodation. Contextual source."
+    },
+    {
+      "sourceId": "src-tsch-guest-abc-2024",
+      "localityId": "tschiertschen",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "title": "Gäste-ABC Tschiertschen, Winter 2024/25",
+      "url": "https://www.tschiertschen.ch/sites/tschiertschen/files/2025-12/Ga%CC%88ste-ABC%20Tschiertschen.pdf",
+      "dateRange": "2024/25",
+      "sourceType": "public_source",
+      "discoveryStatus": "discovered",
+      "retrievedAt": "2026-12-01T15:35:00Z",
+      "notes": "Tourist guide, not a rental directory."
+    },
+    {
+      "sourceId": "src-tsch-resort-analysis-2024",
+      "localityId": "tschiertschen",
+      "sourceFamily": "public_documents_and_maps",
+      "title": "Resortzonen in Tschiertschen — Bedarfsanalyse",
+      "url": "https://tschiertschen-praden.ch/wp-content/uploads/2024/11/5a_Bedarfsanalyse_Resortzonen.pdf",
+      "dateRange": "2024-04-25",
+      "sourceType": "public_source",
+      "discoveryStatus": "discovered",
+      "retrievedAt": "2026-12-01T15:35:00Z",
+      "notes": "Planning study, contextual only; not a property list."
+    },
+    {
+      "sourceId": "src-tsch-archive-jaeger-1945",
+      "localityId": "tschiertschen",
+      "sourceFamily": "historical_accommodation_catalogues",
+      "title": "Tschiertschen: Hotel Pension Jäger archive folder",
+      "url": "https://www.e-manuscripta.ch/swa/content/titleinfo/2556707",
+      "dateRange": "1945–1946",
+      "sourceType": "public_source",
+      "discoveryStatus": "discovered",
+      "retrievedAt": "2026-12-01T15:35:00Z",
+      "notes": "Archive record says photo, postcards and prospectus; 2.79MB digitized file, pre-period lead."
+    },
+    {
+      "sourceId": "src-tsch-village-history",
+      "localityId": "tschiertschen",
+      "sourceFamily": "local_associations_and_directories",
+      "title": "Village history download index",
+      "url": "https://www.dorfverein-tschiertschen.ch/dorf_infos/dorfgeschichte_tschiertschen",
+      "dateRange": "unknown",
+      "sourceType": "public_source",
+      "discoveryStatus": "discovered",
+      "retrievedAt": "2026-12-01T15:35:00Z",
+      "notes": "Dorfverein PDF index; not downloaded."
+    },
+    {
+      "sourceId": "src-tsch-brochure-1930",
+      "localityId": "tschiertschen",
+      "sourceFamily": "historical_accommodation_catalogues",
+      "title": "Tschiertschen tourism brochure circa 1930 (antiquarian record)",
+      "url": "https://www.buch-antiquariat.ch/de/deS0507/sa/82480/",
+      "dateRange": "circa 1930",
+      "sourceType": "public_source",
+      "discoveryStatus": "discovered",
+      "retrievedAt": "2026-12-01T15:35:00Z",
+      "notes": "Hotels/pensions brochure, sold; pre-period historical lead."
+    }
+  ]
 }

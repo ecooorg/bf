@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": "tschiertschen",
+      "canonicalName": "Tschiertschen",
+      "canton": "GR",
+      "group": 1,
+      "postcode": [
+        "7064"
+      ],
+      "aliases": [
+        "Tschiertscha (historical name; context verification needed)"
+      ],
+      "period": {
+        "from": 2006,
+        "to": 2026
+      },
+      "boundaryReview": "pending",
+      "profileStatus": "seeded"
+    }
+  ]
+}

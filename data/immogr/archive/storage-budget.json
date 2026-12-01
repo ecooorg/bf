@@ -1,0 +1,26 @@
+{
+  "budgetVersion": 1,
+  "maximumTotalBytes": 2000000000,
+  "scope": "all 45 localities and indexes",
+  "allocationsMB": {
+    "metadata": 100,
+    "cleanText": 600,
+    "ocrText": 400,
+    "structuredEvidence": 100,
+    "selectedOriginals": 700,
+    "reserve": 100
+  },
+  "enforcementStatus": "policy_only",
+  "measurement": {
+    "workingTreeBytes": null,
+    "gitObjectStoreBytes": null,
+    "measuredAt": null
+  },
+  "rules": [
+    "Deduplicate using computed SHA-256 hashes.",
+    "Do not retain large originals without relevance/rights review.",
+    "Avoid rewriting large committed files; shard immutable records.",
+    "Store source/archive URL and checksum only when actually calculated.",
+    "Cap downloads and extracted text; gzip JSONL when large."
+  ]
+}

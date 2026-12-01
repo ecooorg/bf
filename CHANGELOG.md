@@ -1,3 +1,7 @@
+## C132 — P132.7i: start Tschiertschen archive research and storage policy (2026-12-01)
+- Begin source-first archive collection with 8 source/document records and 30 provisional candidates transcribed from a historical 2015/16 accommodation directory. Original issue, unit identity, rental address and ownership remain unverified; source coverage is incomplete.
+- Add archive format/storage policy and locality registry seed. No original binaries copied; storage cap is policy-only.
+
 ## C132 — P132.7h: search full text in local archive documents (2026-12-01)
 - Extend local-only ImmoGR search to extracted document text and safe textPath references; show matching archive documents separately from verified property cards.
 
