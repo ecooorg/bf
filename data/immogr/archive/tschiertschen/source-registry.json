@@ -1639,6 +1639,18 @@
       "lastCheckedAt": "2026-12-01T22:27:17.981Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0b34b8b4738251a1",
+      "localityId": "tschiertschen",
+      "name": "Internet Archive: Snowboarding in Arosa",
+      "canonicalUrl": "https://archive.org/details/Flickr-41784584911",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T22:28:25.872Z",
+      "lastCheckedAt": "2026-12-01T22:28:25.872Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
