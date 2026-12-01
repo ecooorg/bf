@@ -1,0 +1,186 @@
+Arosa 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Arosa 
+
+ Arosa: Churwalden - Tschiertschen - Schanfigg
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Arosa : Churwalden - Tschiertschen - Schanfigg - [Wabern] , 2024 
+
+ 1 Karte : farbig ; 48 x 70 cm, gefaltet 19 x 11 cm 
+
+ Luzern, ZHB , RK 30226 2024 
+
+ Bern, UB Geografie , GIUB TK 1196 
+
+ Solothurn, Zentralbibliothek , ZBS FH G 29/1196 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1196 Ed 2024 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1196:2024 ( Plano )
+
+ LEADER 
+ 00000nem 2200000 cb4500 
+
+ 001 
+ 991171889617505501 
+
+ 005 
+ 20261030145449.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 931104s2024 sz abg|bo a f| 0 ||ger|d 
+
+ 020 
+
+ |a  9783302011967 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0093201 
+ |e  E0094602 
+ |f  N0465240 
+ |g  N0464556 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991171889617505501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972837266305504 
+ |9  (41SLSP_UBS)9972837266305504 
+
+ 035 
+
+ |a  (41SLSP_UZB)99117573774805508 
+ |9  (41SLSP_UZB)99117573774805508 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9972462306305528 
+ |9  (41SLSP_ZBS)9972462306305528 
+
+ 035 
+
+ |a  (41SLSP_UBE)99117599402705511 
+ |9  (41SLSP_UBE)99117599402705511 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914660012305505 
+ |9  (41SLSP_RZS)9914660012305505 
+
+ 040 
+
+ |a  CH-ZuSLS UZB ZB 
+ |b  ger 
+ |e  rda 
+
+ 072 
+
+ 7 
+
+ |a  622 
+ |2  IDS LU 
+
+ 082 
+ 7 
+ 4 
+
+ |a  912 
+ |2  23sdnb 
+
+ 082 
+ 7 
+ 4 
+
+ |a  914.94 
+ |2  23sdnb 
+
+ 084 
+
+ |a  RK 30226 
+ |2  rvk 
+
+ 110 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |0  (DE-588)1084574-4 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Arosa 
+ |b  Churwalden - Tschiertschen - Schanfigg 
+
+ 250 
+
+ |a  Stand des Karteninhaltes: 2022 (GR), 

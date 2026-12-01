@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T22:25:18.676Z",
+  "updatedAt": "2026-12-01T22:26:37.478Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -213,8 +213,8 @@
       "label": "historical local history",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 4,
-      "documentCount": 3
+      "sourceCount": 5,
+      "documentCount": 4
     },
     {
       "id": "built_heritage_history",
@@ -314,8 +314,8 @@
     }
   ],
   "totals": {
-    "sources": 125,
-    "documents": 116,
+    "sources": 126,
+    "documents": 117,
     "pages": 57,
     "entries": 237,
     "propertyRecords": 32
