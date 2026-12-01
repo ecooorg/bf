@@ -5,7 +5,7 @@ ImmoGR builds a direct-to-owner rental prospect register. It discovers independe
 
 ## Required sequence
 1. Build the locality profile and address-history map.
-2. Discover local historical source families independently.
+2. Discover local historical source families independently. Generated discovery queries target accommodation directories, brochures, public PDFs, municipal/tourism archives, old owner websites, classified archives, web archives, and historical rental offers. They must not default to portal/aggregator inventories.
 3. Inventory every relevant brochure/catalogue issue, public PDF, archive, municipal/tourism source, owner site, and local classified source.
 4. Fully enumerate every catalogue/document page and every individual property entry.
 5. Resolve each entry to an independent residential unit and verify exact locality.
@@ -24,3 +24,9 @@ ImmoGR builds a direct-to-owner rental prospect register. It discovers independe
 
 ## Implementation boundary
 An earlier source-first crawler or endpoint is not proof that this workflow is implemented. Inspect current code and report each phase as implemented, partial, or not implemented. Complete method: `docs/IMMOGR_MISSION_AND_METHOD.md`.
+
+
+## PATCH 2 — locality profile and historical-source query generation
+The runtime derives a profile from the selected canonical locality, optional aliases, explicit excluded localities, and research-period bounds. It generates independent search seeds for the historical/local source families above. A generated search URL is only a discovery seed—not source evidence or a property card. Search-result pages are processed under the same locality containment and public-fetch rules as all other sources. The profile boundary is canonical-locality-only unless verified aliases are supplied; adjacent localities are exclusions, not fallback targets.
+
+This is only a first discovery layer. Search-engine availability, exhaustive archive inventory, page/entry coverage accounting, source validation, and archive-specific adapters remain incomplete.
