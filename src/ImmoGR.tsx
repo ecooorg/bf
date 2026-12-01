@@ -85,7 +85,6 @@ export default function ImmoGR() {
     } finally { setBusy(false); }
   }
   const cards = report?.cards || [];
-  const cards = report?.cards || [];
   return (
     <main data-testid="immogr-root" style={{ maxWidth: 1240, margin: '0 auto', padding: '16px 12px', color: '#eef4ff', fontFamily: 'system-ui,sans-serif' }}>
       <header style={{ marginBottom: 14 }}>
