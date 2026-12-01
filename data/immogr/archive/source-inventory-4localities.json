@@ -2887,10 +2887,15 @@
       "title": "Das Postkartendorf",
       "url": "https://pro-tschiertschen-praden.ch/postkartendorf",
       "period": "Discovered as a linked public archive/document from Pro Tschiertschen-Praden publications",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:48:36.078Z",
+      "finalUrl": "https://pro-tschiertschen-praden.ch/postkartendorf/",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:48:36.078Z"
     },
     {
       "recordId": "src-614d8ad0869aa175",
@@ -6765,7 +6770,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:48:27.772Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:48:36.078Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

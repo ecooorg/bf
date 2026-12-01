@@ -203,6 +203,18 @@
       "lastCheckedAt": "2026-12-01T21:47:40.292Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5b5bb6ce43999b17",
+      "localityId": "praden",
+      "name": "Das Postkartendorf",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/postkartendorf",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T21:48:36.078Z",
+      "lastCheckedAt": "2026-12-01T21:48:36.078Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
