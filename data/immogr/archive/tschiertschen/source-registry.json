@@ -1543,6 +1543,18 @@
       "lastCheckedAt": "2026-12-01T22:18:46.490Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-15e987397fbe7f77",
+      "localityId": "tschiertschen",
+      "name": "Statuten TVTP",
+      "canonicalUrl": "https://www.tschiertschen.ch/sites/tschiertschen/files/2026-05/Statuten%20TVTP_NEU-M%C3%A4rz2026.pdf",
+      "canonicalDomain": "www.tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T22:20:05.872Z",
+      "lastCheckedAt": "2026-12-01T22:20:05.872Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
