@@ -6478,10 +6478,15 @@
       "title": "20130825 NZZ: «Virtual Reality Modell des Hotel Alpina in Tschiertschen»",
       "url": "https://gebaeudeaufnahme.ch/media/uploads/news/29/documents/nzz-virtual-reality-modell-hotel-alpina-tschiertschen.pdf",
       "period": "Discovered as a linked public archive/document from The Alpina Mountain Resort Tschiertschen — architectural and tourism history",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
-      "discoveredFrom": "https://gebaeudeaufnahme.ch/news/29/alpina-mountain-resort-tschiertschen.html"
+      "discoveredFrom": "https://gebaeudeaufnahme.ch/news/29/alpina-mountain-resort-tschiertschen.html",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:04:20.819Z",
+      "finalUrl": "https://gebaeudeaufnahme.ch/media/uploads/news/29/documents/nzz-virtual-reality-modell-hotel-alpina-tschiertschen.pdf",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:04:20.819Z"
     },
     {
       "recordId": "src-55375b07d11251fe",
@@ -10662,7 +10667,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:04:10.774Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:04:20.819Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

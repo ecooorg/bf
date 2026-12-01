@@ -1327,6 +1327,18 @@
       "lastCheckedAt": "2026-12-01T22:02:50.222Z",
       "rightsStatus": "pending",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-7699ea06a792c8dc",
+      "localityId": "tschiertschen",
+      "name": "20130825 NZZ: «Virtual Reality Modell des Hotel Alpina in Tschiertschen»",
+      "canonicalUrl": "https://gebaeudeaufnahme.ch/media/uploads/news/29/documents/nzz-virtual-reality-modell-hotel-alpina-tschiertschen.pdf",
+      "canonicalDomain": "gebaeudeaufnahme.ch",
+      "sourceFamily": "built_heritage_history",
+      "firstSeenAt": "2026-12-01T22:04:20.819Z",
+      "lastCheckedAt": "2026-12-01T22:04:20.819Z",
+      "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
+      "status": "captured_text"
     }
   ]
 }
