@@ -3,8 +3,8 @@
 - Source run: `3a24f169-7c25-44cc-8a1f-21db57c325e6`
 - Snapshot: 2026-12-01
 - Input queue: 4,465 URLs (4,465 unique URLs)
-- Retained: 8 unique URLs
-- Scope: rental accommodation explicitly associated with Tschiertschen or Praden (the latter is part of the municipality Tschiertschen-Praden).
+- Retained: 7 strict Tschiertschen URLs + 1 adjacent Praden URL
+- Scope: strict Tschiertschen rental sources, plus one separately labelled adjacent-village source for Praden. Tschiertschen and Praden formed the former municipality Tschiertschen-Praden; since 2025 both belong politically to Chur. They remain separate localities.
 - This is a source shortlist, not 8 verified individual properties. Catalogue pages need to be expanded and their individual listings checked.
 
 ## Retained links
@@ -22,7 +22,7 @@
 
 7. [Airbnb — apartments in Tschiertschen](https://www.airbnb.com/tschiertschen-chur-switzerland/stays/apartments?disable_translation=true)
 
-### Praden — same municipality
+### Praden — adjacent locality (not Tschiertschen itself)
 
 8. [Preiswert Übernachten — holiday accommodation in Praden](https://www.preiswert-uebernachten.de/ch/ferienunterkunft/praden/4230098)
 
@@ -39,10 +39,10 @@ All 4,465 queued URLs were checked by hostname, path, locality terms, and the co
 | preiswert-uebernachten.de | 65 | 7 retained URLs for Tschiertschen/Praden; other pages referred to nearby or unrelated places |
 | tourist-paradise.com | 19 | Excluded: broad regional/country pages, not specific to the target municipality |
 | Airbnb | 12 | 1 retained canonical Tschiertschen apartments page; duplicate language variant and broad Chur/Grisons/Switzerland pages excluded |
-| **Total** | **4,465** | **8 retained unique URLs** |
+| **Total** | **4,465** | **7 strict Tschiertschen URLs + 1 adjacent Praden URL** |
 
 ## Important qualification
 
 The retained links are relevant source pages, not proof that every result shown on those pages is physically in Tschiertschen. In particular, catalogue pages can mix the target village with nearby places. Each resulting property must be checked for its stated address/locality before creating an ImmoGR object.
 
-Nearby places such as Arosa, Churwalden, Castiel, Peist, Malix, and Langwies were not retained in this strict Tschiertschen/Praden list, even when their pages advertised rental accommodation. They should only be included in a separate regional search scope.
+Nearby places such as Arosa, Churwalden, Castiel, Peist, Malix, and Langwies were not retained, even when their pages advertised rental accommodation. Praden is shown separately because it is a neighbouring locality historically joined with Tschiertschen, but its rental page is not a listing in Tschiertschen proper.
