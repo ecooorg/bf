@@ -1415,6 +1415,18 @@
       "lastCheckedAt": "2026-12-01T23:19:23.383Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1e5d1aca2f246804",
+      "localityId": "chur",
+      "name": "Strassennamen und ihre Geschichte",
+      "canonicalUrl": "https://www.chur.ch/index.php/geschichtechur/65671",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:20:01.581Z",
+      "lastCheckedAt": "2026-12-01T23:20:01.581Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
