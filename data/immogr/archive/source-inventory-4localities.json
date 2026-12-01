@@ -699,9 +699,13 @@
       "title": "Porta Cultura FN XXII/088 Hotel/Pension Jäger with garden (ca. 1939)",
       "url": "https://portacultura.gr.ch/records/96bcd6f802a447a585250517050d4f69",
       "period": "State Archive glass negative by Josef Schmidli; Hotel/Pension Jäger with garden; freely viewable, reproduction copyright reserved.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T20:51:10.882Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-018",
