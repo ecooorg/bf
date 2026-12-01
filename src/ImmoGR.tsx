@@ -16,7 +16,7 @@ type SourceObservation = {
 };
 type SourceFirstReport = {
   success: boolean; mode: string; legacySearchInvoked: false; summary: Record<string, number>;
-  cards: SourceCard[]; propertyCandidates?: PropertyCandidate[]; publicContactCandidates?: PublicContactCandidate[]; accumulatedCards?: SourceCard[]; newCardCount?: number; pendingUrlCount?: number; observations: SourceObservation[]; startedAt: string; completedAt: string;
+  cards: SourceCard[]; propertyCandidates?: PropertyCandidate[]; publicContactCandidates?: PublicContactCandidate[]; observations: SourceObservation[]; startedAt: string; completedAt: string;
   disclaimer: string; localityId?: string; localityName?: string;
   benchmarkComparison?: { targetCount:number; cardCount:number; matchedCount:number; recall:number;
     matches:Array<{benchmarkId:string;benchmarkTitle:string;matchedCardTitle:string|null;matchedCardUrl:string|null;matchedCardEvidence:string|null;score:number;status:'matched'|'missing'}>;
@@ -76,7 +76,7 @@ export default function ImmoGR() {
       setError(reason instanceof Error ? reason.message : 'Search failed');
     } finally { setBusy(false); }
   }
-  const cards = report?.accumulatedCards || report?.cards || [];
+  const cards = report?.cards || [];
   const propertyCandidates = report?.propertyCandidates || [];
   const publicContacts = report?.publicContactCandidates || [];
   const ownerDirectCount = publicContacts.filter(contact => contact.directness === 'direct_owner_contact').length;

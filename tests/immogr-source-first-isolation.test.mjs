@@ -14,12 +14,11 @@ test('foreground ImmoGR search is wired only to the standalone source-first engi
   assert.match(routes, /persistImmoGRRun\(diagnosticSnapshot\)/);
   assert.match(routes, /persistImmoGRRunToGitHub\(diagnosticSnapshot\)/);
   assert.match(routes, /readLatestImmoGRRunFromGitHub/);
-  assert.match(routes, /previousRun\?\.localityId === localityId/);
-  assert.match(routes, /skipUrls/);
+  assert.match(routes, /Every search is independent/);
+  assert.doesNotMatch(routes, /resumeQueue|skipUrls|pendingUrls/);
   assert.match(routes, /maxPages: 160/);
   assert.match(ui, /source-first-diagnostics\/latest/);
-  assert.match(ui, /report\?\.accumulatedCards/);
-  assert.match(routes, /pendingUrls: report\.pendingUrls/);
+  assert.match(ui, /report\?\.cards/);
   assert.match(routes, /diagnosticsSavedToGitHub: githubDiagnostics\.saved/);
   assert.match(routes, /diagnosticsSaved: true/);
   assert.match(routes, /app\.post\('\/api\/immogr\/discovery'.*status\(410\)/);
