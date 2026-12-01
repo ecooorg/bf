@@ -2495,10 +2495,15 @@
       "title": "Fotoalben",
       "url": "https://www.chur.ch/fotoalbum",
       "period": "Discovered as a linked public archive/document from City archive research/holdings guide",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/dienstleistungen/19942"
+      "discoveredFrom": "https://www.chur.ch/dienstleistungen/19942",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:52:52.262Z",
+      "finalUrl": "https://www.chur.ch/fotoalbum",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:52:52.262Z"
     },
     {
       "recordId": "src-5e5454044bbfceb6",
@@ -8357,6 +8362,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-001"
+    },
+    {
+      "recordId": "src-8bc705dcf31b0014",
+      "sourceId": "src-8bc705dcf31b0014",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "login",
+      "url": "https://www.chur.ch/_rtr/profile",
+      "period": "Discovered as a linked public archive/document from Fotoalben",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/fotoalbum"
+    },
+    {
+      "recordId": "src-b6901e27e89c9d3b",
+      "sourceId": "src-b6901e27e89c9d3b",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "Newsletter",
+      "url": "https://www.chur.ch/newsletter",
+      "period": "Discovered as a linked public archive/document from Fotoalben",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/fotoalbum"
+    },
+    {
+      "recordId": "src-60b909fe2a80e920",
+      "sourceId": "src-60b909fe2a80e920",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "Sitzplan",
+      "url": "https://www.chur.ch/politikstadtrat/78262",
+      "period": "Discovered as a linked public archive/document from Fotoalben",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/fotoalbum"
+    },
+    {
+      "recordId": "src-7400c540c3e44abb",
+      "sourceId": "src-7400c540c3e44abb",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "6 Planung, Bau, Erschliessung",
+      "url": "https://www.chur.ch/planung",
+      "period": "Discovered as a linked public archive/document from Fotoalben",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/fotoalbum"
+    },
+    {
+      "recordId": "src-89809c38f7ad3a8e",
+      "sourceId": "src-89809c38f7ad3a8e",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "Stadtplan",
+      "url": "https://www.chur.ch/ortsplan",
+      "period": "Discovered as a linked public archive/document from Fotoalben",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/fotoalbum"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -8377,7 +8447,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T21:52:44.776Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T21:52:52.262Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
