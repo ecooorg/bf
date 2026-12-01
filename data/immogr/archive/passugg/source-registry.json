@@ -587,6 +587,18 @@
       "lastCheckedAt": "2026-12-01T22:19:11.081Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cde12e3c26179b8f",
+      "localityId": "passugg",
+      "name": "Schweizer Hotelier-Verein 686",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizer%20Hotelier-Verein",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:19:48.775Z",
+      "lastCheckedAt": "2026-12-01T22:19:48.775Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
