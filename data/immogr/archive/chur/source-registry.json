@@ -899,6 +899,18 @@
       "lastCheckedAt": "2026-12-01T22:45:17.777Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-704cf321306e3da7",
+      "localityId": "chur",
+      "name": "Internet Archive: D. Matthäi Ratzenbergers Geheime Geschichte von den Chur und Sächsischen Höfen und den ReligionsStreitigkeiten seiner Zeit",
+      "canonicalUrl": "https://archive.org/details/bub_gb_klNCAAAAYAAJ",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T22:45:52.778Z",
+      "lastCheckedAt": "2026-12-01T22:45:52.778Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
