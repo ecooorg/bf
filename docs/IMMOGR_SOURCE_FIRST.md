@@ -30,3 +30,7 @@ An earlier source-first crawler or endpoint is not proof that this workflow is i
 The runtime derives a profile from the selected canonical locality, optional aliases, explicit excluded localities, and research-period bounds. It generates independent search seeds for the historical/local source families above. A generated search URL is only a discovery seed—not source evidence or a property card. Search-result pages are processed under the same locality containment and public-fetch rules as all other sources. The profile boundary is canonical-locality-only unless verified aliases are supplied; adjacent localities are exclusions, not fallback targets.
 
 This is only a first discovery layer. Search-engine availability, exhaustive archive inventory, page/entry coverage accounting, source validation, and archive-specific adapters remain incomplete.
+
+## PATCH 3 — document and catalogue coverage ledger
+
+Each fetched observation now reports the extraction coverage class (`html_text`, `pdf_text`, or `pdf_partial`), and PDFs report detected page count plus locality-filtered entry candidates. Run summaries aggregate catalogue pages, PDF documents/pages, extracted entry candidates, pages with text, partial PDFs, and pages that produced cards. PDF text extraction page ceiling is raised from 40 to 80 pages; larger files remain explicitly unsupported rather than silently appearing complete. These are retrieval/extraction coverage indicators, not a claim that the catalogue has been exhaustively enumerated or OCR-complete.
