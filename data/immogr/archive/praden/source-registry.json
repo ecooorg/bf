@@ -839,6 +839,18 @@
       "lastCheckedAt": "2026-12-01T22:29:05.582Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f2f61a10546356a7",
+      "localityId": "praden",
+      "name": "mehr...",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/https-pro-tschiertschen-praden-ch-pradens-auswanderungsgeschichten",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T22:30:21.472Z",
+      "lastCheckedAt": "2026-12-01T22:30:21.472Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
