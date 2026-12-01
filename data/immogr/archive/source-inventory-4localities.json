@@ -1242,10 +1242,14 @@
       "title": "Geschichte_Tschiertschen.pdf",
       "url": "https://www.dorfverein-tschiertschen.ch/dorf_infos/fileservlet?type=file&id=1000081&s=djEtpx-3Z-gkAgF1SLYyCbf_7b7FgyQCAz419vJgFV5DeoI=",
       "period": "Discovered as a linked public archive/document from Dorfverein local history downloads (Tschiertschen and Praden)",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.dorfverein-tschiertschen.ch/dorf_infos/dorfgeschichte_tschiertschen"
+      "discoveredFrom": "https://www.dorfverein-tschiertschen.ch/dorf_infos/dorfgeschichte_tschiertschen",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:33:33.618Z",
+      "lastError": "SOURCE_HTTP_404",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "praden-dorfverein-history-pdf",
@@ -3123,7 +3127,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:33:29.176Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:33:33.618Z",
   "updatedAt": "2026-12-01T21:27:54.614Z"
 }
