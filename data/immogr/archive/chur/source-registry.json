@@ -1259,6 +1259,18 @@
       "lastCheckedAt": "2026-12-01T23:08:53.884Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e8a488dc4aa5d9de",
+      "localityId": "chur",
+      "name": "Verwaltungsmitteilungen",
+      "canonicalUrl": "https://www.chur.ch/index.php/verwaltungsmitteilungen",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:09:34.579Z",
+      "lastCheckedAt": "2026-12-01T23:09:34.579Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
