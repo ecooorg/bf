@@ -1,0 +1,196 @@
+Arosa 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Arosa 
+
+ Arosa
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Arosa / Wabern , [1975?] 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1196 Ed 1973 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991006041939705501 
+
+ 005 
+ 20240927193521.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 030930s1975 sz | | ger 
+
+ 019 
+
+ |a  Schweizer Buch (1976) Nr. 2802 
+ |5  NEBIS/ZBZ 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0093201 
+ |e  E0094602 
+ |f  N0465240 
+ |g  N0464556 
+
+ 035 
+
+ |a  (swissbib)16186788X-41slsp_network 
+
+ 035 
+
+ |a  16186788X 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)005025224EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991006041939705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990050252240205508 
+ |9  (41SLSP_UZB)990050252240205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Arosa 
+
+ 250 
+
+ |a  Gesamtnachführung 1973 
+
+ 255 
+
+ |a  1:25 000 
+ |b  winkeltreue schiefachsige Zylinderprojektion 
+ |c  E 9°32'01"-E 9°46'02"/N 46°52'40"-N 46°45'56" 
+
+ 264 
+
+ 1 
+
+ |a  Wabern 
+ |b  Eidg. Landestopographie 
+ |c  [1975?] 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  48 x 70 cm, gef. 19 x 13 cm 
+
+ 490 
+ 1 
+
+ |a  Landeskarte der Schweiz 1:25 000 
+ |v  Bl. 1196, Ed. 1973 
+
+ 595 
+
+ |d  760 000 
+ |e  777 500 
+ |f  194 000 
+ |g  182 000 
+
+ 650 
+
+ 7 
+
+ |a  AROSA (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000005126 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  AROSER WEISSHORN (PLESSURALPEN) 
+ |9  ger 
+ |0  (ETHUDK)000000562 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  CHUR, STADT UND EHEMALIGER KREIS (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000052989 
+ |2  ethu
