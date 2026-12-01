@@ -1655,6 +1655,18 @@
       "lastCheckedAt": "2026-12-01T23:28:54.171Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f2f0f4fc5befffa8",
+      "localityId": "passugg",
+      "name": "Jahresbericht der Naturforschenden Gesellschaft Graubünden 5",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:journal=ngg-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:29:42.276Z",
+      "lastCheckedAt": "2026-12-01T23:29:42.276Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
