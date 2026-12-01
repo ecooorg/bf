@@ -10460,10 +10460,15 @@
       "title": "Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:10 500 und 1:14 000 ; ",
       "url": "https://swisscollections.ch/Record/991062654079705501?sid=268671512",
       "period": "Discovered as a linked public archive/document from Swisscollections national library/archive catalogue search: Tschiertschen",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen&type=AllFields&limit=50"
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen&type=AllFields&limit=50",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:36:31.473Z",
+      "finalUrl": "https://swisscollections.ch/Record/991062654079705501?sid=268671512",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:36:31.473Z"
     },
     {
       "recordId": "src-c59532cc0f02936f",
@@ -21885,7 +21890,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:36:22.777Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:36:31.473Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
