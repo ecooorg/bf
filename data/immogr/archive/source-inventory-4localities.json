@@ -2577,11 +2577,15 @@
       "title": "e-manuscripta origin-place search: Passugg",
       "url": "https://www.e-manuscripta.ch/search?operation=searchRetrieve&query=(bib.originPlace%3D%22Passugg%22)%20and%20vl.domain%3Demanus%20sortBy%20dc.title%2Fasc",
       "period": "Historical catalog search for locality",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "seedType": "discovery_query",
-      "discoveredFrom": "owner-authorized expanded archive discovery"
+      "discoveredFrom": "owner-authorized expanded archive discovery",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:40:04.477Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-9f9112d7-606eed29",
@@ -4326,7 +4330,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:39:57.487Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:40:04.477Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
