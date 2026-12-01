@@ -5,6 +5,23 @@ export type ProviderDiscoverySearch = {
   sources: Array<{ title: string; url: string; snippet?: string }>;
 };
 export type ProviderDiscoverySource = { label: string; title: string; url: string; snippet: string; sourceId: string; format: 'html' | 'pdf'; provider: string; query: string };
+export type ProviderDiscoveryOutcome = 'succeeded_with_sources' | 'no_grounding' | 'provider_failed' | 'skipped';
+export type ProviderDiscoverySummary = { attempted:number; succeededWithSources:number; noGrounding:number; providerFailed:number; skipped:number; sourcesFound:number; coverageComplete:boolean };
+export function classifyProviderDiscoverySearch(search: ProviderDiscoverySearch): ProviderDiscoveryOutcome {
+ if ((search.status === 'used' || search.status === 'used_weak') && (search.sources || []).length > 0) return 'succeeded_with_sources';
+ if (search.status === 'no_grounding' || ((search.status === 'used' || search.status === 'used_weak') && !(search.sources || []).length)) return 'no_grounding';
+ if (search.status === 'skipped') return 'skipped';
+ return 'provider_failed';
+}
+export function summarizeProviderDiscovery(searches: readonly ProviderDiscoverySearch[], plannedQueries = searches.length): ProviderDiscoverySummary {
+ const counts:ProviderDiscoverySummary={attempted:searches.length,succeededWithSources:0,noGrounding:0,providerFailed:0,skipped:0,sourcesFound:0,coverageComplete:false};
+ for(const search of searches){const outcome=classifyProviderDiscoverySearch(search);
+  if(outcome==='succeeded_with_sources')counts.succeededWithSources++;else if(outcome==='no_grounding')counts.noGrounding++;else if(outcome==='skipped')counts.skipped++;else counts.providerFailed++;
+  counts.sourcesFound+=(search.sources||[]).length;
+ }
+ counts.coverageComplete=plannedQueries>0&&searches.length===plannedQueries&&counts.succeededWithSources===plannedQueries&&counts.sourcesFound>0;
+ return counts;
+}
 
 function queryFromSeed(seed: ProviderDiscoverySeed): string {
   try { return new URL(seed.url).searchParams.get('q')?.trim() || ''; } catch { return ''; }

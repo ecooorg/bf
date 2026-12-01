@@ -1,3 +1,9 @@
+## C132 — P132.7d: truthful provider discovery diagnostics (2026-12-01)
+- Preserve sanitized per-query search outcomes, provider chains, reasons, latencies and discovered source metadata in immutable run archives and diagnostic logs.
+- Count no-grounding responses as unsuccessful discovery, distinguish provider failures from skipped/circuit-open attempts, and require every planned source family to return usable source material before reporting complete discovery coverage.
+- Start the run clock before provider calls so recorded start time covers discovery and crawling. Keep shared BiForge search routing and Simple Direct, Expert and Project Mode handlers unchanged.
+- Add regression tests for empty Serper grounding, Gemini quota/circuit-open outcomes and incomplete coverage. No API keys, raw response bodies or fetched page text are archived.
+
 ## C132 — P132.7c: retain legacy-seed isolation contract wording (2026-12-01)
 - Clarify that archived locality-specific seed registries remain excluded while active profile-generated queries use the shared BiForge search carousel. No runtime behavior change. Sync package and lock patch metadata.
 

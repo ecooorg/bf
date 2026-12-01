@@ -11,7 +11,7 @@ import { buildPropertyIdentityCandidates } from './property-registry.ts';
 import { extractPublicContactCandidates } from './owner-contact-intelligence.ts';
 import { compareSourceCardsToBenchmark } from './benchmark-compare.ts';
 import { persistImmoGRRun, persistImmoGRRunToGitHub, readLatestImmoGRRun, readLatestImmoGRRunFromGitHub, readSavedImmoGRCardsFromGitHub } from './run-diagnostics.ts';
-import { buildProviderDiscoveryQueries, collectProviderDiscoverySources, type ProviderDiscoverySearch } from './provider-discovery.ts';
+import { buildProviderDiscoveryQueries, collectProviderDiscoverySources, summarizeProviderDiscovery, type ProviderDiscoverySearch } from './provider-discovery.ts';
 type ImmoGRSearchResult = { status: string; provider?: string; reason?: string; chain?: Array<{ provider: string; outcome: string; detail?: string; latencyMs?: number }>; sources: Array<{ title: string; url: string; snippet?: string }> };
 type ImmoGRDependencies = { appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; search?: (query: string, deadlineAt: number) => Promise<ImmoGRSearchResult> };
 type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; searchUrlTemplatesByLocality?: Record<string,string[]>; discoveryDefault?: boolean; manualReview?: Record<string, unknown> };
@@ -207,6 +207,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     if (!locality) return res.status(400).json({ success: false, code: 'UNKNOWN_LOCALITY', error: 'Select one of the 45 configured localities.' });
     res.setHeader('Cache-Control', 'no-store');
     try {
+      const runId = randomUUID(); const buildCommit = process.env.RENDER_GIT_COMMIT || null;
+      const startedAt = new Date().toISOString();
       const seeds: Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}> = [];
       // Historical source families are primary discovery targets, not supplementary checks.
       const profile = createImmoGRLocalityProfile(locality, {
@@ -236,6 +238,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         }
       });
       await Promise.all(discoveryWorkers);
+      const providerDiscovery = summarizeProviderDiscovery(discoverySearches, discoveryQueries.length);
       const discoveredSources = collectProviderDiscoverySources(discoverySearches);
       const runtimeSeeds: RegisteredTarget[] = discoveredSources.map((source, index) => ({
         benchmarkId: 'provider-source-' + index,
@@ -246,12 +249,12 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         sourceUrls: [{ label: source.title || source.label, url: source.url, sourceId: source.sourceId, format: source.format }],
       }));
       // Every search is independent. Its diagnostic archive is separate from the output-only saved-card register.
-      const runId = randomUUID(); const buildCommit = process.env.RENDER_GIT_COMMIT || null;
-      const startedAt = new Date().toISOString();
       const report = await crawlRegisteredSources(runtimeSeeds, { concurrency: 5, timeoutMs: 14000, maxPages: 160, maxQueuedUrls: 300 });
-      const successfulDiscoveryQueries = discoverySearches.filter(item => item.status === 'used' || item.status === 'used_weak').length;
-      const failedDiscoveryQueries = discoverySearches.filter(item => item.status === 'failed' || item.status === 'skipped').length;
-      report.summary = { ...report.summary, discoveryQueries: discoveryQueries.length, discoveryQueriesSucceeded: successfulDiscoveryQueries, discoveryQueriesFailed: failedDiscoveryQueries, discoveryUrls: discoveredSources.length, coverageComplete: failedDiscoveryQueries === 0 && successfulDiscoveryQueries > 0 ? report.summary.coverageComplete : 0 };
+      report.summary = { ...report.summary, discoveryQueries: discoveryQueries.length, discoveryQueriesAttempted: providerDiscovery.attempted,
+        discoveryQueriesSucceeded: providerDiscovery.succeededWithSources, discoveryQueriesNoGrounding: providerDiscovery.noGrounding,
+        discoveryQueriesFailed: providerDiscovery.providerFailed + providerDiscovery.skipped, discoveryQueriesSkipped: providerDiscovery.skipped,
+        discoverySourcesFound: providerDiscovery.sourcesFound, discoveryUrls: discoveredSources.length,
+        coverageComplete: providerDiscovery.coverageComplete ? report.summary.coverageComplete : 0 };
       const propertyCandidates = buildPropertyIdentityCandidates(report.cards);
       const publicContactCandidates = extractPublicContactCandidates(propertyCandidates, report.observations);
       let benchmarkComparison: ReturnType<typeof compareSourceCardsToBenchmark> | undefined;

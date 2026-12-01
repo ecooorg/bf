@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildProviderDiscoveryQueries, collectProviderDiscoverySources } from '../server/immogr/provider-discovery.ts';
+import { buildProviderDiscoveryQueries, collectProviderDiscoverySources, classifyProviderDiscoverySearch, summarizeProviderDiscovery } from '../server/immogr/provider-discovery.ts';
 
 test('historical source families become bounded shared-provider queries, not DuckDuckGo fetch targets', () => {
   const seeds = [
@@ -36,4 +36,18 @@ test('carousel discovery keeps only distinct public HTTPS source URLs and preser
 test('provider failures remain failures and cannot be represented as successful source coverage', () => {
   const sources = collectProviderDiscoverySources([{ sourceId: 'directory', label: 'directory', query: 'query', status: 'failed', reason: 'http_202', sources: [] }]);
   assert.deepEqual(sources, []);
+});
+
+test('empty grounding and quota fallback are preserved as unsuccessful discovery', () => {
+ const search={sourceId:'brochure',label:'brochure',query:'historic brochure',status:'no_grounding',reason:'serper_empty',provider:'serper',chain:[{provider:'serper',outcome:'no_grounding',detail:'serper_empty',latencyMs:812},{provider:'gemini',outcome:'failed',detail:'gemini_pool_exhausted:quota',latencyMs:0}],sources:[]};
+ assert.equal(classifyProviderDiscoverySearch(search),'no_grounding');
+ assert.deepEqual(summarizeProviderDiscovery([search],1),{attempted:1,succeededWithSources:0,noGrounding:1,providerFailed:0,skipped:0,sourcesFound:0,coverageComplete:false});
+});
+test('provider errors and circuit-open skips are counted distinctly',()=>{
+ const summary=summarizeProviderDiscovery([{sourceId:'a',label:'a',query:'a',status:'failed',reason:'provider_error',sources:[]},{sourceId:'b',label:'b',query:'b',status:'skipped',reason:'circuit_open',sources:[]}],2);
+ assert.equal(summary.providerFailed,1);assert.equal(summary.skipped,1);assert.equal(summary.coverageComplete,false);
+});
+test('a missing planned source family prevents complete coverage',()=>{
+ const summary=summarizeProviderDiscovery([{sourceId:'a',label:'a',query:'a',status:'used',sources:[{title:'A',url:'https://a.example'}]}],2);
+ assert.equal(summary.coverageComplete,false);
 });

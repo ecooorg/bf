@@ -6,6 +6,7 @@ export type ImmoGRRunSnapshot = {
  startedAt:string; completedAt:string;
  request:{concurrency:number;timeoutMs:number;maxPages:number;seedCount:number};
  seeds:Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}>;
+ discoverySearches?:Array<{sourceId:string;label:string;query:string;status:string;provider?:string;reason?:string;chain?:Array<{provider:string;outcome:string;detail?:string;latencyMs?:number}>;sources:Array<{title:string;url:string;snippet?:string}>}>;
  summary:Record<string,number>; cards:unknown[]; observations:unknown[];
  propertyCandidates?:unknown[]; publicContactCandidates?:unknown[];
  benchmarkComparison?:unknown;
@@ -123,6 +124,12 @@ function compactSnapshot(input:ImmoGRRunSnapshot):ImmoGRRunSnapshot{
    seedCount:Number.isFinite(sourceRequest.seedCount)?Math.max(0,Math.min(100,sourceRequest.seedCount)):0
   },
   seeds:(Array.isArray(input.seeds)?input.seeds:[]).slice(0,100).map(seed=>({label:boundedString(seed.label,240),url:boundedString(seed.url,2048),sourceId:boundedString(seed.sourceId,120),format:seed.format==='pdf'?'pdf' as const:'html' as const})),
+  discoverySearches:(Array.isArray((input as any).discoverySearches)?(input as any).discoverySearches:[]).slice(0,100).map((item:any)=>({
+   sourceId:boundedString(item.sourceId,120),label:boundedString(item.label,240),query:boundedString(item.query,900),status:boundedString(item.status,40),
+   ...(item.provider?{provider:boundedString(item.provider,40)}:{}),...(item.reason?{reason:boundedString(item.reason,160)}:{}),
+   chain:(Array.isArray(item.chain)?item.chain:[]).slice(0,12).map((attempt:any)=>({provider:boundedString(attempt.provider,40),outcome:boundedString(attempt.outcome,40),...(attempt.detail?{detail:boundedString(attempt.detail,120)}:{}),...(Number.isFinite(attempt.latencyMs)?{latencyMs:Math.max(0,attempt.latencyMs)}:{})})),
+   sources:(Array.isArray(item.sources)?item.sources:[]).slice(0,8).map((source:any)=>({title:boundedString(source.title,180),url:boundedString(source.url,2048),...(source.snippet?{snippet:boundedString(source.snippet,300)}:{})}))
+  })),
   summary:Object.fromEntries(Object.entries(input.summary||{}).filter(([key,value])=>typeof key==='string'&&Number.isFinite(value)).slice(0,80).map(([key,value])=>[boundedString(key,80),value])),
   cards:(Array.isArray(input.cards)?input.cards:[]).slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun).map(compactCard),
   observations:(Array.isArray(input.observations)?input.observations:[]).slice(-IMMOGR_ARCHIVE_POLICY.maxObservationsPerRun).map(compactObservation).filter(Boolean),
@@ -142,8 +149,9 @@ function compactSnapshot(input:ImmoGRRunSnapshot):ImmoGRRunSnapshot{
  return snapshot;
 }
 function diagnosticLog(snapshot:ImmoGRRunSnapshot){
- const header=['ImmoGR source-first search diagnostic log','Run: '+snapshot.runId,'Locality: '+snapshot.localityName+' ('+snapshot.localityId+')','Started: '+snapshot.startedAt,'Completed: '+snapshot.completedAt,'Commit: '+(snapshot.buildCommit||'unknown'),'Summary: '+JSON.stringify(snapshot.summary),'Cards: '+snapshot.cards.length,'URL observations: '+snapshot.observations.length,'','URL diagnostics:'];
- const lines=[...header];let bytes=Buffer.byteLength(lines.join('\n')+'\n');let truncated=0;
+ const header=['ImmoGR source-first search diagnostic log','Run: '+snapshot.runId,'Locality: '+snapshot.localityName+' ('+snapshot.localityId+')','Started: '+snapshot.startedAt,'Completed: '+snapshot.completedAt,'Commit: '+(snapshot.buildCommit||'unknown'),'Summary: '+JSON.stringify(snapshot.summary),'Cards: '+snapshot.cards.length,'Provider discovery queries: '+((snapshot as any).discoverySearches||[]).length,'','Provider discovery diagnostics:'];
+ const discoveryLines=(Array.isArray((snapshot as any).discoverySearches)?(snapshot as any).discoverySearches:[]).map((item:any)=>JSON.stringify({sourceId:item.sourceId,label:item.label,query:item.query,status:item.status,provider:item.provider,reason:item.reason,chain:item.chain,sources:(item.sources||[]).map((source:any)=>({title:source.title,url:source.url}))}));
+ const lines=[...header,...discoveryLines,'','URL diagnostics:'];let bytes=Buffer.byteLength(lines.join('\n')+'\n');let truncated=0;
  for(const item of snapshot.observations as any[]){
   const line=JSON.stringify({url:item.requestedUrl,finalUrl:item.finalUrl,sourceId:item.sourceId,label:item.label,status:item.status,reason:item.reason,httpStatus:item.httpStatus,pageTitle:item.pageTitle,textLength:item.textLength,discoveredDetailUrls:item.discoveredDetailUrls,cardCreated:item.cardCreated,observedAt:item.observedAt,documentPageCount:item.documentPageCount,extractedEntryCount:item.extractedEntryCount,coverageStatus:item.coverageStatus});
   const size=Buffer.byteLength(line+'\n');if(bytes+size>IMMOGR_ARCHIVE_POLICY.maxDiagnosticLogBytes){truncated++;continue;}lines.push(line);bytes+=size;
