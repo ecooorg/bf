@@ -2,6 +2,9 @@
 
 # ImmoGR — Owner Decisions
 
+> **CURRENT OVERRIDE — D-IMMOGR-049:** All earlier decisions below are historical where they conflict with the single product mission: ImmoGR is a direct-to-owner rental prospecting register. It discovers residential units with rental history and identifies owners/landlords and public direct contacts. Historical local accommodation catalogues are primary sources; portals and agencies are supporting clues. There is no two-surface model, no current-listing requirement, and no monthly-rent/room-count gate. See `docs/IMMOGR_MISSION_AND_METHOD.md`.
+
+
 ## D-IMMOGR-001 — Clean replacement, not ImmoFinder repair (2026-11-27)
 ImmoFinder is permanently stopped and archived. ImmoGR is a new product with independent source code, engine, configuration, data, search processes, UI, API, and tests. Prior work may be studied only to extract abstract lessons; no legacy code or business logic may be imported, copied, or depended upon.
 
@@ -242,3 +245,28 @@ Acceptance is measured against the 28 benchmark identities by fresh discovery pr
 **4. Scope of older decisions.** D-IMMOGR-036/038 (five-fact gate), D-IMMOGR-040/041/043 (multi-provider discovery, 32-source registry, `config/immogr/sources.json`) and D-IMMOGR-037 (legacy queue continuation) apply to Surface B and the retired legacy engine. They do not govern the source-first search. D-IMMOGR-046 remains in force: legacy endpoints return 410, providers and Jina are not used in the source-first path.
 
 **5. Status.** This decision is documentation only. OPEN and NOT_RUN: seed `origin` labels; per-identity report categories; owner/contact/owner-type fields on Surface A cards (the current `SourceCard` has none); reference-data enrichment; second-locality generalization check; a live run on the exact deployed commit under the AGENTS.md G5 recency gate. No benchmark-completion claim is permitted before that run.
+
+
+## D-IMMOGR-049 — Single direct-to-owner rental prospecting mission (2026-12-01)
+
+**Owner directive. This decision supersedes every earlier ImmoGR product-purpose, result-surface, source-priority, qualification, benchmark, and search-method decision wherever they conflict.**
+
+ImmoGR's sole purpose is to discover independent self-contained residential properties that have been offered or used for rent in the selected locality during the research period, especially tourist, holiday, weekly, seasonal, and short-stay accommodation. It must then identify the owner/landlord role and publicly available direct contact routes so the user can personally propose long-term rental.
+
+The deliverable is a deduplicated Potential Landlord Register: one record per independent residential unit, its rental history/episodes, owner/landlord attribution and confidence, direct public contacts, intermediary contacts separately labelled, evidence, bounded current public marketing status, and outreach-priority hypothesis.
+
+**Binding source priority:** (1) historic local accommodation brochures/directories and tourist-office archives; (2) municipal/public PDFs, old local publications, local classified/newspaper archives, Wayback snapshots; (3) direct owner websites and property-specific public documents; (4) municipal/address evidence and local organisations; (5) current tourism/accommodation directories; (6) portals, aggregators, agencies and management companies as supporting clues only. Historical catalogues must be completely enumerated page-by-page and entry-by-entry. A 30-entry brochure is 30 property candidates, not one source result.
+
+**Admission semantics:** current advertisement, availability, price, price period, monthly rent, room count, capacity, owner identity, direct contact, and live page status are not admission gates. Historical-only properties within the requested period remain valid prospects. Missing facts stay unknown. Exclude hotel rooms, beds, hostels, and commercial accommodation inventory as a whole; include independent self-contained apartments/houses even when a commercial operator markets them.
+
+**Entity semantics:** Property, RentalOffer, SourceRecord, Person/Organisation, PropertyRole, ContactPoint, Evidence, and ProspectAssessment are separate. Separate apartments in one building remain separate properties. Owner, landlord, host, manager, agency, platform, and tourism-office roles must never be conflated.
+
+**Search independence:** Do not use existing property lists, benchmark manifests, property names, URLs, addresses, or contact values in `data/` as seeds, hints, enrichment, validation, or discovery inputs. Start from locality and independently discovered source families. Any post-hoc comparison requires explicit Owner authorization after the result set is frozen and must not alter discoveries.
+
+**Prohibited drift:** no portal-first/aggregator-first strategy; no agency inventory as a substitute for owner research; no current-listing-only result contract; no former Surface A/Surface B split; no former five-fact CHF/month/3.5–5.5 room gate; no automatic exclusion for unknown owner/contact; no automated outreach.
+
+**Research period:** default 20 years; for Tschiertschen use 2006–2026 unless changed by the Owner. Older evidence may support identity/address continuity but must be labelled pre-period.
+
+**Safety:** lawful public sources only; respect robots, authentication, paywalls, CAPTCHA, technical access controls, privacy, and retention rules. No sensitive-data inference or automated contact.
+
+This is a product and methodology decision, not proof of implementation. Existing crawler, endpoint, database, UI, and tests must be independently assessed against the mission; gaps must be reported as NOT_IMPLEMENTED or PARTIAL.
