@@ -18,21 +18,6 @@ const validOwnerClasses = new Set(['private_owner', 'agency', 'management_compan
 const validPricePeriods = new Set(['month', 'week', 'night', 'season', 'unknown']);
 const validPropertyTypes = new Set(['apartment', 'house', 'chalet', 'room', 'other', 'unknown']);
 const validAccessOutcomes = new Set(['reviewed', 'in_progress', 'request_failed', 'no_relevant_inventory']);
-function mergeSourceFirstCards(previous: any[], current: any[], runId: string, seenAt: string): any[] {
-  const byUrl = new Map<string, any>();
-  let index = 0;
-  for (const card of [...previous, ...current]) {
-    const isCurrent = index++ >= previous.length;
-    let key = String(card?.url || card?.id || '').trim();
-    try { const url = new URL(key); url.hash = ''; key = url.toString().replace(/\/$/, ''); } catch { continue; }
-    const old = byUrl.get(key);
-    if (!old) { byUrl.set(key, { ...card, sourceUrls: [...new Set([...(card.sourceUrls || []), card.url].filter(Boolean))], firstSeenAt: card.firstSeenAt || card.fetchedAt || seenAt, lastSeenAt: isCurrent ? seenAt : (card.lastSeenAt || card.fetchedAt || seenAt), lastRunId: isCurrent ? runId : (card.lastRunId || null) }); continue; }
-    const preferNew = String(card.excerpt || '').length > String(old.excerpt || '').length || (String(card.title || '').length < String(old.title || '').length && String(card.title || '').length > 2);
-    const chosen = preferNew ? { ...old, ...card } : { ...card, ...old };
-    byUrl.set(key, { ...chosen, sourceUrls: [...new Set([...(old.sourceUrls || []), ...(card.sourceUrls || []), old.url, card.url].filter(Boolean))], firstSeenAt: old.firstSeenAt || card.firstSeenAt || card.fetchedAt || seenAt, lastSeenAt: isCurrent ? seenAt : (old.lastSeenAt || card.lastSeenAt || card.fetchedAt || seenAt), lastRunId: isCurrent ? runId : (old.lastRunId || card.lastRunId || null) });
-  }
-  return [...byUrl.values()].slice(-500).map(card => ({ ...card, sourceUrls: [...new Set((card.sourceUrls || []).filter(Boolean))].slice(-20) }));
-}
 /** Owner-scoped standalone registered-source retrieval and isolated research routes. */
 export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependencies = {}): () => Promise<void> {
   const requireOwner = (req: any, res: any): boolean => {
@@ -233,9 +218,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         excludedLocalities: profile.excludedLocalities,
         sourceUrls: [seed],
       }));
-      const previousRun = await readLatestImmoGRRunFromGitHub() || await readLatestImmoGRRun();
-      const sameLocality = previousRun?.localityId === localityId;
-      // Every search is independent: revisit the registered seeds and discover current listings afresh.
+      // Every search is independent and stores only its own result archive.
       const runId = randomUUID(); const buildCommit = process.env.RENDER_GIT_COMMIT || null;
       const startedAt = new Date().toISOString();
       const report = await crawlRegisteredSources(runtimeSeeds, { concurrency: 5, timeoutMs: 14000, maxPages: 160, maxQueuedUrls: 300 });
@@ -249,17 +232,14 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         benchmarkComparison = compareSourceCardsToBenchmark(benchmarkManifest.targets.map(target => ({ benchmarkId: target.benchmarkId, benchmarkTitle: target.benchmarkTitle })), report.cards.map(card => ({ id: card.id, title: card.title, url: card.url, description: card.excerpt })));
       }
       const completedAt = new Date().toISOString();
-      const priorCards = sameLocality ? (((previousRun as any)?.accumulatedCards || previousRun?.cards || []) as any[]) : [];
-      const accumulatedCards = mergeSourceFirstCards(priorCards, report.cards, runId, completedAt);
-      const newCardCount = report.cards.filter(card => !priorCards.some((old: any) => { try { const a = new URL(old.url || old.id); const b = new URL(card.url || card.id); a.hash = ''; b.hash = ''; return a.toString().replace(/\/$/, '') === b.toString().replace(/\/$/, ''); } catch { return false; } })).length;
       
-      const diagnosticSnapshot = { schemaVersion: 1 as const, runId, localityId, localityName: locality.name, buildCommit, startedAt, completedAt, request: { concurrency: 5, timeoutMs: 14000, maxPages: 160, seedCount: seeds.length }, seeds: seeds.map(seed => ({ ...seed })), summary: report.summary, cards: report.cards, propertyCandidates, publicContactCandidates, accumulatedCards , observations: report.observations, ...(benchmarkComparison ? { benchmarkComparison } : {}), flags: { qualificationApplied: false as const, legacySearchInvoked: false as const, benchmarkTargetsUsedForSearch: false as const } };
+      const diagnosticSnapshot = { schemaVersion: 1 as const, runId, localityId, localityName: locality.name, buildCommit, startedAt, completedAt, request: { concurrency: 5, timeoutMs: 14000, maxPages: 160, seedCount: seeds.length }, seeds: seeds.map(seed => ({ ...seed })), summary: report.summary, cards: report.cards, propertyCandidates, publicContactCandidates, observations: report.observations, ...(benchmarkComparison ? { benchmarkComparison } : {}), flags: { qualificationApplied: false as const, legacySearchInvoked: false as const, benchmarkTargetsUsedForSearch: false as const } };
       const savedDiagnostics = await persistImmoGRRun(diagnosticSnapshot);
       const githubDiagnostics = await persistImmoGRRunToGitHub(diagnosticSnapshot);
       console.info('[ImmoGR] source-first run diagnostics saved', { runId, buildCommit, localityId, startedAt, completedAt, ...report.summary, benchmarkMatched: benchmarkComparison?.matchedCount ?? null, localDiagnostics: savedDiagnostics, githubDiagnostics });
       return res.json({
         success: true, mode: 'independent_source_research', runId, buildCommit, localityId, localityName: locality.name, startedAt,
-        completedAt, summary: report.summary, cards: report.cards, propertyCandidates, publicContactCandidates, accumulatedCards, newCardCount, observations: report.observations, diagnosticsSaved: true, diagnosticsSavedToGitHub: githubDiagnostics.saved, githubDiagnosticCommit: githubDiagnostics.commitSha ?? null, githubDiagnosticFailure: githubDiagnostics.saved ? null : githubDiagnostics.reason ?? 'unknown', diagnosticArchive: 'data/immogr/runs/' + diagnosticSnapshot.completedAt.replace(/[-:]/g, '').split('.')[0] + '_' + runId + '/result.json', ...(benchmarkComparison ? { benchmarkComparison } : {}),
+        completedAt, summary: report.summary, cards: report.cards, propertyCandidates, publicContactCandidates, observations: report.observations, diagnosticsSaved: true, diagnosticsSavedToGitHub: githubDiagnostics.saved, githubDiagnosticCommit: githubDiagnostics.commitSha ?? null, githubDiagnosticFailure: githubDiagnostics.saved ? null : githubDiagnostics.reason ?? 'unknown', diagnosticArchive: 'data/immogr/runs/' + diagnosticSnapshot.completedAt.replace(/[-:]/g, '').split('.')[0] + '_' + runId + '/result.json', ...(benchmarkComparison ? { benchmarkComparison } : {}),
         qualificationApplied: false, legacySearchInvoked: false, benchmarkTargetsUsedForSearch: false, benchmarkTitlesLoadedForEvaluationOnly: localityId === 'tschiertschen',
         disclaimer: 'Live crawl of locality catalogue/search seeds and discovered public detail pages. Benchmark targets are evaluation-only for Tschiertschen; they never seed retrieval or create cards. No rental price, duration or room-count filters are applied.'
       });
