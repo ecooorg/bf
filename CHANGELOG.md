@@ -1,3 +1,6 @@
+## C132 — P132.4v: repair diagnostics test source formatting
+- Fix escaped test line breaks and explicit-token handling.
+
 ## C132 — P132.4u: repair GitHub diagnostics CI assertion
 - Correct the credential-missing assertion and enforce route-level GitHub archival wiring.
 
