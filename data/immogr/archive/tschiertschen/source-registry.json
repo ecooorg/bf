@@ -1975,6 +1975,18 @@
       "lastCheckedAt": "2026-12-01T22:53:09.271Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d970ef647723c1fe",
+      "localityId": "tschiertschen",
+      "name": "F. Pieth 186",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=F.%20Pieth",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-01T22:53:43.879Z",
+      "lastCheckedAt": "2026-12-01T22:53:43.879Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
