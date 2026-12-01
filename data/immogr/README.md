@@ -22,4 +22,4 @@ The executable limits live in `server/immogr/run-diagnostics.ts` as `IMMOGR_ARCH
 - Full fetched page text, HTML, raw response bodies, and PDF bytes are never written to archives. Observations are persisted through a metadata allowlist; cards through an explicit field allowlist.
 - GitHub `main` is the persistent store. Local files on Render are only a temporary convenience; no paid database, object store, or disk is required.
 
-If GitHub persistence is unavailable (for example, the token is missing or the data branch cannot be updated), the run response reports that failure. It must not fall back to writing large page bodies or silently create another persistent store.
+If GitHub persistence is unavailable (for example, the token is missing or the `main` branch cannot be updated), the run response reports that failure. It must not fall back to writing large page bodies or silently create another persistent store.
