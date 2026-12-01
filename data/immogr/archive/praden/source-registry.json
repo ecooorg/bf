@@ -803,6 +803,18 @@
       "lastCheckedAt": "2026-12-01T22:27:26.773Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-933a994a40d23812",
+      "localityId": "praden",
+      "name": "mehr...",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/fotowettbewerb-aussichten",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T22:27:56.771Z",
+      "lastCheckedAt": "2026-12-01T22:27:56.771Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
