@@ -1547,6 +1547,18 @@
       "lastCheckedAt": "2026-12-01T23:57:33.487Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b38b676f1da5a622",
+      "localityId": "chur",
+      "name": "Mitglieder",
+      "canonicalUrl": "https://www.chur.ch/index.php/politikgemeinderat/78184",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:58:11.273Z",
+      "lastCheckedAt": "2026-12-01T23:58:11.273Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
