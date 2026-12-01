@@ -1055,6 +1055,18 @@
       "lastCheckedAt": "2026-12-01T22:50:45.872Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-adc5695d6c36efbd",
+      "localityId": "passugg",
+      "name": "Hotel-Revue 276",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:journal=htr-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:52:12.576Z",
+      "lastCheckedAt": "2026-12-01T22:52:12.576Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
