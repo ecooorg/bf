@@ -454,9 +454,12 @@
       "title": "State Archive photo finding aid FN XXII Schmidli (ca. 1953)",
       "url": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/fotosammlungen/Documents/FN_XXII_Schmidli.pdf",
       "period": "Finding aid enumerates 1953 photographs of Hotel Jäger interiors, restaurant and garden, Pension Brüesch, village streets and mountain buildings.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "catalogue_enumerated",
+      "fullCaptureStatus": "metadata_only",
+      "rightsReview": "Free inspection; use rights marked internal; reproduction copyright reserved by State Archive",
+      "sourceId": "src-tsch-manual-schmidli-fnxxii-finding-aid",
+      "metadataCapturedAt": "2026-12-01T17:10:33.479Z",
+      "captureReason": "All 131 Tschiertschen photo catalogue items indexed; original images not copied."
     },
     {
       "recordId": "tschiertschen-extra-04-state-archive-digital-photo-collection-n10-hurler-ts",

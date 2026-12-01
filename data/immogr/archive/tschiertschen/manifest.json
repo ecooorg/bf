@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T17:07:45.391Z",
+  "updatedAt": "2026-12-01T17:10:33.479Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -117,7 +117,7 @@
       "priority": 1,
       "status": "partially_collected",
       "sourceCount": 26,
-      "documentCount": 27,
+      "documentCount": 28,
       "note": "Metadata-only capture; full source enumeration and rights/OCR review pending."
     },
     {
@@ -155,13 +155,13 @@
   ],
   "totals": {
     "sources": 49,
-    "documents": 51,
+    "documents": 52,
     "pages": 10,
-    "entries": 83,
+    "entries": 214,
     "propertyRecords": 32
   },
   "completeness": {
-    "assessedAt": "2026-12-01T17:07:45.391Z",
+    "assessedAt": "2026-12-01T17:10:33.479Z",
     "complete": false,
     "unresolvedFamilies": [
       "historical_accommodation_catalogues",
@@ -189,7 +189,8 @@
       "Added six additional item-level State Archive records from the Hurler N10 and Schmidli FN XXII series, including 1908 landscape, 1920–1950 village/hinterdorf images, 1953 village views and an aerial photograph. Metadata only; original images not retained; use restrictions recorded.",
       "Added five additional 1908 Meisser photographic records: village view from below, street/stables, Oberdorf toward St. Peter, village entrance/church/parsonage, and church/fences/fog. Metadata only; image files and rights review pending.",
       "Structured N10 Hurler subset added: 52 item-level catalogue descriptions explicitly/probably related to Tschiertschen, from the public 84-page, 751-photo finding aid. Original image files not copied; full 751-item scan remains open.",
-      "Added e-periodica metadata for a 1924 Güdaspitz/Tschiertschen topography article, 1983 Tschiertschen–Valzeina social-history study, 1941 report of a Roman aureus below the cemetery, and bibliographic reference to the 1929 municipal constitution."
+      "Added e-periodica metadata for a 1924 Güdaspitz/Tschiertschen topography article, 1983 Tschiertschen–Valzeina social-history study, 1941 report of a Roman aureus below the cemetery, and bibliographic reference to the 1929 municipal constitution.",
+      "Structured FN XXII Schmidli catalogue added: all 131 signatures FN XXII/001–131 are Tschiertschen items, mostly ca. 1953, including hotel interiors/exteriors, village views, farms and winter landscapes. Image binaries not copied; use rights internal, reproduction reserved."
     ]
   }
 }

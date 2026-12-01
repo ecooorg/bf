@@ -240,9 +240,10 @@
       "sourceType": "public_source",
       "discoveryStatus": "metadata_captured",
       "retrievedAt": "2026-12-01T17:01:51.442Z",
-      "status": "metadata_only",
-      "rightsStatus": "link only; copyright State Archive; metadata only",
-      "notes": "Finding aid includes Tschiertschen Hotel Jäger interior, large hall, restaurant and garden; Pension Brüesch and village street/building views. Individual items are separately catalogued in Porta Cultura."
+      "status": "catalogue_enumerated",
+      "rightsStatus": "Free inspection; use rights marked internal; reproduction copyright reserved by State Archive",
+      "notes": "Staatsarchiv Graubünden FN XXII, Fotoarchiv Josef Schmidli (1889–1973), processed by Elisabeth Bantli, Chur 2010. The public 23-page finding aid lists 131 signatures FN XXII/001–131 as Tschiertschen photographs, mostly ca. 1953, with selected views dated 3 October 1939. Subjects include village panoramas, church and streets, Hotel Jäger, Hotel Alpina, Gasthaus Central, Pension Brüesch/Gürgaletsch, Pension Erika, Alp Farur, Ochsenalp, maiensäss, winter landscapes, barns, ski activity and garden restaurants. Item-level index stored at data/immogr/archive/tschiertschen/catalogues/fn-xxii-schmidli-tschiertschen-items.json. Images are not copied; State Archive marks use rights internal and retains reproduction copyright.",
+      "lastCheckedAt": "2026-12-01T17:10:33.479Z"
     },
     {
       "sourceId": "src-tsch-manual-hurler-n10-finding-aid",
