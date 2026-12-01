@@ -1415,6 +1415,18 @@
       "lastCheckedAt": "2026-12-01T23:09:15.873Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-469d6c99047ec3e9",
+      "localityId": "praden",
+      "name": "Schweizer Frauenblatt : Organ für Fraueninteressen und Frauenkultur 11",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sfb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:10:13.174Z",
+      "lastCheckedAt": "2026-12-01T23:10:13.174Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
