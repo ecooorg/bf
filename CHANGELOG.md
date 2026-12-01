@@ -1,3 +1,8 @@
+## C132 — P132.7b: route ImmoGR historical discovery through BiForge's shared search carousel (2026-12-01)
+- Replace direct DuckDuckGo HTML fetching with locality-scoped historical queries routed through the existing Serper/Gemini carousel, retaining provider attempts and source title/snippet/query provenance in run diagnostics.
+- Search-engine result pages are discovery-only; only distinct public HTTPS result URLs enter the existing source fetcher and its unchanged evidence qualification. Failed provider queries make coverage incomplete.
+- Add isolated provider-discovery tests; Simple, Expert and Project Mode handlers and policies are not changed. Sync package and lock patch metadata.
+
 ## C132 — ImmoGR direct-to-owner patches 2–6 (2026-12-01)
 - Added locality-scoped historical source discovery; property identity/rental-episode candidates; public contact extraction with owner/host/intermediary roles; and a prospect-register UI with evidence links, counts and filters. Historical candidates remain eligible without current listings; no owner verification, contact-page traversal, or database-backed register is claimed.
 

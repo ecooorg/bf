@@ -11,7 +11,9 @@ import { buildPropertyIdentityCandidates } from './property-registry.ts';
 import { extractPublicContactCandidates } from './owner-contact-intelligence.ts';
 import { compareSourceCardsToBenchmark } from './benchmark-compare.ts';
 import { persistImmoGRRun, persistImmoGRRunToGitHub, readLatestImmoGRRun, readLatestImmoGRRunFromGitHub, readSavedImmoGRCardsFromGitHub } from './run-diagnostics.ts';
-type ImmoGRDependencies = { appAuthEnabled?: boolean; authenticated?: (req: any) => boolean };
+import { buildProviderDiscoveryQueries, collectProviderDiscoverySources, type ProviderDiscoverySearch } from './provider-discovery.ts';
+type ImmoGRSearchResult = { status: string; provider?: string; reason?: string; chain?: Array<{ provider: string; outcome: string; detail?: string; latencyMs?: number }>; sources: Array<{ title: string; url: string; snippet?: string }> };
+type ImmoGRDependencies = { appAuthEnabled?: boolean; authenticated?: (req: any) => boolean; search?: (query: string, deadlineAt: number) => Promise<ImmoGRSearchResult> };
 type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; searchUrlTemplatesByLocality?: Record<string,string[]>; discoveryDefault?: boolean; manualReview?: Record<string, unknown> };
 const sourceRegistry = { sources: [] as ManualSource[] }; // Legacy source registry is intentionally not loaded by the active search runtime.
 const validOwnerClasses = new Set(['private_owner', 'agency', 'management_company', 'tour_operator', 'intermediary', 'unknown']);
@@ -27,7 +29,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     }
     return true;
   };
-  console.info('[ImmoGR] source-first routes ready', { localityCount: IMMOGR_LOCALITIES.length, providerSearch: false });
+  console.info('[ImmoGR] source-first routes ready', { localityCount: IMMOGR_LOCALITIES.length, providerSearchCarousel: Boolean(dependencies.search) });
 
   const retiredForegroundPaths = [
     /^\/api\/immogr\/localities$/,
@@ -213,19 +215,42 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         researchEndYear: new Date().getFullYear(),
       });
       seeds.push(...buildHistoricalSourceDiscoverySeeds(profile));
-      // Legacy locality-specific crawler seeds are intentionally not runtime inputs.
-      const runtimeSeeds: RegisteredTarget[] = seeds.map((seed, index) => ({
-        benchmarkId: 'source-seed-' + index,
-        benchmarkTitle: locality.name + ' source seed',
+      // Historical queries use BiForge's shared Serper/Gemini provider carousel; search-engine HTML is never fetched.
+      const discoveryQueries = buildProviderDiscoveryQueries(seeds);
+      const discoverySearches: ProviderDiscoverySearch[] = [];
+      let discoveryCursor = 0;
+      const discoveryWorkers = Array.from({ length: Math.min(3, discoveryQueries.length) }, async () => {
+        while (discoveryCursor < discoveryQueries.length) {
+          const item = discoveryQueries[discoveryCursor++];
+          if (!dependencies.search) {
+            discoverySearches.push({ sourceId: item.sourceId, label: item.label, query: item.query, status: 'failed', reason: 'shared_search_carousel_not_injected', sources: [], chain: [] });
+            continue;
+          }
+          try {
+            const result = await dependencies.search(item.query, Date.now() + 18000);
+            discoverySearches.push({ sourceId: item.sourceId, label: item.label, query: item.query, status: result.status, provider: result.provider, reason: result.reason, chain: result.chain || [], sources: result.sources || [] });
+          } catch (error) {
+            discoverySearches.push({ sourceId: item.sourceId, label: item.label, query: item.query, status: 'failed', reason: String((error as Error)?.message || error).slice(0, 120), sources: [], chain: [] });
+          }
+        }
+      });
+      await Promise.all(discoveryWorkers);
+      const discoveredSources = collectProviderDiscoverySources(discoverySearches);
+      const runtimeSeeds: RegisteredTarget[] = discoveredSources.map((source, index) => ({
+        benchmarkId: 'provider-source-' + index,
+        benchmarkTitle: locality.name + ' discovered source',
         locality: locality.name,
         localityAliases: profile.aliases,
         excludedLocalities: profile.excludedLocalities,
-        sourceUrls: [seed],
+        sourceUrls: [{ label: source.title || source.label, url: source.url, sourceId: source.sourceId, format: source.format }],
       }));
       // Every search is independent. Its diagnostic archive is separate from the output-only saved-card register.
       const runId = randomUUID(); const buildCommit = process.env.RENDER_GIT_COMMIT || null;
       const startedAt = new Date().toISOString();
       const report = await crawlRegisteredSources(runtimeSeeds, { concurrency: 5, timeoutMs: 14000, maxPages: 160, maxQueuedUrls: 300 });
+      const successfulDiscoveryQueries = discoverySearches.filter(item => item.status === 'used' || item.status === 'used_weak').length;
+      const failedDiscoveryQueries = discoverySearches.filter(item => item.status === 'failed' || item.status === 'skipped').length;
+      report.summary = { ...report.summary, discoveryQueries: discoveryQueries.length, discoveryQueriesSucceeded: successfulDiscoveryQueries, discoveryQueriesFailed: failedDiscoveryQueries, discoveryUrls: discoveredSources.length, coverageComplete: failedDiscoveryQueries === 0 && successfulDiscoveryQueries > 0 ? report.summary.coverageComplete : 0 };
       const propertyCandidates = buildPropertyIdentityCandidates(report.cards);
       const publicContactCandidates = extractPublicContactCandidates(propertyCandidates, report.observations);
       let benchmarkComparison: ReturnType<typeof compareSourceCardsToBenchmark> | undefined;
@@ -237,15 +262,15 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       }
       const completedAt = new Date().toISOString();
       
-      const diagnosticSnapshot = { schemaVersion: 1 as const, runId, localityId, localityName: locality.name, buildCommit, startedAt, completedAt, request: { concurrency: 5, timeoutMs: 14000, maxPages: 160, seedCount: seeds.length }, seeds: seeds.map(seed => ({ ...seed })), summary: report.summary, cards: report.cards, propertyCandidates, publicContactCandidates, observations: report.observations, ...(benchmarkComparison ? { benchmarkComparison } : {}), flags: { qualificationApplied: true as const, legacySearchInvoked: false as const, benchmarkTargetsUsedForSearch: false as const } };
+      const diagnosticSnapshot = { schemaVersion: 1 as const, runId, localityId, localityName: locality.name, buildCommit, startedAt, completedAt, request: { concurrency: 5, timeoutMs: 14000, maxPages: 160, seedCount: seeds.length, providerQueries: discoveryQueries.length }, seeds: seeds.map(seed => ({ ...seed })), discoverySearches, summary: report.summary, cards: report.cards, propertyCandidates, publicContactCandidates, observations: report.observations, ...(benchmarkComparison ? { benchmarkComparison } : {}), flags: { qualificationApplied: true as const, legacySearchInvoked: false as const, providerCarouselInvoked: true as const, benchmarkTargetsUsedForSearch: false as const } };
       const savedDiagnostics = await persistImmoGRRun(diagnosticSnapshot);
       const githubDiagnostics = await persistImmoGRRunToGitHub(diagnosticSnapshot);
       const responseObservations = report.observations.map(item => { const metadata = { ...item }; delete metadata.pageText; return metadata; });
       console.info('[ImmoGR] source-first run diagnostics saved', { runId, buildCommit, localityId, startedAt, completedAt, ...report.summary, benchmarkMatched: benchmarkComparison?.matchedCount ?? null, localDiagnostics: savedDiagnostics, githubDiagnostics });
       return res.json({
         success: true, mode: 'independent_source_research', runId, buildCommit, localityId, localityName: locality.name, startedAt,
-        completedAt, summary: report.summary, cards: report.cards, propertyCandidates, publicContactCandidates, observations: responseObservations, diagnosticsSaved: true, diagnosticsSavedToGitHub: githubDiagnostics.saved, savedCardCount: githubDiagnostics.savedCardCount ?? null, savedCardsAdded: githubDiagnostics.savedCardsAdded ?? null, savedCardsUpdated: githubDiagnostics.savedCardsUpdated ?? null, savedCardsLimitReached: githubDiagnostics.savedCardsLimitReached ?? false, githubDiagnosticCommit: githubDiagnostics.commitSha ?? null, githubDiagnosticFailure: githubDiagnostics.saved ? null : githubDiagnostics.reason ?? 'unknown', diagnosticArchive: 'data/immogr/runs/' + diagnosticSnapshot.completedAt.replace(/[-:]/g, '').split('.')[0] + '_' + runId + '/result.json', ...(benchmarkComparison ? { benchmarkComparison } : {}),
-        qualificationApplied: true, legacySearchInvoked: false, benchmarkTargetsUsedForSearch: false, benchmarkTitlesLoadedForEvaluationOnly: localityId === 'tschiertschen',
+        completedAt, summary: report.summary, discoverySearches, cards: report.cards, propertyCandidates, publicContactCandidates, observations: responseObservations, diagnosticsSaved: true, diagnosticsSavedToGitHub: githubDiagnostics.saved, savedCardCount: githubDiagnostics.savedCardCount ?? null, savedCardsAdded: githubDiagnostics.savedCardsAdded ?? null, savedCardsUpdated: githubDiagnostics.savedCardsUpdated ?? null, savedCardsLimitReached: githubDiagnostics.savedCardsLimitReached ?? false, githubDiagnosticCommit: githubDiagnostics.commitSha ?? null, githubDiagnosticFailure: githubDiagnostics.saved ? null : githubDiagnostics.reason ?? 'unknown', diagnosticArchive: 'data/immogr/runs/' + diagnosticSnapshot.completedAt.replace(/[-:]/g, '').split('.')[0] + '_' + runId + '/result.json', ...(benchmarkComparison ? { benchmarkComparison } : {}),
+        qualificationApplied: true, legacySearchInvoked: false, providerCarouselInvoked: true, benchmarkTargetsUsedForSearch: false, benchmarkTitlesLoadedForEvaluationOnly: localityId === 'tschiertschen',
         disclaimer: 'Independent locality-scoped source discovery. Challenge pages are rejected and only evidence-qualified residential rental records become property cards. Historical PDF records retain document and entry provenance. No price, room-count, or current-availability filter is applied.'
       });
     } catch (error) {

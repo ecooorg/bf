@@ -455,7 +455,7 @@ registerProjectRoutes(app, {
 });
 
 // ImmoGR property-search routes.
-const runImmoGRKeepAliveCallback = registerImmoGRRoutes(app, { appAuthEnabled: APP_AUTH_ENABLED, authenticated });
+const runImmoGRKeepAliveCallback = registerImmoGRRoutes(app, { appAuthEnabled: APP_AUTH_ENABLED, authenticated, search: runImmoGRProviderSearch });
 
 
 const BASE_SYSTEM = `You are BiForge's language-model interface. The current user request and task-specific prompt define what to do. Answer that request using the supplied conversation, attachments, retrieved evidence and tools when relevant. Follow the requested output schema exactly. Preserve relevant facts, numbers, units, dates, caveats and source-supported details. Do not invent facts or claim searches, tool calls or verification that did not occur. Distinguish evidence from assumptions when material. Respect safety requirements and the user's language. Answer in the user's language; do not cite or rely on state-controlled outlets of Russia and Belarus; prefer international and regional sources.`;
@@ -1346,6 +1346,11 @@ async function runConversationWebSearch(userText: string, byokKey?: string, pref
     void recordApplicationLog({ level: 'warn', component: 'conversation', event: 'web_search', message: 'Web search threw', error: e, details: { provider: 'carousel', gate: 'conversation', status: 'failed', reason: 'exception' } });
     return skippedWebSearch('failed', 'exception');
   }
+}
+
+/** ImmoGR adapter into BiForge's existing provider carousel; conversation handlers remain unchanged. */
+export async function runImmoGRProviderSearch(query: string, deadlineAt: number): Promise<WebSearchResult> {
+  return runConversationWebSearch(query, undefined, undefined, '', undefined, deadlineAt);
 }
 
 // --- POST /api/conversation (legacy, compatible) | /api/agent/conversational | /api/agent/expert ---
