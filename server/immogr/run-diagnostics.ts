@@ -143,7 +143,17 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
  async function request(url:string,method='GET',body?:unknown){const response=await fetchImpl(url,{method,headers:{...headers,...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});if(!response.ok){const text=(await response.text()).slice(0,300);throw new Error('GitHub API '+method+' '+response.status+': '+text);}return response.json() as Promise<any>;}
  const compact=compactSnapshot(snapshot),currentFolder=runFolderName(compact),basePath='data/immogr/runs',currentPath=basePath+'/'+currentFolder;
  try{
-  const ref=await request(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/')),parentSha=ref.object.sha,base=await request(api+'/git/commits/'+parentSha),existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1'),treeItems=existing.tree||[];
+  let parentSha:string;
+  try{
+   const ref=await request(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/'));
+   parentSha=ref.object.sha;
+  }catch(error){
+   if(!String(error).includes('404'))throw error;
+   const mainRef=await request(api+'/git/ref/heads/main');
+   parentSha=mainRef.object.sha;
+   await request(api+'/git/refs','POST',{ref:'refs/heads/'+branch,sha:parentSha});
+  }
+  const base=await request(api+'/git/commits/'+parentSha),existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1'),treeItems=existing.tree||[];
   const archiveIds=new Set<string>();
   for(const item of treeItems){const match=String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\/result\.json$/);if(match)archiveIds.add(match[1]);}
   archiveIds.add(currentFolder);
@@ -160,18 +170,10 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
    {path:currentPath+'/diagnostic.log',content:diagnosticLog(compact)},
    ...[...resultByFolder.entries()].flatMap(([folder,old])=>[{path:basePath+'/'+folder+'/result.json',content:JSON.stringify(old,null,2)+'\n'},{path:basePath+'/'+folder+'/diagnostic.log',content:diagnosticLog(old)}]),
   ];
-  const deletePaths=treeItems.filter((item:any)=>{
-   const pathName=String(item.path||'');
-   if(pathName==='data/immogr/latest-run.json'||pathName==='data/immogr/latest-run.log'||pathName.startsWith('data/immogr/state/'))return true;
-   if(/^data\/immogr\/runs\/[^/]+\.json$/.test(pathName))return true;
-   const match=pathName.match(/^data\/immogr\/runs\/([^/]+)\//);if(!match)return false;
-   if(!keepSet.has(match[1]))return true;
-   return !writes.some(file=>file.path===pathName);
-  }).map((item:any)=>({path:item.path,mode:item.mode||'100644',type:item.type||'blob',sha:null}));
   const blobs=await Promise.all(writes.map(file=>request(api+'/git/blobs','POST',{content:file.content,encoding:'utf-8'})));
-  const tree=await request(api+'/git/trees','POST',{base_tree:base.tree.sha,tree:[...writes.map((file,i)=>({path:file.path,mode:'100644',type:'blob',sha:blobs[i].sha})),...deletePaths]});
-  const commit=await request(api+'/git/commits','POST',{message:'ImmoGR: enforce compact last-10 run archive policy',tree:tree.sha,parents:[parentSha]});
-  await request(api+'/git/refs/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/'),'PATCH',{sha:commit.sha,force:false});
+  const tree=await request(api+'/git/trees','POST',{tree:writes.map((file,i)=>({path:file.path,mode:'100644',type:'blob',sha:blobs[i].sha}))});
+  const commit=await request(api+'/git/commits','POST',{message:'ImmoGR: replace data snapshot with compact last-10 archives',tree:tree.sha,parents:[]});
+  await request(api+'/git/refs/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/'),'PATCH',{sha:commit.sha,force:true});
   return {saved:true,commitSha:commit.sha,branch,paths:writes.map(file=>file.path)};
  }catch(error){return {saved:false,reason:String((error as Error)?.message||error).slice(0,240)};}
 }
