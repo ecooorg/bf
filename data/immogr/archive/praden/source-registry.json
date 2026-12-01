@@ -983,6 +983,18 @@
       "lastCheckedAt": "2026-12-01T22:39:45.881Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-592633e599c2d639",
+      "localityId": "praden",
+      "name": "Jahresbericht des Bündnerischen Lehrervereins 44",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:40:22.681Z",
+      "lastCheckedAt": "2026-12-01T22:40:22.681Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
