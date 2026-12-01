@@ -515,6 +515,18 @@
       "lastCheckedAt": "2026-12-01T22:06:48.550Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-72f6a08b422e6bb2",
+      "localityId": "chur",
+      "name": "Memobase CC0 audiovisual heritage search: Chur",
+      "canonicalUrl": "https://api.memobase.ch/record/search?q=Chur&size=20",
+      "canonicalDomain": "api.memobase.ch",
+      "sourceFamily": "memobase_audiovisual_discovery",
+      "firstSeenAt": "2026-12-01T22:08:05.478Z",
+      "lastCheckedAt": "2026-12-01T22:08:05.478Z",
+      "rightsStatus": "CC0",
+      "status": "captured_text"
     }
   ]
 }

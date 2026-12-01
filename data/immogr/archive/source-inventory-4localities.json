@@ -3302,17 +3302,22 @@
     },
     {
       "recordId": "src-ae4e1d14bebb8b1",
-      "sourceId": "src-ae4e1d14bebb8b1",
+      "sourceId": "src-72f6a08b422e6bb2",
       "locality": "chur",
       "family": "memobase_audiovisual_discovery",
       "title": "Memobase CC0 audiovisual heritage search: Chur",
       "url": "https://api.memobase.ch/record/search?q=Chur&size=20",
       "period": "Public archive/bibliographic search",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "CC0",
       "seedType": "discovery_query",
-      "discoveredFrom": "Expanded public Swiss heritage catalogue coverage"
+      "discoveredFrom": "Expanded public Swiss heritage catalogue coverage",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:08:05.478Z",
+      "finalUrl": "https://api.memobase.ch/record/search?q=Chur&size=20",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:08:05.478Z"
     },
     {
       "recordId": "src-679f5349-3dc50914",
@@ -12101,7 +12106,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:07:55.271Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:08:05.478Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
