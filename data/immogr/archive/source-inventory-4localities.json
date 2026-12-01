@@ -288,10 +288,10 @@
       "url": "https://raetischesmuseum.gr.ch/de/besuch/shop/Lists/ShopPublikationen/Attachments/42/Raetisches-museum-JB24_digital.pdf",
       "period": "OCR lists historic Kurhaus, Kronenhof, Fontana, Quellenhaus, drinking hall and Gasthaus zur Mühle postcards. Item IDs and record links pending.",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-01T21:22:30.674Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-01T21:22:57.724Z",
       "lastError": "Invalid PDF structure.",
       "failureClass": "transient"
     },
@@ -2353,7 +2353,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:22:52.276Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:22:57.724Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }
