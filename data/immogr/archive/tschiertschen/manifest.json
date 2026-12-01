@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T17:39:05.194Z",
+  "updatedAt": "2026-12-01T17:42:41.324Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -207,17 +207,57 @@
       "status": "partially_collected",
       "sourceCount": 1,
       "documentCount": 1
+    },
+    {
+      "id": "historical_local_history",
+      "label": "historical local history",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
+    },
+    {
+      "id": "built_heritage_history",
+      "label": "built heritage history",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
+    },
+    {
+      "id": "newspaper_archives",
+      "label": "newspaper archives",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
+    },
+    {
+      "id": "periodical_archives",
+      "label": "periodical archives",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
+    },
+    {
+      "id": "bibliographic_catalogues",
+      "label": "bibliographic catalogues",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
     }
   ],
   "totals": {
-    "sources": 72,
-    "documents": 75,
+    "sources": 77,
+    "documents": 80,
     "pages": 10,
-    "entries": 232,
+    "entries": 237,
     "propertyRecords": 32
   },
   "completeness": {
-    "assessedAt": "2026-12-01T17:39:05.194Z",
+    "assessedAt": "2026-12-01T17:42:41.324Z",
     "complete": false,
     "unresolvedFamilies": [
       "historical_accommodation_catalogues",
@@ -249,7 +289,8 @@
       "Structured FN XXII Schmidli catalogue added: all 131 signatures FN XXII/001–131 are Tschiertschen items, mostly ca. 1953, including hotel interiors/exteriors, village views, farms and winter landscapes. Image binaries not copied; use rights internal, reproduction reserved.",
       "Added Tschiertschen municipal archive register (72 charters, 1438–1799), church registers 1820–1876, protected schoolhouse file, federal census and PX-Web statistics, swisstopo historical maps, 2008 and 2024 municipal merger records, and State Archive external holdings index. Structured HLS population series 1803–2008 added; 152.2 MB federal census CSV not bulk-downloaded.",
       "Captured metadata for Rätisches Museum postcard H1993.799 (Pension Brüesch, 1915–1925; reproduction rights pending) and clarified Nossaistorgia 1944 aerial photo licence CC BY-NC-ND; image not copied due no-derivatives restriction.",
-      "Added 11 direct Porta Cultura/State Archive item-level records: municipal dossier A I/20b 122; Skihaus Furklis photo; Zeznas aerial photograph; six Schmidli FN XXII hotel/interior photos; two Hurler N10 Café Weisshorn photos. Original images not copied; internal/copyright restrictions retained."
+      "Added 11 direct Porta Cultura/State Archive item-level records: municipal dossier A I/20b 122; Skihaus Furklis photo; Zeznas aerial photograph; six Schmidli FN XXII hotel/interior photos; two Hurler N10 Café Weisshorn photos. Original images not copied; internal/copyright restrictions retained.",
+      "Added local history, architectural history of Hotel Alpina, Swiss National Library e-newspaperarchives and geographical catalogue, and ETH Library e-periodica search leads. Newspaper/journal copyrights vary; metadata and citations only pending item-level rights review."
     ]
   }
 }

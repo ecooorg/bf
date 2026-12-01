@@ -969,6 +969,76 @@
       "rightsStatus": "Use rights marked internal; reproduction rights reserved; image not copied.",
       "status": "metadata_only",
       "notes": "Richard Hurler photo, black-and-white glass negative, 10×15 cm; Tschiertschen, Café Weisshorn; free view, digital user copy; 0-year protection."
+    },
+    {
+      "sourceId": "src-tsch-friiischtailer-history",
+      "localityId": "tschiertschen",
+      "name": "Geschichte Tschiertschen–Praden — Friiischtailer local history",
+      "canonicalUrl": "https://friiischtailer.ch/geschichte-tschiertschen-praden/",
+      "canonicalDomain": "friiischtailer.ch",
+      "sourceFamily": "historical_local_history",
+      "dateRange": "19th–20th century",
+      "firstSeenAt": "2026-12-01T17:42:41.324Z",
+      "lastCheckedAt": "2026-12-01T17:42:41.324Z",
+      "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
+      "status": "pending",
+      "notes": "Local-history article covering agricultural change, the total land consolidation of Tschiertschen (1977–1998), and tourism development from around 1890, including the Hotel Alpina and Kurverein Tschiertschen."
+    },
+    {
+      "sourceId": "src-tsch-hmq-alpina-history",
+      "localityId": "tschiertschen",
+      "name": "The Alpina Mountain Resort Tschiertschen — architectural and tourism history",
+      "canonicalUrl": "https://gebaeudeaufnahme.ch/news/29/alpina-mountain-resort-tschiertschen.html",
+      "canonicalDomain": "gebaeudeaufnahme.ch",
+      "sourceFamily": "built_heritage_history",
+      "dateRange": "1897–2001",
+      "firstSeenAt": "2026-12-01T17:42:41.324Z",
+      "lastCheckedAt": "2026-12-01T17:42:41.324Z",
+      "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
+      "status": "pending",
+      "notes": "Architectural-history article: Hotel Alpina built by Arosa hotelier Michel Hold in 1897; lists the village's Belle Époque hotels and pensions, first winter guests and ski race in 1922, post bus in 1928, first ski lift in 1952 and replacement lift infrastructure in 2001. This is a historical source, not property discovery."
+    },
+    {
+      "sourceId": "src-tsch-newspaper-archive-query",
+      "localityId": "tschiertschen",
+      "name": "Swiss National Library e-newspaperarchives.ch — Tschiertschen full-text search",
+      "canonicalUrl": "https://www.e-newspaperarchives.ch/?l=de&q=Tschiertschen",
+      "canonicalDomain": "www.e-newspaperarchives.ch",
+      "sourceFamily": "newspaper_archives",
+      "dateRange": "1692–present",
+      "firstSeenAt": "2026-12-01T17:42:41.324Z",
+      "lastCheckedAt": "2026-12-01T17:42:41.324Z",
+      "rightsStatus": "Copyright varies by newspaper; capture bibliographic metadata and links only unless a specific item licence permits more.",
+      "status": "pending",
+      "notes": "National Library platform for digitized Swiss newspapers, over 130 titles and tens of millions of articles in partner descriptions; search query lead for Tschiertschen. Individual newspaper title/year coverage and result enumeration remain pending."
+    },
+    {
+      "sourceId": "src-tsch-periodical-archive-query",
+      "localityId": "tschiertschen",
+      "name": "ETH Library e-periodica — Tschiertschen full-text search",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=Tschiertschen",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "dateRange": "1836–present",
+      "firstSeenAt": "2026-12-01T17:42:41.324Z",
+      "lastCheckedAt": "2026-12-01T17:42:41.324Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "pending",
+      "notes": "Full-text platform for digitized Swiss journals from the 19th century onward; OAI-PMH metadata interface and IIIF support documented. Search query lead for Tschiertschen; result enumeration pending."
+    },
+    {
+      "sourceId": "src-tsch-national-library-geographic-catalogue",
+      "localityId": "tschiertschen",
+      "name": "Swiss National Library geographical catalogue of periodical articles",
+      "canonicalUrl": "https://www.nb.admin.ch/dam/de/sd-web/zNTzpj70KWPi/ch-zeitschriften-zeitungen.pdf#page=2",
+      "canonicalDomain": "www.nb.admin.ch",
+      "sourceFamily": "bibliographic_catalogues",
+      "dateRange": "1913–present",
+      "firstSeenAt": "2026-12-01T17:42:41.324Z",
+      "lastCheckedAt": "2026-12-01T17:42:41.324Z",
+      "rightsStatus": "Bibliographic index only; some records are physical card catalogue/on-site; no full-text copy retained.",
+      "status": "metadata_only",
+      "notes": "National Library geographic catalogue/card index contains references to periodical articles on localities, regions, districts and cantons from 1913 onward, including the appropriate route for a Tschiertschen place-name search; some entries require on-site consultation."
     }
   ]
 }
