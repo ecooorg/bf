@@ -16440,10 +16440,15 @@
       "title": "Schweizer Schule 3",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&f:journal=scs-003",
       "period": "Discovered as a linked public archive/document from Werbung 88",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:42:17.778Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&f:journal=scs-003",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:42:17.778Z"
     },
     {
       "recordId": "src-4ce59f6174c5f4cf",
@@ -52532,6 +52537,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=FrontMatter&expand=type"
+    },
+    {
+      "recordId": "src-6b0952ed8a563016",
+      "sourceId": "src-6b0952ed8a563016",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Advertising&q=tschiertschen&lang=de&f:journal=scs-003",
+      "period": "Discovered as a linked public archive/document from Schweizer Schule 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&f:journal=scs-003"
+    },
+    {
+      "recordId": "src-3e89ed80a3da9de4",
+      "sourceId": "src-3e89ed80a3da9de4",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Advertising&q=tschiertschen&lang=fr&f:journal=scs-003",
+      "period": "Discovered as a linked public archive/document from Schweizer Schule 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&f:journal=scs-003"
+    },
+    {
+      "recordId": "src-5b95a08e33d0db22",
+      "sourceId": "src-5b95a08e33d0db22",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Advertising&q=tschiertschen&lang=en&f:journal=scs-003",
+      "period": "Discovered as a linked public archive/document from Schweizer Schule 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&f:journal=scs-003"
+    },
+    {
+      "recordId": "src-1c8c03a311c97508",
+      "sourceId": "src-1c8c03a311c97508",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Typ Werbung",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=scs-003",
+      "period": "Discovered as a linked public archive/document from Schweizer Schule 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&f:journal=scs-003"
+    },
+    {
+      "recordId": "src-91bad30bf97b0db5",
+      "sourceId": "src-91bad30bf97b0db5",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Christlicher Lehrer- und Erzieherverein der Schweiz 3",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&f:editor=Christlicher%20Lehrer-%20und%20Erzieherverein%20der%20Schweiz&f:journal=scs-003",
+      "period": "Discovered as a linked public archive/document from Schweizer Schule 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&f:journal=scs-003"
+    },
+    {
+      "recordId": "src-9c51f7a780ca4478",
+      "sourceId": "src-9c51f7a780ca4478",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Sozialwissenschaften 3",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=social%20sciences&f:type=Advertising&f:journal=scs-003",
+      "period": "Discovered as a linked public archive/document from Schweizer Schule 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&f:journal=scs-003"
+    },
+    {
+      "recordId": "src-d4c13a33acce3c2a",
+      "sourceId": "src-d4c13a33acce3c2a",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "BÖS-&#x27; Sporthotel Edelweiß 7064 Tschiertschen GR Fur Schulreisen und Schulferienlager Prospekte verlangen durch Familie W. Mathys, Kuchenchef Telefon 081 -3",
+      "url": "https://www.e-periodica.ch/view/scs-003/1971/58/437",
+      "period": "Discovered as a linked public archive/document from Schweizer Schule 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&f:journal=scs-003"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -52552,7 +52648,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T23:42:02.885Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T23:42:17.778Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
