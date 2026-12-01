@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:24:22.104Z",
-  "updatedAt": "2026-12-01T22:44:28.177Z",
+  "updatedAt": "2026-12-01T22:45:08.571Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -49,8 +49,8 @@
       "label": "e_periodica_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 54,
-      "documentCount": 53
+      "sourceCount": 55,
+      "documentCount": 54
     },
     {
       "id": "wikidata_discovery",
@@ -110,8 +110,8 @@
     }
   ],
   "totals": {
-    "sources": 79,
-    "documents": 78,
+    "sources": 80,
+    "documents": 79,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0

@@ -947,6 +947,18 @@
       "lastCheckedAt": "2026-12-01T22:44:28.177Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3aa3d4d8b7f01069",
+      "localityId": "passugg",
+      "name": "Dr Schwarzbueb : Jahr- und Heimatbuch für das Schwarzbubenland und das Laufental Neu Zuletzt ergänzt 25.11.2026 1923-ff.",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/scw-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:45:08.571Z",
+      "lastCheckedAt": "2026-12-01T22:45:08.571Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
