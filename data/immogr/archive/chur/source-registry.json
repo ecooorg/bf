@@ -71,6 +71,18 @@
       "lastCheckedAt": "2026-12-01T21:26:17.791Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-12cc395c139db803",
+      "localityId": "chur",
+      "name": "State Archive regional archive and cultural links",
+      "canonicalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/ueberuns/links/Seiten/default.aspx",
+      "canonicalDomain": "www.gr.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T21:27:28.164Z",
+      "lastCheckedAt": "2026-12-01T21:27:28.164Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
