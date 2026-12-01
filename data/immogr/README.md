@@ -1,3 +1,8 @@
 # ImmoGR run diagnostics
 
-Every successful source-first search atomically saves the complete report in `latest-run.json` and `latest-run.log`, and archives `runs/<runId>.json` (up to 30 retained). Full results include seeds, cards, observations, metadata and benchmark comparison. Owner-authenticated endpoint: `GET /api/immogr/source-first-diagnostics/latest`. Use `IMMOGR_DATA_DIR` to target persistent storage; ephemeral hosting loses local files when instances are replaced.
+Each successful source-first search writes the full snapshot and text log locally, then archives these paths in GitHub:
+- `data/immogr/latest-run.json`
+- `data/immogr/latest-run.log`
+- `data/immogr/runs/<runId>.json`
+
+The runtime requires `IMMOGR_GITHUB_TOKEN` with repository Contents: write. Optional `IMMOGR_GITHUB_REPOSITORY` defaults to `ecooorg/bf`; `IMMOGR_GITHUB_BRANCH` defaults to `main`. Missing credentials/API errors are included in the run response and Render logs; search remains available. A push to main may trigger Render Auto-Deploy.

@@ -7,7 +7,7 @@ import { recordApplicationLog } from '../projectDiagnostics.ts';
 import { IMMOGR_LOCALITIES, isImmoGRGroupMode, localitiesForMode } from './localities.ts';
 import { crawlRegisteredSources, type RegisteredTarget } from './source-first.ts';
 import { compareSourceCardsToBenchmark } from './benchmark-compare.ts';
-import { persistImmoGRRun, readLatestImmoGRRun } from './run-diagnostics.ts';
+import { persistImmoGRRun, persistImmoGRRunToGitHub, readLatestImmoGRRun } from './run-diagnostics.ts';
 type ImmoGRDependencies = { appAuthEnabled?: boolean; authenticated?: (req: any) => boolean };
 type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; searchUrlTemplatesByLocality?: Record<string,string[]>; discoveryDefault?: boolean; manualReview?: Record<string, unknown> };
 const sourceRegistry = { sources: [] as ManualSource[] }; // Legacy source registry is intentionally not loaded by the active search runtime.
@@ -222,10 +222,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const completedAt = new Date().toISOString();
       const diagnosticSnapshot = { schemaVersion: 1 as const, runId, localityId, localityName: locality.name, buildCommit, startedAt, completedAt, request: { concurrency: 5, timeoutMs: 14000, maxPages: 120, seedCount: seeds.length }, seeds: seeds.map(seed => ({ ...seed })), summary: report.summary, cards: report.cards, observations: report.observations, ...(benchmarkComparison ? { benchmarkComparison } : {}), flags: { qualificationApplied: false as const, legacySearchInvoked: false as const, benchmarkTargetsUsedForSearch: false as const } };
       const savedDiagnostics = await persistImmoGRRun(diagnosticSnapshot);
-      console.info('[ImmoGR] source-first run diagnostics saved', { runId, buildCommit, localityId, startedAt, completedAt, ...report.summary, benchmarkMatched: benchmarkComparison?.matchedCount ?? null, diagnostics: savedDiagnostics });
+      const githubDiagnostics = await persistImmoGRRunToGitHub(diagnosticSnapshot);
+      console.info('[ImmoGR] source-first run diagnostics saved', { runId, buildCommit, localityId, startedAt, completedAt, ...report.summary, benchmarkMatched: benchmarkComparison?.matchedCount ?? null, localDiagnostics: savedDiagnostics, githubDiagnostics });
       return res.json({
         success: true, mode: 'independent_source_research', runId, buildCommit, localityId, localityName: locality.name, startedAt,
-        completedAt, summary: report.summary, cards: report.cards, observations: report.observations, diagnosticsSaved: true, diagnosticArchive: 'data/immogr/runs/' + runId + '.json', ...(benchmarkComparison ? { benchmarkComparison } : {}),
+        completedAt, summary: report.summary, cards: report.cards, observations: report.observations, diagnosticsSaved: true, diagnosticsSavedToGitHub: githubDiagnostics.saved, githubDiagnosticCommit: githubDiagnostics.commitSha ?? null, githubDiagnosticFailure: githubDiagnostics.saved ? null : githubDiagnostics.reason ?? 'unknown', diagnosticArchive: 'data/immogr/runs/' + runId + '.json', ...(benchmarkComparison ? { benchmarkComparison } : {}),
         qualificationApplied: false, legacySearchInvoked: false, benchmarkTargetsUsedForSearch: false, benchmarkTitlesLoadedForEvaluationOnly: localityId === 'tschiertschen',
         disclaimer: 'Live crawl of locality catalogue/search seeds and discovered public detail pages. Benchmark targets are evaluation-only for Tschiertschen; they never seed retrieval or create cards. No rental price, duration or room-count filters are applied.'
       });

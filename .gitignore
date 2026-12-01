@@ -16,8 +16,3 @@ artifacts/ci-checks/
 
 # Owner-local ImmoGR diagnostic HTML snapshots
 .immogr-local-probe-output/
-
-# Runtime ImmoGR search diagnostics contain retrieved listing details; keep them out of Git.
-data/immogr/latest-run.json
-data/immogr/latest-run.log
-data/immogr/runs/

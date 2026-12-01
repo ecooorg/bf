@@ -1,3 +1,6 @@
+## C132 — P132.4t: save ImmoGR diagnostics to GitHub
+- Commit each complete run snapshot, latest JSON and readable log to GitHub; return upload status.
+
 ## C132 — P132.4s: isolate foreground runs and bound background discovery
 - Each user search receives a fresh run ID bound to a separate durable discovery session; historical leads are never replayed into a new run.
 - Removed broad TESTING MODE and combined user-search category. Discovery targets apartment/house rental; final admission remains the five-condition same-page gate.
