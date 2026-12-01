@@ -1163,6 +1163,18 @@
       "lastCheckedAt": "2026-12-01T22:53:52.771Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-53baa6ce300e89d6",
+      "localityId": "praden",
+      "name": "Geschichte, Geografie 261",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:54:28.398Z",
+      "lastCheckedAt": "2026-12-01T22:54:28.398Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
