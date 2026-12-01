@@ -471,9 +471,15 @@
       "title": "Historical city map GIS access point",
       "url": "https://www.chur.ch/geschichtechur",
       "period": "Official GIS reportedly includes historical plans; map layers/files not yet enumerated.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-36cf0d10440077b3",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:24:28.919Z",
+      "finalUrl": "https://www.chur.ch/geschichtechur",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:24:28.919Z"
     },
     {
       "recordId": "chur-0",
@@ -2469,7 +2475,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T21:24:22.104Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T21:24:28.919Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }

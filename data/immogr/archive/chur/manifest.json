@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-01T21:23:03.286Z",
+  "updatedAt": "2026-12-01T21:24:28.919Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -25,8 +25,8 @@
       "label": "public_documents_and_maps",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 2,
+      "documentCount": 2
     }
   ],
   "totals": {

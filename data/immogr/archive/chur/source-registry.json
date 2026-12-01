@@ -39,12 +39,12 @@
     {
       "sourceId": "src-36cf0d10440077b3",
       "localityId": "chur",
-      "name": "Official Chur history/Archive pearls/maps index",
+      "name": "Historical city map GIS access point",
       "canonicalUrl": "https://www.chur.ch/geschichtechur",
       "canonicalDomain": "www.chur.ch",
-      "sourceFamily": "municipal_and_tourism_archives",
-      "firstSeenAt": "2026-12-01T21:23:03.286Z",
-      "lastCheckedAt": "2026-12-01T21:23:03.286Z",
+      "sourceFamily": "public_documents_and_maps",
+      "firstSeenAt": "2026-12-01T21:24:28.919Z",
+      "lastCheckedAt": "2026-12-01T21:24:28.919Z",
       "rightsStatus": "pending",
       "status": "captured_text"
     }
