@@ -2779,6 +2779,18 @@
       "lastCheckedAt": "2026-12-01T23:43:43.585Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-19e777b2045110e8",
+      "localityId": "tschiertschen",
+      "name": "Schweizer Hotel-Revue = Revue suisse des hotels 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&f:journal=htr-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-01T23:44:27.975Z",
+      "lastCheckedAt": "2026-12-01T23:44:27.975Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
