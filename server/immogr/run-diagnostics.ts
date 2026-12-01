@@ -1,6 +1,6 @@
 import { mkdir, readFile, readdir, rename, writeFile, unlink, rm } from 'node:fs/promises';
 import path from 'node:path';
-export type ImmoGRRunSnapshot = {schemaVersion:1;runId:string;localityId:string;localityName:string;buildCommit:string|null;startedAt:string;completedAt:string;request:{concurrency:number;timeoutMs:number;maxPages:number;seedCount:number;resumedFromRunId?:string|null};seeds:Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}>;summary:Record<string,number>;cards:unknown[];observations:unknown[];pendingUrls?:Array<{url:string;label:string;sourceId:string;format:'html'|'pdf'}>;benchmarkComparison?:unknown;flags:{qualificationApplied:false;legacySearchInvoked:false;benchmarkTargetsUsedForSearch:false}};
+export type ImmoGRRunSnapshot = {schemaVersion:1;runId:string;localityId:string;localityName:string;buildCommit:string|null;startedAt:string;completedAt:string;request:{concurrency:number;timeoutMs:number;maxPages:number;seedCount:number;resumedFromRunId?:string|null};seeds:Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}>;summary:Record<string,number>;cards:unknown[];observations:unknown[];pendingUrls?:Array<{url:string;label:string;sourceId:string;format:'html'|'pdf'}>;benchmarkComparison?:unknown;accumulatedCards?:unknown[];visitedUrls?:string[];seedRefreshAt?:string;flags:{qualificationApplied:false;legacySearchInvoked:false;benchmarkTargetsUsedForSearch:false}};
 const RETAIN_RUNS=30;
 function dataDir(){return path.resolve(process.env.IMMOGR_DATA_DIR||path.join(process.cwd(),'data','immogr'));}
 async function atomicWrite(file:string,data:string){const tmp=file+'.tmp-'+process.pid+'-'+Date.now();await writeFile(tmp,data,{encoding:'utf8',mode:0o600});await rename(tmp,file);}
@@ -27,11 +27,11 @@ export async function persistImmoGRRun(snapshot:ImmoGRRunSnapshot,root=dataDir()
 export type GitHubDiagnosticsResult={saved:boolean;commitSha?:string;branch?:string;paths?:string[];reason?:string};
 export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,options:{token?:string;repository?:string;branch?:string;fetchImpl?:typeof fetch}={}):Promise<GitHubDiagnosticsResult>{
  const token=options.token??process.env.IMMOGR_GITHUB_TOKEN;if(!token)return {saved:false,reason:'IMMOGR_GITHUB_TOKEN is not configured'};
- const repository=options.repository||process.env.IMMOGR_GITHUB_REPOSITORY||'ecooorg/bf',branch=options.branch||process.env.IMMOGR_GITHUB_BRANCH||'main';
+ const repository=options.repository||process.env.IMMOGR_GITHUB_REPOSITORY||'ecooorg/bf',configuredBranch=options.branch??process.env.IMMOGR_GITHUB_BRANCH,branch=configuredBranch&&configuredBranch!=='main'?configuredBranch:'immogr-data';
  if(!/^[\w.-]+\/[\w.-]+$/.test(repository)||!/^[-\w./]+$/.test(branch)||branch.includes('..'))return {saved:false,reason:'invalid repository or branch configuration'};
  const fetchImpl=options.fetchImpl||fetch,api='https://api.github.com/repos/'+repository,headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
  async function request(url:string,method='GET',body?:unknown){const response=await fetchImpl(url,{method,headers:{...headers,...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});if(!response.ok){const text=(await response.text()).slice(0,300);throw new Error('GitHub API '+method+' '+response.status+': '+text);}return response.json() as Promise<any>;}
- const json=JSON.stringify(snapshot,null,2)+'\n',log=diagnosticLog(snapshot,json),basePath='data/immogr/runs/'+runFolderName(snapshot),files=[{path:'data/immogr/latest-run.json',content:json},{path:'data/immogr/latest-run.log',content:log},{path:basePath+'/result.json',content:json},{path:basePath+'/diagnostic.log',content:log}];
+ const json=JSON.stringify(snapshot,null,2)+'\n',log=diagnosticLog(snapshot,json),basePath='data/immogr/runs/'+runFolderName(snapshot),state={schemaVersion:1,localityId:snapshot.localityId,localityName:snapshot.localityName,lastRunId:snapshot.runId,updatedAt:snapshot.completedAt,accumulatedCards:snapshot.accumulatedCards||snapshot.cards,pendingUrls:snapshot.pendingUrls||[],visitedUrls:snapshot.visitedUrls||[],seedRefreshAt:snapshot.seedRefreshAt||snapshot.completedAt},files=[{path:'data/immogr/latest-run.json',content:json},{path:'data/immogr/latest-run.log',content:log},{path:basePath+'/result.json',content:json},{path:basePath+'/diagnostic.log',content:log},{path:'data/immogr/state/'+snapshot.localityId+'.json',content:JSON.stringify(state,null,2)+'\n'}];
  try{
   const ref=await request(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/')),parentSha=ref.object.sha,base=await request(api+'/git/commits/'+parentSha);
   const existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1'),treeItems=existing.tree||[];
@@ -52,3 +52,12 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
  }catch(error){return {saved:false,reason:String((error as Error)?.message||error).slice(0,240)};}
 }
 export async function readLatestImmoGRRun(root=dataDir()):Promise<ImmoGRRunSnapshot|null>{try{return JSON.parse(await readFile(path.join(root,'latest-run.json'),'utf8')) as ImmoGRRunSnapshot;}catch(e){if((e as NodeJS.ErrnoException).code==='ENOENT')return null;throw e;}}
+
+
+/** Read the durable latest run from the non-deploying GitHub data branch. */
+export async function readLatestImmoGRRunFromGitHub(options:{token?:string;repository?:string;branch?:string;fetchImpl?:typeof fetch}={}):Promise<ImmoGRRunSnapshot|null>{
+ const token=options.token??process.env.IMMOGR_GITHUB_TOKEN;if(!token)return null;
+ const repository=options.repository||process.env.IMMOGR_GITHUB_REPOSITORY||'ecooorg/bf',configuredBranch=options.branch??process.env.IMMOGR_GITHUB_BRANCH,branch=configuredBranch&&configuredBranch!=='main'?configuredBranch:'immogr-data';
+ const fetchImpl=options.fetchImpl||fetch,url='https://api.github.com/repos/'+repository+'/contents/data/immogr/latest-run.json?ref='+encodeURIComponent(branch);
+ try{const response=await fetchImpl(url,{headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}});if(!response.ok)return null;const payload=await response.json() as any;return JSON.parse(Buffer.from(String(payload.content||''),'base64').toString('utf8')) as ImmoGRRunSnapshot;}catch{return null;}
+}

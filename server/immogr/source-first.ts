@@ -139,10 +139,11 @@ export function extractPdfAccommodationEntries(text: string): Array<{title:strin
 }
 
 /** Standalone source-first retrieval. No legacy discovery, parser, extractor, provider or qualification pipeline is invoked. */
-export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; maxPages?: number; maxQueuedUrls?: number; resumeQueue?: readonly SourceQueueItem[]; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; pendingUrls: SourceQueueItem[]; summary: Record<string, number> }> {
+export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; maxPages?: number; maxQueuedUrls?: number; resumeQueue?: readonly SourceQueueItem[]; skipUrls?: readonly string[]; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; pendingUrls: SourceQueueItem[]; summary: Record<string, number> }> {
   const fetchPage = options.fetchPage || fetchImmoGRPage;
   const unique = new Map<string, { label: string; sourceId: string; format: 'html' | 'pdf' }>();
-  for (const target of targets) for (const source of target.sourceUrls) { const key = canonicalSourceUrl(source.url); if (!unique.has(key)) unique.set(key, { label: source.label, sourceId: source.sourceId, format: source.format }); }
+  const skipUrls = new Set((options.skipUrls || []).map(value => { try { return canonicalSourceUrl(value); } catch { return ''; } }));
+  for (const target of targets) for (const source of target.sourceUrls) { const key = canonicalSourceUrl(source.url); if (!skipUrls.has(key) && !unique.has(key)) unique.set(key, { label: source.label, sourceId: source.sourceId, format: source.format }); }
   const queue: SourceQueueItem[] = [...unique.entries()].map(([url, source]) => ({ url, ...source }));
   const queued = new Set(queue.map(item => item.url));
   const maxQueuedUrls = Math.max(100, Math.min(5000, Math.floor(options.maxQueuedUrls || 5000)));

@@ -1,4 +1,4 @@
-import { useState, type CSSProperties } from 'react';
+import { useEffect, useState, type CSSProperties } from 'react';
 
 type SourceCard = {
   id: string; title: string; url: string; host: string; locality: string | null;
@@ -13,7 +13,7 @@ type SourceObservation = {
 };
 type SourceFirstReport = {
   success: boolean; mode: string; legacySearchInvoked: false; summary: Record<string, number>;
-  cards: SourceCard[]; observations: SourceObservation[]; startedAt: string; completedAt: string;
+  cards: SourceCard[]; accumulatedCards?: SourceCard[]; newCardCount?: number; pendingUrlCount?: number; observations: SourceObservation[]; startedAt: string; completedAt: string;
   disclaimer: string; localityId?: string; localityName?: string;
   benchmarkComparison?: { targetCount:number; cardCount:number; matchedCount:number; recall:number;
     matches:Array<{benchmarkId:string;benchmarkTitle:string;matchedCardTitle:string|null;matchedCardUrl:string|null;matchedCardEvidence:string|null;score:number;status:'matched'|'missing'}>;
@@ -47,10 +47,18 @@ export default function ImmoGR() {
   const [busy, setBusy] = useState(false);
   const [report, setReport] = useState<SourceFirstReport | null>(null);
   const [error, setError] = useState('');
+  useEffect(() => {
+    let active = true;
+    void fetch('/api/immogr/source-first-diagnostics/latest', { credentials: 'same-origin', cache: 'no-store' })
+      .then(async response => response.ok ? response.json() : null)
+      .then((body: any) => { if (active && body?.success !== false && body?.localityId === selected) setReport(body as SourceFirstReport); })
+      .catch(() => undefined);
+    return () => { active = false; };
+  }, [selected]);
   const localityName = LOCALITIES.find(([id]) => id === selected)?.[1] || 'Tschiertschen';
 
   async function runSearch() {
-    setBusy(true); setError(''); setReport(null);
+    setBusy(true); setError('');
     try {
       const response = await fetch('/api/immogr/source-first-benchmark', {
         method: 'POST', credentials: 'same-origin',
@@ -64,7 +72,7 @@ export default function ImmoGR() {
       setError(reason instanceof Error ? reason.message : 'Search failed');
     } finally { setBusy(false); }
   }
-  const cards = report?.cards || [];
+  const cards = report?.accumulatedCards || report?.cards || [];
   function exportSourceReport() {
     if (!report) return;
     const blob = new Blob([JSON.stringify(report, null, 2)], { type: 'application/json;charset=utf-8' });
@@ -98,8 +106,8 @@ export default function ImmoGR() {
       </div>}
       {error && <div role="alert" style={{ padding: 10, marginBottom: 12, borderRadius: 8, background: '#38271f', border: '1px solid #79523c', color: '#ffd0bd' }}>{error}</div>}
       {report && <div aria-live="polite" style={{ marginBottom: 12, display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
-        <strong>{localityName}: {cards.length} карточек</strong>
-        <span style={{ color: '#9aadc5', fontSize: 12 }}>{report.summary.fetchedPages ?? 0} страниц · {report.summary.failedPages ?? 0} ошибок загрузки</span>
+        <strong>{localityName}: {cards.length} сохранённых карточек</strong>
+        <span style={{ color: '#9aadc5', fontSize: 12 }}>{report.newCardCount ?? 0} новых в этом запуске · {report.pendingUrlCount ?? 0} URL в очереди · {report.summary.fetchedPages ?? 0} страниц обработано</span>
         {report.benchmarkComparison && <span style={{ color: '#b6dfc0', fontSize: 12 }}>Эталон: {report.benchmarkComparison.matchedCount}/{report.benchmarkComparison.targetCount}</span>}
       </div>}
       {report && cards.length === 0 && <div style={{ ...cardStyle, color: '#c1cfde' }}>Ничего не извлечено. Откройте отчёт диагностики ниже — там причины по каждому источнику.</div>}
