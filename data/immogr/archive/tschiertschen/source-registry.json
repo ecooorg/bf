@@ -1747,6 +1747,18 @@
       "lastCheckedAt": "2026-12-01T22:35:21.074Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4100f4595c16660a",
+      "localityId": "tschiertschen",
+      "name": "Stiftungsurkunde der &quot;ewigen Mess&quot; zu Tschiertschen vom Jahre 1488 1899 [Erscheinungsort nicht ermittelbar]",
+      "canonicalUrl": "https://swisscollections.ch/Record/991103690689705501?sid=268671512",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T22:35:57.572Z",
+      "lastCheckedAt": "2026-12-01T22:35:57.572Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
