@@ -394,9 +394,13 @@
       "title": "Porta Cultura cultural-heritage portal",
       "url": "https://portacultura.gr.ch/",
       "period": "Local history, place-name, images and archive records; item-level search pending.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:26:37.147Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "passugg-0",
@@ -2670,7 +2674,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:26:30.017Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:26:37.147Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }
