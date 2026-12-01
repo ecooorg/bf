@@ -1,3 +1,7 @@
+## C132 — P132.4z: migrate legacy GitHub archives into retained folders
+- Convert valid previous flat run JSON files to timestamped result/log folders, then enforce the 30-run limit in the same archive commit.
+- Retain unparseable legacy archives locally instead of deleting them.
+
 ## C132 — P132.4y: immutable archives with full fetched source text
 - Include extracted page text in each retrieved-source observation so archived results contain the complete bounded text fetched during the run.
 
