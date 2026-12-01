@@ -5349,10 +5349,15 @@
       "title": "Research catalogue: Philipp Schaff in Chur, 1819-1834: Herkunft, Jugendjahre und geistiges Umfeld des späteren amerikanischen Theologen",
       "url": "https://openalex.org/W1898341669",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:56:31.279Z",
+      "finalUrl": "https://openalex.org/works/W1898341669",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:56:31.279Z"
     },
     {
       "recordId": "src-e0c466cfc9b7f6e3",
@@ -31165,7 +31170,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:56:23.277Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:56:31.279Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
