@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "localityId": "tschiertschen",
+  "sourceUrl": "https://hls-dhs-dss.ch/de/articles/001586/2025-07-08/",
+  "sourceTitle": "Historisches Lexikon der Schweiz: Tschiertschen",
+  "author": "Jürg Simonett",
+  "sourceUpdated": "2025-07-08",
+  "populationSeries": [
+    {
+      "year": 1803,
+      "population": 130
+    },
+    {
+      "year": 1850,
+      "population": 124
+    },
+    {
+      "year": 1870,
+      "population": 160
+    },
+    {
+      "year": 1900,
+      "population": 139
+    },
+    {
+      "year": 1950,
+      "population": 174
+    },
+    {
+      "year": 2000,
+      "population": 225
+    },
+    {
+      "year": 2008,
+      "population": 208
+    }
+  ],
+  "notes": "Historical municipal population values as stated in HLS. The dataset is a concise secondary-source series; federal census source leads are retained separately for primary statistical extraction.",
+  "extractionDate": "2026-12-01T17:18:40.727Z"
+}
