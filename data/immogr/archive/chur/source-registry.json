@@ -1139,6 +1139,18 @@
       "lastCheckedAt": "2026-12-01T23:00:56.580Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a77af72d25f26511",
+      "localityId": "chur",
+      "name": "Aktuelles &amp; Medien",
+      "canonicalUrl": "https://www.chur.ch/index.php/aktuellesmedien",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:01:35.871Z",
+      "lastCheckedAt": "2026-12-01T23:01:35.871Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
