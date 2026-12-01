@@ -6079,10 +6079,15 @@
       "title": "Fotos Stadtarchiv Chur",
       "url": "https://www.chur.ch/index.php/geschichtechur/85609",
       "period": "Discovered as a linked public archive/document from Downloadbilder",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/downloadbilder"
+      "discoveredFrom": "https://www.chur.ch/index.php/downloadbilder",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:17:01.878Z",
+      "finalUrl": "https://www.chur.ch/index.php/geschichtechur/85609",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:17:01.878Z"
     },
     {
       "recordId": "src-9cb3c77f4fa3ebcb",
@@ -41412,7 +41417,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:16:52.575Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:17:01.878Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

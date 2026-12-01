@@ -1367,6 +1367,18 @@
       "lastCheckedAt": "2026-12-01T23:16:23.574Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0fb7302e23787b17",
+      "localityId": "chur",
+      "name": "Fotos Stadtarchiv Chur",
+      "canonicalUrl": "https://www.chur.ch/index.php/geschichtechur/85609",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:17:01.878Z",
+      "lastCheckedAt": "2026-12-01T23:17:01.878Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
