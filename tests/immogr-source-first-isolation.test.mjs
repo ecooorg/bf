@@ -16,6 +16,8 @@ test('foreground ImmoGR search is wired only to the standalone source-first engi
   assert.match(routes, /readLatestImmoGRRunFromGitHub/);
   assert.match(routes, /Every search is independent/);
   assert.doesNotMatch(routes, /resumeQueue|skipUrls|pendingUrls/);
+  assert.match(routes, /delete metadata\.pageText/);
+  assert.match(routes, /observations: responseObservations/);
   assert.match(routes, /maxPages: 160/);
   assert.match(ui, /source-first-diagnostics\/latest/);
   assert.match(ui, /report\?\.cards/);
