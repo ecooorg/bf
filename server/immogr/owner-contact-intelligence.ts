@@ -24,11 +24,11 @@ function canonicalContact(value: string, type: 'email'|'phone'): string {
 function roleFor(text: string): { role: PublicContactCandidate['role']; directness: PublicContactCandidate['directness']; confidence: PublicContactCandidate['roleConfidence'] } {
   if (/eigent[uü]mer|owner|landlord|vermieter(?:in)?/i.test(text)) return { role:'owner_landlord', directness:'direct_owner_contact', confidence:'explicit_text' };
   if (/gastgeber|host|ferienwohnungsbesitzer|privatvermieter/i.test(text)) return { role:'host', directness:'direct_host_contact', confidence:'explicit_text' };
-  if /verwaltung|property.?management|hausverwaltung|manager|betreuung/i.test(text) return { role:'property_manager', directness:'intermediary_contact', confidence:'explicit_text' };
-  if /agentur|agency|immobilienmakler|broker|vermittlung/i.test(text) return { role:'agency', directness:'intermediary_contact', confidence:'explicit_text' };
-  if /booking\.com|airbnb|vrbo|plattform|platform/i.test(text) return { role:'platform', directness:'intermediary_contact', confidence:'explicit_text' };
-  if /tourismus(?:büro|office)|guest.?information|verkehrsverein/i.test(text) return { role:'tourism_office', directness:'intermediary_contact', confidence:'explicit_text' };
-  if /kontakt|contact|impressum|publisher|herausgeber|redaktion/i.test(text) return { role:'source_publisher', directness:'intermediary_contact', confidence:'source_context' };
+  if (/verwaltung|property.?management|hausverwaltung|manager|betreuung/i.test(text)) return { role:'property_manager', directness:'intermediary_contact', confidence:'explicit_text' };
+  if (/agentur|agency|immobilienmakler|broker|vermittlung/i.test(text)) return { role:'agency', directness:'intermediary_contact', confidence:'explicit_text' };
+  if (/booking\.com|airbnb|vrbo|plattform|platform/i.test(text)) return { role:'platform', directness:'intermediary_contact', confidence:'explicit_text' };
+  if (/tourismus(?:büro|office)|guest.?information|verkehrsverein/i.test(text)) return { role:'tourism_office', directness:'intermediary_contact', confidence:'explicit_text' };
+  if (/kontakt|contact|impressum|publisher|herausgeber|redaktion/i.test(text) return { role:'source_publisher', directness:'intermediary_contact', confidence:'source_context' };
   return { role:'unknown', directness:'public_contact_unclassified', confidence:'unknown' };
 }
 
