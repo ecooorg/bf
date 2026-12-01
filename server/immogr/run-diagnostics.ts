@@ -50,7 +50,7 @@ function mergeSavedCardBatch(registry:any[],cards:any[],snapshot:{localityId:str
  let added=0,updated=0,limitReached=false;
  for(const raw of cards){
   const card=compactCard(raw);
-  if(!card||!card.title||card.title.length<3||!card.locality||!/^https?:\\/\\//i.test(card.url))continue;
+  if(!card||!card.title||card.title.length<3||!card.locality||!/^https?:\/\//i.test(card.url))continue;
   const key=savedCardKey(card,snapshot.localityId),existing=map.get(key);
   const candidate={...existing,...card,localityId:snapshot.localityId,firstSavedAt:existing?.firstSavedAt||snapshot.completedAt,lastSeenAt:snapshot.completedAt,lastRunId:snapshot.runId};
   if(existing){
@@ -243,7 +243,7 @@ export async function readSavedImmoGRCardsFromGitHub(options:{token?:string;repo
  try{
   const ref=await fetchImpl(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/'),{headers});if(!ref.ok)return [];
   const refData=await ref.json() as any,commit=await fetchImpl(api+'/git/commits/'+refData.object.sha,{headers});if(!commit.ok)return [];
-  const commitData=await commit.json() as any,tree=await fetchImpl(api+'/git/trees/'+commitData.tree.sha,{headers});if(!tree.ok)return [];
+  const commitData=await commit.json() as any,tree=await fetchImpl(api+'/git/trees/'+commitData.tree.sha+'?recursive=1',{headers});if(!tree.ok)return [];
   const treeData=await tree.json() as any,item=(treeData.tree||[]).find((entry:any)=>entry.path==='data/immogr/saved-cards.json');if(!item)return [];
   const blob=await fetchImpl(api+'/git/blobs/'+item.sha,{headers});if(!blob.ok)return [];
   const data=await blob.json() as any,registry=JSON.parse(Buffer.from(String(data.content||''),'base64').toString('utf8'));
