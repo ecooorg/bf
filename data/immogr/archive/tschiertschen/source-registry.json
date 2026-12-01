@@ -1195,6 +1195,18 @@
       "lastCheckedAt": "2026-12-01T21:50:05.576Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6015d1f269f81c51",
+      "localityId": "tschiertschen",
+      "name": "Broschüre als PDF herunterladen",
+      "canonicalUrl": "https://www.tschiertschen.ch/sites/tschiertschen/files/2025-05/tschiertschen_sommer_prospekt_2025_web.pdf",
+      "canonicalDomain": "www.tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:50:45.678Z",
+      "lastCheckedAt": "2026-12-01T21:50:45.678Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
