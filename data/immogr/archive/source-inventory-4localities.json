@@ -9177,10 +9177,15 @@
       "title": "Français",
       "url": "https://www.e-periodica.ch/search?f:type=Advertising&lang=fr&q=passugg",
       "period": "Discovered as a linked public archive/document from Werbung 457",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:16:52.575Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:16:52.575Z"
     },
     {
       "recordId": "src-183074abae21697c",
@@ -41374,6 +41379,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Article&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-79349c15bb97d39f",
+      "sourceId": "src-79349c15bb97d39f",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "10",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&page=10",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Advertising&lang=fr&q=passugg"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -41394,7 +41412,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T23:16:43.280Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T23:16:52.575Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
