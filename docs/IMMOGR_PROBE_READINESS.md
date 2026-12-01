@@ -1,7 +1,7 @@
 # ImmoGR — Source Test Harness
 
-The previous readiness matrix has been retired. The local test runner is a technical diagnostic tool for checking whether a source responds and whether its pages contain useful structured or unstructured property information.
+This harness is a technical diagnostic only. A source responding successfully does not mean it is commercially relevant, contains independent properties, identifies owners, or satisfies the ImmoGR research objective.
 
-Registered sources: **29**.
+Source evaluation must measure historical property-entry yield, completeness of catalogue/PDF enumeration, owner/landlord attribution, direct public-contact yield, locality accuracy, and lawful retrieval—not raw URL volume or generic portal availability.
 
-The test report should distinguish transport outcome, page type, extraction quality, locality coverage and useful candidate yield. Source ranking will be based on measured results from the same test procedure.
+Current binding method: `docs/IMMOGR_MISSION_AND_METHOD.md`. The previous fixed source-count/readiness matrix is retired.
