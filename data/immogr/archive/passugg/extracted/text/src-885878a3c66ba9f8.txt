@@ -1,0 +1,175 @@
+Passugg: Fontes Helvetia 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Passugg: Fontes Helvetia 
+
+ Passugg: Fontes Helvetia
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Passugg: Fontes Helvetia / Ca. 1940-ca. 1960 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA PA 601 HAS 001.1.397 
+
+ LEADER 
+ 00000npmaa2200000 c 4500 
+
+ 001 
+ 991170432940005501 
+
+ 005 
+ 20240904183046.0 
+
+ 008 
+ 200512q19401960sz ger d 
+
+ 019 
+
+ |a  Exemplarspezifische Aufnahme, gesperrt für Veränderungen und das Anhängen von Signaturen. 
+ |5  HAN/11.11.2020/bmt 
+
+ 035 
+
+ |a  (HAN)000369290DSV05 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170432940005501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972408077705504 
+ |9  (41SLSP_UBS)9972408077705504 
+
+ 040 
+
+ |a  CH-001880-7 
+ |b  ger 
+ |e  HAN-Katalogisierungsregeln 
+
+ 046 
+
+ |a  q 
+ |c  1940 
+ |e  1960 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Passugg: Fontes Helvetia 
+
+ 264 
+
+ 0 
+
+ |c  Ca. 1940-ca. 1960 
+
+ 336 
+
+ |b  xxx 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nz 
+ |2  rdacarrier 
+
+ 351 
+
+ |c  Teilserie=Sub-series=Sous-série 
+
+ 490 
+ 1 
+
+ |a  Verbandsarchiv Schweizer Hotelierverein (hotelleriesuisse). 1, Prospectus / Prospekte. B, Hotels im Inland 
+ |v  397 
+
+ 520 
+
+ |a  Enthält: Cures thermales, bains, Passuger, soins, inhalateur, massages 
+
+ 546 
+
+ |a  Deutsch 
+
+ 583 
+ 0 
+
+ |b  Verzeichnung=Description=Inventaire 
+ |c  12.05.2020 
+ |i  Automatisiert nach HAN-Import 
+
+ 583 
+ 0 
+
+ |b  Verzeichnung=Description=Inventaire 
+ |f  ISAD(G) / HAN Katalogisierungsregeln für Archivbestände 
+ |i  Detailliert 
+
+ 830 
+
+ 0 
+
+ |a  Verbandsarchiv Schweizer Hotelierverein (hotelleriesuisse). 1, Prospectus / Prospekte. B, Hotels im Inland 
+ |v  397 
+ |w  (HAN)000368862DSV05 
+

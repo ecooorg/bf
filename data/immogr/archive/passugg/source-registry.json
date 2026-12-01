@@ -443,6 +443,18 @@
       "lastCheckedAt": "2026-12-01T22:08:35.872Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-885878a3c66ba9f8",
+      "localityId": "passugg",
+      "name": "Passugg: Fontes Helvetia Ca. 1940-ca. 1960 Teilserie=Sub-series=Sous-série Basel, Schweiz. Wirtschaftsarchiv , SWA PA 601 HAS 001.1.397",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432940005501?sid=268670759",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T22:09:39.777Z",
+      "lastCheckedAt": "2026-12-01T22:09:39.777Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
