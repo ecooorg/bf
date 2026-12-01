@@ -1,3 +1,10 @@
+## C132 — P132.8e: live archive collection status and expanded Tschiertschen seed set (2026-12-01)
+- Record successful deployment of KeepAlive-driven archive collector at code commit `27e2ac8cf111cba4016a2b085aeaa0974cdcec5f`; Core CI typecheck, core tests, source-first smoke and production build passed.
+- Record first live KeepAlive visit (health HTTP 200) and first Tschiertschen lead outcome: e-manuscripta item and IIIF fallback returned HTTP 403 from Render; lead marked manual review immediately, no access-control bypass. Public bibliographic metadata was captured manually.
+- Expand Tschiertschen source inventory with municipal history, e-periodica 1956 ad, State Archive N10 Hurler (751 photos), Schmidli photo finding aid and item-level Porta Cultura records. Four-locality inventory now has 54 leads (Tschiertschen 25, Praden 9, Passugg 8, Chur 12).
+- Tschiertschen archive now indexes 35 documents and 34 source records. Aggregate four-locality working-tree size measured at 176,693 bytes (0.169 MiB) against 500,000,000 bytes.
+- Data-only archive commits carry `[skip render] [skip ci]`; no code changes to Simple Direct, Expert or Project Mode. Package patch metadata synchronized to 132.8e.
+
 ## C132 — P132.8d: typed permanent-failure classification (2026-12-01)
 - Fix TypeScript narrowing for the source failure classifier by testing a local string value rather than the open-ended inventory record field.
 - Preserve immediate manual-review handling for permanent 401/403/404/410 and access-policy failures, plus transient retries.

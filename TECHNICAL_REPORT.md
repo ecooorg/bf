@@ -1,3 +1,12 @@
+## P132.8e — Live collector and first source outcomes (2026-12-01)
+
+- **DEPLOYMENT:** Collector code commit `27e2ac8cf111cba4016a2b085aeaa0974cdcec5f` is live on Render. GitHub Core CI succeeded: TypeScript typecheck, core tests, registered source-first public-page smoke and production build all passed. KeepAlive logs show the service started with cadence 10–12 minutes; first visit completed with health HTTP 200 and invoked the archive callback.
+- **FIRST CYCLE:** Tschiertschen's SWA Hotel Pension Jäger record was attempted. The public item page returned HTTP 403 from Render; the IIIF manifest fallback also failed with HTTP 403. The worker immediately moved the lead to `manual_review`, rather than wasting three 10–12 minute cycles. No access controls were bypassed. Public bibliographic metadata was captured manually from the publicly accessible archive page; the 10-page PDF binary and OCR remain pending.
+- **SOURCE EXPANSION:** Added 14 additional Tschiertschen seed leads (municipal history PDF, 1956 periodical advertisement, State Archive N10 Hurler 751-photo collection, Schmidli finding aid and Porta Cultura item-level photo records), plus three additional Schmidli catalogue items. Current source inventory: 54 leads — Tschiertschen 25, Praden 9, Passugg 8, Chur 12.
+- **ARCHIVE STATE:** Tschiertschen contains 35 indexed documents and 34 source-registry records. The four-locality working tree, including the shared inventory and budget files, measures 176,693 bytes (0.169 MiB) against the 500,000,000-byte cap. Existing property records were preserved; no new property discovery or card generation was performed.
+- **PIPELINE:** Collector data commits now carry `[skip render] [skip ci]`; Render events confirmed the data-only commits were ignored for deployment. The currently live application code SHA is `27e2ac8`; later `main` commits only update archive data and measurement files.
+- **LIMITATIONS:** This is an active, resumable first collection pass, not proof of exhaustive source coverage. Image-only sources still need OCR/rights review, and independent source-family discovery remains open. Next locality order remains Tschiertschen → Praden → Passugg → Chur.
+
 ## P132.8d — TypeScript failure-classification correction (2026-12-01)
 
 - **CI FINDING:** The new permanent-error classifier passed an `unknown` inventory field to `RegExp.test`.
