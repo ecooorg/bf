@@ -5192,13 +5192,12 @@
       "url": "https://swisscollections.ch/MyResearch/Home?redirect=0",
       "period": "Discovered as a linked public archive/document from Swisscollections national library/archive catalogue search: Passugg",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg&type=AllFields&limit=50",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-01T22:06:12.373Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-01T22:16:34.878Z",
       "lastError": "SOURCE_HTTP_500",
-      "nextAttemptAt": "2026-12-01T22:16:13.197Z",
       "failureClass": "transient"
     },
     {
@@ -15391,7 +15390,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T22:16:26.087Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T22:16:34.878Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
