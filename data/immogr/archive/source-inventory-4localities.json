@@ -10776,10 +10776,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/search?f:type=Issue&lang=en&q=praden",
       "period": "Discovered as a linked public archive/document from Heft 867",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:07:08.885Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:07:08.885Z"
     },
     {
       "recordId": "src-2b04419656477381",
@@ -36767,7 +36772,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T23:06:59.371Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T23:07:08.885Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
