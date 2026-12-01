@@ -1,0 +1,150 @@
+Arosa, Langwies, Peist, Molinis, St. Peter, Pagig, Lüen, Castiel, Calfreisen, Praden, Tschiertschen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Arosa, Langwies, Peist, Molini... 
+
+ Arosa, Langwies, Peist, Molinis, St. Peter, Pagig, Lüen, Castiel, Calfreisen, Praden, Tschiertschen: Ortsplan
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Arosa, Langwies, Peist, Molinis, St. Peter, Pagig, Lüen, Castiel, Calfreisen, Praden, Tschiertschen : Ortsplan - Teufen , 2005 
+
+ 2 Pläne und 4 Vogelschaukarten auf 1 Bl. : beidseitig bedruckt, mehrfarbig ; 38 x 86 cm und kleiner, gef. 22 x 10 cm 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 09: 20 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991063682719705501 
+
+ 005 
+ 20201228184351.0 
+
+ 008 
+ 051230s2005 sz | | ger 
+
+ 034 
+ 3 
+
+ |a  a 
+ |b  10750 
+ |b  14100 
+ |d  E0093400 
+ |e  E0094200 
+ |f  N0465100 
+ |g  N0464600 
+ |b  14084 
+
+ 035 
+
+ |a  (swissbib)162732953-41slsp_network 
+
+ 035 
+
+ |a  162732953 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)005086801EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991063682719705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990050868010205508 
+ |9  (41SLSP_UZB)990050868010205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Arosa, Langwies, Peist, Molinis, St. Peter, Pagig, Lüen, Castiel, Calfreisen, Praden, Tschiertschen 
+ |b  Ortsplan 
+
+ 255 
+
+ |a  [Ca. 1:10 750 und ca. 1:14 100] 
+ |c  E 9°34'-E 9°42'/N 46°51'-N 46°46' 
+
+ 264 
+
+ 1 
+
+ |a  Teufen 
+ |b  Media Swiss AG 
+ |c  2005 
+
+ 300 
+
+ |a  2 Pläne und 4 Vogelschaukarten auf 1 Bl. 
+ |b  beidseitig bedruckt, mehrfarbig 
+ |c  38 x 86 cm und kleiner, gef. 22 x 10 cm 
+
+ 500 
+
+ |a  Bewilligung: Swisstopo 
