@@ -59,6 +59,7 @@ test('original binaries are retained only for explicitly open reuse rights',()=>
  assert.equal(mayStoreArchiveOriginal('Public Domain Mark'),true);
  assert.equal(mayStoreArchiveOriginal('CC BY 4.0'),true);
  assert.equal(mayStoreArchiveOriginal('CC BY-SA 4.0'),true);
+ assert.equal(mayStoreArchiveOriginal('CC BY-NC 4.0'),false);
  assert.equal(mayStoreArchiveOriginal('CC BY-NC-ND 4.0'),false);
  assert.equal(mayStoreArchiveOriginal('Internal use only'),false);
  assert.equal(mayStoreArchiveOriginal('pending'),false);

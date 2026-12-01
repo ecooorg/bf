@@ -16,8 +16,8 @@ let cycleInFlight = false;
 type Lead = { recordId:string; locality:string; family:string; title:string; url:string; period?:string; discoveryStatus?:string; fullCaptureStatus?:string; rightsReview?:string; attempts?:number; [key:string]:unknown };
 export function mayStoreArchiveOriginal(rightsReview:string|undefined):boolean {
   const value=String(rightsReview||'').toLowerCase();
-  if(/non.?commercial|\\bnc\\b|no.?derivatives|\\bnd\\b|internal|restricted|permission required|all rights reserved/.test(value))return false;
-  return /public domain|public domain mark|\\bcc0\\b|creative commons attribution|\\bcc.?by(?:.?sa)?\\b|open government data/.test(value);
+  if(/non.?commercial|no.?derivatives|internal|restricted|permission required|all rights reserved/.test(value)||value.includes('by-nc')||value.includes('by-nd'))return false;
+  return /public domain|cc0|creative commons attribution|cc by|cc-by|open government data/.test(value);
 }
 function updateByteLength(value:any):number {return typeof value==='string'?Buffer.byteLength(value,'utf8'):Buffer.from(String(value?.base64||''),'base64').byteLength;}
 export function archiveLocalityPriority(id:string):number { const i=LOCALITIES.indexOf(id as typeof LOCALITIES[number]); return i<0?999:i; }
@@ -261,7 +261,7 @@ function mergeManifestAfterConflict(latestText:string,proposedText:string,docsTe
 async function persistArchiveChanges(input:{parentSha:string;entries:any[];inventory:any;updates:Record<string,any>;now:string;leadUrl:string}):Promise<{commitSha:string;archiveBytes:number}>{
   let parentSha=input.parentSha;let entries=input.entries;let inventory=input.inventory;let updates:Record<string,any>={...input.updates};const {now,leadUrl}=input;
   for(let attempt=0;attempt<2;attempt++){
-    const additions:Record<string,string>={...updates,[INVENTORY_PATH]:JSON.stringify(inventory,null,2)+'\n'};
+    const additions:Record<string,any>={...updates,[INVENTORY_PATH]:JSON.stringify(inventory,null,2)+'\n'};
     const baseEntries=entries.filter((x:any)=>x.type==='blob');
     let archiveBytes=baseEntries.filter((x:any)=>isFourLocalityArchivePath(x.path)||x.path===INVENTORY_PATH||x.path===BUDGET_PATH).reduce((n:number,x:any)=>n+Number(x.size||0),0);
     for(const [path,content] of Object.entries(additions)){const old:any=entries.find((x:any)=>x.path===path);archiveBytes-=Number(old?.size||0);archiveBytes+=updateByteLength(content);}

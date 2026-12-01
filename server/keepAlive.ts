@@ -2,7 +2,7 @@
  * Keep-alive for Render free tier (sleeps after ~15 min without inbound HTTP).
  *
  * Strategy:
- *  - schedule the *next* ping on a hard timer (10–12 min), never blocked by a hung visit;
+ *  - schedule the *next* ping on a hard timer (12–14 min), never blocked by a hung visit;
  *  - each visit has a short AbortSignal timeout so the public liveness endpoint /health cannot stall the loop;
  *  - first ping 20–60s after boot;
  *  - on failure, retry in 30–60s without postponing the regular cadence forever;

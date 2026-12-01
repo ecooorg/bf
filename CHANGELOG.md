@@ -1,3 +1,8 @@
+## C132 — P132.8n: collector type correction after P132.8m build failure (2026-12-01)
+- Fix the archive blob update type so base64 originals are passed to GitHub as binary blobs, not narrowed to `never` by TypeScript.
+- Correct open-license classification to reject CC-NC and CC-ND while accepting Public Domain, CC0, CC BY and CC BY-SA.
+- Keep the P132.8m improvements: 100,000-character text capture, 15 MB response ceiling, 250-page PDF limit, binary SHA-256 and 12–14 minute KeepAlive cadence. CI and Render verification pending.
+
 ## C132 — P132.8m: rights-aware original downloads and fuller text capture (2026-12-01)
 - Expand selectable-text extraction from 1,200 to 100,000 characters per source; raise bounded PDF limits to 250 pages and 15 MB per response.
 - Save original PDF/non-text binaries only when the source explicitly declares Public Domain, CC0, CC BY/CC BY-SA or equivalent open reuse rights; retain attribution metadata, byte size and SHA-256. Do not copy NC/ND, internal, restricted or unclear-rights material.

@@ -1,3 +1,9 @@
+## P132.8n — Collector build correction and rights classifier hardening (2026-12-01)
+
+- **BUILD FAILURE:** Render rejected P132.8m TypeScript at `archive-collector.ts(274,174)` because the blob content was inferred as `never` after narrowing a string-only record. Widen the additions map to `Record<string, any>` for the documented UTF-8/base64 payload union.
+- **RIGHTS FIX:** Replace over-escaped word-boundary expressions with explicit licence matching; reject CC-NC and CC-ND in addition to internal/restricted/no-derivatives terms. Add CC-NC regression coverage.
+- **STATUS:** P132.8m did not deploy; P132.8n is the corrected candidate. Render build, CI, and live SHA must be verified.
+
 ## P132.8m — Rights-aware original capture and expanded text extraction (2026-12-01)
 
 - **AUTOMATED CAPTURE:** The collector now retains original PDF and non-text files only when the source's explicit rights statement permits redistribution (Public Domain Mark, CC0, CC BY or CC BY-SA). NC/ND, internal, restricted and unknown-rights sources remain metadata/text-only or manual review. Original files carry archive path, measured byte count and SHA-256 in the document record.
