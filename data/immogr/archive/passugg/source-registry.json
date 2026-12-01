@@ -995,6 +995,18 @@
       "lastCheckedAt": "2026-12-01T22:46:57.272Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6e8ff92546bcdb92",
+      "localityId": "passugg",
+      "name": "Hydrosuisse Journal : Journal für Wasserkraft, Wasserbau und Ökologie = journal pour force hydraulique, protection contre les crues, écologie Neu Zuletzt ergänz",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/wel-005",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:48:22.777Z",
+      "lastCheckedAt": "2026-12-01T22:48:22.777Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
