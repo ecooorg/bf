@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T21:53:34.873Z",
+  "updatedAt": "2026-12-01T21:54:06.181Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -263,11 +263,19 @@
       "status": "partially_collected",
       "sourceCount": 1,
       "documentCount": 1
+    },
+    {
+      "id": "wikidata_discovery",
+      "label": "wikidata_discovery",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
     }
   ],
   "totals": {
-    "sources": 95,
-    "documents": 87,
+    "sources": 96,
+    "documents": 88,
     "pages": 32,
     "entries": 237,
     "propertyRecords": 32

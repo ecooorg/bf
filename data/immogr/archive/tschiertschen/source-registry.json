@@ -1255,6 +1255,18 @@
       "lastCheckedAt": "2026-12-01T21:53:34.873Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d69df3e842a29f06",
+      "localityId": "tschiertschen",
+      "name": "Wikidata entity search: Tschiertschen",
+      "canonicalUrl": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tschiertschen%20Graub%C3%BCnden%20history&language=de&limit=20&format=json",
+      "canonicalDomain": "www.wikidata.org",
+      "sourceFamily": "wikidata_discovery",
+      "firstSeenAt": "2026-12-01T21:54:06.181Z",
+      "lastCheckedAt": "2026-12-01T21:54:06.181Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }

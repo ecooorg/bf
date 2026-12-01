@@ -1670,16 +1670,21 @@
     },
     {
       "recordId": "seed-tschiertschen-wikidata_discovery",
-      "sourceId": "seed-tschiertschen-wikidata_discovery",
+      "sourceId": "src-d69df3e842a29f06",
       "locality": "tschiertschen",
       "family": "wikidata_discovery",
       "title": "Wikidata entity search: Tschiertschen",
       "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tschiertschen%20Graub%C3%BCnden%20history&language=de&limit=20&format=json",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "seedType": "discovery_query"
+      "seedType": "discovery_query",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:54:06.181Z",
+      "finalUrl": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tschiertschen%20Graub%C3%BCnden%20history&language=de&limit=20&format=json",
+      "captureReason": "JSON_SEARCH_NO_RESULTS",
+      "capturedAt": "2026-12-01T21:54:06.181Z"
     },
     {
       "recordId": "seed-tschiertschen-porta_cultura_discovery",
@@ -8695,7 +8700,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:53:57.772Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:54:06.181Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
