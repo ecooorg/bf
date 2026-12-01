@@ -1343,6 +1343,18 @@
       "lastCheckedAt": "2026-12-01T23:15:05.773Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-57bf3904f7188711",
+      "localityId": "chur",
+      "name": "Als Chur aufs Velo stieg",
+      "canonicalUrl": "https://www.chur.ch/index.php/geschichtechur/102775",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:15:43.974Z",
+      "lastCheckedAt": "2026-12-01T23:15:43.974Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
