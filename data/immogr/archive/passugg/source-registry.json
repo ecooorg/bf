@@ -659,6 +659,18 @@
       "lastCheckedAt": "2026-12-01T22:24:29.172Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9ad29de726971d5b",
+      "localityId": "passugg",
+      "name": "Sozialwissenschaften 2’203",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:24:59.785Z",
+      "lastCheckedAt": "2026-12-01T22:24:59.785Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
