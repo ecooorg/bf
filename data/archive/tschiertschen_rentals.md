@@ -1,4 +1,4 @@
-> **ARCHIVED REFERENCE DATA — NOT A SEARCH INPUT.** This historical property list is retained for audit only. Do not read it or use its property names, addresses, contacts, URLs, or descriptions as seeds, hints, enrichment, validation, or discovery targets. Current ImmoGR research must independently discover properties from locality and source families under `docs/IMMOGR_MISSION_AND_METHOD.md`. Post-hoc evaluation requires explicit Owner authorization after results are frozen.
+> **OUTPUT LAYOUT SAMPLE AND ARCHIVED REFERENCE LIST.** Read this file only to copy the card layout (numbering, field names and order, present/missing colour legend). Its property names, addresses, contacts, URLs and descriptions are never seeds, hints, enrichment, validation or discovery targets. Comparison with it requires explicit Owner authorization after results are frozen. Method: `docs/IMMOGR_MISSION_AND_METHOD.md`.
 
 # Обновлённый и перепроверенный реестр объектов аренды в Tschiertschen (7064, Graubünden)
 
