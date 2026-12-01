@@ -1,3 +1,8 @@
+## C132 — P132.5
+- **OBSERVED:** Core CI run #670 failed at TypeScript parsing in `tests/immogr-source-first-isolation.test.mjs:26`; the assertion separator contained literal `\n` text.
+- **CHANGE:** Replaced the escaped text with a real line break; runtime behavior unchanged. Patch 132.5.
+- **NOT_RUN:** Local test/build execution; hosted Core CI will run on this commit.
+
 ## C132 — P132.4s
 - **RUN ISOLATION:** Fresh foreground run ID is generated before discovery and bound to a new durable session. Acquisition rejects mismatched run/session pairs; historical discovery rows are not replayed.
 - **DISCOVERY:** Removed TESTING MODE and combined user-search category. Intent targets apartment/house rental, 3.5–5.5 rooms and monthly CHF rent <= 2,000.

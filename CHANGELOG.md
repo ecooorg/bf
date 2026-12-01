@@ -1,3 +1,6 @@
+## C132 — P132.5: repair source-first isolation test syntax
+- Replace the literal escaped newline between assertions with a real line break; restore TypeScript parsing and Core CI execution.
+
 ## C132 — P132.4z: migrate legacy GitHub archives into retained folders
 - Convert valid previous flat run JSON files to timestamped result/log folders, then enforce the 30-run limit in the same archive commit.
 - Retain unparseable legacy archives locally instead of deleting them.
