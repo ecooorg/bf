@@ -1219,6 +1219,18 @@
       "lastCheckedAt": "2026-12-01T21:51:45.377Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9dbca6ac5280dd84",
+      "localityId": "tschiertschen",
+      "name": "Gäste-ABC&nbsp;als PDF herunterladen",
+      "canonicalUrl": "https://www.tschiertschen.ch/sites/tschiertschen/files/2025-12/Ga%CC%88ste-ABC%20Tschiertschen.pdf",
+      "canonicalDomain": "www.tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:52:24.371Z",
+      "lastCheckedAt": "2026-12-01T21:52:24.371Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -1622,10 +1622,15 @@
       "title": "Gäste-ABC&nbsp;als PDF herunterladen",
       "url": "https://www.tschiertschen.ch/sites/tschiertschen/files/2025-12/Ga%CC%88ste-ABC%20Tschiertschen.pdf",
       "period": "Discovered as a linked public archive/document from Official Tschiertschen brochure index",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.tschiertschen.ch/de/service/information/broschueren"
+      "discoveredFrom": "https://www.tschiertschen.ch/de/service/information/broschueren",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:52:24.371Z",
+      "finalUrl": "https://www.tschiertschen.ch/sites/tschiertschen/files/2025-12/Ga%CC%88ste-ABC%20Tschiertschen.pdf",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:52:24.371Z"
     },
     {
       "recordId": "seed-tschiertschen-commons_image_discovery",
@@ -8173,6 +8178,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=type"
+    },
+    {
+      "recordId": "src-c20d08a81140971c",
+      "sourceId": "src-c20d08a81140971c",
+      "locality": "tschiertschen",
+      "family": "municipal_and_tourism_archives",
+      "title": "PDF embedded link",
+      "url": "https://tschiertschen.graubuenden.ch/de/www.churtourismus.ch",
+      "period": "Discovered as a linked public archive/document from Gäste-ABC&nbsp;als PDF herunterladen",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.tschiertschen.ch/sites/tschiertschen/files/2025-12/Ga%CC%88ste-ABC%20Tschiertschen.pdf"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -8193,7 +8211,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:52:14.377Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:52:24.371Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
