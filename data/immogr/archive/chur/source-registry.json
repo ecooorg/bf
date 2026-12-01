@@ -167,6 +167,18 @@
       "lastCheckedAt": "2026-12-01T21:42:05.882Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-13b85ab2843c8e35",
+      "localityId": "chur",
+      "name": "Fotoalben",
+      "canonicalUrl": "https://www.chur.ch/index.php/fotoalbum",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:43:03.802Z",
+      "lastCheckedAt": "2026-12-01T21:43:03.802Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
