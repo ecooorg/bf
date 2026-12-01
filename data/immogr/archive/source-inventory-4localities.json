@@ -6934,10 +6934,15 @@
       "title": "Leitfaden Beschaffungswesen",
       "url": "https://www.chur.ch/index.php/politikgemeinderat/95341",
       "period": "Discovered as a linked public archive/document from Archiv",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/archiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/archiv",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:57:33.487Z",
+      "finalUrl": "https://www.chur.ch/index.php/politikgemeinderat/95341",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:57:33.487Z"
     },
     {
       "recordId": "src-08c663db15327b2a",
@@ -58801,7 +58806,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:57:23.971Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:57:33.487Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
