@@ -1,0 +1,190 @@
+Arosa 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Arosa 
+
+ Arosa: Churwalden - Tschiertschen - Schanfigg
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Arosa : Churwalden - Tschiertschen - Schanfigg - Wabern , [2016] 
+
+ 1 Karte : farbig ; 48 x 70 cm, gefaltet 19 x 13 cm 
+
+ Solothurn, Zentralbibliothek , ZBS GB 326/1196 F 
+
+ Bern, UB Speichermagazin , BeM KAF 155 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1196 Ed 2016 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1196:2016 ( Plano )
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991124172699705501 
+
+ 005 
+ 20231219121656.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 201011t20162016sz |||||| | | ||ger d 
+
+ 020 
+
+ |a  9783302011967 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0093201 
+ |e  E0094602 
+ |f  N0465240 
+ |g  N0464556 
+
+ 035 
+
+ |a  (swissbib)225935767-41slsp_network 
+
+ 035 
+
+ |a  225935767 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)006658433DSV01 
+
+ 035 
+
+ |a  (NEBIS)010778866EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991124172699705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9966584330105504 
+ |9  (41SLSP_UBS)9966584330105504 
+
+ 035 
+
+ |a  (41SLSP_UZB)990107788660205508 
+ |9  (41SLSP_UZB)990107788660205508 
+
+ 035 
+
+ |a  (41SLSP_UBE)99116739717505511 
+ |9  (41SLSP_UBE)99116739717505511 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9966584330105528 
+ |9  (41SLSP_ZBS)9966584330105528 
+
+ 040 
+
+ |a  SzZuIDS NEBIS 
+ |b  ger 
+ |e  rda 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  gg 
+ |2  SzZuIDS BS/BE 
+
+ 082 
+ 1 
+ 4 
+
+ |a  910 
+ |2  15 
+
+ 082 
+ 1 
+ 4 
+
+ |a  914.94 
+ |2  15 
+
+ 110 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |0  (DE-588)1084574-4 
+ |e  Kartograf 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Arosa 
+ |b  Churwalden - Tschiertschen - Schanfigg 
+
