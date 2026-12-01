@@ -1751,6 +1751,18 @@
       "lastCheckedAt": "2026-12-01T23:31:00.976Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d519b12208267f70",
+      "localityId": "praden",
+      "name": "Meisterschaft aller Handwerke und Gewerbe 25",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:editor=Meisterschaft%20aller%20Handwerke%20und%20Gewerbe",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:31:44.471Z",
+      "lastCheckedAt": "2026-12-01T23:31:44.471Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

@@ -12017,10 +12017,15 @@
       "title": "Meisterschaft aller Handwerke und Gewerbe 25",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:editor=Meisterschaft%20aller%20Handwerke%20und%20Gewerbe",
       "period": "Discovered as a linked public archive/document from Rubrik 184",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:31:44.471Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:editor=Meisterschaft%20aller%20Handwerke%20und%20Gewerbe",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:31:44.471Z"
     },
     {
       "recordId": "src-92f7e34952f67392",
@@ -47956,6 +47961,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:journal=rad-001"
+    },
+    {
+      "recordId": "src-0c7ec26a04dd7d15",
+      "sourceId": "src-0c7ec26a04dd7d15",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=praden&f:editor=Meisterschaft+aller+Handwerke+und+Gewerbe&lang=de",
+      "period": "Discovered as a linked public archive/document from Meisterschaft aller Handwerke und Gewerbe 25",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:editor=Meisterschaft%20aller%20Handwerke%20und%20Gewerbe"
+    },
+    {
+      "recordId": "src-99e0873ab04e301c",
+      "sourceId": "src-99e0873ab04e301c",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=praden&f:editor=Meisterschaft+aller+Handwerke+und+Gewerbe&lang=fr",
+      "period": "Discovered as a linked public archive/document from Meisterschaft aller Handwerke und Gewerbe 25",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:editor=Meisterschaft%20aller%20Handwerke%20und%20Gewerbe"
+    },
+    {
+      "recordId": "src-4448005e933af319",
+      "sourceId": "src-4448005e933af319",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=praden&f:editor=Meisterschaft+aller+Handwerke+und+Gewerbe&lang=en",
+      "period": "Discovered as a linked public archive/document from Meisterschaft aller Handwerke und Gewerbe 25",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:editor=Meisterschaft%20aller%20Handwerke%20und%20Gewerbe"
+    },
+    {
+      "recordId": "src-6b3880a88d3094d9",
+      "sourceId": "src-6b3880a88d3094d9",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Typ Rubrik",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:editor=Meisterschaft%20aller%20Handwerke%20und%20Gewerbe",
+      "period": "Discovered as a linked public archive/document from Meisterschaft aller Handwerke und Gewerbe 25",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:editor=Meisterschaft%20aller%20Handwerke%20und%20Gewerbe"
+    },
+    {
+      "recordId": "src-601dd35505aaa47a",
+      "sourceId": "src-601dd35505aaa47a",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Künste, Architektur 25",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=arts,%20architecture&f:type=Group&f:editor=Meisterschaft%20aller%20Handwerke%20und%20Gewerbe",
+      "period": "Discovered as a linked public archive/document from Meisterschaft aller Handwerke und Gewerbe 25",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:editor=Meisterschaft%20aller%20Handwerke%20und%20Gewerbe"
+    },
+    {
+      "recordId": "src-499fdd3fbb76f413",
+      "sourceId": "src-499fdd3fbb76f413",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "2",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:editor=Meisterschaft%20aller%20Handwerke%20und%20Gewerbe&page=2",
+      "period": "Discovered as a linked public archive/document from Meisterschaft aller Handwerke und Gewerbe 25",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:editor=Meisterschaft%20aller%20Handwerke%20und%20Gewerbe"
+    },
+    {
+      "recordId": "src-c84a9fcf8336459b",
+      "sourceId": "src-c84a9fcf8336459b",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "3",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:editor=Meisterschaft%20aller%20Handwerke%20und%20Gewerbe&page=3",
+      "period": "Discovered as a linked public archive/document from Meisterschaft aller Handwerke und Gewerbe 25",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:editor=Meisterschaft%20aller%20Handwerke%20und%20Gewerbe"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -47976,7 +48072,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T23:31:34.478Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T23:31:44.471Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
