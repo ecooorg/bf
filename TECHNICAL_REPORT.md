@@ -1,3 +1,11 @@
+## P132.8h — Complete FN XXII Schmidli Tschiertschen subset indexed (2026-12-01)
+
+- **SOURCE:** Public 23-page State Archive PDF `FN_XXII_Schmidli.pdf`, Fotoarchiv Josef Schmidli (1889–1973), processed by Elisabeth Bantli (2010). Pages 13–18 enumerate signatures FN XXII/001–131, all explicitly catalogued as Tschiertschen photographs. Most are ca. 1953; selected views are dated 03.10.1939.
+- **CAPTURE:** Added `catalogues/fn-xxii-schmidli-tschiertschen-items.json` with all 131 item signatures and descriptions. Topics include village panoramas, church/street scenes, Hotel Jäger, Hotel Alpina, Gasthaus Central, Pension Brüesch/Gürgaletsch, Pension Erika, Alp Farur, Ochsenalp, maiensäss, barns, winter landscapes and garden restaurants. No image binaries copied or OCR performed; rights are marked internal, reproduction reserved by State Archive.
+- **CURRENT COUNTS:** 69 four-locality source leads — Tschiertschen 40, Praden 9, Passugg 8, Chur 12. Tschiertschen archive: 52 documents, 49 source records, 214 structured entries (52 N10 Hurler + 131 FN XXII + other structured entries). Aggregate working-tree size 266,729 bytes (0.254 MiB), below the 500,000,000-byte cap.
+- **RUNTIME:** Collector code SHA `27e2ac8` is live; Core CI passed. First scheduled visit returned health 200 and processed the first Tschiertschen lead, which was moved to manual review after Render received HTTP 403 on both the SWA item page and IIIF fallback. Metadata is retained manually. Subsequent KeepAlive cycles continue at 10–12 minutes.
+- **VERSION:** Package metadata synchronized to 132.8h; no runtime code change.
+
 ## P132.8g — Tschiertschen historical research source expansion (2026-12-01)
 
 - **NEW SOURCES:** Added e-periodica records for Chr. Tarnuzzer's 1924 article on Güdaspitz and Tschiertschen's alpine landscape; a 1983 scholarly social-history study of Tschiertschen and Valzeina marriage networks (1850–1970); a 1941 archaeological report of a Hadrian aureus found below the Tschiertschen cemetery; and a 1933 bibliographic notice for the 1929 municipal constitution.

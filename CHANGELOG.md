@@ -1,3 +1,9 @@
+## C132 — P132.8h: Schmidli 131-item photographic catalogue (2026-12-01)
+- Add the complete 131-signature Tschiertschen subset FN XXII/001–131 from the public 23-page Josef Schmidli photo finding aid, with item references, descriptions and dates. Original photographs are not copied; State Archive copyright and internal-use restrictions are recorded.
+- Tschiertschen archive now indexes 52 documents, 49 source records and 214 structured catalogue entries, including 52 N10 Hurler items and 131 FN XXII Schmidli items.
+- Four-locality inventory remains 69 source leads (Tschiertschen 40, Praden 9, Passugg 8, Chur 12). Aggregate working-tree size is 266,729 bytes (0.254 MiB) of 500,000,000 bytes.
+- Update technical/storage reports; synchronize package metadata to 132.8h. No runtime behavior change.
+
 ## C132 — P132.8g: Tschiertschen source-family enrichment (2026-12-01)
 - Add four e-periodica source records: 1924 Güdaspitz/topography article, 1983 Tschiertschen–Valzeina social-history study, 1941 Hadrian aureus archaeological note and bibliographic reference to the 1929 municipal constitution.
 - Current inventory: 69 leads (Tschiertschen 40, Praden 9, Passugg 8, Chur 12). Tschiertschen archive: 51 documents, 49 source records, 83 structured catalogue entries. Aggregate four-locality working tree: 235,875 bytes (0.225 MiB) of 500,000,000 bytes.
