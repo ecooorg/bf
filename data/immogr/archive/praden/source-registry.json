@@ -1055,6 +1055,18 @@
       "lastCheckedAt": "2026-12-01T22:46:12.772Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7e60a41b71991483",
+      "localityId": "praden",
+      "name": "Sprecher, F. 5",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:46:48.571Z",
+      "lastCheckedAt": "2026-12-01T22:46:48.571Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
