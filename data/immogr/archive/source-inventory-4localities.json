@@ -1861,10 +1861,15 @@
       "title": "Wikidata entity search: Passugg",
       "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Passugg%20Graub%C3%BCnden%20history&language=de&limit=20&format=json",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "seedType": "discovery_query"
+      "seedType": "discovery_query",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:31:33.562Z",
+      "lastError": "SOURCE_HTTP_429",
+      "nextAttemptAt": "2026-12-01T21:36:33.612Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "seed-passugg-porta_cultura_discovery",
@@ -2921,7 +2926,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:31:28.911Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:31:33.562Z",
   "updatedAt": "2026-12-01T21:27:54.614Z"
 }
