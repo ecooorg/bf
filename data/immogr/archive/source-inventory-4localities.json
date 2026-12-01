@@ -4280,10 +4280,15 @@
       "title": "Research catalogue: The North Penninic Bündnerschiefer and Flysch of the Prättigau (Swiss Alps) revisited",
       "url": "https://openalex.org/W4393199809",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Passugg",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Passugg%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Passugg%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:56:20.801Z",
+      "finalUrl": "https://openalex.org/works/W4393199809",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-01T21:56:20.801Z"
     },
     {
       "recordId": "src-59b8901479d4c950",
@@ -8737,7 +8742,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:56:14.874Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:56:20.801Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

@@ -335,6 +335,18 @@
       "lastCheckedAt": "2026-12-01T21:55:53.782Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-6bd7275bca7a1b76",
+      "localityId": "passugg",
+      "name": "Research catalogue: The North Penninic Bündnerschiefer and Flysch of the Prättigau (Swiss Alps) revisited",
+      "canonicalUrl": "https://openalex.org/W4393199809",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T21:56:20.801Z",
+      "lastCheckedAt": "2026-12-01T21:56:20.801Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }
