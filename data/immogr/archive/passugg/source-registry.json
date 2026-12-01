@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-01T21:29:01.504Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-1ab71ba6d6896f6c",
+      "localityId": "passugg",
+      "name": "Wikipedia search: Passugg",
+      "canonicalUrl": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Passugg%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json",
+      "canonicalDomain": "de.wikipedia.org",
+      "sourceFamily": "wikipedia_discovery",
+      "firstSeenAt": "2026-12-01T21:31:09.154Z",
+      "lastCheckedAt": "2026-12-01T21:31:09.154Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }

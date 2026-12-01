@@ -1822,16 +1822,21 @@
     },
     {
       "recordId": "seed-passugg-wikipedia_discovery",
-      "sourceId": "seed-passugg-wikipedia_discovery",
+      "sourceId": "src-1ab71ba6d6896f6c",
       "locality": "passugg",
       "family": "wikipedia_discovery",
       "title": "Wikipedia search: Passugg",
       "url": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Passugg%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "seedType": "discovery_query"
+      "seedType": "discovery_query",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:31:09.154Z",
+      "finalUrl": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Passugg%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json",
+      "captureReason": "JSON_SEARCH_NO_RESULTS",
+      "capturedAt": "2026-12-01T21:31:09.154Z"
     },
     {
       "recordId": "seed-passugg-wikidata_discovery",
@@ -2901,7 +2906,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:30:21.663Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:31:09.154Z",
   "updatedAt": "2026-12-01T21:27:54.614Z"
 }
