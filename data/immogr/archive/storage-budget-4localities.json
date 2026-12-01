@@ -16,11 +16,11 @@
     "selectiveOriginals": 180,
     "reserve": 20
   },
-  "enforcement": "automated aggregate byte cap enforced before each archive commit; Git history excluded from working-tree measurement",
+  "enforcement": "automated aggregate byte cap enforced before each archive commit; current working-tree measurement includes the four locality directories, source inventory and budget metadata; Git history excluded",
   "measurement": {
     "measured": true,
-    "bytes": 143424,
-    "measuredAt": "2026-12-01T16:59:39.563Z"
+    "bytes": 143362,
+    "measuredAt": "2026-12-01T16:59:46.545Z"
   },
   "policies": [
     "This cap applies to the four archive folders and their source metadata/text/originals combined.",
