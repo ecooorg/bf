@@ -1727,6 +1727,18 @@
       "lastCheckedAt": "2026-12-01T23:33:22.272Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-29716eb8bdc3b281",
+      "localityId": "passugg",
+      "name": "Killias, E. 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:author=Killias,%20E.",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:34:05.280Z",
+      "lastCheckedAt": "2026-12-01T23:34:05.280Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

@@ -9653,10 +9653,15 @@
       "title": "Killias, E. 3",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:author=Killias,%20E.",
       "period": "Discovered as a linked public archive/document from Anhang 70",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:34:05.280Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:author=Killias,%20E.",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:34:05.280Z"
     },
     {
       "recordId": "src-f46dca72c2c19e12",
@@ -49181,6 +49186,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-cd48b83e6c49a482",
+      "sourceId": "src-cd48b83e6c49a482",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Appendix&q=passugg&f:author=Killias%2C+E.&lang=de",
+      "period": "Discovered as a linked public archive/document from Killias, E. 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:author=Killias,%20E."
+    },
+    {
+      "recordId": "src-1a44014f8da817a0",
+      "sourceId": "src-1a44014f8da817a0",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Appendix&q=passugg&f:author=Killias%2C+E.&lang=fr",
+      "period": "Discovered as a linked public archive/document from Killias, E. 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:author=Killias,%20E."
+    },
+    {
+      "recordId": "src-77016bfa74bc9bbd",
+      "sourceId": "src-77016bfa74bc9bbd",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Appendix&q=passugg&f:author=Killias%2C+E.&lang=en",
+      "period": "Discovered as a linked public archive/document from Killias, E. 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:author=Killias,%20E."
+    },
+    {
+      "recordId": "src-b670c986b6b9ec5b",
+      "sourceId": "src-b670c986b6b9ec5b",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Typ Anhang",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Killias,%20E.",
+      "period": "Discovered as a linked public archive/document from Killias, E. 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:author=Killias,%20E."
+    },
+    {
+      "recordId": "src-6efc0dbfd466ecf7",
+      "sourceId": "src-6efc0dbfd466ecf7",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Naturforschende Gesellschaft Graubünden 3",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:author=Killias,%20E.&f:editor=Naturforschende%20Gesellschaft%20Graub%C3%BCnden",
+      "period": "Discovered as a linked public archive/document from Killias, E. 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:author=Killias,%20E."
+    },
+    {
+      "recordId": "src-cac05db82d9d41d3",
+      "sourceId": "src-cac05db82d9d41d3",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Naturwissenschaften 3",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:type=Appendix&f:author=Killias,%20E.",
+      "period": "Discovered as a linked public archive/document from Killias, E. 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:author=Killias,%20E."
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -49201,7 +49284,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T23:33:55.672Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T23:34:05.280Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
