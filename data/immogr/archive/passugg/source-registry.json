@@ -299,6 +299,18 @@
       "lastCheckedAt": "2026-12-01T21:52:44.776Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7d85ae7fed5d643d",
+      "localityId": "passugg",
+      "name": "Research catalogue: Italian: The Italian language in education in Switzerland",
+      "canonicalUrl": "https://openalex.org/W3011414346",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T21:53:18.976Z",
+      "lastCheckedAt": "2026-12-01T21:53:18.976Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

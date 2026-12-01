@@ -4182,10 +4182,15 @@
       "title": "Research catalogue: Italian: The Italian language in education in Switzerland",
       "url": "https://openalex.org/W3011414346",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Passugg",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Passugg%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Passugg%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:53:18.976Z",
+      "finalUrl": "https://openalex.org/works/W3011414346",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:53:18.976Z"
     },
     {
       "recordId": "src-d19663d9ae916c1d",
@@ -8593,6 +8598,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Praden&type=AllFields&limit=50"
+    },
+    {
+      "recordId": "src-1fe2d5babc9bda27",
+      "sourceId": "src-1fe2d5babc9bda27",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "Data Archiving and Networked Services (DANS)",
+      "url": "https://openalex.org/sources/S4306401843",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Italian: The Italian language in education in Switzerland",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W3011414346"
+    },
+    {
+      "recordId": "src-58c9fee61c90142e",
+      "sourceId": "src-58c9fee61c90142e",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "Search",
+      "url": "https://openalex.org",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Italian: The Italian language in education in Switzerland",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W3011414346"
+    },
+    {
+      "recordId": "src-45d9f6e0752aafcc",
+      "sourceId": "src-45d9f6e0752aafcc",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "Data snapshot",
+      "url": "https://developers.openalex.org/download/overview",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Italian: The Italian language in education in Switzerland",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W3011414346"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -8613,7 +8657,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:53:10.274Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:53:18.976Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
