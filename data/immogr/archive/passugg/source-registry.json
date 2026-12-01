@@ -419,6 +419,18 @@
       "lastCheckedAt": "2026-12-01T22:04:39.673Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5020d34af448d12b",
+      "localityId": "passugg",
+      "name": "Passugg: Kurhaus Passugg 1945-1945 Dossier=File Basel, Schweiz. Wirtschaftsarchiv , SWA PA 554 B 685 ( Band-Nr. 104 (Aktenzeichen 323/1) )",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170523174905501?sid=268670759",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T22:07:55.271Z",
+      "lastCheckedAt": "2026-12-01T22:07:55.271Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
