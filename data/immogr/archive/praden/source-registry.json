@@ -1835,6 +1835,18 @@
       "lastCheckedAt": "2026-12-01T23:36:03.982Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-90545484d584d64a",
+      "localityId": "praden",
+      "name": "Bibliographia scientiae naturalis Helvetica : das Schrifttum zur schweizerischen Landeskunde aus den Bereichen der Naturwissenschaften, der Geographie, der Tech",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:journal=bib-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:37:06.271Z",
+      "lastCheckedAt": "2026-12-01T23:37:06.271Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
