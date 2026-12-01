@@ -17008,10 +17008,15 @@
       "title": "Annalas da la Societad Retorumantscha 7",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=ann-001",
       "period": "Discovered as a linked public archive/document from Register 65",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:53:07.378Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=ann-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:53:07.378Z"
     },
     {
       "recordId": "src-9620b095762e79be",
@@ -56766,6 +56771,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizer%20Hotelier-Verein&f:journal=htr-001"
+    },
+    {
+      "recordId": "src-fb63dbff2e8976b3",
+      "sourceId": "src-fb63dbff2e8976b3",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=tschiertschen&lang=de&f:journal=ann-001",
+      "period": "Discovered as a linked public archive/document from Annalas da la Societad Retorumantscha 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=ann-001"
+    },
+    {
+      "recordId": "src-5c51b7dd90b5a309",
+      "sourceId": "src-5c51b7dd90b5a309",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=tschiertschen&lang=fr&f:journal=ann-001",
+      "period": "Discovered as a linked public archive/document from Annalas da la Societad Retorumantscha 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=ann-001"
+    },
+    {
+      "recordId": "src-918c391677938078",
+      "sourceId": "src-918c391677938078",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=tschiertschen&lang=en&f:journal=ann-001",
+      "period": "Discovered as a linked public archive/document from Annalas da la Societad Retorumantscha 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=ann-001"
+    },
+    {
+      "recordId": "src-d104999b81ffa541",
+      "sourceId": "src-d104999b81ffa541",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Typ Register",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=ann-001",
+      "period": "Discovered as a linked public archive/document from Annalas da la Societad Retorumantscha 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=ann-001"
+    },
+    {
+      "recordId": "src-ca65d3aed728bb81",
+      "sourceId": "src-ca65d3aed728bb81",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Societad Retorumantscha 7",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:editor=Societad%20Retorumantscha&f:journal=ann-001",
+      "period": "Discovered as a linked public archive/document from Annalas da la Societad Retorumantscha 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=ann-001"
+    },
+    {
+      "recordId": "src-f607b5ff8dec3f6a",
+      "sourceId": "src-f607b5ff8dec3f6a",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Sprache 7",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=language&f:type=Index&f:journal=ann-001",
+      "period": "Discovered as a linked public archive/document from Annalas da la Societad Retorumantscha 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=ann-001"
+    },
+    {
+      "recordId": "src-306ab649726ddc6c",
+      "sourceId": "src-306ab649726ddc6c",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Literatur 7",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=literature&f:type=Index&f:journal=ann-001",
+      "period": "Discovered as a linked public archive/document from Annalas da la Societad Retorumantscha 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=ann-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -56786,7 +56882,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T23:52:56.880Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T23:53:07.378Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
