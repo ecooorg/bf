@@ -2099,6 +2099,18 @@
       "lastCheckedAt": "2026-12-01T23:58:01.679Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0ff630ce7faec278",
+      "localityId": "passugg",
+      "name": "Vertrag (?) 1. Jahrhundert Ägypten Basel, Universitätsbibliothek , UBH P.Bas. 32",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522732005501?sid=268671537",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T23:58:40.277Z",
+      "lastCheckedAt": "2026-12-01T23:58:40.277Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
