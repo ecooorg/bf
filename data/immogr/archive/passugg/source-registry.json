@@ -731,6 +731,18 @@
       "lastCheckedAt": "2026-12-01T22:28:42.478Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6549c1834b2f526b",
+      "localityId": "passugg",
+      "name": "Prospekt &quot;Tagesschule Passugg &quot;",
+      "canonicalUrl": "https://www.e-periodica.ch/view/jbl-002/2002/64/400",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:29:13.679Z",
+      "lastCheckedAt": "2026-12-01T22:29:13.679Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
