@@ -51,7 +51,7 @@ export function extractIIIFManifest(manifest:any):{title:string;text:string;page
 }
 export function decodeArchiveHtmlAttribute(value:string):string{return value.replace(/&amp;/gi,'&').replace(/&#0*38;/gi,'&').replace(/&#x0*26;/gi,'&');}
 export function normalizeArchiveDiscoveredLinks(links:Array<{url:string;label:string;rightsReview?:string}>,baseUrl:string):Array<{url:string;label:string;rightsReview?:string}> {
-  const seen=new Set<string>();const result:Array<{url:string;label:string;rightsReview?:string}>[]=[];
+  const seen=new Set<string>();const result:Array<{url:string;label:string;rightsReview?:string}> = [];
   for(const link of links||[]){try{const target=new URL(decodeArchiveHtmlAttribute(link.url),baseUrl);target.hash='';const url=target.toString();if(!seen.has(url)){seen.add(url);result.push({url,label:link.label||url,...(link.rightsReview?{rightsReview:link.rightsReview}:{})});}}catch{}}
   return result;
 }
