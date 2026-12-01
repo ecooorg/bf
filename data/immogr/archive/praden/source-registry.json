@@ -1991,6 +1991,18 @@
       "lastCheckedAt": "2026-12-01T23:46:10.972Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ec21ad23468661d5",
+      "localityId": "praden",
+      "name": "Veröffentlichungen des Geobotanischen Institutes Rübel in Zürich 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Chapter&f:journal=gbi-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:46:55.075Z",
+      "lastCheckedAt": "2026-12-01T23:46:55.075Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
