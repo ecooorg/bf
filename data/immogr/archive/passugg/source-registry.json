@@ -707,6 +707,18 @@
       "lastCheckedAt": "2026-12-01T22:27:38.083Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-86b5cd6ce3971738",
+      "localityId": "passugg",
+      "name": "Naturwissenschaften 125",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:28:08.076Z",
+      "lastCheckedAt": "2026-12-01T22:28:08.076Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
