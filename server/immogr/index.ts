@@ -6,6 +6,7 @@ import { getPool } from '../database.ts';
 import { recordApplicationLog } from '../projectDiagnostics.ts';
 import { IMMOGR_LOCALITIES, isImmoGRGroupMode, localitiesForMode } from './localities.ts';
 import { crawlRegisteredSources, type RegisteredTarget } from './source-first.ts';
+import { buildHistoricalSourceDiscoverySeeds, createImmoGRLocalityProfile } from './locality-profile.ts';
 import { compareSourceCardsToBenchmark } from './benchmark-compare.ts';
 import { persistImmoGRRun, persistImmoGRRunToGitHub, readLatestImmoGRRun, readLatestImmoGRRunFromGitHub } from './run-diagnostics.ts';
 type ImmoGRDependencies = { appAuthEnabled?: boolean; authenticated?: (req: any) => boolean };
@@ -206,6 +207,15 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     res.setHeader('Cache-Control', 'no-store');
     try {
       const seeds: Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}> = [];
+      // Generate independent historical/local discovery queries from the selected locality.
+      // No existing property lists, benchmark names, portal inventories or saved cards are used.
+      const profile = createImmoGRLocalityProfile(locality, {
+        excludedLocalities: IMMOGR_LOCALITIES.filter(item => item.id !== localityId).map(item => item.name),
+        researchStartYear: localityId === 'tschiertschen' ? 2006 : new Date().getFullYear() - 20,
+        researchEndYear: new Date().getFullYear(),
+      });
+      seeds.push(...buildHistoricalSourceDiscoverySeeds(profile));
+      const runtimeSeeds: RegisteredTarget[] = seeds.map|'pdf'}> = [];
       // The Tschiertschen catalogue registry remains a locality-specific source collection.
       if (localityId === 'tschiertschen') {
         const seedPath = path.resolve(process.cwd(), 'config/immogr/tschiertschen-source-seeds.json');
