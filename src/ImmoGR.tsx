@@ -139,7 +139,7 @@ export default function ImmoGR() {
             {savedCards.map(card => <article key={card.localityId + ':' + card.id} style={cardStyle}>
               <h3 style={{ fontSize: 15, lineHeight: 1.25, margin: '0 0 5px', overflowWrap: 'anywhere' }}><a href={card.url} target="_blank" rel="noopener noreferrer" style={{ color: '#f1f6ff', textDecoration: 'none' }}>{card.title}</a></h3>
               <div style={{ marginBottom: 4 }}><span style={chipStyle}>{card.locality || localityName}</span><span style={chipStyle}>{card.priceText || 'Цена не указана'}</span><span style={chipStyle}>{card.rooms == null ? 'Комнаты —' : card.rooms + ' Zimmer'}</span></div>
-              {card.excerpt && <p style={{ color: '#b9cadb', fontSize: 12, lineHeight: 1.35, margin: '3px 0 6px' }}>{card.excerpt.replace(/\\s+/g,' ').slice(0,240)}{card.excerpt.length > 240 ? '…' : ''}</p>}
+              {card.excerpt && <p style={{ color: '#b9cadb', fontSize: 12, lineHeight: 1.35, margin: '3px 0 6px' }}>{card.excerpt.replace(/\s+/g,' ').slice(0,240)}{card.excerpt.length > 240 ? '…' : ''}</p>}
               <div style={{ fontSize: 10, color: '#8199b2' }}>Сохранена: {new Date(card.firstSavedAt).toLocaleDateString()} · Последняя проверка: {new Date(card.lastSeenAt).toLocaleDateString()}</div>
             </article>)}
           </div>}
