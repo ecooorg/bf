@@ -1787,16 +1787,21 @@
     },
     {
       "recordId": "seed-passugg-commons_image_discovery",
-      "sourceId": "seed-passugg-commons_image_discovery",
+      "sourceId": "src-4f5e8009262009b3",
       "locality": "passugg",
       "family": "commons_image_discovery",
       "title": "Wikimedia Commons media search: Passugg",
       "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Passugg%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "seedType": "discovery_query"
+      "seedType": "discovery_query",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:29:01.504Z",
+      "finalUrl": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Passugg%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
+      "captureReason": "JSON_SEARCH_NO_RESULTS",
+      "capturedAt": "2026-12-01T21:29:01.504Z"
     },
     {
       "recordId": "seed-passugg-wikipedia_discovery",
@@ -2879,7 +2884,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:28:53.464Z",
-  "updatedAt": "2026-12-01T21:29:01.216Z"
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:29:01.504Z",
+  "updatedAt": "2026-12-01T21:27:54.614Z"
 }

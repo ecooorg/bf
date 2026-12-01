@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:24:22.104Z",
-  "updatedAt": "2026-12-01T21:27:44.170Z",
+  "updatedAt": "2026-12-01T21:29:01.504Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -27,11 +27,19 @@
       "status": "partially_collected",
       "sourceCount": 1,
       "documentCount": 1
+    },
+    {
+      "id": "commons_image_discovery",
+      "label": "commons_image_discovery",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
     }
   ],
   "totals": {
-    "sources": 3,
-    "documents": 3,
+    "sources": 4,
+    "documents": 4,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0

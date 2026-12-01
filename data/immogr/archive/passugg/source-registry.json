@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-01T21:27:44.170Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4f5e8009262009b3",
+      "localityId": "passugg",
+      "name": "Wikimedia Commons media search: Passugg",
+      "canonicalUrl": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Passugg%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
+      "canonicalDomain": "commons.wikimedia.org",
+      "sourceFamily": "commons_image_discovery",
+      "firstSeenAt": "2026-12-01T21:29:01.504Z",
+      "lastCheckedAt": "2026-12-01T21:29:01.504Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }
