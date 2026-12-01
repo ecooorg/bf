@@ -161,7 +161,7 @@ export default function ImmoGR() {
             </article>;
           })}
         </div>
-      </section>
+      </section>}
       {cards.length > 0 && <div data-testid="immogr-candidate-cards" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,330px),1fr))', gap: 8, alignItems: 'start' }}>
         {cards.map(card => <article key={card.id} style={cardStyle}>
           <h3 style={{ fontSize: 15, lineHeight: 1.25, margin: '0 0 5px', overflowWrap: 'anywhere' }}>
