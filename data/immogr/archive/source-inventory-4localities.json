@@ -3077,17 +3077,22 @@
     },
     {
       "recordId": "src-4b200ec0-117a549b",
-      "sourceId": "src-4b200ec0-117a549b",
+      "sourceId": "src-683030f9c2cc561e",
       "locality": "praden",
       "family": "memobase_audiovisual_discovery",
       "title": "Memobase CC0 audiovisual heritage search: Praden",
       "url": "https://api.memobase.ch/record/search?q=Praden&size=20",
       "period": "Public archive/bibliographic search",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "CC0",
       "seedType": "discovery_query",
-      "discoveredFrom": "Expanded public Swiss heritage catalogue coverage"
+      "discoveredFrom": "Expanded public Swiss heritage catalogue coverage",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:52:36.671Z",
+      "finalUrl": "https://api.memobase.ch/record/search?q=Praden&size=20",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:52:36.671Z"
     },
     {
       "recordId": "src-fedd7f495b78daec",
@@ -8211,7 +8216,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:52:24.371Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:52:36.671Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

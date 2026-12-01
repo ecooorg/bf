@@ -275,6 +275,18 @@
       "lastCheckedAt": "2026-12-01T21:51:57.691Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-683030f9c2cc561e",
+      "localityId": "praden",
+      "name": "Memobase CC0 audiovisual heritage search: Praden",
+      "canonicalUrl": "https://api.memobase.ch/record/search?q=Praden&size=20",
+      "canonicalDomain": "api.memobase.ch",
+      "sourceFamily": "memobase_audiovisual_discovery",
+      "firstSeenAt": "2026-12-01T21:52:36.671Z",
+      "lastCheckedAt": "2026-12-01T21:52:36.671Z",
+      "rightsStatus": "CC0",
+      "status": "captured_text"
     }
   ]
 }
