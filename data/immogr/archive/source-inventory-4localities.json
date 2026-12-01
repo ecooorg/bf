@@ -419,9 +419,15 @@
       "title": "Official Chur history/Archive pearls/maps index",
       "url": "https://www.chur.ch/geschichtechur",
       "period": "Links historic maps, archive pearls, postcards and street-name history; page link inventory pending.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-36cf0d10440077b3",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:23:03.286Z",
+      "finalUrl": "https://www.chur.ch/geschichtechur",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:23:03.286Z"
     },
     {
       "recordId": "chur-0",
@@ -2333,6 +2339,84 @@
       "rightsReview": "pending",
       "seedType": "discovery_query",
       "discoveredFrom": "owner-authorized expanded archive discovery"
+    },
+    {
+      "recordId": "src-02b4fdeb34d541cc",
+      "sourceId": "src-02b4fdeb34d541cc",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "Chur - die älteste Stadt der Schweiz",
+      "url": "https://www.chur.ch/geschichtechur/65665",
+      "period": "Discovered as a linked public archive/document from Official Chur history/Archive pearls/maps index",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/geschichtechur"
+    },
+    {
+      "recordId": "src-70a2ecb48b2fb913",
+      "sourceId": "src-70a2ecb48b2fb913",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "Fotos Stadtarchiv Chur",
+      "url": "https://www.chur.ch/geschichtechur/85609",
+      "period": "Discovered as a linked public archive/document from Official Chur history/Archive pearls/maps index",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/geschichtechur"
+    },
+    {
+      "recordId": "src-b5cd88f6c632618e",
+      "sourceId": "src-b5cd88f6c632618e",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "Historische Aufarbeitung",
+      "url": "https://www.chur.ch/geschichtechur/91847",
+      "period": "Discovered as a linked public archive/document from Official Chur history/Archive pearls/maps index",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/geschichtechur"
+    },
+    {
+      "recordId": "src-0dc95c41377928a4",
+      "sourceId": "src-0dc95c41377928a4",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "Postkarten-Set",
+      "url": "https://www.chur.ch/geschichtechur/73783",
+      "period": "Discovered as a linked public archive/document from Official Chur history/Archive pearls/maps index",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/geschichtechur"
+    },
+    {
+      "recordId": "src-fbd60640d16d45ea",
+      "sourceId": "src-fbd60640d16d45ea",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "Historische Stadtpläne",
+      "url": "https://www.chur.ch/geschichtechur/65677",
+      "period": "Discovered as a linked public archive/document from Official Chur history/Archive pearls/maps index",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/geschichtechur"
+    },
+    {
+      "recordId": "src-e289d9dbfa034198",
+      "sourceId": "src-e289d9dbfa034198",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "Strassennamen und ihre Geschichte",
+      "url": "https://www.chur.ch/geschichtechur/65671",
+      "period": "Discovered as a linked public archive/document from Official Chur history/Archive pearls/maps index",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/geschichtechur"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -2353,7 +2437,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T21:22:57.724Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T21:23:03.286Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }
