@@ -6799,10 +6799,15 @@
       "title": "Gemeinderatsgeschäfte",
       "url": "https://www.chur.ch/index.php/politikstadtrat/78250",
       "period": "Discovered as a linked public archive/document from Archiv",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/archiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/archiv",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T23:34:56.583Z",
+      "lastError": "The operation was aborted due to timeout",
+      "nextAttemptAt": "2026-12-01T23:40:05.672Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-7be6fee66a5cf973",
@@ -49572,7 +49577,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:34:47.971Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:34:56.583Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
