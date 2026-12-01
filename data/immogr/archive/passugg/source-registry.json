@@ -1547,6 +1547,18 @@
       "lastCheckedAt": "2026-12-01T23:21:40.171Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bdf00556ac82d8d5",
+      "localityId": "passugg",
+      "name": "Zeige 33 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&expand=journal",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:22:18.283Z",
+      "lastCheckedAt": "2026-12-01T23:22:18.283Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
