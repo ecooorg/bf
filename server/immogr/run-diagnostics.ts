@@ -218,7 +218,7 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
   }
   const savedMerge=mergeSavedCardBatch(savedRegistry,compact.cards||[],{localityId:compact.localityId,runId:compact.runId,completedAt:compact.completedAt});
   savedRegistry=savedMerge.cards;
-  const savedRegistryJson=JSON.stringify({schemaVersion:1,updatedAt:compact.completedAt,count:savedRegistry.length,limitReached:savedMerge.limitReached,cards:savedRegistry},null,2)+'\\n';
+  const savedRegistryJson=JSON.stringify({schemaVersion:1,updatedAt:compact.completedAt,count:savedRegistry.length,limitReached:savedMerge.limitReached,cards:savedRegistry},null,2)+'\n';
   const writes:Array<{path:string;content:string}>=[
    {path:currentPath+'/result.json',content:JSON.stringify(compact,null,2)+'\n'},
    {path:currentPath+'/diagnostic.log',content:diagnosticLog(compact)},
