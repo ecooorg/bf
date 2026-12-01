@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:24:22.104Z",
-  "updatedAt": "2026-12-01T21:42:22.578Z",
+  "updatedAt": "2026-12-01T21:42:55.913Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -91,11 +91,19 @@
       "status": "partially_collected",
       "sourceCount": 1,
       "documentCount": 1
+    },
+    {
+      "id": "swisscollections_bibliographic_discovery",
+      "label": "swisscollections_bibliographic_discovery",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
     }
   ],
   "totals": {
-    "sources": 11,
-    "documents": 11,
+    "sources": 12,
+    "documents": 12,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0

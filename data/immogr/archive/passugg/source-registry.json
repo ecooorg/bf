@@ -131,6 +131,18 @@
       "lastCheckedAt": "2026-12-01T21:42:22.578Z",
       "rightsStatus": "CC0",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-21210540d5a6013f",
+      "localityId": "passugg",
+      "name": "Swisscollections national library/archive catalogue search: Passugg",
+      "canonicalUrl": "https://swisscollections.ch/Search/Results?lookfor=Passugg&type=AllFields&limit=50",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T21:42:55.913Z",
+      "lastCheckedAt": "2026-12-01T21:42:55.913Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
