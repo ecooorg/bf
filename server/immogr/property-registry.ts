@@ -24,7 +24,7 @@ export type PropertyIdentityCandidate = {
 function normalize(value: string, stripLocality = false): string {
   return String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLocaleLowerCase('de-CH')
     .replace(/\b(?:ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|maien[sä]ss|apartment|appartement|holiday home|holiday apartment|vacation rental)\b/gi, ' ')
-    .replace(/\b(?:tschiertschen|praden)\b/gi, ' ').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
+    .replace(stripLocality ? /\b(?:tschiertschen|praden)\b/gi : /$^/, ' ').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
 }
 
 export function buildPropertyKey(title: string, locality: string): string {
