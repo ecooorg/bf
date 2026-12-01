@@ -1459,6 +1459,18 @@
       "lastCheckedAt": "2026-12-01T22:14:16.672Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8a9da365788a6ab0",
+      "localityId": "tschiertschen",
+      "name": "Register 65",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-01T22:14:48.635Z",
+      "lastCheckedAt": "2026-12-01T22:14:48.635Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
