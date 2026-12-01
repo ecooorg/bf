@@ -1099,6 +1099,18 @@
       "lastCheckedAt": "2026-12-01T21:31:21.170Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-afec29d9cfb228f6",
+      "localityId": "tschiertschen",
+      "name": "Roman aureus of Hadrian found below Tschiertschen cemetery (1941 report)",
+      "canonicalUrl": "https://www.e-periodica.ch/cntmng?pid=jas-002%3A1940%3A32%3A%3A338#page=38",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "archaeology_and_historical_findings",
+      "firstSeenAt": "2026-12-01T21:31:42.932Z",
+      "lastCheckedAt": "2026-12-01T21:31:42.932Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

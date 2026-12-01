@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T21:31:21.170Z",
+  "updatedAt": "2026-12-01T21:31:42.932Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -141,7 +141,7 @@
       "label": "archaeology and historical findings",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "documentCount": 1
     },
     {
@@ -250,7 +250,7 @@
     }
   ],
   "totals": {
-    "sources": 82,
+    "sources": 83,
     "documents": 80,
     "pages": 13,
     "entries": 237,

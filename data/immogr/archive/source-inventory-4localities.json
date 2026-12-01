@@ -1080,9 +1080,15 @@
       "title": "Roman aureus of Hadrian found below Tschiertschen cemetery (1941 report)",
       "url": "https://www.e-periodica.ch/cntmng?pid=jas-002%3A1940%3A32%3A%3A338#page=38",
       "period": "Archaeological note reports a Hadrian aureus found in a field below the cemetery at Tschiertschen; cites 1939 annual report of the Historical-Antiquarian Society of Graubünden.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-afec29d9cfb228f6",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:31:42.932Z",
+      "finalUrl": "https://www.e-periodica.ch/cntmng?pid=jas-002%3A1940%3A32%3A%3A338#page=38",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:31:42.932Z"
     },
     {
       "recordId": "tschiertschen-extra-033",
@@ -2931,7 +2937,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:31:38.285Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:31:42.932Z",
   "updatedAt": "2026-12-01T21:27:54.614Z"
 }
