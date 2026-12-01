@@ -868,9 +868,13 @@
       "title": "FN XXII/007 Tschiertschen view toward Castiel and Calfreisen (ca. 1953)",
       "url": "https://portacultura.gr.ch/records/1cd0132bd5634ea99c966ffe00413e34",
       "period": "Josef Schmidli glass negative, black-and-white landscape/view from Tschiertschen toward Castiel and Calfreisen; freely viewable, reproduction copyright reserved.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:24:09.569Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-025",
@@ -2453,7 +2457,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:24:03.711Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:24:09.569Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }
