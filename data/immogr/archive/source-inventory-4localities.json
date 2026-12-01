@@ -1971,10 +1971,15 @@
       "title": "Wikimedia Commons media search: Chur",
       "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "seedType": "discovery_query"
+      "seedType": "discovery_query",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:31:38.285Z",
+      "lastError": "SOURCE_HTTP_429",
+      "nextAttemptAt": "2026-12-01T21:36:38.393Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "seed-chur-wikipedia_discovery",
@@ -2926,7 +2931,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T21:31:33.562Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T21:31:38.285Z",
   "updatedAt": "2026-12-01T21:27:54.614Z"
 }
