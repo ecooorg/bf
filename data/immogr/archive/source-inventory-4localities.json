@@ -10972,10 +10972,15 @@
       "title": "Società degli amici dell'educazione del popolo 1",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Societ%C3%A0%20degli%20amici%20dell%27educazione%20del%20popolo",
       "period": "Discovered as a linked public archive/document from Heft 867",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:12:19.574Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Societ%C3%A0%20degli%20amici%20dell%27educazione%20del%20popolo",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:12:19.574Z"
     },
     {
       "recordId": "src-03f3613bd5bb934a",
@@ -39162,6 +39167,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:journal=son-006"
+    },
+    {
+      "recordId": "src-72a03f406ef1d8e5",
+      "sourceId": "src-72a03f406ef1d8e5",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:author=Societ%C3%A0+degli+amici+dell%27educazione+del+popolo&lang=de",
+      "period": "Discovered as a linked public archive/document from Società degli amici dell'educazione del popolo 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Societ%C3%A0%20degli%20amici%20dell%27educazione%20del%20popolo"
+    },
+    {
+      "recordId": "src-7b64d97878ad03b0",
+      "sourceId": "src-7b64d97878ad03b0",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:author=Societ%C3%A0+degli+amici+dell%27educazione+del+popolo&lang=fr",
+      "period": "Discovered as a linked public archive/document from Società degli amici dell'educazione del popolo 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Societ%C3%A0%20degli%20amici%20dell%27educazione%20del%20popolo"
+    },
+    {
+      "recordId": "src-64591f3d9e3c5396",
+      "sourceId": "src-64591f3d9e3c5396",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:author=Societ%C3%A0+degli+amici+dell%27educazione+del+popolo&lang=en",
+      "period": "Discovered as a linked public archive/document from Società degli amici dell'educazione del popolo 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Societ%C3%A0%20degli%20amici%20dell%27educazione%20del%20popolo"
+    },
+    {
+      "recordId": "src-e60decdb3a7d69a8",
+      "sourceId": "src-e60decdb3a7d69a8",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Typ Heft",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Societ%C3%A0%20degli%20amici%20dell%27educazione%20del%20popolo",
+      "period": "Discovered as a linked public archive/document from Società degli amici dell'educazione del popolo 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Societ%C3%A0%20degli%20amici%20dell%27educazione%20del%20popolo"
+    },
+    {
+      "recordId": "src-6a9026616fd8fb42",
+      "sourceId": "src-6a9026616fd8fb42",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "L'educatore della Svizzera italiana : giornale pubblicato per cura della Società degli amici dell'educazione del popolo 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Societ%C3%A0%20degli%20amici%20dell%27educazione%20del%20popolo&f:journal=esi-001",
+      "period": "Discovered as a linked public archive/document from Società degli amici dell'educazione del popolo 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Societ%C3%A0%20degli%20amici%20dell%27educazione%20del%20popolo"
+    },
+    {
+      "recordId": "src-0a1275972575536b",
+      "sourceId": "src-0a1275972575536b",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:type=Issue&f:author=Societ%C3%A0%20degli%20amici%20dell%27educazione%20del%20popolo",
+      "period": "Discovered as a linked public archive/document from Società degli amici dell'educazione del popolo 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Societ%C3%A0%20degli%20amici%20dell%27educazione%20del%20popolo"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -39182,7 +39265,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T23:12:08.975Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T23:12:19.574Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

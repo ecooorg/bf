@@ -1451,6 +1451,18 @@
       "lastCheckedAt": "2026-12-01T23:11:36.183Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a4bc153478d2fc44",
+      "localityId": "praden",
+      "name": "Società degli amici dell'educazione del popolo 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Societ%C3%A0%20degli%20amici%20dell%27educazione%20del%20popolo",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:12:19.574Z",
+      "lastCheckedAt": "2026-12-01T23:12:19.574Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
