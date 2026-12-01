@@ -1681,16 +1681,21 @@
     },
     {
       "recordId": "seed-praden-wikipedia_discovery",
-      "sourceId": "seed-praden-wikipedia_discovery",
+      "sourceId": "src-050ae6ba3b6e18fc",
       "locality": "praden",
       "family": "wikipedia_discovery",
       "title": "Wikipedia search: Praden",
       "url": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Praden%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "seedType": "discovery_query"
+      "seedType": "discovery_query",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:30:21.663Z",
+      "finalUrl": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Praden%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json",
+      "captureReason": "JSON_SEARCH_NO_RESULTS",
+      "capturedAt": "2026-12-01T21:30:21.663Z"
     },
     {
       "recordId": "seed-praden-wikidata_discovery",
@@ -2896,7 +2901,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:30:13.523Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:30:21.663Z",
   "updatedAt": "2026-12-01T21:27:54.614Z"
 }
