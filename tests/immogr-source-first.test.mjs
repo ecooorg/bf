@@ -185,7 +185,7 @@ P1
 Praden Lagerhaus
 7050 Praden
 `;
-  const entries = extractPdfAccommodationEntries(brochure);
+  const entries = extractPdfAccommodationEntries(brochure, ['Tschiertschen','Praden']);
   assert.ok(entries.some(entry => entry.title === 'Bächli' && /Held-Fili/.test(entry.excerpt)));
   assert.ok(entries.some(entry => entry.title === 'Bazar'));
   assert.ok(entries.some(entry => entry.title === 'Ob der Mühle'));
@@ -404,4 +404,27 @@ test('P0: only a property with residential-unit, rental and property-locality ev
   assert.equal(report.cards.length,1);
   assert.equal(report.cards[0].qualification,'evidence_qualified');
   assert.equal(report.cards[0].evidenceType,'live_detail');
+});
+
+
+test('P0: a successful search-engine page is discovery-only and can enqueue a direct locality source', async () => {
+  const seen=[];
+  const report=await crawlRegisteredSources([{benchmarkId:'search',benchmarkTitle:'Tschiertschen',locality:'Tschiertschen',sourceUrls:[{label:'search',url:'https://html.duckduckgo.com/html/?q=ferienwohnung+tschiertschen',sourceId:'search',format:'html'}]}],{
+    concurrency:1,
+    fetchPage:async url=>{
+      seen.push(url);
+      if(url.includes('duckduckgo')) return SHOP_PAGE(url,'<html><body><a href="https://owner.example/ferienwohnung-alpenblick">Ferienwohnung Alpenblick Tschiertschen</a></body></html>');
+      return SHOP_PAGE(url,'<html><body><h1>Ferienwohnung Alpenblick</h1><p>In Tschiertschen. CHF 180 pro Nacht.</p></body></html>');
+    },
+  });
+  assert.ok(seen.some(url=>url==='https://owner.example/ferienwohnung-alpenblick'));
+  assert.equal(report.cards.length,1);
+  assert.equal(report.cards[0].host,'owner.example');
+});
+
+test('P0: a one-entry historical PDF is treated as a catalogue and its qualified record is retained', async () => {
+  const text='TSCHIERTSCHEN\\nE6\\nBächli Simon Held-Fili\\nBächli 58, 7064 Tschiertschen\\nW\\n4\\n120';
+  const entries=extractPdfAccommodationEntries(text,['Tschiertschen'],[]);
+  assert.equal(entries.length,1);
+  assert.equal(entries[0].title,'Bächli');
 });

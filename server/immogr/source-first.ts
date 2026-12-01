@@ -28,15 +28,7 @@ function normalizedLocality(value: string): string {
   return value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLocaleLowerCase('de-CH').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
 }
 function localityNamesForTarget(target: RegisteredTarget): string[] {
-  const titleFallback = target.locality ? [] : (/^(?:tschiertschen|praden|churwalden|malix|arosa|langwies|peist|castiel)$/i.test(target.benchmarkTitle.trim()) ? [target.benchmarkTitle] : []);
-  const values = [target.locality, ...titleFallback, ...(target.localityAliases || [])];
-  for (const source of target.sourceUrls) {
-    try {
-      const url = new URL(source.url);
-      const candidates = decode(url.pathname + ' ' + url.search).match(/[a-zäöüß][a-zäöüß-]{2,}/gi) || [];
-      values.push(...candidates.filter(value => /tschiertschen|praden|churwalden|malix|arosa|langwies|peist|castiel/i.test(value)));
-    } catch { /* malformed source */ }
-  }
+  const values = [target.locality, ...(target.localityAliases || [])];
   return [...new Set(values.map(value => String(value || '').trim()).filter(value => value.length > 2))];
 }
 function localityMatch(text: string, localityNames: readonly string[]): string | null {
@@ -44,10 +36,6 @@ function localityMatch(text: string, localityNames: readonly string[]): string |
   for (const name of localityNames) {
     const needle = normalizedLocality(name);
     if (needle.length > 2 && normalized.includes(' ' + needle + ' ')) return name;
-  }
-  const municipalAlias = normalized.includes(' tschiertschen praden ');
-  if (municipalAlias && localityNames.some(name => /tschiertschen|praden/i.test(name))) {
-    return localityNames.find(name => /tschiertschen|praden/i.test(name)) || null;
   }
   return null;
 }
@@ -141,8 +129,18 @@ function hasRentalEvidence(text: string, isPdf: boolean): boolean {
 function propertyLocalityEvidence(title: string, excerpt: string, localityNames: readonly string[], excluded: readonly string[]): string | null {
   const evidence = title + ' ' + excerpt;
   const matched = localityMatch(evidence, localityNames);
+  if (!matched) return null;
+  const normalized = normalizedLocality(evidence);
+  for (const name of excluded) {
+    const locality = normalizedLocality(name).replace(/[.*+?^${}()|[\]\\]/g, '\\function propertyLocalityEvidence(title: string, excerpt: string, localityNames: readonly string[], excluded: readonly string[]): string | null {
+  const evidence = title + ' ' + excerpt;
+  const matched = localityMatch(evidence, localityNames);
   const excludedMatch = localityMatch(evidence, excluded);
   return matched && !excludedMatch ? matched : null;
+}');
+    if (new RegExp('(?:\\b(?:in|at|adresse|address|standort|wohnort)\\s+(?:inner\\s+)?' + locality + '\\b|\\b\\d{4,5}\\s+' + locality + '\\b').test(normalized)) return null;
+  }
+  return matched;
 }
 function isSearchEngineHost(host: string): boolean {
   return /(^|\.)(duckduckgo|google|bing|search\.brave)\.[a-z.]+$|(^|\.)html\.duckduckgo\.com$/i.test(host);
@@ -169,16 +167,18 @@ function roomCount(text: string): number | null { const match = text.match(/(\d+
 
 
 
-export function extractPdfAccommodationEntries(text: string): Array<{title:string;excerpt:string}> {
+export function extractPdfAccommodationEntries(text: string, localityNames: readonly string[], excludedLocalities: readonly string[] = []): Array<{title:string;excerpt:string}> {
   const lines = text.split(/\r?\n/).map(line => line.replace(/\s+/g, ' ').trim()).filter(Boolean);
   const entries: Array<{title:string;excerpt:string}> = [];
   let inTargetSection = false;
   for (let i = 0; i < lines.length; i++) {
-    if (/^(?:TSCHIERTSCHEN|Tschiertschen|Praden)$/i.test(lines[i])) { inTargetSection = true; continue; }
-    if (/^(?:Chur|Arosa|Maladers|Peist|Langwies|Pagig|St\. Peter(?:-Pagig)?|Furna|Fideris|Litzirüti|Valbella|St\. Antönien|Schiers|Jenaz|Davos|Klosters|Fläsch|Malans|Maienfeld|Zizers)$/i.test(lines[i])) { inTargetSection = false; continue; }
-    if (!inTargetSection && !/\b7064\s+(?:Tschiertschen|Praden)\b/i.test(lines[i])) continue;
-    const postalMatch = /\b7064\s+(?:Tschiertschen|Praden)\b/i.test(lines[i]);
+    const targetHeader = localityMatch(lines[i], localityNames) !== null && lines[i].split(/\s+/).length <= 4;
+    const excludedHeader = localityMatch(lines[i], excludedLocalities) !== null && lines[i].split(/\s+/).length <= 4;
+    if (targetHeader) { inTargetSection = true; continue; }
+    if (excludedHeader) { inTargetSection = false; continue; }
+    const postalMatch = /\b\d{4,5}\s+/.test(lines[i]) && localityMatch(lines[i], localityNames) !== null;
     const gridMarker = /^[A-Z]\d{1,3}$/.test(lines[i]);
+    if (!inTargetSection && !postalMatch) continue;
     if (!postalMatch && !gridMarker) continue;
     const candidates = postalMatch ? [lines[i - 1], lines[i - 2], lines[i - 3]] : [lines[i + 1], lines[i + 2]];
     let raw = candidates.find(line => Boolean(line) && !/^[A-Z]\d{1,3}$/.test(line!) && /[A-Za-zÄÖÜäöüß]{3,}/.test(line!) && !/^(?:W|H|EZ|DZ|ferienwohnungen|apartment)$/i.test(line!));
@@ -193,12 +193,11 @@ export function extractPdfAccommodationEntries(text: string): Array<{title:strin
     title = title.replace(/[.,;:]+$/, '').trim();
     if (title.length < 3) continue;
     const excerpt = lines.slice(Math.max(0, postalMatch ? i - 2 : i), Math.min(lines.length, i + 7)).join(' ').slice(0, 360);
-    if (!entries.some(item => normalizedPropertyKey(item.title) === normalizedPropertyKey(title))) entries.push({title,excerpt});
+    if (propertyLocalityEvidence(title, excerpt, localityNames, excludedLocalities) && !entries.some(item => normalizedPropertyKey(item.title) === normalizedPropertyKey(title))) entries.push({title,excerpt});
   }
   return entries;
 }
-
-/** Standalone source-first retrieval. No legacy discovery, parser, extractor, provider or qualification pipeline is invoked. */
+/** Locality-scoped source retrieval; search pages are discovery-only and property cards require evidence qualification. */
 export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; maxPages?: number; maxQueuedUrls?: number; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; summary: Record<string, number> }> {
   const fetchPage = options.fetchPage || fetchImmoGRPage;
   const unique = new Map<string, { label: string; sourceId: string; format: 'html' | 'pdf' }>();
@@ -245,11 +244,12 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       const localityNames = [...new Set([task.localityName || '', ...(task.localityAliases || [])].filter(Boolean))];
       const excludedLocalities = task.excludedLocalities || [];
       const childLinks = [...new Set([...linksFrom(html, finalUrl, localityNames, excludedLocalities, text), ...pdfLinks.filter(link => localityMatch(link, localityNames) !== null || localityMatch(text, localityNames) !== null), ...paginationUrls])];
-      const pdfEntries = pdfTextExtracted ? extractPdfAccommodationEntries(text).filter(entry => propertyLocalityEvidence(entry.title, entry.excerpt, localityNames, excludedLocalities) !== null && hasResidentialUnitEvidence(entry.title, entry.excerpt, true) && hasRentalEvidence(entry.title + ' ' + entry.excerpt, true)) : []; extractedEntryCount = pdfEntries.length;
-      const catalog = !isDetailPath(finalUrl) && (isCatalogue(finalUrl) || pdfEntries.length >= 3 || (childLinks.length >= 3 && /unterk[uü]nfte|ferienwohnungen/i.test(title + ' ' + text.slice(0, 800)) && localityMatch(title + ' ' + text + ' ' + finalUrl, localityNames) !== null));
+      const pdfEntries = pdfTextExtracted ? extractPdfAccommodationEntries(text, localityNames, excludedLocalities).filter(entry => hasResidentialUnitEvidence(entry.title, entry.excerpt, true) && hasRentalEvidence(entry.title + ' ' + entry.excerpt, true)) : []; extractedEntryCount = pdfEntries.length;
+      const catalog = (isPdf && pdfEntries.length > 0) || !isDetailPath(finalUrl) && (isCatalogue(finalUrl) || pdfEntries.length >= 3 || (childLinks.length >= 3 && /unterk[uü]nfte|ferienwohnungen/i.test(title + ' ' + text.slice(0, 800)) && localityMatch(title + ' ' + text + ' ' + finalUrl, localityNames) !== null));
       let cardCreated = pdfEntries.length > 0;
-      if (catalog) {
-        catalogues++;
+      const discoveryPage = catalog || isSearchEngineHost(new URL(finalUrl).hostname);
+      if (discoveryPage) {
+        if (catalog) catalogues++;
         for (const entry of pdfEntries) { const propertyKey = normalizedPropertyKey(entry.title); const id = 'pdf-' + propertyKey.replace(/[^a-z0-9]+/g, '-').slice(0,70); if (!cards.some(card => normalizedPropertyKey(card.title) === propertyKey && card.locality === propertyLocalityEvidence(entry.title, entry.excerpt, localityNames, excludedLocalities))) cards.push({ id, title: entry.title, url: canonicalSourceUrl(finalUrl), host: new URL(finalUrl).hostname, locality: localityIn(entry.excerpt, localityNames), priceText: null, priceAmount: null, currency: null, pricePeriod: null, rooms: roomCount(entry.excerpt), excerpt: entry.excerpt, sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)], qualification: 'evidence_qualified', evidenceType: 'historical_catalogue_entry' }); }
         const frontItems: SourceQueueItem[] = []; const paginationItems: SourceQueueItem[] = []; const backItems: SourceQueueItem[] = [];
         const externalQueuedPerHost = new Map<string, number>(); let externalCandidateCount = 0;
@@ -289,5 +289,5 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
     }
   };
   await Promise.all(Array.from({ length: concurrency }, () => worker()));
-  return { cards, observations, summary: { registeredTargets: targets.length, uniqueSourceUrls: queue.length, attemptedUrls: observations.length, fetchedPages: fetched, failedPages: failed, unsupportedDocuments: unsupported, cataloguesExpanded: catalogues, cataloguePages: catalogues, discoveredDetailUrls: detailLinks, sourceCards: cards.length, qualificationRejected, pdfDocumentsRetrieved: observations.filter(item => item.documentPageCount != null).length, pdfPagesRead: observations.reduce((sum, item) => sum + (item.documentPageCount || 0), 0), pdfEntryCandidates: observations.reduce((sum, item) => sum + (item.extractedEntryCount || 0), 0), pagesWithText: observations.filter(item => item.coverageStatus === 'html_text' || item.coverageStatus === 'pdf_text').length, pagesWithPartialText: observations.filter(item => item.coverageStatus === 'pdf_partial').length, pagesWithCards: observations.filter(item => item.cardCreated).length, maxPages, maxQueuedUrls, queueLimitDrops } };
+  return { cards, observations, summary: { registeredTargets: targets.length, uniqueSourceUrls: queue.length, attemptedUrls: observations.length, fetchedPages: fetched, failedPages: failed, unsupportedDocuments: unsupported, cataloguesExpanded: catalogues, cataloguePages: catalogues, discoveredDetailUrls: detailLinks, sourceCards: cards.length, qualificationRejected, pdfDocumentsRetrieved: observations.filter(item => item.documentPageCount != null).length, pdfPagesRead: observations.reduce((sum, item) => sum + (item.documentPageCount || 0), 0), pdfEntryCandidates: observations.reduce((sum, item) => sum + (item.extractedEntryCount || 0), 0), pagesWithText: observations.filter(item => item.coverageStatus === 'html_text' || item.coverageStatus === 'pdf_text').length, pagesWithPartialText: observations.filter(item => item.coverageStatus === 'pdf_partial').length, pagesWithCards: observations.filter(item => item.cardCreated).length, maxPages, maxQueuedUrls, queueLimitDrops, coverageComplete: cursor >= queue.length && queue.length <= maxPages && queueLimitDrops === 0 ? 1 : 0 } };
 }

@@ -9,7 +9,7 @@ export type ImmoGRRunSnapshot = {
  summary:Record<string,number>; cards:unknown[]; observations:unknown[];
  propertyCandidates?:unknown[]; publicContactCandidates?:unknown[];
  benchmarkComparison?:unknown;
- flags:{qualificationApplied:false;legacySearchInvoked:false;benchmarkTargetsUsedForSearch:false};
+ flags:{qualificationApplied:boolean;legacySearchInvoked:false;benchmarkTargetsUsedForSearch:false};
 };
 
 export const IMMOGR_ARCHIVE_POLICY = Object.freeze({
@@ -41,7 +41,9 @@ function compactCard(value:any){
   excerpt:boundedString(value.excerpt,IMMOGR_ARCHIVE_POLICY.maxCardExcerptChars),
   sourceId:boundedString(value.sourceId,120),httpStatus:Number.isFinite(value.httpStatus)?value.httpStatus:0,
   fetchedAt:boundedString(value.fetchedAt,40),
-  sourceUrls:[...new Set((Array.isArray(value.sourceUrls)?value.sourceUrls:[]).filter((v:any)=>typeof v==='string').map((v:string)=>v.slice(0,2048)))].slice(-IMMOGR_ARCHIVE_POLICY.maxCardSourceUrls)
+  sourceUrls:[...new Set((Array.isArray(value.sourceUrls)?value.sourceUrls:[]).filter((v:any)=>typeof v==='string').map((v:string)=>v.slice(0,2048)))].slice(-IMMOGR_ARCHIVE_POLICY.maxCardSourceUrls),
+  qualification:value.qualification==='evidence_qualified'?'evidence_qualified':undefined,
+  evidenceType:['live_detail','historical_catalogue_entry'].includes(value.evidenceType)?value.evidenceType:undefined
  };
 }
 function savedCardKey(card:any,localityId:string){return localityId+'|'+String(card.id||card.url||'').slice(0,2048);}
