@@ -5,6 +5,7 @@ import { crawlRegisteredSources, extractPdfAccommodationEntries } from '../serve
 import { compareSourceCardsToBenchmark } from '../server/immogr/benchmark-compare.ts';
 import { buildHistoricalSourceDiscoverySeeds, createImmoGRLocalityProfile, historicalDiscoverySourceFamilies } from '../server/immogr/locality-profile.ts';
 import { buildPropertyIdentityCandidates, buildPropertyKey, inferRentalEpisode } from '../server/immogr/property-registry.ts';
+import { extractPublicContactCandidates } from '../server/immogr/owner-contact-intelligence.ts';
 
 test('Tschiertschen manifest defines 28 source targets and only retrieval URLs', async () => {
   const manifest = JSON.parse(await readFile(new URL('../config/immogr/tschiertschen-benchmark-targets.json', import.meta.url), 'utf8'));
@@ -386,4 +387,29 @@ test('PATCH 4: single-source evidence is retained without inferring an exact ren
   assert.equal(episode.rentalFormat,'unknown');
   assert.equal(episode.periodLabel,null);
   assert.equal(episode.evidenceQuote.includes('Historic accommodation directory'),true);
+});
+
+
+test('PATCH 5: public contact extraction classifies explicit owner vs intermediary evidence', () => {
+  const property={propertyKey:'chalet|tschiertschen',displayName:'Chalet',locality:'Tschiertschen',identityConfidence:'title_locality_match',sourceUrls:['https://owner.example/chalet'],rentalEpisodes:[]};
+  const observations=[
+    {requestedUrl:'https://owner.example/chalet',finalUrl:'https://owner.example/chalet',sourceId:'owner-site',label:'owner page',status:'retrieved',httpStatus:200,observedAt:'2026-11-30T00:00:00Z',pageText:'Private Vermieterin und Eigentümerin. Kontakt: owner@example.ch, +41 79 123 45 67.'},
+    {requestedUrl:'https://tourism.example/catalog',finalUrl:'https://tourism.example/catalog',sourceId:'tourism',label:'catalog',status:'retrieved',httpStatus:200,observedAt:'2026-11-30T00:00:00Z',pageText:'Tourismusbüro: info@example.ch'}
+  ];
+  const contacts=extractPublicContactCandidates([property],observations);
+  assert.equal(contacts.length,2);
+  assert.ok(contacts.every(item=>item.role==='owner_landlord' && item.directness==='direct_owner_contact'));
+  assert.ok(contacts.every(item=>item.sourceUrl==='https://owner.example/chalet'));
+  assert.ok(contacts.some(item=>item.contactType==='email' && item.contactValue==='owner@example.ch'));
+  assert.ok(contacts.some(item=>item.contactType==='phone' && item.contactValue==='+41791234567'));
+});
+
+test('PATCH 5: catalogue contact is only linked when the property source URL matches; no owner inference', () => {
+  const property={propertyKey:'apartment|tschiertschen',displayName:'Apartment',locality:'Tschiertschen',identityConfidence:'title_locality_match',sourceUrls:['https://archive.example/catalog.pdf'],rentalEpisodes:[]};
+  const observations=[{requestedUrl:'https://archive.example/catalog.pdf',finalUrl:'https://archive.example/catalog.pdf',sourceId:'archive',label:'brochure',status:'retrieved',httpStatus:200,observedAt:'2026-11-30T00:00:00Z',pageText:'Tourismusbüro archive publisher: info@example.ch'}];
+  const contacts=extractPublicContactCandidates([property],observations);
+  assert.equal(contacts.length,1);
+  assert.equal(contacts[0].role,'tourism_office');
+  assert.equal(contacts[0].directness,'intermediary_contact');
+  assert.equal(contacts[0].roleConfidence,'explicit_text');
 });
