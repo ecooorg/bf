@@ -95,6 +95,18 @@
       "lastCheckedAt": "2026-12-01T21:34:15.926Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-1670dec4cf602ce9",
+      "localityId": "praden",
+      "name": "Wikidata entity search: Praden",
+      "canonicalUrl": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Praden%20Graub%C3%BCnden%20history&language=de&limit=20&format=json",
+      "canonicalDomain": "www.wikidata.org",
+      "sourceFamily": "wikidata_discovery",
+      "firstSeenAt": "2026-12-01T21:38:11.132Z",
+      "lastCheckedAt": "2026-12-01T21:38:11.132Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }
