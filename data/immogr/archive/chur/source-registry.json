@@ -95,6 +95,18 @@
       "lastCheckedAt": "2026-12-01T21:30:06.032Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1b728a47a4c4bb94",
+      "localityId": "chur",
+      "name": "Wikipedia search: Chur",
+      "canonicalUrl": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Chur%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json",
+      "canonicalDomain": "de.wikipedia.org",
+      "sourceFamily": "wikipedia_discovery",
+      "firstSeenAt": "2026-12-01T21:33:05.617Z",
+      "lastCheckedAt": "2026-12-01T21:33:05.617Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
