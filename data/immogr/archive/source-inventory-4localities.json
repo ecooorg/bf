@@ -2802,10 +2802,15 @@
       "title": "Facebook",
       "url": "https://www.facebook.com/protschiertschenpraden",
       "period": "Discovered as a linked public archive/document from Pro Tschiertschen-Praden publications",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:45:55.372Z",
+      "finalUrl": "https://www.facebook.com/protschiertschenpraden",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-01T21:45:55.372Z"
     },
     {
       "recordId": "src-95d6949fccd68e5e",
@@ -5386,7 +5391,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:45:49.975Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:45:55.372Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

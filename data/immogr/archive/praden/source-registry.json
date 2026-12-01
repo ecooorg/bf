@@ -167,6 +167,18 @@
       "lastCheckedAt": "2026-12-01T21:43:45.617Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8ce9dddfa331f3d0",
+      "localityId": "praden",
+      "name": "Facebook",
+      "canonicalUrl": "https://www.facebook.com/protschiertschenpraden",
+      "canonicalDomain": "www.facebook.com",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T21:45:55.372Z",
+      "lastCheckedAt": "2026-12-01T21:45:55.372Z",
+      "rightsStatus": "pending",
+      "status": "metadata_only"
     }
   ]
 }
