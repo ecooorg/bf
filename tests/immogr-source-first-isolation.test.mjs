@@ -20,7 +20,7 @@ test('ImmoGR button searches only the checked-in locality archive', async () => 
  assert.ok(properties.every(p=>p.status==='provisional_historical_candidate'));
  assert.match(ui,/Исторический кандидат · не проверен/);
  assert.ok(manifest.sourceFamilies.some(f=>f.status==='partially_collected' || f.status==='sources_discovered'));
- assert.equal(manifest.totals.propertyRecords,30); assert.equal(properties.length,30);
+ assert.equal(manifest.totals.propertyRecords,31); assert.equal(properties.length,31);
  assert.equal(manifest.totals.documents,12); assert.equal(documents.length,12);
  assert.ok(properties.every(p=>p.localityId==='tschiertschen' && p.evidence?.length && p.evidence[0].sourceId));
  assert.ok(documents.some(d=>d.documentId==='doc-tsch-2015-directory' && d.extractedText?.includes('Unterkunftsbroschüre')));

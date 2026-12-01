@@ -1,3 +1,9 @@
+## P132.7o — Historical catalogue extraction expansion (2026-12-01)
+
+- **CHANGE:** Source transcription now includes 30 directory entries, historic phone/contact postal addresses and partly legible room/area/bed attributes. Sunnegga appears as two separate apartment units; archive holds 31 provisional unit candidates. Cards retain historic-contact labels and do not treat mailing addresses as property addresses.
+- **LIMITS:** OCR/text view only; original brochure and page images not checked. Capacities have OCR ambiguity, daily prices omitted. All candidates are provisional, current contacts unverified and legal owner status unknown. Coverage incomplete; 44 other localities empty.
+- **VALIDATION:** Update archive integrity and isolation tests for 31 records; CI rerun required.
+
 ## P132.7n — CI test follow-up (2026-12-01)
 
 - **DIAGNOSIS:** Core CI now has one failure: the archive isolation test split property JSONL correctly but left the documents JSONL regex over-escaped.

@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T15:40:00Z",
+  "updatedAt": "2026-12-01T15:48:00Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -117,7 +117,7 @@
     "documents": 12,
     "pages": 0,
     "entries": 30,
-    "propertyRecords": 30
+    "propertyRecords": 31
   },
   "completeness": {
     "assessedAt": "2026-12-01T15:35:00Z",
@@ -138,7 +138,8 @@
     "notes": [
       "Initial discovery. Directory transcription has not been checked against original issue/page images.",
       "Candidate properties and contact roles are provisional; rental unit addresses and owner identity not verified.",
-      "2GB project archive budget is a policy target only; storage measurement/enforcement not implemented."
+      "2GB project archive budget is a policy target only; storage measurement/enforcement not implemented.",
+      "OCR text expanded with historic contacts and contact postal addresses. Sunnegga is one directory entry listing two apartment units, so 31 provisional unit candidates. Original verification pending."
     ]
   }
 }

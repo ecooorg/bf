@@ -1,3 +1,7 @@
+## C132 — P132.7o: extract historical directory details and split unit records (2026-12-01)
+- Expand 2015/16 Tschiertschen brochure transcription with map grid, historic contacts, phones and legible room/area/capacity fields; distinguish contact postal address from rental address. Split Sunnegga into two unit candidates (31 candidates from 30 directory entries).
+- Update archive tests and coverage count. Original brochure still unverified; no current owner status asserted.
+
 ## C132 — P132.7n: fix remaining JSONL newline escape (2026-12-01)
 - Correct the document JSONL line splitter in archive regression test; the property file splitter was fixed in the previous attempt.
 
