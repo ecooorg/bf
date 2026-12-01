@@ -1711,6 +1711,18 @@
       "lastCheckedAt": "2026-12-01T22:32:39.680Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-392d16a44320da7d",
+      "localityId": "tschiertschen",
+      "name": "[Bergbahnen Tschiertschen AG] [Dokumentensammlung] 1972- Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 703",
+      "canonicalUrl": "https://swisscollections.ch/Record/991140137839705501?sid=268671512",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T22:34:12.373Z",
+      "lastCheckedAt": "2026-12-01T22:34:12.373Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

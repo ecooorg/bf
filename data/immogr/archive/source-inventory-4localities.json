@@ -10328,10 +10328,15 @@
       "title": "[Bergbahnen Tschiertschen AG] [Dokumentensammlung] 1972- Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 703",
       "url": "https://swisscollections.ch/Record/991140137839705501?sid=268671512",
       "period": "Discovered as a linked public archive/document from Swisscollections national library/archive catalogue search: Tschiertschen",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen&type=AllFields&limit=50"
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen&type=AllFields&limit=50",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:34:12.373Z",
+      "finalUrl": "https://swisscollections.ch/Record/991140137839705501?sid=268671512",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:34:12.373Z"
     },
     {
       "recordId": "src-849c04d47fe053a8",
@@ -20219,7 +20224,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:34:03.371Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:34:12.373Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

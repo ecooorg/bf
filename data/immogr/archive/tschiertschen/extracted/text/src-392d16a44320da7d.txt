@@ -1,0 +1,192 @@
+[Bergbahnen Tschiertschen AG] 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ [Bergbahnen Tschiertschen AG] 
+
+ [Bergbahnen Tschiertschen AG]
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ [Bergbahnen Tschiertschen AG] / 1972- 
+
+ 1 Mappe 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 703 
+
+ LEADER 
+ 00000npc a2200000 c 4500 
+
+ 001 
+ 991140137839705501 
+
+ 005 
+ 20250825084847.0 
+
+ 008 
+ 990731i19729999sz 00| | ger d 
+
+ 019 
+
+ |a  Hybride Titelaufnahme im Rahmen des DI-ZAS-Projekts 
+ |5  10.10.2023/ubs-A125 
+
+ 035 
+
+ |a  (swissbib)024863378-41slsp_network 
+
+ 035 
+
+ |a  024863378 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)001051915DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991140137839705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9910519150105504 
+ |9  (41SLSP_UBS)9910519150105504 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A125 
+ |b  ger 
+ |e  rda 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  wi 
+ |2  SzZuIDS BS/BE 
+
+ 082 
+ 1 
+ 4 
+
+ |a  330 
+ |2  15 
+
+ 110 
+ 2 
+
+ |a  Bergbahnen Tschiertschen 
+ |0  (DE-588)1085825744 
+ |e  Verfasser 
+ |4  aut 
+
+ 245 
+ 1 
+ 0 
+
+ |a  [Bergbahnen Tschiertschen AG] 
+ |p  [Dokumentensammlung] 
+
+ 264 
+
+ 0 
+
+ |c  1972- 
+
+ 300 
+
+ |a  1 Mappe 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 337 
+
+ |b  c 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 338 
+
+ |b  cr 
+ |2  rdacarrier 
+
+ 520 
+
+ |a  Statuten, Geschäftsordnung (2023); Protokolle der GV (2023) [Führung; Organisation; Generalversammlung; Zeitungsausschnitte (1972-) [Transport/Transportunternehmen/Bergbahnen/Bergbahn/Skilifte/Skilift/Öffentlicher Verkehr/Fremdenverkehr/Tourismus Schweiz (Graubünden/Kanton)] 
+ |5  IDSBB/10.11.2009/bs-swa/op 
+
+ 650 
+
+ 7 
+
+ |a  Seilbahn 
+ |0  (DE-STW)13259-1 
+ 
