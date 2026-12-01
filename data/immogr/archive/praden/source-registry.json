@@ -515,6 +515,18 @@
       "lastCheckedAt": "2026-12-01T22:09:31.259Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4a3f6a37a09ee5b2",
+      "localityId": "praden",
+      "name": "Internet Archive: Cho Praden Khao Den 2 Oct 2017",
+      "canonicalUrl": "https://archive.org/details/ChoPradenKhaoDen2Oct2017_201710",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T22:10:04.278Z",
+      "lastCheckedAt": "2026-12-01T22:10:04.278Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
