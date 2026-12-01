@@ -1207,6 +1207,18 @@
       "lastCheckedAt": "2026-12-01T21:50:45.678Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d77eab996e13bfd3",
+      "localityId": "tschiertschen",
+      "name": "Flyer&nbsp;als PDF herunterladen",
+      "canonicalUrl": "https://www.tschiertschen.ch/sites/tschiertschen/files/2022-07/tschiertschen_brosch%C3%BCre_ausflugsziele.pdf",
+      "canonicalDomain": "www.tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:51:45.377Z",
+      "lastCheckedAt": "2026-12-01T21:51:45.377Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
