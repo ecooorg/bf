@@ -1,3 +1,8 @@
+## C132 — P132.8g: Tschiertschen source-family enrichment (2026-12-01)
+- Add four e-periodica source records: 1924 Güdaspitz/topography article, 1983 Tschiertschen–Valzeina social-history study, 1941 Hadrian aureus archaeological note and bibliographic reference to the 1929 municipal constitution.
+- Current inventory: 69 leads (Tschiertschen 40, Praden 9, Passugg 8, Chur 12). Tschiertschen archive: 51 documents, 49 source records, 83 structured catalogue entries. Aggregate four-locality working tree: 235,875 bytes (0.225 MiB) of 500,000,000 bytes.
+- Update technical and storage reports; synchronize package metadata to 132.8g. Data/documentation only; no runtime code change.
+
 ## C132 — P132.8f: Tschiertschen archive catalogue expansion (2026-12-01)
 - Add a structured N10 Hurler item-level index containing 52 Tschiertschen-related entries from the public State Archive finding aid (751-photo collection, 1915–ca. 1950); include item identifiers, descriptions, periods and rights notes, without copying restricted image binaries.
 - Add further item-level 1908 Meisser photographs and metadata-only State Archive records to the Tschiertschen archive.

@@ -1,3 +1,10 @@
+## P132.8g — Tschiertschen historical research source expansion (2026-12-01)
+
+- **NEW SOURCES:** Added e-periodica records for Chr. Tarnuzzer's 1924 article on Güdaspitz and Tschiertschen's alpine landscape; a 1983 scholarly social-history study of Tschiertschen and Valzeina marriage networks (1850–1970); a 1941 archaeological report of a Hadrian aureus found below the Tschiertschen cemetery; and a 1933 bibliographic notice for the 1929 municipal constitution.
+- **CURRENT COUNTS:** 69 four-locality source leads — Tschiertschen 40, Praden 9, Passugg 8, Chur 12. Tschiertschen archive: 51 documents, 49 source-registry records, 83 structured entries, including a 52-item N10 Hurler catalogue subset. Working-tree size 235,875 bytes (0.225 MiB) against the 500,000,000-byte cap.
+- **RUNTIME:** Live collector code remains `27e2ac8`; scheduled 10–12 minute KeepAlive callback remains active. The first Tschiertschen SWA lead is manual-review due HTTP 403; manual metadata capture exists. No property discovery/card generation.
+- **VERSION:** Package metadata synchronized to 132.8g. This source/index update changes no runtime behavior.
+
 ## P132.8f — Tschiertschen N10 Hurler catalogue enrichment (2026-12-01)
 
 - **NEW FINDING:** The State Archive N10 Hurler finding aid is an 84-page catalogue for 751 photographs from 1915–ca. 1950. It identifies Richard Hurler as living in Tschiertschen 1916–1926, operating Hotel Weisshorn and a postcard outlet near Café Weisshorn. The collection contains many explicit Tschiertschen village, hotel, alpine and landscape images.
