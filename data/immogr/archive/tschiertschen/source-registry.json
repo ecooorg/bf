@@ -2491,6 +2491,18 @@
       "lastCheckedAt": "2026-12-01T23:24:53.180Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-017e34016d058907",
+      "localityId": "tschiertschen",
+      "name": "Jahresbericht der Historisch-Antiquarischen Gesellschaft von Graubünden 22",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Article&f:journal=jgr-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-01T23:26:29.677Z",
+      "lastCheckedAt": "2026-12-01T23:26:29.677Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
