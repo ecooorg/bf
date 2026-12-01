@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "archiveType": "immogr-locality-historical-archive",
+  "localityId": "chur",
+  "localityName": "Chur",
+  "canton": "GR",
+  "researchPeriod": {
+    "from": 2006,
+    "to": 2026
+  },
+  "createdAt": "2026-12-01T21:12:10.825Z",
+  "updatedAt": "2026-12-01T21:12:10.825Z",
+  "status": "collecting",
+  "sourceFamilies": [
+    {
+      "id": "municipal_and_tourism_archives",
+      "label": "municipal_and_tourism_archives",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
+    }
+  ],
+  "totals": {
+    "sources": 1,
+    "documents": 1,
+    "pages": 0,
+    "entries": 0,
+    "propertyRecords": 0
+  },
+  "completeness": {
+    "assessedAt": null,
+    "complete": false,
+    "unresolvedFamilies": [
+      "source_discovery",
+      "historical_catalogues",
+      "municipal_archives",
+      "museum_and_photo_collections",
+      "newspapers_and_classifieds",
+      "wayback_snapshots",
+      "common_crawl"
+    ],
+    "notes": [
+      "Automated source-only collection is in progress; property extraction is disabled."
+    ]
+  }
+}

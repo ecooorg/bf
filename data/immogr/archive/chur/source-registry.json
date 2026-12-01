@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "sourceId": "src-5918d49088773962",
+      "localityId": "chur",
+      "name": "Stadtarchiv Chur institutional page",
+      "canonicalUrl": "https://www.chur.ch/index.php/abteilungen/9107",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:12:10.825Z",
+      "lastCheckedAt": "2026-12-01T21:12:10.825Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
+}
