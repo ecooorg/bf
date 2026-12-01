@@ -2087,6 +2087,18 @@
       "lastCheckedAt": "2026-12-01T23:57:23.971Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-23571295c81064b0",
+      "localityId": "passugg",
+      "name": "Offizielles Schreiben mit Erwähnung einer Gymnasiarchie (?) 1. Jahrhundert? Arsinoites/Fayum? Basel, Universitätsbibliothek , UBH P.Bas. 33",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522731905501?sid=268671537",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T23:58:01.679Z",
+      "lastCheckedAt": "2026-12-01T23:58:01.679Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
