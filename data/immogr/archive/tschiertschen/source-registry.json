@@ -1675,6 +1675,18 @@
       "lastCheckedAt": "2026-12-01T22:30:11.979Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-440053ae317bf3d5",
+      "localityId": "tschiertschen",
+      "name": "Research catalogue: Wissenschaftsgeschichte und Geschichte des Wissens im Dialog - Connecting Science and Knowledge: Schauplätze der Forschung - Scenes of Research",
+      "canonicalUrl": "https://openalex.org/W2496892551",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T22:31:02.478Z",
+      "lastCheckedAt": "2026-12-01T22:31:02.478Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

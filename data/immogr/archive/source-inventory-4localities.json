@@ -9780,10 +9780,15 @@
       "title": "Research catalogue: Wissenschaftsgeschichte und Geschichte des Wissens im Dialog - Connecting Science and Knowledge: Schauplätze der Forschung - Scenes of Research",
       "url": "https://openalex.org/W2496892551",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Tschiertschen",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Tschiertschen%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Tschiertschen%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:31:02.478Z",
+      "finalUrl": "https://openalex.org/works/W2496892551",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:31:02.478Z"
     },
     {
       "recordId": "src-e1f4c3db56925322",
@@ -19209,6 +19214,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=chur"
+    },
+    {
+      "recordId": "src-e59132059c303196",
+      "sourceId": "src-e59132059c303196",
+      "locality": "tschiertschen",
+      "family": "openalex_discovery",
+      "title": "history of research",
+      "url": "https://openalex.org/keywords/research-history",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Wissenschaftsgeschichte und Geschichte des Wissens im Dialog - Connecting Science and Knowledge: Schauplätze der Forschung - Scenes of Research",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W2496892551"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -19229,7 +19247,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:30:53.585Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:31:02.478Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
