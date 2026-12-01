@@ -13,7 +13,7 @@ const required = [
   ['ROADMAP.md', ['CURRENT ROADMAP CONTROL', 'There is no persistent `NEXT_PATCH.md`', 'Current known high-priority product gap (revalidate every session)', 'Roadmap and history rules']],
   ['TECHNICAL_REPORT.md', ['CURRENT EVIDENCE NOTE', 'Evidence boundary']],
   ['CHANGELOG.md', ['Session governance and documentation consolidation']],
-  ['README.md', ['AGENTS.md', 'mandatory governance, obligation map, session-start protocol']],
+  ['README.md', ['AGENTS.md', 'direct-to-owner rental prospecting research system', 'docs/IMMOGR_MISSION_AND_METHOD.md']],
   ['docs/ARCHITECTURE.md', ['Architect user-flow invariant', 'Information quality workflow']],
   ['docs/API_CONTRACTS.md', ['Architect endpoints must implement one flow']],
   ['docs/TESTING_AND_ACCEPTANCE.md', ['Acceptance hierarchy', 'Architect acceptance scenario']],
@@ -24,16 +24,17 @@ const required = [
   ['docs/DECISIONS.md', ['D-2026-10-30-01', 'D-2026-10-30-02', 'D-2026-10-30-03']],
   ['docs/TEST_MAP.md', ['agents-contract', 'providers-models']],
   ['docs/MODEL_REGISTRY.md', ['Gemini free-key allowlist', 'gemini-3.5-flash-lite']],
-  ['docs/IMMOGR_PRODUCT_SPECIFICATION.md', ['Direct Rental', 'Private Owner Prospect']],
-  ['docs/IMMOGR_ARCHITECTURE.md', ['Strict isolation', 'Evidence-first extraction']],
-  ['docs/IMMOGR_SOURCE_REGISTRY.md', ['canonical homepage', 'technical retrieval']],
-  ['docs/IMMOGR_DATA_MODEL.md', ['immogr_listings', 'immogr_evidence']],
-  ['docs/IMMOGR_QUALITY_STANDARD.md', ['Evidence coverage', 'precision']],
-  ['docs/IMMOGR_ACCEPTANCE_CRITERIA.md', ['30 real pages', 'three consecutive']],
+  ['docs/IMMOGR_MISSION_AND_METHOD.md', ['direct-to-owner rental prospecting research system', 'historical local accommodation evidence', 'owner/contact intelligence']],
+  ['docs/IMMOGR_PRODUCT_SPECIFICATION.md', ['Potential Landlord Register', 'No current-listing or numeric admission gate']],
+  ['docs/IMMOGR_ARCHITECTURE.md', ['Target components', 'Current implementation status must be verified']],
+  ['docs/IMMOGR_SOURCE_REGISTRY.md', ['historical accommodation brochures', 'Legacy configuration warning']],
+  ['docs/IMMOGR_DATA_MODEL.md', ['RentalOffer', 'PropertyRole', 'ContactPoint']],
+  ['docs/IMMOGR_QUALITY_STANDARD.md', ['Historical evidence and time', 'Non-gates']],
+  ['docs/IMMOGR_ACCEPTANCE_CRITERIA.md', ['Complete historical catalogue processing', 'Owner/contact intelligence']],
   ['docs/IMMOGR_DECISIONS.md', ['D-IMMOGR-001']],
-  ['docs/IMMOGR_KNOWLEDGE_EXTRACTION.md', ['Pure domain core', 'No legacy code reuse']],
-  ['docs/IMMOGR_ROADMAP.md', ['Phase 1 — Complete the search engine', 'Phase 2 — Short technical and usefulness test of every source']],
-  ['docs/IMMOGR_PROBE_READINESS.md', ['technical diagnostic tool', 'Registered sources: **29**']],
+  ['docs/IMMOGR_KNOWLEDGE_EXTRACTION.md', ['Central lesson', 'Prohibit recurrence']],
+  ['docs/IMMOGR_ROADMAP.md', ['Research foundation', 'Owner/contact intelligence']],
+  ['docs/IMMOGR_PROBE_READINESS.md', ['technical diagnostic only', 'historical property-entry yield']],
 ];
 for (const [rel, needles] of required) {
   const p = join(root, rel);
@@ -79,7 +80,7 @@ if (existsSync(docsDir)) {
   const allowProse = new Set([
     'ARCHITECTURE.md', 'API_CONTRACTS.md', 'TESTING_AND_ACCEPTANCE.md',
     'USER_VALUE_EVALUATION.md', 'SECURITY_AND_PRIVACY.md', 'OPERATIONS_AND_RELEASES.md',
-    'DATA_AND_ARTIFACTS.md', 'DECISIONS.md', 'TEST_MAP.md', 'MODEL_REGISTRY.md', 'VIX-CONCEPT.md', 'EXPERIMENTS.md', 'BIFORGE Perestroika.md', 'IMMOGR_PRODUCT_SPECIFICATION.md', 'IMMOGR_ARCHITECTURE.md', 'IMMOGR_SOURCE_REGISTRY.md', 'IMMOGR_DATA_MODEL.md', 'IMMOGR_QUALITY_STANDARD.md', 'IMMOGR_ACCEPTANCE_CRITERIA.md', 'IMMOGR_DECISIONS.md', 'IMMOGR_KNOWLEDGE_EXTRACTION.md', 'IMMOGR_ROADMAP.md', 'IMMOGR_LOCAL_PAGE_FETCHER.md', 'IMMOGR_PROBE_READINESS.md'
+    'DATA_AND_ARTIFACTS.md', 'DECISIONS.md', 'TEST_MAP.md', 'MODEL_REGISTRY.md', 'VIX-CONCEPT.md', 'EXPERIMENTS.md', 'BIFORGE Perestroika.md', 'IMMOGR_MISSION_AND_METHOD.md', 'IMMOGR_PRODUCT_SPECIFICATION.md', 'IMMOGR_ARCHITECTURE.md', 'IMMOGR_SOURCE_REGISTRY.md', 'IMMOGR_DATA_MODEL.md', 'IMMOGR_QUALITY_STANDARD.md', 'IMMOGR_ACCEPTANCE_CRITERIA.md', 'IMMOGR_DECISIONS.md', 'IMMOGR_KNOWLEDGE_EXTRACTION.md', 'IMMOGR_ROADMAP.md', 'IMMOGR_LOCAL_PAGE_FETCHER.md', 'IMMOGR_PROBE_READINESS.md'
   ]);
   const allowJsonPrefixes = ['generated-', 'schema-', 'architecture-', 'verification-manifest', 'p120-acceptance-record'];
   for (const name of readdirSync(docsDir)) {
