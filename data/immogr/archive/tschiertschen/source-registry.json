@@ -1699,6 +1699,18 @@
       "lastCheckedAt": "2026-12-01T22:31:36.179Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-91185a9f0184d8f8",
+      "localityId": "tschiertschen",
+      "name": "Tschiertschen 1905 1 Ansichtskarte Zürich, ZB, Graphische Sammlung , Ansichtskarten, GR, Tschiertschen, 1",
+      "canonicalUrl": "https://swisscollections.ch/Record/991102494579705501?sid=268671512",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T22:32:39.680Z",
+      "lastCheckedAt": "2026-12-01T22:32:39.680Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
