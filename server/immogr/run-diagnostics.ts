@@ -8,16 +8,14 @@ export type ImmoGRRunSnapshot = {
  seeds:Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}>;
  summary:Record<string,number>; cards:unknown[]; observations:unknown[];
  propertyCandidates?:unknown[]; publicContactCandidates?:unknown[];
- pendingUrls?:Array<{url:string;label:string;sourceId:string;format:'html'|'pdf'}>;
- benchmarkComparison?:unknown; accumulatedCards?:unknown[]; visitedUrls?:string[]; seedRefreshAt?:string;
+;
+ benchmarkComparison?:unknown; accumulatedCards?:unknown[];
  flags:{qualificationApplied:false;legacySearchInvoked:false;benchmarkTargetsUsedForSearch:false};
 };
 
 export const IMMOGR_ARCHIVE_POLICY = Object.freeze({
  retainRuns:10,
  maxPagesPerRun:160,
- maxPendingUrls:200,
- maxVisitedUrls:200,
  maxAccumulatedCards:500,
  maxCardsPerRun:160,
  maxObservationsPerRun:160,
@@ -59,24 +57,18 @@ function compactObservation(value:any){
   ...(value.coverageStatus?{coverageStatus:boundedString(value.coverageStatus,40)}:{})
  };
 }
-function compactQueueItem(value:any){
- if(!value||typeof value!=='object'||typeof value.url!=='string')return null;
- return {url:value.url.slice(0,2048),label:boundedString(value.label,240),sourceId:boundedString(value.sourceId,120),format:value.format==='pdf'?'pdf':'html'};
-}
 function compactSnapshot(input:ImmoGRRunSnapshot):ImmoGRRunSnapshot{
  const snapshot:any={...input};
  snapshot.cards=(Array.isArray(input.cards)?input.cards:[]).slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun).map(compactCard);
  snapshot.accumulatedCards=(Array.isArray(input.accumulatedCards)?input.accumulatedCards:[]).slice(-IMMOGR_ARCHIVE_POLICY.maxAccumulatedCards).map(compactCard);
  snapshot.observations=(Array.isArray(input.observations)?input.observations:[]).slice(-IMMOGR_ARCHIVE_POLICY.maxObservationsPerRun).map(compactObservation).filter(Boolean);
- snapshot.pendingUrls=(Array.isArray(input.pendingUrls)?input.pendingUrls:[]).slice(0,IMMOGR_ARCHIVE_POLICY.maxPendingUrls).map(compactQueueItem).filter(Boolean);
- snapshot.visitedUrls=(Array.isArray(input.visitedUrls)?input.visitedUrls:[]).filter((v:any)=>typeof v==='string').map((v:string)=>v.slice(0,2048)).slice(-IMMOGR_ARCHIVE_POLICY.maxVisitedUrls);
  snapshot.seeds=(Array.isArray(input.seeds)?input.seeds:[]).slice(0,100).map(seed=>({...seed,label:boundedString(seed.label,240),url:boundedString(seed.url,2048),sourceId:boundedString(seed.sourceId,120)}));
  if(Array.isArray(input.propertyCandidates))snapshot.propertyCandidates=input.propertyCandidates.slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun);
  if(Array.isArray(input.publicContactCandidates))snapshot.publicContactCandidates=input.publicContactCandidates.slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun*4);
  return snapshot;
 }
 function diagnosticLog(snapshot:ImmoGRRunSnapshot){
- const header=['ImmoGR source-first search diagnostic log','Run: '+snapshot.runId,'Locality: '+snapshot.localityName+' ('+snapshot.localityId+')','Started: '+snapshot.startedAt,'Completed: '+snapshot.completedAt,'Commit: '+(snapshot.buildCommit||'unknown'),'Summary: '+JSON.stringify(snapshot.summary),'Cards: '+snapshot.cards.length,'URL observations: '+snapshot.observations.length,'Pending URLs (count only): '+(snapshot.pendingUrls?.length||0),'Resumed from: '+(snapshot.request.resumedFromRunId||'none'),'','URL diagnostics:'];
+ const header=['ImmoGR source-first search diagnostic log','Run: '+snapshot.runId,'Locality: '+snapshot.localityName+' ('+snapshot.localityId+')','Started: '+snapshot.startedAt,'Completed: '+snapshot.completedAt,'Commit: '+(snapshot.buildCommit||'unknown'),'Summary: '+JSON.stringify(snapshot.summary),'Cards: '+snapshot.cards.length,'URL observations: '+snapshot.observations.length,'','URL diagnostics:'];
  const lines=[...header];let bytes=Buffer.byteLength(lines.join('\n')+'\n');let truncated=0;
  for(const item of snapshot.observations as any[]){
   const line=JSON.stringify({url:item.requestedUrl,finalUrl:item.finalUrl,sourceId:item.sourceId,label:item.label,status:item.status,reason:item.reason,httpStatus:item.httpStatus,pageTitle:item.pageTitle,textLength:item.textLength,discoveredDetailUrls:item.discoveredDetailUrls,cardCreated:item.cardCreated,observedAt:item.observedAt,documentPageCount:item.documentPageCount,extractedEntryCount:item.extractedEntryCount,coverageStatus:item.coverageStatus});
@@ -119,7 +111,7 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
  if(!/^[\w.-]+\/[\w.-]+$/.test(repository)||!/^[-\w./]+$/.test(branch)||branch.includes('..'))return {saved:false,reason:'invalid repository or branch configuration'};
  const fetchImpl=options.fetchImpl||fetch,api='https://api.github.com/repos/'+repository,headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
  async function request(url:string,method='GET',body?:unknown){const response=await fetchImpl(url,{method,headers:{...headers,...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});if(!response.ok){const text=(await response.text()).slice(0,300);throw new Error('GitHub API '+method+' '+response.status+': '+text);}return response.json() as Promise<any>;}
- const compact=compactSnapshot(snapshot),currentFolder=runFolderName(compact),basePath='data/immogr/runs',currentPath=basePath+'/'+currentFolder,state={schemaVersion:1,localityId:compact.localityId,localityName:compact.localityName,lastRunId:compact.runId,updatedAt:compact.completedAt,accumulatedCards:compact.accumulatedCards||compact.cards,pendingUrls:compact.pendingUrls||[],visitedUrls:compact.visitedUrls||[],seedRefreshAt:compact.seedRefreshAt||compact.completedAt};
+ const compact=compactSnapshot(snapshot),currentFolder=runFolderName(compact),basePath='data/immogr/runs',currentPath=basePath+'/'+currentFolder,state={schemaVersion:1,localityId:compact.localityId,localityName:compact.localityName,lastRunId:compact.runId,updatedAt:compact.completedAt,accumulatedCards:compact.accumulatedCards||compact.cards,};
  try{
   const ref=await request(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/')),parentSha=ref.object.sha,base=await request(api+'/git/commits/'+parentSha),existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1'),treeItems=existing.tree||[];
   const archiveIds=new Set<string>();
