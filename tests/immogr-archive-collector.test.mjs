@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords } from '../server/immogr/archive-collector.ts';
 
 test('archive collector strictly prioritizes Tschiertschen then Praden, Passugg, Chur',()=>{
  const rows=['chur','passugg','praden','tschiertschen'].map(locality=>({locality,fullCaptureStatus:'pending',url:'https://example.org/'+locality}));
@@ -36,4 +36,16 @@ test('existing KeepAlive callback is wired to archive collection without touchin
 test('IIIF manifest extraction records metadata and scan page references',()=>{
  const parsed=extractIIIFManifest({label:'Hotel dossier',metadata:[{label:'Title',value:'Hotel Pension Jäger'},{label:'Place and Date of Creation',value:'1945-1946'}],sequences:[{canvases:[{images:[{resource:{'@id':'https://archive.example/image/1'}}]},{images:[{resource:{'@id':'https://archive.example/image/2'}}]}]}]});
  assert.equal(parsed.title,'Hotel Pension Jäger');assert.equal(parsed.pageCount,2);assert.match(parsed.text,/1945-1946/);assert.equal(parsed.links.length,2);assert.match(parsed.links[0].label,/page 1/);
+});
+
+test('archive concurrent-write merge preserves latest-only leads and updates matching documents',()=>{
+ const merged=mergeArchiveRecords(
+  [{url:'https://archive.example/a',status:'pending'},{url:'https://archive.example/b',status:'pending'}],
+  [{url:'https://archive.example/a',status:'captured'},{url:'https://archive.example/c',status:'pending'}],
+  ['url']
+ );
+ assert.equal(merged.length,3);
+ assert.equal(merged.find(x=>x.url==='https://archive.example/a').status,'captured');
+ assert.equal(merged.find(x=>x.url==='https://archive.example/b').status,'pending');
+ assert.equal(merged.find(x=>x.url==='https://archive.example/c').status,'pending');
 });

@@ -1,3 +1,8 @@
+## C132 — P132.8i: conflict-safe archive commits (2026-12-01)
+- Handle GitHub main advancing between archive read and write. On a non-fast-forward 422, the collector refreshes the current tree, merges newly added source leads/documents/registry entries and manifest counts without dropping concurrent archive updates, then retries the non-force ref update once.
+- Preserve latest-only inventory records and existing property counts during merge; retry remains bounded and idempotent. Data commits continue to use `[skip render] [skip ci]`.
+- Add a regression test for merge semantics. Package patch metadata synchronized to 132.8i; CI and Render deploy pending.
+
 ## C132 — P132.8h: Schmidli 131-item photographic catalogue (2026-12-01)
 - Add the complete 131-signature Tschiertschen subset FN XXII/001–131 from the public 23-page Josef Schmidli photo finding aid, with item references, descriptions and dates. Original photographs are not copied; State Archive copyright and internal-use restrictions are recorded.
 - Tschiertschen archive now indexes 52 documents, 49 source records and 214 structured catalogue entries, including 52 N10 Hurler items and 131 FN XXII Schmidli items.

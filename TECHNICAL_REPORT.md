@@ -1,3 +1,11 @@
+## P132.8i — Concurrent GitHub-main update recovery (2026-12-01)
+
+- **OBSERVED RACE:** The second scheduled KeepAlive visit ran while manual archive catalogue commits were advancing GitHub `main`. The collector's expected parent SHA became stale; GitHub correctly rejected the non-force update with HTTP 422 `Update is not a fast forward`. No existing archive data was overwritten; that cycle did not commit and will be retried on a later visit.
+- **FIX:** `persistArchiveChanges` now catches this specific non-fast-forward response once, fetches the latest ref/tree, merges latest-only inventory leads, JSONL document records, source-registry records and manifest family/count metadata, preserves property counts, recalculates the storage measurement, rebuilds the tree on the latest parent and retries the compare-and-swap update. It remains bounded to one retry; no force push.
+- **TEST:** Added a merge regression test proving latest-only leads survive while the current source update is applied. CI and Render deployment pending.
+- **SCOPE:** No locality-priority, cadence, property-search or other-mode changes. Archive commits still skip Render/CI.
+- **VERSION:** package metadata synchronized to 132.8i.
+
 ## P132.8h — Complete FN XXII Schmidli Tschiertschen subset indexed (2026-12-01)
 
 - **SOURCE:** Public 23-page State Archive PDF `FN_XXII_Schmidli.pdf`, Fotoarchiv Josef Schmidli (1889–1973), processed by Elisabeth Bantli (2010). Pages 13–18 enumerate signatures FN XXII/001–131, all explicitly catalogued as Tschiertschen photographs. Most are ca. 1953; selected views are dated 03.10.1939.

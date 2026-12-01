@@ -9,6 +9,7 @@ The ImmoGR search button reads only committed locality archives on GitHub `main`
 - Each cycle handles at most one pending source lead and discovers a bounded number of same-site archival/document links from the captured page, preserving strict locality priority: Tschiertschen, Praden, Passugg, Chur.
 - Source records, compact extracted text, manifests, status/checkpoint metadata and the measured storage budget are committed to GitHub `main` using a non-force ref update. Archive commits use `[skip render] [skip ci]` to avoid a deploy and full CI run for every tick.
 - HTML and selectable-text PDFs are captured with strict response/page limits. Public e-manuscripta item pages returning 403 may fall back to the corresponding public IIIF manifest; metadata and scan-page references are recorded without bypassing restrictions. Scanned PDFs and non-text items are marked for manual review; OCR is not claimed. Permanent access failures are marked for review after one cycle rather than wasting repeated intervals. Property extraction is disabled.
+- On a GitHub non-fast-forward 422, the collector refreshes the latest `main` tree, merges new inventory leads, document/source-registry records and manifest counts, then retries the non-force compare-and-swap once. It never force-pushes or discards latest-only records.
 - The aggregate four-locality archive cap is 500,000,000 bytes, checked against current committed archive paths before each write. Git history is not included in this working-tree cap.
 
 ## Storage budget

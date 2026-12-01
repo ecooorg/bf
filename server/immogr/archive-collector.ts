@@ -135,7 +135,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
       lead.fullCaptureStatus=permanent||attempts>=3?'manual_review':'pending';
       lead.failureClass=permanent?'access_restricted_or_not_found':'transient';
       lead.discoveryStatus='capture_attempted';
-      const changed=await persistArchiveChanges({parentSha,entries,blobs,inventory,budgetPath:BUDGET_PATH,updates:{},now});
+      const changed=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:lead.url});
       return {status:'source_error',locality,sourceId,attempts,reason:lead.lastError,commitSha:changed.commitSha};
     }
     const base='data/immogr/archive/'+locality;
@@ -185,35 +185,98 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
     }
     const updates:Record<string,string>={[docPath]:jsonl(docs),[registryPath]:JSON.stringify({sources:sourceRows},null,2)+'\n',[manifestPath]:JSON.stringify(manifest,null,2)+'\n'};
     if(textPath)updates[textPath]=capture.text;
-    const result=await persistArchiveChanges({parentSha,entries,blobs,inventory,budgetPath:BUDGET_PATH,updates,now});
+    const result=await persistArchiveChanges({parentSha,entries,inventory,updates,now,leadUrl:lead.url});
     return {status:'captured',locality,sourceId,title:lead.title,captureStatus:capture.status,contentType:capture.contentType,textChars:capture.text.length,pageCount:capture.pageCount||0,commitSha:result.commitSha,archiveBytes:result.archiveBytes};
   }catch(error){console.error('[ImmoGRArchive] cycle failed',String((error as Error)?.message||error).slice(0,220));return {status:'error',reason:String((error as Error)?.message||error).slice(0,220)};}
   finally{cycleInFlight=false;}
 }
-async function persistArchiveChanges(input:{parentSha:string;entries:any[];blobs:Map<any,any>;inventory:any;budgetPath:string;updates:Record<string,string>;now:string}):Promise<{commitSha:string;archiveBytes:number}>{
-  const {parentSha,entries,blobs,inventory,updates,now}=input;
-  const additions:Record<string,string>={...updates,[INVENTORY_PATH]:JSON.stringify(inventory,null,2)+'\n'};
-  
-  const baseEntries=entries.filter((x:any)=>x.type==='blob');
-  let archiveBytes=baseEntries.filter((x:any)=>(/^data\/immogr\/archive\/(?:tschiertschen|praden|passugg|chur)\//.test(x.path)||x.path===INVENTORY_PATH||x.path===BUDGET_PATH)).reduce((n:number,x:any)=>n+Number(x.size||0),0);
-  for(const [path,content] of Object.entries(additions)){
-    const old:any=blobs.get(path);archiveBytes-=Number(old?.size||0);archiveBytes+=Buffer.byteLength(content,'utf8');
+function isFourLocalityArchivePath(path:string):boolean {return path.startsWith('data/immogr/archive/tschiertschen/')||path.startsWith('data/immogr/archive/praden/')||path.startsWith('data/immogr/archive/passugg/')||path.startsWith('data/immogr/archive/chur/');}
+export function mergeArchiveRecords(base:any[],incoming:any[],keyFields:string[]):any[] {
+  const keyOf=(record:any)=>keyFields.map(field=>String(record?.[field]||'')).find(Boolean)||'';
+  const map=new Map<string,any>();
+  for(const record of base||[]){const key=keyOf(record);if(key)map.set(key,{...record});}
+  for(const record of incoming||[]){const key=keyOf(record);if(!key)continue;map.set(key,{...(map.get(key)||{}),...record});}
+  return [...map.values()];
+}
+function mergeInventoryAfterConflict(latest:any,proposed:any,leadUrl:string):any {
+  const records=Array.isArray(latest.records)?latest.records.map((x:any)=>({...x})):[];
+  const byUrl=new Map(records.map((x:any)=>[String(x.url||''),x]));
+  for(const incoming of (Array.isArray(proposed.records)?proposed.records:[])){
+    const url=String(incoming.url||'');if(!url)continue;
+    const current=byUrl.get(url);
+    if(!current){const added={...incoming};records.push(added);byUrl.set(url,added);continue;}
+    if(url===leadUrl){
+      const merged={...current,...incoming};
+      if(current.rightsReview&&current.rightsReview!=='pending'&&incoming.rightsReview==='pending')merged.rightsReview=current.rightsReview;
+      if(current.sourceId&&!incoming.sourceId)merged.sourceId=current.sourceId;
+      byUrl.set(url,merged);const i=records.findIndex((x:any)=>String(x.url||'')===url);if(i>=0)records[i]=merged;
+    }
   }
-  if(archiveBytes>MAX_TOTAL_BYTES)throw new Error('FOUR_LOCALITY_ARCHIVE_CAP_REACHED:'+archiveBytes);
-  const budgetRaw=await readExistingBlobFromTree(entries,'data/immogr/archive/storage-budget-4localities.json');
-  const budget=JSON.parse(budgetRaw||'{}');
-  budget.measurement={measured:true,bytes:archiveBytes,measuredAt:now};
-  budget.enforcement='automated aggregate byte cap enforced before each archive commit; Git history excluded from working-tree measurement';
-  additions[BUDGET_PATH]=JSON.stringify(budget,null,2)+'\n';
-  const treeItems:any[]=[];
-  for(const [path,content] of Object.entries(additions)){
-    const created=await apiRequest('/git/blobs','POST',{content,encoding:'utf-8'});
-    treeItems.push({path,mode:'100644',type:'blob',sha:created.sha});
+  return {...latest,...proposed,records};
+}
+function mergeJsonlAfterConflict(latestText:string,proposedText:string):string {
+  const latest=parseJsonl(latestText||'');const proposed=parseJsonl(proposedText||'');
+  return jsonl(mergeArchiveRecords(latest,proposed,['documentId','url']));
+}
+function mergeRegistryAfterConflict(latestText:string,proposedText:string):string {
+  const latest=JSON.parse(latestText||'{"sources":[]}');const proposed=JSON.parse(proposedText||'{"sources":[]}');
+  const base=Array.isArray(latest)?latest:(latest.sources||[]);const incoming=Array.isArray(proposed)?proposed:(proposed.sources||[]);
+  return JSON.stringify({sources:mergeArchiveRecords(base,incoming,['sourceId','canonicalUrl','url'])},null,2)+'\n';
+}
+function mergeManifestAfterConflict(latestText:string,proposedText:string,docsText:string,registryText:string,now:string):string {
+  const latest=JSON.parse(latestText||'{}');const proposed=JSON.parse(proposedText||'{}');
+  const docs=parseJsonl(docsText||'');const registry=JSON.parse(registryText||'{"sources":[]}');const sources=Array.isArray(registry)?registry:(registry.sources||[]);
+  const manifest={...latest,...proposed,totals:{...(latest.totals||{}),...(proposed.totals||{})}};
+  manifest.totals.documents=docs.length;manifest.totals.sources=sources.length;
+  manifest.totals.pages=docs.reduce((n:number,d:any)=>n+Number(d.pageCount||0),0);
+  manifest.totals.propertyRecords=Number(latest.totals?.propertyRecords??proposed.totals?.propertyRecords??0);
+  manifest.totals.entries=Math.max(Number(latest.totals?.entries||0),Number(proposed.totals?.entries||0));
+  const familyMap=new Map<string,any>();
+  for(const f of [...(latest.sourceFamilies||[]),...(proposed.sourceFamilies||[])])familyMap.set(String(f.id),{...(familyMap.get(String(f.id))||{}),...f});
+  manifest.sourceFamilies=[...familyMap.values()].map((f:any)=>({...f,sourceCount:sources.filter((s:any)=>s.sourceFamily===f.id).length,documentCount:docs.filter((d:any)=>d.sourceFamily===f.id).length}));
+  const notes=[...(latest.completeness?.notes||[]),...(proposed.completeness?.notes||[])];
+  manifest.completeness={...(latest.completeness||{}),...(proposed.completeness||{}),complete:false,notes:[...new Set(notes)]};
+  manifest.updatedAt=now;return JSON.stringify(manifest,null,2)+'\n';
+}
+async function persistArchiveChanges(input:{parentSha:string;entries:any[];inventory:any;updates:Record<string,string>;now:string;leadUrl:string}):Promise<{commitSha:string;archiveBytes:number}>{
+  let parentSha=input.parentSha;let entries=input.entries;let inventory=input.inventory;let updates={...input.updates};const {now,leadUrl}=input;
+  for(let attempt=0;attempt<2;attempt++){
+    const additions:Record<string,string>={...updates,[INVENTORY_PATH]:JSON.stringify(inventory,null,2)+'\n'};
+    const baseEntries=entries.filter((x:any)=>x.type==='blob');
+    let archiveBytes=baseEntries.filter((x:any)=>isFourLocalityArchivePath(x.path)||x.path===INVENTORY_PATH||x.path===BUDGET_PATH).reduce((n:number,x:any)=>n+Number(x.size||0),0);
+    for(const [path,content] of Object.entries(additions)){const old:any=entries.find((x:any)=>x.path===path);archiveBytes-=Number(old?.size||0);archiveBytes+=Buffer.byteLength(content,'utf8');}
+    if(archiveBytes>MAX_TOTAL_BYTES)throw new Error('FOUR_LOCALITY_ARCHIVE_CAP_REACHED:'+archiveBytes);
+    const budgetRaw=await readExistingBlobFromTree(entries,BUDGET_PATH);const budget=JSON.parse(budgetRaw||'{}');
+    budget.measurement={measured:true,bytes:archiveBytes,measuredAt:now};
+    budget.enforcement='automated aggregate byte cap enforced before each archive commit; Git history excluded from working-tree measurement';
+    additions[BUDGET_PATH]=JSON.stringify(budget,null,2)+'\n';
+    const treeItems:any[]=[];
+    for(const [path,content] of Object.entries(additions)){const created=await apiRequest('/git/blobs','POST',{content,encoding:'utf-8'});treeItems.push({path,mode:'100644',type:'blob',sha:created.sha});}
+    const baseTree=await getBaseTreeSha(parentSha);
+    const newTree=await apiRequest('/git/trees','POST',{base_tree:baseTree,tree:treeItems});
+    const newCommit=await apiRequest('/git/commits','POST',{message:'[skip render] [skip ci] ImmoGR archive capture '+now,tree:newTree.sha,parents:[parentSha]});
+    try{
+      await apiRequest('/git/refs/heads/main','PATCH',{sha:newCommit.sha,force:false});
+      return {commitSha:newCommit.sha,archiveBytes};
+    }catch(error){
+      const message=String((error as Error)?.message||error);
+      if(attempt>0||!message.includes('GITHUB_PATCH_422')||!message.toLowerCase().includes('not a fast forward'))throw error;
+      const latestRef=await apiRequest('/git/ref/heads/main');parentSha=String(latestRef.object.sha);
+      const latestCommit=await apiRequest('/git/commits/'+parentSha);
+      const latestTree=await apiRequest('/git/trees/'+latestCommit.tree.sha+'?recursive=1');
+      if(latestTree.truncated)throw new Error('GITHUB_TREE_TRUNCATED_DURING_RETRY');
+      entries=latestTree.tree||[];
+      const latestInventory=JSON.parse(await readExistingBlobFromTree(entries,INVENTORY_PATH)||'{}');
+      inventory=mergeInventoryAfterConflict(latestInventory,inventory,leadUrl);
+      const docsPath=Object.keys(updates).find(path=>path.endsWith('/documents.jsonl'));
+      const registryPath=Object.keys(updates).find(path=>path.endsWith('/source-registry.json'));
+      const manifestPath=Object.keys(updates).find(path=>path.endsWith('/manifest.json'));
+      if(docsPath)updates[docsPath]=mergeJsonlAfterConflict(await readExistingBlobFromTree(entries,docsPath),updates[docsPath]);
+      if(registryPath)updates[registryPath]=mergeRegistryAfterConflict(await readExistingBlobFromTree(entries,registryPath),updates[registryPath]);
+      if(manifestPath&&docsPath&&registryPath)updates[manifestPath]=mergeManifestAfterConflict(await readExistingBlobFromTree(entries,manifestPath),updates[manifestPath],updates[docsPath],updates[registryPath],now);
+    }
   }
-  const newTree=await apiRequest('/git/trees','POST',{base_tree:await getBaseTreeSha(parentSha),tree:treeItems});
-  const newCommit=await apiRequest('/git/commits','POST',{message:'[skip render] [skip ci] ImmoGR archive capture '+now,tree:newTree.sha,parents:[parentSha]});
-  await apiRequest('/git/refs/heads/main','PATCH',{sha:newCommit.sha,force:false});
-  return {commitSha:newCommit.sha,archiveBytes};
+  throw new Error('ARCHIVE_COMMIT_RETRY_EXHAUSTED');
 }
 async function getBaseTreeSha(parentSha:string):Promise<string>{const c=await apiRequest('/git/commits/'+parentSha);return String(c.tree.sha);}
 async function readExistingBlobFromTree(entries:any[],path:string):Promise<string>{const item=entries.find(x=>x.path===path);if(!item)return '';const blob=await apiRequest('/git/blobs/'+item.sha);return decodeBlob(blob);}
