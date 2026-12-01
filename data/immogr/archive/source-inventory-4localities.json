@@ -1440,17 +1440,21 @@
     },
     {
       "recordId": "src-tsch-friiischtailer-history",
-      "sourceId": "src-tsch-friiischtailer-history",
+      "sourceId": "src-1b9f15b56d313063",
       "locality": "tschiertschen",
       "family": "historical_local_history",
       "title": "Geschichte Tschiertschen–Praden — Friiischtailer local history",
       "url": "https://friiischtailer.ch/geschichte-tschiertschen-praden/",
       "period": "19th–20th century",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
       "metadataCapturedAt": "2026-12-01T17:42:41.324Z",
-      "captureReason": "Public research portal/local-history metadata indexed; result enumeration and rights review pending."
+      "captureReason": null,
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:46:21.700Z",
+      "finalUrl": "https://friiischtailer.ch/geschichte-tschiertschen-praden/",
+      "capturedAt": "2026-12-01T21:46:21.700Z"
     },
     {
       "recordId": "src-tsch-hmq-alpina-history",
@@ -5713,7 +5717,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:46:11.206Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:46:21.700Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

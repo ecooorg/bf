@@ -1123,6 +1123,18 @@
       "lastCheckedAt": "2026-12-01T21:33:12.629Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1b9f15b56d313063",
+      "localityId": "tschiertschen",
+      "name": "Geschichte Tschiertschen–Praden — Friiischtailer local history",
+      "canonicalUrl": "https://friiischtailer.ch/geschichte-tschiertschen-praden/",
+      "canonicalDomain": "friiischtailer.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-01T21:46:21.700Z",
+      "lastCheckedAt": "2026-12-01T21:46:21.700Z",
+      "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
+      "status": "captured_text"
     }
   ]
 }
