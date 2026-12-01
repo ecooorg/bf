@@ -80,6 +80,7 @@ The Assistant executes the Navigator’s explicit task. Before executing, it MUS
 
 ### OWNER-REQUESTED CONNECTOR EXECUTION (owner, 2026-11-26)
 
+**ImmoGR persistence hard gate:** all ImmoGR run archives and saved cards MUST be written to `main` in `ecooorg/bf`. Runtime code must not create, read, or write an alternate data branch; it must preserve the existing repository tree and commit ancestry, use non-force ref updates, and fail closed on concurrent updates. Tests MUST assert that a legacy `IMMOGR_GITHUB_BRANCH=immogr-data` setting cannot redirect persistence. Do not recreate `immogr-data`.
 When a suitable connected plugin or connector is available, the Assistant MUST use it to execute the Owner's requested work directly rather than merely describing manual steps. For repository work, make the requested changes directly on `main` when the Owner specifies that workflow; do not create branches or PRs unless requested. This rule does not bypass repository hard gates, least-privilege access, secret handling, or the explicit authorization required by §8 for production deploys, destructive operations, billing, or data mutation. After pushing, verify the exact commit's CI and deployment; a successful trigger is not a successful release.
 
 ### A gate is **failed** if any MUST/MUST NOT below is violated. 

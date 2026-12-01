@@ -178,57 +178,70 @@ export async function persistImmoGRRun(snapshot:ImmoGRRunSnapshot,root=dataDir()
  return {archivePath:path.join(folder,'result.json'),logPath:path.join(folder,'diagnostic.log'),archiveDirectory:folder};
 }
 export type GitHubDiagnosticsResult={saved:boolean;commitSha?:string;branch?:string;paths?:string[];reason?:string;savedCardCount?:number;savedCardsAdded?:number;savedCardsUpdated?:number;savedCardsLimitReached?:boolean};
+export const IMMOGR_GITHUB_DATA_BRANCH = 'main' as const;
+
 export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,options:{token?:string;repository?:string;branch?:string;fetchImpl?:typeof fetch}={}):Promise<GitHubDiagnosticsResult>{
- const token=options.token??process.env.IMMOGR_GITHUB_TOKEN;if(!token)return {saved:false,reason:'IMMOGR_GITHUB_TOKEN is not configured'};
- const repository=options.repository||process.env.IMMOGR_GITHUB_REPOSITORY||'ecooorg/bf',configuredBranch=options.branch??process.env.IMMOGR_GITHUB_BRANCH,branch=configuredBranch&&configuredBranch!=='main'?configuredBranch:'immogr-data';
- if(!/^[\w.-]+\/[\w.-]+$/.test(repository)||!/^[-\w./]+$/.test(branch)||branch.includes('..'))return {saved:false,reason:'invalid repository or branch configuration'};
+ const token=options.token??process.env.IMMOGR_GITHUB_TOKEN;
+ if(!token)return {saved:false,reason:'IMMOGR_GITHUB_TOKEN is not configured'};
+ const repository=options.repository||process.env.IMMOGR_GITHUB_REPOSITORY||'ecooorg/bf';
+ // Deliberately ignore legacy IMMOGR_GITHUB_BRANCH / options.branch: ImmoGR data is part of
+ // the application repository and MUST only ever be committed to the deployment branch.
+ const branch=IMMOGR_GITHUB_DATA_BRANCH;
+ if(!/^[\\w.-]+\\/[\\w.-]+$/.test(repository))return {saved:false,reason:'invalid repository configuration'};
  const fetchImpl=options.fetchImpl||fetch,api='https://api.github.com/repos/'+repository,headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
  async function request(url:string,method='GET',body?:unknown){const response=await fetchImpl(url,{method,headers:{...headers,...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});if(!response.ok){const text=(await response.text()).slice(0,300);throw new Error('GitHub API '+method+' '+response.status+': '+text);}return response.json() as Promise<any>;}
  const compact=compactSnapshot(snapshot),currentFolder=runFolderName(compact),basePath='data/immogr/runs',currentPath=basePath+'/'+currentFolder;
  try{
-  let parentSha:string;
-  try{
-   const ref=await request(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/'));
-   parentSha=ref.object.sha;
-  }catch(error){
-   if(!String(error).includes('404'))throw error;
-   const mainRef=await request(api+'/git/ref/heads/main');
-   parentSha=mainRef.object.sha;
-   await request(api+'/git/refs','POST',{ref:'refs/heads/'+branch,sha:parentSha});
-  }
-  const base=await request(api+'/git/commits/'+parentSha),existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1'),treeItems=existing.tree||[];
+  // Read the current main head. Never create another ref and never fall back to a data branch.
+  const ref=await request(api+'/git/ref/heads/main');
+  const parentSha=String(ref?.object?.sha||'');
+  if(!/^[0-9a-f]{40}$/i.test(parentSha))throw new Error('GitHub main ref returned an invalid commit SHA');
+  const base=await request(api+'/git/commits/'+parentSha);
+  const existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1');
+  if(existing.truncated)throw new Error('GitHub main tree is truncated; refusing an incomplete archive update');
+  const treeItems=existing.tree||[];
   const archiveIds=new Set<string>();
-  for(const item of treeItems){const match=String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\/result\.json$/);if(match)archiveIds.add(match[1]);}
+  for(const item of treeItems){const match=String(item.path||'').match(/^data\\/immogr\\/runs\\/([^/]+)\\/result\\.json$/);if(match)archiveIds.add(match[1]);}
   archiveIds.add(currentFolder);
   const keepIds=[...archiveIds].sort().reverse().slice(0,RETAIN_RUNS),keepSet=new Set(keepIds);
   const resultByFolder=new Map<string,any>();
   let savedRegistry:any[]=[];
   const savedRegistryItem=treeItems.find((entry:any)=>entry.path==='data/immogr/saved-cards.json');
   if(savedRegistryItem){try{const blob=await request(api+'/git/blobs/'+savedRegistryItem.sha);const parsed=JSON.parse(Buffer.from(String(blob.content||''),'base64').toString('utf8'));if(Array.isArray(parsed.cards))savedRegistry=parsed.cards;}catch{/* rebuild from retained run results if the saved-card index is unreadable */}}
-  // Read and compact the retained previous result blobs before rewriting the current data tree.
   for(const folder of keepIds.filter(id=>id!==currentFolder)){
    const item=treeItems.find((entry:any)=>entry.path===basePath+'/'+folder+'/result.json');
    if(!item)continue;
    try{const blob=await request(api+'/git/blobs/'+item.sha),old=compactSnapshot(JSON.parse(Buffer.from(String(blob.content||''),'base64').toString('utf8')) as ImmoGRRunSnapshot);resultByFolder.set(folder,old);}catch{/* invalid old archive is omitted rather than copied forward */}
   }
-  // Recover cards from retained archives as well as the persistent register, then merge this run.
-  for(const [folder,old] of resultByFolder.entries()){
+  for(const old of resultByFolder.values()){
    const merged=mergeImmoGRSavedCardBatch(savedRegistry,old.cards||[],{localityId:old.localityId,runId:old.runId,completedAt:old.completedAt});
    savedRegistry=merged.cards;
   }
   const savedMerge=mergeImmoGRSavedCardBatch(savedRegistry,compact.cards||[],{localityId:compact.localityId,runId:compact.runId,completedAt:compact.completedAt});
   savedRegistry=savedMerge.cards;
-  const savedRegistryJson=JSON.stringify({schemaVersion:1,updatedAt:compact.completedAt,count:savedRegistry.length,limitReached:savedMerge.limitReached,cards:savedRegistry},null,2)+'\n';
+  const savedRegistryJson=JSON.stringify({schemaVersion:1,updatedAt:compact.completedAt,count:savedRegistry.length,limitReached:savedMerge.limitReached,cards:savedRegistry},null,2)+'\\n';
   const writes:Array<{path:string;content:string}>=[
-   {path:currentPath+'/result.json',content:JSON.stringify(compact,null,2)+'\n'},
+   {path:currentPath+'/result.json',content:JSON.stringify(compact,null,2)+'\\n'},
    {path:currentPath+'/diagnostic.log',content:diagnosticLog(compact)},
    {path:'data/immogr/saved-cards.json',content:savedRegistryJson},
-   ...[...resultByFolder.entries()].flatMap(([folder,old])=>[{path:basePath+'/'+folder+'/result.json',content:JSON.stringify(old,null,2)+'\n'},{path:basePath+'/'+folder+'/diagnostic.log',content:diagnosticLog(old)}]),
+   ...[...resultByFolder.entries()].flatMap(([folder,old])=>[{path:basePath+'/'+folder+'/result.json',content:JSON.stringify(old,null,2)+'\\n'},{path:basePath+'/'+folder+'/diagnostic.log',content:diagnosticLog(old)}]),
   ];
   const blobs=await Promise.all(writes.map(file=>request(api+'/git/blobs','POST',{content:file.content,encoding:'utf-8'})));
-  const tree=await request(api+'/git/trees','POST',{tree:writes.map((file,i)=>({path:file.path,mode:'100644',type:'blob',sha:blobs[i].sha}))});
-  const commit=await request(api+'/git/commits','POST',{message:'ImmoGR: replace data snapshot with compact last-10 archives',tree:tree.sha,parents:[]});
-  await request(api+'/git/refs/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/'),'PATCH',{sha:commit.sha,force:true});
+  const treeEntries:any[]=writes.map((file,i)=>({path:file.path,mode:'100644',type:'blob',sha:blobs[i].sha}));
+  // Prune only expired ImmoGR run folders; retain all application files and saved cards.
+  const expiredFolders=new Set<string>();
+  for(const item of treeItems){
+   const match=String(item.path||'').match(/^data\\/immogr\\/runs\\/([^/]+)\\//);
+   if(match&&!keepSet.has(match[1]))expiredFolders.add(match[1]);
+  }
+  for(const item of treeItems){
+   const match=String(item.path||'').match(/^data\\/immogr\\/runs\\/([^/]+)\\//);
+   if(match&&expiredFolders.has(match[1]))treeEntries.push({path:item.path,mode:item.mode||'100644',type:item.type||'blob',sha:null});
+  }
+  const tree=await request(api+'/git/trees','POST',{base_tree:base.tree.sha,tree:treeEntries});
+  const commit=await request(api+'/git/commits','POST',{message:'ImmoGR: save compact search archives on main',tree:tree.sha,parents:[parentSha]});
+  // Non-force update: if main moved concurrently GitHub rejects this write instead of overwriting newer work.
+  await request(api+'/git/refs/heads/main','PATCH',{sha:commit.sha,force:false});
   return {saved:true,commitSha:commit.sha,branch,paths:writes.map(file=>file.path),savedCardCount:savedRegistry.length,savedCardsAdded:savedMerge.added,savedCardsUpdated:savedMerge.updated,savedCardsLimitReached:savedMerge.limitReached};
  }catch(error){return {saved:false,reason:String((error as Error)?.message||error).slice(0,240)};}
 }
@@ -238,7 +251,7 @@ export async function readLatestImmoGRRun(root=dataDir()):Promise<ImmoGRRunSnaps
 /** Read the persistent deduplicated card register; independent of the 10-run diagnostic retention. */
 export async function readSavedImmoGRCardsFromGitHub(options:{token?:string;repository?:string;branch?:string;localityId?:string;fetchImpl?:typeof fetch}={}):Promise<any[]>{
  const token=options.token??process.env.IMMOGR_GITHUB_TOKEN;if(!token)return [];
- const repository=options.repository||process.env.IMMOGR_GITHUB_REPOSITORY||'ecooorg/bf',configuredBranch=options.branch??process.env.IMMOGR_GITHUB_BRANCH,branch=configuredBranch&&configuredBranch!=='main'?configuredBranch:'immogr-data';
+ const repository=options.repository||process.env.IMMOGR_GITHUB_REPOSITORY||'ecooorg/bf',branch=IMMOGR_GITHUB_DATA_BRANCH;
  const fetchImpl=options.fetchImpl||fetch,api='https://api.github.com/repos/'+repository,headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
  try{
   const ref=await fetchImpl(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/'),{headers});if(!ref.ok)return [];
@@ -254,7 +267,7 @@ export async function readSavedImmoGRCardsFromGitHub(options:{token?:string;repo
 /** Read the newest durable run from the non-deploying GitHub data branch. */
 export async function readLatestImmoGRRunFromGitHub(options:{token?:string;repository?:string;branch?:string;fetchImpl?:typeof fetch}={}):Promise<ImmoGRRunSnapshot|null>{
  const token=options.token??process.env.IMMOGR_GITHUB_TOKEN;if(!token)return null;
- const repository=options.repository||process.env.IMMOGR_GITHUB_REPOSITORY||'ecooorg/bf',configuredBranch=options.branch??process.env.IMMOGR_GITHUB_BRANCH,branch=configuredBranch&&configuredBranch!=='main'?configuredBranch:'immogr-data';
+ const repository=options.repository||process.env.IMMOGR_GITHUB_REPOSITORY||'ecooorg/bf',branch=IMMOGR_GITHUB_DATA_BRANCH;
  const fetchImpl=options.fetchImpl||fetch,api='https://api.github.com/repos/'+repository,headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
  try{const ref=await fetchImpl(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/'),{headers});if(!ref.ok)return null;const refData=await ref.json() as any;const commit=await fetchImpl(api+'/git/commits/'+refData.object.sha,{headers});if(!commit.ok)return null;const commitData=await commit.json() as any;const tree=await fetchImpl(api+'/git/trees/'+commitData.tree.sha+'?recursive=1',{headers});if(!tree.ok)return null;const treeData=await tree.json() as any;const candidates=(treeData.tree||[]).filter((item:any)=>/^data\/immogr\/runs\/[^/]+\/result\.json$/.test(String(item.path||''))).sort((a:any,b:any)=>String(b.path).localeCompare(String(a.path)));for(const item of candidates){const blob=await fetchImpl(api+'/git/blobs/'+item.sha,{headers});if(!blob.ok)continue;const data=await blob.json() as any;const encoded=String(data.content||'');if(encoded)return JSON.parse(Buffer.from(encoded,'base64').toString('utf8')) as ImmoGRRunSnapshot;}return null;}catch{return null;}
 }
