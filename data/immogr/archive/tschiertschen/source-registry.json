@@ -2071,6 +2071,18 @@
       "lastCheckedAt": "2026-12-01T22:58:38.771Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-de8df836f9a1a60e",
+      "localityId": "tschiertschen",
+      "name": "Technik 172",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=technology",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-01T22:59:48.679Z",
+      "lastCheckedAt": "2026-12-01T22:59:48.679Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
