@@ -1511,6 +1511,18 @@
       "lastCheckedAt": "2026-12-01T23:19:13.382Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0e621db75caaffda",
+      "localityId": "passugg",
+      "name": "Bündner Jahrbuch : Zeitschrift für Kunst, Kultur und Geschichte Graubündens 18",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:journal=bjb-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:19:52.671Z",
+      "lastCheckedAt": "2026-12-01T23:19:52.671Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
