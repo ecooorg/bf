@@ -61,7 +61,7 @@ test('Commit badge is wired for all shells that show ModeMenu', () => {
   assert.match(read('src/ProjectMode.tsx'), /CommitBadge/);
 });
 
-test('ImmoGR foreground search uses only the standalone registered-source engine', () => {
+test('Legacy ImmoGR foreground crawler endpoint remains bounded and isolated (not the product method)', () => {
   const app = read('src/App.tsx');
   const main = read('src/main.tsx');
   const page = read('src/ImmoGR.tsx');
@@ -120,4 +120,23 @@ test('ImmoGR runtime has no retired ImmoFinder migration files or executable mod
   for (const legacyPath of ['server/immofinder', 'server/immofinderRoutes.ts', 'src/immoCard.ts']) {
     assert.equal(existsSync(path.join(root, legacyPath)), false, legacyPath + ' must be absent');
   }
+});
+
+
+test('ImmoGR instructions enforce the direct-to-owner historical rental prospect mission', () => {
+  const agents = read('AGENTS.md');
+  const mission = read('docs/IMMOGR_MISSION_AND_METHOD.md');
+  const product = read('docs/IMMOGR_PRODUCT_SPECIFICATION.md');
+  const acceptance = read('docs/IMMOGR_ACCEPTANCE_CRITERIA.md');
+  assert.match(agents, /Potential Landlord Register/);
+  assert.match(agents, /Do not use pre-existing property lists/);
+  assert.match(mission, /direct-to-owner rental prospecting research system/);
+  assert.match(mission, /historical local accommodation evidence/);
+  assert.match(mission, /fully enumerated|every individual accommodation entry/i);
+  assert.match(mission, /owner\/contact intelligence/i);
+  assert.match(mission, /Tier 5 — portals, aggregators, agencies \(supporting only\)/);
+  assert.match(mission, /No current advertisement is required|A current listing is not required/);
+  assert.match(mission, /No automated outreach/);
+  assert.doesNotMatch(product, /Surface A|Surface B|3\.5–5\.5 rooms|five-fact/i);
+  assert.match(acceptance, /No portal-first or agency-first strategy/);
 });
