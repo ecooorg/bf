@@ -959,6 +959,18 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.dorfverein-tschiertschen.ch/dorf_infos/dorfgeschichte_tschiertschen"
+    },
+    {
+      "recordId": "tschiertschen-swa-direct-pdf-2556707",
+      "locality": "tschiertschen",
+      "family": "historical_accommodation_catalogues",
+      "title": "SWA dossier direct PDF: Tschiertschen Hotel Pension Jäger, 1945–46",
+      "url": "https://www.e-manuscripta.ch/swa/download/pdf/2556707",
+      "period": "Original digitized PDF, 2.79 MB; Public Domain Mark; direct download route to be tested by collector.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Public Domain Mark",
+      "discoveredFrom": "https://www.e-manuscripta.ch/swa/content/titleinfo/2556707"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage."
