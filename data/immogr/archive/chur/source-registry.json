@@ -1475,6 +1475,18 @@
       "lastCheckedAt": "2026-12-01T23:53:34.781Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5b9a08c474f0ef5a",
+      "localityId": "chur",
+      "name": "Landsitzungen",
+      "canonicalUrl": "https://www.chur.ch/index.php/politikstadtrat/78277",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:54:14.671Z",
+      "lastCheckedAt": "2026-12-01T23:54:14.671Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
