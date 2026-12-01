@@ -6115,10 +6115,15 @@
       "title": "Postkarten-Set",
       "url": "https://www.chur.ch/index.php/geschichtechur/73783",
       "period": "Discovered as a linked public archive/document from Publikationen",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/publikationen"
+      "discoveredFrom": "https://www.chur.ch/index.php/publikationen",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:18:44.072Z",
+      "finalUrl": "https://www.chur.ch/index.php/geschichtechur/73783",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:18:44.072Z"
     },
     {
       "recordId": "src-08a4a262087ab895",
@@ -42167,7 +42172,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:18:34.873Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:18:44.072Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
