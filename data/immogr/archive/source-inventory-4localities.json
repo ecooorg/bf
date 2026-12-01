@@ -7549,10 +7549,15 @@
       "title": "Die Berner Woche Neu Zuletzt ergänzt 30.11.2026 1938-1948",
       "url": "https://www.e-periodica.ch/journals/bwo-002",
       "period": "Discovered as a linked public archive/document from Alle Zeitschriften",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals"
+      "discoveredFrom": "https://www.e-periodica.ch/journals",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:44:28.177Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/bwo-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:44:28.177Z"
     },
     {
       "recordId": "src-3aa3d4d8b7f01069",
@@ -24683,6 +24688,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D"
+    },
+    {
+      "recordId": "src-022c56f0d4e00808",
+      "sourceId": "src-022c56f0d4e00808",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/bwo-002?lang=de",
+      "period": "Discovered as a linked public archive/document from Die Berner Woche Neu Zuletzt ergänzt 30.11.2026 1938-1948",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-002"
+    },
+    {
+      "recordId": "src-3b949c7937eaaeef",
+      "sourceId": "src-3b949c7937eaaeef",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/bwo-002?lang=fr",
+      "period": "Discovered as a linked public archive/document from Die Berner Woche Neu Zuletzt ergänzt 30.11.2026 1938-1948",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-002"
+    },
+    {
+      "recordId": "src-854703f6ee1553d0",
+      "sourceId": "src-854703f6ee1553d0",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/bwo-002?lang=en",
+      "period": "Discovered as a linked public archive/document from Die Berner Woche Neu Zuletzt ergänzt 30.11.2026 1938-1948",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -24703,7 +24747,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T22:41:58.985Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T22:44:28.177Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

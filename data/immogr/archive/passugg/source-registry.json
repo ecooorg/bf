@@ -935,6 +935,18 @@
       "lastCheckedAt": "2026-12-01T22:41:24.681Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b1ad2b961c0de746",
+      "localityId": "passugg",
+      "name": "Die Berner Woche Neu Zuletzt ergänzt 30.11.2026 1938-1948",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/bwo-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:44:28.177Z",
+      "lastCheckedAt": "2026-12-01T22:44:28.177Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
