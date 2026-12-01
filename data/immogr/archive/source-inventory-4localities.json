@@ -9571,10 +9571,15 @@
       "title": "Bericht der Eidgenössischen Kommission zur Überwachung der Radioaktivität 3",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:journal=rad-001",
       "period": "Discovered as a linked public archive/document from Anhang 70",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:31:10.477Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:journal=rad-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:31:10.477Z"
     },
     {
       "recordId": "src-0ac73857534abdab",
@@ -47863,6 +47868,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:author=%5Bs.n.%5D"
+    },
+    {
+      "recordId": "src-2e9747572792c725",
+      "sourceId": "src-2e9747572792c725",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Appendix&q=passugg&lang=de&f:journal=rad-001",
+      "period": "Discovered as a linked public archive/document from Bericht der Eidgenössischen Kommission zur Überwachung der Radioaktivität 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:journal=rad-001"
+    },
+    {
+      "recordId": "src-dac2ee8f0ff51d53",
+      "sourceId": "src-dac2ee8f0ff51d53",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Appendix&q=passugg&lang=fr&f:journal=rad-001",
+      "period": "Discovered as a linked public archive/document from Bericht der Eidgenössischen Kommission zur Überwachung der Radioaktivität 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:journal=rad-001"
+    },
+    {
+      "recordId": "src-1e159335e149f22b",
+      "sourceId": "src-1e159335e149f22b",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Appendix&q=passugg&lang=en&f:journal=rad-001",
+      "period": "Discovered as a linked public archive/document from Bericht der Eidgenössischen Kommission zur Überwachung der Radioaktivität 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:journal=rad-001"
+    },
+    {
+      "recordId": "src-3a4f8eb3f3077f9a",
+      "sourceId": "src-3a4f8eb3f3077f9a",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Typ Anhang",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:journal=rad-001",
+      "period": "Discovered as a linked public archive/document from Bericht der Eidgenössischen Kommission zur Überwachung der Radioaktivität 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:journal=rad-001"
+    },
+    {
+      "recordId": "src-00db536d3f7f507c",
+      "sourceId": "src-00db536d3f7f507c",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Eidgenössische Kommission zur Überwachung der Radioaktivität 3",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:editor=Eidgen%C3%B6ssische%20Kommission%20zur%20%C3%9Cberwachung%20der%20Radioaktivit%C3%A4t&f:journal=rad-001",
+      "period": "Discovered as a linked public archive/document from Bericht der Eidgenössischen Kommission zur Überwachung der Radioaktivität 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:journal=rad-001"
+    },
+    {
+      "recordId": "src-51acbaae1b3f3710",
+      "sourceId": "src-51acbaae1b3f3710",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Technik 3",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=Appendix&f:journal=rad-001",
+      "period": "Discovered as a linked public archive/document from Bericht der Eidgenössischen Kommission zur Überwachung der Radioaktivität 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:journal=rad-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -47883,7 +47966,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T23:31:00.976Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T23:31:10.477Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

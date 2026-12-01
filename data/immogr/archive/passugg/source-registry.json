@@ -1679,6 +1679,18 @@
       "lastCheckedAt": "2026-12-01T23:30:26.971Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9aceb579ae751b81",
+      "localityId": "passugg",
+      "name": "Bericht der Eidgenössischen Kommission zur Überwachung der Radioaktivität 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:journal=rad-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:31:10.477Z",
+      "lastCheckedAt": "2026-12-01T23:31:10.477Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
