@@ -113,7 +113,7 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
       // Wikipedia API search results.
       else if(Array.isArray(json?.query?.search)){for(const item of json.query.search){const title=String(item.title||'');const snippet=String(item.snippet||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();if(title){links.push({url:new URL('/wiki/'+encodeURIComponent(title.replace(/ /g,'_')),final.origin).toString(),label:'Wikipedia: '+title});lines.push(title+(snippet?' | '+snippet:''));}}}
       // Wikidata entity search.
-      else if(Array.isArray(json?.search)){for(const item of json.search){const id=String(item.id||'');const label=String(item.label||item.description||id);if(/^Q\d+$/.test(id){links.push({url:'https://www.wikidata.org/wiki/'+id,label:'Wikidata: '+label});lines.push(id+' | '+label+' | '+String(item.description||''));}}}
+      else if(Array.isArray(json?.search)){for(const item of json.search){const id=String(item.id||'');const label=String(item.label||item.description||id);if(/^Q\d+$/.test(id)){links.push({url:'https://www.wikidata.org/wiki/'+id,label:'Wikidata: '+label});lines.push(id+' | '+label+' | '+String(item.description||''));}}}
       // Internet Archive advanced-search results.
       else if(Array.isArray(json?.response?.docs)){for(const item of json.response.docs){const id=String(item.identifier||'');const title=String(item.title||id);if(id){links.push({url:'https://archive.org/details/'+encodeURIComponent(id),label:'Internet Archive: '+title});lines.push(title+' | '+id+' | '+String(item.date||'')+' | '+String(item.mediatype||''));}}}
       // Google Books search.
