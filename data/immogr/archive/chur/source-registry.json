@@ -851,6 +851,18 @@
       "lastCheckedAt": "2026-12-01T22:40:06.274Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5e23a831f845f05f",
+      "localityId": "chur",
+      "name": "Internet Archive: The militant Christian; ... 1669",
+      "canonicalUrl": "https://archive.org/details/bim_early-english-books-1641-1700_the-militant-christian-_coven-stephen_1669",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T22:40:58.272Z",
+      "lastCheckedAt": "2026-12-01T22:40:58.272Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
