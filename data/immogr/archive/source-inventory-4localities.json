@@ -153,9 +153,15 @@
       "title": "Lebendiges Praden local history",
       "url": "https://praden.org/geschichte",
       "period": "Historical place-name, tourism, pensions, Kurhaus and Gasthaus Krone, 1912 tourism association. Full capture pending.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-7577ad4390e371f3",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:11:52.408Z",
+      "finalUrl": "https://praden.org/geschichte",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:11:52.408Z"
     },
     {
       "recordId": "praden-0",
@@ -1871,6 +1877,6 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:11:45.648Z"
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:11:52.408Z"
 }
