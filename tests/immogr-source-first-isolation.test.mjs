@@ -23,7 +23,7 @@ test('foreground ImmoGR search is wired only to the standalone source-first engi
   assert.doesNotMatch(serverEntry, /registerImmoGRRoutes\(app,\s*\{[^}]*searchClient/);
   assert.doesNotMatch(routes, /setInterval/);
   assert.doesNotMatch(engine, /page-parser|deterministic-extractor|page-classifier|discovery-scope|Serper|Gemini|config\/immogr\/sources\.json/);
-  assert.match(engine, /fetchImmoGRPage/); // security-bounded public HTTP transport only
+  assert.match(engine, /fetchImmoGRPage/);\n  assert.match(engine, /pageText: text/); // security-bounded public HTTP transport only
   assert.match(engine, /respectRobots: true/);
   assert.match(engine, /useJinaFallback: false/);
 });
