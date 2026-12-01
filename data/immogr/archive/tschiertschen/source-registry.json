@@ -1687,6 +1687,18 @@
       "lastCheckedAt": "2026-12-01T22:31:02.478Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e1f4c3db56925322",
+      "localityId": "tschiertschen",
+      "name": "Research catalogue: Forstwissenschaften, die Schweiz betreffende Publikationen des Jahres 1985. Sciences forestières, les publications de l'année 1985 concernant la Suisse",
+      "canonicalUrl": "https://openalex.org/W7233689942",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T22:31:36.179Z",
+      "lastCheckedAt": "2026-12-01T22:31:36.179Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }
