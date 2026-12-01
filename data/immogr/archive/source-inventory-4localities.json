@@ -996,9 +996,13 @@
       "title": "FN XII 18/24 Nr. 05228 Tschiertschen village entrance, church and parsonage (1908)",
       "url": "https://portacultura.gr.ch/api/records/7188de5b26f64a278b1840ec309f3b57/export/",
       "period": "State Archive glass negative by Christian and Hans Leonhard Meisser; village entrance, Reformed church, parsonage and surroundings; freely viewable, digital use copy.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:27:34.946Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-029",
@@ -2680,7 +2684,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:27:28.164Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:27:34.946Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }
