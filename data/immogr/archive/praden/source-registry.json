@@ -1955,6 +1955,18 @@
       "lastCheckedAt": "2026-12-01T23:43:53.781Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-646046fb1e658ca9",
+      "localityId": "praden",
+      "name": "Quellen und Forschungen zur Bündner Geschichte 17",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Chapter&f:journal=qbg-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:44:43.771Z",
+      "lastCheckedAt": "2026-12-01T23:44:43.771Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
