@@ -5367,10 +5367,15 @@
       "title": "Research catalogue: Cosmogenic and Geological Evidence for the Occurrence of a Ma-Long Feedback between Uplift and Denudation, Chur Region, Swiss Alps",
       "url": "https://openalex.org/W3195642066",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:57:04.777Z",
+      "finalUrl": "https://openalex.org/works/W3195642066",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:57:04.777Z"
     },
     {
       "recordId": "src-7dbcde2de4f00855",
@@ -31555,6 +31560,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Wiget,%20Theodor"
+    },
+    {
+      "recordId": "src-2715ef361e1fca80",
+      "sourceId": "src-2715ef361e1fca80",
+      "locality": "chur",
+      "family": "openalex_discovery",
+      "title": "Earth and Planetary Sciences",
+      "url": "https://openalex.org/fields/19",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Cosmogenic and Geological Evidence for the Occurrence of a Ma-Long Feedback between Uplift and Denudation, Chur Region, Swiss Alps",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W3195642066"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -31575,7 +31593,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:56:56.373Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:57:04.777Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

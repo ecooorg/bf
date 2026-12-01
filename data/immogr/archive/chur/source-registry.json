@@ -1079,6 +1079,18 @@
       "lastCheckedAt": "2026-12-01T22:56:31.279Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e0c466cfc9b7f6e3",
+      "localityId": "chur",
+      "name": "Research catalogue: Cosmogenic and Geological Evidence for the Occurrence of a Ma-Long Feedback between Uplift and Denudation, Chur Region, Swiss Alps",
+      "canonicalUrl": "https://openalex.org/W3195642066",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T22:57:04.777Z",
+      "lastCheckedAt": "2026-12-01T22:57:04.777Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
