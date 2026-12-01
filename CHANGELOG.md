@@ -1,3 +1,6 @@
+## C132 — P132.7j: create 45-locality archive registry (2026-12-01)
+- Add canonical locality IDs/names/groups for all 45 targets, with explicit pending alias/postcode/boundary verification; no invented geography. Only Tschiertschen archive is currently seeded.
+
 ## C132 — P132.7i: start Tschiertschen archive research and storage policy (2026-12-01)
 - Begin source-first archive collection with 8 source/document records and 30 provisional candidates transcribed from a historical 2015/16 accommodation directory. Original issue, unit identity, rental address and ownership remain unverified; source coverage is incomplete.
 - Add archive format/storage policy and locality registry seed. No original binaries copied; storage cap is policy-only.

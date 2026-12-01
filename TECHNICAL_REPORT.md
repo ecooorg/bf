@@ -1,3 +1,8 @@
+## P132.7j — 45-locality archive index (2026-12-01)
+
+- **CHANGE:** Added canonical locality index for all 45 target names and groups, marking research state. Tschiertschen seeded; other 44 explicitly empty/not researched. Aliases, postal codes and boundary review pending rather than guessed.
+- **LIMITS:** Collector, source discovery pipeline, OCR, size measurement/enforcement are not implemented. Tschiertschen directory candidates remain provisional. CI and Render deployment for this commit not yet verified.
+
 ## P132.7i — Initial locality archive research (2026-12-01)
 
 - **CHANGE:** Tschiertschen archive seeded with 8 source records, 8 document records, and 30 provisional entries from a 2015/16 accommodation-directory transcription. Supporting discoveries: official brochure index, tourism law, Guest ABC, resort planning report, village-history index, and archive/antiquarian historical brochure records.

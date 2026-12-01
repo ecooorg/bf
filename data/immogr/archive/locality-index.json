@@ -2,22 +2,770 @@
   "schemaVersion": 1,
   "targets": [
     {
+      "id": "chur",
+      "canonicalName": "Chur",
+      "canton": "GR",
+      "group": 0,
+      "aliases": [
+        "Chur"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "araschgen",
+      "canonicalName": "Araschgen",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Araschgen"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "bonaduz",
+      "canonicalName": "Bonaduz",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Bonaduz"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "churwalden",
+      "canonicalName": "Churwalden",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Churwalden"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "domat-ems",
+      "canonicalName": "Domat/Ems",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Domat/Ems"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "felsberg",
+      "canonicalName": "Felsberg",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Felsberg"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "haldenstein",
+      "canonicalName": "Haldenstein",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Haldenstein"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "igis",
+      "canonicalName": "Igis",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Igis"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "landquart",
+      "canonicalName": "Landquart",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Landquart"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "maladers",
+      "canonicalName": "Maladers",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Maladers"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "malix",
+      "canonicalName": "Malix",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Malix"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "passugg",
+      "canonicalName": "Passugg",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Passugg"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "praden",
+      "canonicalName": "Praden",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Praden"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "reichenau",
+      "canonicalName": "Reichenau",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Reichenau"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "rhazuns",
+      "canonicalName": "Rhäzüns",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Rhäzüns"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "tamins",
+      "canonicalName": "Tamins",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Tamins"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "trimmis",
+      "canonicalName": "Trimmis",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Trimmis"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "trin",
+      "canonicalName": "Trin",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Trin"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "trin-digg",
+      "canonicalName": "Trin Digg",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Trin Digg"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "trin-mulin",
+      "canonicalName": "Trin Mulin",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Trin Mulin"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
       "id": "tschiertschen",
       "canonicalName": "Tschiertschen",
       "canton": "GR",
       "group": 1,
-      "postcode": [
-        "7064"
-      ],
       "aliases": [
-        "Tschiertscha (historical name; context verification needed)"
+        "Tschiertschen"
       ],
+      "postcodes": [],
+      "boundaryReview": "pending",
       "period": {
         "from": 2006,
         "to": 2026
       },
+      "archiveState": "collecting",
+      "profileStatus": "seeded_partial"
+    },
+    {
+      "id": "untervaz",
+      "canonicalName": "Untervaz",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Untervaz"
+      ],
+      "postcodes": [],
       "boundaryReview": "pending",
-      "profileStatus": "seeded"
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "zizers",
+      "canonicalName": "Zizers",
+      "canton": "GR",
+      "group": 1,
+      "aliases": [
+        "Zizers"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "cazis",
+      "canonicalName": "Cazis",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Cazis"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "domleschg",
+      "canonicalName": "Domleschg",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Domleschg"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "flasch",
+      "canonicalName": "Fläsch",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Fläsch"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "flims",
+      "canonicalName": "Flims",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Flims"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "grusch",
+      "canonicalName": "Grüsch",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Grüsch"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "jenins",
+      "canonicalName": "Jenins",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Jenins"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "laax",
+      "canonicalName": "Laax",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Laax"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "lenzerheide",
+      "canonicalName": "Lenzerheide",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Lenzerheide"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "maienfeld",
+      "canonicalName": "Maienfeld",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Maienfeld"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "malans",
+      "canonicalName": "Malans",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Malans"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "mastrils",
+      "canonicalName": "Mastrils",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Mastrils"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "parpan",
+      "canonicalName": "Parpan",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Parpan"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "pratval",
+      "canonicalName": "Pratval",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Pratval"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "rodels",
+      "canonicalName": "Rodels",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Rodels"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "rothenbrunnen",
+      "canonicalName": "Rothenbrunnen",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Rothenbrunnen"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "says",
+      "canonicalName": "Says",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Says"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "scharans",
+      "canonicalName": "Scharans",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Scharans"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "sils-im-domleschg",
+      "canonicalName": "Sils im Domleschg",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Sils im Domleschg"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "st-peter",
+      "canonicalName": "St. Peter",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "St. Peter"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "summaprada",
+      "canonicalName": "Summaprada",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Summaprada"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "thusis",
+      "canonicalName": "Thusis",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Thusis"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
+    },
+    {
+      "id": "valbella",
+      "canonicalName": "Valbella",
+      "canton": "GR",
+      "group": 2,
+      "aliases": [
+        "Valbella"
+      ],
+      "postcodes": [],
+      "boundaryReview": "pending",
+      "period": {
+        "from": 2007,
+        "to": 2026
+      },
+      "archiveState": "empty_not_researched",
+      "profileStatus": "canonical_name_only"
     }
-  ]
+  ],
+  "note": "Canonical names/groups from server/immogr/localities.ts. Only postcode 7064 is verified for Tschiertschen; other aliases/postcodes and boundaries remain to be validated."
 }
