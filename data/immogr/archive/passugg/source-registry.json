@@ -539,6 +539,18 @@
       "lastCheckedAt": "2026-12-01T22:14:34.372Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7b6df83a29b80b95",
+      "localityId": "passugg",
+      "name": "Coaz, C. 11",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:15:08.892Z",
+      "lastCheckedAt": "2026-12-01T22:15:08.892Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
