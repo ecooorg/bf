@@ -79,12 +79,29 @@ function compactObservation(value:any){
  };
 }
 function compactSnapshot(input:ImmoGRRunSnapshot):ImmoGRRunSnapshot{
- const snapshot:any={...input};
- snapshot.cards=(Array.isArray(input.cards)?input.cards:[]).slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun).map(compactCard);
- snapshot.observations=(Array.isArray(input.observations)?input.observations:[]).slice(-IMMOGR_ARCHIVE_POLICY.maxObservationsPerRun).map(compactObservation).filter(Boolean);
- snapshot.seeds=(Array.isArray(input.seeds)?input.seeds:[]).slice(0,100).map(seed=>({...seed,label:boundedString(seed.label,240),url:boundedString(seed.url,2048),sourceId:boundedString(seed.sourceId,120)}));
- if(Array.isArray(input.propertyCandidates))snapshot.propertyCandidates=input.propertyCandidates.slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun).map(item=>compactUnknown(item));
- if(Array.isArray(input.publicContactCandidates))snapshot.publicContactCandidates=input.publicContactCandidates.slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun*4).map(item=>compactUnknown(item));
+ const sourceRequest:any=input.request||{};
+ const snapshot:any={
+  schemaVersion:1,
+  runId:boundedString(input.runId,80),
+  localityId:boundedString(input.localityId,120),
+  localityName:boundedString(input.localityName,160),
+  buildCommit:input.buildCommit==null?null:boundedString(input.buildCommit,80),
+  startedAt:boundedString(input.startedAt,40),
+  completedAt:boundedString(input.completedAt,40),
+  request:{
+   concurrency:Number.isFinite(sourceRequest.concurrency)?Math.max(1,Math.min(8,sourceRequest.concurrency)):1,
+   timeoutMs:Number.isFinite(sourceRequest.timeoutMs)?Math.max(4000,Math.min(20000,sourceRequest.timeoutMs)):14000,
+   maxPages:Number.isFinite(sourceRequest.maxPages)?Math.max(1,Math.min(IMMOGR_ARCHIVE_POLICY.maxPagesPerRun,sourceRequest.maxPages)):IMMOGR_ARCHIVE_POLICY.maxPagesPerRun,
+   seedCount:Number.isFinite(sourceRequest.seedCount)?Math.max(0,Math.min(100,sourceRequest.seedCount)):0
+  },
+  seeds:(Array.isArray(input.seeds)?input.seeds:[]).slice(0,100).map(seed=>({label:boundedString(seed.label,240),url:boundedString(seed.url,2048),sourceId:boundedString(seed.sourceId,120),format:seed.format==='pdf'?'pdf' as const:'html' as const})),
+  summary:Object.fromEntries(Object.entries(input.summary||{}).filter(([key,value])=>typeof key==='string'&&Number.isFinite(value)).slice(0,80).map(([key,value])=>[boundedString(key,80),value])),
+  cards:(Array.isArray(input.cards)?input.cards:[]).slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun).map(compactCard),
+  observations:(Array.isArray(input.observations)?input.observations:[]).slice(-IMMOGR_ARCHIVE_POLICY.maxObservationsPerRun).map(compactObservation).filter(Boolean),
+  flags:{qualificationApplied:false as const,legacySearchInvoked:false as const,benchmarkTargetsUsedForSearch:false as const}
+ };
+ if(Array.isArray(input.propertyCandidates))snapshot.propertyCandidates=input.propertyCandidates.slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun).map(item=>compactUnknown(item)).filter(item=>item!==undefined);
+ if(Array.isArray(input.publicContactCandidates))snapshot.publicContactCandidates=input.publicContactCandidates.slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun*4).map(item=>compactUnknown(item)).filter(item=>item!==undefined);
  if(input.benchmarkComparison!==undefined)snapshot.benchmarkComparison=compactUnknown(input.benchmarkComparison);
  const jsonBytes=()=>Buffer.byteLength(JSON.stringify(snapshot));
  while(jsonBytes()>IMMOGR_ARCHIVE_POLICY.maxArchiveJsonBytes){
