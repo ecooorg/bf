@@ -1567,6 +1567,18 @@
       "lastCheckedAt": "2026-12-01T22:20:45.475Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-84ae0b1a5f45ffd5",
+      "localityId": "tschiertschen",
+      "name": "Protokoll GV 2026",
+      "canonicalUrl": "https://www.tschiertschen.ch/sites/tschiertschen/files/2026-05/Protokoll%20GV%202026%20unterschrieben.pdf",
+      "canonicalDomain": "www.tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T22:21:18.481Z",
+      "lastCheckedAt": "2026-12-01T22:21:18.481Z",
+      "rightsStatus": "pending",
+      "status": "manual_review"
     }
   ]
 }

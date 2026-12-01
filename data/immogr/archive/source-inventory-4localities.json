@@ -8149,10 +8149,15 @@
       "title": "Protokoll GV 2026",
       "url": "https://www.tschiertschen.ch/sites/tschiertschen/files/2026-05/Protokoll%20GV%202026%20unterschrieben.pdf",
       "period": "Discovered as a linked public archive/document from Tourismusverein",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.tschiertschen.ch/de/service/ueber-uns/tourismusverein-tschiertschen-praden"
+      "discoveredFrom": "https://www.tschiertschen.ch/de/service/ueber-uns/tourismusverein-tschiertschen-praden",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:21:18.481Z",
+      "finalUrl": "https://www.tschiertschen.ch/sites/tschiertschen/files/2026-05/Protokoll%20GV%202026%20unterschrieben.pdf",
+      "captureReason": "PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED",
+      "capturedAt": "2026-12-01T22:21:18.481Z"
     },
     {
       "recordId": "src-690b21fb8e7098f4",
@@ -16597,7 +16602,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:21:12.874Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:21:18.481Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
