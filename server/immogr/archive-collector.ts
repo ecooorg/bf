@@ -130,8 +130,8 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
     try{capture=await fetchPublicLead(lead);}
     catch(error){
       const attempts=Number(lead.attempts||0)+1;
-      lead.attempts=attempts;lead.lastAttemptAt=now;lead.lastError=String((error as Error)?.message||error).slice(0,220);
-      const permanent=/SOURCE_HTTP_(401|403|404|410)|ACCESS_CHALLENGE|CROSS_HOST_REDIRECT_BLOCKED|URL_PRIVATE_HOST/.test(lead.lastError);
+      lead.attempts=attempts;lead.lastAttemptAt=now;const lastError=String((error as Error)?.message||error).slice(0,220);lead.lastError=lastError;
+      const permanent=/SOURCE_HTTP_(401|403|404|410)|ACCESS_CHALLENGE|CROSS_HOST_REDIRECT_BLOCKED|URL_PRIVATE_HOST/.test(lastError);
       lead.fullCaptureStatus=permanent||attempts>=3?'manual_review':'pending';
       lead.failureClass=permanent?'access_restricted_or_not_found':'transient';
       lead.discoveryStatus='capture_attempted';

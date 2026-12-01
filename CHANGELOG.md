@@ -1,3 +1,8 @@
+## C132 — P132.8d: typed permanent-failure classification (2026-12-01)
+- Fix TypeScript narrowing for the source failure classifier by testing a local string value rather than the open-ended inventory record field.
+- Preserve immediate manual-review handling for permanent 401/403/404/410 and access-policy failures, plus transient retries.
+- Synchronize package metadata to 132.8d. CI and Render deployment pending.
+
 ## C132 — P132.8c: IIIF item-ID parser correction (2026-12-01)
 - Correct the e-manuscripta fallback item-ID parser to use path-segment extraction and numeric validation, avoiding over-escaped regular-expression syntax.
 - Keep public IIIF manifest fallback, immediate permanent-error classification and `[skip render] [skip ci]` on data commits.

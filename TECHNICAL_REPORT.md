@@ -1,3 +1,9 @@
+## P132.8d — TypeScript failure-classification correction (2026-12-01)
+
+- **CI FINDING:** The new permanent-error classifier passed an `unknown` inventory field to `RegExp.test`.
+- **FIX:** Normalize the exception to a local string variable and use that for classification and stored error text.
+- **VERSION:** package metadata synchronized to 132.8d. CI and Render deployment pending.
+
 ## P132.8c — IIIF fallback parser correction (2026-12-01)
 
 - **CI FINDING:** TypeScript caught an over-escaped slash in the e-manuscripta fallback URL ID expression before deployment.
