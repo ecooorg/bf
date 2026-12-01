@@ -136,9 +136,15 @@
       "title": "Official Tschiertschen brochure index",
       "url": "https://www.tschiertschen.ch/de/service/information/broschueren",
       "period": "2025/26 winter, summer 2025, guest ABC, flyer and monthly newsletter; issue-level downloads pending.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-e0c801b3fe248709",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T18:06:19.233Z",
+      "finalUrl": "https://www.tschiertschen.ch/de/service/information/broschueren",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T18:06:19.233Z"
     },
     {
       "recordId": "praden-0",
@@ -1205,6 +1211,84 @@
       "rightsReview": "Bibliographic index only; some records are physical card catalogue/on-site; no full-text copy retained.",
       "metadataCapturedAt": "2026-12-01T17:42:41.324Z",
       "captureReason": "Public research portal/local-history metadata indexed; result enumeration and rights review pending."
+    },
+    {
+      "recordId": "src-de99d64ba7999402",
+      "sourceId": "src-de99d64ba7999402",
+      "locality": "tschiertschen",
+      "family": "municipal_and_tourism_archives",
+      "title": "Webcams",
+      "url": "https://www.tschiertschen.ch/de/service/aktuelles/live-bilder-dem-skigebiet-dem-dorf",
+      "period": "Discovered as a linked public archive/document from Official Tschiertschen brochure index",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.tschiertschen.ch/de/service/information/broschueren"
+    },
+    {
+      "recordId": "src-2ed3d0ac1ed3a625",
+      "sourceId": "src-2ed3d0ac1ed3a625",
+      "locality": "tschiertschen",
+      "family": "municipal_and_tourism_archives",
+      "title": "Tourismusverein",
+      "url": "https://www.tschiertschen.ch/de/service/ueber-uns/tourismusverein-tschiertschen-praden",
+      "period": "Discovered as a linked public archive/document from Official Tschiertschen brochure index",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.tschiertschen.ch/de/service/information/broschueren"
+    },
+    {
+      "recordId": "src-ff40654ebde96a71",
+      "sourceId": "src-ff40654ebde96a71",
+      "locality": "tschiertschen",
+      "family": "municipal_and_tourism_archives",
+      "title": "Broschüre inkl. Pistenplan als PDF herunterladen",
+      "url": "https://www.tschiertschen.ch/sites/tschiertschen/files/2025-09/tschiertschen_winter_broschuere_2025-2026.pdf",
+      "period": "Discovered as a linked public archive/document from Official Tschiertschen brochure index",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.tschiertschen.ch/de/service/information/broschueren"
+    },
+    {
+      "recordId": "src-6015d1f269f81c51",
+      "sourceId": "src-6015d1f269f81c51",
+      "locality": "tschiertschen",
+      "family": "municipal_and_tourism_archives",
+      "title": "Broschüre als PDF herunterladen",
+      "url": "https://www.tschiertschen.ch/sites/tschiertschen/files/2025-05/tschiertschen_sommer_prospekt_2025_web.pdf",
+      "period": "Discovered as a linked public archive/document from Official Tschiertschen brochure index",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.tschiertschen.ch/de/service/information/broschueren"
+    },
+    {
+      "recordId": "src-d77eab996e13bfd3",
+      "sourceId": "src-d77eab996e13bfd3",
+      "locality": "tschiertschen",
+      "family": "municipal_and_tourism_archives",
+      "title": "Flyer&nbsp;als PDF herunterladen",
+      "url": "https://www.tschiertschen.ch/sites/tschiertschen/files/2022-07/tschiertschen_brosch%C3%BCre_ausflugsziele.pdf",
+      "period": "Discovered as a linked public archive/document from Official Tschiertschen brochure index",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.tschiertschen.ch/de/service/information/broschueren"
+    },
+    {
+      "recordId": "src-9dbca6ac5280dd84",
+      "sourceId": "src-9dbca6ac5280dd84",
+      "locality": "tschiertschen",
+      "family": "municipal_and_tourism_archives",
+      "title": "Gäste-ABC&nbsp;als PDF herunterladen",
+      "url": "https://www.tschiertschen.ch/sites/tschiertschen/files/2025-12/Ga%CC%88ste-ABC%20Tschiertschen.pdf",
+      "period": "Discovered as a linked public archive/document from Official Tschiertschen brochure index",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.tschiertschen.ch/de/service/information/broschueren"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage."

@@ -1039,6 +1039,18 @@
       "rightsStatus": "Bibliographic index only; some records are physical card catalogue/on-site; no full-text copy retained.",
       "status": "metadata_only",
       "notes": "National Library geographic catalogue/card index contains references to periodical articles on localities, regions, districts and cantons from 1913 onward, including the appropriate route for a Tschiertschen place-name search; some entries require on-site consultation."
+    },
+    {
+      "sourceId": "src-e0c801b3fe248709",
+      "localityId": "tschiertschen",
+      "name": "Official Tschiertschen brochure index",
+      "canonicalUrl": "https://www.tschiertschen.ch/de/service/information/broschueren",
+      "canonicalDomain": "www.tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T18:06:19.233Z",
+      "lastCheckedAt": "2026-12-01T18:06:19.233Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

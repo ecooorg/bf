@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T17:42:41.324Z",
+  "updatedAt": "2026-12-01T18:06:19.233Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -26,7 +26,7 @@
       "label": "Municipal and tourist-office archives",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "documentCount": 5,
       "note": "Brochure index, Guest ABC and history index identified; issue downloads not enumerated."
     },
@@ -250,7 +250,7 @@
     }
   ],
   "totals": {
-    "sources": 77,
+    "sources": 78,
     "documents": 80,
     "pages": 10,
     "entries": 237,
