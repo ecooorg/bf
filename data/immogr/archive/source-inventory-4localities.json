@@ -13197,10 +13197,15 @@
       "title": "Christoffels kirchen zu Tschiertschen söllicher maß das wir darzuo unnd daran zuo rechtem luttend ewigen... Tschiertschen und Praden gelegen: Item zum ersten de",
       "url": "https://www.e-periodica.ch/view/bmb-001/1899/4/249",
       "period": "Discovered as a linked public archive/document from Deutsch",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen"
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:02:22.280Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-001/1899/4/249",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:02:22.280Z"
     },
     {
       "recordId": "src-af0e71e8c292fae7",
@@ -34417,6 +34422,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:journal=neb-001"
+    },
+    {
+      "recordId": "src-d8b5658af7cd7474",
+      "sourceId": "src-d8b5658af7cd7474",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Zeitschrift Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde",
+      "url": "https://www.e-periodica.ch/journals/bmb-001",
+      "period": "Discovered as a linked public archive/document from Christoffels kirchen zu Tschiertschen söllicher maß das wir darzuo unnd daran zuo rechtem luttend ewigen... Tschiertschen und Praden gelegen: Item zum ersten de",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1899/4/249"
+    },
+    {
+      "recordId": "src-225b3ca253f49b89",
+      "sourceId": "src-225b3ca253f49b89",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1899:4/manifest",
+      "period": "Discovered as a linked public archive/document from Christoffels kirchen zu Tschiertschen söllicher maß das wir darzuo unnd daran zuo rechtem luttend ewigen... Tschiertschen und Praden gelegen: Item zum ersten de",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1899/4/249"
+    },
+    {
+      "recordId": "src-3a86afe28d9456f4",
+      "sourceId": "src-3a86afe28d9456f4",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1899:4::334/manifest",
+      "period": "Discovered as a linked public archive/document from Christoffels kirchen zu Tschiertschen söllicher maß das wir darzuo unnd daran zuo rechtem luttend ewigen... Tschiertschen und Praden gelegen: Item zum ersten de",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1899/4/249"
+    },
+    {
+      "recordId": "src-a16ef5c02bb79de2",
+      "sourceId": "src-a16ef5c02bb79de2",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1899:4::487/manifest",
+      "period": "Discovered as a linked public archive/document from Christoffels kirchen zu Tschiertschen söllicher maß das wir darzuo unnd daran zuo rechtem luttend ewigen... Tschiertschen und Praden gelegen: Item zum ersten de",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1899/4/249"
+    },
+    {
+      "recordId": "src-ae18ca8c5ff6ff94",
+      "sourceId": "src-ae18ca8c5ff6ff94",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1899:4::488/manifest",
+      "period": "Discovered as a linked public archive/document from Christoffels kirchen zu Tschiertschen söllicher maß das wir darzuo unnd daran zuo rechtem luttend ewigen... Tschiertschen und Praden gelegen: Item zum ersten de",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1899/4/249"
+    },
+    {
+      "recordId": "src-4fb415303f06c769",
+      "sourceId": "src-4fb415303f06c769",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1899:4::346/manifest",
+      "period": "Discovered as a linked public archive/document from Christoffels kirchen zu Tschiertschen söllicher maß das wir darzuo unnd daran zuo rechtem luttend ewigen... Tschiertschen und Praden gelegen: Item zum ersten de",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1899/4/249"
+    },
+    {
+      "recordId": "src-b1fbc93f6e49b7bd",
+      "sourceId": "src-b1fbc93f6e49b7bd",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1899:4::349/manifest",
+      "period": "Discovered as a linked public archive/document from Christoffels kirchen zu Tschiertschen söllicher maß das wir darzuo unnd daran zuo rechtem luttend ewigen... Tschiertschen und Praden gelegen: Item zum ersten de",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1899/4/249"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -34437,7 +34533,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T23:02:13.681Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T23:02:22.280Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
