@@ -1871,6 +1871,18 @@
       "lastCheckedAt": "2026-12-01T23:42:37.085Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-eb8cb417d076a4f4",
+      "localityId": "passugg",
+      "name": "Buchbesprechung 37",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:43:19.781Z",
+      "lastCheckedAt": "2026-12-01T23:43:19.781Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
