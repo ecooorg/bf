@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-01T21:12:10.825Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-dfc64f4beb734553",
+      "localityId": "chur",
+      "name": "City archive research/holdings guide",
+      "canonicalUrl": "https://www.chur.ch/dienstleistungen/19942",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:12:50.333Z",
+      "lastCheckedAt": "2026-12-01T21:12:50.333Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
