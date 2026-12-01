@@ -863,6 +863,18 @@
       "lastCheckedAt": "2026-12-01T22:40:58.272Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fdf5e1d23e2b7d50",
+      "localityId": "chur",
+      "name": "Internet Archive: Mirko Baselgia : Primum",
+      "canonicalUrl": "https://archive.org/details/mirkobaselgiapri0000base",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T22:41:33.376Z",
+      "lastCheckedAt": "2026-12-01T22:41:33.376Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
