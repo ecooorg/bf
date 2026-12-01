@@ -2888,10 +2888,15 @@
       "title": "Chur - die älteste Stadt der Schweiz",
       "url": "https://www.chur.ch/geschichtechur/65665",
       "period": "Discovered as a linked public archive/document from Official Chur history/Archive pearls/maps index",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/geschichtechur"
+      "discoveredFrom": "https://www.chur.ch/geschichtechur",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:04:10.774Z",
+      "finalUrl": "https://www.chur.ch/geschichte",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:04:10.774Z"
     },
     {
       "recordId": "src-70a2ecb48b2fb913",
@@ -10624,6 +10629,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch"
+    },
+    {
+      "recordId": "src-76b6cd093cdda11a",
+      "sourceId": "src-76b6cd093cdda11a",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "Chur – die älteste Stadt der Schweiz (ausgewählt)",
+      "url": "https://www.chur.ch/geschichte",
+      "period": "Discovered as a linked public archive/document from Chur - die älteste Stadt der Schweiz",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/geschichtechur/65665"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -10644,7 +10662,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:04:03.673Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:04:10.774Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
