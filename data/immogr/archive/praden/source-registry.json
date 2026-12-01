@@ -131,6 +131,18 @@
       "lastCheckedAt": "2026-12-01T21:39:03.777Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-360b12829da44ec5",
+      "localityId": "praden",
+      "name": "OpenAlex research catalogue search: Praden",
+      "canonicalUrl": "https://api.openalex.org/works?search=Praden%20Graub%C3%BCnden%20history&per-page=20",
+      "canonicalDomain": "api.openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T21:39:57.487Z",
+      "lastCheckedAt": "2026-12-01T21:39:57.487Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

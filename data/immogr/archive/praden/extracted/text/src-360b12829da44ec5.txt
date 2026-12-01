@@ -1,0 +1,7 @@
+OpenAlex research catalogue search: Praden
+Temperatur und Wasserqualität der Plessur, des Tiejer Bachs und der Landquart bei Klosters/Äuja (Kt. Graubünden): Daten und Interpretation | 2000 | book | 
+Regionsprofil Arosa Schanfigg | 2016 | report | https://doi.org/10.21256/zhaw-22517
+Tick range expansion to higher elevations: does Borrelia burgdorferi sensu lato facilitate the colonisation of marginal habitats? | 2022 | article | https://doi.org/10.1186/s12862-022-02058-x
+Bacterial microbiota composition of Ixodes ricinus ticks: the role of environmental variation, tick characteristics and microbial interactions | 2019 | article | https://doi.org/10.7717/peerj.8217
+Elevational Changes in Bacterial Microbiota Structure and Diversity in an Arthropod-Disease Vector | 2021 | article | https://doi.org/10.1007/s00248-021-01879-5
+Peer Review #3 of "Bacterial microbiota composition of Ixodes ricinus ticks: the role of environmental variation, tick characteristics and microbial interactions (v0.1)" | 2019 | peer-review | https://doi.org/10.7287/peerj.8217v0.1/reviews/3
