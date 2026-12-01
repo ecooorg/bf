@@ -1199,6 +1199,18 @@
       "lastCheckedAt": "2026-12-01T22:56:14.473Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-357d5a797a124582",
+      "localityId": "praden",
+      "name": "Naturwissenschaften 82",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=sciences",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:56:47.776Z",
+      "lastCheckedAt": "2026-12-01T22:56:47.776Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
