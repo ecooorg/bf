@@ -42,6 +42,15 @@ function linksFrom(html: string, baseUrl: string): string[] {
   return [...found];
 }
 function isCatalogue(url: string): boolean { const parsed = new URL(url); return /\/Tschiertschen\/ukv\/?$/i.test(parsed.pathname) || /\/ukv\/(?:result|search)\//i.test(parsed.pathname) || /\/ukv\/search$/i.test(parsed.pathname); }
+function isDetailPath(url: string): boolean { return /\/ukv\/house\//i.test(new URL(url).pathname); }
+/** Same-host /ukv/ links are queued only when they are property detail pages; contact, result-variant, ordering and language pages add no new properties. */
+function isQueueableChild(child: string): boolean { const pathname = new URL(child).pathname; return !/\/ukv\//i.test(pathname) || /\/ukv\/house\//i.test(pathname); }
+/** Aggregator index pages list many unrelated properties; they are evidence of a platform, not one accommodation. */
+function isAggregatorIndex(url: string): boolean {
+  const parsed = new URL(url); const host = parsed.hostname.toLowerCase();
+  if (!/(?:^|\.)(?:airbnb|vrbo|booking|holidu|tripadvisor|fewo-direkt|expedia)\.[a-z.]+$/.test(host)) return false;
+  return !/\/(?:rooms|h|hotel|details?)\/[^/]+/i.test(parsed.pathname);
+}
 function localityIn(text: string): string | null {
   if (/\bTschiertschen\b/i.test(text)) return 'Tschiertschen';
   if (/\bPraden\b/i.test(text)) return 'Praden';
@@ -126,26 +135,33 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       if (isPdf) { try { if (!result.page.rawBytes) throw new Error('pdf_bytes_missing'); const pdf = await getDocumentProxy(result.page.rawBytes, { maxImageSize: 16000000 }); if (pdf.numPages > 40) throw new Error('pdf_page_limit'); const extracted = await extractText(pdf, { mergePages: true }); text = String(extracted.text || '').slice(0, 90000); pdfTextExtracted = text.trim().length > 80; const linkResult = await extractLinks(pdf); pdfLinks = linkResult.links.flat().filter(value => /^https:\/\//i.test(value)); if (!title) title = text.split(/\r?\n/).map(line => line.trim()).find(line => line.length > 5 && line.length < 180) || ''; } catch (error) { unsupported++; observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'unsupported', reason: 'pdf_extraction_failed:' + String((error as Error)?.message || error).slice(0,100), httpStatus: result.page.statusCode }); continue; } }
       const childLinks = [...new Set([...linksFrom(html, finalUrl), ...pdfLinks])];
       const pdfEntries = pdfTextExtracted ? extractPdfAccommodationEntries(text) : [];
-      const catalog = isCatalogue(finalUrl) || pdfEntries.length >= 3 || (childLinks.length >= 3 && /unterk[uü]nfte|ferienwohnungen|tschiertschen/i.test(title + ' ' + text.slice(0, 800)));
+      const catalog = !isDetailPath(finalUrl) && (isCatalogue(finalUrl) || pdfEntries.length >= 3 || (childLinks.length >= 3 && /unterk[uü]nfte|ferienwohnungen|tschiertschen/i.test(title + ' ' + text.slice(0, 800))));
       let cardCreated = pdfEntries.length > 0;
       if (catalog) {
         catalogues++;
         for (const entry of pdfEntries) { const propertyKey = normalizedPropertyKey(entry.title); const id = 'pdf-' + propertyKey.replace(/[^a-z0-9]+/g, '-').slice(0,70); if (!cards.some(card => normalizedPropertyKey(card.title) === propertyKey)) cards.push({ id, title: entry.title, url: canonicalSourceUrl(finalUrl), host: new URL(finalUrl).hostname, locality: 'Tschiertschen', priceText: null, priceAmount: null, currency: null, pricePeriod: null, rooms: roomCount(entry.excerpt), excerpt: entry.excerpt, sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)] }); }
-        for (const child of childLinks) if (!queued.has(child)) { queued.add(child); queue.push({ url: child, label: 'Detail page discovered from ' + task.label, sourceId: task.sourceId, format: 'html' }); detailLinks++; }
-        if (/\/Tschiertschen\/ukv\/?$|\/ukv\/(?:result|search)\/?$/i.test(new URL(finalUrl).pathname)) for (const pageNo of Array.from({length: 2}, (_, i) => i + 2)) { const next = new URL('/Tschiertschen/ukv/result/?page=' + pageNo, finalUrl).toString(); if (!queued.has(next)) { queued.add(next); queue.push({ url: next, label: 'Catalogue page ' + pageNo, sourceId: task.sourceId, format: 'html' }); } }
+        const frontItems: typeof queue = []; const backItems: typeof queue = [];
+        for (const child of childLinks) {
+          if (queued.has(child) || !isQueueableChild(child)) continue;
+          queued.add(child); detailLinks++;
+          const item = { url: child, label: 'Detail page discovered from ' + task.label, sourceId: task.sourceId, format: 'html' as const };
+          (isDetailPath(child) ? frontItems : backItems).push(item);
+        }
+        // Property detail pages are fetched before any other discovered link so the page budget is never spent on variants first.
+        queue.splice(cursor, 0, ...frontItems); queue.push(...backItems);
       }
       const facts = priceFacts(text); const rooms = roomCount(text); const selectedLocality = targets[0]?.benchmarkTitle || ''; const locality = localityIn(text) || (selectedLocality && text.toLocaleLowerCase().includes(selectedLocality.toLocaleLowerCase()) ? selectedLocality : null);
-      const outsideTargetLocality = /\b7000\s+Chur\b/i.test(text);
+      const outsideTargetLocality = /\b7000\s+Chur\b/i.test(text) && locality === null && !/\/Tschiertschen\/ukv\//i.test(finalUrl); const aggregatorIndex = isAggregatorIndex(finalUrl);
       const accommodation = /ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|maien[sä]ss|holiday (?:home|apartment|rental)|vacation rental|appartement|wohnung|haus mieten/i.test(title + ' ' + text.slice(0, 5000));
       const utilityPage = /(?:preise|pricing|price|kontakt|contact|booking|buchen|belegung|availability|galerie|gallery|downloads?|impressum|agb|terms|datenschutz|privacy)(?:\.html)?(?:\/|$)/i.test(new URL(finalUrl).pathname) || /(?:preise|mietpreise|kontakt|buchen|belegungskalender|galerie|downloads|impressum|datenschutz)/i.test(title);
       const detailPage = /\/ukv\/house\//i.test(new URL(finalUrl).pathname) || (!catalog && !utilityPage && accommodation && title.length > 2 && (locality !== null || /tschiertschen|praden/i.test(finalUrl) || /(?:\/listing\/|\/property\/|\/ferienwohnung|\/ferienhaus|\/unterkunft)/i.test(new URL(finalUrl).pathname)));
-      if (detailPage && title && !outsideTargetLocality && !catalog) {
+      if (detailPage && title && !outsideTargetLocality && !catalog && !aggregatorIndex) {
         const id = canonicalSourceUrl(finalUrl).replace(/\/$/, '');
         const propertyKey = normalizedPropertyKey(title);
         const duplicate = cards.some(card => card.id === id || (propertyKey.length >= 5 && normalizedPropertyKey(card.title) === propertyKey && card.locality === locality));
         if (!duplicate) { cards.push({ id, title, url: canonicalSourceUrl(finalUrl), host, locality, ...facts, rooms, excerpt: text.slice(0, 520), sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)] }); cardCreated = true; } else { const existing = cards.find(card => card.id === id || (propertyKey.length >= 5 && normalizedPropertyKey(card.title) === propertyKey && card.locality === locality)); if (existing) { if (!existing.sourceUrls.includes(canonicalSourceUrl(finalUrl))) existing.sourceUrls.push(canonicalSourceUrl(finalUrl)); if (existing.url.toLowerCase().includes('.pdf') && !finalUrl.toLowerCase().includes('.pdf')) { existing.url = canonicalSourceUrl(finalUrl); existing.host = new URL(finalUrl).hostname; existing.title = title.length > existing.title.length ? title : existing.title; existing.sourceId = task.sourceId; existing.httpStatus = result.page.statusCode; } if (!existing.priceText && facts.priceText) Object.assign(existing, facts); if (existing.rooms == null && rooms != null) existing.rooms = rooms; if (text.length > existing.excerpt.length) existing.excerpt = text.slice(0, 520); } }
       }
-      observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'retrieved', httpStatus: result.page.statusCode, pageTitle: title || (pdfTextExtracted ? '(PDF text extracted)' : '(no title in fetched HTML)'), textLength: text.length, discoveredDetailUrls: childLinks.length, cardCreated, reason: pdfTextExtracted ? 'pdf_text_extracted' : undefined });
+      observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'retrieved', httpStatus: result.page.statusCode, pageTitle: title || (pdfTextExtracted ? '(PDF text extracted)' : '(no title in fetched HTML)'), textLength: text.length, discoveredDetailUrls: childLinks.length, cardCreated, reason: aggregatorIndex ? 'aggregator_index_page_no_card' : pdfTextExtracted ? 'pdf_text_extracted' : undefined });
     }
   };
   await Promise.all(Array.from({ length: concurrency }, () => worker()));

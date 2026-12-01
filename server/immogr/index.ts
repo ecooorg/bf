@@ -201,6 +201,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const runtimeSeeds: RegisteredTarget[] = seeds.map((seed, index) => ({
         benchmarkId: 'source-seed-' + index, benchmarkTitle: locality.name + ' source seed', sourceUrls: [seed],
       }));
+      const runId = randomUUID(); const buildCommit = process.env.RENDER_GIT_COMMIT || null;
       const startedAt = new Date().toISOString();
       const report = await crawlRegisteredSources(runtimeSeeds, { concurrency: 5, timeoutMs: 14000, maxPages: 120 });
       let benchmarkComparison: ReturnType<typeof compareSourceCardsToBenchmark> | undefined;
@@ -210,8 +211,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const benchmarkManifest = JSON.parse(readFileSync(benchmarkPath, 'utf8')) as { targets: Array<{benchmarkId:string;benchmarkTitle:string}> };
         benchmarkComparison = compareSourceCardsToBenchmark(benchmarkManifest.targets.map(target => ({ benchmarkId: target.benchmarkId, benchmarkTitle: target.benchmarkTitle })), report.cards.map(card => ({ id: card.id, title: card.title, url: card.url, description: card.excerpt })));
       }
+      console.info('[ImmoGR] source-first run', { runId, buildCommit, localityId, startedAt, completedAt: new Date().toISOString(), ...report.summary, benchmarkMatched: benchmarkComparison?.matchedCount ?? null });
       return res.json({
-        success: true, mode: 'independent_source_research', localityId, localityName: locality.name, startedAt,
+        success: true, mode: 'independent_source_research', runId, buildCommit, localityId, localityName: locality.name, startedAt,
         completedAt: new Date().toISOString(), summary: report.summary, cards: report.cards, observations: report.observations, ...(benchmarkComparison ? { benchmarkComparison } : {}),
         qualificationApplied: false, legacySearchInvoked: false, benchmarkTargetsUsedForSearch: false, benchmarkTitlesLoadedForEvaluationOnly: localityId === 'tschiertschen',
         disclaimer: 'Live crawl of locality catalogue/search seeds and discovered public detail pages. Benchmark targets are evaluation-only for Tschiertschen; they never seed retrieval or create cards. No rental price, duration or room-count filters are applied.'
