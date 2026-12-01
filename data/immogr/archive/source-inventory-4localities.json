@@ -1938,13 +1938,12 @@
       "url": "https://web.archive.org/cdx/search/cdx?url=praden.org%2F*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=urlkey&limit=100",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "seedType": "discovery_query",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-01T21:47:02.372Z",
-      "lastError": "The operation was aborted due to timeout",
-      "nextAttemptAt": "2026-12-01T21:57:11.382Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-01T21:57:16.675Z",
+      "lastError": "SOURCE_HTTP_503",
       "failureClass": "transient"
     },
     {
@@ -9006,7 +9005,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:57:09.676Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:57:16.675Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
