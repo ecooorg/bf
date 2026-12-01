@@ -287,6 +287,18 @@
       "lastCheckedAt": "2026-12-01T21:50:37.572Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ea4e760a48e4b768",
+      "localityId": "chur",
+      "name": "Der Lindauer Bote",
+      "canonicalUrl": "https://www.chur.ch/index.php/geschichtechur/96613",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:51:14.503Z",
+      "lastCheckedAt": "2026-12-01T21:51:14.503Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
