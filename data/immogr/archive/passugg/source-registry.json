@@ -1343,6 +1343,18 @@
       "lastCheckedAt": "2026-12-01T23:08:43.677Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2baf6a25dbf97d79",
+      "localityId": "passugg",
+      "name": "Gehörlosen-Zeitung 84",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:journal=son-005",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:09:25.277Z",
+      "lastCheckedAt": "2026-12-01T23:09:25.277Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
