@@ -1979,6 +1979,18 @@
       "lastCheckedAt": "2026-12-01T23:45:27.074Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b38c54b3668fbd10",
+      "localityId": "praden",
+      "name": "Mémoires de la Société Neuchâteloise des Sciences Naturelles 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Chapter&f:journal=mem-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:46:10.972Z",
+      "lastCheckedAt": "2026-12-01T23:46:10.972Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
