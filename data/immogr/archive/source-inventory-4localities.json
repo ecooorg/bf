@@ -8642,10 +8642,15 @@
       "title": "Jenny, Georg 5",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Jenny,%20Georg",
       "period": "Discovered as a linked public archive/document from Artikel 616",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:06:37.775Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Jenny,%20Georg",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:06:37.775Z"
     },
     {
       "recordId": "src-625c29cad6cca1d7",
@@ -36537,6 +36542,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=fr&q=praden"
+    },
+    {
+      "recordId": "src-f0fb845ed8bf7a57",
+      "sourceId": "src-f0fb845ed8bf7a57",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Article&q=passugg&f:author=Jenny%2C+Georg&lang=de",
+      "period": "Discovered as a linked public archive/document from Jenny, Georg 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Jenny,%20Georg"
+    },
+    {
+      "recordId": "src-7d2ca5522d1723b0",
+      "sourceId": "src-7d2ca5522d1723b0",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Article&q=passugg&f:author=Jenny%2C+Georg&lang=fr",
+      "period": "Discovered as a linked public archive/document from Jenny, Georg 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Jenny,%20Georg"
+    },
+    {
+      "recordId": "src-6d95b8420da752eb",
+      "sourceId": "src-6d95b8420da752eb",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Article&q=passugg&f:author=Jenny%2C+Georg&lang=en",
+      "period": "Discovered as a linked public archive/document from Jenny, Georg 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Jenny,%20Georg"
+    },
+    {
+      "recordId": "src-021aced330bcf0a6",
+      "sourceId": "src-021aced330bcf0a6",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Lehrpersonen Graubünden 5",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Jenny,%20Georg&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "period": "Discovered as a linked public archive/document from Jenny, Georg 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Jenny,%20Georg"
+    },
+    {
+      "recordId": "src-398e2e9496cdece1",
+      "sourceId": "src-398e2e9496cdece1",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 5",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:type=Article&f:author=Jenny,%20Georg",
+      "period": "Discovered as a linked public archive/document from Jenny, Georg 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Jenny,%20Georg"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -36557,7 +36627,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T23:06:27.073Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T23:06:37.775Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
