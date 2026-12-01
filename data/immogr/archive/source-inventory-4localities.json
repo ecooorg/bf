@@ -279,9 +279,13 @@
       "title": "Rätisches Museum annual report 2024—Passugg postcards/inventory",
       "url": "https://raetischesmuseum.gr.ch/de/besuch/shop/Lists/ShopPublikationen/Attachments/42/Raetisches-museum-JB24_digital.pdf",
       "period": "OCR lists historic Kurhaus, Kronenhof, Fontana, Quellenhaus, drinking hall and Gasthaus zur Mühle postcards. Item IDs and record links pending.",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:12:42.526Z",
+      "lastError": "Invalid PDF structure.",
+      "failureClass": "transient"
     },
     {
       "recordId": "passugg-0",
@@ -2053,6 +2057,6 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:12:31.368Z"
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:12:42.526Z"
 }
