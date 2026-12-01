@@ -38,6 +38,10 @@ test('standalone crawler builds cards only from live fetched page content, never
   assert.equal(report.summary.uniqueSourceUrls, 2);
   assert.equal(report.summary.fetchedPages, 1);
   assert.equal(report.summary.unsupportedDocuments, 1);
+  assert.equal(report.summary.pagesWithText, 1);
+  assert.equal(report.summary.pdfDocumentsRetrieved, 0);
+  assert.equal(report.summary.pdfPagesRead, 0);
+  assert.equal(report.summary.pdfEntryCandidates, 0);
   assert.equal(report.cards.length, 1);
   assert.equal(report.cards[0].title, 'Ferienwohnung Hirt');
   assert.notEqual(report.cards[0].title, targets[0].benchmarkTitle);
@@ -69,6 +73,9 @@ test('catalogue pages expand to actual same-host detail pages without old extrac
   assert.ok(seen.some((url) => url.includes('/ukv/house/1')));
   assert.ok(!seen.some((url) => url.includes('page=2')), 'result-page variants carry no new properties');
   assert.equal(report.cards.length, 1);
+  assert.equal(report.summary.cataloguePages, 1);
+  assert.equal(report.summary.pagesWithText, 2);
+  assert.equal(report.summary.pagesWithCards, 1);
   assert.equal(report.cards[0].title, 'Ferienhaus Alpenblick');
 });
 test('detail-page language variants and fragment links collapse to one fetched card', async () => {
