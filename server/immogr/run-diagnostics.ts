@@ -5,7 +5,7 @@ const RETAIN_RUNS=30;
 function dataDir(){return path.resolve(process.env.IMMOGR_DATA_DIR||path.join(process.cwd(),'data','immogr'));}
 async function atomicWrite(file:string,data:string){const tmp=file+'.tmp-'+process.pid+'-'+Date.now();await writeFile(tmp,data,{encoding:'utf8',mode:0o600});await rename(tmp,file);}
 function diagnosticLog(snapshot:ImmoGRRunSnapshot,json:string){return ['ImmoGR source-first search diagnostic log','Run: '+snapshot.runId,'Locality: '+snapshot.localityName+' ('+snapshot.localityId+')','Started: '+snapshot.startedAt,'Completed: '+snapshot.completedAt,'Commit: '+(snapshot.buildCommit||'unknown'),'Summary: '+JSON.stringify(snapshot.summary),'Cards: '+snapshot.cards.length,'URL observations: '+snapshot.observations.length,'','Full snapshot follows:',json].join('\n');}
-function runFolderName(snapshot:ImmoGRRunSnapshot){const stamp=snapshot.completedAt.replace(/[-:]/g,'').replace(/\\.\\d+Z$/,'Z');return stamp+'_'+snapshot.runId.replace(/[^a-zA-Z0-9_-]/g,'_');}
+function runFolderName(snapshot:ImmoGRRunSnapshot){const stamp=snapshot.completedAt.replace(/[-:]/g,'').replace(/\\.\\d+/,'');return stamp+'_'+snapshot.runId.replace(/[^a-zA-Z0-9_-]/g,'_');}
 export async function persistImmoGRRun(snapshot:ImmoGRRunSnapshot,root=dataDir()){
  const json=JSON.stringify(snapshot,null,2)+'\n',log=diagnosticLog(snapshot,json),runDir=path.join(root,'runs'),folder=path.join(runDir,runFolderName(snapshot));
  await mkdir(runDir,{recursive:true,mode:0o700});
@@ -27,7 +27,7 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
  if(!/^[\w.-]+\/[\w.-]+$/.test(repository)||!/^[-\w./]+$/.test(branch)||branch.includes('..'))return {saved:false,reason:'invalid repository or branch configuration'};
  const fetchImpl=options.fetchImpl||fetch,api='https://api.github.com/repos/'+repository,headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
  async function request(url:string,method='GET',body?:unknown){const response=await fetchImpl(url,{method,headers:{...headers,...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});if(!response.ok){const text=(await response.text()).slice(0,300);throw new Error('GitHub API '+method+' '+response.status+': '+text);}return response.json() as Promise<any>;}
- const json=JSON.stringify(snapshot,null,2)+'\n',log=diagnosticLog(snapshot,json),basePath='data/immogr/runs/'+runFolderName(snapshot.runId),files=[{path:'data/immogr/latest-run.json',content:json},{path:'data/immogr/latest-run.log',content:log},{path:basePath+'/result.json',content:json},{path:basePath+'/diagnostic.log',content:log}];
+ const json=JSON.stringify(snapshot,null,2)+'\n',log=diagnosticLog(snapshot,json),basePath='data/immogr/runs/'+runFolderName(snapshot),files=[{path:'data/immogr/latest-run.json',content:json},{path:'data/immogr/latest-run.log',content:log},{path:basePath+'/result.json',content:json},{path:basePath+'/diagnostic.log',content:log}];
  try{
   const ref=await request(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/')),parentSha=ref.object.sha,base=await request(api+'/git/commits/'+parentSha);
   const existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1'),archivedRunIds=[...new Set((existing.tree||[]).map((item:any)=>String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\/(?:result\.json|diagnostic\.log)$/)?.[1]).filter(Boolean))].sort().reverse();
