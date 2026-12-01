@@ -5223,10 +5223,15 @@
       "title": "Research catalogue: Multidisciplinary Identification of the Controversial Freedom Fighter Jörg Jenatsch, Assassinated 1639 in Chur, Switzerland",
       "url": "https://openalex.org/W2568581157",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:50:55.172Z",
+      "finalUrl": "https://openalex.org/works/W2568581157",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:50:55.172Z"
     },
     {
       "recordId": "src-3a7125601eaf8bff",
@@ -27749,7 +27754,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:50:45.872Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:50:55.172Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
