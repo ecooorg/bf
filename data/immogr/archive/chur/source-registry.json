@@ -623,6 +623,18 @@
       "lastCheckedAt": "2026-12-01T22:21:50.202Z",
       "rightsStatus": "Public domain",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-e8b8a83ff9582424",
+      "localityId": "chur",
+      "name": "Original image: File:Waldhaus Flims, Jugendstilhalle.jpg",
+      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Waldhaus_Flims%2C_Jugendstilhalle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "canonicalDomain": "upload.wikimedia.org",
+      "sourceFamily": "commons_image_discovery",
+      "firstSeenAt": "2026-12-01T22:23:59.076Z",
+      "lastCheckedAt": "2026-12-01T22:23:59.076Z",
+      "rightsStatus": "Public domain",
+      "status": "metadata_only"
     }
   ]
 }
