@@ -1139,6 +1139,18 @@
       "lastCheckedAt": "2026-12-01T22:56:23.277Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a235a9858e60d2a4",
+      "localityId": "passugg",
+      "name": "Wiget, Theodor 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Wiget,%20Theodor",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:56:56.373Z",
+      "lastCheckedAt": "2026-12-01T22:56:56.373Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

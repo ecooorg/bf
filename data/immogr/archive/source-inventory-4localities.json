@@ -8156,10 +8156,15 @@
       "title": "Wiget, Theodor 2",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Wiget,%20Theodor",
       "period": "Discovered as a linked public archive/document from Heft 1’248",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:56:56.373Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Wiget,%20Theodor",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:56:56.373Z"
     },
     {
       "recordId": "src-bb774610e9233cb7",
@@ -31472,6 +31477,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=sciences"
+    },
+    {
+      "recordId": "src-9fc862a002121d93",
+      "sourceId": "src-9fc862a002121d93",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=passugg&f:author=Wiget%2C+Theodor&lang=de",
+      "period": "Discovered as a linked public archive/document from Wiget, Theodor 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Wiget,%20Theodor"
+    },
+    {
+      "recordId": "src-ded245e48715690d",
+      "sourceId": "src-ded245e48715690d",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=passugg&f:author=Wiget%2C+Theodor&lang=fr",
+      "period": "Discovered as a linked public archive/document from Wiget, Theodor 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Wiget,%20Theodor"
+    },
+    {
+      "recordId": "src-6d79abc8257bab48",
+      "sourceId": "src-6d79abc8257bab48",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=passugg&f:author=Wiget%2C+Theodor&lang=en",
+      "period": "Discovered as a linked public archive/document from Wiget, Theodor 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Wiget,%20Theodor"
+    },
+    {
+      "recordId": "src-fd3bd1ca80621bd1",
+      "sourceId": "src-fd3bd1ca80621bd1",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Typ Heft",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Wiget,%20Theodor",
+      "period": "Discovered as a linked public archive/document from Wiget, Theodor 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Wiget,%20Theodor"
+    },
+    {
+      "recordId": "src-ee1c6f261e7a4e01",
+      "sourceId": "src-ee1c6f261e7a4e01",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Bündner Seminar-Blätter 2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Wiget,%20Theodor&f:journal=bsb-001",
+      "period": "Discovered as a linked public archive/document from Wiget, Theodor 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Wiget,%20Theodor"
+    },
+    {
+      "recordId": "src-a0fb4edb142db044",
+      "sourceId": "src-a0fb4edb142db044",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:type=Issue&f:author=Wiget,%20Theodor",
+      "period": "Discovered as a linked public archive/document from Wiget, Theodor 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:author=Wiget,%20Theodor"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -31492,7 +31575,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T22:56:47.776Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T22:56:56.373Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
