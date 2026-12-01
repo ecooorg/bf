@@ -69,3 +69,24 @@ test('HTML archive links decode ampersand entities before URL resolution',()=>{
  const parsed=extractArchiveHtml('<a href="/fileservlet?id=123&amp;type=file">Download PDF</a>');
  assert.equal(parsed.links[0].url,'/fileservlet?id=123&type=file');
 });
+
+test('archive links normalize HTML entities, remove fragments and infer linked locality',()=>{
+ const links=normalizeArchiveDiscoveredLinks([
+  {url:'/dorfgeschichte_tschiertschen#cd-page-content',label:'skip'},
+  {url:'/dorfgeschichte_tschiertschen#other',label:'Tschiertschen'},
+  {url:'/fileservlet?type=file&amp;id=1000081&amp;s=abc',label:'Geschichte_Tschiertschen.pdf'}
+ ],'https://www.dorfverein-tschiertschen.ch/dorf_infos/dorfgeschichte_tschiertschen');
+ assert.equal(links.length,2);
+ assert.equal(links[0].url,'https://www.dorfverein-tschiertschen.ch/dorf_infos/dorfgeschichte_tschiertschen');
+ assert.equal(links[1].url,'https://www.dorfverein-tschiertschen.ch/fileservlet?type=file&id=1000081&s=abc');
+ assert.equal(inferArchiveLinkLocality('Geschichte_Praden.pdf','https://example.org/Geschichte_Praden.pdf','tschiertschen'),'praden');
+ assert.equal(inferArchiveLinkLocality('Geschichte_Tschiertschen.pdf','https://example.org/Geschichte_Tschiertschen.pdf','praden'),'tschiertschen');
+});
+
+test('collector writes permitted original bytes and includes binary byte length in cap accounting',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
+ assert.match(collector,/updates\[originalPath\]=\{base64:capture\.originalBase64\}/);
+ assert.match(collector,/updateByteLength\(content\)/);
+ assert.match(collector,/encoding:binary\?'base64':'utf-8'/);
+});

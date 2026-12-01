@@ -1,3 +1,9 @@
+## C132 — P132.8o: rights-aware originals, IIIF image capture and 12–14 minute cadence (2026-12-01)
+- Keep Render KeepAlive visits at 12–14 minute intervals. Increase per-source extraction ceilings while preserving the 500 MB four-locality aggregate cap.
+- Retain original PDFs/images only when rights explicitly permit reuse (Public Domain, CC0, CC BY/CC BY-SA or Open Government Data); block NC, ND, internal, restricted and permission-required material, including CC BY-SA-NC/ND and NonCommercial/NoDerivatives variants.
+- Persist permitted originals under locality `originals/` with SHA-256 and byte length, count decoded binary size against the cap, and retain selectable-text PDF originals when rights permit. Follow IIIF image links from same-host manifests and inherit the parent source's rights status.
+- Fix TypeScript typing for binary blob updates and add tests for rights exclusions, binary persistence, link normalization and locality inference. Package metadata synchronized to 132.8o; CI and Render deployment pending.
+
 ## C132 — P132.8n: collector type correction after P132.8m build failure (2026-12-01)
 - Fix the archive blob update type so base64 originals are passed to GitHub as binary blobs, not narrowed to `never` by TypeScript.
 - Correct open-license classification to reject CC-NC and CC-ND while accepting Public Domain, CC0, CC BY and CC BY-SA.

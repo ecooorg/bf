@@ -111,7 +111,7 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
     const linkResult=await extractLinks(pdf).catch(()=>({links:[]} as any));
     return {status:'captured_text',title:lead.title,text:text.slice(0,MAX_TEXT_CHARS),contentType:'application/pdf',pageCount:pdf.numPages,finalUrl:final.toString(),discoveredLinks:(linkResult.links||[]).flat().filter((u:string)=>/^https:\/\//i.test(u)).map((url:string)=>({url,label:'PDF embedded link'})).slice(0,20)};
   }
-  if(!type.includes('html') && !type.startsWith('text/'))return {status:'metadata_only',title:lead.title,text:'',contentType:type||'unknown',finalUrl:final.toString(),reason:'NON_TEXT_SOURCE',...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:type.includes('jpeg')?'jpg':type.includes('png')?'png':'bin'}:{})};
+  if(!type.includes('html') && !type.startsWith('text/'))return {status:'metadata_only',title:lead.title,text:'',contentType:type||'unknown',finalUrl:final.toString(),reason:'NON_TEXT_SOURCE',...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:type.includes('jpeg')||type.includes('jpg')?'jpg':type.includes('png')?'png':type.includes('tiff')?'tif':type.includes('webp')?'webp':type.includes('gif')?'gif':'bin'}:{})};
   const html=new TextDecoder().decode(bytes);
   if(/captcha|access denied|robot check|verify you are human/i.test(html.slice(0,50000)))throw new Error('ACCESS_CHALLENGE');
   const parsed=extractArchiveHtml(html);
@@ -190,7 +190,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
       const u=safeUrl(link.url);
       const sameHost=u.hostname===parentHost||u.hostname.endsWith('.'+parentHost);
       const hint=(link.label+' '+u.pathname+' '+u.search).toLowerCase();
-      const archiveHint=/(archiv|geschichte|chronik|brosch|katalog|karte|foto|museum|dokument|prospekt|tourismus|ortsnamen|publikation)/i.test(hint)||hint.includes('.pdf');
+      const archiveHint=/(archiv|geschichte|chronik|brosch|katalog|karte|foto|bild|image|iiif|canvas|scan|museum|dokument|prospekt|tourismus|ortsnamen|publikation)/i.test(hint)||hint.includes('.pdf');
       const localHint=/(tschiertschen|praden|passugg|chur)/i.test(hint);
       const excluded=/(booking|airbnb|vrbo|ferienwohnung|ferienhaus|unterkunft)/i.test(hint)||hint.includes('/ukv/house');
       const key=stripSlash(u.toString());
@@ -201,7 +201,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
       knownUrls.add(stripSlash(url));
       const childLocality=inferArchiveLinkLocality(link.label,url,locality);
       const childFamily=childLocality===locality?lead.family:'historical_local_history';
-      records.push({recordId:stableArchiveId(url),sourceId:stableArchiveId(url),locality:childLocality,family:childFamily,title:link.label||url,url,period:'Discovered as a linked public archive/document from '+lead.title,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:lead.url});
+      records.push({recordId:stableArchiveId(url),sourceId:stableArchiveId(url),locality:childLocality,family:childFamily,title:link.label||url,url,period:'Discovered as a linked public archive/document from '+lead.title,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:lead.rightsReview||'pending',discoveredFrom:lead.url});
     }
     const updates:Record<string,string>={[docPath]:jsonl(docs),[registryPath]:JSON.stringify({sources:sourceRows},null,2)+'\n',[manifestPath]:JSON.stringify(manifest,null,2)+'\n'};
     if(textPath)updates[textPath]=capture.text;

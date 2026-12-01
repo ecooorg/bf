@@ -1,3 +1,13 @@
+## P132.8o — Rights-aware original storage, IIIF images and 12–14 minute cadence (2026-12-01)
+
+- **CADENCE:** Render KeepAlive is set to 12–14 minutes. The collector processes one source per visit in locality priority order.
+- **RIGHTS:** Original PDF/image bytes may be committed only for explicit Public Domain, CC0, CC BY, CC BY-SA or Open Government Data reuse rights. NC/ND, internal, restricted, permission-required and all-rights-reserved records are excluded; CC BY-SA-NC/ND and NonCommercial/NoDerivatives variants are explicitly rejected.
+- **BINARY PERSISTENCE:** Permitted originals are stored under `data/immogr/archive/<locality>/originals/` with SHA-256, original byte count and extension. Binary byte length is included in the 500 MB cap check. Selectable-text PDFs are eligible too; scanned PDFs are stored only if rights allow and are marked OCR-required/manual-review.
+- **IIIF:** Same-host image/canvas links from IIIF manifests are eligible child sources; parent rights status is inherited so open-rights images can be retained and NC/ND/internal images remain excluded.
+- **TYPECHECK FIX:** `updates` and `additions` maps use `Record<string, any>` so base64 blob payloads are correctly typed. The previous P132.8m CI failure was this TypeScript inference issue.
+- **OCR LIMITATION:** No OCR engine is wired yet. Scanned PDFs with no selectable text are retained only where rights allow and remain explicitly flagged for OCR/manual review; no claim of OCR completion.
+- **VERSION:** Package metadata synchronized to 132.8o. CI and Render deployment pending.
+
 ## P132.8n — Collector build correction and rights classifier hardening (2026-12-01)
 
 - **BUILD FAILURE:** Render rejected P132.8m TypeScript at `archive-collector.ts(274,174)` because the blob content was inferred as `never` after narrowing a string-only record. Widen the additions map to `Record<string, any>` for the documented UTF-8/base64 payload union.
