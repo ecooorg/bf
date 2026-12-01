@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest } from '../server/immogr/archive-collector.ts';
 
 test('archive collector strictly prioritizes Tschiertschen then Praden, Passugg, Chur',()=>{
  const rows=['chur','passugg','praden','tschiertschen'].map(locality=>({locality,fullCaptureStatus:'pending',url:'https://example.org/'+locality}));
@@ -29,4 +29,9 @@ test('existing KeepAlive callback is wired to archive collection without touchin
  assert.match(keepAlive,/onScheduledVisit\(\)/);
  const changed=['server/immogr/archive-collector.ts','server/immogr/index.ts','server/keepAlive.ts'];
  assert.ok(changed.every(p=>p.startsWith('server/immogr/')||p==='server/keepAlive.ts'));
+});
+
+test('IIIF manifest extraction records metadata and scan page references',()=>{
+ const parsed=extractIIIFManifest({label:'Hotel dossier',metadata:[{label:'Title',value:'Hotel Pension Jäger'},{label:'Place and Date of Creation',value:'1945-1946'}],sequences:[{canvases:[{images:[{resource:{'@id':'https://archive.example/image/1'}}]},{images:[{resource:{'@id':'https://archive.example/image/2'}}]}]}]});
+ assert.equal(parsed.title,'Hotel Pension Jäger');assert.equal(parsed.pageCount,2);assert.match(parsed.text,/1945-1946/);assert.equal(parsed.links.length,2);assert.match(parsed.links[0].label,/page 1/);
 });

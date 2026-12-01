@@ -1,3 +1,10 @@
+## C132 — P132.8a: IIIF archival manifest fallback and permanent-failure handling (2026-12-01)
+- When an e-manuscripta item page returns HTTP 403, the collector now tries its public IIIF manifest endpoint; parses bibliographic metadata and enumerates scan-page URLs without bypassing the access restriction.
+- Add explicit handling for IIIF JSON manifests and scan-page metadata; image-only pages remain flagged for OCR/manual review, not falsely treated as OCR text.
+- Classify permanent 401/403/404/410, challenge and redirect-policy failures as manual review immediately, so one blocked source does not consume three 10–12 minute cycles. Transient failures retain bounded retries.
+- Reset retry counters on successful capture. Keep 500 MB cap, source-only scope, locality priority and no-property-extraction rule.
+- Bump package patch metadata to 132.8a; tests added for IIIF metadata extraction. CI and Render redeploy pending.
+
 ## C132 — P132.7z: collector typecheck corrections (2026-12-01)
 - Fix the first CI typecheck findings in the KeepAlive archive collector: import the PDF link extractor and include discovered links in the cycle capture result type.
 - Keep source-only behavior, locality priority, 500 MB enforcement, GitHub-main persistence and KeepAlive cadence unchanged.

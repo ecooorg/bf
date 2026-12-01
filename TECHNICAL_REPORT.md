@@ -1,3 +1,11 @@
+## P132.8a — IIIF fallback and faster failure progression (2026-12-01)
+
+- **OBSERVATION:** The first live KeepAlive collection tick reached Tschiertschen's e-manuscripta Hotel Pension Jäger record but the app's direct page request returned HTTP 403. The record is publicly viewable through the archive's IIIF manifest and its item page identifies Public Domain Mark usage.
+- **FIX:** On this host only, a 403 on a record page triggers a request to the corresponding public IIIF manifest endpoint. The collector extracts title, description, date, institution, DOI and canvas count and queues the public scan-page references. It does not bypass authentication or access controls.
+- **RETRY POLICY:** Permanent HTTP 401/403/404/410, challenge and blocked-redirect failures now go to manual review immediately; transient failures retain bounded retries. Successful capture clears prior retry state.
+- **SCOPE:** Still one public source per KeepAlive visit, strict Tschiertschen → Praden → Passugg → Chur order, no property extraction, no OCR claims for image-only scans, and 500,000,000-byte aggregate cap.
+- **VALIDATION:** New CI and Render deploy pending. Current main includes the first collection attempt checkpoint; first capture was not successful until this fallback is deployed.
+
 ## P132.7z — Archive collector typecheck correction (2026-12-01)
 
 - **CI FINDINGS:** The first Core CI run for P132.7y correctly caught two TypeScript issues: missing `extractLinks` import and an incomplete local capture-result type.
