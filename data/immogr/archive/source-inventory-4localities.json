@@ -13164,10 +13164,15 @@
       "title": "*&amp;£} y i a k —^ *&gt; * ggpf Der Dorfeingang von Tschiertschen , ein Bild, wie es sich jedem neu... Pfarrhaus von der Gemeinde Tschiertschen als Verwaltungs",
       "url": "https://www.e-periodica.ch/view/hei-001/1972/67/251",
       "period": "Discovered as a linked public archive/document from Deutsch",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen"
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:01:45.171Z",
+      "finalUrl": "https://www.e-periodica.ch/view/hei-001/1972/67/251",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:01:45.171Z"
     },
     {
       "recordId": "src-18fdfba4631a38bd",
@@ -34124,6 +34129,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:journal=bmb-002"
+    },
+    {
+      "recordId": "src-cdd0937c1b6f5f0d",
+      "sourceId": "src-cdd0937c1b6f5f0d",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Zeitschrift Heimatschutz = Patrimoine",
+      "url": "https://www.e-periodica.ch/journals/hei-001",
+      "period": "Discovered as a linked public archive/document from *&amp;£} y i a k —^ *&gt; * ggpf Der Dorfeingang von Tschiertschen , ein Bild, wie es sich jedem neu... Pfarrhaus von der Gemeinde Tschiertschen als Verwaltungs",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/hei-001/1972/67/251"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -34144,7 +34162,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T23:01:35.871Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T23:01:45.171Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
