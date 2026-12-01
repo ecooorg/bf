@@ -12301,10 +12301,15 @@
       "title": "Lehrpersonen Graubünden 10",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Lehrpersonen%20Graub%C3%BCnden",
       "period": "Discovered as a linked public archive/document from Register 40",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:39:57.774Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:39:57.774Z"
     },
     {
       "recordId": "src-10df3134098f3ca6",
@@ -51688,6 +51693,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Advertising&lang=fr&q=tschiertschen"
+    },
+    {
+      "recordId": "src-a9b6542e17033a3a",
+      "sourceId": "src-a9b6542e17033a3a",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=praden&f:editor=Lehrpersonen+Graub%C3%BCnden&lang=de",
+      "period": "Discovered as a linked public archive/document from Lehrpersonen Graubünden 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Lehrpersonen%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-0e42ae257b1de8fe",
+      "sourceId": "src-0e42ae257b1de8fe",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=praden&f:editor=Lehrpersonen+Graub%C3%BCnden&lang=fr",
+      "period": "Discovered as a linked public archive/document from Lehrpersonen Graubünden 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Lehrpersonen%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-1c194654cfc525f7",
+      "sourceId": "src-1c194654cfc525f7",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=praden&f:editor=Lehrpersonen+Graub%C3%BCnden&lang=en",
+      "period": "Discovered as a linked public archive/document from Lehrpersonen Graubünden 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Lehrpersonen%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-f5c95ced303b6b30",
+      "sourceId": "src-f5c95ced303b6b30",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 10",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:type=Index&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "period": "Discovered as a linked public archive/document from Lehrpersonen Graubünden 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Lehrpersonen%20Graub%C3%BCnden"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -51708,7 +51765,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T23:39:47.184Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T23:39:57.774Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
