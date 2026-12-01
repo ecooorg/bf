@@ -875,6 +875,18 @@
       "lastCheckedAt": "2026-12-01T22:41:33.376Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2c93b836af122e0d",
+      "localityId": "chur",
+      "name": "Internet Archive: The Suenens dossier: the case for collegiality",
+      "canonicalUrl": "https://archive.org/details/suenensdossierca0000brou",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T22:44:38.281Z",
+      "lastCheckedAt": "2026-12-01T22:44:38.281Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
