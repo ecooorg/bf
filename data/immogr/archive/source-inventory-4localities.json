@@ -2803,6 +2803,62 @@
       "rightsReview": "pending",
       "seedType": "discovery_query",
       "discoveredFrom": "Expanded public Swiss heritage catalogue coverage"
+    },
+    {
+      "recordId": "src-3c1fe1f6-6645bbad",
+      "sourceId": "src-3c1fe1f6-6645bbad",
+      "locality": "tschiertschen",
+      "family": "graubunden_open_data_discovery",
+      "title": "Canton Graubünden open-data catalogue search: Tschiertschen",
+      "url": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Tschiertschen&limit=20&offset=0",
+      "period": "Public datasets catalogue",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "seedType": "discovery_query",
+      "discoveredFrom": "Public Canton Graubünden OpenDataSoft Explore API"
+    },
+    {
+      "recordId": "src-3c717c17-662b264e",
+      "sourceId": "src-3c717c17-662b264e",
+      "locality": "praden",
+      "family": "graubunden_open_data_discovery",
+      "title": "Canton Graubünden open-data catalogue search: Praden",
+      "url": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Praden&limit=20&offset=0",
+      "period": "Public datasets catalogue",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "seedType": "discovery_query",
+      "discoveredFrom": "Public Canton Graubünden OpenDataSoft Explore API"
+    },
+    {
+      "recordId": "src-0311e43b-594bbe62",
+      "sourceId": "src-0311e43b-594bbe62",
+      "locality": "passugg",
+      "family": "graubunden_open_data_discovery",
+      "title": "Canton Graubünden open-data catalogue search: Passugg",
+      "url": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Passugg&limit=20&offset=0",
+      "period": "Public datasets catalogue",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "seedType": "discovery_query",
+      "discoveredFrom": "Public Canton Graubünden OpenDataSoft Explore API"
+    },
+    {
+      "recordId": "src-0970eeff-532ab4a6",
+      "sourceId": "src-0970eeff-532ab4a6",
+      "locality": "chur",
+      "family": "graubunden_open_data_discovery",
+      "title": "Canton Graubünden open-data catalogue search: Chur",
+      "url": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Chur&limit=20&offset=0",
+      "period": "Public datasets catalogue",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "seedType": "discovery_query",
+      "discoveredFrom": "Public Canton Graubünden OpenDataSoft Explore API"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -2825,5 +2881,5 @@
   },
   "collectionCursorLocality": "praden",
   "lastCollectionAt": "2026-12-01T21:28:53.464Z",
-  "updatedAt": "2026-12-01T21:27:54.614Z"
+  "updatedAt": "2026-12-01T21:29:01.216Z"
 }
