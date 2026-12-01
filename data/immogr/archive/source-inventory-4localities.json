@@ -5277,10 +5277,15 @@
       "title": "Research catalogue: Gesellschaft in der Zerstreuung. Soziale Ordnung und Konflikt im frühneuzeitlichen Graubünden",
       "url": "https://openalex.org/W2734305164",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:53:35.471Z",
+      "finalUrl": "https://openalex.org/works/W2734305164",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-01T22:53:35.471Z"
     },
     {
       "recordId": "src-1f82547221c97942",
@@ -29278,7 +29283,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:53:26.772Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:53:35.471Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
