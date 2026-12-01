@@ -5241,10 +5241,15 @@
       "title": "Research catalogue: Ulrich Pfister, Konfessionskirchen, Glaubenspraxis und Konflikt in Graubünden, 2012",
       "url": "https://openalex.org/W1548613081",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:52:23.275Z",
+      "finalUrl": "https://openalex.org/works/W1548613081",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:52:23.275Z"
     },
     {
       "recordId": "src-a4f31d3a6c9bba8f",
@@ -28237,7 +28242,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:52:12.576Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:52:23.275Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
