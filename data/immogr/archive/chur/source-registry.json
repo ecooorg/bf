@@ -371,6 +371,18 @@
       "lastCheckedAt": "2026-12-01T21:56:29.051Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1d702ed0d1029459",
+      "localityId": "chur",
+      "name": "Polizei Einsatzberichte Archiv",
+      "canonicalUrl": "https://www.chur.ch/polizeinewsarchiv",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:56:59.571Z",
+      "lastCheckedAt": "2026-12-01T21:56:59.571Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

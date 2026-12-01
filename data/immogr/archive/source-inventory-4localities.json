@@ -2610,10 +2610,15 @@
       "title": "Polizei Einsatzberichte Archiv",
       "url": "https://www.chur.ch/polizeinewsarchiv",
       "period": "Discovered as a linked public archive/document from City archive research/holdings guide",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/dienstleistungen/19942"
+      "discoveredFrom": "https://www.chur.ch/dienstleistungen/19942",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:56:59.571Z",
+      "finalUrl": "https://www.chur.ch/polizeinewsarchiv",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:56:59.571Z"
     },
     {
       "recordId": "src-9353d5adcef7bad1",
@@ -8944,7 +8949,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T21:56:51.677Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T21:56:59.571Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
