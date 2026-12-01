@@ -2564,11 +2564,15 @@
       "title": "e-manuscripta origin-place search: Praden",
       "url": "https://www.e-manuscripta.ch/search?operation=searchRetrieve&query=(bib.originPlace%3D%22Praden%22)%20and%20vl.domain%3Demanus%20sortBy%20dc.title%2Fasc",
       "period": "Historical catalog search for locality",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "seedType": "discovery_query",
-      "discoveredFrom": "owner-authorized expanded archive discovery"
+      "discoveredFrom": "owner-authorized expanded archive discovery",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:42:17.973Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-f528d56d-ad72a93",
@@ -4505,7 +4509,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:42:13.174Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:42:17.973Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
