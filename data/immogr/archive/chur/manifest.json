@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-01T23:20:40.377Z",
+  "updatedAt": "2026-12-01T23:21:50.173Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -17,7 +17,7 @@
       "label": "municipal_and_tourism_archives",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 60,
+      "sourceCount": 61,
       "documentCount": 55
     },
     {
@@ -126,7 +126,7 @@
     }
   ],
   "totals": {
-    "sources": 120,
+    "sources": 121,
     "documents": 113,
     "pages": 2,
     "entries": 0,

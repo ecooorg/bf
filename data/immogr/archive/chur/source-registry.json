@@ -1439,6 +1439,18 @@
       "lastCheckedAt": "2026-12-01T23:20:40.377Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b6952f700498d927",
+      "localityId": "chur",
+      "name": "Häuser",
+      "canonicalUrl": "https://www.chur.ch/index.php/haeuser",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:21:50.173Z",
+      "lastCheckedAt": "2026-12-01T23:21:50.173Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
