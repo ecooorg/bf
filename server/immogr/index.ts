@@ -31,7 +31,7 @@ function mergeSourceFirstCards(previous: any[], current: any[], runId: string, s
     const chosen = preferNew ? { ...old, ...card } : { ...card, ...old };
     byUrl.set(key, { ...chosen, sourceUrls: [...new Set([...(old.sourceUrls || []), ...(card.sourceUrls || []), old.url, card.url].filter(Boolean))], firstSeenAt: old.firstSeenAt || card.firstSeenAt || card.fetchedAt || seenAt, lastSeenAt: isCurrent ? seenAt : (old.lastSeenAt || card.lastSeenAt || card.fetchedAt || seenAt), lastRunId: isCurrent ? runId : (old.lastRunId || card.lastRunId || null) });
   }
-  return [...byUrl.values()].slice(-1000);
+  return [...byUrl.values()].slice(-500).map(card => ({ ...card, sourceUrls: [...new Set((card.sourceUrls || []).filter(Boolean))].slice(-20) }));
 }
 /** Owner-scoped standalone registered-source retrieval and isolated research routes. */
 export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependencies = {}): () => Promise<void> {
@@ -242,7 +242,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const resumedFromRunId = resumeQueue.length ? (previousRun as any).runId || null : null;
       const runId = randomUUID(); const buildCommit = process.env.RENDER_GIT_COMMIT || null;
       const startedAt = new Date().toISOString();
-      const report = await crawlRegisteredSources(runtimeSeeds, { concurrency: 5, timeoutMs: 14000, maxPages: 160, resumeQueue, skipUrls });
+      const report = await crawlRegisteredSources(runtimeSeeds, { concurrency: 5, timeoutMs: 14000, maxPages: 160, maxQueuedUrls: 300, resumeQueue, skipUrls });
       const propertyCandidates = buildPropertyIdentityCandidates(report.cards);
       const publicContactCandidates = extractPublicContactCandidates(propertyCandidates, report.observations);
       let benchmarkComparison: ReturnType<typeof compareSourceCardsToBenchmark> | undefined;
