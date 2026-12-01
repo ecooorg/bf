@@ -1,12 +1,7 @@
-# ImmoGR run diagnostics
+# ImmoGR Research Data and Run Archives
 
-Each completed source-first search is archived as a unique run directory. A run never overwrites another run's archive.
+This directory contains technical run artifacts from earlier source-first crawler experiments.
 
-Local and GitHub structure:
-- `data/immogr/latest-run.json` and `latest-run.log`: convenience copies of the most recent run only.
-- `data/immogr/runs/<completion-timestamp>_<runId>/result.json`: complete captured search snapshot (all result cards, observations, request/seed configuration, summary and benchmark comparison).
-- `data/immogr/runs/<completion-timestamp>_<runId>/diagnostic.log`: detailed run log, including the full snapshot.
+**These artifacts are not the product's target property register, not a complete historical inventory, and not evidence that owner/contact research has been completed.** Do not use property names, cards, benchmark labels, URLs, or lists in this directory as search seeds, hints, enrichment, or validation.
 
-Retention: keep the 30 most recent run folders, ordered by completion timestamp. Pruning happens only after a new run's archive has been written successfully. Local staging-folder writes are renamed atomically; a failed write leaves previous archives intact. GitHub archives and latest aliases are committed together and old run folders are pruned from that commit.
-
-The runtime requires `IMMOGR_GITHUB_TOKEN` with repository Contents: write. Optional `IMMOGR_GITHUB_REPOSITORY` defaults to `ecooorg/bf`; `IMMOGR_GITHUB_BRANCH` defaults to `main`. Missing credentials/API errors are included in the run response and Render logs; local archive writing still occurs. A push to main may trigger Render Auto-Deploy.
+Current mission and method: `docs/IMMOGR_MISSION_AND_METHOD.md`. New research begins from the selected locality and independently discovered source families. Archived runs are historical diagnostics only unless separately rechecked in a new research run.
