@@ -4423,10 +4423,15 @@
       "title": "Internet Archive: Thairath Cho Praden 13 Dec 2017",
       "url": "https://archive.org/details/ThairathChoPraden13Dec2017",
       "period": "Discovered as a linked public archive/document from Internet Archive catalogue search: Praden",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=title%3A%22Praden%22%20OR%20description%3A%22Praden%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=mediatype&rows=25&page=1&output=json"
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=title%3A%22Praden%22%20OR%20description%3A%22Praden%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=mediatype&rows=25&page=1&output=json",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:12:41.579Z",
+      "finalUrl": "https://archive.org/details/ThairathChoPraden13Dec2017",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:12:41.579Z"
     },
     {
       "recordId": "src-7d5cebc90e0ce386",
@@ -13753,7 +13758,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T22:12:35.374Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T22:12:41.579Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
