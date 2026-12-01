@@ -743,6 +743,18 @@
       "lastCheckedAt": "2026-12-01T22:29:13.679Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3e5b0894214ad122",
+      "localityId": "passugg",
+      "name": "Beziehung bildet Passugg einen Sonderfall. Im Jahre 1941 wurde die Rhäziinser Mineralquelle der Passugger Heilquellen AG einverleibt. Diese Quelle wurde erstmal",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bjb-002/1978/20/178",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:30:45.188Z",
+      "lastCheckedAt": "2026-12-01T22:30:45.188Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
