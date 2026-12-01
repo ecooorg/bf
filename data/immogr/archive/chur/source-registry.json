@@ -1511,6 +1511,18 @@
       "lastCheckedAt": "2026-12-01T23:55:31.176Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ec8467a3b3fec609",
+      "localityId": "chur",
+      "name": "Sitzplan",
+      "canonicalUrl": "https://www.chur.ch/index.php/politikstadtrat/78262",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:56:17.981Z",
+      "lastCheckedAt": "2026-12-01T23:56:17.981Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
