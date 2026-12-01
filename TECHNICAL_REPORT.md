@@ -1,3 +1,8 @@
+## P132.7r — CI assertion correction (2026-12-01)
+
+- **DIAGNOSIS:** Core CI failed because the archive-isolation test's document count remained 12 after the source inventory was expanded to 17; property count assertion was already 31.
+- **CHANGE:** Assert 17 sources, 17 documents, 31 catalogue entries and 31 candidates. Commit fix; rerun CI.
+
 ## P132.7q — Archive size measurement (2026-12-01)
 
 - **CHANGE:** Text extract synchronized with document-level extraction. Current committed archive measured at approximately 105 KB; the storage budget file records exact tree measurement. Git history/object storage not measured in full.

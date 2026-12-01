@@ -1,3 +1,6 @@
+## C132 — P132.7r: fix archive test source/document counts (2026-12-01)
+- Update the archive isolation test to assert 17 source/document records and 31 listings/unit candidates; prior test still expected 12 documents.
+
 ## C132 — P132.7q: synchronize source text extract and record measured archive size (2026-12-01)
 - Synchronize the 2015/16 text file with the compact document extraction; record archive byte measurement from the committed GitHub tree (Git history not measured).
 
