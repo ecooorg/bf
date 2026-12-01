@@ -1,3 +1,7 @@
+## Current experiment authority — D-IMMOGR-049
+
+Earlier ImmoGR experiments described portal discovery, agency/aggregator yield, current listing qualification, or benchmark recall. They are retained as historical experiments only. They do not define the current ImmoGR mission or source priority and must not be repeated as the default research strategy. Current product outcome and method: `IMMOGR_MISSION_AND_METHOD.md`. New experiments must evaluate historical source coverage, property resolution, owner/landlord attribution, and direct public-contact yield.
+
 ## Experiment authority reset (2026-11-27)
 All ImmoFinder experiments and their results are closed historical records. Do not extend or repeat them. New property-search hypotheses, baselines, and outcomes belong to the ImmoGR programme and must use independent real-page evaluation.
 
