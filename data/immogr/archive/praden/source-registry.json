@@ -1895,6 +1895,18 @@
       "lastCheckedAt": "2026-12-01T23:39:57.774Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-10df3134098f3ca6",
+      "localityId": "praden",
+      "name": "Schweizerischer Elektrotechnischer Verein ; Verband Schweizerischer Elektrizitätswerke 10",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Schweizerischer%20Elektrotechnischer%20Verein%20%3B%20Verband%20Schweizerischer%20Elektrizit%C3%A4tswerke",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:41:00.171Z",
+      "lastCheckedAt": "2026-12-01T23:41:00.171Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

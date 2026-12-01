@@ -12323,10 +12323,15 @@
       "title": "Schweizerischer Elektrotechnischer Verein ; Verband Schweizerischer Elektrizitätswerke 10",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Schweizerischer%20Elektrotechnischer%20Verein%20%3B%20Verband%20Schweizerischer%20Elektrizit%C3%A4tswerke",
       "period": "Discovered as a linked public archive/document from Register 40",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:41:00.171Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Schweizerischer%20Elektrotechnischer%20Verein%20%3B%20Verband%20Schweizerischer%20Elektrizit%C3%A4tswerke",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:41:00.171Z"
     },
     {
       "recordId": "src-e860325b266dced4",
@@ -51910,6 +51915,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&expand=type"
+    },
+    {
+      "recordId": "src-fb5df4e427bd63db",
+      "sourceId": "src-fb5df4e427bd63db",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=praden&f:editor=Schweizerischer+Elektrotechnischer+Verein+%3B+Verband+Schweizerischer+Elektrizit%C3%A4tswerke&lang=de",
+      "period": "Discovered as a linked public archive/document from Schweizerischer Elektrotechnischer Verein ; Verband Schweizerischer Elektrizitätswerke 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Schweizerischer%20Elektrotechnischer%20Verein%20%3B%20Verband%20Schweizerischer%20Elektrizit%C3%A4tswerke"
+    },
+    {
+      "recordId": "src-02fafd3ef26c8af7",
+      "sourceId": "src-02fafd3ef26c8af7",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=praden&f:editor=Schweizerischer+Elektrotechnischer+Verein+%3B+Verband+Schweizerischer+Elektrizit%C3%A4tswerke&lang=fr",
+      "period": "Discovered as a linked public archive/document from Schweizerischer Elektrotechnischer Verein ; Verband Schweizerischer Elektrizitätswerke 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Schweizerischer%20Elektrotechnischer%20Verein%20%3B%20Verband%20Schweizerischer%20Elektrizit%C3%A4tswerke"
+    },
+    {
+      "recordId": "src-bbf386f014d69601",
+      "sourceId": "src-bbf386f014d69601",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=praden&f:editor=Schweizerischer+Elektrotechnischer+Verein+%3B+Verband+Schweizerischer+Elektrizit%C3%A4tswerke&lang=en",
+      "period": "Discovered as a linked public archive/document from Schweizerischer Elektrotechnischer Verein ; Verband Schweizerischer Elektrizitätswerke 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Schweizerischer%20Elektrotechnischer%20Verein%20%3B%20Verband%20Schweizerischer%20Elektrizit%C3%A4tswerke"
+    },
+    {
+      "recordId": "src-a777b873c56aa087",
+      "sourceId": "src-a777b873c56aa087",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Typ Register",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:editor=Schweizerischer%20Elektrotechnischer%20Verein%20%3B%20Verband%20Schweizerischer%20Elektrizit%C3%A4tswerke",
+      "period": "Discovered as a linked public archive/document from Schweizerischer Elektrotechnischer Verein ; Verband Schweizerischer Elektrizitätswerke 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Schweizerischer%20Elektrotechnischer%20Verein%20%3B%20Verband%20Schweizerischer%20Elektrizit%C3%A4tswerke"
+    },
+    {
+      "recordId": "src-b9c36de0246dd983",
+      "sourceId": "src-b9c36de0246dd983",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Technik 10",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Index&f:editor=Schweizerischer%20Elektrotechnischer%20Verein%20%3B%20Verband%20Schweizerischer%20Elektrizit%C3%A4tswerke",
+      "period": "Discovered as a linked public archive/document from Schweizerischer Elektrotechnischer Verein ; Verband Schweizerischer Elektrizitätswerke 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Schweizerischer%20Elektrotechnischer%20Verein%20%3B%20Verband%20Schweizerischer%20Elektrizit%C3%A4tswerke"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -51930,7 +52000,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T23:40:32.276Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T23:41:00.171Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
