@@ -244,7 +244,7 @@ test('P132.6 catalogue pagination is followed after detail pages while sort and 
     fetchPage: async (url) => {
       seen.push(url);
       if (url.includes('page=2')) return SHOP_PAGE(url, '<html><head><title>Tschiertschen Unterkünfte Seite 2</title></head><body><a href="/Tschiertschen/ukv/house/2">Ferienhaus Zwei</a></body></html>');
-      if (url.includes('/house/')) return SHOP_PAGE(url, '<html><head><title>Ferienhaus Objekt</title></head><body><h1>Ferienhaus Objekt</h1><p>Unterkunft in Tschiertschen.</p></body></html>');
+      if (url.includes('/house/')) { const title = url.endsWith('/2') ? 'Ferienhaus Objekt Zwei' : 'Ferienhaus Objekt Eins'; return SHOP_PAGE(url, '<html><head><title>' + title + '</title></head><body><h1>' + title + '</h1><p>Unterkunft in Tschiertschen.</p></body></html>'); }
       return SHOP_PAGE(url, '<html><head><title>Tschiertschen Unterkünfte</title></head><body><a href="/Tschiertschen/ukv/house/1">Ferienhaus Eins</a><a rel="next" href="?globalReset=1&amp;page=2">Weiter</a><a href="?globalReset=1&amp;sort=price">Preis sortieren</a><a href="?globalReset=1&amp;lang=en">English</a></body></html>');
     },
   });
@@ -265,7 +265,7 @@ test('P132.6 pending catalogue discoveries are returned as a bounded checkpoint 
   assert.equal(first.pendingUrls.length, 2);
   const resumed = await crawlRegisteredSources([{ benchmarkId: 'resume', benchmarkTitle: 'unused', sourceUrls: [] }], {
     concurrency: 1, maxPages: 10, resumeQueue: first.pendingUrls,
-    fetchPage: async url => SHOP_PAGE(url, '<html><head><title>Ferienhaus Objekt</title></head><body><h1>Ferienhaus Objekt</h1><p>Unterkunft in Tschiertschen.</p></body></html>'),
+    fetchPage: async url => { const title = url.endsWith('/1') ? 'Ferienhaus Eins' : 'Ferienhaus Zwei'; return SHOP_PAGE(url, '<html><head><title>' + title + '</title></head><body><h1>' + title + '</h1><p>Unterkunft in Tschiertschen.</p></body></html>'); },
   });
   assert.equal(resumed.summary.resumedUrls, 2);
   assert.equal(resumed.cards.length, 2);

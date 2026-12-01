@@ -1,3 +1,8 @@
+## C132 — P132.6a
+- **OBSERVED:** P132.6 CI typecheck passed; three Core tests failed (two duplicate-title fixtures, one lockfile patch field).
+- **CHANGE:** Corrected fixtures and synchronized root/package lock metadata; runtime code unchanged.
+- **NOT_RUN:** Follow-up Core CI and Render deployment.
+
 ## C132 — P132.6
 - **CHANGE:** Added detail-first pagination and bounded same-locality pending-URL continuation; card admission unchanged.
 - **TEST:** Added pagination, variant-rejection and checkpoint/resume regressions; hosted CI and live yield **NOT_RUN** at commit creation.

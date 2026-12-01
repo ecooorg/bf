@@ -1,3 +1,6 @@
+## C132 — P132.6a: correct pagination regressions and lock metadata
+- Give fixture objects distinct identities so conservative dedup does not collapse test cards; align both lockfile patch fields.
+
 ## C132 — P132.6: preserve and resume source-first crawl queue
 - Follow verified same-route pagination after property details; checkpoint up to 5,000 pending URLs and resume them on the next same-locality user search.
 - Keep card admission and existing source/card extraction rules unchanged.
