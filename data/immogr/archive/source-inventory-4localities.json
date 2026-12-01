@@ -8562,10 +8562,10 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://pro-tschiertschen-praden.ch/category/geschichte",
       "attempts": 0,
-      "lastAttemptAt": "2026-12-01T22:30:21.472Z",
+      "lastAttemptAt": "2026-12-01T22:30:30.577Z",
       "finalUrl": "https://pro-tschiertschen-praden.ch/https-pro-tschiertschen-praden-ch-pradens-auswanderungsgeschichten/",
       "captureReason": null,
-      "capturedAt": "2026-12-01T22:30:21.472Z"
+      "capturedAt": "2026-12-01T22:30:30.577Z"
     },
     {
       "recordId": "src-592f651a8dfd1f44",
@@ -18960,6 +18960,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T22:30:21.472Z",
+  "lastCollectionAt": "2026-12-01T22:30:30.577Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
