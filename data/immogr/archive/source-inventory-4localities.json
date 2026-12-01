@@ -1730,13 +1730,12 @@
       "url": "https://www.googleapis.com/books/v1/volumes?q=Tschiertschen%20Graub%C3%BCnden%20history&maxResults=20",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "seedType": "discovery_query",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-01T22:01:48.984Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-01T22:12:35.374Z",
       "lastError": "SOURCE_HTTP_429",
-      "nextAttemptAt": "2026-12-01T22:11:49.076Z",
       "failureClass": "transient"
     },
     {
@@ -13754,7 +13753,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:11:52.875Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:12:35.374Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
