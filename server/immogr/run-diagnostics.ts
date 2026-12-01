@@ -8,14 +8,13 @@ export type ImmoGRRunSnapshot = {
  seeds:Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}>;
  summary:Record<string,number>; cards:unknown[]; observations:unknown[];
  propertyCandidates?:unknown[]; publicContactCandidates?:unknown[];
- benchmarkComparison?:unknown; accumulatedCards?:unknown[];
+ benchmarkComparison?:unknown;
  flags:{qualificationApplied:false;legacySearchInvoked:false;benchmarkTargetsUsedForSearch:false};
 };
 
 export const IMMOGR_ARCHIVE_POLICY = Object.freeze({
  retainRuns:10,
  maxPagesPerRun:160,
- maxAccumulatedCards:500,
  maxCardsPerRun:160,
  maxObservationsPerRun:160,
  maxDiagnosticLogBytes:128*1024,
@@ -59,7 +58,6 @@ function compactObservation(value:any){
 function compactSnapshot(input:ImmoGRRunSnapshot):ImmoGRRunSnapshot{
  const snapshot:any={...input};
  snapshot.cards=(Array.isArray(input.cards)?input.cards:[]).slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun).map(compactCard);
- snapshot.accumulatedCards=(Array.isArray(input.accumulatedCards)?input.accumulatedCards:[]).slice(-IMMOGR_ARCHIVE_POLICY.maxAccumulatedCards).map(compactCard);
  snapshot.observations=(Array.isArray(input.observations)?input.observations:[]).slice(-IMMOGR_ARCHIVE_POLICY.maxObservationsPerRun).map(compactObservation).filter(Boolean);
  snapshot.seeds=(Array.isArray(input.seeds)?input.seeds:[]).slice(0,100).map(seed=>({...seed,label:boundedString(seed.label,240),url:boundedString(seed.url,2048),sourceId:boundedString(seed.sourceId,120)}));
  if(Array.isArray(input.propertyCandidates))snapshot.propertyCandidates=input.propertyCandidates.slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun);
@@ -86,6 +84,7 @@ async function writeRunFolder(runDir:string,snapshot:ImmoGRRunSnapshot){
 export async function persistImmoGRRun(snapshot:ImmoGRRunSnapshot,root=dataDir()){
  const compact=compactSnapshot(snapshot),runDir=path.join(root,'runs');await mkdir(runDir,{recursive:true,mode:0o700});
  const folder=await writeRunFolder(runDir,compact);
+ await rm(path.join(root,'state'),{recursive:true,force:true});
  for(const alias of ['latest-run.json','latest-run.log'])await rm(path.join(root,alias),{force:true});
  // Compact every retained pre-existing archive too, so the active data tree cannot keep old page bodies.
  const legacyEntries=await readdir(runDir,{withFileTypes:true});
@@ -110,7 +109,7 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
  if(!/^[\w.-]+\/[\w.-]+$/.test(repository)||!/^[-\w./]+$/.test(branch)||branch.includes('..'))return {saved:false,reason:'invalid repository or branch configuration'};
  const fetchImpl=options.fetchImpl||fetch,api='https://api.github.com/repos/'+repository,headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
  async function request(url:string,method='GET',body?:unknown){const response=await fetchImpl(url,{method,headers:{...headers,...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});if(!response.ok){const text=(await response.text()).slice(0,300);throw new Error('GitHub API '+method+' '+response.status+': '+text);}return response.json() as Promise<any>;}
- const compact=compactSnapshot(snapshot),currentFolder=runFolderName(compact),basePath='data/immogr/runs',currentPath=basePath+'/'+currentFolder,state={schemaVersion:1,localityId:compact.localityId,localityName:compact.localityName,lastRunId:compact.runId,updatedAt:compact.completedAt,accumulatedCards:compact.accumulatedCards||compact.cards,};
+ const compact=compactSnapshot(snapshot),currentFolder=runFolderName(compact),basePath='data/immogr/runs',currentPath=basePath+'/'+currentFolder;
  try{
   const ref=await request(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/')),parentSha=ref.object.sha,base=await request(api+'/git/commits/'+parentSha),existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1'),treeItems=existing.tree||[];
   const archiveIds=new Set<string>();
@@ -128,7 +127,6 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
    {path:currentPath+'/result.json',content:JSON.stringify(compact,null,2)+'\n'},
    {path:currentPath+'/diagnostic.log',content:diagnosticLog(compact)},
    ...[...resultByFolder.entries()].flatMap(([folder,old])=>[{path:basePath+'/'+folder+'/result.json',content:JSON.stringify(old,null,2)+'\n'},{path:basePath+'/'+folder+'/diagnostic.log',content:diagnosticLog(old)}]),
-   {path:'data/immogr/state/'+compact.localityId+'.json',content:JSON.stringify(state,null,2)+'\n'}
   ];
   const deletePaths=treeItems.filter((item:any)=>{
    const pathName=String(item.path||'');
