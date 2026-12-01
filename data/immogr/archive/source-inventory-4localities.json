@@ -9315,10 +9315,15 @@
       "title": "Gesundheitsnachrichten / A. Vogel 13",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:journal=vgn-002",
       "period": "Discovered as a linked public archive/document from Werbung 457",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:21:40.171Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:journal=vgn-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:21:40.171Z"
     },
     {
       "recordId": "src-bdf00556ac82d8d5",
@@ -43691,6 +43696,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Article&f:author=%5Bs.n.%5D"
+    },
+    {
+      "recordId": "src-58098cd5abd31753",
+      "sourceId": "src-58098cd5abd31753",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Advertising&q=passugg&lang=de&f:journal=vgn-002",
+      "period": "Discovered as a linked public archive/document from Gesundheitsnachrichten / A. Vogel 13",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:journal=vgn-002"
+    },
+    {
+      "recordId": "src-c9a019442e135b28",
+      "sourceId": "src-c9a019442e135b28",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Advertising&q=passugg&lang=fr&f:journal=vgn-002",
+      "period": "Discovered as a linked public archive/document from Gesundheitsnachrichten / A. Vogel 13",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:journal=vgn-002"
+    },
+    {
+      "recordId": "src-d3c8928c45d41b80",
+      "sourceId": "src-d3c8928c45d41b80",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Advertising&q=passugg&lang=en&f:journal=vgn-002",
+      "period": "Discovered as a linked public archive/document from Gesundheitsnachrichten / A. Vogel 13",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:journal=vgn-002"
+    },
+    {
+      "recordId": "src-8836653d3c51ba55",
+      "sourceId": "src-8836653d3c51ba55",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Typ Werbung",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:journal=vgn-002",
+      "period": "Discovered as a linked public archive/document from Gesundheitsnachrichten / A. Vogel 13",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:journal=vgn-002"
+    },
+    {
+      "recordId": "src-b3ad0f1a2fcf2b62",
+      "sourceId": "src-b3ad0f1a2fcf2b62",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "A. Vogel 13",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:editor=A.%20Vogel&f:journal=vgn-002",
+      "period": "Discovered as a linked public archive/document from Gesundheitsnachrichten / A. Vogel 13",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:journal=vgn-002"
+    },
+    {
+      "recordId": "src-1c02a77415d5e552",
+      "sourceId": "src-1c02a77415d5e552",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Technik 13",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=Advertising&f:journal=vgn-002",
+      "period": "Discovered as a linked public archive/document from Gesundheitsnachrichten / A. Vogel 13",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:journal=vgn-002"
+    },
+    {
+      "recordId": "src-d1207e7a8520b21c",
+      "sourceId": "src-d1207e7a8520b21c",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:journal=vgn-002&page=2",
+      "period": "Discovered as a linked public archive/document from Gesundheitsnachrichten / A. Vogel 13",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:journal=vgn-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -43711,7 +43807,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T23:21:31.572Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T23:21:40.171Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

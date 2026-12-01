@@ -1535,6 +1535,18 @@
       "lastCheckedAt": "2026-12-01T23:20:31.276Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ab622464bcac6237",
+      "localityId": "passugg",
+      "name": "Gesundheitsnachrichten / A. Vogel 13",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:journal=vgn-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:21:40.171Z",
+      "lastCheckedAt": "2026-12-01T23:21:40.171Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
