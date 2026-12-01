@@ -24,9 +24,11 @@ test('existing KeepAlive callback is wired to archive collection without touchin
  const { readFile }=await import('node:fs/promises');
  const routes=await readFile(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
  const keepAlive=await readFile(new URL('../server/keepAlive.ts',import.meta.url),'utf8');
+ const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
  assert.match(routes,/runArchiveCollectionCycle\(\)/);
  assert.match(routes,/return async \(\) => \{ const result = await runArchiveCollectionCycle\(\)/);
  assert.match(keepAlive,/onScheduledVisit\(\)/);
+ assert.match(collector,/message:'\[skip render\] \[skip ci\] ImmoGR archive capture/);
  const changed=['server/immogr/archive-collector.ts','server/immogr/index.ts','server/keepAlive.ts'];
  assert.ok(changed.every(p=>p.startsWith('server/immogr/')||p==='server/keepAlive.ts'));
 });

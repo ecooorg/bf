@@ -211,7 +211,7 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];blobs
     treeItems.push({path,mode:'100644',type:'blob',sha:created.sha});
   }
   const newTree=await apiRequest('/git/trees','POST',{base_tree:await getBaseTreeSha(parentSha),tree:treeItems});
-  const newCommit=await apiRequest('/git/commits','POST',{message:'[skip render] ImmoGR archive capture '+now,tree:newTree.sha,parents:[parentSha]});
+  const newCommit=await apiRequest('/git/commits','POST',{message:'[skip render] [skip ci] ImmoGR archive capture '+now,tree:newTree.sha,parents:[parentSha]});
   await apiRequest('/git/refs/heads/main','PATCH',{sha:newCommit.sha,force:false});
   return {commitSha:newCommit.sha,archiveBytes};
 }

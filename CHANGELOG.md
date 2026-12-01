@@ -1,3 +1,8 @@
+## C132 — P132.8b: suppress CI for data-only archive commits (2026-12-01)
+- Add GitHub Actions `[skip ci]` alongside Render `[skip render]` to every collector-generated archive-data commit. This prevents repeated full test/build runs during the 10–12 minute archive collection cadence; application-code commits still run CI and deploy normally.
+- Add a regression assertion for both skip directives. No collection behavior or locality priority change.
+- Synchronize package metadata to 132.8b.
+
 ## C132 — P132.8a: IIIF archival manifest fallback and permanent-failure handling (2026-12-01)
 - When an e-manuscripta item page returns HTTP 403, the collector now tries its public IIIF manifest endpoint; parses bibliographic metadata and enumerates scan-page URLs without bypassing the access restriction.
 - Add explicit handling for IIIF JSON manifests and scan-page metadata; image-only pages remain flagged for OCR/manual review, not falsely treated as OCR text.

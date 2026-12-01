@@ -1,3 +1,10 @@
+## P132.8b — Archive data commit pipeline isolation (2026-12-01)
+
+- **ISSUE:** The first archive checkpoint commit carried Render's `[skip render]` phrase but omitted GitHub Actions `[skip ci]`, so it correctly avoided a Render redeploy but still triggered Core CI.
+- **FIX:** Collector data commits now carry both `[skip render] [skip ci]`. This preserves the 10–12 minute collection cadence without generating a full CI run and Render build for every source capture. Code commits continue to trigger CI and Render normally.
+- **TEST:** Added a regression assertion for both commit directives. CI and Render deploy for this code correction pending.
+- **VERSION:** `package.json` and `package-lock.json` set to 132.8b.
+
 ## P132.8a — IIIF fallback and faster failure progression (2026-12-01)
 
 - **OBSERVATION:** The first live KeepAlive collection tick reached Tschiertschen's e-manuscripta Hotel Pension Jäger record but the app's direct page request returned HTTP 403. The record is publicly viewable through the archive's IIIF manifest and its item page identifies Public Domain Mark usage.
