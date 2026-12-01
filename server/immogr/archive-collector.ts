@@ -1,4 +1,6 @@
 import { createHash } from 'node:crypto';
+import { lookup } from 'node:dns/promises';
+import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
 
 const API = 'https://api.github.com/repos';
@@ -68,12 +70,38 @@ export function extractArchiveHtml(html:string):{title:string;text:string;links:
   const text=html.replace(/<(script|style|noscript|svg|template)[^>]*>[\s\S]*?<\/\1>/gi,' ').replace(/<\/(p|div|li|h[1-6]|tr|section|article)>/gi,'\n').replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/[ \t]+/g,' ').replace(/\n\s*\n+/g,'\n\n').trim();
   return {title,text,links};
 }
-function safeUrl(raw:string):URL {
+export function safeUrl(raw:string):URL {
   const url=new URL(raw);
   if(url.protocol!=='https:' || url.username || url.password) throw new Error('URL_NOT_PUBLIC_HTTPS');
-  const host=url.hostname.toLowerCase();
-  if(host==='localhost' || host.endsWith('.localhost') || host.endsWith('.local') || /^127\.|^10\.|^192\.168\.|^169\.254\.|^172\.(1[6-9]|2\d|3[01])\./.test(host) || host==='::1') throw new Error('URL_PRIVATE_HOST');
+  const host=url.hostname.toLowerCase().replace(/^\[|\]$/g,'');
+  if(host==='localhost' || host.endsWith('.localhost') || host.endsWith('.local') || host.endsWith('.internal') || host.endsWith('.lan') || host.endsWith('.test') || (isIP(host)&&isPrivateIPAddress(host))) throw new Error('URL_PRIVATE_HOST');
   return url;
+}
+function isPrivateIPAddress(address:string):boolean {
+  const family=isIP(address);
+  if(family===4){const p=address.split('.').map(Number);return p[0]===0||p[0]===10||p[0]===127||p[0]===169&&p[1]===254||p[0]===172&&p[1]>=16&&p[1]<=31||p[0]===192&&p[1]===168||p[0]===100&&p[1]>=64&&p[1]<=127||p[0]>=224;}
+  if(family===6){const a=address.toLowerCase();if(a.startsWith('::ffff:'))return isPrivateIPAddress(a.slice(7));return a==='::'||a==='::1'||a.startsWith('fe8')||a.startsWith('fe9')||a.startsWith('fea')||a.startsWith('feb')||a.startsWith('fc')||a.startsWith('fd')||a.startsWith('ff')||(!a.startsWith('2')&&!a.startsWith('3'));}
+  return true;
+}
+async function assertPublicHost(hostname:string):Promise<void>{
+  const host=hostname.toLowerCase().replace(/^\[|\]$/g,'');if(isIP(host)){if(isPrivateIPAddress(host))throw new Error('URL_PRIVATE_HOST');return;}
+  const addresses=await lookup(host,{all:true,verbatim:true}).catch(()=>[] as Array<{address:string;family:number}>);
+  if(!addresses.length||addresses.some(row=>isPrivateIPAddress(row.address)))throw new Error('URL_PRIVATE_HOST_OR_DNS_FAILURE');
+}
+function redirectAllowed(from:URL,to:URL):boolean{return from.hostname===to.hostname||from.hostname.endsWith('.'+to.hostname)||to.hostname.endsWith('.'+from.hostname)||(from.hostname==='commons.wikimedia.org'&&to.hostname==='upload.wikimedia.org');}
+async function fetchPublicWithRedirects(start:URL,headers:Record<string,string>,timeoutMs:number):Promise<{response:Response;url:URL}> {
+  let current=start;
+  for(let hop=0;hop<=5;hop++){
+    await assertPublicHost(current.hostname);
+    const response=await fetch(current.toString(),{redirect:'manual',headers,signal:AbortSignal.timeout(timeoutMs)});
+    if([301,302,303,307,308].includes(response.status)){
+      const location=response.headers.get('location');if(!location)throw new Error('REDIRECT_WITHOUT_LOCATION');
+      const next=safeUrl(new URL(location,current));if(!redirectAllowed(current,next))throw new Error('CROSS_HOST_REDIRECT_BLOCKED');
+      await response.body?.cancel().catch(()=>undefined);current=next;continue;
+    }
+    return {response,url:current};
+  }
+  throw new Error('TOO_MANY_REDIRECTS');
 }
 async function apiRequest(path:string,method='GET',body?:unknown):Promise<any>{
   const response=await fetch(API+'/'+REPOSITORY+path,{method,headers:{Authorization:'Bearer '+TOKEN,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(7000)});
@@ -84,14 +112,15 @@ function decodeBlob(value:any):string{return Buffer.from(String(value.content||'
 async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;discoveredLinks?:Array<{url:string;label:string;rightsReview?:string}>;originalBase64?:string;originalSha256?:string;originalSizeBytes?:number;originalExtension?:string}>{
   const start=safeUrl(lead.url);
   const requestHeaders={'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public historical source archiving)','Accept':'text/html,application/pdf,application/json;q=0.9,*/*;q=0.5','Accept-Language':'de-CH,de;q=0.9,en;q=0.7'};
-  let response=await fetch(start.toString(),{redirect:'follow',headers:requestHeaders,signal:AbortSignal.timeout(9000)});
+  let fetched=await fetchPublicWithRedirects(start,requestHeaders,9000);let response=fetched.response;let final=fetched.url;
   if(response.status===403 && start.hostname.endsWith('e-manuscripta.ch')){
     const itemId=start.pathname.split('/').filter(Boolean).pop()||'';
-    if(itemId && /^[0-9]+$/.test(itemId))response=await fetch(new URL('/i3f/v20/'+itemId+'/manifest',start.origin).toString(),{redirect:'follow',headers:requestHeaders,signal:AbortSignal.timeout(9000)});
+    if(itemId && /^[0-9]+$/.test(itemId)){const fallback=safeUrl(new URL('/i3f/v20/'+itemId+'/manifest',start.origin).toString());fetched=await fetchPublicWithRedirects(fallback,requestHeaders,9000);response=fetched.response;final=fetched.url;}
   }
-  const final=safeUrl(response.url||start.toString());
-  const allowedWikimediaRedirect=start.hostname==='commons.wikimedia.org'&&final.hostname==='upload.wikimedia.org';
-  if(final.hostname!==start.hostname && !final.hostname.endsWith('.'+start.hostname) && !allowedWikimediaRedirect)throw new Error('CROSS_HOST_REDIRECT_BLOCKED');
+  if(response.status===403&&start.hostname==='portacultura.gr.ch'&&start.pathname.startsWith('/api/records/')){
+    const recordId=start.pathname.split('/').filter(Boolean)[2]||'';
+    if(/^[a-f0-9]{32}$/i.test(recordId)){const publicPage=safeUrl('https://portacultura.gr.ch/records/'+recordId);fetched=await fetchPublicWithRedirects(publicPage,requestHeaders,9000);response=fetched.response;final=fetched.url;}
+  }
   if(!response.ok)throw new Error('SOURCE_HTTP_'+response.status);
   const type=(response.headers.get('content-type')||'').toLowerCase();
   const length=Number(response.headers.get('content-length')||0);
@@ -216,7 +245,7 @@ async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>
       const sameHost=u.hostname===parentHost||u.hostname.endsWith('.'+parentHost);
       const knownDiscoveryHost=['commons.wikimedia.org','upload.wikimedia.org','wikipedia.org','wikidata.org','archive.org','google.com','openalex.org','e-periodica.ch','e-newspaperarchives.ch','portacultura.gr.ch','web.archive.org'].some(host=>u.hostname===host||u.hostname.endsWith('.'+host));
       const hint=(link.label+' '+u.pathname+' '+u.search).toLowerCase();
-      const archiveHint=/(archiv|geschichte|chronik|brosch|katalog|karte|foto|bild|image|iiif|canvas|scan|museum|dokument|prospekt|tourismus|ortsnamen|publikation|wikipedia|wikidata|search|newspaper|periodical|collection|snapshot|book)/i.test(hint)||hint.includes('.pdf');
+      const archiveHint=/(archiv|geschichte|chronik|brosch|katalog|catalogue|catalog|karte|map|foto|bild|image|iiif|canvas|scan|museum|dokument|document|prospekt|tourismus|ortsnamen|publikation|wikipedia|wikidata|search|newspaper|periodical|collection|snapshot|book|commons|file|research|heritage|cultura|record|object|article|digital|manuscript|handschrift|letter|brief|journal|issue|volume|postcard|plan|report|index|item)/i.test(hint)||hint.includes('.pdf');
       const localHint=/(tschiertschen|praden|passugg|chur)/i.test(hint);
       const excluded=/(booking|airbnb|vrbo|ferienwohnung|ferienhaus|unterkunft)/i.test(hint)||hint.includes('/ukv/house');
       const key=stripSlash(u.toString());

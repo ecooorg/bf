@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, safeUrl } from '../server/immogr/archive-collector.ts';
 
 test('archive collector skips retry cooldown records without starving other localities',()=>{
  const delayed={locality:'tschiertschen',fullCaptureStatus:'pending',nextAttemptAt:'2999-01-01T00:00:00.000Z',url:'https://example.org/delayed'};
@@ -103,4 +103,15 @@ test('collector writes permitted original bytes and includes binary byte length 
  assert.match(collector,/updates\[originalPath\]=\{base64:capture\.originalBase64\}/);
  assert.match(collector,/updateByteLength\(content\)/);
  assert.match(collector,/encoding:binary\?'base64':'utf-8'/);
+});
+
+
+test('archive URL guard blocks private IPs, local hosts, and non-HTTPS sources',()=>{
+ assert.throws(()=>safeUrl('http://example.org/a'),/URL_NOT_PUBLIC_HTTPS/);
+ assert.throws(()=>safeUrl('https://127.0.0.1/a'),/URL_PRIVATE_HOST/);
+ assert.throws(()=>safeUrl('https://10.1.2.3/a'),/URL_PRIVATE_HOST/);
+ assert.throws(()=>safeUrl('https://192.168.1.10/a'),/URL_PRIVATE_HOST/);
+ assert.throws(()=>safeUrl('https://[::1]/a'),/URL_PRIVATE_HOST/);
+ assert.throws(()=>safeUrl('https://user:pass@example.org/a'),/URL_NOT_PUBLIC_HTTPS/);
+ assert.equal(safeUrl('https://example.org/a').hostname,'example.org');
 });
