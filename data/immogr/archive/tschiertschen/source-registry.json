@@ -1171,6 +1171,18 @@
       "lastCheckedAt": "2026-12-01T21:49:01.872Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2ed3d0ac1ed3a625",
+      "localityId": "tschiertschen",
+      "name": "Tourismusverein",
+      "canonicalUrl": "https://www.tschiertschen.ch/de/service/ueber-uns/tourismusverein-tschiertschen-praden",
+      "canonicalDomain": "www.tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:49:34.073Z",
+      "lastCheckedAt": "2026-12-01T21:49:34.073Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
