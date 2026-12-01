@@ -2943,10 +2943,15 @@
       "title": "Fotografie",
       "url": "https://pro-tschiertschen-praden.ch/category/fotografie",
       "period": "Discovered as a linked public archive/document from Pro Tschiertschen-Praden publications",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:49:42.344Z",
+      "finalUrl": "https://pro-tschiertschen-praden.ch/category/fotografie/",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:49:42.344Z"
     },
     {
       "recordId": "src-be41873d078ccf03",
@@ -7396,6 +7401,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.tschiertschen.ch/de/service/ueber-uns/tourismusverein-tschiertschen-praden"
+    },
+    {
+      "recordId": "src-933a994a40d23812",
+      "sourceId": "src-933a994a40d23812",
+      "locality": "praden",
+      "family": "local_associations_and_directories",
+      "title": "mehr...",
+      "url": "https://pro-tschiertschen-praden.ch/fotowettbewerb-aussichten",
+      "period": "Discovered as a linked public archive/document from Fotografie",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/category/fotografie"
+    },
+    {
+      "recordId": "src-490864568e46861a",
+      "sourceId": "src-490864568e46861a",
+      "locality": "praden",
+      "family": "local_associations_and_directories",
+      "title": "mehr...",
+      "url": "https://pro-tschiertschen-praden.ch/aifachschoen-fotos",
+      "period": "Discovered as a linked public archive/document from Fotografie",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/category/fotografie"
+    },
+    {
+      "recordId": "src-54e2406b89e60603",
+      "sourceId": "src-54e2406b89e60603",
+      "locality": "praden",
+      "family": "local_associations_and_directories",
+      "title": "Older Posts &rarr;",
+      "url": "https://pro-tschiertschen-praden.ch/category/fotografie/page/2",
+      "period": "Discovered as a linked public archive/document from Fotografie",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/category/fotografie"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -7416,7 +7460,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:49:34.073Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:49:42.344Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
