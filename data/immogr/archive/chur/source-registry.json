@@ -1463,6 +1463,18 @@
       "lastCheckedAt": "2026-12-01T23:52:56.880Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-33d609408caced15",
+      "localityId": "chur",
+      "name": "Fraktionen",
+      "canonicalUrl": "https://www.chur.ch/index.php/politikstadtrat/78271",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:53:34.781Z",
+      "lastCheckedAt": "2026-12-01T23:53:34.781Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
