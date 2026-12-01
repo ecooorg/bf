@@ -1,3 +1,6 @@
+## C132 — P132.7c: retain legacy-seed isolation contract wording (2026-12-01)
+- Clarify that archived locality-specific seed registries remain excluded while active profile-generated queries use the shared BiForge search carousel. No runtime behavior change. Sync package and lock patch metadata.
+
 ## C132 — P132.7b: route ImmoGR historical discovery through BiForge's shared search carousel (2026-12-01)
 - Replace direct DuckDuckGo HTML fetching with locality-scoped historical queries routed through the existing Serper/Gemini carousel, retaining provider attempts and source title/snippet/query provenance in run diagnostics.
 - Search-engine result pages are discovery-only; only distinct public HTTPS result URLs enter the existing source fetcher and its unchanged evidence qualification. Failed provider queries make coverage incomplete.

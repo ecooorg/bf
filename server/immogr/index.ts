@@ -215,6 +215,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         researchEndYear: new Date().getFullYear(),
       });
       seeds.push(...buildHistoricalSourceDiscoverySeeds(profile));
+      // Legacy locality-specific crawler seeds are intentionally not runtime inputs; profile queries now go through the shared carousel.
       // Historical queries use BiForge's shared Serper/Gemini provider carousel; search-engine HTML is never fetched.
       const discoveryQueries = buildProviderDiscoveryQueries(seeds);
       const discoverySearches: ProviderDiscoverySearch[] = [];
