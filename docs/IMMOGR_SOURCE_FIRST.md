@@ -44,3 +44,8 @@ A deterministic property identity candidate groups normalized accommodation name
 ## PATCH 5 — public contact evidence and role separation
 
 Public email/phone candidates are extracted only from retrieved public source text and linked only to properties whose evidence source URL matches. Role labels require textual evidence: owner/landlord, host, manager, agency, platform, tourism office, or source publisher. The contact record retains its source URL, source ID, observed timestamp, and contextual quote. An unclassified public contact is not promoted to an owner lead. A catalogue-wide tourism office contact remains an intermediary, not a direct owner contact. Migration 060 adds a public-contact evidence table; the run currently emits candidates, while automatic database persistence and contact-page crawling remain pending.
+
+
+## PATCH 6 — prospect register UI
+
+The ImmoGR UI now renders property identity candidates as a separate prospect register with rental episodes, period/format/price evidence, source links, public contacts, explicit owner/landlord-vs-intermediary role labels, and filters for direct owner contact, intermediary, historical rental, and no-contact records. It shows counts for properties, rental episodes, explicit owner-role contacts, intermediaries, historical prospects, and contact gaps. The UI does not claim that heuristic identity or a public contact has been verified. The candidate registry remains run-report based; database persistence is not wired yet.
