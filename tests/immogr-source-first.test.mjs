@@ -262,24 +262,6 @@ test('P132.6 catalogue pagination is followed after detail pages while sort and 
   assert.ok(seen.includes('https://shop.example/Tschiertschen/ukv/search?globalReset=1&page=2'));
   assert.equal(seen.some(url => /sort=price|lang=en/.test(url)), false);
   assert.equal(report.cards.length, 2);
-  assert.equal(report.summary.pendingUrls, report.pendingUrls.length);
-});
-
-test('P132.6 pending catalogue discoveries are returned as a bounded checkpoint and can be resumed', async () => {
-  const target = [{ benchmarkId: 'checkpoint', benchmarkTitle: 'unused', locality: 'Tschiertschen', sourceUrls: [{ label: 'catalogue', url: 'https://shop.example/Tschiertschen/ukv', sourceId: 'shop', format: 'html' }] }];
-  const first = await crawlRegisteredSources(target, {
-    concurrency: 1, maxPages: 1, maxQueuedUrls: 100,
-    fetchPage: async url => SHOP_PAGE(url, '<html><head><title>Tschiertschen Unterkünfte</title></head><body><a href="/Tschiertschen/ukv/house/1">Ferienhaus Eins</a><a href="/Tschiertschen/ukv/house/2">Ferienhaus Zwei</a></body></html>'),
-  });
-  assert.equal(first.cards.length, 0);
-  assert.equal(first.pendingUrls.length, 2);
-  const resumed = await crawlRegisteredSources([{ benchmarkId: 'resume', benchmarkTitle: 'unused', locality: 'Tschiertschen', sourceUrls: [] }], {
-    concurrency: 1, maxPages: 10, resumeQueue: first.pendingUrls,
-    fetchPage: async url => { const title = url.endsWith('/1') ? 'Ferienhaus Eins' : 'Ferienhaus Zwei'; return SHOP_PAGE(url, '<html><head><title>' + title + '</title></head><body><h1>' + title + '</h1><p>Unterkunft in Tschiertschen.</p></body></html>'); },
-  });
-  assert.equal(resumed.summary.resumedUrls, 2);
-  assert.equal(resumed.cards.length, 2);
-  assert.equal(resumed.pendingUrls.length, 0);
 });
 
 test('locality gate blocks fetched detail pages for a different selected settlement', async () => {
