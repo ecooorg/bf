@@ -1531,6 +1531,18 @@
       "lastCheckedAt": "2026-12-01T22:17:48.876Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-38ddc2b1f7730d69",
+      "localityId": "tschiertschen",
+      "name": "Bericht der Aroser Zeitung vom 27.03.2026",
+      "canonicalUrl": "https://www.tschiertschen.ch/sites/tschiertschen/files/2026-05/WZAZ_260327_020_Redaktionell.pdf",
+      "canonicalDomain": "www.tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T22:18:46.490Z",
+      "lastCheckedAt": "2026-12-01T22:18:46.490Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
