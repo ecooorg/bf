@@ -4952,10 +4952,15 @@
       "title": "Research catalogue: Bacterial microbiota composition of Ixodes ricinus ticks: the role of environmental variation, tick characteristics and microbial interactions",
       "url": "https://openalex.org/W2994774246",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Praden",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Praden%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Praden%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:16:26.087Z",
+      "finalUrl": "https://openalex.org/works/W2994774246",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-01T22:16:26.087Z"
     },
     {
       "recordId": "src-f72a0526ede86618",
@@ -15386,7 +15391,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T22:16:17.075Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T22:16:26.087Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
