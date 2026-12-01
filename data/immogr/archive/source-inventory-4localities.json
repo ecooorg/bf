@@ -714,9 +714,13 @@
       "title": "Porta Cultura FN XXII/058 Pension Brüesch garden terrace (ca. 1953)",
       "url": "https://portacultura.gr.ch/records/71a01766e69746c9ac94cc7d0d32fb14",
       "period": "State Archive glass negative by Josef Schmidli; garden terrace of Pension Brüesch, now Hotel Gürgaletsch; freely viewable, reproduction copyright reserved.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:03:40.829Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-019",
