@@ -125,7 +125,7 @@ export default function ImmoGR() {
       </section>
       {selectorOpen && <div style={{ marginBottom: 14, padding: 10, border: '1px solid #29435f', borderRadius: 9, background: '#0d1b2c' }}>
         <label htmlFor="immogr-locality" style={{ display: 'block', fontSize: 12, color: '#9aadc5', marginBottom: 5 }}>Выберите один из 45 населённых пунктов</label>
-        <select id="immogr-locality" data-testid="immogr-locality-dropdown" value={selected} onChange={e => { setSelected(e.target.value); setSelectorOpen(false); setReport(null); setError(''); }}
+        <select id="immogr-locality" data-testid="immogr-locality-dropdown" value={selected} onChange={e => { setSelected(e.target.value); setSelectorOpen(false); setReport(null); setSavedCards([]); setError(''); }}
           style={{ width: '100%', minHeight: 42, borderRadius: 7, padding: 8, color: '#eef4ff', background: '#14283e', border: '1px solid #52708e' }}>
           {LOCALITIES.map(([id,name]) => <option key={id} value={id}>{name}</option>)}
         </select>
