@@ -1,3 +1,11 @@
+## P132.8l — Source-first isolation test baseline update (2026-12-01)
+
+- **CI RESULT:** The latest completed Core CI run passed TypeScript and 137 of 138 tests. The only failure was `tests/immogr-source-first-isolation.test.mjs`, which hard-coded the original archive totals (18 sources, 18 documents, 31 entries) despite the archive now containing 57 sources, 61 documents and 221 entries.
+- **FIX:** Assert minimum baseline counts (`sources >= 18`, `documents >= 18`, `entries >= 31`) and exact consistency between `documents.length` and `manifest.totals.documents`. Preserve exact property count assertions (32) and the no-external-provider isolation checks.
+- **LIVE CODE:** CAS retry implementation `29b047a` is live on Render. A later main commit is rebuilding; this test-only change awaits CI/Render verification.
+- **CURRENT ARCHIVE:** 78 leads (Tschiertschen 49, Praden 9, Passugg 8, Chur 12); Tschiertschen 61 documents, 57 sources, 221 structured entries; aggregate archive size 295,012 bytes (0.281 MiB).
+- **VERSION:** package metadata synchronized to 132.8l.
+
 ## P132.8k — TypeScript correction for concurrent archive merge (2026-12-01)
 
 - **CI FINDING:** TypeScript rejected the first P132.8i implementation because `Map` and the `Array.isArray` narrowing inferred `unknown` for inventory records.

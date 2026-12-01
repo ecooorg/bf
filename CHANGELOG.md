@@ -1,3 +1,8 @@
+## C132 — P132.8l: source-first test accepts growing archives (2026-12-01)
+- Update source-first isolation assertions to validate manifest/document consistency and minimum baseline counts instead of hard-coding the original 18 sources/documents and 31 entries. Keep the exact 32-property isolation checks unchanged.
+- Latest CI run passed TypeScript and 137/138 core tests; the sole failure was the stale 18-source/document fixture after archive enrichment. This patch addresses that failure.
+- Current Tschiertschen archive: 61 documents, 57 source records, 221 structured entries; four-locality inventory 78 leads (Tschiertschen 49, Praden 9, Passugg 8, Chur 12). Package metadata synchronized to 132.8l; CI and Render deployment pending.
+
 ## C132 — P132.8k: typed inventory merge retry (2026-12-01)
 - Fix TypeScript inference in the bounded GitHub non-fast-forward recovery path by explicitly typing the URL map and proposed inventory records.
 - Keep latest-only leads and manual rights/source IDs intact while applying the active lead's capture status. No force push; one CAS retry.
