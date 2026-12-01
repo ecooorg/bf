@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:11:52.408Z",
-  "updatedAt": "2026-12-01T21:53:42.279Z",
+  "updatedAt": "2026-12-01T21:56:43.408Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -65,7 +65,7 @@
       "label": "e_periodica_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "documentCount": 1
     },
     {
@@ -110,7 +110,7 @@
     }
   ],
   "totals": {
-    "sources": 26,
+    "sources": 27,
     "documents": 26,
     "pages": 7,
     "entries": 0,
