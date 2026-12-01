@@ -7076,10 +7076,15 @@
       "title": "Pro Tschiertschen-Praden Mitteilungen 26/2024",
       "url": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2024/07/24_07_mitteilungen_ptp_26_web.pdf",
       "period": "Discovered as a linked public archive/document from Aktivitäten",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/publikationen"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/publikationen",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:21:27.972Z",
+      "finalUrl": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2024/07/24_07_mitteilungen_ptp_26_web.pdf",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:21:27.972Z"
     },
     {
       "recordId": "src-73d54f8c119e4f31",
@@ -16602,7 +16607,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T22:21:18.481Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T22:21:27.972Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
