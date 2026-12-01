@@ -10,10 +10,10 @@ Current mission and method: `docs/IMMOGR_MISSION_AND_METHOD.md`. New research be
 
 The executable limits live in `server/immogr/run-diagnostics.ts` as `IMMOGR_ARCHIVE_POLICY`. This section describes the current rules; historical audit documents below do not override them.
 
-- Every search is independent. It starts from the registered source seeds and discovers listings again; no previous run is used to skip sources or resume work.
+- Every search is independent. It starts from the registered source seeds and discovers listings again; the saved-card register is output-only and is never used as a seed, hint, enrichment source or skip list.
 - A temporary in-memory worklist is used only inside one crawl to visit discovered property pages. It is capped at 300 URLs and is never serialized, checkpointed, or resumed by another run. The crawl is capped at 160 fetched pages.
-- No cross-run accumulated-card register, visited-URL list, pending-URL queue, or per-locality state file is stored.
-- The only durable output is one folder per search under `data/immogr/runs/<timestamp>_<runId>/`, containing `result.json` and `diagnostic.log`.
+- No cross-run visited-URL list, pending-URL queue, crawl checkpoint, or per-locality crawl state is stored. The separate saved-card register is the sole cross-run property-output store.
+- The durable diagnostic output is one folder per search under `data/immogr/runs/<timestamp>_<runId>/`, containing `result.json` and `diagnostic.log`. The persistent saved-card register is stored separately as described below.
 - Saved property cards live separately in `data/immogr/saved-cards.json`. They are merged by locality and stable card ID, survive beyond the 10-run diagnostic window, and are displayed on the search screen for the selected locality. A new independent search never clears this register. Existing cards keep their first-saved date; later sightings update last-seen metadata and merge source references.
 - The saved-card register is bounded to 5,000 cards and 8 MiB. When the bound is reached, existing saved cards are preserved; new additions that exceed the bound are not silently allowed to grow storage. Only records with a title, locality and HTTP(S) source URL enter the register. These are extracted property candidates, not owner-verified leads; quality/ownership claims still require the evidence standard.
 - The GitHub data branch is `immogr-data`. If absent, the application creates it. It is not the Render deployment branch. Each save replaces that branch with a root snapshot commit, so previous data commits are not kept in branch history.
