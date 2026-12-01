@@ -19,9 +19,14 @@ This file is binding for every AI assistant and contributor. If another note, ch
 - Distinguish owner/landlord from host, manager, agency, platform, and tourism-office contact. Do not misattribute a host as legal owner.
 - No automated outreach, calls, messages, or enquiry submissions. Use lawful public sources only and respect robots, access controls, authentication, paywalls, CAPTCHA, privacy, and retention requirements.
 - Do not use pre-existing property lists, benchmark manifests, or property names/URLs/addresses/contacts under `data/` as search seeds, hints, enrichment, validation, or discovery inputs. Research starts from locality profile and independently discovered source families. Post-hoc comparison requires explicit Owner authorization after results are frozen.
-- Do not run `scripts/immogr-independent-benchmark.mjs` or `.github/workflows/immogr-independent-research.yml` as current research. They are retired technical experiments; post-hoc benchmark comparison requires explicit Owner authorization after results are frozen.
 - There is no active Surface A / Surface B split. Former five-fact CHF/month and room-count admission rules are retired and must never be applied.
 - An earlier source-first crawler or endpoint is not proof that this research method is implemented. Inspect code and report implementation status honestly.
+
+## 0.1a Plain brief and session end (Owner requirement)
+
+- Read `docs/IMMOGR_MISSION_AND_METHOD.md` section 0 first: it states in plain words what ImmoGR looks for and lists the mistakes assistants have repeatedly made (portal and agency analysis, URL counting, junk queues).
+- ImmoGR does not look for ordinary listings. It looks for homes that are not openly offered for long-term rent but could be, and for their owners' direct public contacts. Tschiertschen is only the calibration locality; nothing may be built around it.
+- **Session end:** before the final message, deliver the work: commit to `main` when write access works, otherwise a ZIP containing only the changed files at their repository paths. Never end with work left only in chat. If context is nearly exhausted, export first and summarise afterwards.
 
 ## 0.2 ImmoGR canonical authority
 
@@ -39,7 +44,7 @@ This file is binding for every AI assistant and contributor. If another note, ch
 | Programme priorities | `docs/IMMOGR_ROADMAP.md` |
 | Compatibility methodology pointer | `data/immogr_universal_search_methodology.md` |
 
-Historical property lists and benchmark manifests are never discovery inputs. Files in `data/archive/` are audit/reference material only, not current instructions.
+Historical property lists and benchmark manifests are never discovery inputs. Files in `data/archive/` are audit/reference material only, not current instructions; `data/archive/tschiertschen_rentals.md` may be read for the output card layout only (mission section 8a). The universal method for any locality is summarised in `data/immogr_universal_search_methodology.md`.
 
 ## 0.3 General project constraints
 
@@ -125,7 +130,7 @@ Before delivering a change that alters agent **entry**, **mounting**, **routing*
 
 ### Retired ImmoGR discovery instructions — do not apply
 
-All former ImmoGR instructions in this location about multi-provider portal discovery, generic aggregator crawling, monthly-rent qualification, 3.5–5.5 room filters, the two-surface model, benchmark-seeded retrieval, and scheduled source polling are withdrawn. The current binding workflow is in `docs/IMMOGR_MISSION_AND_METHOD.md`. Historical decisions remain in the decision log for audit only; they do not govern current research.
+All former ImmoGR instructions about multi-provider portal discovery, generic aggregator crawling, monthly-rent qualification, 3.5–5.5 room filters, the two-surface model, benchmark-seeded retrieval and scheduled source polling are withdrawn and were deleted from the project documentation. Do not look for them in old commits in order to apply them. The only current workflow is in `docs/IMMOGR_MISSION_AND_METHOD.md`.
 
 
 ### G5 — Evidence honesty
@@ -417,6 +422,12 @@ For every ImmoGR task:
 8. Use portals/aggregators only as supporting evidence; do not substitute agencies for owners.
 9. Do not read archived property lists or benchmark manifests as discovery inputs.
 10. Do not automate outreach or bypass lawful access boundaries.
+11. Admit a URL to the queue only after a locality or property signal; never crawl external sites onward; keep sources, candidates and properties as separate queues; finish one property record at a time (mission section 13).
+12. Never build locality-specific logic; Tschiertschen is the calibration locality only (mission section 12).
+13. Report properties with owner and contact evidence as the result; never report URL, page or card counts as results.
+14. Deliver the work before the session ends (section 0.1a).
+15. The result of a run is a numbered list of property cards with the count first, in the layout of the Owner's sample; never an essay or overview report (mission section 8a).
+16. Scope is every home that has ever been rented, short- or long-term, historical or existing; homes advertised today are included and flagged (mission section 16).
 
 The detailed mandatory workflow, field schema, scoring, privacy rules, and acceptance conditions are in `docs/IMMOGR_MISSION_AND_METHOD.md`. If an implementation does not support a phase, state NOT_IMPLEMENTED or PARTIAL; do not quietly replace the method with the existing crawler.
 
