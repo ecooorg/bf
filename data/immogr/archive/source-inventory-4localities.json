@@ -11881,10 +11881,15 @@
       "title": "Was bietet die Exportfunktion?",
       "url": "https://swisscollections.ch/data-export/download?search-id=268671537",
       "period": "Discovered as a linked public archive/document from Stichwortsuche",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results"
+      "discoveredFrom": "https://swisscollections.ch/Search/Results",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T23:56:47.478Z",
+      "lastError": "SOURCE_HTTP_400",
+      "nextAttemptAt": "2026-12-02T00:01:48.447Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-32723939fe24c67c",
@@ -58313,7 +58318,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T23:56:38.275Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T23:56:47.478Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
