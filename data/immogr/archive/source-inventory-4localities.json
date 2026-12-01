@@ -6398,10 +6398,14 @@
       "title": "Newsletter",
       "url": "https://pro-tschiertschen-praden.ch/kontakt/newsletter",
       "period": "Discovered as a linked public archive/document from Geschichte",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/kulturverein-pro-tschiertschen-praden/geschichte-von-pro-tschiertschen-praden"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/kulturverein-pro-tschiertschen-praden/geschichte-von-pro-tschiertschen-praden",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T22:17:28.985Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-0182d49d3e064eb8",
@@ -15581,7 +15585,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T22:17:20.295Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T22:17:28.985Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
