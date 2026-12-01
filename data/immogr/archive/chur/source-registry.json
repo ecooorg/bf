@@ -959,6 +959,18 @@
       "lastCheckedAt": "2026-12-01T22:49:01.473Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d5dd74cd4ed6ef43",
+      "localityId": "chur",
+      "name": "Research catalogue: Hochhaus und Traktor : Siedlungsentwicklung in Graubünden in den 1960er und 1970er Jahren",
+      "canonicalUrl": "https://openalex.org/W2993112232",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T22:49:42.378Z",
+      "lastCheckedAt": "2026-12-01T22:49:42.378Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
