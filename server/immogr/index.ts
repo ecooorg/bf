@@ -10,7 +10,7 @@ import { buildHistoricalSourceDiscoverySeeds, createImmoGRLocalityProfile } from
 import { buildPropertyIdentityCandidates } from './property-registry.ts';
 import { extractPublicContactCandidates } from './owner-contact-intelligence.ts';
 import { compareSourceCardsToBenchmark } from './benchmark-compare.ts';
-import { persistImmoGRRun, persistImmoGRRunToGitHub, readLatestImmoGRRun, readLatestImmoGRRunFromGitHub } from './run-diagnostics.ts';
+import { persistImmoGRRun, persistImmoGRRunToGitHub, readLatestImmoGRRun, readLatestImmoGRRunFromGitHub, readSavedImmoGRCardsFromGitHub } from './run-diagnostics.ts';
 type ImmoGRDependencies = { appAuthEnabled?: boolean; authenticated?: (req: any) => boolean };
 type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; searchUrlTemplatesByLocality?: Record<string,string[]>; discoveryDefault?: boolean; manualReview?: Record<string, unknown> };
 const sourceRegistry = { sources: [] as ManualSource[] }; // Legacy source registry is intentionally not loaded by the active search runtime.
@@ -178,6 +178,18 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     }
   });
 
+  app.get('/api/immogr/saved-cards', async (req, res) => {
+    if (!requireOwner(req, res)) return;
+    res.setHeader('Cache-Control', 'no-store');
+    const localityId = String(req.query.localityId || '').trim().slice(0, 120);
+    try {
+      const cards = await readSavedImmoGRCardsFromGitHub({ localityId: localityId || undefined });
+      return res.json({ success: true, cards, count: cards.length, storage: 'github_saved_card_register' });
+    } catch {
+      return res.status(503).json({ success: false, code: 'IMMOGR_SAVED_CARDS_READ_FAILED' });
+    }
+  });
+
   app.get('/api/immogr/source-first-diagnostics/latest', async (req, res) => {
     if (!requireOwner(req, res)) return;
     res.setHeader('Cache-Control', 'no-store');
@@ -240,7 +252,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       console.info('[ImmoGR] source-first run diagnostics saved', { runId, buildCommit, localityId, startedAt, completedAt, ...report.summary, benchmarkMatched: benchmarkComparison?.matchedCount ?? null, localDiagnostics: savedDiagnostics, githubDiagnostics });
       return res.json({
         success: true, mode: 'independent_source_research', runId, buildCommit, localityId, localityName: locality.name, startedAt,
-        completedAt, summary: report.summary, cards: report.cards, propertyCandidates, publicContactCandidates, observations: responseObservations, diagnosticsSaved: true, diagnosticsSavedToGitHub: githubDiagnostics.saved, githubDiagnosticCommit: githubDiagnostics.commitSha ?? null, githubDiagnosticFailure: githubDiagnostics.saved ? null : githubDiagnostics.reason ?? 'unknown', diagnosticArchive: 'data/immogr/runs/' + diagnosticSnapshot.completedAt.replace(/[-:]/g, '').split('.')[0] + '_' + runId + '/result.json', ...(benchmarkComparison ? { benchmarkComparison } : {}),
+        completedAt, summary: report.summary, cards: report.cards, propertyCandidates, publicContactCandidates, observations: responseObservations, diagnosticsSaved: true, diagnosticsSavedToGitHub: githubDiagnostics.saved, savedCardCount: githubDiagnostics.savedCardCount ?? null, savedCardsAdded: githubDiagnostics.savedCardsAdded ?? null, savedCardsUpdated: githubDiagnostics.savedCardsUpdated ?? null, savedCardsLimitReached: githubDiagnostics.savedCardsLimitReached ?? false, githubDiagnosticCommit: githubDiagnostics.commitSha ?? null, githubDiagnosticFailure: githubDiagnostics.saved ? null : githubDiagnostics.reason ?? 'unknown', diagnosticArchive: 'data/immogr/runs/' + diagnosticSnapshot.completedAt.replace(/[-:]/g, '').split('.')[0] + '_' + runId + '/result.json', ...(benchmarkComparison ? { benchmarkComparison } : {}),
         qualificationApplied: false, legacySearchInvoked: false, benchmarkTargetsUsedForSearch: false, benchmarkTitlesLoadedForEvaluationOnly: localityId === 'tschiertschen',
         disclaimer: 'Live crawl of locality catalogue/search seeds and discovered public detail pages. Benchmark targets are evaluation-only for Tschiertschen; they never seed retrieval or create cards. No rental price, duration or room-count filters are applied.'
       });
