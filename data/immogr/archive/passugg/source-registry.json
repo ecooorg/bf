@@ -95,6 +95,18 @@
       "lastCheckedAt": "2026-12-01T21:38:17.475Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-a8befed6a925bc40",
+      "localityId": "passugg",
+      "name": "OpenAlex research catalogue search: Passugg",
+      "canonicalUrl": "https://api.openalex.org/works?search=Passugg%20Graub%C3%BCnden%20history&per-page=20",
+      "canonicalDomain": "api.openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T21:39:11.474Z",
+      "lastCheckedAt": "2026-12-01T21:39:11.474Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
