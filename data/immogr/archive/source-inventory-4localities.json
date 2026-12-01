@@ -1001,11 +1001,11 @@
       "title": "FN XII 18/24 Nr. 05246/A Tschiertschen Oberdorf view toward St. Peter (1908)",
       "url": "https://portacultura.gr.ch/api/records/5f0ba49fc9c044c290c40ae2e2a8097e/export/",
       "period": "State Archive paper positive by Christian Meisser; view from Oberdorf toward St. Peter; freely viewable, digital use copy.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-01T21:26:25.128Z",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:43:11.829Z",
       "lastError": "SOURCE_HTTP_403",
       "failureClass": "access_restricted_or_not_found"
     },
@@ -4884,7 +4884,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:43:03.802Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:43:11.829Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
