@@ -1,3 +1,8 @@
+## P132.8n follow-up — package metadata consistency (2026-12-01)
+
+- **CI FINDING:** TypeScript typecheck passed. Core tests failed only in the existing package metadata contract because `package.json` had patch `132.8n` while `package-lock.json` still contained `132.8l`.
+- **FIX:** Synchronize `package-lock.json` and `package.json` to `132.8n`; no dependency graph changes.
+
 ## P132.8n — Correct cross-locality link discovery (2026-12-01)
 
 - **DORFVEREIN LINK FIX:** The shared Tschiertschen/Praden history page exposed a skip-to-content anchor and two linked PDFs. The previous collector retained `&amp;` query separators, treated the anchor as a separate source and assigned the Praden PDF to Tschiertschen.

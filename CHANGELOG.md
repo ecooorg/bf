@@ -1,3 +1,7 @@
+## C132 — P132.8n follow-up: synchronize lockfile patch (2026-12-01)
+- Correct a stale `package-lock.json` patch value (`132.8l`) to match `package.json` (`132.8n`); no dependency versions changed.
+- The archive link normalization, locality inference and inventory cleanup remain unchanged.
+
 ## C132 — P132.8n: archive-link canonicalization and cross-locality assignment (2026-12-01)
 - Normalize discovered HTML links: decode `&amp;`, remove fragments, deduplicate same-page anchors, and infer the target locality from linked filename/URL.
 - Correct Dorfverein child leads: remove the skip-to-content pseudo-source, normalize the Tschiertschen history PDF URL, and move `Geschichte_Praden.pdf` into Praden rather than Tschiertschen.
