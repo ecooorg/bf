@@ -3044,17 +3044,22 @@
     },
     {
       "recordId": "src-0311e43b-594bbe62",
-      "sourceId": "src-0311e43b-594bbe62",
+      "sourceId": "src-f990f362d9c73b9a",
       "locality": "passugg",
       "family": "graubunden_open_data_discovery",
       "title": "Canton Graubünden open-data catalogue search: Passugg",
       "url": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Passugg&limit=20&offset=0",
       "period": "Public datasets catalogue",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "seedType": "discovery_query",
-      "discoveredFrom": "Public Canton Graubünden OpenDataSoft Explore API"
+      "discoveredFrom": "Public Canton Graubünden OpenDataSoft Explore API",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:43:26.972Z",
+      "finalUrl": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Passugg&limit=20&offset=0",
+      "captureReason": "JSON_SEARCH_NO_RESULTS",
+      "capturedAt": "2026-12-01T21:43:26.972Z"
     },
     {
       "recordId": "src-0970eeff-532ab4a6",
@@ -4889,7 +4894,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:43:16.847Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:43:26.972Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
