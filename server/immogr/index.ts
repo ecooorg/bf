@@ -190,19 +190,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     catch { return res.status(503).json({ success: false, code: 'IMMOGR_DIAGNOSTICS_READ_FAILED' }); }
   });
 
-  // Independent source discovery. Runtime seeds are locality/catalogue pages, never benchmark property URLs.
-  app.post('/api/immogr/source-first-benchmark', async (req, res) => {
-    if (!requireOwner(req, res)) return;
-    const localityId = String(req.body?.localityId || 'tschiertschen').trim();
-    const locality = IMMOGR_LOCALITIES.find(item => item.id === localityId);
-    if (!locality) return res.status(400).json({ success: false, code: 'UNKNOWN_LOCALITY', error: 'Select one of the 45 configured localities.' });
-    res.setHeader('Cache-Control', 'no-store');
-    try {
-      const runId = randomUUID(); const buildCommit = process.env.RENDER_GIT_COMMIT || null;
-      const startedAt = new Date().toISOString();
-      const seeds: Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}> = [];
-      // Historical source families are primary discovery targets, not supplementary checks.
-      const profile = createImmoGRLocalityProfile(local
+
   app.get('/api/immogr/archive/status', async (req, res) => {
     if (!requireOwner(req, res)) return;
     res.setHeader('Cache-Control', 'no-store');
@@ -235,7 +223,22 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       error: 'External discovery is retired. ImmoGR searches only the checked-in locality archive.' });
   });
 
-) FILTER (WHERE sp.retrieval_status='failed')::int AS failed_pages,
+  app.get('/api/immogr/source-scorecard', async (req, res) => {
+    if (!requireOwner(req, res)) return;
+    try {
+      const pool = await getPool();
+      for (const source of sourceRegistry.sources) {
+        let domain = '';
+        try { domain = new URL(source.homepageUrl || '').hostname.toLowerCase().replace(/^www\./, ''); } catch {}
+        if (domain) await pool.query(
+          'INSERT INTO immogr_sources (id,canonical_domain,operator_name,metadata) VALUES ($1,$2,$3,$4::jsonb) ON CONFLICT (id) DO UPDATE SET canonical_domain=EXCLUDED.canonical_domain,operator_name=EXCLUDED.operator_name',
+          [source.id, domain, source.name, JSON.stringify({ category: source.category })],
+        );
+      }
+      const result = await pool.query(
+        `SELECT s.id AS "sourceId", s.operator_name AS "sourceName", s.canonical_domain AS domain,
+          count(sp.id) FILTER (WHERE sp.retrieval_status='retrieved')::int AS retrieved_pages,
+          count(sp.id) FILTER (WHERE sp.retrieval_status='failed')::int AS failed_pages,
           count(DISTINCT e.listing_id)::int AS extracted_listings,
           max(sp.observed_at) AS "lastObservedAt"
          FROM immogr_sources s LEFT JOIN immogr_source_pages sp ON sp.source_id=s.id
