@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-01T21:25:50.440Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-981b23839d65428f",
+      "localityId": "chur",
+      "name": "State Archive digitized holdings",
+      "canonicalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/digitalisiertebestaende/Seiten/default.aspx",
+      "canonicalDomain": "www.gr.ch",
+      "sourceFamily": "public_documents_and_maps",
+      "firstSeenAt": "2026-12-01T21:26:17.791Z",
+      "lastCheckedAt": "2026-12-01T21:26:17.791Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
