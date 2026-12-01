@@ -1451,6 +1451,18 @@
       "lastCheckedAt": "2026-12-01T23:21:50.173Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-97dc7607c05541ea",
+      "localityId": "chur",
+      "name": "Gemeinderatsgeschäfte",
+      "canonicalUrl": "https://www.chur.ch/index.php/politikstadtrat/78250",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:52:56.880Z",
+      "lastCheckedAt": "2026-12-01T23:52:56.880Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
