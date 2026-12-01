@@ -1482,11 +1482,15 @@
       "title": "Swiss National Library e-newspaperarchives.ch — Tschiertschen full-text search",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Tschiertschen",
       "period": "1692–present",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Copyright varies by newspaper; capture bibliographic metadata and links only unless a specific item licence permits more.",
       "metadataCapturedAt": "2026-12-01T17:42:41.324Z",
-      "captureReason": "Public research portal/local-history metadata indexed; result enumeration and rights review pending."
+      "captureReason": "Public research portal/local-history metadata indexed; result enumeration and rights review pending.",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:47:35.646Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-tsch-periodical-archive-query",
@@ -6279,7 +6283,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:47:23.738Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:47:35.646Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
