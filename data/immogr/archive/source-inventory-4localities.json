@@ -791,9 +791,13 @@
       "title": "FR XXIV/047 Tschiertschen village west aerial photograph",
       "url": "https://portacultura.gr.ch/api/records/16c6ca50bf734f6d9b789dbf8bc6d8fb/export/",
       "period": "Undated State Archive aerial/half-total photograph of western village, 65 × 65 cm; copyright Meliorations- und Vermessungsamt Graubünden.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:13:04.524Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-022",
@@ -2219,6 +2223,6 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:12:50.333Z"
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:13:04.524Z"
 }
