@@ -623,6 +623,18 @@
       "lastCheckedAt": "2026-12-01T22:21:41.689Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-28a3f4bf41f7ee0a",
+      "localityId": "passugg",
+      "name": "Lehrpersonen Graubünden 190",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:23:08.579Z",
+      "lastCheckedAt": "2026-12-01T22:23:08.579Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
