@@ -3969,10 +3969,14 @@
       "title": "File:Waldhaus Flims Telefonkiosk.JPG | Public domain | Waldhaus Flims: Telefonkiosk, 1901",
       "url": "https://commons.wikimedia.org/wiki/File:Waldhaus_Flims_Telefonkiosk.JPG",
       "period": "Discovered as a linked public archive/document from Wikimedia Commons media search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Public domain",
-      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json"
+      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T22:21:12.874Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-b41bec28d4a1f7eb",
@@ -16593,7 +16597,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:21:07.681Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:21:12.874Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
