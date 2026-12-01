@@ -1967,6 +1967,18 @@
       "lastCheckedAt": "2026-12-01T23:44:43.771Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-375da636d0463147",
+      "localityId": "praden",
+      "name": "Zeitschrift für schweizerische Statistik = Journal de statistique suisse 4",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Chapter&f:journal=sje-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:45:27.074Z",
+      "lastCheckedAt": "2026-12-01T23:45:27.074Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
