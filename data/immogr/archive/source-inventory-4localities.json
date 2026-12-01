@@ -2726,10 +2726,15 @@
       "title": "Als Chur aufs Velo stieg",
       "url": "https://www.chur.ch/geschichtechur/102775",
       "period": "Discovered as a linked public archive/document from City archive research/holdings guide",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/dienstleistungen/19942"
+      "discoveredFrom": "https://www.chur.ch/dienstleistungen/19942",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:02:12.172Z",
+      "finalUrl": "https://www.chur.ch/geschichtechur/102775",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:02:12.172Z"
     },
     {
       "recordId": "src-46e8036646e80366",
@@ -9994,7 +9999,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:02:03.872Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:02:12.172Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
