@@ -1487,6 +1487,18 @@
       "lastCheckedAt": "2026-12-01T23:17:56.479Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b4900c4916290a39",
+      "localityId": "passugg",
+      "name": "Nebelspalter : das Humor- und Satire-Magazin 252",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:18:34.873Z",
+      "lastCheckedAt": "2026-12-01T23:18:34.873Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
