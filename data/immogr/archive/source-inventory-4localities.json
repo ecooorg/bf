@@ -639,9 +639,13 @@
       "title": "Porta Cultura FR-A XII 23 f 2-136 Tschiertschen winter view (ca. 1960)",
       "url": "https://portacultura.gr.ch/records/b99b481f709840a580af0b0179961bb0",
       "period": "State Archive photograph of a winter village view; freely viewable; rights metadata requires review.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T20:16:11.309Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-13-porta-cultura-fr-a-sp-iii-15m-xiii-01-old-schoolhous",
