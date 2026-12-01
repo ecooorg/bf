@@ -1247,6 +1247,18 @@
       "lastCheckedAt": "2026-12-01T23:03:08.373Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-942874a0f3db85f7",
+      "localityId": "passugg",
+      "name": "Jahresbericht des Bündnerischen Lehrervereins 33",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:journal=jbl-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:03:45.373Z",
+      "lastCheckedAt": "2026-12-01T23:03:45.373Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
