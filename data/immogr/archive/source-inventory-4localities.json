@@ -36,9 +36,13 @@
       "title": "Pension Brüesch postcard, 1915–25 (Rätisches Museum H1993.799)",
       "url": "https://portacultura.gr.ch/records/RMC-111177",
       "period": "Museum catalogue metadata lead; image not captured.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T17:15:51.004Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-0",
