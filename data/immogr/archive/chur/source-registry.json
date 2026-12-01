@@ -1175,6 +1175,18 @@
       "lastCheckedAt": "2026-12-01T23:03:17.872Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-df91647790e5f8d9",
+      "localityId": "chur",
+      "name": "News",
+      "canonicalUrl": "https://www.chur.ch/index.php/aktuellesinformationen",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:04:29.576Z",
+      "lastCheckedAt": "2026-12-01T23:04:29.576Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
