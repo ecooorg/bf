@@ -17,14 +17,16 @@ const validPropertyTypes = new Set(['apartment', 'house', 'chalet', 'room', 'oth
 const validAccessOutcomes = new Set(['reviewed', 'in_progress', 'request_failed', 'no_relevant_inventory']);
 function mergeSourceFirstCards(previous: any[], current: any[], runId: string, seenAt: string): any[] {
   const byUrl = new Map<string, any>();
+  let index = 0;
   for (const card of [...previous, ...current]) {
+    const isCurrent = index++ >= previous.length;
     let key = String(card?.url || card?.id || '').trim();
     try { const url = new URL(key); url.hash = ''; key = url.toString().replace(/\/$/, ''); } catch { continue; }
     const old = byUrl.get(key);
-    if (!old) { byUrl.set(key, { ...card, sourceUrls: [...new Set([...(card.sourceUrls || []), card.url].filter(Boolean))], firstSeenAt: card.firstSeenAt || seenAt, lastSeenAt: seenAt, lastRunId: runId }); continue; }
+    if (!old) { byUrl.set(key, { ...card, sourceUrls: [...new Set([...(card.sourceUrls || []), card.url].filter(Boolean))], firstSeenAt: card.firstSeenAt || card.fetchedAt || seenAt, lastSeenAt: isCurrent ? seenAt : (card.lastSeenAt || card.fetchedAt || seenAt), lastRunId: isCurrent ? runId : (card.lastRunId || null) }); continue; }
     const preferNew = String(card.excerpt || '').length > String(old.excerpt || '').length || (String(card.title || '').length < String(old.title || '').length && String(card.title || '').length > 2);
     const chosen = preferNew ? { ...old, ...card } : { ...card, ...old };
-    byUrl.set(key, { ...chosen, sourceUrls: [...new Set([...(old.sourceUrls || []), ...(card.sourceUrls || []), old.url, card.url].filter(Boolean))], firstSeenAt: old.firstSeenAt || card.firstSeenAt || seenAt, lastSeenAt: seenAt, lastRunId: runId });
+    byUrl.set(key, { ...chosen, sourceUrls: [...new Set([...(old.sourceUrls || []), ...(card.sourceUrls || []), old.url, card.url].filter(Boolean))], firstSeenAt: old.firstSeenAt || card.firstSeenAt || card.fetchedAt || seenAt, lastSeenAt: isCurrent ? seenAt : (old.lastSeenAt || card.lastSeenAt || card.fetchedAt || seenAt), lastRunId: isCurrent ? runId : (old.lastRunId || card.lastRunId || null) });
   }
   return [...byUrl.values()].slice(-1000);
 }
