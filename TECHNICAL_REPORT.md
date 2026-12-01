@@ -1,3 +1,9 @@
+## P132.8o follow-up — Complete binary persistence (2026-12-01)
+
+- **CI FINDING:** TypeScript passed. Two core tests failed: one fixture expected root-relative URLs despite the page-relative link form, and the binary persistence static assertion exposed that the collector had not yet inserted `originalPath` into the updates map.
+- **FIX:** Use `Record<string, any>` for update payloads; add `updates[originalPath] = { base64: capture.originalBase64 }`; include open-rights originals for selectable-text PDFs as well as scanned PDFs and non-text images. The persistence layer writes base64 Git blobs and counts decoded bytes against the cap.
+- **TEST:** Correct URL fixtures to match relative href resolution; verify binary update path and byte accounting. Package metadata synchronized to 132.8o.
+
 ## P132.8o — Rights-aware original storage, IIIF images and 12–14 minute cadence (2026-12-01)
 
 - **CADENCE:** Render KeepAlive is set to 12–14 minutes. The collector processes one source per visit in locality priority order.

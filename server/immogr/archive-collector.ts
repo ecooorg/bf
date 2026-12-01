@@ -15,9 +15,10 @@ let cycleInFlight = false;
 
 type Lead = { recordId:string; locality:string; family:string; title:string; url:string; period?:string; discoveryStatus?:string; fullCaptureStatus?:string; rightsReview?:string; attempts?:number; [key:string]:unknown };
 export function mayStoreArchiveOriginal(rightsReview:string|undefined):boolean {
-  const value=String(rightsReview||'').toLowerCase();
-  if(/non.?commercial|no.?derivatives|internal|restricted|permission required|all rights reserved/.test(value)||value.includes('by-nc')||value.includes('by-nd'))return false;
-  return /public domain|cc0|creative commons attribution|cc by|cc-by|open government data/.test(value);
+  const value=String(rightsReview||'').toLowerCase().replace(/[–—_]/g,'-');
+  const restricted=value.includes('non-commercial')||value.includes('non commercial')||value.includes('noncommercial')||value.includes('no-derivatives')||value.includes('no derivatives')||value.includes('noderivatives')||value.includes('internal')||value.includes('restricted')||value.includes('permission required')||value.includes('all rights reserved')||value.includes('by-nc')||value.includes('by-nd')||value.includes('by-sa-nc')||value.includes('by-sa-nd');
+  if(restricted)return false;
+  return value.includes('public domain')||value.includes('cc0')||value.includes('creative commons attribution')||value.includes('cc by')||value.includes('cc-by')||value.includes('open government data');
 }
 function updateByteLength(value:any):number {return typeof value==='string'?Buffer.byteLength(value,'utf8'):Buffer.from(String(value?.base64||''),'base64').byteLength;}
 export function archiveLocalityPriority(id:string):number { const i=LOCALITIES.indexOf(id as typeof LOCALITIES[number]); return i<0?999:i; }
@@ -109,7 +110,7 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
     const text=String(extracted.text||'').replace(/\u0000/g,'').trim();
     if(text.length<80)return {status:'manual_review',title:lead.title,text:'',contentType:'application/pdf',pageCount:pdf.numPages,finalUrl:final.toString(),reason:'PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED',...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:'pdf'}:{})};
     const linkResult=await extractLinks(pdf).catch(()=>({links:[]} as any));
-    return {status:'captured_text',title:lead.title,text:text.slice(0,MAX_TEXT_CHARS),contentType:'application/pdf',pageCount:pdf.numPages,finalUrl:final.toString(),discoveredLinks:(linkResult.links||[]).flat().filter((u:string)=>/^https:\/\//i.test(u)).map((url:string)=>({url,label:'PDF embedded link'})).slice(0,20)};
+    return {status:'captured_text',title:lead.title,text:text.slice(0,MAX_TEXT_CHARS),contentType:'application/pdf',pageCount:pdf.numPages,finalUrl:final.toString(),discoveredLinks:(linkResult.links||[]).flat().filter((u:string)=>/^https:\/\//i.test(u)).map((url:string)=>({url,label:'PDF embedded link'})).slice(0,20),...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:'pdf'}:{})};
   }
   if(!type.includes('html') && !type.startsWith('text/'))return {status:'metadata_only',title:lead.title,text:'',contentType:type||'unknown',finalUrl:final.toString(),reason:'NON_TEXT_SOURCE',...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:type.includes('jpeg')||type.includes('jpg')?'jpg':type.includes('png')?'png':type.includes('tiff')?'tif':type.includes('webp')?'webp':type.includes('gif')?'gif':'bin'}:{})};
   const html=new TextDecoder().decode(bytes);
@@ -203,8 +204,9 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
       const childFamily=childLocality===locality?lead.family:'historical_local_history';
       records.push({recordId:stableArchiveId(url),sourceId:stableArchiveId(url),locality:childLocality,family:childFamily,title:link.label||url,url,period:'Discovered as a linked public archive/document from '+lead.title,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:lead.rightsReview||'pending',discoveredFrom:lead.url});
     }
-    const updates:Record<string,string>={[docPath]:jsonl(docs),[registryPath]:JSON.stringify({sources:sourceRows},null,2)+'\n',[manifestPath]:JSON.stringify(manifest,null,2)+'\n'};
+    const updates:Record<string,any>={[docPath]:jsonl(docs),[registryPath]:JSON.stringify({sources:sourceRows},null,2)+'\n',[manifestPath]:JSON.stringify(manifest,null,2)+'\n'};
     if(textPath)updates[textPath]=capture.text;
+    if(originalPath&&capture.originalBase64)updates[originalPath]={base64:capture.originalBase64};
     const result=await persistArchiveChanges({parentSha,entries,inventory,updates,now,leadUrl:lead.url});
     return {status:'captured',locality,sourceId,title:lead.title,captureStatus:capture.status,contentType:capture.contentType,textChars:capture.text.length,pageCount:capture.pageCount||0,commitSha:result.commitSha,archiveBytes:result.archiveBytes};
   }catch(error){console.error('[ImmoGRArchive] cycle failed',String((error as Error)?.message||error).slice(0,220));return {status:'error',reason:String((error as Error)?.message||error).slice(0,220)};}

@@ -1,3 +1,8 @@
+## C132 — P132.8o follow-up: persist permitted binary originals (2026-12-01)
+- Ensure the collector writes rights-approved PDF/image bytes to `originals/` as base64 Git blobs; selectable-text PDFs are included, not just scanned PDFs. Binary bytes are counted against the aggregate 500 MB cap.
+- Fix `updates` typing so binary payloads pass through the CAS retry path; correct link-normalization test fixtures to use the source page's relative URL semantics.
+- Package metadata synchronized to 132.8o; CI and Render deployment pending.
+
 ## C132 — P132.8o: rights-aware originals, IIIF image capture and 12–14 minute cadence (2026-12-01)
 - Keep Render KeepAlive visits at 12–14 minute intervals. Increase per-source extraction ceilings while preserving the 500 MB four-locality aggregate cap.
 - Retain original PDFs/images only when rights explicitly permit reuse (Public Domain, CC0, CC BY/CC BY-SA or Open Government Data); block NC, ND, internal, restricted and permission-required material, including CC BY-SA-NC/ND and NonCommercial/NoDerivatives variants.
