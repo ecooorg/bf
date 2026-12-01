@@ -61,28 +61,24 @@ test('Commit badge is wired for all shells that show ModeMenu', () => {
   assert.match(read('src/ProjectMode.tsx'), /CommitBadge/);
 });
 
-test('Legacy ImmoGR foreground crawler endpoint remains bounded and isolated (not the product method)', () => {
+test('ImmoGR foreground button is bound only to the checked-in locality archive', () => {
   const app = read('src/App.tsx');
   const main = read('src/main.tsx');
   const page = read('src/ImmoGR.tsx');
   const server = read('server.ts');
   const engine = read('server/immogr/index.ts');
-  const sourceFirst = read('server/immogr/source-first.ts');
   assert.match(app, /data-testid="start-immogr"/);
   assert.match(main, /path === '\/immogr'/);
   assert.match(page, /data-testid="immogr-source-first-search"/);
-  assert.match(page, /fetch\('\/api\/immogr\/source-first-benchmark'/);
-  assert.doesNotMatch(page, /fetch\('\/api\/immogr\/(?:discovery|search|listings|sources|source-scorecard)'/);
+  assert.match(page, /Искать в локальном архиве/);
+  assert.match(page, /fetch\('\/api\/immogr\/search'/);
+  assert.match(page, /immogr-archive-coverage/);
   assert.match(server, /registerImmoGRRoutes\(app,/);
-  assert.match(engine, /app\.post\('\/api\/immogr\/discovery'.*status\(410\)/);
-  assert.match(engine, /app\.post\('\/api\/immogr\/search'.*status\(410\)/);
-  assert.match(engine, /app\.post\('\/api\/immogr\/pilot'.*status\(410\)/);
-  assert.match(engine, /app\.get\('\/api\/immogr\/sources'.*status\(410\)/);
-  assert.doesNotMatch(engine, /setInterval/);
-  assert.match(sourceFirst, /crawlRegisteredSources/);
-  assert.doesNotMatch(sourceFirst, /page-parser|deterministic-extractor|page-classifier|discovery-scope|fetchSerper|fetchWebSearchDigest|Gemini/);
-  assert.match(sourceFirst, /respectRobots: true/);
-  assert.match(sourceFirst, /useJinaFallback: false/);
+  assert.doesNotMatch(server, /runImmoGRProviderSearch/);
+  assert.match(engine, /searchLocalityArchive\(localityId, query\)/);
+  assert.match(engine, /externalSearchProvidersInvoked: false/);
+  assert.match(engine, /RETIRED_EXTERNAL_DISCOVERY/);
+  assert.doesNotMatch(engine, /buildProviderDiscoveryQueries|collectProviderDiscoverySources|dependencies\.search|crawlRegisteredSources/);
   assert.doesNotMatch(main, /import\('\.\/ImmoFinder\.tsx'\)/);
   assert.doesNotMatch(server, /registerImmoFinderRoutes|callImmoLlm|stopImmoFinderWorker/);
 });
@@ -145,13 +141,12 @@ test('ImmoGR instructions enforce the direct-to-owner historical rental prospect
 });
 
 
-test('ImmoGR keeps internal prospect analysis out of the user interface', () => {
+test('ImmoGR exposes archive coverage and evidence-backed property cards only', () => {
   const immo = read('src/ImmoGR.tsx');
-  assert.match(immo, /data-testid="immogr-saved-cards"/);
+  assert.match(immo, /data-testid="immogr-archive-status"/);
+  assert.match(immo, /data-testid="immogr-archive-coverage"/);
   assert.match(immo, /data-testid="immogr-candidate-cards"/);
-  assert.doesNotMatch(immo, /data-testid="immogr-prospect-register"/);
+  assert.match(immo, /Публичные контакты/);
   assert.doesNotMatch(immo, /data-testid="immogr-prospect-filter"/);
   assert.doesNotMatch(immo, /data-testid="immogr-property-prospect"/);
-  assert.doesNotMatch(immo, /Реестр потенциальных арендодателей/);
-  assert.doesNotMatch(immo, /Публичные контакты/);
 });

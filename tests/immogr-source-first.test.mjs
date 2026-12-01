@@ -119,10 +119,11 @@ test('same named accommodation from two registered hosts is represented by one c
   assert.equal(report.cards[0].title, 'Ferienhaus Montalin');
 });
 
-test('legacy locality-specific crawler seed registry is not loaded by the active search route', async () => {
+test('legacy locality-specific crawler seeds are not used by the archive-only button', async () => {
   const runtime = await readFile(new URL('../server/immogr/index.ts', import.meta.url), 'utf8');
-  assert.doesNotMatch(runtime, /tschiertschen-source-seeds\.json/);
-  assert.match(runtime, /Legacy locality-specific crawler seeds are intentionally not runtime inputs/);
+  assert.doesNotMatch(runtime, /tschiertschen-source-seeds\.json|createImmoGRLocalityProfile|crawlRegisteredSources/);
+  assert.match(runtime, /searchLocalityArchive/);
+  assert.match(runtime, /github_locality_archive/);
 });
 test('utility pages such as booking and pricing are not turned into cards', async () => {
   const pages = ['https://owner.example/pricing.html','https://owner.example/booking.html','https://owner.example/contact.html'];
@@ -193,11 +194,11 @@ Praden Lagerhaus
   assert.equal(entries.some(entry => entry.title === 'Chur'), false);
 });
 
-test('active source discovery does not inject archived locality-specific seeds', async () => {
+test('archive-only button has no active discovery-seed or crawler path', async () => {
   const runtime = await readFile(new URL('../server/immogr/index.ts', import.meta.url), 'utf8');
-  assert.doesNotMatch(runtime, /readFileSync\(seedPath/);
-  assert.doesNotMatch(runtime, /seedRegistry\.seeds/);
-  assert.match(runtime, /qualificationApplied: true/);
+  assert.doesNotMatch(runtime, /readFileSync\(seedPath|seedRegistry\.seeds|createImmoGRLocalityProfile|crawlRegisteredSources/);
+  assert.match(runtime, /searchLocalityArchive/);
+  assert.match(runtime, /externalSearchProvidersInvoked: false/);
 });
 
 const SHOP_PAGE = (url, html) => ({ ok: true, page: { requestedUrl: url, finalUrl: url, statusCode: 200, contentType: 'text/html', fetchedAt: '2026-12-01T00:00:00.000Z', html, bytes: html.length, contentFingerprint: 'test', redirectCount: 0, retrievalMethod: 'direct_http' } });

@@ -80,9 +80,9 @@ test('ImmoGR diagnostics stay in machine-readable run data, not the user interfa
   assert.doesNotMatch(page, /Экспортировать отчёт JSON/);
   assert.doesNotMatch(page, /Отчёт о поиске по источникам/);
   assert.doesNotMatch(page, /report\.observations/);
-  assert.match(engine, /legacySearchInvoked: false/);
-  assert.match(engine, /SOURCE_FIRST_BENCHMARK_FAILED/);
-  assert.match(engine, /LEGACY_SEARCH_DISABLED/);
+  assert.match(engine, /externalSearchProvidersInvoked: false/);
+  assert.match(engine, /LOCALITY_HISTORICAL_ARCHIVE/);
+  assert.match(engine, /RETIRED_EXTERNAL_DISCOVERY/);
   assert.match(diagnostics, /diagnostic\.log/);
   assert.match(diagnostics, /result\.json/);
 });

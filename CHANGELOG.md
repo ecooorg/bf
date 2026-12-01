@@ -1,3 +1,6 @@
+## C132 — P132.7g: align ImmoGR contracts with archive-only button (2026-12-01)
+- Replace obsolete source-first UI/route assertions with archive-only endpoint, coverage and evidence contracts; keep independent Simple Direct/Expert/Project tests in the same core gate.
+
 ## C132 — P132.7f: switch ImmoGR button to GitHub locality archive (2026-12-01)
 - Disconnect ImmoGR from external search providers; route the button to deterministic local archive search and expose source-family coverage. Initialize the Tschiertschen archive workspace; preserve the other three modes.
 

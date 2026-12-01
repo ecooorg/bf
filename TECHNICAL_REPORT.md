@@ -1,3 +1,7 @@
+## C132 — P132.7g
+- **TEST UPDATE:** Archive-only UI/route contracts replace retired external-search assumptions; reusable legacy page/PDF parser unit tests remain isolated from the active ImmoGR button.
+- **VERIFICATION:** TypeScript passed on P132.7f repair commit; core tests exposed five stale contracts, now updated. Final CI/deploy pending.
+
 ## C132 — P132.7f
 - **CHANGE:** ImmoGR button now reads only `data/immogr/archive/<locality>/`; external search adapter removed from ImmoGR registration.
 - **ARCHIVE:** Added manifest/source/document/property contracts and an empty Tschiertschen 2006–2026 workspace; no legacy cards imported.
