@@ -599,6 +599,18 @@
       "lastCheckedAt": "2026-12-01T22:19:48.775Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f848893c6c9fadb6",
+      "localityId": "passugg",
+      "name": "Staatssekretariat für Wirtschaft 332",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:20:28.680Z",
+      "lastCheckedAt": "2026-12-01T22:20:28.680Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
