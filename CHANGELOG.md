@@ -1,3 +1,9 @@
+## C132 — P132.8f: Tschiertschen archive catalogue expansion (2026-12-01)
+- Add a structured N10 Hurler item-level index containing 52 Tschiertschen-related entries from the public State Archive finding aid (751-photo collection, 1915–ca. 1950); include item identifiers, descriptions, periods and rights notes, without copying restricted image binaries.
+- Add further item-level 1908 Meisser photographs and metadata-only State Archive records to the Tschiertschen archive.
+- Current four-locality inventory: 65 leads (Tschiertschen 36, Praden 9, Passugg 8, Chur 12). Tschiertschen archive: 47 documents, 45 source records, 83 structured entries. Aggregate working tree 223,702 bytes (0.213 MiB) of 500,000,000 bytes.
+- Update technical report and storage documentation; synchronize package metadata to 132.8f. No runtime behavior change.
+
 ## C132 — P132.8e: live archive collection status and expanded Tschiertschen seed set (2026-12-01)
 - Record successful deployment of KeepAlive-driven archive collector at code commit `27e2ac8cf111cba4016a2b085aeaa0974cdcec5f`; Core CI typecheck, core tests, source-first smoke and production build passed.
 - Record first live KeepAlive visit (health HTTP 200) and first Tschiertschen lead outcome: e-manuscripta item and IIIF fallback returned HTTP 403 from Render; lead marked manual review immediately, no access-control bypass. Public bibliographic metadata was captured manually.

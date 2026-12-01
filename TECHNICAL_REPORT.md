@@ -1,3 +1,11 @@
+## P132.8f — Tschiertschen N10 Hurler catalogue enrichment (2026-12-01)
+
+- **NEW FINDING:** The State Archive N10 Hurler finding aid is an 84-page catalogue for 751 photographs from 1915–ca. 1950. It identifies Richard Hurler as living in Tschiertschen 1916–1926, operating Hotel Weisshorn and a postcard outlet near Café Weisshorn. The collection contains many explicit Tschiertschen village, hotel, alpine and landscape images.
+- **ARCHIVE CAPTURE:** Added `catalogues/n10-hurler-tschiertschen-items.json` with 52 item-level catalogue entries explicitly/probably related to Tschiertschen, including N10.359, N10.369–374, N10.397, N10.444–448, N10.451, N10.453–455, N10.458–459, N10.471–473, N10.476, N10.497–501, N10.503–504, N10.546–558, N10.560, N10.563–567, N10.572, N10.575 and N10.583. Original image files were not copied; the archive's rights of use are marked internal.
+- **CURRENT COUNTS:** Four-locality inventory 65 leads (Tschiertschen 36, Praden 9, Passugg 8, Chur 12). Tschiertschen archive: 47 documents, 45 source records and 83 structured entries. Aggregate working-tree size 223,702 bytes (0.213 MiB) including shared inventory/budget, below the 500,000,000-byte cap.
+- **RUNTIME:** Live code SHA remains `27e2ac8`; first KeepAlive collection attempt marked the SWA Jäger item manual-review after HTTP 403 on both item page and IIIF fallback. Metadata captured manually; subsequent cycles remain scheduled every 10–12 minutes. No property search or card creation.
+- **VERSION:** Package metadata synchronized to 132.8f. This documentation/index update does not change runtime code.
+
 ## P132.8e — Live collector and first source outcomes (2026-12-01)
 
 - **DEPLOYMENT:** Collector code commit `27e2ac8cf111cba4016a2b085aeaa0974cdcec5f` is live on Render. GitHub Core CI succeeded: TypeScript typecheck, core tests, registered source-first public-page smoke and production build all passed. KeepAlive logs show the service started with cadence 10–12 minutes; first visit completed with health HTTP 200 and invoked the archive callback.
