@@ -22,6 +22,8 @@ test('foreground ImmoGR search is wired only to the standalone source-first engi
   assert.match(routes, /maxPages: 160/);
   assert.match(ui, /source-first-diagnostics\/latest/);
   assert.match(ui, /report\?\.cards/);
+  assert.match(ui, /immogr-saved-cards/);
+  assert.ok(ui.includes('savedCards.map'));
   assert.match(routes, /diagnosticsSavedToGitHub: githubDiagnostics\.saved/);
   assert.match(routes, /diagnosticsSaved: true/);
   assert.match(routes, /app\.post\('\/api\/immogr\/discovery'.*status\(410\)/);
