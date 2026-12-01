@@ -1967,6 +1967,18 @@
       "lastCheckedAt": "2026-12-01T23:48:37.078Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1ba5d28ff8758e42",
+      "localityId": "passugg",
+      "name": "T.G. 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=T.G.&f:journal=htr-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:49:21.372Z",
+      "lastCheckedAt": "2026-12-01T23:49:21.372Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
