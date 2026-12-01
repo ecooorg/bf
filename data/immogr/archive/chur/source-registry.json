@@ -395,6 +395,18 @@
       "lastCheckedAt": "2026-12-01T21:57:33.466Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fc13686d6860683a",
+      "localityId": "chur",
+      "name": "Amtsblatt Archiv",
+      "canonicalUrl": "https://www.chur.ch/amtsblattarchiv",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T22:00:00.493Z",
+      "lastCheckedAt": "2026-12-01T22:00:00.493Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
