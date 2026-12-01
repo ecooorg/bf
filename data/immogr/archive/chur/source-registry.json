@@ -971,6 +971,18 @@
       "lastCheckedAt": "2026-12-01T22:49:42.378Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-22b9f5b8a807fbd7",
+      "localityId": "chur",
+      "name": "Research catalogue: Diplomatie als Familiengeschäft. Die Casati als spanisch-mailändische Gesandte in Luzern und Chur (1660–1700)",
+      "canonicalUrl": "https://openalex.org/W2363244118",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T22:50:17.271Z",
+      "lastCheckedAt": "2026-12-01T22:50:17.271Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
