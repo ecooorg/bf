@@ -1733,10 +1733,10 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "seedType": "discovery_query",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-01T21:56:38.174Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-01T22:01:48.984Z",
       "lastError": "SOURCE_HTTP_429",
-      "nextAttemptAt": "2026-12-01T22:01:38.271Z",
+      "nextAttemptAt": "2026-12-01T22:11:49.076Z",
       "failureClass": "transient"
     },
     {
@@ -9672,7 +9672,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:01:39.820Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:01:48.984Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
