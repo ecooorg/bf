@@ -1,3 +1,9 @@
+## C132 — P132.8p: expanded Tschiertschen archival item coverage (2026-12-01)
+- Add 11 direct State Archive / Porta Cultura item-level metadata records: municipal dossier A I/20b 122; Skihaus Furklis photo; Zeznas aerial photo; six Schmidli FN XXII hotel/interior photos; two Hurler N10 Café Weisshorn photos. Rights restrictions are retained; original images are not copied.
+- Current inventory: 92 source leads (Tschiertschen 62, Praden 10, Passugg 8, Chur 12). Tschiertschen has 75 documents, 72 source records and 232 structured entries. 64 leads remain pending; 23 metadata-only, 3 manual-review and 2 captured-text.
+- Measured four-locality working tree: 338,908 bytes (0.323 MiB) of 500,000,000 bytes. KeepAlive interval 12–14 minutes; source capture active.
+- Package metadata synchronized to 132.8p. CI pending; Render runtime unchanged.
+
 ## C132 — P132.8o follow-up: persist permitted binary originals (2026-12-01)
 - Ensure the collector writes rights-approved PDF/image bytes to `originals/` as base64 Git blobs; selectable-text PDFs are included, not just scanned PDFs. Binary bytes are counted against the aggregate 500 MB cap.
 - Fix `updates` typing so binary payloads pass through the CAS retry path; correct link-normalization test fixtures to use the source page's relative URL semantics.

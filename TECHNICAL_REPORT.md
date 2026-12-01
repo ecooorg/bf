@@ -1,3 +1,13 @@
+## P132.8p — Expanded Tschiertschen item-level archive coverage (2026-12-01)
+
+- **NEW RECORDS:** Added 11 direct Porta Cultura / Staatsarchiv item records: A I/20b 122 municipal dossier; FR I/kl/2125 Skihaus Furklis photo; FR XXIV/053 Zeznas aerial photo; FN XXII/050, 052, 053, 057, 058, 086 Schmidli hotel photos; N10.498 and N10.504 Hurler Café Weisshorn photos. Records include date ranges, formats, access and rights notes. Images are not copied where copyright/internal restrictions apply.
+- **COLLECTION STATUS:** 92 source leads total: Tschiertschen 62, Praden 10, Passugg 8, Chur 12. Overall statuses: 64 pending, 23 metadata-only, 3 manual review (Render HTTP 403), 2 captured-text. Tschiertschen has 34 pending leads remaining before moving to Praden.
+- **ARCHIVE COUNTS:** Tschiertschen 75 documents, 72 source records, 232 structured entries; 32 property records remain unchanged and no property discovery has been performed.
+- **STORAGE:** Measured working-tree total for the four localities plus inventory/budget files: 338,908 bytes (0.323 MiB) against 500,000,000 bytes. This is working-tree size, not Git history.
+- **AUTOMATION:** Render KeepAlive is configured for 12–14 minute visits. Latest deployed code `65577fc` passed TypeScript, core tests, public-page smoke and production build. The subsequent binary-persistence fix is deployed in `65577fc` and its CI run is green.
+- **LIMITATIONS:** OCR engine not yet wired; scanned PDFs remain flagged OCR-required/manual-review. External HTTP 403 and catalogue rights restrictions are logged, not bypassed.
+- **VERSION:** package metadata synchronized to 132.8p.
+
 ## P132.8o follow-up — Complete binary persistence (2026-12-01)
 
 - **CI FINDING:** TypeScript passed. Two core tests failed: one fixture expected root-relative URLs despite the page-relative link form, and the binary persistence static assertion exposed that the collector had not yet inserted `originalPath` into the updates map.
