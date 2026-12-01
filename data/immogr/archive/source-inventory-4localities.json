@@ -5259,10 +5259,15 @@
       "title": "Research catalogue: Erschliessungskonzept Staatsarchiv Graubünden. Überlegungen zur Erstellung eines Erschliessungskonzepts",
       "url": "https://openalex.org/W2369227375",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:52:59.876Z",
+      "finalUrl": "https://openalex.org/works/W2369227375",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:52:59.876Z"
     },
     {
       "recordId": "src-2b203501f06f9207",
@@ -28705,6 +28710,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-ee5081daaafcc475",
+      "sourceId": "src-ee5081daaafcc475",
+      "locality": "chur",
+      "family": "openalex_discovery",
+      "title": "Digital and Traditional Archives Management",
+      "url": "https://openalex.org/topics/T11657",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Erschliessungskonzept Staatsarchiv Graubünden. Überlegungen zur Erstellung eines Erschliessungskonzepts",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W2369227375"
+    },
+    {
+      "recordId": "src-4bef8c258814cc4c",
+      "sourceId": "src-4bef8c258814cc4c",
+      "locality": "chur",
+      "family": "openalex_discovery",
+      "title": "archival description,",
+      "url": "https://openalex.org/keywords/archival-description",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Erschliessungskonzept Staatsarchiv Graubünden. Überlegungen zur Erstellung eines Erschliessungskonzepts",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W2369227375"
+    },
+    {
+      "recordId": "src-ff31e5f85d670a47",
+      "sourceId": "src-ff31e5f85d670a47",
+      "locality": "chur",
+      "family": "openalex_discovery",
+      "title": "archival order,",
+      "url": "https://openalex.org/keywords/archival-order",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Erschliessungskonzept Staatsarchiv Graubünden. Überlegungen zur Erstellung eines Erschliessungskonzepts",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W2369227375"
+    },
+    {
+      "recordId": "src-47f0970f753f3d9d",
+      "sourceId": "src-47f0970f753f3d9d",
+      "locality": "chur",
+      "family": "openalex_discovery",
+      "title": "archival principles,",
+      "url": "https://openalex.org/keywords/archival-principles",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Erschliessungskonzept Staatsarchiv Graubünden. Überlegungen zur Erstellung eines Erschliessungskonzepts",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W2369227375"
+    },
+    {
+      "recordId": "src-01ca6975b7d9198b",
+      "sourceId": "src-01ca6975b7d9198b",
+      "locality": "chur",
+      "family": "openalex_discovery",
+      "title": "open archives,",
+      "url": "https://openalex.org/keywords/open-archives",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Erschliessungskonzept Staatsarchiv Graubünden. Überlegungen zur Erstellung eines Erschliessungskonzepts",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W2369227375"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -28725,7 +28795,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:52:51.072Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:52:59.876Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
