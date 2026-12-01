@@ -1,75 +1,50 @@
-> ImmoFinder was permanently retired on 2026-11-27. ImmoGR is the sole active property-search product.
-
 # ImmoGR — Product Specification
 
-**Status:** Owner-approved, 2026-11-30 (D-IMMOGR-047). The five-condition contract below governs Surface B only.
+**Current owner-directed contract.** Full binding method: `docs/IMMOGR_MISSION_AND_METHOD.md`.
 
-## Product purpose
+## 1. Product purpose
+ImmoGR is a **direct-to-owner rental prospecting research system**. For a selected locality, it discovers independent residential properties with evidence that they were offered or used for rent during the research period, especially historical tourist/seasonal/short-stay properties. It then researches owners/landlords and public direct contact routes so the user can personally propose long-term rental.
 
-ImmoGR helps the Owner persuade owners who rent accommodation short-term to offer it on long-term leases. The first task is to find those owners' public offers in the 45 Graubünden localities. The 28 Tschiertschen objects in `data/tschiertschen_rentals.md` are the original reference set of such offers and are used for evaluation only (D-IMMOGR-044/047).
+The target is **property + rental history + owner/contact intelligence**, not currently available advertisements. Historical-only properties are valuable prospects and must not be discarded because they are absent from current portals.
 
-## Result surfaces
+## 2. Sole product outcome
+The only primary deliverable is a deduplicated **Potential Landlord Register**:
+- one record per independent residential unit;
+- all known current and historical rental offers attached to the unit;
+- evidence-backed owner/landlord identity and role;
+- public direct contacts, separated from intermediaries;
+- bounded current public marketing status;
+- outreach-priority hypothesis and uncertainty.
 
-- **Surface A — Owner Prospects (formerly "Private Owner Prospect").** Primary surface; active for Tschiertschen through the source-first search. Public accommodation detail pages fetched in the current run. Short-term pricing (night, week, season, on request) is expected. Unknown values are shown as unknown and never hide a card.
-- **Surface B — Long-term rentals (formerly "Direct Rental").** The five-condition contract below, unchanged. Separate list; never mixed with Surface A.
+There are no separate Surface A / Surface B contracts. The former five-fact monthly-rent/room-count contract is retired and must never be applied to ImmoGR research.
 
-Rules written for one surface must not be applied to the other.
+## 3. Included properties
+Include independent apartments, self-contained holiday apartments, houses, chalets, and other separately rentable residential units with rental evidence in the requested period. Include such units even when marketed through a commercial operator.
 
-## Surface A — Owner Prospect card
+Exclude hotel rooms, beds, hostels, commercial resort inventory as a whole, and non-residential services. A separately rentable self-contained apartment remains eligible even if its operator is commercial.
 
-Built only from the title, text and URL of a page fetched during the current run; benchmark labels are never card titles.
-Implemented in `SourceCard`: title, URL, host, locality, price text/amount/currency/period, rooms, excerpt, source ID, HTTP status, fetch time, all merged source URLs.
-Required, OPEN: accommodation type; capacity; owner name, phone and e-mail exactly as published on the fetched public page; owner-type evidence (private, agency, platform or unknown, only when the page states it); retrieval method; classification as live, historical-only or commercial/hotel. Missing values stay unknown. Duplicates merge and keep every source URL; a fetched detail page outranks a brochure or search-result URL as the primary link.
-Publicly published owner and contact data may be stored (Owner decision, D-IMMOGR-047); automated outreach or contact is prohibited.
+## 4. No current-listing or numeric admission gate
+A property is not rejected because no current ad exists, an old URL is dead, price/rooms/area/capacity are unknown, the rental was nightly/weekly/seasonal, the owner/contact is unknown, or the ad was published by an agency/platform. These are attributes, gaps, or prioritisation signals—not admission gates.
 
+## 5. Geography and period
+Search only the exact selected locality and approved boundary. Default horizon is 20 years; for Tschiertschen use 2006–2026 unless the Owner changes it. Older evidence may support identity/address continuity but is labelled pre-period. Do not silently expand to adjacent settlements.
 
-## Surface B purpose
-On Surface B, ImmoGR discovers public property pages and publishes only evidence-backed rental listings that satisfy the exact five-condition contract below. Discovery, acquisition, qualification and publication are separate stages.
+## 6. Source priorities
+1. Historical local accommodation brochures/directories, tourist-office archives, old PDFs, municipal/tourism pages, local classified/newspaper archives, Wayback snapshots.
+2. Individual owner/landlord websites, historical property pages, direct public contacts, property-specific documents.
+3. Municipal/address records and local organisations for identity/address resolution.
+4. Current tourism/accommodation directories and booking catalogues.
+5. Current rental portals, aggregators, agency and management-company sites as supporting discovery/corroboration only.
 
-## Surface B — long-term-rental qualification (five-fact contract)
-The main Search Results list contains only apartments or houses offered for rent. A listing is admitted if and only if its own fetched public detail page proves all five conditions simultaneously:
+Aggregators are not owners and their inventory is not the product target.
 
-1. The property is an apartment or house and is explicitly offered for rent.
-2. Its locality is exactly one of the 45 Owner-defined Graubünden localities.
-3. It has 3.5–5.5 rooms inclusive.
-4. Its explicit price is CHF per month and no more than CHF 2,000.
-5. The displayed URL is the direct URL of that specific property's fetched detail page.
+## 7. Owner/contact semantics
+Owner, landlord, host, manager, agency, platform, and tourism-office contact are distinct roles. A public name on an accommodation listing is not automatically the legal owner. A contact is direct only when evidence supports that it reaches the owner/landlord or their own letting business. Unknown ownership is retained as unknown.
 
-Every condition is mandatory. Missing, ambiguous, inferred, conflicting or unsupported facts fail closed. A catalogue, search result, feed, homepage, generic locality page, sale listing, room, chalet, other canton, out-of-range room count, unknown/non-CHF/non-monthly price, or over-budget offer is never published as a Search Result.
+No automated outreach, contact-form submission, calling, or messaging is authorized.
 
-Private-owner identity, advertiser identity, contact route, seasonal classification and minimum rental term are not additional admission conditions. They may be retained as separate research metadata where lawfully and appropriately available, but must never promote, demote or block an otherwise qualifying listing.
+## 8. Evidence and privacy
+Every property, offer, owner attribution, contact, address, and status claim must link to exact public evidence and a date. Preserve unknowns and conflicts. Use lawful public sources only; do not bypass authentication, paywalls, CAPTCHA, robots, or technical restrictions. Collect proportionate public contact data and comply with Swiss data-protection and marketing rules.
 
-## Surface B — exact card
-Each card contains exactly four elements and no other text:
-- Locality
-- Price
-- Number of rooms
-- Direct link to the specific listing
-
-No title, description, badge, owner, contact, availability, source name, score, evidence snippet or explanatory text may appear on the Search Result card.
-
-## Surface B — discovery and internal research
-Discovery may collect locality-relevant public URLs and snippets as internal unverified leads. They are not Search Results and must not be rendered in the main result list. The pipeline is: discovery lead → public-page retrieval → page classification → extraction → evidence validation → five-condition qualification → persistence/publication. A lead becomes a result only after all gates pass.
-
-Manual observations, local-page imports, seasonal prospects and personal research notes belong in a separate authenticated notebook. They must not be mixed into Search Results or count as qualified listings.
-
-## Geography
-The scope is exactly the 45 canonical localities in `server/immogr/localities.ts`, `config/immogr/localities.csv` and the aligned database seed. Chur is one of the 45 in the same unified selector.
-
-## Evidence and safety
-- Each of the five facts must have its own exact quotation or structured-data evidence from the same fetched detail page.
-- The stored source-page final URL must equal the listing's canonical URL.
-- Never invent facts or URLs; preserve conflicts and reject unresolved mandatory facts.
-- Respect robots.txt, public access boundaries, SSRF protections, redirects, response-size and timeout limits. Never bypass login, paywalls, CAPTCHA or other technical access controls.
-- Foreground search may invoke all configured/approved discovery methods; provider candidates remain unverified and must not replace fetched-page evidence. Paid calls remain cost/quota bounded and are limited to Owner-triggered searches.
-
-## Non-goals
-- Reusing or repairing ImmoFinder.
-- Presenting a Surface A prospect as a long-term rental offer, or applying the five-condition gate to Surface A.
-- Publishing unverified leads, research notes or catalogue pages as listings.
-- Automated outreach, applications or contact.
-- Claiming live availability solely because a listing remains stored.
-
-
-## Discovery method policy (legacy engine and Surface B)
-Foreground searches may use all configured approved search methods and merge their unverified candidates. Direct source polling prioritizes verified locality routes. Candidate snippets/URL text are discovery hints, not locality evidence; fetched pages are checked before result qualification. Paid calls remain cost/quota bounded and limited to user-triggered searches. Jina Reader fallback is limited to sparse JS-rendered public pages after robots/access checks.
+## 9. Non-goals
+A live rental inventory; a general property portal; an agency directory; a monthly CHF/room-count rental filter; automatic judgement that an owner will accept a long-term tenant; automated outreach.
