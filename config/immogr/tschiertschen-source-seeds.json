@@ -6,7 +6,9 @@
     "independentDiscovery": true,
     "benchmarkTargetsNotRuntimeInputs": true,
     "publicPagesOnly": true,
-    "respectRobotsAndAccessControls": true
+    "respectRobotsAndAccessControls": true,
+    "notResearchMethodAuthority": true,
+    "notCompleteHistoricalSourceInventory": true
   },
   "seeds": [
     {
@@ -99,5 +101,7 @@
       "sourceId": "search_public",
       "format": "html"
     }
-  ]
+  ],
+  "status": "LEGACY_TECHNICAL_CRAWLER_SEEDS_NOT_RESEARCH_METHOD",
+  "description": "Seed input for an earlier bounded source-first crawler experiment. Not a complete source inventory, not the approved source priority, and not a substitute for independent historical-source discovery. Do not infer the research method from this portal-heavy seed list."
 }
