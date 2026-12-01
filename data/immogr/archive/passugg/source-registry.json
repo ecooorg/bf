@@ -1919,6 +1919,18 @@
       "lastCheckedAt": "2026-12-01T23:45:37.672Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-78fd0311a0e53a34",
+      "localityId": "passugg",
+      "name": "Artikel 24",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:journal=htr-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:46:20.872Z",
+      "lastCheckedAt": "2026-12-01T23:46:20.872Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
