@@ -2455,6 +2455,18 @@
       "lastCheckedAt": "2026-12-01T23:22:43.671Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a126756e6451a974",
+      "localityId": "tschiertschen",
+      "name": "Bündner Monatsblatt : Zeitschrift für Bündner Geschichte, Landeskunde und Baukultur 87",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Article&f:journal=bmb-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-01T23:23:26.371Z",
+      "lastCheckedAt": "2026-12-01T23:23:26.371Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
