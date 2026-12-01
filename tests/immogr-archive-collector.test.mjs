@@ -8,12 +8,6 @@ test('archive collector skips retry cooldown records without starving other loca
  assert.equal(selectNextArchiveLead([delayed,eligible]).url,eligible.url);
 });
 
-test('archive collector skips retry cooldown records without starving other localities',()=>{
- const delayed={locality:'tschiertschen',fullCaptureStatus:'pending',nextAttemptAt:'2999-01-01T00:00:00.000Z',url:'https://example.org/delayed'};
- const eligible={locality:'praden',fullCaptureStatus:'pending',url:'https://example.org/eligible'};
- assert.equal(selectNextArchiveLead([delayed,eligible]).url,eligible.url);
-});
-
 test('archive collector strictly prioritizes Tschiertschen then Praden, Passugg, Chur',()=>{
  const rows=['chur','passugg','praden','tschiertschen'].map(locality=>({locality,fullCaptureStatus:'pending',url:'https://example.org/'+locality}));
  assert.equal(selectNextArchiveLead(rows).locality,'tschiertschen');
@@ -42,6 +36,7 @@ test('existing KeepAlive callback is wired to archive collection without touchin
  assert.match(keepAlive,/onScheduledVisit\(\)/);
  assert.match(collector,/message:'\[skip render\] \[skip ci\] ImmoGR archive capture/);
  assert.match(collector,/ARCHIVE_BATCH_SIZE = 20/);
+ assert.match(collector,/numFound/);assert.match(collector,/startIndex/);assert.match(collector,/next_cursor/);assert.match(collector,/search-continue/);
  assert.match(keepAlive,/cadence 3–4 min/);
  const changed=['server/immogr/archive-collector.ts','server/immogr/index.ts','server/keepAlive.ts'];
  assert.ok(changed.every(p=>p.startsWith('server/immogr/')||p==='server/keepAlive.ts'));
