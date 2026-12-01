@@ -8897,10 +8897,15 @@
       "title": "mehr...",
       "url": "https://pro-tschiertschen-praden.ch/neues-bauen-im-alten-dorfbild",
       "period": "Discovered as a linked public archive/document from Publikationen",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/category/publikationen"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/category/publikationen",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:31:10.674Z",
+      "finalUrl": "https://pro-tschiertschen-praden.ch/neues-bauen-im-alten-dorfbild/",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:31:10.674Z"
     },
     {
       "recordId": "src-2822e3dc0f64cb8f",
@@ -19227,6 +19232,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://openalex.org/W2496892551"
+    },
+    {
+      "recordId": "src-95b6d2c94ab1d2aa",
+      "sourceId": "src-95b6d2c94ab1d2aa",
+      "locality": "praden",
+      "family": "local_associations_and_directories",
+      "title": "Bericht in der Aroser Zeitung vom 4.2.22",
+      "url": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2022/02/wzaz_2022-02-04_S20-24.pdf",
+      "period": "Discovered as a linked public archive/document from mehr...",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/neues-bauen-im-alten-dorfbild"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -19247,7 +19265,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T22:31:02.478Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T22:31:10.674Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

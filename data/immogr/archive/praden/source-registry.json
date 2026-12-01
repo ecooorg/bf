@@ -851,6 +851,18 @@
       "lastCheckedAt": "2026-12-01T22:30:30.577Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f46dca72c2c19e12",
+      "localityId": "praden",
+      "name": "mehr...",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/neues-bauen-im-alten-dorfbild",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T22:31:10.674Z",
+      "lastCheckedAt": "2026-12-01T22:31:10.674Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
