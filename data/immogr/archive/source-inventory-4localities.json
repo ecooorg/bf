@@ -881,11 +881,11 @@
       "title": "N10.556 Tschiertschen houses and barn (ca. 1920–1950)",
       "url": "https://portacultura.gr.ch/api/records/6831a2dab41042ac9c8c6546e5ef99e5/export/",
       "period": "Hurler Richard photo; black-and-white stereo glass slide of village houses and a barn, dated ca. 1920–1950; freely viewable, use rights marked internal.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-01T21:11:45.648Z",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:38:29.405Z",
       "lastError": "SOURCE_HTTP_403",
       "failureClass": "access_restricted_or_not_found"
     },
@@ -3540,7 +3540,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:38:24.520Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:38:29.405Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
