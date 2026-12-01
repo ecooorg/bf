@@ -1,3 +1,6 @@
+## C132 — ImmoGR direct-to-owner patches 2–6 (2026-12-01)
+- Added locality-scoped historical source discovery; property identity/rental-episode candidates; public contact extraction with owner/host/intermediary roles; and a prospect-register UI with evidence links, counts and filters. Historical candidates remain eligible without current listings; no owner verification, contact-page traversal, or database-backed register is claimed.
+
 ## 2026-12-01 — ImmoGR mission and research-method reset (D-IMMOGR-049)
 
 - Replaced the two-surface/current-listing framing with one direct-to-owner rental prospecting register.
