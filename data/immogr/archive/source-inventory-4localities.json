@@ -896,11 +896,11 @@
       "title": "FN XXII/020 Tschiertschen view from below the village (ca. 1953)",
       "url": "https://portacultura.gr.ch/api/records/0830a9f5227e4191a3b26ac179c011c0/export/",
       "period": "Josef Schmidli glass negative, black-and-white village view from below; freely viewable, reproduction copyright reserved.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-01T21:12:24.223Z",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:38:58.957Z",
       "lastError": "SOURCE_HTTP_403",
       "failureClass": "access_restricted_or_not_found"
     },
@@ -3706,7 +3706,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:38:52.301Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:38:58.957Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
