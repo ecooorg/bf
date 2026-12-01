@@ -671,6 +671,18 @@
       "lastCheckedAt": "2026-12-01T22:28:17.878Z",
       "rightsStatus": "Public domain",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-d85554dcaacab74a",
+      "localityId": "chur",
+      "name": "Weiter zur Navigation",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:29:22.382Z",
+      "lastCheckedAt": "2026-12-01T22:29:22.382Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
