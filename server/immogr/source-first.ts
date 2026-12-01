@@ -130,15 +130,20 @@ function propertyLocalityEvidence(title: string, excerpt: string, localityNames:
   const evidence = title + ' ' + excerpt;
   const matched = localityMatch(evidence, localityNames);
   if (!matched) return null;
-  const normalized = normalizedLocality(evidence);
+  const normalized = ' ' + normalizedLocality(evidence) + ' ';
   for (const name of excluded) {
-    const locality = normalizedLocality(name).replace(/[.*+?^${}()|[\]\\]/g, '\\function propertyLocalityEvidence(title: string, excerpt: string, localityNames: readonly string[], excluded: readonly string[]): string | null {
-  const evidence = title + ' ' + excerpt;
-  const matched = localityMatch(evidence, localityNames);
-  const excludedMatch = localityMatch(evidence, excluded);
-  return matched && !excludedMatch ? matched : null;
-}');
-    if (new RegExp('(?:\\b(?:in|at|adresse|address|standort|wohnort)\\s+(?:inner\\s+)?' + locality + '\\b|\\b\\d{4,5}\\s+' + locality + '\\b').test(normalized)) return null;
+    const locality = normalizedLocality(name);
+    if (!locality) continue;
+    const addressForms = [
+      ' in ' + locality + ' ',
+      ' in inner ' + locality + ' ',
+      ' at ' + locality + ' ',
+      ' adresse ' + locality + ' ',
+      ' address ' + locality + ' ',
+      ' standort ' + locality + ' ',
+      ' wohnort ' + locality + ' ',
+    ];
+    if (addressForms.some(form => normalized.includes(form))) return null;
   }
   return matched;
 }
