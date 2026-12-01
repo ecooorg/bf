@@ -359,6 +359,18 @@
       "lastCheckedAt": "2026-12-01T21:54:24.780Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2ae783f7569693c9",
+      "localityId": "chur",
+      "name": "Archiv News",
+      "canonicalUrl": "https://www.chur.ch/neuigkeitenarchiv",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:56:29.051Z",
+      "lastCheckedAt": "2026-12-01T21:56:29.051Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
