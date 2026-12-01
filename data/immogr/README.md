@@ -5,3 +5,19 @@ This directory contains technical run artifacts from earlier source-first crawle
 **These artifacts are not the product's target property register, not a complete historical inventory, and not evidence that owner/contact research has been completed.** Do not use property names, cards, benchmark labels, URLs, or lists in this directory as search seeds, hints, enrichment, or validation.
 
 Current mission and method: `docs/IMMOGR_MISSION_AND_METHOD.md`. New research begins from the selected locality and independently discovered source families. Archived runs are historical diagnostics only unless separately rechecked in a new research run.
+
+## Archive and storage policy (current, authoritative)
+
+The executable limits live in `server/immogr/run-diagnostics.ts` as `IMMOGR_ARCHIVE_POLICY`. This section describes the current rules; historical audit documents below do not override them.
+
+- Every search is independent. It starts from the registered source seeds and discovers listings again; no previous run is used to skip sources or resume work.
+- A temporary in-memory worklist is used only inside one crawl to visit discovered property pages. It is capped at 300 URLs and is never serialized, checkpointed, or resumed by another run. The crawl is capped at 160 fetched pages.
+- No cross-run accumulated-card register, visited-URL list, pending-URL queue, or per-locality state file is stored.
+- The only durable output is one folder per search under `data/immogr/runs/<timestamp>_<runId>/`, containing `result.json` and `diagnostic.log`.
+- The GitHub data branch is `immogr-data`. If absent, the application creates it. It is not the Render deployment branch. Each save replaces that branch with a root snapshot commit, so previous data commits are not kept in branch history.
+- Exactly the 10 newest run folders are retained. No `latest-run.json`, `latest-run.log`, or state aliases are written.
+- A result JSON is capped at 2 MiB; a diagnostic log at 128 KiB. At most 160 cards and 160 observations are stored per run. Card excerpts are capped at 520 characters and source URL references at 20 per card.
+- Full fetched page text, HTML, raw response bodies, and PDF bytes are never written to archives. Observations are persisted through a metadata allowlist; cards through an explicit field allowlist.
+- The GitHub data branch is the persistent store. Local files on Render are only a temporary convenience; no paid database, object store, or disk is required.
+
+If GitHub persistence is unavailable (for example, the token is missing or the data branch cannot be updated), the run response reports that failure. It must not fall back to writing large page bodies or silently create another persistent store.
