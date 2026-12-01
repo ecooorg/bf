@@ -2426,10 +2426,15 @@
       "title": "Archivperlen",
       "url": "https://www.chur.ch/index.php/geschichtechur/96637",
       "period": "Discovered as a linked public archive/document from Stadtarchiv Chur institutional page",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/abteilungen/9107"
+      "discoveredFrom": "https://www.chur.ch/index.php/abteilungen/9107",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:50:37.572Z",
+      "finalUrl": "https://www.chur.ch/index.php/geschichtechur/96637",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:50:37.572Z"
     },
     {
       "recordId": "src-ea4e760a48e4b768",
@@ -7810,7 +7815,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T21:50:28.773Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T21:50:37.572Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
