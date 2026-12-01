@@ -1115,6 +1115,18 @@
       "lastCheckedAt": "2026-12-01T22:50:37.271Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2d6de0be162be57e",
+      "localityId": "praden",
+      "name": "Verein für Bündner Kulturforschung 45",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:51:14.485Z",
+      "lastCheckedAt": "2026-12-01T22:51:14.485Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
