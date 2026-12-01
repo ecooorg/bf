@@ -1603,6 +1603,18 @@
       "lastCheckedAt": "2026-12-01T22:24:07.477Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-831a5ced03d9919e",
+      "localityId": "tschiertschen",
+      "name": "Tschiertschen 1905 1 Ansichtskarte Zürich, ZB, Graphische Sammlung , Ansichtskarten, GR, Tschiertschen, 1",
+      "canonicalUrl": "https://swisscollections.ch/Record/991102494579705501?sid=268671152",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-01T22:25:18.676Z",
+      "lastCheckedAt": "2026-12-01T22:25:18.676Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
