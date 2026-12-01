@@ -1,10 +1,14 @@
-# CURRENT NORMATIVE PROPERTY-SEARCH CONTRACT — ImmoGR (2026-11-27)
+# CURRENT NORMATIVE PROPERTY-SEARCH CONTRACT — ImmoGR (2026-12-01)
 
-**ImmoFinder is permanently retired.** All ImmoFinder-specific requirements and historical cycles in this file are superseded and archive-only. They MUST NOT be used to implement or operate any property-search function.
+**ImmoGR's sole purpose is a direct-to-owner rental prospecting register.** It discovers independent residential units with rental history in a selected locality and identifies owners/landlords and public direct contact routes so the user can propose long-term rental.
 
-**ImmoGR is the sole active property-search product.** Its binding product requirements are in docs/IMMOGR_PRODUCT_SPECIFICATION.md; architecture in docs/IMMOGR_ARCHITECTURE.md; evidence and quality in docs/IMMOGR_QUALITY_STANDARD.md; acceptance in docs/IMMOGR_ACCEPTANCE_CRITERIA.md; and programme stages in docs/IMMOGR_ROADMAP.md. General BiForge requirements outside property search remain unchanged.
+The binding mission and complete research method are in `docs/IMMOGR_MISSION_AND_METHOD.md`. Product requirements, acceptance, architecture, evidence, source strategy, and roadmap are maintained in the current `docs/IMMOGR_*.md` authority set.
+
+**All older ImmoGR-specific clauses, source priorities, result-surface definitions, benchmark instructions, monthly-rent/room-count filters, portal/agency discovery rules, and source-first crawler prescriptions elsewhere in this file are historical and superseded.** They must not be used as current ImmoGR requirements. General BiForge requirements outside property search remain unchanged.
 
 ---
+
+
 
 > **Property-search status — owner decision 2026-11-27:** ImmoFinder is permanently retired and must not be run, developed, or used. Any ImmoFinder material below is historical archive only: it is not a current requirement, roadmap, technical instruction, or source of decisions. ImmoGR is the sole active property-search project; its current authority is the docs/IMMOGR_*.md document set.
 
