@@ -671,6 +671,18 @@
       "lastCheckedAt": "2026-12-01T22:24:59.785Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c7d49e7a4158d52e",
+      "localityId": "passugg",
+      "name": "Künste, Architektur 750",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=arts,%20architecture",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:25:38.372Z",
+      "lastCheckedAt": "2026-12-01T22:25:38.372Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
