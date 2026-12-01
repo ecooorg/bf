@@ -1,3 +1,8 @@
+## C132 — P132.4x: immutable detailed search archives, 30-run retention
+- Store each completed run in its own timestamped directory with full result JSON and detailed diagnostic log; never overwrite prior run archives.
+- Keep latest-run aliases separately, migrate legacy flat JSON archives, and prune only after the new archive is saved.
+- Apply the same 30-run retention to GitHub commits and local archive; update archive path in API response and regression tests.
+
 ## C132 — P132.4w: remove escaped newlines from source-first regression
 - Correct the assertion line separators so the test suite and typecheck parse cleanly.
 
