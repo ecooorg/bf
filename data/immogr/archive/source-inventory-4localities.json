@@ -3842,14 +3842,13 @@
       "url": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kbg/online/av-portal/AVAssetLibrary/00_AVGR11999/03_documents/DOC-AVGR11999_Dok.pdf",
       "period": "Local historical source / public catalogue",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "seedType": "discovery_query",
       "discoveredFrom": "Curated official and scholarly locality sources",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-01T22:09:25.876Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-01T22:19:31.583Z",
       "lastError": "Invalid PDF structure.",
-      "nextAttemptAt": "2026-12-01T22:19:26.585Z",
       "failureClass": "transient"
     },
     {
@@ -16030,7 +16029,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:19:19.576Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:19:31.583Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
