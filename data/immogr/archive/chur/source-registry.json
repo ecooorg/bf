@@ -491,6 +491,18 @@
       "lastCheckedAt": "2026-12-01T22:05:20.472Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0dc95c41377928a4",
+      "localityId": "chur",
+      "name": "Postkarten-Set",
+      "canonicalUrl": "https://www.chur.ch/geschichtechur/73783",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T22:06:18.680Z",
+      "lastCheckedAt": "2026-12-01T22:06:18.680Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
