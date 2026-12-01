@@ -62,7 +62,7 @@ export function mergeImmoGRSavedCardBatch(registry:any[],cards:any[],snapshot:{l
    if(map.size>=IMMOGR_ARCHIVE_POLICY.maxSavedCards){limitReached=true;continue;}
    candidate.sourceUrls=[...new Set([...(card.sourceUrls||[]),card.url])].slice(-IMMOGR_ARCHIVE_POLICY.maxCardSourceUrls);
    map.set(key,candidate);
-   if(Buffer.byteLength(JSON.stringify([...map.values()]))>IMMOGR_ARCHIVE_POLICY.maxSavedCardsJsonBytes){map.delete(key);limitReached=true;continue;}
+   if(Buffer.byteLength(JSON.stringify({schemaVersion:1,cards:[...map.values()]}))>IMMOGR_ARCHIVE_POLICY.maxSavedCardsJsonBytes){map.delete(key);limitReached=true;continue;}
    added++;
   }
  }
