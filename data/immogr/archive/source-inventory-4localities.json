@@ -941,11 +941,11 @@
       "title": "N10.359 Tschiertschen Hinterdorf winter group portrait with sledders (ca. 1920–1950)",
       "url": "https://portacultura.gr.ch/api/records/8f22a7175b7c4699bb30a56c89b8c7d6/export/",
       "period": "Hurler Richard film negative; people sledding in Hinterdorf with houses and barns behind; black-and-white, ca. 1920–1950; freely viewable, use rights marked internal.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-01T21:23:11.437Z",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:40:14.972Z",
       "lastError": "SOURCE_HTTP_403",
       "failureClass": "access_restricted_or_not_found"
     },
@@ -4335,7 +4335,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:40:09.972Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:40:14.972Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
