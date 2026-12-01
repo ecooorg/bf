@@ -1,4 +1,4 @@
-> **ImmoGR binding owner directive — current:** ImmoGR exists to build a direct-to-owner rental prospecting register. It discovers independent residential properties that have been rented historically or currently in a selected locality, then identifies owners/landlords and public direct contact routes so the user can propose long-term rental. Historical local accommodation brochures, tourist-office directories, old PDFs, municipal archives, local classifieds, archived owner websites, and Wayback snapshots are primary sources. Current portals, aggregators, agencies, and booking platforms are supporting clues only. A property does not need a current listing, price, room count, capacity, or known owner/contact to qualify as a candidate. See `docs/IMMOGR_MISSION_AND_METHOD.md`; it overrides every older conflicting ImmoGR instruction.
+> **ImmoGR binding owner directive — current (2026-12-01):** ImmoGR is a locality historical-archive system. The ImmoGR button searches only the selected locality archive checked into `data/immogr/archive/<locality-id>/` on GitHub `main`. External search engines and provider-grounding calls are disabled for ImmoGR; an empty archive never triggers external fallback. Source collection is separate from button search. Results are evidence-backed independent residential units, not URLs or pages. See `docs/IMMOGR_MISSION_AND_METHOD.md`.
 >
 > ImmoFinder was permanently retired on 2026-11-27. It is historical archive only and is not a source of current requirements.
 
@@ -8,7 +8,17 @@ This file is binding for every AI assistant and contributor. If another note, ch
 
 **Before any ImmoGR task, read this file and `docs/IMMOGR_MISSION_AND_METHOD.md`. Never infer current product purpose from old code, archived reports, source registries, or benchmark manifests.**
 
-## 0.1 ImmoGR — sole active product mission
+## 0.1 ImmoGR — archive-first Owner directive (2026-12-01)
+
+- The ImmoGR button MUST search only the checked-in GitHub archive under `data/immogr/archive/<locality-id>/`. It MUST NOT invoke Serper, Gemini grounding, DuckDuckGo, the BiForge shared search carousel, or any external search engine/provider.
+- No remote-search fallback is allowed when an archive is empty or incomplete. Empty means not yet archived, not that no sources or properties exist.
+- Each locality archive contains a manifest/coverage ledger, validated source registry, document/page records, extracted text or references, property records, rental episodes, owner/host/manager roles, public contacts and exact evidence provenance.
+- Collection is a separate, resumable workflow. The button performs deterministic local repository search only.
+- GitHub `main` is the source of truth. Large originals may be represented by stable source/archive URLs and SHA-256 checksums; do not turn Git into an unbounded binary store.
+- Existing saved cards, failed runs, benchmark manifests and legacy source seeds are not automatically imported into the archive.
+- Simple Direct, Expert and Project Mode behavior MUST remain unchanged. Reuse shared BiForge infrastructure only without changing those modes.
+
+## 0.1a Earlier ImmoGR mission requirements (retained where compatible)
 
 - ImmoGR's sole product outcome is a **Potential Landlord Register**: one record per independent residential unit with rental history, rental episodes, owner/role evidence, public direct contacts, source evidence, bounded current marketing status, and outreach-priority hypothesis.
 - Search for properties rented in the requested period, especially tourist/holiday/seasonal units. For Tschiertschen the working period is 2006–2026 unless changed by the Owner; default elsewhere is the most recent 20 years.

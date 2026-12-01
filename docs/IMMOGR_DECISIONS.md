@@ -76,3 +76,10 @@ This is a product and methodology decision, not proof of implementation. Existin
 8. **Reference lists.** A reference list is never a search input. When the Owner asks for a comparison after results are frozen, the report states per reference property whether it was found, by which independent path, and why it was missed. A miss justifies a general mechanism fix only, never a rule, seed or URL specific to one property.
 9. **Session end.** An assistant must deliver its work before the final message: commit to `main` when write access works, otherwise a ZIP containing only the changed files at their repository paths. Work left only in chat is a failed session.
 10. **Withdrawn decisions.** D-IMMOGR-002, 008, 009, 015, 017, 018, 022, 023, 025, 026, 027, 028, 030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048 were withdrawn and deleted from this file.
+
+
+## D-IMMOGR-051 — GitHub locality historical archive and local-only button (2026-12-01)
+
+**Latest Owner directive; supersedes conflicting external-search and foreground-crawler behavior.**
+
+The ImmoGR button must search only the selected locality's checked-in archive under `data/immogr/archive/<locality-id>/`. Disable all external search-engine/provider calls from the ImmoGR button, including the shared Serper/Gemini carousel and DuckDuckGo. No external-search fallback is permitted when the archive is empty. Source discovery/collection is separate and maintains durable source/document/page/entry coverage plus property/evidence records. GitHub `main` is the repository source of truth; large originals may be represented by URLs and SHA-256 checksums. Do not automatically import legacy saved cards, failed runs, benchmark targets or source seeds. Simple Direct, Expert and Project Mode remain unchanged. This decision does not waive access-control, copyright, privacy, retention or security requirements.

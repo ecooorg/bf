@@ -50,3 +50,8 @@ Contact status: DIRECT_PUBLIC_CONTACT_FOUND, INTERMEDIARY_ONLY, NO_PUBLIC_CONTAC
 
 ## 6. Privacy and retention
 Public accessibility does not mean unrestricted use. Store only necessary public contact data, retain exact source and retrieval date, restrict access, and define deletion/retention. Do not ingest sensitive data or private databases without lawful authority. Automated outreach is prohibited.
+
+
+## 7. Archive storage model
+
+Each locality folder under `data/immogr/archive/<locality-id>/` contains a manifest, source registry, document JSONL and property JSONL. Document records retain publisher, source family, canonical/archive URLs, issue/version, publication/retrieval dates, page/entry provenance, checksum, access/rights state and extracted text or a text reference. Property records retain one independent residential unit, rental episodes, role/contact attribution and exact evidence references. A URL, document or catalogue entry is not automatically a property record.

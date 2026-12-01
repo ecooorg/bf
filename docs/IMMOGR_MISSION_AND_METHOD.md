@@ -1,6 +1,6 @@
 # ImmoGR — Product Mission and Binding Research Method
 
-**CURRENT OWNER-DIRECTED AUTHORITY.** This document governs every ImmoGR research task and supersedes older conflicting instructions.
+**CURRENT OWNER-DIRECTED AUTHORITY (2026-12-01).** The ImmoGR button searches only the locality archive stored in this GitHub repository. External search-engine/provider discovery is disabled for ImmoGR. Archive collection is separate from button search. This document governs the archive-first architecture; earlier source and property research requirements remain applicable where compatible.
 
 ## 0. In plain words (read this first)
 
@@ -27,7 +27,11 @@
 11. Writing a method or code that is specific to one locality.
 12. Using the contents of `data/archive/` as search input; that file is a format sample only (section 8a).
 
-## 1. Sole purpose
+## 1. Sole purpose — archive-first ImmoGR
+
+ImmoGR is a locality historical archive and evidence-backed property register. Its user-facing button reads only `data/immogr/archive/<locality-id>/` in the checked-in GitHub repository. It performs no remote web search and does not call Serper, Gemini grounding, DuckDuckGo or BiForge's shared search carousel. Archive discovery and collection run separately, persist source/document/page/entry inventory, and must be resumable. The search result is a deduplicated record of one independent residential unit with rental history and exact source evidence.
+
+
 
 ImmoGR is a **direct-to-owner rental prospecting research system**. For a user-selected locality, it discovers independent residential properties that have been offered or used for rent during the research period, especially properties historically rented to tourists, holidaymakers, skiers, cyclists, and other short-stay visitors. It then identifies the owners/landlords and their publicly available direct contact routes so the user can personally propose long-term rental.
 
@@ -84,7 +88,7 @@ A property absent from current portals may be especially valuable. Current avail
 - They are not primary targets and must not displace unfinished historical catalogue or direct-owner research.
 - Do not count an agency or aggregator as an owner discovery.
 
-Search engines and archives are discovery tools, not evidence by themselves. Search in relevant local languages and variants using locality, postal code, historic addresses, property types, accommodation terms, landlord/owner terms, and historic years.
+External search engines are retired for ImmoGR and MUST NOT be called by the button or archive collector. Permitted archival indexes such as Wayback CDX and Common Crawl may be queried directly as archive infrastructure, not as general web-search engines. They return leads/captures, not property evidence. Collection starts from independently validated locality institutions, domains and source records.
 
 ## 5. Effective end-to-end method
 
@@ -242,3 +246,15 @@ Before its final message an assistant must deliver its work: commit to `main` wh
 ## 16. Scope (Owner, 2026-12-01)
 
 Every residential home in the locality that has ever been rented, short-term or long-term, historical or still existing, and is theoretically rentable now. Homes that are advertised today are listed too, with their marketing status, because the register must be complete. Rental history is the eligibility test: a home with no rental evidence at all is outside the scope; note such a lead as LOW_REVIEW and do not research it further.
+
+
+## 17. Owner architecture decision — GitHub locality archive
+
+1. The ImmoGR button is a local archive query, not a web-search trigger. `POST /api/immogr/search` reads only the selected locality's checked-in archive. No external-search fallback is allowed.
+2. Each locality archive is stored beneath `data/immogr/archive/<locality-id>/`: `manifest.json`, `source-registry.json`, `documents.jsonl`, `properties.jsonl`, and optional `blobs/` for permitted small originals.
+3. Source inventory and collection state are first-class data. Every family is tracked as not started, sources discovered, partially collected, collected, unavailable, or manual review. An empty result never means complete coverage.
+4. A document record preserves publisher, URL, archive URL, issue/version, publication/retrieval dates, page count, checksum, access/rights status, extraction state and source provenance. A property record represents one independent self-contained residential unit and links rental episodes, roles, contacts and exact evidence.
+5. Store normalized metadata and extracted text in Git when size and rights permit. For large originals, preserve stable URLs and SHA-256 checksums; do not commit unbounded binary collections or bypass access restrictions.
+6. Historical saved-card registers and failed-run snapshots are not promoted automatically into the archive. Every imported record must have source provenance and pass locality/unit/evidence validation.
+7. Simple Direct, Expert and Project Mode are out of scope and must remain behaviorally unchanged.
+8. The initial Tschiertschen archive manifest is an empty inventory workspace (2006–2026), not a claim that source collection is complete or that no properties exist.

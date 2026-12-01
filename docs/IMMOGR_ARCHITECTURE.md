@@ -45,3 +45,12 @@ Do not claim that a crawler, benchmark endpoint, portal seed registry, saved-car
 
 ## 6. Retired product concepts
 The former Surface A / Surface B split, five-fact monthly-rent gate, 3.5–5.5 room gate, agency/aggregator-first source registry, benchmark-driven retrieval, and old foreground discovery decisions are retired as product instructions. Historical records may remain for audit only; they are not current requirements or discovery inputs.
+
+
+## 7. Owner-approved archive-first architecture
+
+The ImmoGR button reads the repository archive at `data/immogr/archive/<locality-id>/` through `server/immogr/locality-archive.ts`. It must never invoke the shared BiForge search carousel or any external search engine. The local search returns only property records already present in `properties.jsonl`; source/document counts are coverage metrics, not property results.
+
+Archive collection is a separate workflow. Durable locality files are `manifest.json`, `source-registry.json`, `documents.jsonl`, and `properties.jsonl`. Missing files represent an empty archive, not a negative research result. Coverage is complete only when every defined source family has a recorded, reviewed outcome. Large original documents are represented by source/archive URLs and SHA-256 checksums when committing binaries would be impractical or redistribution is not permitted.
+
+Current implementation status: local read/search and coverage contract are implemented; automated source-family discovery, resumable collection worker, PDF/OCR ingestion and durable archive import remain NOT_IMPLEMENTED until built and tested. No claim of a populated or complete archive is made.

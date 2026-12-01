@@ -48,3 +48,8 @@ Every property, offer, owner attribution, contact, address, and status claim mus
 
 ## 9. Non-goals
 A live rental inventory; a general property portal; an agency directory; a monthly CHF/room-count rental filter; automatic judgement that an owner will accept a long-term tenant; automated outreach.
+
+
+## Archive-first execution contract (Owner decision 2026-12-01)
+
+The ImmoGR button searches only the selected locality's GitHub archive under `data/immogr/archive/<locality-id>/`. It does not call external search engines, grounding providers or the shared BiForge search carousel, and it never falls back to remote search. The archive manifest reports source-family coverage and unresolved work. Search returns only evidence-backed independent residential-unit records from the archive. Collection, archival-index queries, PDF/OCR extraction and property resolution are separate workflows. Large originals may be referenced by stable URLs and checksums rather than stored as Git blobs. Simple Direct, Expert and Project Mode remain unchanged.

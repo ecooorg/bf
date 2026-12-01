@@ -1,3 +1,9 @@
+## C132 — P132.7f
+- **CHANGE:** ImmoGR button now reads only `data/immogr/archive/<locality>/`; external search adapter removed from ImmoGR registration.
+- **ARCHIVE:** Added manifest/source/document/property contracts and an empty Tschiertschen 2006–2026 workspace; no legacy cards imported.
+- **NOT_IMPLEMENTED:** Automated source discovery/collection worker, PDF/OCR ingestion and archive population; no property results are claimed.
+- **SCOPE:** Simple Direct, Expert and Project Mode handlers unchanged; CI/deploy/live verification pending.
+
 ## C132 — ImmoGR patches 2–6 documentation correction
 - **CHANGE:** Added locality-profile historical discovery seeds, property/rental-episode candidate extraction, public-contact role classification, and the prospect-register UI with source evidence and coverage filters.
 - **KNOWN:** Candidate records are currently run-report based; migrations 059–060 define durable property/episode/contact tables, but automatic registry persistence and verified owner resolution are not implemented. Contact-page crawling and outreach CRM are also absent.

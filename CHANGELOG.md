@@ -1,3 +1,6 @@
+## C132 — P132.7f: switch ImmoGR button to GitHub locality archive (2026-12-01)
+- Disconnect ImmoGR from external search providers; route the button to deterministic local archive search and expose source-family coverage. Initialize the Tschiertschen archive workspace; preserve the other three modes.
+
 ## C132 — P132.7e: count every empty or skipped query as unsuccessful (2026-12-01)
 - Make the aggregate discovery failure counter include no-grounding and skipped queries as well as provider errors; preserve the separate reason counters.
 

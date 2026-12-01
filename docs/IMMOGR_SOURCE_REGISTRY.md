@@ -31,3 +31,12 @@ Discover source families independently from the locality profile. Search in rele
 
 ## 6. Sources that must not dominate
 General portals, aggregator indexes, agency landing pages, and management-company directories are not primary targets. They may reveal a property name or intermediary contact, but do not count them as owner discoveries and do not let them displace historical local catalogues or direct owner research.
+
+
+## 7. Archive-first collection and coverage
+
+The ImmoGR button never performs source discovery. It searches only the selected locality's checked-in archive under `data/immogr/archive/<locality-id>/`. Collection is a separate process and updates the source registry, document records and coverage manifest in GitHub `main`.
+
+Track independently: historical accommodation catalogues/brochures; municipal and tourist-office archives; public PDFs/maps/address records; local newspapers/classifieds; owner websites; Wayback snapshots; Common Crawl; local associations/directories; current tourism catalogues; supporting property/intermediary sources; permitted owner-supplied public exports.
+
+Coverage states: `not_started`, `sources_discovered`, `partially_collected`, `collected`, `unavailable`, `manual_review`. A family is not complete merely because a search returned zero. Preserve issue/page/entry coverage and retrieval/extraction failures. General web-search engines are not part of the ImmoGR architecture.
