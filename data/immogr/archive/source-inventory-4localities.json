@@ -5864,10 +5864,15 @@
       "title": "Polizei Einsatzberichte",
       "url": "https://www.chur.ch/index.php/polizeieinsatzberichte",
       "period": "Discovered as a linked public archive/document from Fotoalben",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/fotoalbum"
+      "discoveredFrom": "https://www.chur.ch/index.php/fotoalbum",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:07:29.480Z",
+      "finalUrl": "https://www.chur.ch/index.php/polizeieinsatzberichte",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:07:29.480Z"
     },
     {
       "recordId": "src-134dec9d25a3c24d",
@@ -36933,7 +36938,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:07:19.171Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:07:29.480Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
