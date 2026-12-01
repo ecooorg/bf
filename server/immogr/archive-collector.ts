@@ -70,8 +70,8 @@ export function extractArchiveHtml(html:string):{title:string;text:string;links:
   const text=html.replace(/<(script|style|noscript|svg|template)[^>]*>[\s\S]*?<\/\1>/gi,' ').replace(/<\/(p|div|li|h[1-6]|tr|section|article)>/gi,'\n').replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/[ \t]+/g,' ').replace(/\n\s*\n+/g,'\n\n').trim();
   return {title,text,links};
 }
-export function safeUrl(raw:string):URL {
-  const url=new URL(raw);
+export function safeUrl(raw:string|URL):URL {
+  const url=new URL(raw.toString());
   if(url.protocol!=='https:' || url.username || url.password) throw new Error('URL_NOT_PUBLIC_HTTPS');
   const host=url.hostname.toLowerCase().replace(/^\[|\]$/g,'');
   if(host==='localhost' || host.endsWith('.localhost') || host.endsWith('.local') || host.endsWith('.internal') || host.endsWith('.lan') || host.endsWith('.test') || (isIP(host)&&isPrivateIPAddress(host))) throw new Error('URL_PRIVATE_HOST');
