@@ -911,6 +911,18 @@
       "lastCheckedAt": "2026-12-01T22:39:54.880Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-caa29186c711caec",
+      "localityId": "passugg",
+      "name": "Jahrbuch Oberaargau : Menschen, Orte, Geschichten im Berner Mittelland Neu Zuletzt ergänzt 30.11.2026 1958-ff.",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/oag-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:40:30.883Z",
+      "lastCheckedAt": "2026-12-01T22:40:30.883Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

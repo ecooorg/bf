@@ -7503,10 +7503,15 @@
       "title": "Jahrbuch Oberaargau : Menschen, Orte, Geschichten im Berner Mittelland Neu Zuletzt ergänzt 30.11.2026 1958-ff.",
       "url": "https://www.e-periodica.ch/journals/oag-001",
       "period": "Discovered as a linked public archive/document from Alle Zeitschriften",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals"
+      "discoveredFrom": "https://www.e-periodica.ch/journals",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:40:30.883Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/oag-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:40:30.883Z"
     },
     {
       "recordId": "src-e9f9a1842f046f40",
@@ -24084,6 +24089,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-75893509182b8e63",
+      "sourceId": "src-75893509182b8e63",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/oag-001?lang=de",
+      "period": "Discovered as a linked public archive/document from Jahrbuch Oberaargau : Menschen, Orte, Geschichten im Berner Mittelland Neu Zuletzt ergänzt 30.11.2026 1958-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/oag-001"
+    },
+    {
+      "recordId": "src-4a1a02629b66a9f6",
+      "sourceId": "src-4a1a02629b66a9f6",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/oag-001?lang=fr",
+      "period": "Discovered as a linked public archive/document from Jahrbuch Oberaargau : Menschen, Orte, Geschichten im Berner Mittelland Neu Zuletzt ergänzt 30.11.2026 1958-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/oag-001"
+    },
+    {
+      "recordId": "src-3fbe852147a4d0cc",
+      "sourceId": "src-3fbe852147a4d0cc",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/oag-001?lang=en",
+      "period": "Discovered as a linked public archive/document from Jahrbuch Oberaargau : Menschen, Orte, Geschichten im Berner Mittelland Neu Zuletzt ergänzt 30.11.2026 1958-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/oag-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -24104,7 +24148,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T22:40:22.681Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T22:40:30.883Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
