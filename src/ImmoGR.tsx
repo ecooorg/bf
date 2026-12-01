@@ -1,5 +1,6 @@
 import { useEffect, useState, type CSSProperties } from 'react';
 
+type SavedSourceCard = { localityId: string; firstSavedAt: string; lastSeenAt: string; lastRunId: string } & { id: string; title: string; url: string; host: string; locality: string | null; priceText: string | null; priceAmount: number | null; currency: string | null; pricePeriod: string | null; rooms: number | null; excerpt: string; sourceId: string; httpStatus: number; fetchedAt: string; sourceUrls?: string[] };
 type SourceCard = {
   id: string; title: string; url: string; host: string; locality: string | null;
   priceText: string | null; priceAmount: number | null; currency: string | null;
@@ -48,12 +49,12 @@ export default function ImmoGR() {
   const [selected, setSelected] = useState('tschiertschen');
   const [selectorOpen, setSelectorOpen] = useState(false);
   const [busy, setBusy] = useState(false);
-  const [report, setReport] = useState<SourceFirstReport | null>(null);
+  const [report, setReport] = useState<SourceFirstReport | null>(null);\n  const [savedCards, setSavedCards] = useState<SavedSourceCard[]>([]);
   const [error, setError] = useState('');
   const [prospectFilter, setProspectFilter] = useState<'all'|'direct_owner'|'intermediary'|'historical'|'no_contact'>('all');
   useEffect(() => {
     let active = true;
-    void fetch('/api/immogr/source-first-diagnostics/latest', { credentials: 'same-origin', cache: 'no-store' })
+    void fetch('/api/immogr/saved-cards?localityId=' + encodeURIComponent(selected), { credentials: 'same-origin', cache: 'no-store' })\n      .then(async response => response.ok ? response.json() : null)\n      .then((body: any) => { if (active && body?.success) setSavedCards(Array.isArray(body.cards) ? body.cards : []); })\n      .catch(() => undefined);\n    void fetch('/api/immogr/source-first-diagnostics/latest', { credentials: 'same-origin', cache: 'no-store' })
       .then(async response => response.ok ? response.json() : null)
       .then((body: any) => { if (active && body?.success !== false && body?.localityId === selected) setReport(body as SourceFirstReport); })
       .catch(() => undefined);
@@ -71,7 +72,7 @@ export default function ImmoGR() {
       });
       const body = await response.json().catch(() => ({}));
       if (!response.ok || !body.success) throw new Error(body.error || ('Search failed (' + response.status + ')'));
-      setReport(body as SourceFirstReport);
+      setReport(body as SourceFirstReport);\n      const savedResponse = await fetch('/api/immogr/saved-cards?localityId=' + encodeURIComponent(selected), { credentials: 'same-origin', cache: 'no-store' });\n      const savedBody = await savedResponse.json().catch(() => null);\n      if (savedResponse.ok && savedBody?.success) setSavedCards(Array.isArray(savedBody.cards) ? savedBody.cards : []);
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : 'Search failed');
     } finally { setBusy(false); }
@@ -122,6 +123,19 @@ export default function ImmoGR() {
         </select>
       </div>}
       {error && <div role="alert" style={{ padding: 10, marginBottom: 12, borderRadius: 8, background: '#38271f', border: '1px solid #79523c', color: '#ffd0bd' }}>{error}</div>}
+      <section data-testid="immogr-saved-cards" style={{ margin: '0 0 16px' }}>
+        <h2 style={{ fontSize: 19, margin: '0 0 7px' }}>Сохранённые карточки · {savedCards.length}</h2>
+        <p style={{ color: '#9aadc5', fontSize: 12, margin: '0 0 8px' }}>Не удаляются при новом поиске. Реестр хранится отдельно от диагностических архивов.</p>
+        {savedCards.length === 0 ? <div style={{ ...cardStyle, color: '#9aadc5' }}>Для этого населённого пункта сохранённых карточек пока нет.</div> :
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,330px),1fr))', gap: 8, alignItems: 'start' }}>
+            {savedCards.map(card => <article key={card.localityId + ':' + card.id} style={cardStyle}>
+              <h3 style={{ fontSize: 15, lineHeight: 1.25, margin: '0 0 5px', overflowWrap: 'anywhere' }}><a href={card.url} target="_blank" rel="noopener noreferrer" style={{ color: '#f1f6ff', textDecoration: 'none' }}>{card.title}</a></h3>
+              <div style={{ marginBottom: 4 }}><span style={chipStyle}>{card.locality || localityName}</span><span style={chipStyle}>{card.priceText || 'Цена не указана'}</span><span style={chipStyle}>{card.rooms == null ? 'Комнаты —' : card.rooms + ' Zimmer'}</span></div>
+              {card.excerpt && <p style={{ color: '#b9cadb', fontSize: 12, lineHeight: 1.35, margin: '3px 0 6px' }}>{card.excerpt.replace(/\\s+/g,' ').slice(0,240)}{card.excerpt.length > 240 ? '…' : ''}</p>}
+              <div style={{ fontSize: 10, color: '#8199b2' }}>Сохранена: {new Date(card.firstSavedAt).toLocaleDateString()} · Последняя проверка: {new Date(card.lastSeenAt).toLocaleDateString()}</div>
+            </article>)}
+          </div>}
+      </section>
       {report && <div aria-live="polite" style={{ marginBottom: 12, display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
         <strong>{localityName}: {cards.length} карточек в текущем поиске</strong>
         <span style={{ color: '#9aadc5', fontSize: 12 }}>{report.summary.fetchedPages ?? 0} страниц обработано</span>
