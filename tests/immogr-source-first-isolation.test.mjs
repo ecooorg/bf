@@ -17,7 +17,7 @@ test('foreground ImmoGR search is wired only to the standalone source-first engi
   assert.match(routes, /previousRun\?\.localityId === localityId/);
   assert.match(routes, /skipUrls/);
   assert.match(routes, /maxPages: 160/);
-  assert.match(ui, /source-first-diagnostics\\/latest/);
+  assert.match(ui, /source-first-diagnostics\/latest/);
   assert.match(ui, /report\?\.accumulatedCards/);
   assert.match(routes, /pendingUrls: report\.pendingUrls/);
   assert.match(routes, /diagnosticsSavedToGitHub: githubDiagnostics\.saved/);
