@@ -1,3 +1,11 @@
+## 2026-12-01 — ImmoGR mission and research-method reset (D-IMMOGR-049)
+
+- Replaced the two-surface/current-listing framing with one direct-to-owner rental prospecting register.
+- Made historical local accommodation catalogues and complete entry-by-entry processing primary; portals and agencies are supporting sources only.
+- Defined separate property, rental-offer, owner/role, contact, source-record, and evidence entities; removed price, room-count, and current-availability admission gates.
+- Marked former prompts, methodologies, benchmark lists, and crawler configs as historical/non-authoritative; existing `data/` property lists are not search inputs.
+- Documentation-only change. Runtime crawler, UI, schema, and owner-resolution implementation were not changed or validated.
+
 ## C132 — P132.7: cumulative cards and durable crawl continuation
 - Preserve prior locality cards, resume pending URLs and skip recently visited seeds; store state on non-deploying `immogr-data` and process up to 160 pages per user search.
 
