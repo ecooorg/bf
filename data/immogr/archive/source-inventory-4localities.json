@@ -594,9 +594,13 @@
       "title": "Porta Cultura FN XXII/055 Pension Brüesch passage before the Stübli (ca. 1953)",
       "url": "https://portacultura.gr.ch/records/cb450978e164499d9388f4c581b0c6d4",
       "period": "State Archive glass negative showing the passage; freely viewable, reproduction copyright reserved.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T19:36:59.842Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-10-porta-cultura-fn-xxii-057-pension-br-esch-extension-",
