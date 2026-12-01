@@ -1,5 +1,5 @@
-# ImmoGR — local page fetcher
+# ImmoGR — Local Page Fetcher
 
-This guide is retired as part of stage 1 of the source-policy reset. Its former source-eligibility instructions and readiness statements are withdrawn from the active documentation. Stage 2 will establish a new, concise source-specific instruction after reviewing all registered candidates.
+This document is retired as a source-eligibility or research-method instruction. A local page fetcher is only a technical retrieval utility; it does not define source priorities, property admission, owner attribution, or research completeness.
 
-The implementation and its technical safeguards have not been changed by this documentation-only step. No network requests were made.
+Current product method: `docs/IMMOGR_MISSION_AND_METHOD.md`. A local snapshot must retain its original public source URL, capture date, exact page/section, and owner-reviewed provenance. It does not replace independent source discovery or full historical catalogue enumeration.
