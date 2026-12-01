@@ -5,9 +5,9 @@ const RETAIN_RUNS=30;
 function dataDir(){return path.resolve(process.env.IMMOGR_DATA_DIR||path.join(process.cwd(),'data','immogr'));}
 async function atomicWrite(file:string,data:string){const tmp=file+'.tmp-'+process.pid+'-'+Date.now();await writeFile(tmp,data,{encoding:'utf8',mode:0o600});await rename(tmp,file);}
 function diagnosticLog(snapshot:ImmoGRRunSnapshot,json:string){return ['ImmoGR source-first search diagnostic log','Run: '+snapshot.runId,'Locality: '+snapshot.localityName+' ('+snapshot.localityId+')','Started: '+snapshot.startedAt,'Completed: '+snapshot.completedAt,'Commit: '+(snapshot.buildCommit||'unknown'),'Summary: '+JSON.stringify(snapshot.summary),'Cards: '+snapshot.cards.length,'URL observations: '+snapshot.observations.length,'','Full snapshot follows:',json].join('\n');}
-function runFolderName(runId:string){return runId.replace(/[^a-zA-Z0-9_-]/g,'_');}
+function runFolderName(snapshot:ImmoGRRunSnapshot){const stamp=snapshot.completedAt.replace(/[-:]/g,'').replace(/\\.\\d+Z$/,'Z');return stamp+'_'+snapshot.runId.replace(/[^a-zA-Z0-9_-]/g,'_');}
 export async function persistImmoGRRun(snapshot:ImmoGRRunSnapshot,root=dataDir()){
- const json=JSON.stringify(snapshot,null,2)+'\n',log=diagnosticLog(snapshot,json),runDir=path.join(root,'runs'),folder=path.join(runDir,runFolderName(snapshot.runId));
+ const json=JSON.stringify(snapshot,null,2)+'\n',log=diagnosticLog(snapshot,json),runDir=path.join(root,'runs'),folder=path.join(runDir,runFolderName(snapshot));
  await mkdir(runDir,{recursive:true,mode:0o700});
  // Write an entire run into a staging directory, then rename it atomically. Never overwrite an existing run.
  const stage=folder+'.tmp-'+process.pid+'-'+Date.now();await mkdir(stage,{recursive:false,mode:0o700});
