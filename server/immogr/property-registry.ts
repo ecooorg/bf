@@ -37,7 +37,7 @@ export function inferRentalEpisode(card: Pick<SourceCard, 'sourceId'|'url'|'fetc
   const rentalFormat = /ferien|holiday|vacation|tourist|gäste|guest|kurzzeit|short.?term|weekend|nacht/i.test(text) ? 'tourist'
     : /saison|winterseason|sommerseason|winter|sommer|seasonal/i.test(text) ? 'seasonal'
     : /langzeit|long.?term|dauervermiet|jährlich|yearly/i.test(text) ? 'long_term' : 'unknown';
-  const yearRange = text.match(/\\b(19\\d{2}|20\\d{2})\\s*[-–/]\\s*(19\\d{2}|20\\d{2})\\b/);
+  const yearRange = text.match(/\\b((?:19|20)\\d{2})\\s*[-–/]\\s*(?:(?:19|20)\\d{2}|\\d{2})\\b/);
   const year = text.match(/\\b(?:19|20)\\d{2}\\b/);
   const periodLabel = yearRange ? yearRange[0] : year ? year[0] : /winter|sommer|season|saison/i.test(text) ? (text.match(/(?:winter|sommer|season|saison)[^.,;]{0,35}/i)?.[0] || null) : null;
   return {
