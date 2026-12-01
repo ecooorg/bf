@@ -1,11 +1,3 @@
-> ImmoFinder was permanently retired on 2026-11-27. ImmoGR is the sole active property-search product. This document is part of the current ImmoGR authority set.
+# ImmoGR run diagnostics
 
-# ImmoGR data workspace
-
-This directory is reserved for ImmoGR-only research, source snapshots that may lawfully be retained, run reports, and reviewed listing evidence.
-
-- Do not copy, read, or migrate data from data/immofinder/ or immofinder_* database tables.
-- Never commit personal contact details, owner names, private addresses, raw listing content, or unredacted page captures.
-- Store source research with access/terms review, observation date, and public source URL.
-- Store candidate records only after the ImmoGR quality and provenance gates are implemented.
-- At WP1, no live search or listing persistence is enabled.
+Every successful source-first search atomically saves the complete report in `latest-run.json` and `latest-run.log`, and archives `runs/<runId>.json` (up to 30 retained). Full results include seeds, cards, observations, metadata and benchmark comparison. Owner-authenticated endpoint: `GET /api/immogr/source-first-diagnostics/latest`. Use `IMMOGR_DATA_DIR` to target persistent storage; ephemeral hosting loses local files when instances are replaced.

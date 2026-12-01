@@ -7,6 +7,7 @@ import { recordApplicationLog } from '../projectDiagnostics.ts';
 import { IMMOGR_LOCALITIES, isImmoGRGroupMode, localitiesForMode } from './localities.ts';
 import { crawlRegisteredSources, type RegisteredTarget } from './source-first.ts';
 import { compareSourceCardsToBenchmark } from './benchmark-compare.ts';
+import { persistImmoGRRun, readLatestImmoGRRun } from './run-diagnostics.ts';
 type ImmoGRDependencies = { appAuthEnabled?: boolean; authenticated?: (req: any) => boolean };
 type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; searchUrlTemplatesByLocality?: Record<string,string[]>; discoveryDefault?: boolean; manualReview?: Record<string, unknown> };
 const sourceRegistry = { sources: [] as ManualSource[] }; // Legacy source registry is intentionally not loaded by the active search runtime.
@@ -174,6 +175,13 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     }
   });
 
+  app.get('/api/immogr/source-first-diagnostics/latest', async (req, res) => {
+    if (!requireOwner(req, res)) return;
+    res.setHeader('Cache-Control', 'no-store');
+    try { const latest = await readLatestImmoGRRun(); if (!latest) return res.status(404).json({ success: false, code: 'NO_IMMOGR_RUN_SAVED' }); return res.json(latest); }
+    catch { return res.status(503).json({ success: false, code: 'IMMOGR_DIAGNOSTICS_READ_FAILED' }); }
+  });
+
   // Independent source discovery. Runtime seeds are locality/catalogue pages, never benchmark property URLs.
   app.post('/api/immogr/source-first-benchmark', async (req, res) => {
     if (!requireOwner(req, res)) return;
@@ -211,10 +219,13 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         const benchmarkManifest = JSON.parse(readFileSync(benchmarkPath, 'utf8')) as { targets: Array<{benchmarkId:string;benchmarkTitle:string}> };
         benchmarkComparison = compareSourceCardsToBenchmark(benchmarkManifest.targets.map(target => ({ benchmarkId: target.benchmarkId, benchmarkTitle: target.benchmarkTitle })), report.cards.map(card => ({ id: card.id, title: card.title, url: card.url, description: card.excerpt })));
       }
-      console.info('[ImmoGR] source-first run', { runId, buildCommit, localityId, startedAt, completedAt: new Date().toISOString(), ...report.summary, benchmarkMatched: benchmarkComparison?.matchedCount ?? null });
+      const completedAt = new Date().toISOString();
+      const diagnosticSnapshot = { schemaVersion: 1 as const, runId, localityId, localityName: locality.name, buildCommit, startedAt, completedAt, request: { concurrency: 5, timeoutMs: 14000, maxPages: 120, seedCount: seeds.length }, seeds: seeds.map(seed => ({ ...seed })), summary: report.summary, cards: report.cards, observations: report.observations, ...(benchmarkComparison ? { benchmarkComparison } : {}), flags: { qualificationApplied: false as const, legacySearchInvoked: false as const, benchmarkTargetsUsedForSearch: false as const } };
+      const savedDiagnostics = await persistImmoGRRun(diagnosticSnapshot);
+      console.info('[ImmoGR] source-first run diagnostics saved', { runId, buildCommit, localityId, startedAt, completedAt, ...report.summary, benchmarkMatched: benchmarkComparison?.matchedCount ?? null, diagnostics: savedDiagnostics });
       return res.json({
         success: true, mode: 'independent_source_research', runId, buildCommit, localityId, localityName: locality.name, startedAt,
-        completedAt: new Date().toISOString(), summary: report.summary, cards: report.cards, observations: report.observations, ...(benchmarkComparison ? { benchmarkComparison } : {}),
+        completedAt, summary: report.summary, cards: report.cards, observations: report.observations, diagnosticsSaved: true, diagnosticArchive: 'data/immogr/runs/' + runId + '.json', ...(benchmarkComparison ? { benchmarkComparison } : {}),
         qualificationApplied: false, legacySearchInvoked: false, benchmarkTargetsUsedForSearch: false, benchmarkTitlesLoadedForEvaluationOnly: localityId === 'tschiertschen',
         disclaimer: 'Live crawl of locality catalogue/search seeds and discovered public detail pages. Benchmark targets are evaluation-only for Tschiertschen; they never seed retrieval or create cards. No rental price, duration or room-count filters are applied.'
       });
