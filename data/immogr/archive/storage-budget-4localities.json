@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "localities": [
+    "tschiertschen",
+    "praden",
+    "passugg",
+    "chur"
+  ],
+  "maxTotalBytes": 500000000,
+  "capMB": 500,
+  "allocationsMB": {
+    "metadata": 30,
+    "cleanText": 150,
+    "ocr": 100,
+    "structuredIndexes": 20,
+    "selectiveOriginals": 180,
+    "reserve": 20
+  },
+  "enforcement": "budget policy recorded; automated aggregate enforcement implementation pending",
+  "measurement": {
+    "measured": false,
+    "bytes": null,
+    "measuredAt": null
+  },
+  "policies": [
+    "This cap applies to the four archive folders and their source metadata/text/originals combined.",
+    "Do not download bulk corpora or unbounded collections.",
+    "Stop intake and prioritize metadata/extracts when approaching cap.",
+    "Deduplicate with SHA256 only after checksum calculation.",
+    "Respect copyright, access restrictions, robots/rate limits; no auth/CAPTCHA bypass.",
+    "Property discovery and card generation are prohibited during this phase."
+  ]
+}

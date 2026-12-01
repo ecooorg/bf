@@ -1,3 +1,10 @@
+## C132 — P132.7x: four-locality source archive inventory (2026-12-01)
+- Owner-directed phase: archive sources only; property discovery paused. Priority sequence Tschiertschen → Praden → Passugg → Chur. Combined archive data ceiling 500 MB.
+- Added 37 source discovery metadata leads (Tschiertschen 8, Praden 9, Passugg 8, Chur 12) with concise summaries, URLs, dates, capture/rights status. Stored in `data/immogr/archive/source-inventory-4localities.json`.
+- Source families include local histories, state/city archive finding aids, Porta Cultura, HLS, museum inventories, digital manuscript/hotel archives, historical maps and audiovisual discovery.
+- No binary originals downloaded, no OCR, no Wayback/Common Crawl exhaustive query, no property research. Records are not complete captures. Aggregate size not yet measured.
+- CI/deploy not verified for this commit.
+
 ## C132 — P132.7w: repair stale source-count assertion and reconcile unit totals (2026-12-01)
 - Remove outdated 17-record assertion; snapshot now has 18 sources/documents, 31 historic listings, and 32 unit candidates after splitting current Montalin upper/lower units.
 

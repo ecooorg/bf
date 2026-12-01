@@ -1,3 +1,10 @@
+## P132.7x — Four-locality source-only archive checkpoint (2026-12-01)
+
+- **OWNER SCOPE:** only source archiving; property discovery explicitly paused. Priority Tschiertschen, then Praden, Passugg, Chur. Four-locality cap: 500 MB.
+- **CHANGE:** 37 source leads recorded with metadata and short summaries in `data/immogr/archive/source-inventory-4localities.json` (8/9/8/12). Leads include archive finding aids, history sources, Porta Cultura, museum catalogs, historic postcard/photo records, GIS maps, AV portal, HLS, and digitized hotel/archive records.
+- **NOT DONE:** source-by-source full capture, PDF download/extraction/OCR, item-level enumeration, Wayback/Common Crawl, license assessment, completeness. Property research intentionally not performed. Storage not yet measured.
+- **VALIDATION:** pending CI and Render live SHA.
+
 ## P132.7w — CI count assertion repair (2026-12-01)
 
 - **DIAGNOSIS:** Archive isolation test had both stale 17-source/17-document assertions and updated 18-record assertions; stale assertion failed. Current archive counts are 18 sources, 18 documents, 31 historic listings, 32 unit candidates.
