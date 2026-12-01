@@ -113,7 +113,7 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
  try{
   const ref=await request(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/')),parentSha=ref.object.sha,base=await request(api+'/git/commits/'+parentSha),existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1'),treeItems=existing.tree||[];
   const archiveIds=new Set<string>();
-  for(const item of treeItems){const match=String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\/result\\.json$/);if(match)archiveIds.add(match[1]);}
+  for(const item of treeItems){const match=String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\/result\.json$/);if(match)archiveIds.add(match[1]);}
   archiveIds.add(currentFolder);
   const keepIds=[...archiveIds].sort().reverse().slice(0,RETAIN_RUNS),keepSet=new Set(keepIds);
   const resultByFolder=new Map<string,any>();
