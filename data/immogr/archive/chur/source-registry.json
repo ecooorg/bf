@@ -827,6 +827,18 @@
       "lastCheckedAt": "2026-12-01T22:38:54.672Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-32c8dde49e7d79ae",
+      "localityId": "chur",
+      "name": "Internet Archive: Níos fearr déanach ná riamh",
+      "canonicalUrl": "https://archive.org/details/3611_20200327_202003",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T22:39:29.181Z",
+      "lastCheckedAt": "2026-12-01T22:39:29.181Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
