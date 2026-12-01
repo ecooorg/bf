@@ -287,6 +287,18 @@
       "lastCheckedAt": "2026-12-01T21:52:36.671Z",
       "rightsStatus": "CC0",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4d08ccd001e4e8a4",
+      "localityId": "praden",
+      "name": "Swisscollections national library/archive catalogue search: Praden",
+      "canonicalUrl": "https://swisscollections.ch/Search/Results?lookfor=Praden&type=AllFields&limit=50",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T21:53:10.274Z",
+      "lastCheckedAt": "2026-12-01T21:53:10.274Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
