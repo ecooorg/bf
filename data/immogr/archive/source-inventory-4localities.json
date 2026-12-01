@@ -806,11 +806,11 @@
       "title": "Porta Cultura FR-A Sp III/15m XIII.01 old schoolhouse of Tschiertschen (ca. 1906–1980)",
       "url": "https://portacultura.gr.ch/api/records/d805f0af98ac465aa5901d3711adc32b/export/",
       "period": "State Archive dossier of the old schoolhouse; provenance includes a donation from Praden; freely viewable, reproduction copyright reserved.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-01T20:28:36.021Z",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:37:06.331Z",
       "lastError": "SOURCE_HTTP_403",
       "failureClass": "access_restricted_or_not_found"
     },
@@ -3375,7 +3375,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:34:32.463Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:37:06.331Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
