@@ -9714,10 +9714,15 @@
       "title": "Research catalogue: Queries and Questionnaires. Collecting Local and Popular Knowledge in 17th and 18th Century Europe",
       "url": "https://openalex.org/W2294676497",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Tschiertschen",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Tschiertschen%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Tschiertschen%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:28:56.772Z",
+      "finalUrl": "https://openalex.org/works/W2294676497",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:28:56.772Z"
     },
     {
       "recordId": "src-0407789e7ea1c748",
@@ -18662,6 +18667,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=topic"
+    },
+    {
+      "recordId": "src-27c0d0ad512d9afd",
+      "sourceId": "src-27c0d0ad512d9afd",
+      "locality": "tschiertschen",
+      "family": "openalex_discovery",
+      "title": "V&amp;R unipress eBooks",
+      "url": "https://openalex.org/sources/S4306464261",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Queries and Questionnaires. Collecting Local and Popular Knowledge in 17th and 18th Century Europe",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W2294676497"
+    },
+    {
+      "recordId": "src-15661495d380f83f",
+      "sourceId": "src-15661495d380f83f",
+      "locality": "tschiertschen",
+      "family": "openalex_discovery",
+      "title": "Wissenschaftsgeschichte und Geschichte des Wissens im Dialog - Connecting Science and Knowledge: Schauplätze der Forschung - Scenes of Research",
+      "url": "https://openalex.org/works/W2496892551",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Queries and Questionnaires. Collecting Local and Popular Knowledge in 17th and 18th Century Europe",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W2294676497"
+    },
+    {
+      "recordId": "src-98f80a95e1c5849a",
+      "sourceId": "src-98f80a95e1c5849a",
+      "locality": "tschiertschen",
+      "family": "openalex_discovery",
+      "title": "Simona Boscani Leoni",
+      "url": "https://openalex.org/authors/A5021597549",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Queries and Questionnaires. Collecting Local and Popular Knowledge in 17th and 18th Century Europe",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W2294676497"
+    },
+    {
+      "recordId": "src-a1fb8b2d4d8dd6a6",
+      "sourceId": "src-a1fb8b2d4d8dd6a6",
+      "locality": "tschiertschen",
+      "family": "openalex_discovery",
+      "title": "knowledge collection",
+      "url": "https://openalex.org/keywords/knowledge-collection",
+      "period": "Discovered as a linked public archive/document from Research catalogue: Queries and Questionnaires. Collecting Local and Popular Knowledge in 17th and 18th Century Europe",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/W2294676497"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -18682,7 +18739,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:28:51.284Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:28:56.772Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

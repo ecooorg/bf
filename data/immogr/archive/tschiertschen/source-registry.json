@@ -1651,6 +1651,18 @@
       "lastCheckedAt": "2026-12-01T22:28:25.872Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1ce32d6f8c0ead64",
+      "localityId": "tschiertschen",
+      "name": "Research catalogue: Queries and Questionnaires. Collecting Local and Popular Knowledge in 17th and 18th Century Europe",
+      "canonicalUrl": "https://openalex.org/W2294676497",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T22:28:56.772Z",
+      "lastCheckedAt": "2026-12-01T22:28:56.772Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
