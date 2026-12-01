@@ -34,3 +34,8 @@ This is only a first discovery layer. Search-engine availability, exhaustive arc
 ## PATCH 3 — document and catalogue coverage ledger
 
 Each fetched observation now reports the extraction coverage class (`html_text`, `pdf_text`, or `pdf_partial`), and PDFs report detected page count plus locality-filtered entry candidates. Run summaries aggregate catalogue pages, PDF documents/pages, extracted entry candidates, pages with text, partial PDFs, and pages that produced cards. PDF text extraction page ceiling is raised from 40 to 80 pages; larger files remain explicitly unsupported rather than silently appearing complete. These are retrieval/extraction coverage indicators, not a claim that the catalogue has been exhaustively enumerated or OCR-complete.
+
+
+## PATCH 4 — property identity and rental episodes
+
+A deterministic property identity candidate groups normalized accommodation names within the exact locality, while source URLs remain attached. Rental episodes are separate source observations: observed date, historical/seasonal label if explicitly present, rental format, price and period, and a bounded source quote. This identity heuristic is not address-level verification; ambiguous matches must remain unresolved. Migration 059 adds independent property, episode, and evidence tables. The source-first run now emits `propertyCandidates` for review and diagnostics; database persistence/owner resolution remain follow-up work.
