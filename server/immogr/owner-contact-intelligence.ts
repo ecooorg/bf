@@ -28,7 +28,7 @@ function roleFor(text: string): { role: PublicContactCandidate['role']; directne
   if (/agentur|agency|immobilienmakler|broker|vermittlung/i.test(text)) return { role:'agency', directness:'intermediary_contact', confidence:'explicit_text' };
   if (/booking\.com|airbnb|vrbo|plattform|platform/i.test(text)) return { role:'platform', directness:'intermediary_contact', confidence:'explicit_text' };
   if (/tourismus(?:büro|office)|guest.?information|verkehrsverein/i.test(text)) return { role:'tourism_office', directness:'intermediary_contact', confidence:'explicit_text' };
-  if (/kontakt|contact|impressum|publisher|herausgeber|redaktion/i.test(text) return { role:'source_publisher', directness:'intermediary_contact', confidence:'source_context' };
+  if (/kontakt|contact|impressum|publisher|herausgeber|redaktion/i.test(text)) return { role:'source_publisher', directness:'intermediary_contact', confidence:'source_context' };
   return { role:'unknown', directness:'public_contact_unclassified', confidence:'unknown' };
 }
 
