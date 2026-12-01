@@ -2960,10 +2960,15 @@
       "title": "Historische Stadtpläne",
       "url": "https://www.chur.ch/geschichtechur/65677",
       "period": "Discovered as a linked public archive/document from Official Chur history/Archive pearls/maps index",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/geschichtechur"
+      "discoveredFrom": "https://www.chur.ch/geschichtechur",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:06:48.550Z",
+      "finalUrl": "https://www.chur.ch/geschichtechur/65677",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:06:48.550Z"
     },
     {
       "recordId": "src-e289d9dbfa034198",
@@ -11390,7 +11395,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:06:42.580Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:06:48.550Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

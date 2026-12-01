@@ -503,6 +503,18 @@
       "lastCheckedAt": "2026-12-01T22:06:18.680Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fbd60640d16d45ea",
+      "localityId": "chur",
+      "name": "Historische Stadtpläne",
+      "canonicalUrl": "https://www.chur.ch/geschichtechur/65677",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T22:06:48.550Z",
+      "lastCheckedAt": "2026-12-01T22:06:48.550Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
