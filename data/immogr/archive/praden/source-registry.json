@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-01T21:24:41.965Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-62933920c5321593",
+      "localityId": "praden",
+      "name": "Pro Tschiertschen-Praden publications",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T21:26:03.623Z",
+      "lastCheckedAt": "2026-12-01T21:26:03.623Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
