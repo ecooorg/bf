@@ -6223,13 +6223,12 @@
       "url": "https://www.chur.ch/index.php/friedhof",
       "period": "Discovered as a linked public archive/document from Publikationen",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.chur.ch/index.php/publikationen",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-01T23:28:20.978Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-01T23:38:49.471Z",
       "lastError": "The operation was aborted due to timeout",
-      "nextAttemptAt": "2026-12-01T23:38:29.984Z",
       "failureClass": "transient"
     },
     {
@@ -51208,7 +51207,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:38:39.871Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:38:49.471Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
