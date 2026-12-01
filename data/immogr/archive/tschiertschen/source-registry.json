@@ -1051,6 +1051,18 @@
       "lastCheckedAt": "2026-12-01T18:06:19.233Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6d39466599803426",
+      "localityId": "tschiertschen",
+      "name": "Tschiertschen village history PDF (2017 edition)",
+      "canonicalUrl": "https://www.tschiertschen-praden.ch/wp-content/uploads/2017/05/Geschichte_Tschiertschen.pdf",
+      "canonicalDomain": "www.tschiertschen-praden.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-01T18:18:59.126Z",
+      "lastCheckedAt": "2026-12-01T18:18:59.126Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

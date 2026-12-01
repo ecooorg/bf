@@ -472,9 +472,15 @@
       "title": "Tschiertschen village history PDF (2017 edition)",
       "url": "https://www.tschiertschen-praden.ch/wp-content/uploads/2017/05/Geschichte_Tschiertschen.pdf",
       "period": "Municipal history covering settlement, Walser migration, early tourism, pensions, hotels and local development.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-6d39466599803426",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T18:18:59.126Z",
+      "finalUrl": "https://www.tschiertschen-praden.ch/wp-content/uploads/2017/05/Geschichte_Tschiertschen.pdf",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T18:18:59.126Z"
     },
     {
       "recordId": "tschiertschen-extra-02-hotel-pension-j-ger-advertisement-in-swiss-alpine-cl",
