@@ -7687,10 +7687,15 @@
       "title": "L'aide sociale : la revue spécialisée de la CSIAS Neu Zuletzt ergänzt 06.10.2026 2025-ff.",
       "url": "https://www.e-periodica.ch/journals/aid-001",
       "period": "Discovered as a linked public archive/document from Alle Zeitschriften",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals"
+      "discoveredFrom": "https://www.e-periodica.ch/journals",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:48:52.281Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/aid-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:48:52.281Z"
     },
     {
       "recordId": "src-25cf3dee55ee92eb",
@@ -26559,6 +26564,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/journals/wel-005"
+    },
+    {
+      "recordId": "src-79f8765ade9a7bd5",
+      "sourceId": "src-79f8765ade9a7bd5",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/aid-001?lang=de",
+      "period": "Discovered as a linked public archive/document from L'aide sociale : la revue spécialisée de la CSIAS Neu Zuletzt ergänzt 06.10.2026 2025-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/aid-001"
+    },
+    {
+      "recordId": "src-360d226c5d1ad38d",
+      "sourceId": "src-360d226c5d1ad38d",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/aid-001?lang=fr",
+      "period": "Discovered as a linked public archive/document from L'aide sociale : la revue spécialisée de la CSIAS Neu Zuletzt ergänzt 06.10.2026 2025-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/aid-001"
+    },
+    {
+      "recordId": "src-ea1def8dd2de3d05",
+      "sourceId": "src-ea1def8dd2de3d05",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/aid-001?lang=en",
+      "period": "Discovered as a linked public archive/document from L'aide sociale : la revue spécialisée de la CSIAS Neu Zuletzt ergänzt 06.10.2026 2025-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/aid-001"
+    },
+    {
+      "recordId": "src-ea016382828ef770",
+      "sourceId": "src-ea016382828ef770",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Die Sozialhilfe : das Fachmagazin der SKOS",
+      "url": "https://www.e-periodica.ch/digbib/volumes?UID=zes-004",
+      "period": "Discovered as a linked public archive/document from L'aide sociale : la revue spécialisée de la CSIAS Neu Zuletzt ergänzt 06.10.2026 2025-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/aid-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -26579,7 +26636,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T22:48:46.374Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T22:48:52.281Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
