@@ -239,6 +239,18 @@
       "lastCheckedAt": "2026-12-01T21:49:42.344Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-be41873d078ccf03",
+      "localityId": "praden",
+      "name": "Geschichte",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/category/geschichte",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T21:50:19.733Z",
+      "lastCheckedAt": "2026-12-01T21:50:19.733Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
