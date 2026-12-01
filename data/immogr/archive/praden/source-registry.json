@@ -1739,6 +1739,18 @@
       "lastCheckedAt": "2026-12-01T23:30:17.271Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-02f6b0c71082fd5f",
+      "localityId": "praden",
+      "name": "[s.n.] 6",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:author=%5Bs.n.%5D",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:31:00.976Z",
+      "lastCheckedAt": "2026-12-01T23:31:00.976Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
