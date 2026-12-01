@@ -2403,10 +2403,15 @@
       "title": "Geschichte",
       "url": "https://www.chur.ch/index.php/geschichtechur",
       "period": "Discovered as a linked public archive/document from Stadtarchiv Chur institutional page",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/abteilungen/9107"
+      "discoveredFrom": "https://www.chur.ch/index.php/abteilungen/9107",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:49:57.685Z",
+      "finalUrl": "https://www.chur.ch/index.php/geschichtechur",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:49:57.685Z"
     },
     {
       "recordId": "src-7999f1b7030f3cda",
@@ -7621,7 +7626,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T21:49:49.876Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T21:49:57.685Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
