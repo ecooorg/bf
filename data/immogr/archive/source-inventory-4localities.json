@@ -934,9 +934,13 @@
       "title": "FN XII 18/24 Nr. 05240 Tschiertschen stables and houses along street (1908)",
       "url": "https://portacultura.gr.ch/api/records/9f1d48820f214f55ab8560eedd049464/export/",
       "period": "State Archive glass negative by Christian and Hans Leonhard Meisser; stables and houses along a street; freely viewable, digital use copy.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:25:58.036Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-027",
@@ -2523,7 +2527,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:25:50.440Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:25:58.036Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }
