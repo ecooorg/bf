@@ -695,6 +695,18 @@
       "lastCheckedAt": "2026-12-01T22:27:00.571Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-36e2005e7b1afda2",
+      "localityId": "passugg",
+      "name": "Technik 218",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:27:38.083Z",
+      "lastCheckedAt": "2026-12-01T22:27:38.083Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
