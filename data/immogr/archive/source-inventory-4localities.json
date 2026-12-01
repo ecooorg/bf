@@ -249,9 +249,15 @@
       "title": "Former municipal history / merger page",
       "url": "https://tschiertschen-praden.ch/portrait/geschichte/",
       "period": "Links locality histories and notes 2009–2025 governance transition; full downloads pending.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-091fc5f292a8b4aa",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:24:41.965Z",
+      "finalUrl": "https://tschiertschen-praden.ch/portrait/geschichte/",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:24:41.965Z"
     },
     {
       "recordId": "praden-0",
@@ -2459,6 +2465,32 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.chur.ch/geschichtechur"
+    },
+    {
+      "recordId": "src-0c67984e7eda49eb",
+      "sourceId": "src-0c67984e7eda49eb",
+      "locality": "praden",
+      "family": "public_documents_and_maps",
+      "title": "Fraktion Praden als PDF",
+      "url": "https://tschiertschen-praden.ch/wp-content/uploads/2017/11/Geschichte_Praden.pdf",
+      "period": "Discovered as a linked public archive/document from Former municipal history / merger page",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://tschiertschen-praden.ch/portrait/geschichte/"
+    },
+    {
+      "recordId": "src-23b24c48702d0ab4",
+      "sourceId": "src-23b24c48702d0ab4",
+      "locality": "praden",
+      "family": "public_documents_and_maps",
+      "title": "Fraktion Tschiertschen als PDF",
+      "url": "https://tschiertschen-praden.ch/wp-content/uploads/2017/05/Geschichte_Tschiertschen.pdf",
+      "period": "Discovered as a linked public archive/document from Former municipal history / merger page",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://tschiertschen-praden.ch/portrait/geschichte/"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -2479,7 +2511,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:24:36.986Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:24:41.965Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }

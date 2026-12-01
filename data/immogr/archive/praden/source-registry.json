@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-01T21:24:14.893Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-091fc5f292a8b4aa",
+      "localityId": "praden",
+      "name": "Former municipal history / merger page",
+      "canonicalUrl": "https://tschiertschen-praden.ch/portrait/geschichte/",
+      "canonicalDomain": "tschiertschen-praden.ch",
+      "sourceFamily": "public_documents_and_maps",
+      "firstSeenAt": "2026-12-01T21:24:41.965Z",
+      "lastCheckedAt": "2026-12-01T21:24:41.965Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
