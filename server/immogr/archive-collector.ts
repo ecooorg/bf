@@ -9,9 +9,13 @@ const BUDGET_PATH = 'data/immogr/archive/storage-budget-4localities.json';
 const LOCALITIES = ['tschiertschen', 'praden', 'passugg', 'chur'] as const;
 const MAX_RESPONSE_BYTES = 15 * 1024 * 1024;
 const MAX_TEXT_CHARS = 100_000;
+const MAX_UNLICENSED_EXTRACT_CHARS = 6_000;
+const ARCHIVE_BATCH_SIZE = 10;
+const ARCHIVE_BATCH_BUDGET_MS = 180_000;
 const MAX_PDF_PAGES = 250;
 const MAX_TOTAL_BYTES = 500_000_000;
 let cycleInFlight = false;
+let batchInFlight = false;
 
 type Lead = { recordId:string; locality:string; family:string; title:string; url:string; period?:string; discoveryStatus?:string; fullCaptureStatus?:string; rightsReview?:string; attempts?:number; [key:string]:unknown };
 export function mayStoreArchiveOriginal(rightsReview:string|undefined):boolean {
@@ -22,11 +26,12 @@ export function mayStoreArchiveOriginal(rightsReview:string|undefined):boolean {
 }
 function updateByteLength(value:any):number {return typeof value==='string'?Buffer.byteLength(value,'utf8'):Buffer.from(String(value?.base64||''),'base64').byteLength;}
 export function archiveLocalityPriority(id:string):number { const i=LOCALITIES.indexOf(id as typeof LOCALITIES[number]); return i<0?999:i; }
-export function selectNextArchiveLead(records:Lead[]):Lead|null {
-  for (const locality of LOCALITIES) {
+export function selectNextArchiveLead(records:Lead[],cursorLocality?:string):Lead|null {
+  const start=LOCALITIES.indexOf(cursorLocality as typeof LOCALITIES[number]);
+  for(let offset=1;offset<=LOCALITIES.length;offset++){
+    const locality=LOCALITIES[(Math.max(-1,start)+offset)%LOCALITIES.length];
     const lead=records.find(x=>x.locality===locality && (x.fullCaptureStatus==='pending' || !x.fullCaptureStatus));
-    if (lead) return lead;
-    if (records.some(x=>x.locality===locality && (x.fullCaptureStatus==='pending' || !x.fullCaptureStatus))) return null;
+    if(lead)return lead;
   }
   return null;
 }
@@ -46,9 +51,9 @@ export function extractIIIFManifest(manifest:any):{title:string;text:string;page
   return {title,text,pageCount:canvases.length,links};
 }
 export function decodeArchiveHtmlAttribute(value:string):string{return value.replace(/&amp;/gi,'&').replace(/&#0*38;/gi,'&').replace(/&#x0*26;/gi,'&');}
-export function normalizeArchiveDiscoveredLinks(links:Array<{url:string;label:string}>,baseUrl:string):Array<{url:string;label:string}> {
-  const seen=new Set<string>();const result:Array<{url:string;label:string}>=[];
-  for(const link of links||[]){try{const target=new URL(decodeArchiveHtmlAttribute(link.url),baseUrl);target.hash='';const url=target.toString();if(!seen.has(url)){seen.add(url);result.push({url,label:link.label||url});}}catch{}}
+export function normalizeArchiveDiscoveredLinks(links:Array<{url:string;label:string;rightsReview?:string}>,baseUrl:string):Array<{url:string;label:string;rightsReview?:string}> {
+  const seen=new Set<string>();const result:Array<{url:string;label:string;rightsReview?:string}>[]=[];
+  for(const link of links||[]){try{const target=new URL(decodeArchiveHtmlAttribute(link.url),baseUrl);target.hash='';const url=target.toString();if(!seen.has(url)){seen.add(url);result.push({url,label:link.label||url,...(link.rightsReview?{rightsReview:link.rightsReview}:{})});}}catch{}}
   return result;
 }
 export function inferArchiveLinkLocality(label:string,url:string,parentLocality:string):string {
@@ -77,7 +82,7 @@ async function apiRequest(path:string,method='GET',body?:unknown):Promise<any>{
   return response.json();
 }
 function decodeBlob(value:any):string{return Buffer.from(String(value.content||''),'base64').toString('utf8');}
-async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;discoveredLinks?:Array<{url:string;label:string}>;originalBase64?:string;originalSha256?:string;originalSizeBytes?:number;originalExtension?:string}>{
+async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;discoveredLinks?:Array<{url:string;label:string;rightsReview?:string}>;originalBase64?:string;originalSha256?:string;originalSizeBytes?:number;originalExtension?:string}>{
   const start=safeUrl(lead.url);
   const requestHeaders={'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public historical source archiving)','Accept':'text/html,application/pdf,application/json;q=0.9,*/*;q=0.5','Accept-Language':'de-CH,de;q=0.9,en;q=0.7'};
   let response=await fetch(start.toString(),{redirect:'follow',headers:requestHeaders,signal:AbortSignal.timeout(9000)});
@@ -86,7 +91,8 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
     if(itemId && /^[0-9]+$/.test(itemId))response=await fetch(new URL('/i3f/v20/'+itemId+'/manifest',start.origin).toString(),{redirect:'follow',headers:requestHeaders,signal:AbortSignal.timeout(9000)});
   }
   const final=safeUrl(response.url||start.toString());
-  if(final.hostname!==start.hostname && !final.hostname.endsWith('.'+start.hostname))throw new Error('CROSS_HOST_REDIRECT_BLOCKED');
+  const allowedWikimediaRedirect=start.hostname==='commons.wikimedia.org'&&final.hostname==='upload.wikimedia.org';
+  if(final.hostname!==start.hostname && !final.hostname.endsWith('.'+start.hostname) && !allowedWikimediaRedirect)throw new Error('CROSS_HOST_REDIRECT_BLOCKED');
   if(!response.ok)throw new Error('SOURCE_HTTP_'+response.status);
   const type=(response.headers.get('content-type')||'').toLowerCase();
   const length=Number(response.headers.get('content-length')||0);
@@ -95,13 +101,29 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
   if(bytes.byteLength>MAX_RESPONSE_BYTES)throw new Error('SOURCE_TOO_LARGE');
   if(type.includes('json')){
     try{
-      const manifest=JSON.parse(new TextDecoder().decode(bytes));
-      if(Array.isArray(manifest?.sequences)){
-        const extracted=extractIIIFManifest(manifest);
+      const json=JSON.parse(new TextDecoder().decode(bytes));
+      if(Array.isArray(json?.sequences)){
+        const extracted=extractIIIFManifest(json);
         return {status:'captured_text',title:extracted.title,text:extracted.text.slice(0,MAX_TEXT_CHARS),contentType:type,pageCount:extracted.pageCount,finalUrl:final.toString(),discoveredLinks:extracted.links};
       }
+      const links:Array<{url:string;label:string;rightsReview?:string}>=[];const lines=[lead.title];
+      const continuation=json?.continue;
+      if(continuation&&typeof continuation==='object'){const next=new URL(final.toString());for(const [k,v] of Object.entries(continuation))next.searchParams.set(k,String(v));links.push({url:next.toString(),label:'Search pagination continuation'});}
+      // Wikimedia Commons API: retain source page, direct original only when its record declares an open reuse licence.
+      if(json?.query?.pages){for(const page of Object.values(json.query.pages) as any[]){const info=page?.imageinfo?.[0]||{};const meta=info.extmetadata||{};const lic=String(meta.LicenseShortName?.value||meta.UsageTerms?.value||meta.License?.value||'').replace(/<[^>]+>/g,' ').trim();const title=String(page.title||lead.title);const description=String(meta.ImageDescription?.value||meta.ObjectName?.value||'').replace(/<[^>]+>/g,' ').trim().slice(0,1200);lines.push(title+(lic?' | licence: '+lic:'')+(description?' | '+description:''));if(info.descriptionurl)links.push({url:info.descriptionurl,label:title+(lic?' | '+lic:'')+(description?' | '+description:''),...(lic?{rightsReview:lic}:{})});if(info.url&&mayStoreArchiveOriginal(lic))links.push({url:info.url,label:'Original image: '+title,rightsReview:lic});}}
+      // Wikipedia API search results.
+      else if(Array.isArray(json?.query?.search)){for(const item of json.query.search){const title=String(item.title||'');const snippet=String(item.snippet||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();if(title){links.push({url:new URL('/wiki/'+encodeURIComponent(title.replace(/ /g,'_')),final.origin).toString(),label:'Wikipedia: '+title});lines.push(title+(snippet?' | '+snippet:''));}}}
+      // Wikidata entity search.
+      else if(Array.isArray(json?.search)){for(const item of json.search){const id=String(item.id||'');const label=String(item.label||item.description||id);if(/^Q\\d+$/.test(id)){links.push({url:'https://www.wikidata.org/wiki/'+id,label:'Wikidata: '+label});lines.push(id+' | '+label+' | '+String(item.description||''));}}}
+      // Internet Archive advanced-search results.
+      else if(Array.isArray(json?.response?.docs)){for(const item of json.response.docs){const id=String(item.identifier||'');const title=String(item.title||id);if(id){links.push({url:'https://archive.org/details/'+encodeURIComponent(id),label:'Internet Archive: '+title});lines.push(title+' | '+id+' | '+String(item.date||'')+' | '+String(item.mediatype||''));}}}
+      // Google Books search.
+      else if(Array.isArray(json?.items)){for(const item of json.items){const id=String(item.id||'');const info=item.volumeInfo||{};const title=String(info.title||id);if(id){links.push({url:'https://books.google.com/books?id='+encodeURIComponent(id),label:'Book catalogue: '+title});lines.push(title+' | '+String(info.authors||'')+' | '+String(info.publishedDate||'')+' | '+String(info.description||'').slice(0,500));}}}
+      // Wayback CDX rows (header row followed by snapshot records).
+      else if(Array.isArray(json)&&json.length>1&&Array.isArray(json[0])){for(const row of json.slice(1)){if(row.length>=3&&/^\\d{14}$/.test(String(row[1]))&&/^https?:\\/\\//.test(String(row[2]))){links.push({url:'https://web.archive.org/web/'+row[1]+'/'+row[2],label:'Wayback snapshot '+row[1]+' '+row[2]});}}}
+      const normalized=normalizeArchiveDiscoveredLinks(links,final.toString()).slice(0,100);
+      return {status:lines.length>1?'captured_text':'metadata_only',title:lead.title,text:lines.join('\\n').slice(0,MAX_TEXT_CHARS),contentType:type,finalUrl:final.toString(),reason:lines.length>1?undefined:'JSON_SEARCH_NO_RESULTS',discoveredLinks:normalized};
     }catch(error){throw new Error('JSON_METADATA_PARSE_FAILED:'+String((error as Error)?.message||error).slice(0,100));}
-    return {status:'metadata_only',title:lead.title,text:'',contentType:type,finalUrl:final.toString(),reason:'UNSUPPORTED_JSON_METADATA'};
   }
   if(type.includes('pdf') || final.pathname.toLowerCase().endsWith('.pdf') || (bytes[0]===0x25&&bytes[1]===0x50&&bytes[2]===0x44&&bytes[3]===0x46)){
     const pdf=await getDocumentProxy(bytes,{maxImageSize:16000000});
@@ -110,20 +132,18 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
     const text=String(extracted.text||'').replace(/\u0000/g,'').trim();
     if(text.length<80)return {status:'manual_review',title:lead.title,text:'',contentType:'application/pdf',pageCount:pdf.numPages,finalUrl:final.toString(),reason:'PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED',...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:'pdf'}:{})};
     const linkResult=await extractLinks(pdf).catch(()=>({links:[]} as any));
-    return {status:'captured_text',title:lead.title,text:text.slice(0,MAX_TEXT_CHARS),contentType:'application/pdf',pageCount:pdf.numPages,finalUrl:final.toString(),discoveredLinks:(linkResult.links||[]).flat().filter((u:string)=>/^https:\/\//i.test(u)).map((url:string)=>({url,label:'PDF embedded link'})).slice(0,20),...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:'pdf'}:{})};
+    return {status:'captured_text',title:lead.title,text:text.slice(0,mayStoreArchiveOriginal(lead.rightsReview)?MAX_TEXT_CHARS:MAX_UNLICENSED_EXTRACT_CHARS),contentType:'application/pdf',pageCount:pdf.numPages,finalUrl:final.toString(),discoveredLinks:(linkResult.links||[]).flat().filter((u:string)=>/^https:\/\//i.test(u)).map((url:string)=>({url,label:'PDF embedded link'})).slice(0,20),...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:'pdf'}:{})};
   }
   if(!type.includes('html') && !type.startsWith('text/'))return {status:'metadata_only',title:lead.title,text:'',contentType:type||'unknown',finalUrl:final.toString(),reason:'NON_TEXT_SOURCE',...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:type.includes('jpeg')||type.includes('jpg')?'jpg':type.includes('png')?'png':type.includes('tiff')?'tif':type.includes('webp')?'webp':type.includes('gif')?'gif':'bin'}:{})};
   const html=new TextDecoder().decode(bytes);
   if(/captcha|access denied|robot check|verify you are human/i.test(html.slice(0,50000)))throw new Error('ACCESS_CHALLENGE');
   const parsed=extractArchiveHtml(html);
-  return {status:parsed.text.length>60?'captured_text':'metadata_only',title:parsed.title||lead.title,text:parsed.text.slice(0,MAX_TEXT_CHARS),contentType:type||'text/html',finalUrl:final.toString(),reason:parsed.text.length>60?undefined:'NO_SUBSTANTIVE_TEXT',discoveredLinks:normalizeArchiveDiscoveredLinks(parsed.links,final.toString()).slice(0,100)};
+  return {status:parsed.text.length>60?'captured_text':'metadata_only',title:parsed.title||lead.title,text:parsed.text.slice(0,mayStoreArchiveOriginal(lead.rightsReview)?MAX_TEXT_CHARS:MAX_UNLICENSED_EXTRACT_CHARS),contentType:type||'text/html',finalUrl:final.toString(),reason:parsed.text.length>60?undefined:'NO_SUBSTANTIVE_TEXT',discoveredLinks:normalizeArchiveDiscoveredLinks(parsed.links,final.toString()).slice(0,100)};
 }
 function jsonl(rows:any[]):string{return rows.length?rows.map(x=>JSON.stringify(x)).join('\n')+'\n':'';}
 function parseJsonl(value:string):any[]{return value.split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line));}
 function emptyManifest(id:string,name:string,now:string):any{return {schemaVersion:1,archiveType:'immogr-locality-historical-archive',localityId:id,localityName:name,canton:'GR',researchPeriod:{from:id==='tschiertschen'?2006:2006,to:2026},createdAt:now,updatedAt:now,status:'collecting',sourceFamilies:[],totals:{sources:0,documents:0,pages:0,entries:0,propertyRecords:0},completeness:{assessedAt:null,complete:false,unresolvedFamilies:['source_discovery','historical_catalogues','municipal_archives','museum_and_photo_collections','newspapers_and_classifieds','wayback_snapshots','common_crawl'],notes:['Automated source-only collection is in progress; property extraction is disabled.']}};}
-export async function runArchiveCollectionCycle():Promise<Record<string,unknown>>{
-  if(cycleInFlight)return {status:'skipped',reason:'cycle_already_in_flight'};
-  cycleInFlight=true;
+async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>{
   try{
     if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
     const ref=await apiRequest('/git/ref/heads/main');
@@ -137,7 +157,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
     const readText=async(path:string,fallback:string)=>{const item:any=blobs.get(path);if(!item)return fallback;return decodeBlob(await apiRequest('/git/blobs/'+item.sha));};
     const inventory=JSON.parse(await readText(INVENTORY_PATH,'{}'));
     const records:Lead[]=Array.isArray(inventory.records)?inventory.records:[];
-    const lead=selectNextArchiveLead(records);
+    const lead=selectNextArchiveLead(records,String(inventory.collectionCursorLocality||''));
     if(!lead)return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};
     const locality=String(lead.locality);
     const now=new Date().toISOString();
@@ -151,6 +171,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
       lead.fullCaptureStatus=permanent||attempts>=3?'manual_review':'pending';
       lead.failureClass=permanent?'access_restricted_or_not_found':'transient';
       lead.discoveryStatus='capture_attempted';
+      inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
       const changed=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:lead.url});
       return {status:'source_error',locality,sourceId,attempts,reason:lead.lastError,commitSha:changed.commitSha};
     }
@@ -181,7 +202,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
     if(family){family.sourceCount=sourceRows.filter((s:any)=>s.sourceFamily===lead.family).length;family.documentCount=docs.filter((d:any)=>d.sourceFamily===lead.family).length;family.status='partially_collected';}
     else fam.push({id:lead.family,label:lead.family,priority:1,status:'partially_collected',sourceCount:1,documentCount:1});
     manifest.sourceFamilies=fam;
-    lead.sourceId=sourceId;lead.attempts=0;delete lead.lastError;delete lead.failureClass;lead.lastAttemptAt=now;lead.finalUrl=capture.finalUrl;lead.fullCaptureStatus=capture.status;lead.captureReason=capture.reason||null;lead.capturedAt=now;lead.discoveryStatus='captured';
+    lead.sourceId=sourceId;lead.attempts=0;delete lead.lastError;delete lead.failureClass;lead.lastAttemptAt=now;lead.finalUrl=capture.finalUrl;lead.fullCaptureStatus=capture.status;lead.captureReason=capture.reason||null;lead.capturedAt=now;lead.discoveryStatus='captured';inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
     const stripSlash=(value:string)=>value.endsWith('/')?value.slice(0,-1):value;
     const canonicalLink=(value:string)=>{try{const u=new URL(decodeArchiveHtmlAttribute(value));u.hash='';return stripSlash(u.toString());}catch{return value;}};
     const knownUrls=new Set(records.map(r=>canonicalLink(r.url)));
@@ -191,7 +212,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
       const u=safeUrl(link.url);
       const sameHost=u.hostname===parentHost||u.hostname.endsWith('.'+parentHost);
       const hint=(link.label+' '+u.pathname+' '+u.search).toLowerCase();
-      const archiveHint=/(archiv|geschichte|chronik|brosch|katalog|karte|foto|bild|image|iiif|canvas|scan|museum|dokument|prospekt|tourismus|ortsnamen|publikation)/i.test(hint)||hint.includes('.pdf');
+      const archiveHint=/(archiv|geschichte|chronik|brosch|katalog|karte|foto|bild|image|iiif|canvas|scan|museum|dokument|prospekt|tourismus|ortsnamen|publikation|wikipedia|wikidata|search|newspaper|periodical|collection|snapshot|book)/i.test(hint)||hint.includes('.pdf');
       const localHint=/(tschiertschen|praden|passugg|chur)/i.test(hint);
       const excluded=/(booking|airbnb|vrbo|ferienwohnung|ferienhaus|unterkunft)/i.test(hint)||hint.includes('/ukv/house');
       const key=stripSlash(u.toString());
@@ -202,7 +223,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
       knownUrls.add(stripSlash(url));
       const childLocality=inferArchiveLinkLocality(link.label,url,locality);
       const childFamily=childLocality===locality?lead.family:'historical_local_history';
-      records.push({recordId:stableArchiveId(url),sourceId:stableArchiveId(url),locality:childLocality,family:childFamily,title:link.label||url,url,period:'Discovered as a linked public archive/document from '+lead.title,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:lead.rightsReview||'pending',discoveredFrom:lead.url});
+      records.push({recordId:stableArchiveId(url),sourceId:stableArchiveId(url),locality:childLocality,family:childFamily,title:link.label||url,url,period:'Discovered as a linked public archive/document from '+lead.title,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:link.rightsReview||lead.rightsReview||'pending',discoveredFrom:lead.url});
     }
     const updates:Record<string,any>={[docPath]:jsonl(docs),[registryPath]:JSON.stringify({sources:sourceRows},null,2)+'\n',[manifestPath]:JSON.stringify(manifest,null,2)+'\n'};
     if(textPath)updates[textPath]=capture.text;
@@ -210,7 +231,21 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
     const result=await persistArchiveChanges({parentSha,entries,inventory,updates,now,leadUrl:lead.url});
     return {status:'captured',locality,sourceId,title:lead.title,captureStatus:capture.status,contentType:capture.contentType,textChars:capture.text.length,pageCount:capture.pageCount||0,commitSha:result.commitSha,archiveBytes:result.archiveBytes};
   }catch(error){console.error('[ImmoGRArchive] cycle failed',String((error as Error)?.message||error).slice(0,220));return {status:'error',reason:String((error as Error)?.message||error).slice(0,220)};}
-  finally{cycleInFlight=false;}
+}
+export async function runArchiveCollectionCycle():Promise<Record<string,unknown>>{
+  if(batchInFlight)return {status:'skipped',reason:'batch_already_in_flight'};
+  batchInFlight=true;const started=Date.now();const results:Record<string,unknown>[]=[];
+  try{
+    for(let i=0;i<ARCHIVE_BATCH_SIZE&&Date.now()-started<ARCHIVE_BATCH_BUDGET_MS;i++){
+      const result=await runArchiveCollectionSingleCycle();results.push(result);
+      const status=String(result.status||'');
+      if(status==='idle'||status==='blocked'||status==='error'||status==='skipped')break;
+    }
+    const captured=results.filter(x=>x.status==='captured').length;
+    const errors=results.filter(x=>x.status==='source_error'||x.status==='error').length;
+    const byLocality:Record<string,number>={};for(const row of results){const loc=String(row.locality||'');if(loc&&row.status==='captured')byLocality[loc]=(byLocality[loc]||0)+1;}
+    return {status:results.length?'batch_completed':'idle',processed:results.length,captured,errors,byLocality,durationMs:Date.now()-started,results};
+  }finally{batchInFlight=false;}
 }
 function isFourLocalityArchivePath(path:string):boolean {return path.startsWith('data/immogr/archive/tschiertschen/')||path.startsWith('data/immogr/archive/praden/')||path.startsWith('data/immogr/archive/passugg/')||path.startsWith('data/immogr/archive/chur/');}
 export function mergeArchiveRecords(base:any[],incoming:any[],keyFields:string[]):any[] {
