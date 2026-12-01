@@ -5313,10 +5313,15 @@
       "title": "Research catalogue: Waldaufseher und Waldfrevler in Chur zwischen 1750 und 1840 Durch die Analyse von interaktiven Konfliktfeldern zum besseren Verständnis des vorindustriellen Waldes | Forest wardens and forest offenders in Chur between 1750 and 1840. This analysis of interactive fields of conflict seeks to arrive at a better understanding of pre-industrial forests",
       "url": "https://openalex.org/W2067749344",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:54:47.175Z",
+      "finalUrl": "https://openalex.org/works/W2067749344",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-01T22:54:47.175Z"
     },
     {
       "recordId": "src-79b2ac3b8b7979d2",
@@ -30267,7 +30272,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:54:37.582Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:54:47.175Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
