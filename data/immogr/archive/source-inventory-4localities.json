@@ -7526,10 +7526,15 @@
       "title": "Die Berner Woche in Wort und Bild : ein Blatt für heimatliche Art und Kunst Neu Zuletzt ergänzt 30.11.2026 1911-1937",
       "url": "https://www.e-periodica.ch/journals/bwo-001",
       "period": "Discovered as a linked public archive/document from Alle Zeitschriften",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals"
+      "discoveredFrom": "https://www.e-periodica.ch/journals",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:41:24.681Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/bwo-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:41:24.681Z"
     },
     {
       "recordId": "src-b1ad2b961c0de746",
@@ -24455,6 +24460,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=journal"
+    },
+    {
+      "recordId": "src-8cce4d3e07985c53",
+      "sourceId": "src-8cce4d3e07985c53",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/bwo-001?lang=de",
+      "period": "Discovered as a linked public archive/document from Die Berner Woche in Wort und Bild : ein Blatt für heimatliche Art und Kunst Neu Zuletzt ergänzt 30.11.2026 1911-1937",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-001"
+    },
+    {
+      "recordId": "src-39fd7100b2727105",
+      "sourceId": "src-39fd7100b2727105",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/bwo-001?lang=fr",
+      "period": "Discovered as a linked public archive/document from Die Berner Woche in Wort und Bild : ein Blatt für heimatliche Art und Kunst Neu Zuletzt ergänzt 30.11.2026 1911-1937",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-001"
+    },
+    {
+      "recordId": "src-cd13384949536b23",
+      "sourceId": "src-cd13384949536b23",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/bwo-001?lang=en",
+      "period": "Discovered as a linked public archive/document from Die Berner Woche in Wort und Bild : ein Blatt für heimatliche Art und Kunst Neu Zuletzt ergänzt 30.11.2026 1911-1937",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -24475,7 +24519,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T22:41:15.876Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T22:41:24.681Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

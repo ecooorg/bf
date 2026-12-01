@@ -923,6 +923,18 @@
       "lastCheckedAt": "2026-12-01T22:40:30.883Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e9f9a1842f046f40",
+      "localityId": "passugg",
+      "name": "Die Berner Woche in Wort und Bild : ein Blatt für heimatliche Art und Kunst Neu Zuletzt ergänzt 30.11.2026 1911-1937",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/bwo-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:41:24.681Z",
+      "lastCheckedAt": "2026-12-01T22:41:24.681Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
