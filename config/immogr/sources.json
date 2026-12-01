@@ -743,5 +743,8 @@
     "homepageFallback": true,
     "localityKeysUseCanonicalIds": true,
     "notes": "Configured locality-specific and regional search pages are queued before homepage and sitemap fallbacks. Do not invent query parameters or claim an unverified route is locality-filtered."
-  }
+  },
+  "status": "LEGACY_SOURCE_REGISTRY_NOT_CURRENT_RESEARCH_AUTHORITY",
+  "description": "Historical registry from the former portal/aggregator-oriented search pipeline. Not a current source-priority plan or complete research inventory. Current research follows docs/IMMOGR_MISSION_AND_METHOD.md. Reuse requires explicit review; source entries are supporting candidates only.",
+  "currentResearchAuthority": "docs/IMMOGR_MISSION_AND_METHOD.md"
 }
