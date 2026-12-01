@@ -1,3 +1,5 @@
+> **Current ImmoGR acceptance authority — D-IMMOGR-049:** ImmoGR is accepted by its ability to discover historically rented independent residential units, fully process historical local catalogues, and identify owners/landlords and public direct contacts. See `IMMOGR_MISSION_AND_METHOD.md`, `IMMOGR_ACCEPTANCE_CRITERIA.md`, and `IMMOGR_QUALITY_STANDARD.md`. Older ImmoFinder/C131/portal-search verification notes are not current acceptance criteria or evidence of owner-prospect quality.
+
 > **Archived property-search verification notes:** The ImmoFinder run evidence and C131 contracts that previously appeared at the top of this file describe a retired system. They are retained only in Git history and must not be executed, used as current acceptance criteria, or treated as ImmoGR evidence. Current property-search acceptance is defined exclusively by `IMMOGR_QUALITY_STANDARD.md` and `IMMOGR_ACCEPTANCE_CRITERIA.md`.
 
 ## P124.35 — Universal conversational retrieval regression corpus
