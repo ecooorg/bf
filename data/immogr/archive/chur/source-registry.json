@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-01T21:12:50.333Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3c02d165b9c4479f",
+      "localityId": "chur",
+      "name": "City archive holdings overview PDF",
+      "canonicalUrl": "https://www.chur.ch/_doc/4076338",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "public_documents_and_maps",
+      "firstSeenAt": "2026-12-01T21:22:36.945Z",
+      "lastCheckedAt": "2026-12-01T21:22:36.945Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

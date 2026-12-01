@@ -398,9 +398,15 @@
       "title": "City archive holdings overview PDF",
       "url": "https://www.chur.ch/_doc/4076338",
       "period": "Find aid lists records incl. residents/foreigners registers 1820–1920, maps, tax books, administrative and print records.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-3c02d165b9c4479f",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:22:36.945Z",
+      "finalUrl": "https://www.chur.ch/_docn/4076338/Uebersicht_Historisches_Archiv_Verwaltungsakten_2022.pdf",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:22:36.945Z"
     },
     {
       "recordId": "chur-0",
@@ -2339,7 +2345,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T21:22:30.674Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T21:22:36.945Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }
