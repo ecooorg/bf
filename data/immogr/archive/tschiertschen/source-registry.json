@@ -1,6 +1,4 @@
 {
-  "schemaVersion": 1,
-  "localityId": "tschiertschen",
   "sources": [
     {
       "sourceId": "src-tsch-2015-accommodation",
@@ -665,6 +663,18 @@
       "status": "metadata_only",
       "rightsStatus": "Metadata and brief summary only; publication copyright/access terms pending",
       "notes": "1933 bibliography records Jean de Tscharner, Verfassung der Gemeinde Tschiertschen, Chur 1929; a lead to an earlier municipal constitutional document whose original copy remains to be located."
+    },
+    {
+      "sourceId": "src-73e735b353fd15d1",
+      "localityId": "tschiertschen",
+      "name": "Nossaistorgia 1944 aerial view with Hotel Pension Jäger",
+      "canonicalUrl": "https://nossaistorgia.ch/documents/01k818s9hkvywthhxedq46j1q7",
+      "canonicalDomain": "nossaistorgia.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T17:18:47.776Z",
+      "lastCheckedAt": "2026-12-01T17:18:47.776Z",
+      "rightsStatus": "pending",
+      "status": "metadata_only"
     }
   ]
 }
