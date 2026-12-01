@@ -1275,10 +1275,14 @@
       "title": "SWA dossier direct PDF: Tschiertschen Hotel Pension Jäger, 1945–46",
       "url": "https://www.e-manuscripta.ch/swa/download/pdf/2556707",
       "period": "Original digitized PDF, 2.79 MB; Public Domain Mark; direct download route to be tested by collector.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Public Domain Mark",
-      "discoveredFrom": "https://www.e-manuscripta.ch/swa/content/titleinfo/2556707"
+      "discoveredFrom": "https://www.e-manuscripta.ch/swa/content/titleinfo/2556707",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:45:49.975Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-tsch-porta-municipal-doc-20c",
@@ -5382,7 +5386,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:45:41.854Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:45:49.975Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
