@@ -1187,6 +1187,18 @@
       "lastCheckedAt": "2026-12-01T22:55:05.371Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-aabbf1794f1669ea",
+      "localityId": "praden",
+      "name": "Künste, Architektur 95",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=arts,%20architecture",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:56:14.473Z",
+      "lastCheckedAt": "2026-12-01T22:56:14.473Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
