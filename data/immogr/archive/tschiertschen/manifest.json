@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T22:04:59.274Z",
+  "updatedAt": "2026-12-01T22:05:54.373Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -221,8 +221,8 @@
       "label": "built heritage history",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 4,
-      "documentCount": 3
+      "sourceCount": 5,
+      "documentCount": 4
     },
     {
       "id": "newspaper_archives",
@@ -314,8 +314,8 @@
     }
   ],
   "totals": {
-    "sources": 103,
-    "documents": 95,
+    "sources": 104,
+    "documents": 96,
     "pages": 34,
     "entries": 237,
     "propertyRecords": 32

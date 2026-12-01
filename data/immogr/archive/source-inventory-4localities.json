@@ -6544,10 +6544,15 @@
       "title": "Digitales Geländemodell (20)",
       "url": "https://gebaeudeaufnahme.ch/tags/85/digitales-gelaendemodell.html",
       "period": "Discovered as a linked public archive/document from The Alpina Mountain Resort Tschiertschen — architectural and tourism history",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
-      "discoveredFrom": "https://gebaeudeaufnahme.ch/news/29/alpina-mountain-resort-tschiertschen.html"
+      "discoveredFrom": "https://gebaeudeaufnahme.ch/news/29/alpina-mountain-resort-tschiertschen.html",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:05:54.373Z",
+      "finalUrl": "https://gebaeudeaufnahme.ch/tags/85/digitales-gelaendemodell.html",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:05:54.373Z"
     },
     {
       "recordId": "src-e19d434de5bb7dac",
@@ -11053,7 +11058,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T22:05:20.472Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T22:05:54.373Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

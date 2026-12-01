@@ -1351,6 +1351,18 @@
       "lastCheckedAt": "2026-12-01T22:04:59.274Z",
       "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ad0330f7180a1f5d",
+      "localityId": "tschiertschen",
+      "name": "Digitales Geländemodell (20)",
+      "canonicalUrl": "https://gebaeudeaufnahme.ch/tags/85/digitales-gelaendemodell.html",
+      "canonicalDomain": "gebaeudeaufnahme.ch",
+      "sourceFamily": "built_heritage_history",
+      "firstSeenAt": "2026-12-01T22:05:54.373Z",
+      "lastCheckedAt": "2026-12-01T22:05:54.373Z",
+      "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
+      "status": "captured_text"
     }
   ]
 }
