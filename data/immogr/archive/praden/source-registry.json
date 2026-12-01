@@ -1223,6 +1223,18 @@
       "lastCheckedAt": "2026-12-01T22:57:23.572Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d50d545463cbf11d",
+      "localityId": "praden",
+      "name": "(Broschüre): Zur Geschichte der Gemeinde Wiesen (S. 34) 25 Valentin Jenny: Praden — Bündner",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bjb-002/1973/15/113",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:58:12.972Z",
+      "lastCheckedAt": "2026-12-01T22:58:12.972Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

@@ -10445,10 +10445,15 @@
       "title": "(Broschüre): Zur Geschichte der Gemeinde Wiesen (S. 34) 25 Valentin Jenny: Praden — Bündner",
       "url": "https://www.e-periodica.ch/view/bjb-002/1973/15/113",
       "period": "Discovered as a linked public archive/document from Deutsch",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=praden"
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=praden",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:58:12.972Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bjb-002/1973/15/113",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:58:12.972Z"
     },
     {
       "recordId": "src-6bfae04446778577",
@@ -32261,6 +32266,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography"
+    },
+    {
+      "recordId": "src-f480e956ffc0c490",
+      "sourceId": "src-f480e956ffc0c490",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bjb-002:1973:15/manifest",
+      "period": "Discovered as a linked public archive/document from (Broschüre): Zur Geschichte der Gemeinde Wiesen (S. 34) 25 Valentin Jenny: Praden — Bündner",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bjb-002/1973/15/113"
+    },
+    {
+      "recordId": "src-d834bc5e8f0d11b1",
+      "sourceId": "src-d834bc5e8f0d11b1",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bjb-002:1973:15::4/manifest",
+      "period": "Discovered as a linked public archive/document from (Broschüre): Zur Geschichte der Gemeinde Wiesen (S. 34) 25 Valentin Jenny: Praden — Bündner",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bjb-002/1973/15/113"
+    },
+    {
+      "recordId": "src-b7984501f8a0c6ab",
+      "sourceId": "src-b7984501f8a0c6ab",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bjb-002:1973:15::9/manifest",
+      "period": "Discovered as a linked public archive/document from (Broschüre): Zur Geschichte der Gemeinde Wiesen (S. 34) 25 Valentin Jenny: Praden — Bündner",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bjb-002/1973/15/113"
+    },
+    {
+      "recordId": "src-c4a8e8eaf00e513c",
+      "sourceId": "src-c4a8e8eaf00e513c",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bjb-002:1973:15::12/manifest",
+      "period": "Discovered as a linked public archive/document from (Broschüre): Zur Geschichte der Gemeinde Wiesen (S. 34) 25 Valentin Jenny: Praden — Bündner",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bjb-002/1973/15/113"
+    },
+    {
+      "recordId": "src-46d7a6957636bf77",
+      "sourceId": "src-46d7a6957636bf77",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bjb-002:1973:15::16/manifest",
+      "period": "Discovered as a linked public archive/document from (Broschüre): Zur Geschichte der Gemeinde Wiesen (S. 34) 25 Valentin Jenny: Praden — Bündner",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bjb-002/1973/15/113"
+    },
+    {
+      "recordId": "src-9b74c7ce833f1f25",
+      "sourceId": "src-9b74c7ce833f1f25",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bjb-002:1973:15::19/manifest",
+      "period": "Discovered as a linked public archive/document from (Broschüre): Zur Geschichte der Gemeinde Wiesen (S. 34) 25 Valentin Jenny: Praden — Bündner",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bjb-002/1973/15/113"
+    },
+    {
+      "recordId": "src-12078fe397d34562",
+      "sourceId": "src-12078fe397d34562",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bjb-002:1973:15::24/manifest",
+      "period": "Discovered as a linked public archive/document from (Broschüre): Zur Geschichte der Gemeinde Wiesen (S. 34) 25 Valentin Jenny: Praden — Bündner",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bjb-002/1973/15/113"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -32281,7 +32377,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T22:58:03.880Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T22:58:12.972Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
