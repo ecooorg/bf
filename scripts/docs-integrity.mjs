@@ -24,7 +24,7 @@ const required = [
   ['docs/DECISIONS.md', ['D-2026-10-30-01', 'D-2026-10-30-02', 'D-2026-10-30-03']],
   ['docs/TEST_MAP.md', ['agents-contract', 'providers-models']],
   ['docs/MODEL_REGISTRY.md', ['Gemini free-key allowlist', 'gemini-3.5-flash-lite']],
-  ['docs/IMMOGR_MISSION_AND_METHOD.md', ['direct-to-owner rental prospecting research system', 'historical local accommodation evidence', 'owner/contact intelligence']],
+  ['docs/IMMOGR_MISSION_AND_METHOD.md', ['direct-to-owner rental prospecting research system', 'historical local accommodation evidence', 'Owner/contact intelligence']],
   ['docs/IMMOGR_PRODUCT_SPECIFICATION.md', ['Potential Landlord Register', 'No current-listing or numeric admission gate']],
   ['docs/IMMOGR_ARCHITECTURE.md', ['Target components', 'Current implementation status must be verified']],
   ['docs/IMMOGR_SOURCE_REGISTRY.md', ['historical accommodation brochures', 'Legacy configuration warning']],
