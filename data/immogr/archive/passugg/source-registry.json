@@ -755,6 +755,18 @@
       "lastCheckedAt": "2026-12-01T22:30:45.188Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4e3a07b8cc34f45a",
+      "localityId": "passugg",
+      "name": "Spatenstich für die Bildungsstätte Fontana Passugg",
+      "canonicalUrl": "https://www.e-periodica.ch/view/son-005/1995/89/158",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:31:19.372Z",
+      "lastCheckedAt": "2026-12-01T22:31:19.372Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
