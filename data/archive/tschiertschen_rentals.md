@@ -1,3 +1,5 @@
+> **ARCHIVED REFERENCE DATA — NOT A SEARCH INPUT.** This historical property list is retained for audit only. Do not read it or use its property names, addresses, contacts, URLs, or descriptions as seeds, hints, enrichment, validation, or discovery targets. Current ImmoGR research must independently discover properties from locality and source families under `docs/IMMOGR_MISSION_AND_METHOD.md`. Post-hoc evaluation requires explicit Owner authorization after results are frozen.
+
 # Обновлённый и перепроверенный реестр объектов аренды в Tschiertschen (7064, Graubünden)
 
 **Актуальность проверки:** 30 ноября 2026 (с учётом реформы почтовых адресов Tschiertschen-Praden 2024 г., актуальных карточек Chur Tourismus и сайтов владельцев).
