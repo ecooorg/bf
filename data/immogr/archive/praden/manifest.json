@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:11:52.408Z",
-  "updatedAt": "2026-12-01T21:39:57.487Z",
+  "updatedAt": "2026-12-01T21:43:16.847Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -33,8 +33,8 @@
       "label": "public_documents_and_maps",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 2,
-      "documentCount": 2
+      "sourceCount": 3,
+      "documentCount": 3
     },
     {
       "id": "wikipedia_discovery",
@@ -86,9 +86,9 @@
     }
   ],
   "totals": {
-    "sources": 12,
-    "documents": 12,
-    "pages": 0,
+    "sources": 13,
+    "documents": 13,
+    "pages": 4,
     "entries": 0,
     "propertyRecords": 0
   },

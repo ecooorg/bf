@@ -143,6 +143,18 @@
       "lastCheckedAt": "2026-12-01T21:39:57.487Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0c67984e7eda49eb",
+      "localityId": "praden",
+      "name": "Fraktion Praden als PDF",
+      "canonicalUrl": "https://tschiertschen-praden.ch/wp-content/uploads/2017/11/Geschichte_Praden.pdf",
+      "canonicalDomain": "tschiertschen-praden.ch",
+      "sourceFamily": "public_documents_and_maps",
+      "firstSeenAt": "2026-12-01T21:43:16.847Z",
+      "lastCheckedAt": "2026-12-01T21:43:16.847Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
