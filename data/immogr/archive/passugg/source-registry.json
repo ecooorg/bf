@@ -1235,6 +1235,18 @@
       "lastCheckedAt": "2026-12-01T23:02:04.073Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d2f51d40f0b97dd0",
+      "localityId": "passugg",
+      "name": "Die Schweiz = Suisse = Svizzera = Switzerland : offizielle Reisezeitschrift der Schweiz. Verkehrszentrale, der Schweizerischen Bundesbahnen, Privatbahnen ... [e",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:journal=swz-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:03:08.373Z",
+      "lastCheckedAt": "2026-12-01T23:03:08.373Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
