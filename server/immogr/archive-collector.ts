@@ -291,7 +291,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
     return {status:results.length?'batch_completed':'idle',processed:results.length,captured,errors,byLocality,durationMs:Date.now()-started,results};
   }finally{batchInFlight=false;}
 }
-function isFourLocalityArchivePath(path:string):boolean {return path.startsWith('data/immogr/archive/tschiertschen/')||path.startsWith('data/immogr/archive/praden/')||path.startsWith('data/immogr/archive/passugg/')||path.startsWith('data/immogr/archive/chur/');}
+const ARCHIVE_ROOT_PATH='data/immogr/archive/';
 export function mergeArchiveRecords(base:any[],incoming:any[],keyFields:string[]):any[] {
   const keyOf=(record:any)=>keyFields.map(field=>String(record?.[field]||'')).find(Boolean)||'';
   const map=new Map<string,any>();
@@ -344,13 +344,14 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
   for(let attempt=0;attempt<2;attempt++){
     const additions:Record<string,any>={...updates,[INVENTORY_PATH]:JSON.stringify(inventory,null,2)+'\n'};
     const baseEntries=entries.filter((x:any)=>x.type==='blob');
-    let archiveBytes=baseEntries.filter((x:any)=>isFourLocalityArchivePath(x.path)||x.path===INVENTORY_PATH||x.path===BUDGET_PATH).reduce((n:number,x:any)=>n+Number(x.size||0),0);
+    let archiveBytes=baseEntries.filter((x:any)=>String(x.path||'').startsWith(ARCHIVE_ROOT_PATH)).reduce((n:number,x:any)=>n+Number(x.size||0),0);
     for(const [path,content] of Object.entries(additions)){const old:any=entries.find((x:any)=>x.path===path);archiveBytes-=Number(old?.size||0);archiveBytes+=updateByteLength(content);}
-    if(archiveBytes>MAX_TOTAL_BYTES)throw new Error('FOUR_LOCALITY_ARCHIVE_CAP_REACHED:'+archiveBytes);
-    const budgetRaw=await readExistingBlobFromTree(entries,BUDGET_PATH);const budget=JSON.parse(budgetRaw||'{}');
-    budget.measurement={measured:true,bytes:archiveBytes,measuredAt:now};
+    const budgetRaw=await readExistingBlobFromTree(entries,BUDGET_PATH);const budget=JSON.parse(budgetRaw||'{}');const oldBudgetSize=Number(entries.find((x:any)=>x.path===BUDGET_PATH)?.size||0);const bytesWithoutBudget=archiveBytes-oldBudgetSize;
     budget.enforcement='automated aggregate byte cap enforced before each archive commit; Git history excluded from working-tree measurement';
-    additions[BUDGET_PATH]=JSON.stringify(budget,null,2)+'\n';
+    let budgetText='';for(let pass=0;pass<4;pass++){budget.measurement={measured:true,bytes:archiveBytes,measuredAt:now};budgetText=JSON.stringify(budget,null,2)+'\n';const corrected=bytesWithoutBudget+updateByteLength(budgetText);if(corrected===archiveBytes)break;archiveBytes=corrected;}
+    budget.measurement={measured:true,bytes:archiveBytes,measuredAt:now};budgetText=JSON.stringify(budget,null,2)+'\n';archiveBytes=bytesWithoutBudget+updateByteLength(budgetText);budget.measurement.bytes=archiveBytes;budgetText=JSON.stringify(budget,null,2)+'\n';
+    if(archiveBytes>MAX_TOTAL_BYTES)throw new Error('FOUR_LOCALITY_ARCHIVE_CAP_REACHED:'+archiveBytes);
+    additions[BUDGET_PATH]=budgetText;
     const treeItems:any[]=[];
     for(const [path,content] of Object.entries(additions)){const binary=typeof content!=='string';const created=await apiRequest('/git/blobs','POST',{content:binary?content.base64:content,encoding:binary?'base64':'utf-8'});treeItems.push({path,mode:'100644',type:'blob',sha:created.sha});}
     const baseTree=await getBaseTreeSha(parentSha);
