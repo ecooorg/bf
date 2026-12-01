@@ -1247,6 +1247,18 @@
       "lastCheckedAt": "2026-12-01T23:08:11.671Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ae639a92d2ecf701",
+      "localityId": "chur",
+      "name": "Baustellen",
+      "canonicalUrl": "https://www.chur.ch/index.php/baustellen",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:08:53.884Z",
+      "lastCheckedAt": "2026-12-01T23:08:53.884Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -5900,10 +5900,15 @@
       "title": "Baustellen",
       "url": "https://www.chur.ch/index.php/baustellen",
       "period": "Discovered as a linked public archive/document from Downloadbilder",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/downloadbilder"
+      "discoveredFrom": "https://www.chur.ch/index.php/downloadbilder",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:08:53.884Z",
+      "finalUrl": "https://www.chur.ch/index.php/baustellen",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:08:53.884Z"
     },
     {
       "recordId": "src-e8a488dc4aa5d9de",
@@ -37558,7 +37563,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:08:43.677Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:08:53.884Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
