@@ -1559,6 +1559,18 @@
       "lastCheckedAt": "2026-12-01T23:22:18.283Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c19a1c5f9a95d0e5",
+      "localityId": "passugg",
+      "name": "Schweizer-Verein im Fürstentum Liechtenstein 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&f:author=Schweizer-Verein%20im%20F%C3%BCrstentum%20Liechtenstein",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:23:02.377Z",
+      "lastCheckedAt": "2026-12-01T23:23:02.377Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
