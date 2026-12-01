@@ -1715,6 +1715,18 @@
       "lastCheckedAt": "2026-12-01T23:32:34.779Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c1ce95e14b88ed17",
+      "localityId": "passugg",
+      "name": "[s.n.] 12",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:author=%5Bs.n.%5D",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:33:22.272Z",
+      "lastCheckedAt": "2026-12-01T23:33:22.272Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
