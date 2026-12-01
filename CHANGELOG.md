@@ -1,3 +1,8 @@
+## C132 — P132.7z: collector typecheck corrections (2026-12-01)
+- Fix the first CI typecheck findings in the KeepAlive archive collector: import the PDF link extractor and include discovered links in the cycle capture result type.
+- Keep source-only behavior, locality priority, 500 MB enforcement, GitHub-main persistence and KeepAlive cadence unchanged.
+- Version patch metadata synchronized to 132.7z. CI rerun and Render deployment verification pending.
+
 ## C132 — P132.7y: KeepAlive-driven resumable source archive collector (2026-12-01)
 - Connect the existing Render KeepAlive 10–12 minute callback to a bounded archive-only collection cycle; no separate cron or provider search is introduced.
 - Add a resumable source collector that processes one public source lead per cycle and adds validated same-site archival/document links as resumable leads in strict Tschiertschen → Praden → Passugg → Chur order, extracts compact HTML/PDF text, records access/OCR/manual-review outcomes, and commits source metadata/documents/checkpoints directly to GitHub main using a non-force ref update.

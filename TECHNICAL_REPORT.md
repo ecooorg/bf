@@ -1,3 +1,10 @@
+## P132.7z — Archive collector typecheck correction (2026-12-01)
+
+- **CI FINDINGS:** The first Core CI run for P132.7y correctly caught two TypeScript issues: missing `extractLinks` import and an incomplete local capture-result type.
+- **FIX:** Import `extractLinks` from `unpdf` and include `discoveredLinks` in the cycle-level capture type. No behavior change beyond making the already-implemented PDF/link discovery path type-safe.
+- **VERSION:** `package.json` and `package-lock.json` patch metadata synchronized to `132.7z`.
+- **VALIDATION:** New Core CI and Render deploy are pending; the previous P132.7y check failed at TypeScript typecheck and did not run later CI steps.
+
 ## P132.7y — KeepAlive archive collection integration (2026-12-01)
 
 - **DISCOVERY:** `server/keepAlive.ts` already schedules a bounded self-visit every 10–12 minutes and invokes the callback returned by `registerImmoGRRoutes`. That callback was a no-op. No separate cron is required.

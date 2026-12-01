@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { getDocumentProxy, extractText } from 'unpdf';
+import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
 
 const API = 'https://api.github.com/repos';
 const REPOSITORY = process.env.IMMOGR_GITHUB_REPOSITORY || 'ecooorg/bf';
@@ -97,7 +97,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
     const locality=String(lead.locality);
     const now=new Date().toISOString();
     const sourceId=stableArchiveId(lead.url);
-    let capture:{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string};
+    let capture:{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;discoveredLinks?:Array<{url:string;label:string}>};
     try{capture=await fetchPublicLead(lead);}
     catch(error){
       const attempts=Number(lead.attempts||0)+1;
