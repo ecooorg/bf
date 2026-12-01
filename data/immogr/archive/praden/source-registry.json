@@ -2051,6 +2051,18 @@
       "lastCheckedAt": "2026-12-01T23:49:55.179Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-303664d0474eca9a",
+      "localityId": "praden",
+      "name": "Vouga, Daniel 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Chapter&f:author=Vouga,%20Daniel",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:50:39.077Z",
+      "lastCheckedAt": "2026-12-01T23:50:39.077Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
