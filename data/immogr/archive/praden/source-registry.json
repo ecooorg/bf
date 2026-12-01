@@ -815,6 +815,18 @@
       "lastCheckedAt": "2026-12-01T22:27:56.771Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-490864568e46861a",
+      "localityId": "praden",
+      "name": "mehr...",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/aifachschoen-fotos",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T22:28:34.783Z",
+      "lastCheckedAt": "2026-12-01T22:28:34.783Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

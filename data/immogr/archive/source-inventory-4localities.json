@@ -8346,10 +8346,15 @@
       "title": "mehr...",
       "url": "https://pro-tschiertschen-praden.ch/aifachschoen-fotos",
       "period": "Discovered as a linked public archive/document from Fotografie",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/category/fotografie"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/category/fotografie",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:28:34.783Z",
+      "finalUrl": "https://pro-tschiertschen-praden.ch/aifachschoen-fotos/",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:28:34.783Z"
     },
     {
       "recordId": "src-54e2406b89e60603",
@@ -18512,7 +18517,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T22:28:25.872Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T22:28:34.783Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
