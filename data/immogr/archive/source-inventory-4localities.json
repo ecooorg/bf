@@ -6899,10 +6899,15 @@
       "title": "Stadtrat",
       "url": "https://www.chur.ch/index.php/politikgemeinderat",
       "period": "Discovered as a linked public archive/document from Archiv",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/archiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/archiv",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T23:49:30.773Z",
+      "lastError": "The operation was aborted due to timeout",
+      "nextAttemptAt": "2026-12-01T23:54:39.781Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-90edff72baedc6d3",
@@ -55469,7 +55474,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:49:21.372Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:49:30.773Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
