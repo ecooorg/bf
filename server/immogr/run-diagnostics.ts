@@ -187,7 +187,7 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
  // Deliberately ignore legacy IMMOGR_GITHUB_BRANCH / options.branch: ImmoGR data is part of
  // the application repository and MUST only ever be committed to the deployment branch.
  const branch=IMMOGR_GITHUB_DATA_BRANCH;
- if(!/^[\\w.-]+\\/[\\w.-]+$/.test(repository))return {saved:false,reason:'invalid repository configuration'};
+ if(!/^[\w.-]+\/[\w.-]+$/.test(repository))return {saved:false,reason:'invalid repository configuration'};
  const fetchImpl=options.fetchImpl||fetch,api='https://api.github.com/repos/'+repository,headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
  async function request(url:string,method='GET',body?:unknown){const response=await fetchImpl(url,{method,headers:{...headers,...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});if(!response.ok){const text=(await response.text()).slice(0,300);throw new Error('GitHub API '+method+' '+response.status+': '+text);}return response.json() as Promise<any>;}
  const compact=compactSnapshot(snapshot),currentFolder=runFolderName(compact),basePath='data/immogr/runs',currentPath=basePath+'/'+currentFolder;
@@ -201,7 +201,7 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
   if(existing.truncated)throw new Error('GitHub main tree is truncated; refusing an incomplete archive update');
   const treeItems=existing.tree||[];
   const archiveIds=new Set<string>();
-  for(const item of treeItems){const match=String(item.path||'').match(/^data\\/immogr\\/runs\\/([^/]+)\\/result\\.json$/);if(match)archiveIds.add(match[1]);}
+  for(const item of treeItems){const match=String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\/result\.json$/);if(match)archiveIds.add(match[1]);}
   archiveIds.add(currentFolder);
   const keepIds=[...archiveIds].sort().reverse().slice(0,RETAIN_RUNS),keepSet=new Set(keepIds);
   const resultByFolder=new Map<string,any>();
@@ -219,23 +219,23 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
   }
   const savedMerge=mergeImmoGRSavedCardBatch(savedRegistry,compact.cards||[],{localityId:compact.localityId,runId:compact.runId,completedAt:compact.completedAt});
   savedRegistry=savedMerge.cards;
-  const savedRegistryJson=JSON.stringify({schemaVersion:1,updatedAt:compact.completedAt,count:savedRegistry.length,limitReached:savedMerge.limitReached,cards:savedRegistry},null,2)+'\\n';
+  const savedRegistryJson=JSON.stringify({schemaVersion:1,updatedAt:compact.completedAt,count:savedRegistry.length,limitReached:savedMerge.limitReached,cards:savedRegistry},null,2)+'\n';
   const writes:Array<{path:string;content:string}>=[
-   {path:currentPath+'/result.json',content:JSON.stringify(compact,null,2)+'\\n'},
+   {path:currentPath+'/result.json',content:JSON.stringify(compact,null,2)+'\n'},
    {path:currentPath+'/diagnostic.log',content:diagnosticLog(compact)},
    {path:'data/immogr/saved-cards.json',content:savedRegistryJson},
-   ...[...resultByFolder.entries()].flatMap(([folder,old])=>[{path:basePath+'/'+folder+'/result.json',content:JSON.stringify(old,null,2)+'\\n'},{path:basePath+'/'+folder+'/diagnostic.log',content:diagnosticLog(old)}]),
+   ...[...resultByFolder.entries()].flatMap(([folder,old])=>[{path:basePath+'/'+folder+'/result.json',content:JSON.stringify(old,null,2)+'\n'},{path:basePath+'/'+folder+'/diagnostic.log',content:diagnosticLog(old)}]),
   ];
   const blobs=await Promise.all(writes.map(file=>request(api+'/git/blobs','POST',{content:file.content,encoding:'utf-8'})));
   const treeEntries:any[]=writes.map((file,i)=>({path:file.path,mode:'100644',type:'blob',sha:blobs[i].sha}));
   // Prune only expired ImmoGR run folders; retain all application files and saved cards.
   const expiredFolders=new Set<string>();
   for(const item of treeItems){
-   const match=String(item.path||'').match(/^data\\/immogr\\/runs\\/([^/]+)\\//);
+   const match=String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\//);
    if(match&&!keepSet.has(match[1]))expiredFolders.add(match[1]);
   }
   for(const item of treeItems){
-   const match=String(item.path||'').match(/^data\\/immogr\\/runs\\/([^/]+)\\//);
+   const match=String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\//);
    if(match&&expiredFolders.has(match[1]))treeEntries.push({path:item.path,mode:item.mode||'100644',type:item.type||'blob',sha:null});
   }
   const tree=await request(api+'/git/trees','POST',{base_tree:base.tree.sha,tree:treeEntries});
