@@ -19,7 +19,7 @@ function mergeSourceFirstCards(previous: any[], current: any[], runId: string, s
   const byUrl = new Map<string, any>();
   for (const card of [...previous, ...current]) {
     let key = String(card?.url || card?.id || '').trim();
-    try { const url = new URL(key); url.hash = ''; key = url.toString().replace(/\\/$/, ''); } catch { continue; }
+    try { const url = new URL(key); url.hash = ''; key = url.toString().replace(/\/$/, ''); } catch { continue; }
     const old = byUrl.get(key);
     if (!old) { byUrl.set(key, { ...card, sourceUrls: [...new Set([...(card.sourceUrls || []), card.url].filter(Boolean))], firstSeenAt: card.firstSeenAt || seenAt, lastSeenAt: seenAt, lastRunId: runId }); continue; }
     const preferNew = String(card.excerpt || '').length > String(old.excerpt || '').length || (String(card.title || '').length < String(old.title || '').length && String(card.title || '').length > 2);
@@ -242,7 +242,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const completedAt = new Date().toISOString();
       const priorCards = sameLocality ? (((previousRun as any)?.accumulatedCards || previousRun?.cards || []) as any[]) : [];
       const accumulatedCards = mergeSourceFirstCards(priorCards, report.cards, runId, completedAt);
-      const newCardCount = report.cards.filter(card => !priorCards.some((old: any) => { try { const a = new URL(old.url || old.id); const b = new URL(card.url || card.id); a.hash = ''; b.hash = ''; return a.toString().replace(/\\/$/, '') === b.toString().replace(/\\/$/, ''); } catch { return false; } })).length;
+      const newCardCount = report.cards.filter(card => !priorCards.some((old: any) => { try { const a = new URL(old.url || old.id); const b = new URL(card.url || card.id); a.hash = ''; b.hash = ''; return a.toString().replace(/\/$/, '') === b.toString().replace(/\/$/, ''); } catch { return false; } })).length;
       const visitedUrls = [...new Set([...(sameLocality ? ((previousRun as any)?.visitedUrls || (previousRun?.observations || []).map((item: any) => item.requestedUrl).filter(Boolean)) : []), ...report.observations.map(item => item.requestedUrl)].filter(Boolean))].slice(-20000);
       const seedRefreshAt = refreshSeeds ? completedAt : ((previousRun as any)?.seedRefreshAt || previousRun?.completedAt || completedAt);
       const diagnosticSnapshot = { schemaVersion: 1 as const, runId, localityId, localityName: locality.name, buildCommit, startedAt, completedAt, request: { concurrency: 5, timeoutMs: 14000, maxPages: 160, seedCount: seeds.length, resumedFromRunId }, seeds: seeds.map(seed => ({ ...seed })), summary: report.summary, cards: report.cards, accumulatedCards, visitedUrls, seedRefreshAt, observations: report.observations, pendingUrls: report.pendingUrls, ...(benchmarkComparison ? { benchmarkComparison } : {}), flags: { qualificationApplied: false as const, legacySearchInvoked: false as const, benchmarkTargetsUsedForSearch: false as const } };
