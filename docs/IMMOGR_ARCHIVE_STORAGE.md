@@ -1,29 +1,22 @@
 # ImmoGR Archive Storage & Collection
 
 ## Approved architecture
-The ImmoGR search button reads only committed locality archives on GitHub `main`. Source discovery/collection is separate from button search; no external provider fallback.
+The ImmoGR search button reads only committed locality archives on GitHub `main`. Source discovery/collection is separate from button search; no external provider fallback. Collection is invoked by the existing Render KeepAlive callback (10–12 minutes); no second scheduler is created.
 
-## Storage budget — enforced in CI
-Project ceiling: **2,000,000,000 bytes** across all 45 locality archives and indexes. Allocation target: metadata 100 MB; cleaned text 600 MB; OCR 400 MB; structured evidence 100 MB; selected originals 700 MB; reserve 100 MB. This is an internal project ceiling, not a GitHub quota guarantee.
-- `scripts/immogr-archive-budget.mjs` measures checked-in archive files, validates the 45-locality index and locality manifests/JSONL consistency, and fails over the ceiling.
-- It is included in Core CI and can be run manually via the ImmoGR archive audit workflow.
-- It does not attribute archive files within Git history or measure the full Git object store.
+## Four-locality collection worker
+- `server/keepAlive.ts` performs its existing health visit and then calls the callback returned by `registerImmoGRRoutes`.
+- That callback invokes `runArchiveCollectionCycle()` in `server/immogr/archive-collector.ts`.
+- Each cycle handles at most one pending source lead and discovers a bounded number of same-site archival/document links from the captured page, preserving strict locality priority: Tschiertschen, Praden, Passugg, Chur.
+- Source records, compact extracted text, manifests, status/checkpoint metadata and the measured storage budget are committed to GitHub `main` using a non-force ref update. Archive commits use `[skip render] [skip ci]` to avoid a deploy and full CI run for every tick.
+- HTML and selectable-text PDFs are captured with strict response/page limits. Scanned PDFs and non-text items are marked for manual review; OCR is not claimed. Property extraction is disabled.
+- The aggregate four-locality archive cap is 500,000,000 bytes, checked against current committed archive paths before each write. Git history is not included in this working-tree cap.
 
-## Preferred content
-1. Source metadata/coverage ledger.
-2. Compact clean text, split by issue/page/entry.
-3. Structured records with evidence/provenance.
-4. OCR only if needed and permitted.
-5. Original binaries selectively; otherwise source/archive URL and checksum only when computed.
+## Storage budget
+Project ceiling for the four current locality archives: **500,000,000 bytes**. The budget JSON allocates metadata 30 MB; cleaned text 150 MB; OCR 100 MB; structured indexes 20 MB; selected originals 180 MB; reserve 20 MB. Original binaries are not downloaded by the first collector pass; compact extracts and provenance are preferred.
 
-Use JSON/JSONL/text/gzip, stable IDs, exact source URL, issue/date, retrieval date, page/entry, extraction/access/rights notes. Deduplicate by computed SHA-256. No restricted content or access-control bypass. Avoid rewriting large committed files.
-
-## Collector requirements still outstanding
-Automated resumable/idempotent source fetcher; checkpoints; locality filters; rate limits; file/response caps; SSRF protection; dedup; budget check before writes; PDF/OCR pipeline; explicit unavailable/manual-review outcomes. Weekly research automation is scheduled, but is not a code-based collector.
-
-## Current status — 2026-12-01
-- **45 target localities indexed.** Only Tschiertschen populated; remaining 44 archives are empty/not researched.
-- **Tschiertschen:** 18 source records, 18 document records, 31 historic directory listings and 32 independent-unit candidates. 12 units are cross-checked against current tourism listings (Sunnegga and Montalin each split into two); 20 remain historical-only.
-- Directory text transcription includes historical public phone numbers, proprietor/contact postal addresses, map-grid references and partly legible room/area/capacity details. Contact addresses are not treated as property addresses; legal owner and current contact validity remain unverified.
-- Committed archive size: **109,395 bytes** as measured from the GitHub committed tree. Git history/full object storage is not measured. No original PDFs have been retained.
-- Original 2015/16 directory page images have not been visually checked. OCR bed columns are ambiguous; daily rates omitted. Coverage is incomplete; Wayback/Common Crawl and owner-site source families remain unresearched.
+## Safety and completeness
+- Only public HTTPS sources are fetched; authentication, paywalls, CAPTCHAs and other access controls are not bypassed.
+- One bounded source fetch per KeepAlive tick; request timeouts, maximum response bytes, PDF page cap, stable URL-derived source IDs and idempotent document upserts.
+- Source inventory statuses distinguish pending, captured, metadata-only and manual-review/error outcomes. A source lead is not proof that its institution/domain has been exhausted.
+- This collector starts from 37 existing metadata leads and can add validated same-site archival/document links as new leads. It does not prove source-universe exhaustion. Additional independent source-family discovery, linked-document enumeration, OCR and full completeness assessment remain outstanding.
+- The archive search button remains read-only against committed files. Simple Direct, Expert and Project Mode are outside the collector path and unchanged.

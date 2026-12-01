@@ -1,0 +1,188 @@
+import { createHash } from 'node:crypto';
+import { getDocumentProxy, extractText } from 'unpdf';
+
+const API = 'https://api.github.com/repos';
+const REPOSITORY = process.env.IMMOGR_GITHUB_REPOSITORY || 'ecooorg/bf';
+const TOKEN = process.env.IMMOGR_GITHUB_TOKEN || '';
+const INVENTORY_PATH = 'data/immogr/archive/source-inventory-4localities.json';
+const BUDGET_PATH = 'data/immogr/archive/storage-budget-4localities.json';
+const LOCALITIES = ['tschiertschen', 'praden', 'passugg', 'chur'] as const;
+const MAX_RESPONSE_BYTES = 8 * 1024 * 1024;
+const MAX_TEXT_CHARS = 1200;
+const MAX_PDF_PAGES = 80;
+const MAX_TOTAL_BYTES = 500_000_000;
+let cycleInFlight = false;
+
+type Lead = { recordId:string; locality:string; family:string; title:string; url:string; period?:string; discoveryStatus?:string; fullCaptureStatus?:string; rightsReview?:string; attempts?:number; [key:string]:unknown };
+export function archiveLocalityPriority(id:string):number { const i=LOCALITIES.indexOf(id as typeof LOCALITIES[number]); return i<0?999:i; }
+export function selectNextArchiveLead(records:Lead[]):Lead|null {
+  for (const locality of LOCALITIES) {
+    const lead=records.find(x=>x.locality===locality && (x.fullCaptureStatus==='pending' || !x.fullCaptureStatus));
+    if (lead) return lead;
+    if (records.some(x=>x.locality===locality && (x.fullCaptureStatus==='pending' || !x.fullCaptureStatus))) return null;
+  }
+  return null;
+}
+export function stableArchiveId(url:string):string { return 'src-'+createHash('sha256').update(url).digest('hex').slice(0,16); }
+export function extractArchiveHtml(html:string):{title:string;text:string;links:Array<{url:string;label:string}>} {
+  const title=String(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]||html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1]||'').replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim().slice(0,240);
+  const links:Array<{url:string;label:string}>=[];
+  for(const m of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)){
+    const label=String(m[2]||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim().slice(0,160);
+    if(m[1]&&label)links.push({url:m[1],label});
+  }
+  const text=html.replace(/<(script|style|noscript|svg|template)[^>]*>[\s\S]*?<\/\1>/gi,' ').replace(/<\/(p|div|li|h[1-6]|tr|section|article)>/gi,'\n').replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/[ \t]+/g,' ').replace(/\n\s*\n+/g,'\n\n').trim();
+  return {title,text,links};
+}
+function safeUrl(raw:string):URL {
+  const url=new URL(raw);
+  if(url.protocol!=='https:' || url.username || url.password) throw new Error('URL_NOT_PUBLIC_HTTPS');
+  const host=url.hostname.toLowerCase();
+  if(host==='localhost' || host.endsWith('.localhost') || host.endsWith('.local') || /^127\.|^10\.|^192\.168\.|^169\.254\.|^172\.(1[6-9]|2\d|3[01])\./.test(host) || host==='::1') throw new Error('URL_PRIVATE_HOST');
+  return url;
+}
+async function apiRequest(path:string,method='GET',body?:unknown):Promise<any>{
+  const response=await fetch(API+'/'+REPOSITORY+path,{method,headers:{Authorization:'Bearer '+TOKEN,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(7000)});
+  if(!response.ok)throw new Error('GITHUB_'+method+'_'+response.status+':'+(await response.text()).slice(0,180));
+  return response.json();
+}
+function decodeBlob(value:any):string{return Buffer.from(String(value.content||''),'base64').toString('utf8');}
+async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;discoveredLinks?:Array<{url:string;label:string}>}>{
+  const start=safeUrl(lead.url);
+  const response=await fetch(start.toString(),{redirect:'follow',headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public historical source archiving)','Accept':'text/html,application/pdf;q=0.9,*/*;q=0.5','Accept-Language':'de-CH,de;q=0.9,en;q=0.7'},signal:AbortSignal.timeout(9000)});
+  const final=safeUrl(response.url||start.toString());
+  if(final.hostname!==start.hostname && !final.hostname.endsWith('.'+start.hostname))throw new Error('CROSS_HOST_REDIRECT_BLOCKED');
+  if(!response.ok)throw new Error('SOURCE_HTTP_'+response.status);
+  const type=(response.headers.get('content-type')||'').toLowerCase();
+  const length=Number(response.headers.get('content-length')||0);
+  if(length>MAX_RESPONSE_BYTES)throw new Error('SOURCE_TOO_LARGE');
+  const bytes=new Uint8Array(await response.arrayBuffer());
+  if(bytes.byteLength>MAX_RESPONSE_BYTES)throw new Error('SOURCE_TOO_LARGE');
+  if(type.includes('pdf') || final.pathname.toLowerCase().endsWith('.pdf') || (bytes[0]===0x25&&bytes[1]===0x50&&bytes[2]===0x44&&bytes[3]===0x46)){
+    const pdf=await getDocumentProxy(bytes,{maxImageSize:16000000});
+    if(pdf.numPages>MAX_PDF_PAGES)throw new Error('PDF_PAGE_LIMIT');
+    const extracted=await extractText(pdf,{mergePages:true});
+    const text=String(extracted.text||'').replace(/\u0000/g,'').trim();
+    if(text.length<80)return {status:'manual_review',title:lead.title,text:'',contentType:'application/pdf',pageCount:pdf.numPages,finalUrl:final.toString(),reason:'PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED'};
+    const linkResult=await extractLinks(pdf).catch(()=>({links:[]} as any));
+    return {status:'captured_text',title:lead.title,text:text.slice(0,MAX_TEXT_CHARS),contentType:'application/pdf',pageCount:pdf.numPages,finalUrl:final.toString(),discoveredLinks:(linkResult.links||[]).flat().filter((u:string)=>/^https:\/\//i.test(u)).map((url:string)=>({url,label:'PDF embedded link'})).slice(0,20)};
+  }
+  if(!type.includes('html') && !type.startsWith('text/'))return {status:'metadata_only',title:lead.title,text:'',contentType:type||'unknown',finalUrl:final.toString(),reason:'NON_TEXT_SOURCE'};
+  const html=new TextDecoder().decode(bytes);
+  if(/captcha|access denied|robot check|verify you are human/i.test(html.slice(0,50000)))throw new Error('ACCESS_CHALLENGE');
+  const parsed=extractArchiveHtml(html);
+  return {status:parsed.text.length>60?'captured_text':'metadata_only',title:parsed.title||lead.title,text:parsed.text.slice(0,MAX_TEXT_CHARS),contentType:type||'text/html',finalUrl:final.toString(),reason:parsed.text.length>60?undefined:'NO_SUBSTANTIVE_TEXT',discoveredLinks:parsed.links.map(link=>({url:new URL(link.url,final).toString(),label:link.label})).slice(0,100)};
+}
+function jsonl(rows:any[]):string{return rows.length?rows.map(x=>JSON.stringify(x)).join('\n')+'\n':'';}
+function parseJsonl(value:string):any[]{return value.split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line));}
+function emptyManifest(id:string,name:string,now:string):any{return {schemaVersion:1,archiveType:'immogr-locality-historical-archive',localityId:id,localityName:name,canton:'GR',researchPeriod:{from:id==='tschiertschen'?2006:2006,to:2026},createdAt:now,updatedAt:now,status:'collecting',sourceFamilies:[],totals:{sources:0,documents:0,pages:0,entries:0,propertyRecords:0},completeness:{assessedAt:null,complete:false,unresolvedFamilies:['source_discovery','historical_catalogues','municipal_archives','museum_and_photo_collections','newspapers_and_classifieds','wayback_snapshots','common_crawl'],notes:['Automated source-only collection is in progress; property extraction is disabled.']}};}
+export async function runArchiveCollectionCycle():Promise<Record<string,unknown>>{
+  if(cycleInFlight)return {status:'skipped',reason:'cycle_already_in_flight'};
+  cycleInFlight=true;
+  try{
+    if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
+    const ref=await apiRequest('/git/ref/heads/main');
+    const parentSha=String(ref?.object?.sha||'');
+    if(!/^[a-f0-9]{40}$/i.test(parentSha))throw new Error('INVALID_MAIN_REF');
+    const commit=await apiRequest('/git/commits/'+parentSha);
+    const tree=await apiRequest('/git/trees/'+commit.tree.sha+'?recursive=1');
+    if(tree.truncated)throw new Error('GITHUB_TREE_TRUNCATED');
+    const entries=tree.tree||[];
+    const blobs=new Map(entries.filter((x:any)=>x.type==='blob').map((x:any)=>[x.path,x]));
+    const readText=async(path:string,fallback:string)=>{const item:any=blobs.get(path);if(!item)return fallback;return decodeBlob(await apiRequest('/git/blobs/'+item.sha));};
+    const inventory=JSON.parse(await readText(INVENTORY_PATH,'{}'));
+    const records:Lead[]=Array.isArray(inventory.records)?inventory.records:[];
+    const lead=selectNextArchiveLead(records);
+    if(!lead)return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};
+    const locality=String(lead.locality);
+    const now=new Date().toISOString();
+    const sourceId=stableArchiveId(lead.url);
+    let capture:{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string};
+    try{capture=await fetchPublicLead(lead);}
+    catch(error){
+      const attempts=Number(lead.attempts||0)+1;
+      lead.attempts=attempts;lead.lastAttemptAt=now;lead.lastError=String((error as Error)?.message||error).slice(0,220);
+      lead.fullCaptureStatus=attempts>=3?'manual_review':'pending';
+      lead.discoveryStatus='capture_attempted';
+      const changed=await persistArchiveChanges({parentSha,entries,blobs,inventory,budgetPath:BUDGET_PATH,updates:{},now});
+      return {status:'source_error',locality,sourceId,attempts,reason:lead.lastError,commitSha:changed.commitSha};
+    }
+    const base='data/immogr/archive/'+locality;
+    const docPath=base+'/documents.jsonl',registryPath=base+'/source-registry.json',manifestPath=base+'/manifest.json';
+    const docs=parseJsonl(await readText(docPath,''));
+    const existing=docs.find((d:any)=>d.url===lead.url||d.sourceId===sourceId);
+    const textPath=capture.text?base+'/extracted/text/'+sourceId+'.txt':'';
+    const document={
+      documentId:'doc-'+sourceId.slice(4),localityId:locality,sourceId,title:capture.title||lead.title,url:capture.finalUrl,
+      publisher:new URL(lead.url).hostname,publisherTitle:lead.title,sourceFamily:lead.family,publishedAt:null,retrievedAt:now,
+      contentType:capture.contentType,pageCount:capture.pageCount||undefined,extractedText:capture.text||undefined,textPath:textPath||undefined,
+      accessStatus:capture.status,rightsStatus:lead.rightsReview||'pending',textSha256:capture.text?createHash('sha256').update(capture.text).digest('hex'):undefined,
+      captureReason:capture.reason||undefined,sourcePeriod:lead.period||undefined
+    };
+    if(existing)Object.assign(existing,document);else docs.push(document);
+    const reg=JSON.parse(await readText(registryPath,'{"sources":[]}'));
+    const sourceRows=Array.isArray(reg)?reg:(Array.isArray(reg.sources)?reg.sources:[]);
+    const sourceRecord={sourceId,localityId:locality,name:lead.title,canonicalUrl:lead.url,canonicalDomain:new URL(lead.url).hostname,sourceFamily:lead.family,firstSeenAt:existing?.retrievedAt||now,lastCheckedAt:now,rightsStatus:lead.rightsReview||'pending',status:capture.status};
+    const sourceIndex=sourceRows.findIndex((s:any)=>s.sourceId===sourceId);
+    if(sourceIndex>=0)sourceRows[sourceIndex]=sourceRecord;else sourceRows.push(sourceRecord);
+    const name=locality==='tschiertschen'?'Tschiertschen':locality==='praden'?'Praden':locality==='passugg'?'Passugg':'Chur';
+    const manifest=JSON.parse(await readText(manifestPath,JSON.stringify(emptyManifest(locality,name,now))));
+    manifest.updatedAt=now;manifest.status='collecting';manifest.totals={...manifest.totals,sources:sourceRows.length,documents:docs.length,pages:docs.reduce((n:number,d:any)=>n+Number(d.pageCount||0),0),propertyRecords:Number(manifest.totals?.propertyRecords||0)};
+    const fam=manifest.sourceFamilies||[];
+    const family=fam.find((f:any)=>f.id===lead.family);
+    if(family){family.sourceCount=sourceRows.filter((s:any)=>s.sourceFamily===lead.family).length;family.documentCount=docs.filter((d:any)=>d.sourceFamily===lead.family).length;family.status='partially_collected';}
+    else fam.push({id:lead.family,label:lead.family,priority:1,status:'partially_collected',sourceCount:1,documentCount:1});
+    manifest.sourceFamilies=fam;
+    lead.sourceId=sourceId;lead.lastAttemptAt=now;lead.finalUrl=capture.finalUrl;lead.fullCaptureStatus=capture.status;lead.captureReason=capture.reason||null;lead.capturedAt=now;lead.discoveryStatus='captured';
+    const stripSlash=(value:string)=>value.endsWith('/')?value.slice(0,-1):value;
+    const knownUrls=new Set(records.map(r=>{try{return stripSlash(new URL(r.url).toString());}catch{return r.url;}}));
+    const parentHost=new URL(capture.finalUrl).hostname;
+    const childLinks=(capture.discoveredLinks||[]).filter(link=>{try{
+      const u=safeUrl(link.url);
+      const sameHost=u.hostname===parentHost||u.hostname.endsWith('.'+parentHost);
+      const hint=(link.label+' '+u.pathname+' '+u.search).toLowerCase();
+      const archiveHint=/(archiv|geschichte|chronik|brosch|katalog|karte|foto|museum|dokument|prospekt|tourismus|ortsnamen|publikation)/i.test(hint)||hint.includes('.pdf');
+      const localHint=/(tschiertschen|praden|passugg|chur)/i.test(hint);
+      const excluded=/(booking|airbnb|vrbo|ferienwohnung|ferienhaus|unterkunft)/i.test(hint)||hint.includes('/ukv/house');
+      const key=stripSlash(u.toString());
+      return !excluded&&(sameHost||localHint)&&archiveHint&&!knownUrls.has(key);
+    }catch{return false;}}).slice(0,12);
+    for(const link of childLinks){
+      const url=new URL(link.url).toString();
+      knownUrls.add(stripSlash(url));
+      records.push({recordId:stableArchiveId(url),sourceId:stableArchiveId(url),locality,family:lead.family,title:link.label||url,url,period:'Discovered as a linked public archive/document from '+lead.title,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:lead.url});
+    }
+    const updates:Record<string,string>={[docPath]:jsonl(docs),[registryPath]:JSON.stringify({sources:sourceRows},null,2)+'\n',[manifestPath]:JSON.stringify(manifest,null,2)+'\n'};
+    if(textPath)updates[textPath]=capture.text;
+    const result=await persistArchiveChanges({parentSha,entries,blobs,inventory,budgetPath:BUDGET_PATH,updates,now});
+    return {status:'captured',locality,sourceId,title:lead.title,captureStatus:capture.status,contentType:capture.contentType,textChars:capture.text.length,pageCount:capture.pageCount||0,commitSha:result.commitSha,archiveBytes:result.archiveBytes};
+  }catch(error){console.error('[ImmoGRArchive] cycle failed',String((error as Error)?.message||error).slice(0,220));return {status:'error',reason:String((error as Error)?.message||error).slice(0,220)};}
+  finally{cycleInFlight=false;}
+}
+async function persistArchiveChanges(input:{parentSha:string;entries:any[];blobs:Map<any,any>;inventory:any;budgetPath:string;updates:Record<string,string>;now:string}):Promise<{commitSha:string;archiveBytes:number}>{
+  const {parentSha,entries,blobs,inventory,updates,now}=input;
+  const additions:Record<string,string>={...updates,[INVENTORY_PATH]:JSON.stringify(inventory,null,2)+'\n'};
+  
+  const baseEntries=entries.filter((x:any)=>x.type==='blob');
+  let archiveBytes=baseEntries.filter((x:any)=>(/^data\/immogr\/archive\/(?:tschiertschen|praden|passugg|chur)\//.test(x.path)||x.path===INVENTORY_PATH||x.path===BUDGET_PATH)).reduce((n:number,x:any)=>n+Number(x.size||0),0);
+  for(const [path,content] of Object.entries(additions)){
+    const old:any=blobs.get(path);archiveBytes-=Number(old?.size||0);archiveBytes+=Buffer.byteLength(content,'utf8');
+  }
+  if(archiveBytes>MAX_TOTAL_BYTES)throw new Error('FOUR_LOCALITY_ARCHIVE_CAP_REACHED:'+archiveBytes);
+  const budgetRaw=await readExistingBlobFromTree(entries,'data/immogr/archive/storage-budget-4localities.json');
+  const budget=JSON.parse(budgetRaw||'{}');
+  budget.measurement={measured:true,bytes:archiveBytes,measuredAt:now};
+  budget.enforcement='automated aggregate byte cap enforced before each archive commit; Git history excluded from working-tree measurement';
+  additions[BUDGET_PATH]=JSON.stringify(budget,null,2)+'\n';
+  const treeItems:any[]=[];
+  for(const [path,content] of Object.entries(additions)){
+    const created=await apiRequest('/git/blobs','POST',{content,encoding:'utf-8'});
+    treeItems.push({path,mode:'100644',type:'blob',sha:created.sha});
+  }
+  const newTree=await apiRequest('/git/trees','POST',{base_tree:await getBaseTreeSha(parentSha),tree:treeItems});
+  const newCommit=await apiRequest('/git/commits','POST',{message:'[skip render] ImmoGR archive capture '+now,tree:newTree.sha,parents:[parentSha]});
+  await apiRequest('/git/refs/heads/main','PATCH',{sha:newCommit.sha,force:false});
+  return {commitSha:newCommit.sha,archiveBytes};
+}
+async function getBaseTreeSha(parentSha:string):Promise<string>{const c=await apiRequest('/git/commits/'+parentSha);return String(c.tree.sha);}
+async function readExistingBlobFromTree(entries:any[],path:string):Promise<string>{const item=entries.find(x=>x.path===path);if(!item)return '';const blob=await apiRequest('/git/blobs/'+item.sha);return decodeBlob(blob);}

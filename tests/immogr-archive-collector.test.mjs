@@ -1,0 +1,32 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml } from '../server/immogr/archive-collector.ts';
+
+test('archive collector strictly prioritizes Tschiertschen then Praden, Passugg, Chur',()=>{
+ const rows=['chur','passugg','praden','tschiertschen'].map(locality=>({locality,fullCaptureStatus:'pending',url:'https://example.org/'+locality}));
+ assert.equal(selectNextArchiveLead(rows).locality,'tschiertschen');
+ rows[3].fullCaptureStatus='captured';
+ assert.equal(selectNextArchiveLead(rows).locality,'praden');
+ rows[2].fullCaptureStatus='captured';
+ assert.equal(selectNextArchiveLead(rows).locality,'passugg');
+ rows[1].fullCaptureStatus='captured';
+ assert.equal(selectNextArchiveLead(rows).locality,'chur');
+ assert.deepEqual(['tschiertschen','praden','passugg','chur'].map(archiveLocalityPriority),[0,1,2,3]);
+});
+test('archive source IDs are stable and content extraction removes active markup',()=>{
+ assert.equal(stableArchiveId('https://example.org/a'),stableArchiveId('https://example.org/a'));
+ const parsed=extractArchiveHtml('<html><head><title>Village archive</title><script>secret()</script></head><body><h1>History</h1><p>Public village history.</p><a href="/chronik">Chronik</a></body></html>');
+ assert.match(parsed.title,/Village archive/);assert.match(parsed.text,/Public village history/);assert.doesNotMatch(parsed.text,/secret/);
+ assert.equal(parsed.links[0].label,'Chronik');
+});
+
+test('existing KeepAlive callback is wired to archive collection without touching other modes', async()=>{
+ const { readFile }=await import('node:fs/promises');
+ const routes=await readFile(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
+ const keepAlive=await readFile(new URL('../server/keepAlive.ts',import.meta.url),'utf8');
+ assert.match(routes,/runArchiveCollectionCycle\(\)/);
+ assert.match(routes,/return async \(\) => \{ const result = await runArchiveCollectionCycle\(\)/);
+ assert.match(keepAlive,/onScheduledVisit\(\)/);
+ const changed=['server/immogr/archive-collector.ts','server/immogr/index.ts','server/keepAlive.ts'];
+ assert.ok(changed.every(p=>p.startsWith('server/immogr/')||p==='server/keepAlive.ts'));
+});

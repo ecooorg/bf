@@ -1,3 +1,11 @@
+## P132.7y — KeepAlive archive collection integration (2026-12-01)
+
+- **DISCOVERY:** `server/keepAlive.ts` already schedules a bounded self-visit every 10–12 minutes and invokes the callback returned by `registerImmoGRRoutes`. That callback was a no-op. No separate cron is required.
+- **IMPLEMENTATION:** Added `server/immogr/archive-collector.ts` and connected it to the existing callback. One pending public source lead is processed per tick; relevant same-site links to public historical documents are added as new pending leads in the fixed order Tschiertschen → Praden → Passugg → Chur. HTML/PDF text is extracted into compact, rights-conscious text records; scanned PDFs/non-text material become manual-review records rather than pretending OCR succeeded. Checkpoint/status changes, source/document records, manifest updates and measured aggregate budget are committed directly to `main` with a non-force ref update.
+- **DEPLOY SAFETY:** Archive commits carry `[skip render]` and `[skip ci]`, avoiding a Render redeploy and CI run on every collection tick. Render documents `[skip render]` as an auto-deploy suppression phrase. Code changes still deploy normally.
+- **SCOPE:** Source collection only; the worker does not create or update property cards. The 500,000,000-byte cap is checked before writes. Existing property records are preserved in manifests. No changes to Simple Direct, Expert or Project Mode.
+- **LIMITATIONS:** This first collector pass starts from the 37 currently registered source leads and expands through validated linked archive/document pages; it does not prove source-universe exhaustion and does not yet perform OCR for image-only PDFs. The next phase must expand validated source discovery and item-level catalogue enumeration. A successful build/deploy and first live cycle are not claimed until verified.
+
 ## P132.7x — Four-locality source-only archive checkpoint (2026-12-01)
 
 - **OWNER SCOPE:** only source archiving; property discovery explicitly paused. Priority Tschiertschen, then Praden, Passugg, Chur. Four-locality cap: 500 MB.

@@ -1,3 +1,10 @@
+## C132 — P132.7y: KeepAlive-driven resumable source archive collector (2026-12-01)
+- Connect the existing Render KeepAlive 10–12 minute callback to a bounded archive-only collection cycle; no separate cron or provider search is introduced.
+- Add a resumable source collector that processes one public source lead per cycle and adds validated same-site archival/document links as resumable leads in strict Tschiertschen → Praden → Passugg → Chur order, extracts compact HTML/PDF text, records access/OCR/manual-review outcomes, and commits source metadata/documents/checkpoints directly to GitHub main using a non-force ref update.
+- Enforce the aggregate 500,000,000-byte cap before each commit. Archive-data commits use Render's documented `[skip render]` and GitHub Actions `[skip ci]` commit directives to avoid redeploying/rerunning CI for every collection tick.
+- Property extraction/card generation remains disabled in this collector. No changes to Simple Direct, Expert or Project Mode.
+- Added regression tests for locality priority, stable source IDs, HTML text extraction and callback wiring. Runtime token availability, first live collection cycle, CI and Render deployment remain to be verified.
+
 ## C132 — P132.7x: four-locality source archive inventory (2026-12-01)
 - Owner-directed phase: archive sources only; property discovery paused. Priority sequence Tschiertschen → Praden → Passugg → Chur. Combined archive data ceiling 500 MB.
 - Added 37 source discovery metadata leads (Tschiertschen 8, Praden 9, Passugg 8, Chur 12) with concise summaries, URLs, dates, capture/rights status. Stored in `data/immogr/archive/source-inventory-4localities.json`.

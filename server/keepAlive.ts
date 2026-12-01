@@ -13,7 +13,7 @@
  */
 
 const MIN_GAP_MS = 10 * 60_000;
-const MAX_GAP_MS = 12 * 60_000; // run one ImmoGR public-source probe below Render's idle window
+const MAX_GAP_MS = 12 * 60_000; // run one bounded ImmoGR archive collection cycle below Render's idle window
 const RETRY_MIN_MS = 30_000;
 const RETRY_MAX_MS = 60_000;
 const REQUEST_TIMEOUT_MS = 15_000;
@@ -157,7 +157,7 @@ export function startKeepAlive(options: { onScheduledVisit?: () => Promise<void>
     timer.unref?.();
   };
 
-  console.log(`[KeepAlive] started, target: ${baseUrl}, cadence 10–12 min (health + scheduled ImmoGR source probe)`);
+  console.log(`[KeepAlive] started, target: ${baseUrl}, cadence 10–12 min (health + scheduled ImmoGR archive collection)`);
   schedule(rnd(FIRST_PING_MIN_MS, FIRST_PING_MAX_MS));
 
   return () => {

@@ -1,4 +1,5 @@
 import { readLocalityArchiveStatus, searchLocalityArchive } from './locality-archive.ts';
+import { runArchiveCollectionCycle } from './archive-collector.ts';
 import type { Express } from 'express';
 import { randomUUID } from 'node:crypto';
 import { getPool } from '../database.ts';
@@ -347,5 +348,5 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   // Temporary owner-token pilot: four localities × four selected sources, sequentially.
   // It uses search-engine grounding only; it never fetches source listing pages.
   app.post('/api/immogr/pilot', (req, res) => { if (!requireOwner(req, res)) return; return res.status(410).json({ success: false, code: 'LEGACY_SEARCH_DISABLED', error: 'Provider-based pilot search is disabled.' }); });
-  return async () => {}; // Legacy source-monitor scheduler disabled by the source-first search reset.
+  return async () => { const result = await runArchiveCollectionCycle(); console.info('[ImmoGRArchive] scheduled collection cycle', result); }; // Reuses the existing 10–12 minute Render KeepAlive callback.
 }
