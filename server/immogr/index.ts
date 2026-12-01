@@ -230,7 +230,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         excludedLocalities: profile.excludedLocalities,
         sourceUrls: [seed],
       }));
-      // Every search is independent and stores only its own result archive.
+      // Every search is independent. Its diagnostic archive is separate from the output-only saved-card register.
       const runId = randomUUID(); const buildCommit = process.env.RENDER_GIT_COMMIT || null;
       const startedAt = new Date().toISOString();
       const report = await crawlRegisteredSources(runtimeSeeds, { concurrency: 5, timeoutMs: 14000, maxPages: 160, maxQueuedUrls: 300 });
