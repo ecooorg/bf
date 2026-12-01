@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { crawlRegisteredSources, extractPdfAccommodationEntries } from '../server/immogr/source-first.ts';
 import { compareSourceCardsToBenchmark } from '../server/immogr/benchmark-compare.ts';
+import { buildHistoricalSourceDiscoverySeeds, createImmoGRLocalityProfile, historicalDiscoverySourceFamilies } from '../server/immogr/locality-profile.ts';
 
 test('Tschiertschen manifest defines 28 source targets and only retrieval URLs', async () => {
   const manifest = JSON.parse(await readFile(new URL('../config/immogr/tschiertschen-benchmark-targets.json', import.meta.url), 'utf8'));
@@ -309,4 +310,44 @@ test('resume queue rejects foreign locality candidates and caps the queue', asyn
   assert.equal(report.summary.resumedUrls, 1);
   assert.equal(report.summary.localityScopeDrops, 1);
   assert.ok(report.pendingUrls.every(item => item.url.includes('tschiertschen')));
+});
+
+
+test('PATCH 2 locality profile creates historical-first independent discovery seeds without portal-first searches', () => {
+  const locality = { id: 'tschiertschen', name: 'Tschiertschen', canton: 'GR', group: 1 };
+  const profile = createImmoGRLocalityProfile(locality, {
+    aliases: ['Tschiertschen-Praden'],
+    excludedLocalities: ['Praden', 'Chur'],
+    researchStartYear: 2006,
+    researchEndYear: 2026,
+  });
+  assert.equal(profile.canonicalName, 'Tschiertschen');
+  assert.deepEqual(profile.aliases, ['Tschiertschen-Praden']);
+  assert.deepEqual(profile.excludedLocalities, ['Praden', 'Chur']);
+  assert.equal(profile.researchStartYear, 2006);
+  assert.equal(profile.researchEndYear, 2026);
+  assert.equal(profile.boundaryPolicy, 'canonical_locality_only');
+  assert.equal(profile.sourcePriority[0], 'historical_accommodation_directory');
+  const seeds = buildHistoricalSourceDiscoverySeeds(profile);
+  assert.equal(seeds.length, historicalDiscoverySourceFamilies.reduce((n, family) => n + family.queryTerms.length, 0) * 2);
+  assert.ok(seeds.some(seed => seed.sourceId === 'historical_brochure' && /Unterkunftsbroschüre/.test(seed.label)));
+  assert.ok(seeds.some(seed => seed.sourceId === 'public_historical_pdf' && /PDF/.test(seed.label)));
+  assert.ok(seeds.some(seed => seed.sourceId === 'web_archive'));
+  assert.ok(seeds.some(seed => seed.sourceId === 'owner_website_history'));
+  assert.ok(seeds.every(seed => seed.format === 'html' && seed.url.startsWith('https://html.duckduckgo.com/html/?q=')));
+  assert.ok(seeds.every(seed => !/(?:airbnb|booking|vrbo|holidu|tripadvisor|fewo-direkt|expedia)/i.test(seed.url)));
+  assert.ok(seeds.every(seed => decodeURIComponent(new URL(seed.url).searchParams.get('q')).includes('2006-2026')));
+});
+
+test('PATCH 2 discovery profiles preserve canonical locality while aliases are optional and de-duplicated', () => {
+  const profile = createImmoGRLocalityProfile({ id: 'malix', name: 'Malix', canton: 'GR', group: 1 }, {
+    aliases: ['Malix', 'Malix', 'MALIX'],
+    researchStartYear: 2020,
+    researchEndYear: 2026,
+  });
+  assert.deepEqual(profile.aliases, []);
+  assert.deepEqual(profile.excludedLocalities, []);
+  const seeds = buildHistoricalSourceDiscoverySeeds(profile);
+  assert.equal(seeds.length, historicalDiscoverySourceFamilies.reduce((n, family) => n + family.queryTerms.length, 0));
+  assert.ok(seeds.every(seed => decodeURIComponent(new URL(seed.url).searchParams.get('q')).includes('"Malix"')));
 });
