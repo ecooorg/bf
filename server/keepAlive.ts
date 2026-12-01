@@ -135,12 +135,20 @@ export function startKeepAlive(options: { onScheduledVisit?: () => Promise<void>
 
   const tick = async () => {
     if (stopped) return;
+    if (inFlight) {
+      const retry = rnd(RETRY_MIN_MS, RETRY_MAX_MS);
+      console.info(`[KeepAlive] scheduled visit deferred while archive batch is running; retry in ${Math.round(retry / 1000)}s`);
+      schedule(retry);
+      return;
+    }
+    // Start the next timer independently of the long collection callback. If it fires
+    // during a batch, the inFlight guard defers only 30–60s instead of waiting a full cadence.
+    schedule(nextGapMs());
     const ok = await visit();
     if (stopped) return;
     if (ok) {
       if (consecutiveFails > 0) console.log(`[KeepAlive] recovered after ${consecutiveFails} failures`);
       consecutiveFails = 0;
-      schedule(nextGapMs());
     } else {
       consecutiveFails += 1;
       const reason = consecutiveFails >= 3 ? 'repeated' : 'transient';
