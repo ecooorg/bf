@@ -1283,6 +1283,18 @@
       "lastCheckedAt": "2026-12-01T23:10:32.677Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c9e601c48d7e159b",
+      "localityId": "chur",
+      "name": "Filme",
+      "canonicalUrl": "https://www.chur.ch/index.php/filme",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:11:15.577Z",
+      "lastCheckedAt": "2026-12-01T23:11:15.577Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

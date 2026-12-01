@@ -5954,10 +5954,15 @@
       "title": "Filme",
       "url": "https://www.chur.ch/index.php/filme",
       "period": "Discovered as a linked public archive/document from Downloadbilder",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/downloadbilder"
+      "discoveredFrom": "https://www.chur.ch/index.php/downloadbilder",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:11:15.577Z",
+      "finalUrl": "https://www.chur.ch/index.php/filme",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:11:15.577Z"
     },
     {
       "recordId": "src-3d01f9d3178e3017",
@@ -38684,7 +38689,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:11:05.482Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:11:15.577Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
