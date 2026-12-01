@@ -5112,10 +5112,10 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg&type=AllFields&limit=50",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-01T22:01:33.975Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-01T22:07:14.572Z",
       "lastError": "SOURCE_HTTP_500",
-      "nextAttemptAt": "2026-12-01T22:06:35.204Z",
+      "nextAttemptAt": "2026-12-01T22:17:15.442Z",
       "failureClass": "transient"
     },
     {
@@ -11717,7 +11717,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T22:07:04.874Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T22:07:14.572Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
