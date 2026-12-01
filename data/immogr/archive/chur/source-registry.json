@@ -1115,6 +1115,18 @@
       "lastCheckedAt": "2026-12-01T22:59:40.685Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f8321859e662a850",
+      "localityId": "chur",
+      "name": "Mis Chur",
+      "canonicalUrl": "https://www.chur.ch/index.php/_rtr/imelder",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:00:16.676Z",
+      "lastCheckedAt": "2026-12-01T23:00:16.676Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

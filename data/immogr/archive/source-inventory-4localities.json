@@ -5702,10 +5702,15 @@
       "title": "Mis Chur",
       "url": "https://www.chur.ch/index.php/_rtr/imelder",
       "period": "Discovered as a linked public archive/document from Fotoalben",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/fotoalbum"
+      "discoveredFrom": "https://www.chur.ch/index.php/fotoalbum",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:00:16.676Z",
+      "finalUrl": "https://www.chur.ch/index.php/mischur",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:00:16.676Z"
     },
     {
       "recordId": "src-c06f9f0c8a87d7bf",
@@ -33221,6 +33226,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=3"
+    },
+    {
+      "recordId": "src-3608548c4dae85d2",
+      "sourceId": "src-3608548c4dae85d2",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "Mis Chur (ausgewählt)",
+      "url": "https://www.chur.ch/index.php/mischur",
+      "period": "Discovered as a linked public archive/document from Mis Chur",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/index.php/_rtr/imelder"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -33241,7 +33259,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:00:07.581Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:00:16.676Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
