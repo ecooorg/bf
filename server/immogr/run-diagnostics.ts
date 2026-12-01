@@ -34,11 +34,19 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
  const json=JSON.stringify(snapshot,null,2)+'\n',log=diagnosticLog(snapshot,json),basePath='data/immogr/runs/'+runFolderName(snapshot),files=[{path:'data/immogr/latest-run.json',content:json},{path:'data/immogr/latest-run.log',content:log},{path:basePath+'/result.json',content:json},{path:basePath+'/diagnostic.log',content:log}];
  try{
   const ref=await request(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/')),parentSha=ref.object.sha,base=await request(api+'/git/commits/'+parentSha);
-  const existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1'),archivedRunIds=[...new Set((existing.tree||[]).map((item:any)=>String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\/(?:result\.json|diagnostic\.log)$/)?.[1]).filter(Boolean))].sort().reverse();
-  const staleIds=archivedRunIds.filter((id:string)=>id!==runFolderName(snapshot)).slice(RETAIN_RUNS-1),deletions=(existing.tree||[]).filter((item:any)=>staleIds.some((id:string)=>item.path.startsWith('data/immogr/runs/'+id+'/')) .map((item:any)=>({path:item.path,mode:item.mode||'100644',type:item.type||'blob',sha:null}));
-  const blobs=await Promise.all(files.map(file=>request(api+'/git/blobs','POST',{content:file.content,encoding:'utf-8'})));
-  const tree=await request(api+'/git/trees','POST',{base_tree:base.tree.sha,tree:[...files.map((file,i)=>({path:file.path,mode:'100644',type:'blob',sha:blobs[i].sha})),...deletions]});
-  const commit=await request(api+'/git/commits','POST',{message:'ImmoGR: archive run '+snapshot.runId+' (retain '+RETAIN_RUNS+')',tree:tree.sha,parents:[parentSha]});
+  const existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1'),treeItems=existing.tree||[];
+  const archiveIds=new Set(treeItems.map((item:any)=>String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\/(?:result\.json|diagnostic\.log)$/)?.[1]).filter(Boolean));
+  const legacyFiles=treeItems.filter((item:any)=>/^data\/immogr\/runs\/[^/]+\.json$/.test(String(item.path||'')));
+  const migratedEntries:any[]=[];
+  for(const item of legacyFiles){
+   try{const blob=await request(api+'/git/blobs/'+item.sha),old=JSON.parse(Buffer.from(blob.content,'base64').toString('utf8')) as ImmoGRRunSnapshot;if(old?.runId&&old?.completedAt){const folder=runFolderName(old),oldJson=JSON.stringify(old,null,2)+'\n',oldLog=diagnosticLog(old,oldJson);archiveIds.add(folder);migratedEntries.push({folder,files:[{path:'data/immogr/runs/'+folder+'/result.json',content:oldJson},{path:'data/immogr/runs/'+folder+'/diagnostic.log',content:oldLog}]});}}catch{/* leave invalid legacy blob for safe deletion from the new archive tree */}
+  }
+  archiveIds.add(runFolderName(snapshot));
+  const keepIds=[...archiveIds].sort().reverse().slice(0,RETAIN_RUNS),staleIds=[...archiveIds].filter((id:string)=>!keepIds.includes(id));
+  const deletions=treeItems.filter((item:any)=>legacyFiles.some((legacy:any)=>legacy.path===item.path)||staleIds.some((id:string)=>item.path.startsWith('data/immogr/runs/'+id+'/'))).map((item:any)=>({path:item.path,mode:item.mode||'100644',type:item.type||'blob',sha:null}));
+  const archiveFiles=migratedEntries.filter((entry:any)=>keepIds.includes(entry.folder)).flatMap((entry:any)=>entry.files),allFiles=[...files,...archiveFiles];
+  const blobs=await Promise.all(allFiles.map(file=>request(api+'/git/blobs','POST',{content:file.content,encoding:'utf-8'})));
+  const tree=await request(api+'/git/trees','POST',{base_tree:base.tree.sha,tree:[...allFiles.map((file,i)=>({path:file.path,mode:'100644',type:'blob',sha:blobs[i].sha})),...deletions]});  const commit=await request(api+'/git/commits','POST',{message:'ImmoGR: archive run '+snapshot.runId+' (retain '+RETAIN_RUNS+')',tree:tree.sha,parents:[parentSha]});
   await request(api+'/git/refs/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/'),'PATCH',{sha:commit.sha,force:false});
   return {saved:true,commitSha:commit.sha,branch,paths:files.map(file=>file.path)};
  }catch(error){return {saved:false,reason:String((error as Error)?.message||error).slice(0,240)};}
