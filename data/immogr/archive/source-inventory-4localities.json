@@ -11915,10 +11915,15 @@
       "title": "Programm / Technikum des Kantons Zürich in Winterthur 10",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:journal=twj-002",
       "period": "Discovered as a linked public archive/document from Rubrik 184",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:28:45.172Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:journal=twj-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:28:45.172Z"
     },
     {
       "recordId": "src-e33c5d97a8dc3f82",
@@ -46807,6 +46812,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Article&f:author=Coaz,%20C."
+    },
+    {
+      "recordId": "src-f3f9c2a5107472e4",
+      "sourceId": "src-f3f9c2a5107472e4",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=praden&lang=de&f:journal=twj-002",
+      "period": "Discovered as a linked public archive/document from Programm / Technikum des Kantons Zürich in Winterthur 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:journal=twj-002"
+    },
+    {
+      "recordId": "src-210669c2aa2662c5",
+      "sourceId": "src-210669c2aa2662c5",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=praden&lang=fr&f:journal=twj-002",
+      "period": "Discovered as a linked public archive/document from Programm / Technikum des Kantons Zürich in Winterthur 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:journal=twj-002"
+    },
+    {
+      "recordId": "src-92cf50e0797ff2ec",
+      "sourceId": "src-92cf50e0797ff2ec",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=praden&lang=en&f:journal=twj-002",
+      "period": "Discovered as a linked public archive/document from Programm / Technikum des Kantons Zürich in Winterthur 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:journal=twj-002"
+    },
+    {
+      "recordId": "src-b9bee97f3e67e55f",
+      "sourceId": "src-b9bee97f3e67e55f",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Typ Rubrik",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:journal=twj-002",
+      "period": "Discovered as a linked public archive/document from Programm / Technikum des Kantons Zürich in Winterthur 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:journal=twj-002"
+    },
+    {
+      "recordId": "src-1cb293d8822cf0fa",
+      "sourceId": "src-1cb293d8822cf0fa",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Technikum des Kantons Zürich in Winterthur 10",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:editor=Technikum%20des%20Kantons%20Z%C3%BCrich%20in%20Winterthur&f:journal=twj-002",
+      "period": "Discovered as a linked public archive/document from Programm / Technikum des Kantons Zürich in Winterthur 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:journal=twj-002"
+    },
+    {
+      "recordId": "src-e0ae7d84f283e522",
+      "sourceId": "src-e0ae7d84f283e522",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Technik 10",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Group&f:journal=twj-002",
+      "period": "Discovered as a linked public archive/document from Programm / Technikum des Kantons Zürich in Winterthur 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:journal=twj-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -46827,7 +46910,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T23:28:36.071Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T23:28:45.172Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

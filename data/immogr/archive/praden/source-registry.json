@@ -1703,6 +1703,18 @@
       "lastCheckedAt": "2026-12-01T23:28:02.304Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b3c52f9e0a3826b1",
+      "localityId": "praden",
+      "name": "Programm / Technikum des Kantons Zürich in Winterthur 10",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:journal=twj-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:28:45.172Z",
+      "lastCheckedAt": "2026-12-01T23:28:45.172Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
