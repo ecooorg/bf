@@ -1585,12 +1585,13 @@
       "locality": "tschiertschen",
       "family": "porta_cultura_discovery",
       "title": "Porta Cultura search: Tschiertschen",
-      "url": "https://portacultura.gr.ch/search/?q=Tschiertschen",
+      "url": "https://portacultura.gr.ch/search/?query=Tschiertschen",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "seedType": "discovery_query"
+      "seedType": "discovery_query",
+      "attempts": 0
     },
     {
       "recordId": "seed-tschiertschen-internet_archive_discovery",
@@ -1689,12 +1690,13 @@
       "locality": "praden",
       "family": "porta_cultura_discovery",
       "title": "Porta Cultura search: Praden",
-      "url": "https://portacultura.gr.ch/search/?q=Praden",
+      "url": "https://portacultura.gr.ch/search/?query=Praden",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "seedType": "discovery_query"
+      "seedType": "discovery_query",
+      "attempts": 0
     },
     {
       "recordId": "seed-praden-swiss_newspapers_discovery",
@@ -1819,12 +1821,13 @@
       "locality": "passugg",
       "family": "porta_cultura_discovery",
       "title": "Porta Cultura search: Passugg",
-      "url": "https://portacultura.gr.ch/search/?q=Passugg",
+      "url": "https://portacultura.gr.ch/search/?query=Passugg",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "seedType": "discovery_query"
+      "seedType": "discovery_query",
+      "attempts": 0
     },
     {
       "recordId": "seed-passugg-swiss_newspapers_discovery",
@@ -1949,12 +1952,13 @@
       "locality": "chur",
       "family": "porta_cultura_discovery",
       "title": "Porta Cultura search: Chur",
-      "url": "https://portacultura.gr.ch/search/?q=Chur",
+      "url": "https://portacultura.gr.ch/search/?query=Chur",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "seedType": "discovery_query"
+      "seedType": "discovery_query",
+      "attempts": 0
     },
     {
       "recordId": "seed-chur-swiss_newspapers_discovery",
@@ -2678,6 +2682,118 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://pro-tschiertschen-praden.ch/"
+    },
+    {
+      "recordId": "src-650d392b-3f576372",
+      "sourceId": "src-650d392b-3f576372",
+      "locality": "tschiertschen",
+      "family": "memobase_audiovisual_discovery",
+      "title": "Memobase CC0 audiovisual heritage search: Tschiertschen",
+      "url": "https://api.memobase.ch/record/search?q=Tschiertschen&size=20",
+      "period": "Public archive/bibliographic search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "CC0",
+      "seedType": "discovery_query",
+      "discoveredFrom": "Expanded public Swiss heritage catalogue coverage"
+    },
+    {
+      "recordId": "src-753b8628-2f61dc73",
+      "sourceId": "src-753b8628-2f61dc73",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Swisscollections national library/archive catalogue search: Tschiertschen",
+      "url": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen&type=AllFields&limit=50",
+      "period": "Public archive/bibliographic search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "seedType": "discovery_query",
+      "discoveredFrom": "Expanded public Swiss heritage catalogue coverage"
+    },
+    {
+      "recordId": "src-4b200ec0-117a549b",
+      "sourceId": "src-4b200ec0-117a549b",
+      "locality": "praden",
+      "family": "memobase_audiovisual_discovery",
+      "title": "Memobase CC0 audiovisual heritage search: Praden",
+      "url": "https://api.memobase.ch/record/search?q=Praden&size=20",
+      "period": "Public archive/bibliographic search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "CC0",
+      "seedType": "discovery_query",
+      "discoveredFrom": "Expanded public Swiss heritage catalogue coverage"
+    },
+    {
+      "recordId": "src-fedd7f495b78daec",
+      "sourceId": "src-fedd7f495b78daec",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Swisscollections national library/archive catalogue search: Praden",
+      "url": "https://swisscollections.ch/Search/Results?lookfor=Praden&type=AllFields&limit=50",
+      "period": "Public archive/bibliographic search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "seedType": "discovery_query",
+      "discoveredFrom": "Expanded public Swiss heritage catalogue coverage"
+    },
+    {
+      "recordId": "src-d62f88be738a2d1b",
+      "sourceId": "src-d62f88be738a2d1b",
+      "locality": "passugg",
+      "family": "memobase_audiovisual_discovery",
+      "title": "Memobase CC0 audiovisual heritage search: Passugg",
+      "url": "https://api.memobase.ch/record/search?q=Passugg&size=20",
+      "period": "Public archive/bibliographic search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "CC0",
+      "seedType": "discovery_query",
+      "discoveredFrom": "Expanded public Swiss heritage catalogue coverage"
+    },
+    {
+      "recordId": "src-fc43bb9159e61e34",
+      "sourceId": "src-fc43bb9159e61e34",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Swisscollections national library/archive catalogue search: Passugg",
+      "url": "https://swisscollections.ch/Search/Results?lookfor=Passugg&type=AllFields&limit=50",
+      "period": "Public archive/bibliographic search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "seedType": "discovery_query",
+      "discoveredFrom": "Expanded public Swiss heritage catalogue coverage"
+    },
+    {
+      "recordId": "src-ae4e1d14bebb8b1",
+      "sourceId": "src-ae4e1d14bebb8b1",
+      "locality": "chur",
+      "family": "memobase_audiovisual_discovery",
+      "title": "Memobase CC0 audiovisual heritage search: Chur",
+      "url": "https://api.memobase.ch/record/search?q=Chur&size=20",
+      "period": "Public archive/bibliographic search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "CC0",
+      "seedType": "discovery_query",
+      "discoveredFrom": "Expanded public Swiss heritage catalogue coverage"
+    },
+    {
+      "recordId": "src-679f5349-3dc50914",
+      "sourceId": "src-679f5349-3dc50914",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Swisscollections national library/archive catalogue search: Chur",
+      "url": "https://swisscollections.ch/Search/Results?lookfor=Chur&type=AllFields&limit=50",
+      "period": "Public archive/bibliographic search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "seedType": "discovery_query",
+      "discoveredFrom": "Expanded public Swiss heritage catalogue coverage"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -2700,5 +2816,5 @@
   },
   "collectionCursorLocality": "chur",
   "lastCollectionAt": "2026-12-01T21:27:50.946Z",
-  "updatedAt": "2026-12-01T21:20:34.318Z"
+  "updatedAt": "2026-12-01T21:27:54.614Z"
 }
