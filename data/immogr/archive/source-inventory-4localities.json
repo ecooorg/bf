@@ -16980,10 +16980,15 @@
       "title": "Bulletin des Schweizerischen Elektrotechnischen Vereins 10",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=sev-001",
       "period": "Discovered as a linked public archive/document from Register 65",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:51:58.175Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=sev-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:51:58.175Z"
     },
     {
       "recordId": "src-637e7d03af7b8050",
@@ -56413,6 +56418,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-001&expand=author"
+    },
+    {
+      "recordId": "src-394eece56ce2b52f",
+      "sourceId": "src-394eece56ce2b52f",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=tschiertschen&lang=de&f:journal=sev-001",
+      "period": "Discovered as a linked public archive/document from Bulletin des Schweizerischen Elektrotechnischen Vereins 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=sev-001"
+    },
+    {
+      "recordId": "src-b4b0181c8468039e",
+      "sourceId": "src-b4b0181c8468039e",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=tschiertschen&lang=fr&f:journal=sev-001",
+      "period": "Discovered as a linked public archive/document from Bulletin des Schweizerischen Elektrotechnischen Vereins 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=sev-001"
+    },
+    {
+      "recordId": "src-91f5952ee33284cc",
+      "sourceId": "src-91f5952ee33284cc",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=tschiertschen&lang=en&f:journal=sev-001",
+      "period": "Discovered as a linked public archive/document from Bulletin des Schweizerischen Elektrotechnischen Vereins 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=sev-001"
+    },
+    {
+      "recordId": "src-34910fb531ac350a",
+      "sourceId": "src-34910fb531ac350a",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Typ Register",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=sev-001",
+      "period": "Discovered as a linked public archive/document from Bulletin des Schweizerischen Elektrotechnischen Vereins 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=sev-001"
+    },
+    {
+      "recordId": "src-bc34c930d387e999",
+      "sourceId": "src-bc34c930d387e999",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Schweizerischer Elektrotechnischer Verein ; Verband Schweizerischer Elektrizitätswerke 10",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:editor=Schweizerischer%20Elektrotechnischer%20Verein%20%3B%20Verband%20Schweizerischer%20Elektrizit%C3%A4tswerke&f:journal=sev-001",
+      "period": "Discovered as a linked public archive/document from Bulletin des Schweizerischen Elektrotechnischen Vereins 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=sev-001"
+    },
+    {
+      "recordId": "src-dfac9ab6a919c779",
+      "sourceId": "src-dfac9ab6a919c779",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Technik 10",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=technology&f:type=Index&f:journal=sev-001",
+      "period": "Discovered as a linked public archive/document from Bulletin des Schweizerischen Elektrotechnischen Vereins 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Index&f:journal=sev-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -56433,7 +56516,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T23:51:43.273Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T23:51:58.175Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
