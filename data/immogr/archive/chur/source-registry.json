@@ -1355,6 +1355,18 @@
       "lastCheckedAt": "2026-12-01T23:15:43.974Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1165a69a101994c8",
+      "localityId": "chur",
+      "name": "Chur - die älteste Stadt der Schweiz",
+      "canonicalUrl": "https://www.chur.ch/index.php/geschichtechur/65665",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:16:23.574Z",
+      "lastCheckedAt": "2026-12-01T23:16:23.574Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

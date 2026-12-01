@@ -6061,10 +6061,15 @@
       "title": "Chur - die älteste Stadt der Schweiz",
       "url": "https://www.chur.ch/index.php/geschichtechur/65665",
       "period": "Discovered as a linked public archive/document from Downloadbilder",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/downloadbilder"
+      "discoveredFrom": "https://www.chur.ch/index.php/downloadbilder",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:16:23.574Z",
+      "finalUrl": "https://www.chur.ch/index.php/geschichte",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:16:23.574Z"
     },
     {
       "recordId": "src-0fb7302e23787b17",
@@ -41060,6 +41065,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Advertising&lang=de&q=passugg"
+    },
+    {
+      "recordId": "src-ab38b989985c90da",
+      "sourceId": "src-ab38b989985c90da",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "Chur – die älteste Stadt der Schweiz (ausgewählt)",
+      "url": "https://www.chur.ch/index.php/geschichte",
+      "period": "Discovered as a linked public archive/document from Chur - die älteste Stadt der Schweiz",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/index.php/geschichtechur/65665"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -41080,7 +41098,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:16:14.572Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:16:23.574Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
