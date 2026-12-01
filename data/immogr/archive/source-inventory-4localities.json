@@ -6097,10 +6097,15 @@
       "title": "Historische Aufarbeitung",
       "url": "https://www.chur.ch/index.php/geschichtechur/91847",
       "period": "Discovered as a linked public archive/document from Publikationen",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/publikationen"
+      "discoveredFrom": "https://www.chur.ch/index.php/publikationen",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:18:06.774Z",
+      "finalUrl": "https://www.chur.ch/index.php/historischeaufarbeitung",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:18:06.774Z"
     },
     {
       "recordId": "src-6eb16d3d8aa76c5b",
@@ -41724,6 +41729,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Article&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-750b64a325d1d5b6",
+      "sourceId": "src-750b64a325d1d5b6",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "Historische Aufarbeitung (ausgewählt)",
+      "url": "https://www.chur.ch/index.php/historischeaufarbeitung",
+      "period": "Discovered as a linked public archive/document from Historische Aufarbeitung",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/index.php/geschichtechur/91847"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -41744,7 +41762,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:17:56.479Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T23:18:06.774Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
