@@ -539,6 +539,18 @@
       "lastCheckedAt": "2026-12-01T22:08:43.873Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ace9c0224cca22da",
+      "localityId": "chur",
+      "name": "Canton Graubünden open-data catalogue search: Chur",
+      "canonicalUrl": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Chur&limit=20&offset=0",
+      "canonicalDomain": "data.gr.ch",
+      "sourceFamily": "graubunden_open_data_discovery",
+      "firstSeenAt": "2026-12-01T22:09:47.691Z",
+      "lastCheckedAt": "2026-12-01T22:09:47.691Z",
+      "rightsStatus": "pending",
+      "status": "metadata_only"
     }
   ]
 }
