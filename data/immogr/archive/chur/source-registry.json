@@ -239,6 +239,18 @@
       "lastCheckedAt": "2026-12-01T21:47:23.738Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-dff250dd164ba658",
+      "localityId": "chur",
+      "name": "Feuerwehr Einsatzberichte Archiv",
+      "canonicalUrl": "https://www.chur.ch/index.php/einsatzberichtearchiv",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:48:52.675Z",
+      "lastCheckedAt": "2026-12-01T21:48:52.675Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
