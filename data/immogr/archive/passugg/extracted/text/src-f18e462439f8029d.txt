@@ -1,0 +1,34 @@
+Agricultural and Biological Sciences | OpenAlex Product Help 
+ Pricing About Jobs Log in Get started 
+
+ Field
+
+ Add to collection 
+
+ Agricultural and Biological Sciences
+
+ Description: study of plant and animal biology for food, fuel, fiber, and reclamation, including environmental and economic impacts 
+
+ Alternate names: scientific agriculture, agrobiology 
+
+ Child subfields: General Agricultural and Biological Sciences, Agronomy and Crop Science, Animal Science and Zoology, Aquatic Science, Ecology, Evolution, Behavior and Systematics, Food Science, Forestry, Horticulture, Insect Science, Plant Science, Soil Science 
+ show all 11 
+ Sibling fields: Arts and Humanities, Biochemistry, Genetics and Molecular Biology, Business, Management and Accounting, Chemical Engineering, Chemistry, Computer Science, Decision Sciences, Earth and Planetary Sciences, Economics, Econometrics and Finance, Energy, Engineering, Environmental Science, Immunology and Microbiology, Materials Science, Mathematics, Medicine, Neuroscience, Nursing, Pharmacology, Toxicology and Pharmaceutics, Physics and Astronomy, Psychology, Social Sciences, Veterinary, Dentistry, Health Professions 
+ show all 25 
+ Parent domain: Life Sciences 
+
+ OpenAlex ID: fields/11 
+
+ A Revised Medium for Rapid Growth and Bio Assays with Tobacco Tissue Cultures 
+ 1962 · Toshio Murashige , Folke Skoog · Physiologia Plantarum · 77,399 
+
+ Colorimetric Method for Determination of Sugars and Related Substances 
+ 1956 · Michel. DuBois , K. A. Gilles , et al. · Analytical Chemistry · 59,299 
+
+ Methods for Dietary Fiber, Neutral Detergent Fiber, and Nonstarch Polysaccharides in Relation to Animal Nutrition 
+ 1991 · P.J. Van Soest , J.B. Robertson , et al. · Journal of Dairy Science · 33,653 
+
+ Amplification and Direct Sequencing of Fungal Ribosomal Rna Genes for Phylogenetics 
+ 1990 · T.J. White , T. Bruns , et al. · Elsevier eBooks · 31,489 
+
+ An Examination of the Degtjareff Method for Determining Soil Organic Matter, and a Pro

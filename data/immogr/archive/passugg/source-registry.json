@@ -2051,6 +2051,18 @@
       "lastCheckedAt": "2026-12-01T23:54:04.679Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-f18e462439f8029d",
+      "localityId": "passugg",
+      "name": "Agricultural and Biological Sciences",
+      "canonicalUrl": "https://openalex.org/fields/11",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T23:55:21.580Z",
+      "lastCheckedAt": "2026-12-01T23:55:21.580Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

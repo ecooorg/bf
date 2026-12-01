@@ -10766,10 +10766,15 @@
       "title": "Agricultural and Biological Sciences",
       "url": "https://openalex.org/fields/11",
       "period": "Discovered as a linked public archive/document from Research catalogue: Elevational Changes in Bacterial Microbiota Structure and Diversity in an Arthropod-Disease Vector",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://openalex.org/W3203563710"
+      "discoveredFrom": "https://openalex.org/W3203563710",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:55:21.580Z",
+      "finalUrl": "https://openalex.org/fields/11",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:55:21.580Z"
     },
     {
       "recordId": "src-02ef2ff987f3692c",
@@ -57743,6 +57748,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&expand=type"
+    },
+    {
+      "recordId": "src-f6a6971fa1cf6e40",
+      "sourceId": "src-f6a6971fa1cf6e40",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "General Agricultural and Biological Sciences,",
+      "url": "https://openalex.org/subfields/1100",
+      "period": "Discovered as a linked public archive/document from Agricultural and Biological Sciences",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/fields/11"
+    },
+    {
+      "recordId": "src-0b674c97e48c69d8",
+      "sourceId": "src-0b674c97e48c69d8",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "Plant Science,",
+      "url": "https://openalex.org/subfields/1110",
+      "period": "Discovered as a linked public archive/document from Agricultural and Biological Sciences",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/fields/11"
+    },
+    {
+      "recordId": "src-197311fee780e5ba",
+      "sourceId": "src-197311fee780e5ba",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "A Revised Medium for Rapid Growth and Bio Assays with Tobacco Tissue Cultures",
+      "url": "https://openalex.org/works/W2024556021",
+      "period": "Discovered as a linked public archive/document from Agricultural and Biological Sciences",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/fields/11"
+    },
+    {
+      "recordId": "src-a1c8e81c043dea88",
+      "sourceId": "src-a1c8e81c043dea88",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "The plant immune system",
+      "url": "https://openalex.org/works/W2162515800",
+      "period": "Discovered as a linked public archive/document from Agricultural and Biological Sciences",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/fields/11"
+    },
+    {
+      "recordId": "src-fcd2025438cff24d",
+      "sourceId": "src-fcd2025438cff24d",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "Reactive oxygen species and antioxidant machinery in abiotic stress tolerance in crop plants",
+      "url": "https://openalex.org/works/W2126386203",
+      "period": "Discovered as a linked public archive/document from Agricultural and Biological Sciences",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/fields/11"
+    },
+    {
+      "recordId": "src-53b970a710603703",
+      "sourceId": "src-53b970a710603703",
+      "locality": "passugg",
+      "family": "openalex_discovery",
+      "title": "Plant Products as Antimicrobial Agents",
+      "url": "https://openalex.org/works/W2110837175",
+      "period": "Discovered as a linked public archive/document from Agricultural and Biological Sciences",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/fields/11"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -57763,7 +57846,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T23:55:11.871Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T23:55:21.580Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
