@@ -1579,6 +1579,18 @@
       "lastCheckedAt": "2026-12-01T22:21:18.481Z",
       "rightsStatus": "pending",
       "status": "manual_review"
+    },
+    {
+      "sourceId": "src-690b21fb8e7098f4",
+      "localityId": "tschiertschen",
+      "name": "Einzahlungsschein Mitgliederbeitrag",
+      "canonicalUrl": "https://www.tschiertschen.ch/sites/tschiertschen/files/2023-03/tvtp_einzahlungsschein_mitgliederbeitr%C3%A4ge.pdf",
+      "canonicalDomain": "www.tschiertschen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T22:22:46.678Z",
+      "lastCheckedAt": "2026-12-01T22:22:46.678Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
