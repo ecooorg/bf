@@ -1,0 +1,181 @@
+Tschiertschen: Hotel Pension Jäger 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Tschiertschen: Hotel Pension J... 
+
+ Tschiertschen: Hotel Pension Jäger
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Tschiertschen: Hotel Pension Jäger / 1945-1946 
+
+ Mappe 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA PA 554 B 560 ( Band-Nr. 95 (Aktenzeichen 468/1) )
+
+ LEADER 
+ 00000npmaa2200000 c 4500 
+
+ 001 
+ 991170522882405501 
+
+ 005 
+ 20240904191934.0 
+
+ 006 
+ k||| i| 
+
+ 007 
+ kv ||| 
+
+ 007 
+ cr ||||||||||| 
+
+ 008 
+ 170119m19451946xx und d 
+
+ 019 
+
+ |a  Exemplarspezifische Aufnahme, gesperrt für Veränderungen und das Anhängen von Signaturen. 
+ |5  HAN/11.11.2020/bmt 
+
+ 024 
+ 7 
+
+ |a  10.7891/e-manuscripta-89750 
+ |2  doi 
+
+ 035 
+
+ |a  (HAN)000303901DSV05 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170522882405501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972438034205504 
+ |9  (41SLSP_UBS)9972438034205504 
+
+ 040 
+
+ |a  CH-001880-7 
+ |b  ger 
+ |e  HAN-Katalogisierungsregeln 
+
+ 046 
+
+ |a  m 
+ |c  1945 
+ |e  1946 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Tschiertschen: Hotel Pension Jäger 
+
+ 264 
+
+ 0 
+
+ |c  1945-1946 
+
+ 300 
+
+ |a  Mappe 
+
+ 336 
+
+ |b  xxx 
+ |2  rdacontent 
+
+ 337 
+
+ |b  c 
+ |2  rdamedia 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  cr 
+ |2  rdacarrier 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 351 
+
+ |c  Dossier=File 
+
+ 490 
+ 1 
+
+ |a  Archiv Schweizerische Hotel-Treuhand-Gesellschaft. B, Gesuche. Serie 1 
+ |v  560 
+
+ 500 
+
+ |a  Bauherr: R. Achermann-Anhorn; Bauvorhaben: Betriebserweiterung durch Ausbau: Keller: 2 Dienstenzimmer, Patisserie und Nebenräume, separater Nebeneingang; Erdgeschoss: Tea-Room, Office, WC-Anlagen, separater Zugang von der Strasse; 1. und 2. Stock: Gästezimmer, Bade und Ab

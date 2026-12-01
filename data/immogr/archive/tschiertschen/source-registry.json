@@ -1735,6 +1735,18 @@
       "lastCheckedAt": "2026-12-01T22:34:47.775Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-24eb18d727f048a7",
+      "localityId": "tschiertschen",
+      "name": "Tschiertschen: Hotel Pension Jäger 1945-1946 Dossier=File Basel, Schweiz. Wirtschaftsarchiv , SWA PA 554 B 560 ( Band-Nr. 95 (Aktenzeichen 468/1) )",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522882405501?sid=268671512",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-01T22:35:21.074Z",
+      "lastCheckedAt": "2026-12-01T22:35:21.074Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
