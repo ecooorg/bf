@@ -1075,6 +1075,18 @@
       "lastCheckedAt": "2026-12-01T18:31:32.321Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f06d518db321cb04",
+      "localityId": "tschiertschen",
+      "name": "Von der Güdaspitz und anderem von Tschiertschen (1924)",
+      "canonicalUrl": "https://www.e-periodica.ch/cntmng?pid=ngg-002%3A1924%3A64%3A%3A464#page=2",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "historical_geography_and_topography",
+      "firstSeenAt": "2026-12-01T21:30:13.523Z",
+      "lastCheckedAt": "2026-12-01T21:30:13.523Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
