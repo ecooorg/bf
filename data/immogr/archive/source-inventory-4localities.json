@@ -420,6 +420,160 @@
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-01-tschiertschen-village-history-pdf-2017-edition",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "Tschiertschen village history PDF (2017 edition)",
+      "url": "https://www.tschiertschen-praden.ch/wp-content/uploads/2017/05/Geschichte_Tschiertschen.pdf",
+      "period": "Municipal history covering settlement, Walser migration, early tourism, pensions, hotels and local development.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-02-hotel-pension-j-ger-advertisement-in-swiss-alpine-cl",
+      "locality": "tschiertschen",
+      "family": "historical_newspapers_and_classifieds",
+      "title": "Hotel-Pension Jäger advertisement in Swiss Alpine Club periodical (1956)",
+      "url": "https://www.e-periodica.ch/cntmng?pid=sac-002%3A1956%3A34%3A%3A341#page=5",
+      "period": "Periodical page advertises Hotel-Pension Jäger, Tschiertschen; includes family Thöni, rooms, running water, dormitory, alpine farm and fishing waters.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-03-state-archive-photo-finding-aid-fn-xxii-schmidli-ca-",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "State Archive photo finding aid FN XXII Schmidli (ca. 1953)",
+      "url": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/fotosammlungen/Documents/FN_XXII_Schmidli.pdf",
+      "period": "Finding aid enumerates 1953 photographs of Hotel Jäger interiors, restaurant and garden, Pension Brüesch, village streets and mountain buildings.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-04-state-archive-digital-photo-collection-n10-hurler-ts",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "State Archive digital photo collection N10 Hurler, Tschiertschen and Wiesen (1915–ca. 1950)",
+      "url": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/fotosammlungen/Documents/N10%20Hurler%20Richard%20Findmittel.pdf",
+      "period": "Finding aid for 751 photographs, primarily landscapes and village views of Tschiertschen, Wiesen and Arosa; includes portraits and event photographs.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-05-porta-cultura-fn-xxii-086-hotel-pension-br-esch-with",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "Porta Cultura FN XXII/086 Hotel/Pension Brüesch with surroundings (ca. 1953)",
+      "url": "https://portacultura.gr.ch/records/f37a79ac1f33470192fbd3bedf8da920",
+      "period": "State Archive glass negative; hotel/pension with church tower and neighbouring buildings; freely viewable, reproduction copyright reserved.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-06-porta-cultura-fn-xxii-052-pension-br-esch-st-bli-now",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "Porta Cultura FN XXII/052 Pension Brüesch Stübli, now Hotel Gürgaletsch (ca. 1953)",
+      "url": "https://portacultura.gr.ch/records/365da959f7f744cdac4df681b2f557d8",
+      "period": "State Archive photograph of the Stübli; freely viewable, reproduction copyright reserved.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-07-porta-cultura-fn-xxii-050-pension-br-esch-hall-ca-19",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "Porta Cultura FN XXII/050 Pension Brüesch hall (ca. 1953)",
+      "url": "https://portacultura.gr.ch/records/f7ae7acca7464313a8f3a39ab72e5997",
+      "period": "State Archive negative; hall with set tables; freely viewable, reproduction copyright reserved.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-08-porta-cultura-fn-xxii-053-pension-br-esch-hall-ca-19",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "Porta Cultura FN XXII/053 Pension Brüesch hall (ca. 1953)",
+      "url": "https://portacultura.gr.ch/records/ba0a297de5e94a389a1cd1fa4f2a1dfd",
+      "period": "State Archive glass negative of Pension Brüesch hall; freely viewable, reproduction copyright reserved.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-09-porta-cultura-fn-xxii-055-pension-br-esch-passage-be",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "Porta Cultura FN XXII/055 Pension Brüesch passage before the Stübli (ca. 1953)",
+      "url": "https://portacultura.gr.ch/records/cb450978e164499d9388f4c581b0c6d4",
+      "period": "State Archive glass negative showing the passage; freely viewable, reproduction copyright reserved.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-10-porta-cultura-fn-xxii-057-pension-br-esch-extension-",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "Porta Cultura FN XXII/057 Pension Brüesch extension, valley side (ca. 1953)",
+      "url": "https://portacultura.gr.ch/records/657dd18a28b1447b9364cb7888876ca8",
+      "period": "State Archive glass negative showing the extension and mountain view; freely viewable, reproduction copyright reserved.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-11-porta-cultura-fn-xxii-060-hotel-alpina-exterior-ca-1",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "Porta Cultura FN XXII/060 Hotel Alpina exterior (ca. 1953)",
+      "url": "https://portacultura.gr.ch/records/59bb391bea254fe49acb126c301236ce",
+      "period": "State Archive photograph of the Hotel Alpina south side; freely viewable, reproduction copyright reserved.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-12-porta-cultura-fr-a-xii-23-f-2-136-tschiertschen-wint",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "Porta Cultura FR-A XII 23 f 2-136 Tschiertschen winter view (ca. 1960)",
+      "url": "https://portacultura.gr.ch/records/b99b481f709840a580af0b0179961bb0",
+      "period": "State Archive photograph of a winter village view; freely viewable; rights metadata requires review.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-13-porta-cultura-fr-a-sp-iii-15m-xiii-01-old-schoolhous",
+      "locality": "tschiertschen",
+      "family": "municipal_and_tourism_archives",
+      "title": "Porta Cultura FR-A Sp III/15m XIII.01 old schoolhouse of Tschiertschen (ca. 1906–1980)",
+      "url": "https://portacultura.gr.ch/api/records/d805f0af98ac465aa5901d3711adc32b/export/",
+      "period": "State Archive dossier of the old schoolhouse; provenance includes a donation from Praden; freely viewable, reproduction copyright reserved.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-14-porta-cultura-fn-xii-13-18-nr-02286-a-tschiertschen-",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "Porta Cultura FN XII 13/18 Nr. 02286/A Tschiertschen church and Pension Central (1908)",
+      "url": "https://portacultura.gr.ch/api/records/7357465d4ba948e0afcc1369cef30d5f/export/",
+      "period": "State Archive photograph of the Reformed church, Pension Central (Calonder) and surroundings, dated 1908.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage."
