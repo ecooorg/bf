@@ -3763,10 +3763,10 @@
       "rightsReview": "pending",
       "seedType": "discovery_query",
       "discoveredFrom": "Curated official and scholarly locality sources",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-01T21:56:14.874Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-01T22:01:28.473Z",
       "lastError": "Invalid PDF structure.",
-      "nextAttemptAt": "2026-12-01T22:01:15.593Z",
+      "nextAttemptAt": "2026-12-01T22:11:29.012Z",
       "failureClass": "transient"
     },
     {
@@ -9662,7 +9662,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T22:01:20.177Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T22:01:28.473Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
