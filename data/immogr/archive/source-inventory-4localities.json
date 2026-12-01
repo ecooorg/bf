@@ -4908,10 +4908,15 @@
       "title": "Research catalogue: Temperatur und Wasserqualität der Plessur, des Tiejer Bachs und der Landquart bei Klosters/Äuja (Kt. Graubünden): Daten und Interpretation",
       "url": "https://openalex.org/W7233652932",
       "period": "Discovered as a linked public archive/document from OpenAlex research catalogue search: Praden",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://api.openalex.org/works?search=Praden%20Graub%C3%BCnden%20history&per-page=20"
+      "discoveredFrom": "https://api.openalex.org/works?search=Praden%20Graub%C3%BCnden%20history&per-page=20",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:14:58.176Z",
+      "finalUrl": "https://openalex.org/works/W7233652932",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:14:58.176Z"
     },
     {
       "recordId": "src-a8535425809cdd6e",
@@ -14750,7 +14755,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T22:14:48.635Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T22:14:58.176Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
