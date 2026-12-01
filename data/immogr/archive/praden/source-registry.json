@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-01T21:26:03.623Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-981b23839d65428f",
+      "localityId": "praden",
+      "name": "State Archive historical Gemeinde/circle registers",
+      "canonicalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/digitalisiertebestaende/Seiten/default.aspx",
+      "canonicalDomain": "www.gr.ch",
+      "sourceFamily": "public_documents_and_maps",
+      "firstSeenAt": "2026-12-01T21:26:30.017Z",
+      "lastCheckedAt": "2026-12-01T21:26:30.017Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

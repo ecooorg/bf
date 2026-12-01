@@ -283,9 +283,15 @@
       "title": "State Archive historical Gemeinde/circle registers",
       "url": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/digitalisiertebestaende/Seiten/default.aspx",
       "period": "Archive-wide digital register and map guide; Praden entries must be searched and enumerated.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "sourceId": "src-981b23839d65428f",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:26:30.017Z",
+      "finalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/digitalisiertebestaende/Seiten/default.aspx",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:26:30.017Z"
     },
     {
       "recordId": "passugg-0",
@@ -2664,7 +2670,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:26:25.128Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:26:30.017Z",
   "updatedAt": "2026-12-01T21:20:34.318Z"
 }
