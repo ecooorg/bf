@@ -53,3 +53,9 @@ Do not mark a phase complete without code inspection, regression tests and a run
 - **IMPLEMENTED:** property candidate grouping by normalized name + exact locality; distinct source URLs; separate source-observed rental episodes; quote/source provenance; database tables for properties, episodes, and evidence.
 - **PARTIAL:** property identity remains heuristic without address/property-number corroboration; candidates are emitted in run reports but are not yet persisted into the new registry tables automatically.
 - **NOT_IMPLEMENTED:** confirmed address reconciliation, verified separate-unit status, owner/landlord entity resolution.
+
+
+## PATCH 5 — public owner/contact intelligence
+- **IMPLEMENTED:** public email/phone extraction from retrieved text; exact-source association to property candidates; evidence-backed role classification and intermediary/directness labels; timestamps and quote provenance; schema for persisted contact points.
+- **PARTIAL:** no separate contact-page traversal yet; candidate contacts are emitted in run reports but not yet automatically inserted into the registry.
+- **NOT_IMPLEMENTED:** verified owner identity, person/organization resolution, owner-contact validation, outreach status tracking.
