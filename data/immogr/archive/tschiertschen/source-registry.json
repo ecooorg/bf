@@ -2755,6 +2755,18 @@
       "lastCheckedAt": "2026-12-01T23:42:17.778Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4ce59f6174c5f4cf",
+      "localityId": "tschiertschen",
+      "name": "Schweizerische Chorzeitung = Revue suisse des chorales = Rivista svizzera delle corali = Revista dals chors svizzers 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&f:journal=cho-005",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-01T23:43:01.278Z",
+      "lastCheckedAt": "2026-12-01T23:43:01.278Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
