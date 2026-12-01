@@ -587,6 +587,18 @@
       "lastCheckedAt": "2026-12-01T22:19:19.576Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-abfe7f3436094f98",
+      "localityId": "chur",
+      "name": "fotoCH: Chur old town and outskirts collection",
+      "canonicalUrl": "https://foto-ch.ch/fonds/detail/4276",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-01T22:19:57.182Z",
+      "lastCheckedAt": "2026-12-01T22:19:57.182Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
