@@ -131,6 +131,18 @@
       "lastCheckedAt": "2026-12-01T21:38:52.301Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-a44c02caaa9a9468",
+      "localityId": "chur",
+      "name": "E-Periodica journal search: Chur",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=Chur",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T21:39:18.249Z",
+      "lastCheckedAt": "2026-12-01T21:39:18.249Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
