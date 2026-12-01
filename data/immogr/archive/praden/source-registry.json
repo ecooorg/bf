@@ -251,6 +251,18 @@
       "lastCheckedAt": "2026-12-01T21:50:19.733Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-db872bd5450cc2a2",
+      "localityId": "praden",
+      "name": "mehr...",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/fotogruesse-aus-tschiertschen",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T21:50:57.673Z",
+      "lastCheckedAt": "2026-12-01T21:50:57.673Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

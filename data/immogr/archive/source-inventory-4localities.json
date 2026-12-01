@@ -2999,10 +2999,15 @@
       "title": "mehr...",
       "url": "https://pro-tschiertschen-praden.ch/fotogruesse-aus-tschiertschen",
       "period": "Discovered as a linked public archive/document from Pro Tschiertschen-Praden publications",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:50:57.673Z",
+      "finalUrl": "https://pro-tschiertschen-praden.ch/fotogruesse-aus-tschiertschen/",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:50:57.673Z"
     },
     {
       "recordId": "src-d6d8dae88462a282",
@@ -7820,7 +7825,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:50:45.678Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:50:57.673Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
