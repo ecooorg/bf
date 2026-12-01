@@ -1463,6 +1463,18 @@
       "lastCheckedAt": "2026-12-01T23:12:19.574Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-03f3613bd5bb934a",
+      "localityId": "praden",
+      "name": "Wiget, Theodor 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Wiget,%20Theodor",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:12:59.975Z",
+      "lastCheckedAt": "2026-12-01T23:12:59.975Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

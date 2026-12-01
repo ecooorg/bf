@@ -11000,10 +11000,15 @@
       "title": "Wiget, Theodor 1",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Wiget,%20Theodor",
       "period": "Discovered as a linked public archive/document from Heft 867",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:12:59.975Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Wiget,%20Theodor",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:12:59.975Z"
     },
     {
       "recordId": "src-3de2fb9bf51bbf65",
@@ -39416,6 +39421,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:journal=htr-001"
+    },
+    {
+      "recordId": "src-6b2d605b1fa0a59b",
+      "sourceId": "src-6b2d605b1fa0a59b",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:author=Wiget%2C+Theodor&lang=de",
+      "period": "Discovered as a linked public archive/document from Wiget, Theodor 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Wiget,%20Theodor"
+    },
+    {
+      "recordId": "src-85f3e62e4c5e4cb6",
+      "sourceId": "src-85f3e62e4c5e4cb6",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:author=Wiget%2C+Theodor&lang=fr",
+      "period": "Discovered as a linked public archive/document from Wiget, Theodor 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Wiget,%20Theodor"
+    },
+    {
+      "recordId": "src-c961280c9a8723d7",
+      "sourceId": "src-c961280c9a8723d7",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:author=Wiget%2C+Theodor&lang=en",
+      "period": "Discovered as a linked public archive/document from Wiget, Theodor 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Wiget,%20Theodor"
+    },
+    {
+      "recordId": "src-f2d9ba293c60e02e",
+      "sourceId": "src-f2d9ba293c60e02e",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Typ Heft",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Wiget,%20Theodor",
+      "period": "Discovered as a linked public archive/document from Wiget, Theodor 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Wiget,%20Theodor"
+    },
+    {
+      "recordId": "src-76b55b836213d905",
+      "sourceId": "src-76b55b836213d905",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Bündner Seminar-Blätter 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Wiget,%20Theodor&f:journal=bsb-001",
+      "period": "Discovered as a linked public archive/document from Wiget, Theodor 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Wiget,%20Theodor"
+    },
+    {
+      "recordId": "src-fe36cb733e04690d",
+      "sourceId": "src-fe36cb733e04690d",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:type=Issue&f:author=Wiget,%20Theodor",
+      "period": "Discovered as a linked public archive/document from Wiget, Theodor 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:author=Wiget,%20Theodor"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -39436,7 +39519,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T23:12:50.080Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T23:12:59.975Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
