@@ -47,3 +47,9 @@ Do not mark a phase complete without code inspection, regression tests and a run
 ## PATCH 3 — document coverage observability
 - **IMPLEMENTED:** source observations and run summary expose HTML/PDF text coverage, PDF page counts, locality-filtered extracted-entry candidate counts, catalogue pages, and pages with cards.
 - **PARTIAL:** page/entry coverage is not yet a persisted catalogue ledger with per-page coordinates or issue-level completion; OCR for image-only documents is not implemented.
+
+
+## PATCH 4 — property registry and rental history
+- **IMPLEMENTED:** property candidate grouping by normalized name + exact locality; distinct source URLs; separate source-observed rental episodes; quote/source provenance; database tables for properties, episodes, and evidence.
+- **PARTIAL:** property identity remains heuristic without address/property-number corroboration; candidates are emitted in run reports but are not yet persisted into the new registry tables automatically.
+- **NOT_IMPLEMENTED:** confirmed address reconciliation, verified separate-unit status, owner/landlord entity resolution.
