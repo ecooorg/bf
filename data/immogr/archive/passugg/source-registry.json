@@ -1355,6 +1355,18 @@
       "lastCheckedAt": "2026-12-01T23:09:25.277Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-78adf0e8b53fb458",
+      "localityId": "passugg",
+      "name": "Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun 74",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:10:22.981Z",
+      "lastCheckedAt": "2026-12-01T23:10:22.981Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
