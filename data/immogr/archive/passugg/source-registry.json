@@ -1379,6 +1379,18 @@
       "lastCheckedAt": "2026-12-01T23:11:05.482Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d9f2ee3b385591f3",
+      "localityId": "passugg",
+      "name": "Sonos / Schweizerischer Verband für Gehörlosen- und Hörgeschädigten-Organisationen 46",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:journal=son-006",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:11:48.475Z",
+      "lastCheckedAt": "2026-12-01T23:11:48.475Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
