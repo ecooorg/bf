@@ -1,3 +1,5 @@
+> **ImmoGR evaluation authority — D-IMMOGR-049:** Evaluation must measure the Potential Landlord Register: unique independent residential units with rental history, owner/landlord attribution, public direct contacts, rental episodes, and complete historical source/page coverage. Previous portal/benchmark crawler runs are historical diagnostics only and are not evidence of compliance with the current mission. Do not use archived property lists as discovery inputs. Current acceptance: `IMMOGR_ACCEPTANCE_CRITERIA.md`; current method: `IMMOGR_MISSION_AND_METHOD.md`.
+
 > **READ-ONLY HISTORICAL EVIDENCE:** ImmoFinder run reports below are archived. They do not establish ImmoGR quality, must not be used as current requirements, and must not trigger legacy jobs. Current ImmoGR evaluation is governed by `IMMOGR_QUALITY_STANDARD.md` and `IMMOGR_ACCEPTANCE_CRITERIA.md`.
 
 > **READ-ONLY HISTORICAL EVIDENCE:** ImmoFinder run reports below are archived. They do not establish ImmoGR quality, must not be used as current requirements, and must not trigger legacy jobs. Current ImmoGR evaluation is governed by `IMMOGR_QUALITY_STANDARD.md` and `IMMOGR_ACCEPTANCE_CRITERIA.md`.
