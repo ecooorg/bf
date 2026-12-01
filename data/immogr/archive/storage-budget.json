@@ -12,7 +12,7 @@
   },
   "enforcementStatus": "CI_gate_implemented_pending_successful_run",
   "measurement": {
-    "workingTreeBytes": 109395,
+    "workingTreeBytes": 131346,
     "gitObjectStoreBytes": null,
     "measuredAt": "2026-12-01",
     "measurementSource": "GitHub committed tree API; excludes .git history",

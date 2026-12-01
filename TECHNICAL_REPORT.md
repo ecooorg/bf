@@ -1,3 +1,8 @@
+## P132.7w — CI count assertion repair (2026-12-01)
+
+- **DIAGNOSIS:** Archive isolation test had both stale 17-source/17-document assertions and updated 18-record assertions; stale assertion failed. Current archive counts are 18 sources, 18 documents, 31 historic listings, 32 unit candidates.
+- **CHANGE:** Remove obsolete duplicate assertion; refresh storage measurement and status docs in this batch.
+
 ## P132.7u — Independent-unit reconciliation (2026-12-01)
 
 - **CHANGE:** Montalin current listing reveals two separate apartments; split the historic whole-house candidate into upper/lower unit cards with current room/area/capacity details. Preserve the historic whole-house rental episode without attributing it to each unit.

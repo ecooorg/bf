@@ -23,7 +23,7 @@ Automated resumable/idempotent source fetcher; checkpoints; locality filters; ra
 
 ## Current status — 2026-12-01
 - **45 target localities indexed.** Only Tschiertschen populated; remaining 44 archives are empty/not researched.
-- **Tschiertschen:** 18 source records, 18 document records, 31 unit candidates from 31 historic 2015/16 directory listings (including two separate Sunnegga apartments). 11 units are cross-checked against a current tourism listing; 20 remain historical-only.
+- **Tschiertschen:** 18 source records, 18 document records, 31 historic directory listings and 32 independent-unit candidates. 12 units are cross-checked against current tourism listings (Sunnegga and Montalin each split into two); 20 remain historical-only.
 - Directory text transcription includes historical public phone numbers, proprietor/contact postal addresses, map-grid references and partly legible room/area/capacity details. Contact addresses are not treated as property addresses; legal owner and current contact validity remain unverified.
 - Committed archive size: **109,395 bytes** as measured from the GitHub committed tree. Git history/full object storage is not measured. No original PDFs have been retained.
 - Original 2015/16 directory page images have not been visually checked. OCR bed columns are ambiguous; daily rates omitted. Coverage is incomplete; Wayback/Common Crawl and owner-site source families remain unresearched.

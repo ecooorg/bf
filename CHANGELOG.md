@@ -1,3 +1,6 @@
+## C132 — P132.7w: repair stale source-count assertion and reconcile unit totals (2026-12-01)
+- Remove outdated 17-record assertion; snapshot now has 18 sources/documents, 31 historic listings, and 32 unit candidates after splitting current Montalin upper/lower units.
+
 ## C132 — P132.7u: split Montalin into two independently listed units (2026-12-01)
 - Current Chur Tourismus listing describes Montalin upper/lower apartments separately (3.5/2.5 rooms, 65/41 m²). Split into two candidate cards; historic 2015/16 listing remains whole-house only, not unit-specific.
 - Update archive counts to 32 unit records, 12 cross-checked and 20 historical-only.
