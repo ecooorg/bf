@@ -135,7 +135,7 @@ test('ImmoGR instructions enforce the direct-to-owner historical rental prospect
   assert.match(mission, /fully enumerated|every individual accommodation entry/i);
   assert.match(mission, /owner\/contact intelligence/i);
   assert.match(mission, /Tier 5 — portals, aggregators, agencies \(supporting only\)/);
-  assert.match(mission, /No current advertisement is required|A current listing is not required/);
+  assert.match(mission, /a current advertisement is not required|A current listing is not required/i);
   assert.match(mission, /No automated outreach/);
   assert.match(product, /There are no separate Surface A \/ Surface B contracts/);
   assert.match(product, /former five-fact monthly-rent\/room-count contract is retired/);
