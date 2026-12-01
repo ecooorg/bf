@@ -9538,13 +9538,12 @@
       "url": "https://swisscollections.ch/data-export/download?search-id=268671152",
       "period": "Discovered as a linked public archive/document from Swisscollections national library/archive catalogue search: Praden",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Praden&type=AllFields&limit=50",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-01T22:38:04.271Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-01T22:48:46.374Z",
       "lastError": "SOURCE_HTTP_400",
-      "nextAttemptAt": "2026-12-01T22:48:04.665Z",
       "failureClass": "transient"
     },
     {
@@ -26580,7 +26579,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T22:48:40.972Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T22:48:46.374Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
