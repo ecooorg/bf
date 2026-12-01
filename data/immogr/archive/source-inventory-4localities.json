@@ -13466,10 +13466,15 @@
       "title": "von Parpan und Dr. Joh. de Scandolera *) von Chur und baten um Vermittlung. Tschiertschen beklagt... von Tschiertschen für die Pfrund geschenkt und klagt überdi",
       "url": "https://www.e-periodica.ch/view/bmb-001/1899/4/278",
       "period": "Discovered as a linked public archive/document from Français",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen"
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:04:01.572Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-001/1899/4/278",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:04:01.572Z"
     },
     {
       "recordId": "src-d34493a3602958a4",
@@ -35135,7 +35140,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T23:03:54.578Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T23:04:01.572Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
