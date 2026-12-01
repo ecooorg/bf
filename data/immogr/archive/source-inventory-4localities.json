@@ -8925,10 +8925,15 @@
       "title": "mehr...",
       "url": "https://pro-tschiertschen-praden.ch/prader-hausgeschichten",
       "period": "Discovered as a linked public archive/document from Publikationen",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/category/publikationen"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/category/publikationen",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:31:44.971Z",
+      "finalUrl": "https://pro-tschiertschen-praden.ch/prader-hausgeschichten/",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:31:44.971Z"
     },
     {
       "recordId": "src-1187b73151d66db2",
@@ -19436,7 +19441,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T22:31:36.179Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T22:31:44.971Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

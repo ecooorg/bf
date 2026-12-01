@@ -863,6 +863,18 @@
       "lastCheckedAt": "2026-12-01T22:31:10.674Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2822e3dc0f64cb8f",
+      "localityId": "praden",
+      "name": "mehr...",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/prader-hausgeschichten",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T22:31:44.971Z",
+      "lastCheckedAt": "2026-12-01T22:31:44.971Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
