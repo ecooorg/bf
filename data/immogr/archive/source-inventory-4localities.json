@@ -122,10 +122,10 @@
       "url": "https://raetischesmuseum.gr.ch/de/besuch/shop/Lists/ShopPublikationen/Attachments/41/Raetisches-museum-JB23_digital.pdf",
       "period": "Inventory mentions Tschiertschen 1904 (H2023.202) and 1930–50 (H2023.203).",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-01T17:39:48.407Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-01T17:53:27.242Z",
       "lastError": "Invalid PDF structure.",
       "failureClass": "transient"
     },
