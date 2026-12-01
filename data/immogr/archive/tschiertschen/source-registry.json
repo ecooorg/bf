@@ -1279,6 +1279,18 @@
       "lastCheckedAt": "2026-12-01T21:56:06.687Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-33e89cc6c528b753",
+      "localityId": "tschiertschen",
+      "name": "OpenAlex research catalogue search: Tschiertschen",
+      "canonicalUrl": "https://api.openalex.org/works?search=Tschiertschen%20Graub%C3%BCnden%20history&per-page=20",
+      "canonicalDomain": "api.openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T21:57:09.676Z",
+      "lastCheckedAt": "2026-12-01T21:57:09.676Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
