@@ -39,3 +39,8 @@ Each fetched observation now reports the extraction coverage class (`html_text`,
 ## PATCH 4 — property identity and rental episodes
 
 A deterministic property identity candidate groups normalized accommodation names within the exact locality, while source URLs remain attached. Rental episodes are separate source observations: observed date, historical/seasonal label if explicitly present, rental format, price and period, and a bounded source quote. This identity heuristic is not address-level verification; ambiguous matches must remain unresolved. Migration 059 adds independent property, episode, and evidence tables. The source-first run now emits `propertyCandidates` for review and diagnostics; database persistence/owner resolution remain follow-up work.
+
+
+## PATCH 5 — public contact evidence and role separation
+
+Public email/phone candidates are extracted only from retrieved public source text and linked only to properties whose evidence source URL matches. Role labels require textual evidence: owner/landlord, host, manager, agency, platform, tourism office, or source publisher. The contact record retains its source URL, source ID, observed timestamp, and contextual quote. An unclassified public contact is not promoted to an owner lead. A catalogue-wide tourism office contact remains an intermediary, not a direct owner contact. Migration 060 adds a public-contact evidence table; the run currently emits candidates, while automatic database persistence and contact-page crawling remain pending.
