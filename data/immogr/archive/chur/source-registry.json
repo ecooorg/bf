@@ -1187,6 +1187,18 @@
       "lastCheckedAt": "2026-12-01T23:04:29.576Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9acc217eefb30cb9",
+      "localityId": "chur",
+      "name": "Eröffnungsfeier Fortuna",
+      "canonicalUrl": "https://www.chur.ch/index.php/tdot",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:05:08.475Z",
+      "lastCheckedAt": "2026-12-01T23:05:08.475Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
