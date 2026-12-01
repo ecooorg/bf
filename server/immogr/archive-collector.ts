@@ -38,12 +38,21 @@ export function extractIIIFManifest(manifest:any):{title:string;text:string;page
   const text=[title,...rows.filter((entry:any)=>entry.label.toLowerCase()!=='title').map((entry:any)=>entry.label+': '+entry.value),'Scan pages: '+canvases.length].join('\n');
   return {title,text,pageCount:canvases.length,links};
 }
+export function decodeArchiveHtmlAttribute(value:string):string{return value.replace(/&amp;/gi,'&').replace(/&#0*38;/gi,'&').replace(/&#x0*26;/gi,'&');}
+export function normalizeArchiveDiscoveredLinks(links:Array<{url:string;label:string}>,baseUrl:string):Array<{url:string;label:string}> {
+  const seen=new Set<string>();const result:Array<{url:string;label:string}>=[];
+  for(const link of links||[]){try{const target=new URL(decodeArchiveHtmlAttribute(link.url),baseUrl);target.hash='';const url=target.toString();if(!seen.has(url)){seen.add(url);result.push({url,label:link.label||url});}}catch{}}
+  return result;
+}
+export function inferArchiveLinkLocality(label:string,url:string,parentLocality:string):string {
+  const text=(label+' '+url).toLowerCase();const matches=LOCALITIES.filter(locality=>new RegExp('(^|[^a-z])'+locality+'([^a-z]|$)').test(text));return matches.length===1?matches[0]:parentLocality;
+}
 export function extractArchiveHtml(html:string):{title:string;text:string;links:Array<{url:string;label:string}>} {
   const title=String(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]||html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1]||'').replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim().slice(0,240);
   const links:Array<{url:string;label:string}>=[];
   for(const m of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)){
     const label=String(m[2]||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim().slice(0,160);
-    if(m[1]&&label)links.push({url:m[1],label});
+    if(m[1]&&label)links.push({url:decodeArchiveHtmlAttribute(m[1]),label});
   }
   const text=html.replace(/<(script|style|noscript|svg|template)[^>]*>[\s\S]*?<\/\1>/gi,' ').replace(/<\/(p|div|li|h[1-6]|tr|section|article)>/gi,'\n').replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/[ \t]+/g,' ').replace(/\n\s*\n+/g,'\n\n').trim();
   return {title,text,links};
@@ -100,7 +109,7 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
   const html=new TextDecoder().decode(bytes);
   if(/captcha|access denied|robot check|verify you are human/i.test(html.slice(0,50000)))throw new Error('ACCESS_CHALLENGE');
   const parsed=extractArchiveHtml(html);
-  return {status:parsed.text.length>60?'captured_text':'metadata_only',title:parsed.title||lead.title,text:parsed.text.slice(0,MAX_TEXT_CHARS),contentType:type||'text/html',finalUrl:final.toString(),reason:parsed.text.length>60?undefined:'NO_SUBSTANTIVE_TEXT',discoveredLinks:parsed.links.map(link=>({url:new URL(link.url,final).toString(),label:link.label})).slice(0,100)};
+  return {status:parsed.text.length>60?'captured_text':'metadata_only',title:parsed.title||lead.title,text:parsed.text.slice(0,MAX_TEXT_CHARS),contentType:type||'text/html',finalUrl:final.toString(),reason:parsed.text.length>60?undefined:'NO_SUBSTANTIVE_TEXT',discoveredLinks:normalizeArchiveDiscoveredLinks(parsed.links,final.toString()).slice(0,100)};
 }
 function jsonl(rows:any[]):string{return rows.length?rows.map(x=>JSON.stringify(x)).join('\n')+'\n':'';}
 function parseJsonl(value:string):any[]{return value.split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line));}
@@ -166,9 +175,11 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
     manifest.sourceFamilies=fam;
     lead.sourceId=sourceId;lead.attempts=0;delete lead.lastError;delete lead.failureClass;lead.lastAttemptAt=now;lead.finalUrl=capture.finalUrl;lead.fullCaptureStatus=capture.status;lead.captureReason=capture.reason||null;lead.capturedAt=now;lead.discoveryStatus='captured';
     const stripSlash=(value:string)=>value.endsWith('/')?value.slice(0,-1):value;
-    const knownUrls=new Set(records.map(r=>{try{return stripSlash(new URL(r.url).toString());}catch{return r.url;}}));
+    const canonicalLink=(value:string)=>{try{const u=new URL(decodeArchiveHtmlAttribute(value));u.hash='';return stripSlash(u.toString());}catch{return value;}};
+    const knownUrls=new Set(records.map(r=>canonicalLink(r.url)));
     const parentHost=new URL(capture.finalUrl).hostname;
-    const childLinks=(capture.discoveredLinks||[]).filter(link=>{try{
+    const normalizedLinks=normalizeArchiveDiscoveredLinks(capture.discoveredLinks||[],capture.finalUrl);
+    const childLinks=normalizedLinks.filter(link=>{try{
       const u=safeUrl(link.url);
       const sameHost=u.hostname===parentHost||u.hostname.endsWith('.'+parentHost);
       const hint=(link.label+' '+u.pathname+' '+u.search).toLowerCase();
@@ -179,9 +190,11 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
       return !excluded&&(sameHost||localHint)&&archiveHint&&!knownUrls.has(key);
     }catch{return false;}}).slice(0,12);
     for(const link of childLinks){
-      const url=new URL(link.url).toString();
+      const url=canonicalLink(link.url);
       knownUrls.add(stripSlash(url));
-      records.push({recordId:stableArchiveId(url),sourceId:stableArchiveId(url),locality,family:lead.family,title:link.label||url,url,period:'Discovered as a linked public archive/document from '+lead.title,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:lead.url});
+      const childLocality=inferArchiveLinkLocality(link.label,url,locality);
+      const childFamily=childLocality===locality?lead.family:'historical_local_history';
+      records.push({recordId:stableArchiveId(url),sourceId:stableArchiveId(url),locality:childLocality,family:childFamily,title:link.label||url,url,period:'Discovered as a linked public archive/document from '+lead.title,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:lead.url});
     }
     const updates:Record<string,string>={[docPath]:jsonl(docs),[registryPath]:JSON.stringify({sources:sourceRows},null,2)+'\n',[manifestPath]:JSON.stringify(manifest,null,2)+'\n'};
     if(textPath)updates[textPath]=capture.text;

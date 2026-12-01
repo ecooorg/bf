@@ -1,3 +1,9 @@
+## C132 — P132.8n: archive-link canonicalization and cross-locality assignment (2026-12-01)
+- Normalize discovered HTML links: decode `&amp;`, remove fragments, deduplicate same-page anchors, and infer the target locality from linked filename/URL.
+- Correct Dorfverein child leads: remove the skip-to-content pseudo-source, normalize the Tschiertschen history PDF URL, and move `Geschichte_Praden.pdf` into Praden rather than Tschiertschen.
+- Current inventory: 80 leads (Tschiertschen 50, Praden 10, Passugg 8, Chur 12). Tschiertschen archive: 63 documents, 59 source records, 221 structured entries. Aggregate working-tree size 304,196 bytes (0.290 MiB) of 500,000,000 bytes.
+- Add regression tests; package metadata synchronized to 132.8n. CI and Render deployment pending.
+
 ## C132 — P132.8l: source-first test accepts growing archives (2026-12-01)
 - Update source-first isolation assertions to validate manifest/document consistency and minimum baseline counts instead of hard-coding the original 18 sources/documents and 31 entries. Keep the exact 32-property isolation checks unchanged.
 - Latest CI run passed TypeScript and 137/138 core tests; the sole failure was the stale 18-source/document fixture after archive enrichment. This patch addresses that failure.

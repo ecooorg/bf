@@ -1,3 +1,11 @@
+## P132.8n — Correct cross-locality link discovery (2026-12-01)
+
+- **DORFVEREIN LINK FIX:** The shared Tschiertschen/Praden history page exposed a skip-to-content anchor and two linked PDFs. The previous collector retained `&amp;` query separators, treated the anchor as a separate source and assigned the Praden PDF to Tschiertschen.
+- **CORRECTION:** Removed the false anchor lead; decoded query parameters; normalized the Tschiertschen PDF URL; moved `Geschichte_Praden.pdf` to locality `praden` and family `historical_local_history`. Collector code now decodes HTML attributes, strips fragments, deduplicates URLs and infers locality from link labels/URLs. Regression tests cover all three cases.
+- **LIVE COLLECTION:** KeepAlive cycles at 10–12 minute intervals are active. The 17:22:59 cycle captured the Dorfverein Tschiertschen history page (953 characters) and committed it. First two archive leads returned HTTP 403 from Render and were marked manual review; Nossaistorgia 1944 photo metadata is retained with CC BY-NC-ND rights, image not copied.
+- **CURRENT COUNTS:** 80 leads (Tschiertschen 50, Praden 10, Passugg 8, Chur 12); Tschiertschen archive 63 documents, 59 source records, 221 structured entries. Working-tree size 304,196 bytes (0.290 MiB) against 500,000,000-byte cap.
+- **VERSION:** package metadata synchronized to 132.8n. CI and Render deployment pending.
+
 ## P132.8l — Source-first isolation test baseline update (2026-12-01)
 
 - **CI RESULT:** The latest completed Core CI run passed TypeScript and 137 of 138 tests. The only failure was `tests/immogr-source-first-isolation.test.mjs`, which hard-coded the original archive totals (18 sources, 18 documents, 31 entries) despite the archive now containing 57 sources, 61 documents and 221 entries.
