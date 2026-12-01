@@ -1634,16 +1634,21 @@
     },
     {
       "recordId": "seed-tschiertschen-commons_image_discovery",
-      "sourceId": "seed-tschiertschen-commons_image_discovery",
+      "sourceId": "src-2a59f58a244a8876",
       "locality": "tschiertschen",
       "family": "commons_image_discovery",
       "title": "Wikimedia Commons media search: Tschiertschen",
       "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Tschiertschen%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "seedType": "discovery_query"
+      "seedType": "discovery_query",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:53:01.973Z",
+      "finalUrl": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Tschiertschen%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
+      "captureReason": "JSON_SEARCH_NO_RESULTS",
+      "capturedAt": "2026-12-01T21:53:01.973Z"
     },
     {
       "recordId": "seed-tschiertschen-wikipedia_discovery",
@@ -8447,7 +8452,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:52:52.262Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:53:01.973Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

@@ -1231,6 +1231,18 @@
       "lastCheckedAt": "2026-12-01T21:52:24.371Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2a59f58a244a8876",
+      "localityId": "tschiertschen",
+      "name": "Wikimedia Commons media search: Tschiertschen",
+      "canonicalUrl": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Tschiertschen%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
+      "canonicalDomain": "commons.wikimedia.org",
+      "sourceFamily": "commons_image_discovery",
+      "firstSeenAt": "2026-12-01T21:53:01.973Z",
+      "lastCheckedAt": "2026-12-01T21:53:01.973Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }
