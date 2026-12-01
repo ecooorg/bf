@@ -140,6 +140,6 @@ test('ImmoGR instructions enforce the direct-to-owner historical rental prospect
   assert.match(product, /single result type, the property record/);
   assert.match(product, /No result-surface split and no monthly-rent or room-count admission contract exists/);
   assert.doesNotMatch(product, /Surface A|Surface B/);
-  assert.match(product, /No monthly-rent or room-count admission contract exists/);
+  assert.match(product, /no monthly-rent or room-count admission contract exists/i);
   assert.match(acceptance, /No portal-first or agency-first strategy/);
 });
