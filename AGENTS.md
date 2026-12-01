@@ -22,6 +22,15 @@ This file is binding for every AI assistant and contributor. If another note, ch
 - There is no active Surface A / Surface B split. Former five-fact CHF/month and room-count admission rules are retired and must never be applied.
 - An earlier source-first crawler or endpoint is not proof that this research method is implemented. Inspect code and report implementation status honestly.
 
+## 0.1b Mandatory answer completion and next-actions rule (Owner directive, 2026-12-01)
+
+- Every AI assistant response to the Owner MUST end with a clearly labelled **Next actions** section containing a numbered, concrete list of the immediate next actions.
+- This rule applies to every response, including search analyses, audits, diagnoses, implementation reports, explanations, partial results, and blocker reports. No response may end with generic conclusions, vague recommendations, motivational language, or phrases such as “the next step is to improve the system” without operational actions.
+- Each action MUST identify the actor (Assistant or Owner), the exact task, and the expected observable outcome or verification where applicable.
+- For search analysis, list urgent corrective actions in priority order; distinguish actions the Assistant can execute directly from actions that require the Owner. Never end after merely describing a failure.
+- If no further action is genuinely required, the final list MUST explicitly say: “No further action required,” with the reason. Do not omit the section.
+- Do not ask the Owner to perform work the Assistant can execute through available repository, connector, or deployment tools. When an external dependency blocks execution, name the exact missing access, credential, approval, or provider response and give the smallest concrete Owner action needed to unblock it.
+
 ## 0.1a Plain brief and session end (Owner requirement)
 
 - Read `docs/IMMOGR_MISSION_AND_METHOD.md` section 0 first: it states in plain words what ImmoGR looks for and lists the mistakes assistants have repeatedly made (portal and agency analysis, URL counting, junk queues).
