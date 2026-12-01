@@ -911,6 +911,18 @@
       "lastCheckedAt": "2026-12-01T22:45:52.778Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ba60efc49d7462f0",
+      "localityId": "chur",
+      "name": "Internet Archive: Gala Athens Version",
+      "canonicalUrl": "https://archive.org/details/gala-athens-version",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T22:46:29.579Z",
+      "lastCheckedAt": "2026-12-01T22:46:29.579Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
