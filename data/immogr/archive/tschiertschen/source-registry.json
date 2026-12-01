@@ -2611,6 +2611,18 @@
       "lastCheckedAt": "2026-12-01T23:32:58.973Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7a8f25318d9e9434",
+      "localityId": "tschiertschen",
+      "name": "Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun 27",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-01T23:33:46.977Z",
+      "lastCheckedAt": "2026-12-01T23:33:46.977Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
