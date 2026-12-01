@@ -121,9 +121,13 @@
       "title": "Rätisches Museum annual report 2023, village views",
       "url": "https://raetischesmuseum.gr.ch/de/besuch/shop/Lists/ShopPublikationen/Attachments/41/Raetisches-museum-JB23_digital.pdf",
       "period": "Inventory mentions Tschiertschen 1904 (H2023.202) and 1930–50 (H2023.203).",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T17:36:49.467Z",
+      "lastError": "Invalid PDF structure.",
+      "failureClass": "transient"
     },
     {
       "recordId": "tschiertschen-0",
