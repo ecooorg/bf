@@ -145,16 +145,13 @@ test('ImmoGR instructions enforce the direct-to-owner historical rental prospect
 });
 
 
-test('PATCH 6: ImmoGR exposes the prospect register, coverage metrics, and role-aware contact filters', () => {
+test('ImmoGR keeps internal prospect analysis out of the user interface', () => {
   const immo = read('src/ImmoGR.tsx');
-  assert.match(immo, /data-testid="immogr-prospect-register"/);
-  assert.match(immo, /data-testid="immogr-prospect-filter"/);
-  assert.match(immo, /data-testid="immogr-property-prospect"/);
-  assert.match(immo, /propertyCandidates/);
-  assert.match(immo, /publicContactCandidates/);
-  assert.match(immo, /direct_owner_contact/);
-  assert.match(immo, /intermediary_contact/);
-  assert.match(immo, /Исторические/);
-  assert.match(immo, /Контакт не обнаружен/);
-  assert.match(immo, /Источник эпизода/);
+  assert.match(immo, /data-testid="immogr-saved-cards"/);
+  assert.match(immo, /data-testid="immogr-candidate-cards"/);
+  assert.doesNotMatch(immo, /data-testid="immogr-prospect-register"/);
+  assert.doesNotMatch(immo, /data-testid="immogr-prospect-filter"/);
+  assert.doesNotMatch(immo, /data-testid="immogr-property-prospect"/);
+  assert.doesNotMatch(immo, /Реестр потенциальных арендодателей/);
+  assert.doesNotMatch(immo, /Публичные контакты/);
 });
