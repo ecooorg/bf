@@ -171,7 +171,7 @@ export function extractPdfAccommodationEntries(text: string): Array<{title:strin
 }
 
 /** Standalone source-first retrieval. No legacy discovery, parser, extractor, provider or qualification pipeline is invoked. */
-export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; maxPages?: number; maxQueuedUrls?: number; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; pendingUrls: SourceQueueItem[]; summary: Record<string, number> }> {
+export async function crawlRegisteredSources(targets: readonly RegisteredTarget[], options: { concurrency?: number; timeoutMs?: number; maxPages?: number; maxQueuedUrls?: number; signal?: AbortSignal; fetchPage?: typeof fetchImmoGRPage } = {}): Promise<{ cards: SourceCard[]; observations: SourceObservation[]; summary: Record<string, number> }> {
   const fetchPage = options.fetchPage || fetchImmoGRPage;
   const unique = new Map<string, { label: string; sourceId: string; format: 'html' | 'pdf' }>();
   for (const target of targets) for (const source of target.sourceUrls) { const key = canonicalSourceUrl(source.url); if (!unique.has(key)) unique.set(key, { label: source.label, sourceId: source.sourceId, format: source.format }); }
