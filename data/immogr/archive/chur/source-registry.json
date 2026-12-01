@@ -923,6 +923,18 @@
       "lastCheckedAt": "2026-12-01T22:46:29.579Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-766c706bed8633a7",
+      "localityId": "chur",
+      "name": "Internet Archive: Tiomnadh Nuadh ar Tighearn agus ar Slanuighir Iosa Criosd : air a tharruing o'n Ghreugais chum Gaelic Albannaich : agus air a chur a mach le h-ughdarras Ard-sheanaidh Eaglais na h-Alba",
+      "canonicalUrl": "https://archive.org/details/tiomnadhnuadhart1836edin",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T22:47:06.871Z",
+      "lastCheckedAt": "2026-12-01T22:47:06.871Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
