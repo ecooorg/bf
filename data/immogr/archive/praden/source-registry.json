@@ -179,6 +179,18 @@
       "lastCheckedAt": "2026-12-01T21:45:55.372Z",
       "rightsStatus": "pending",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-95d6949fccd68e5e",
+      "localityId": "praden",
+      "name": "Geschichte",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/kulturverein-pro-tschiertschen-praden/geschichte-von-pro-tschiertschen-praden",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T21:46:29.376Z",
+      "lastCheckedAt": "2026-12-01T21:46:29.376Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -2829,10 +2829,15 @@
       "title": "Geschichte",
       "url": "https://pro-tschiertschen-praden.ch/kulturverein-pro-tschiertschen-praden/geschichte-von-pro-tschiertschen-praden",
       "period": "Discovered as a linked public archive/document from Pro Tschiertschen-Praden publications",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:46:29.376Z",
+      "finalUrl": "https://pro-tschiertschen-praden.ch/kulturverein-pro-tschiertschen-praden/geschichte-von-pro-tschiertschen-praden/",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:46:29.376Z"
     },
     {
       "recordId": "src-9ff72cba85e5d703",
@@ -5697,6 +5702,32 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.chur.ch/index.php/archiv"
+    },
+    {
+      "recordId": "src-08c663db15327b2a",
+      "sourceId": "src-08c663db15327b2a",
+      "locality": "praden",
+      "family": "local_associations_and_directories",
+      "title": "Newsletter",
+      "url": "https://pro-tschiertschen-praden.ch/kontakt/newsletter",
+      "period": "Discovered as a linked public archive/document from Geschichte",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/kulturverein-pro-tschiertschen-praden/geschichte-von-pro-tschiertschen-praden"
+    },
+    {
+      "recordId": "src-0182d49d3e064eb8",
+      "sourceId": "src-0182d49d3e064eb8",
+      "locality": "praden",
+      "family": "local_associations_and_directories",
+      "title": "Mitteilungen",
+      "url": "https://pro-tschiertschen-praden.ch/aktivitaeten-tschiertschen-praden/publikationen",
+      "period": "Discovered as a linked public archive/document from Geschichte",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/kulturverein-pro-tschiertschen-praden/geschichte-von-pro-tschiertschen-praden"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -5717,7 +5748,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:46:21.700Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:46:29.376Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
