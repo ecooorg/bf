@@ -323,6 +323,18 @@
       "lastCheckedAt": "2026-12-01T21:52:52.262Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5e5454044bbfceb6",
+      "localityId": "chur",
+      "name": "Downloadbilder",
+      "canonicalUrl": "https://www.chur.ch/downloadbilder",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T21:53:26.072Z",
+      "lastCheckedAt": "2026-12-01T21:53:26.072Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
