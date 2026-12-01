@@ -1,0 +1,227 @@
+Praden 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Praden 
+
+ Praden: vom Überleben auf dem Dorfe
+
+ Léger, Yvonne 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Praden : vom Überleben auf dem Dorfe / Text: Yvonne Léger, Fotos: Katharina Krauss-Vonow - Zürich , [1982] 
+
+ 111 p. : ill. ; 33 cm 
+
+ Zürich, ZB, Weitere Sammlungen , SGA P 5582 
+
+ Zürich, ZB, Verlagsbucharchiv , VAR 130: 1982:21 | G 
+
+ LEADER 
+ 00000nam a22000002c 4500 
+
+ 001 
+ 991150137259705501 
+
+ 005 
+ 20240521091542.0 
+
+ 008 
+ 201011s1982 sz ||||| |||| 00| ||ger d 
+
+ 020 
+
+ |z  372495394 
+
+ 035 
+
+ |a  (swissbib)226034755-41slsp_network 
+
+ 035 
+
+ |a  226034755 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)002619036EBI01 
+
+ 035 
+
+ |a  (RERO)0576862-41slsp 
+
+ 035 
+
+ |a  (IDSBB)000790066DSV01 
+
+ 035 
+
+ |a  (IDSLU)000648157ILU01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991150137259705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990026190360205508 
+ |9  (41SLSP_UZB)990026190360205508 
+
+ 040 
+
+ |a  SzZuIDS BS/BE B425 
+ |d  CH-ZuSLS 
+
+ 041 
+ 0 
+
+ |a  ger 
+
+ 072 
+
+ 7 
+
+ |a  go 
+ |2  rero 
+
+ 072 
+
+ 7 
+
+ |a  sg 
+ |2  SzZuIDS BS/BE 
+
+ 082 
+ 1 
+ 4 
+
+ |a  949.4 
+ |2  15 
+
+ 100 
+ 1 
+
+ |6  880-01 
+ |a  Léger, Yvonne 
+ |d  1941- 
+ |0  (DE-588)110012380 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Praden 
+ |b  vom Überleben auf dem Dorfe 
+ |c  Text: Yvonne Léger, Fotos: Katharina Krauss-Vonow 
+
+ 264 
+
+ 1 
+
+ |a  Zürich 
+ |b  Rentsch 
+ |c  [1982] 
+
+ 264 
+
+ 4 
+
+ |c  © 1982 
+
+ 300 
+
+ |a  111 p. 
+ |b  ill. 
+ |c  33 cm 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 650 
+
+ 7 
+
+ |a  Alltag 
+ |0  (DE-588)4001307-8 
+ |2  gnd 
+
+ 650 
+
+ 7 
+
+ |a  Bewohner 
+ |0  (DE-588)4297960-2 
+ |2  gnd 
+
+ 650 
+
+ 4 
+
+ |a  Al
