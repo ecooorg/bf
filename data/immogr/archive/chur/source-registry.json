@@ -815,6 +815,18 @@
       "lastCheckedAt": "2026-12-01T22:38:18.284Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a1c95f8eb256ecdf",
+      "localityId": "chur",
+      "name": "Internet Archive: Saxonia Numismatica oder Medaillen-Cabinett von Gedächtnismünzen und Schaupfennigen welche die Chur- und Fürsten der Albertinischen Linie haben prägen und verfertigen lassen - VOL III",
+      "canonicalUrl": "https://archive.org/details/saxonianumismati00tent_4",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T22:38:54.672Z",
+      "lastCheckedAt": "2026-12-01T22:38:54.672Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
