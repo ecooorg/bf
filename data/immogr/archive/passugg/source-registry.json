@@ -1991,6 +1991,18 @@
       "lastCheckedAt": "2026-12-01T23:50:05.971Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d24f4ed6edb93240",
+      "localityId": "passugg",
+      "name": "Morlock, F. 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Morlock,%20F.&f:journal=htr-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:50:47.877Z",
+      "lastCheckedAt": "2026-12-01T23:50:47.877Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
