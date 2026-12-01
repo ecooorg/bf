@@ -1667,6 +1667,18 @@
       "lastCheckedAt": "2026-12-01T23:25:55.273Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b804ff48038f2a77",
+      "localityId": "praden",
+      "name": "Illustrierte schweizerische Handwerker-Zeitung : unabhängiges Geschäftsblatt der gesamten Meisterschaft aller Handwerke und Gewerbe 25",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:journal=ihz-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:26:39.281Z",
+      "lastCheckedAt": "2026-12-01T23:26:39.281Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
