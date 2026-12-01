@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T21:54:06.181Z",
+  "updatedAt": "2026-12-01T21:56:06.687Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -271,11 +271,19 @@
       "status": "partially_collected",
       "sourceCount": 1,
       "documentCount": 1
+    },
+    {
+      "id": "internet_archive_discovery",
+      "label": "internet_archive_discovery",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
     }
   ],
   "totals": {
-    "sources": 96,
-    "documents": 88,
+    "sources": 97,
+    "documents": 89,
     "pages": 32,
     "entries": 237,
     "propertyRecords": 32

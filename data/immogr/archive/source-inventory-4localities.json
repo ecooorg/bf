@@ -1705,16 +1705,21 @@
     },
     {
       "recordId": "seed-tschiertschen-internet_archive_discovery",
-      "sourceId": "seed-tschiertschen-internet_archive_discovery",
+      "sourceId": "src-d0bf6ec82db79b6f",
       "locality": "tschiertschen",
       "family": "internet_archive_discovery",
       "title": "Internet Archive catalogue search: Tschiertschen",
       "url": "https://archive.org/advancedsearch.php?q=title%3A%22Tschiertschen%22%20OR%20description%3A%22Tschiertschen%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=mediatype&rows=25&page=1&output=json",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "seedType": "discovery_query"
+      "seedType": "discovery_query",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:56:06.687Z",
+      "finalUrl": "https://archive.org/advancedsearch.php?q=title%3A%22Tschiertschen%22%20OR%20description%3A%22Tschiertschen%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=mediatype&rows=25&page=1&output=json",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T21:56:06.687Z"
     },
     {
       "recordId": "seed-tschiertschen-google_books_discovery",
@@ -8694,6 +8699,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Tschiertschen%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json"
+    },
+    {
+      "recordId": "src-0b34b8b4738251a1",
+      "sourceId": "src-0b34b8b4738251a1",
+      "locality": "tschiertschen",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive: Snowboarding in Arosa",
+      "url": "https://archive.org/details/Flickr-41784584911",
+      "period": "Discovered as a linked public archive/document from Internet Archive catalogue search: Tschiertschen",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=title%3A%22Tschiertschen%22%20OR%20description%3A%22Tschiertschen%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=mediatype&rows=25&page=1&output=json"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -8714,7 +8732,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-01T21:56:01.478Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-01T21:56:06.687Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
