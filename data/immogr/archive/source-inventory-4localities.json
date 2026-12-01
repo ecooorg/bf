@@ -3669,11 +3669,15 @@
       "title": "Historical Lexicon of Switzerland: Praden",
       "url": "https://hls-dhs-dss.ch/de/articles/001585/2025-07-08/",
       "period": "Local historical source / public catalogue",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "CC BY-SA",
       "seedType": "discovery_query",
-      "discoveredFrom": "Curated official and scholarly locality sources"
+      "discoveredFrom": "Curated official and scholarly locality sources",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:54:14.476Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-7da5aac5-27fff0a0",
@@ -8700,7 +8704,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:54:06.181Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:54:14.476Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
