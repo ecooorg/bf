@@ -5079,10 +5079,15 @@
       "title": "Internet Archive: Notebook Reparatur Chur – Windows Service Von Foppa IT",
       "url": "https://archive.org/details/notebook-reparatur-chur-windows-service-von-foppa-it",
       "period": "Discovered as a linked public archive/document from Internet Archive catalogue search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=title%3A%22Chur%22%20OR%20description%3A%22Chur%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=mediatype&rows=25&page=1&output=json"
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=title%3A%22Chur%22%20OR%20description%3A%22Chur%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=mediatype&rows=25&page=1&output=json",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:48:31.672Z",
+      "finalUrl": "https://archive.org/details/notebook-reparatur-chur-windows-service-von-foppa-it",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:48:31.672Z"
     },
     {
       "recordId": "src-d4bc4ec2f84748ee",
@@ -26576,7 +26581,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:48:22.777Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:48:31.672Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

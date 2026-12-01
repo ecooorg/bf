@@ -935,6 +935,18 @@
       "lastCheckedAt": "2026-12-01T22:47:06.871Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-91412e515f7a3ed8",
+      "localityId": "chur",
+      "name": "Internet Archive: Notebook Reparatur Chur – Windows Service Von Foppa IT",
+      "canonicalUrl": "https://archive.org/details/notebook-reparatur-chur-windows-service-von-foppa-it",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-01T22:48:31.672Z",
+      "lastCheckedAt": "2026-12-01T22:48:31.672Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
