@@ -1,3 +1,7 @@
+## C132 — P132.7l: source archive expansion, provisional labels and budget gate (2026-12-01)
+- Extend Tschiertschen source inventory with four contextual sources; archive now 12 sources/documents and remains incomplete. Correct 2015/16 entry count to 30.
+- Label historical candidate cards as unverified; add a 2 GB archive byte/schema audit and scheduled GitHub Actions gate. Repair archive population test expectations and docs allowlist.
+
 ## C132 — P132.7k: align archive content regression tests and docs allowlist (2026-12-01)
 - Update the repository prose allowlist and archive-only isolation contract to validate the populated Tschiertschen archive (30 provisional records, 8 documents) instead of the former empty-scaffold state.
 

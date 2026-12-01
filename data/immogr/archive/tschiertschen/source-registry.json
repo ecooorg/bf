@@ -97,6 +97,58 @@
       "discoveryStatus": "discovered",
       "retrievedAt": "2026-12-01T15:35:00Z",
       "notes": "Hotels/pensions brochure, sold; pre-period historical lead."
+    },
+    {
+      "sourceId": "src-tsch-business-model-2019",
+      "localityId": "tschiertschen",
+      "sourceFamily": "public_documents_and_maps",
+      "title": "Business Modell Tschiertschen",
+      "publisher": "Hanser Consulting AG / Bergbahnen Tschiertschen",
+      "url": "https://tschiertschen-praden.ch/wp-content/uploads/2019/06/Business-Modell-Tschiertschen_V1-7_public.pdf",
+      "sourceType": "municipal_planning_report",
+      "publishedAt": "2019-06-25",
+      "retrievedAt": "2026-12-01T15:40:00Z",
+      "discoveryStatus": "discovered",
+      "notes": "Report mentions approximately 24 holiday-apartment offers and 6,000 rental overnight stays at its baseline; 3 Airbnb offers. Context, not property seed."
+    },
+    {
+      "sourceId": "src-tsch-nzz-2012",
+      "localityId": "tschiertschen",
+      "sourceFamily": "historical_newspapers_and_classifieds",
+      "title": "Tschiertschen im Schanfigg punktet mit speziellem Luxus",
+      "publisher": "Neue Zürcher Zeitung",
+      "url": "https://friiischtailer.ch/wp_2021/wp-content/uploads/2021/03/121130_nzz_tschiertschen.pdf",
+      "sourceType": "newspaper_article_pdf",
+      "publishedAt": "2012-11-30",
+      "retrievedAt": "2026-12-01T15:40:00Z",
+      "discoveryStatus": "discovered",
+      "notes": "Historical destination article; not a property list."
+    },
+    {
+      "sourceId": "src-tsch-trade-profile-2012",
+      "localityId": "tschiertschen",
+      "sourceFamily": "historical_newspapers_and_classifieds",
+      "title": "Christian Engi — local entrepreneur and holiday apartment rentals",
+      "publisher": "Bündner Gewerbe",
+      "url": "https://www.kgv-gr.ch/files/Buendner_Gewerbe/BG_2012_01.pdf",
+      "sourceType": "trade_magazine_pdf",
+      "publishedAt": "2012",
+      "retrievedAt": "2026-12-01T15:40:00Z",
+      "discoveryStatus": "discovered",
+      "notes": "Profile states business includes real estate and holiday apartment rentals; possible independent follow-up, not verified unit/owner evidence."
+    },
+    {
+      "sourceId": "src-tsch-regional-profile",
+      "localityId": "tschiertschen",
+      "sourceFamily": "public_documents_and_maps",
+      "title": "Regionsprofil Arosa-Schanfigg — tourism and housing history",
+      "publisher": "Institut für Kulturforschung Graubünden",
+      "url": "https://kulturforschung.ch/storage/publikationen/innovation-durch-kultur/regionsprofil-arosa-schanfigg.pdf",
+      "sourceType": "regional_research_pdf",
+      "publishedAt": "circa 2011",
+      "retrievedAt": "2026-12-01T15:40:00Z",
+      "discoveryStatus": "discovered",
+      "notes": "Historical research about second homes, hotel decline and holiday apartment rentals; contextual only."
     }
   ]
 }

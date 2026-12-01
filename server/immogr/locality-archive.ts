@@ -27,6 +27,7 @@ export type ArchiveDocument = {
 export type ArchiveSearchCard = {
  id: string; title: string; url: string; host: string; locality: string; priceText: string | null; priceAmount: number | null;
  currency: string | null; pricePeriod: string | null; rooms: number | null; excerpt: string; sourceId: string;
+ status?: string;
  httpStatus: number; fetchedAt: string; evidence: ArchiveEvidence[];
  rentalEpisodes: NonNullable<ArchiveProperty['rentalEpisodes']>; roles: NonNullable<ArchiveProperty['roles']>;
  contacts: NonNullable<ArchiveProperty['contacts']>;
@@ -136,7 +137,7 @@ export async function searchLocalityArchive(localityId: string, query = '', limi
    excerpt: [property.address, property.description, first?.quote].filter(Boolean).join(' · ').slice(0, 1200),
    sourceId: first?.sourceId || '', httpStatus: 0, fetchedAt: first?.retrievedAt || property.updatedAt || '',
    evidence, rentalEpisodes: property.rentalEpisodes || [], roles: property.roles || [], contacts: property.contacts || [],
-   score: terms.length ? matched.length / terms.length : 1 });
+   status: property.status || 'unverified', score: terms.length ? matched.length / terms.length : 1 });
  }
  cards.sort((a, b) => b.score - a.score || a.title.localeCompare(b.title, 'de-CH'));
  const documentMatches = (await Promise.all(archive.documents.map(async document => {

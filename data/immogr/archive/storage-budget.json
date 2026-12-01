@@ -10,7 +10,7 @@
     "selectedOriginals": 700,
     "reserve": 100
   },
-  "enforcementStatus": "policy_only",
+  "enforcementStatus": "CI_gate_implemented_pending_successful_run",
   "measurement": {
     "workingTreeBytes": null,
     "gitObjectStoreBytes": null,
@@ -21,6 +21,7 @@
     "Do not retain large originals without relevance/rights review.",
     "Avoid rewriting large committed files; shard immutable records.",
     "Store source/archive URL and checksum only when actually calculated.",
-    "Cap downloads and extracted text; gzip JSONL when large."
+    "Cap downloads and extracted text; gzip JSONL when large.",
+    "GitHub Actions audit checks archive working-tree bytes against cap and validates locality manifests/JSONL on archive changes and weekly."
   ]
 }

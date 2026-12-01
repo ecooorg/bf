@@ -1,3 +1,8 @@
+## P132.7l — Archive infrastructure and candidate labeling (2026-12-01)
+
+- **CHANGE:** Tschiertschen archive: 12 source/document records, 30 provisional directory-derived candidates. Context reports/articles are not used as property discovery seeds. UI explicitly labels candidates as unverified. Added 2 GB archive byte/schema audit, npm test and weekly/manual GitHub Actions gate.
+- **LIMITS:** Original brochure not checked. Unit addresses/legal owner roles unverified. 44 locality archives empty. Collector and OCR pipeline not implemented. CI gate measures committed working-tree archive files; it does not attribute historic Git object storage. CI/Render verification pending.
+
 ## P132.7k — CI regression repair (2026-12-01)
 
 - **DIAGNOSIS:** Core CI failed on the new archive-storage document not being in the `docs/` prose allowlist, and the archive-isolation test still asserted that every locality source family was `not_started` after research had populated Tschiertschen.

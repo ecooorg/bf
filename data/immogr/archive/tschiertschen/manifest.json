@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T15:35:00Z",
+  "updatedAt": "2026-12-01T15:40:00Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -35,17 +35,17 @@
       "label": "Public PDFs, municipal documents and address records",
       "priority": 1,
       "status": "sources_discovered",
-      "sourceCount": 2,
-      "documentCount": 2,
+      "sourceCount": 4,
+      "documentCount": 4,
       "note": "Tourism act and 2024 resort study found; address-map research pending."
     },
     {
       "id": "historical_newspapers_and_classifieds",
       "label": "Historical newspapers and local classifieds",
       "priority": 2,
-      "status": "not_started",
-      "sourceCount": 0,
-      "documentCount": 0,
+      "status": "sources_discovered",
+      "sourceCount": 2,
+      "documentCount": 2,
       "note": "Not searched."
     },
     {
@@ -113,8 +113,8 @@
     }
   ],
   "totals": {
-    "sources": 8,
-    "documents": 8,
+    "sources": 12,
+    "documents": 12,
     "pages": 0,
     "entries": 30,
     "propertyRecords": 30
