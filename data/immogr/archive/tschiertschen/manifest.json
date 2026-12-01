@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T15:48:00Z",
+  "updatedAt": "2026-12-01T15:52:00Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -17,8 +17,8 @@
       "label": "Historical accommodation catalogues and brochures",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 3,
-      "documentCount": 2,
+      "sourceCount": 4,
+      "documentCount": 4,
       "note": "2015/16 transcription plus pre-period archive/catalogue leads; original and issue coverage incomplete."
     },
     {
@@ -26,8 +26,8 @@
       "label": "Municipal and tourist-office archives",
       "priority": 1,
       "status": "sources_discovered",
-      "sourceCount": 3,
-      "documentCount": 3,
+      "sourceCount": 4,
+      "documentCount": 4,
       "note": "Brochure index, Guest ABC and history index identified; issue downloads not enumerated."
     },
     {
@@ -35,8 +35,8 @@
       "label": "Public PDFs, municipal documents and address records",
       "priority": 1,
       "status": "sources_discovered",
-      "sourceCount": 4,
-      "documentCount": 4,
+      "sourceCount": 6,
+      "documentCount": 6,
       "note": "Tourism act and 2024 resort study found; address-map research pending."
     },
     {
@@ -80,8 +80,8 @@
       "label": "Local associations and public directories",
       "priority": 3,
       "status": "sources_discovered",
-      "sourceCount": 1,
-      "documentCount": 1,
+      "sourceCount": 2,
+      "documentCount": 2,
       "note": "Village-history index discovered; wider association directories not inventoried."
     },
     {
@@ -113,10 +113,10 @@
     }
   ],
   "totals": {
-    "sources": 12,
-    "documents": 12,
+    "sources": 17,
+    "documents": 17,
     "pages": 0,
-    "entries": 30,
+    "entries": 31,
     "propertyRecords": 31
   },
   "completeness": {
@@ -139,7 +139,8 @@
       "Initial discovery. Directory transcription has not been checked against original issue/page images.",
       "Candidate properties and contact roles are provisional; rental unit addresses and owner identity not verified.",
       "2GB project archive budget is a policy target only; storage measurement/enforcement not implemented.",
-      "OCR text expanded with historic contacts and contact postal addresses. Sunnegga is one directory entry listing two apartment units, so 31 provisional unit candidates. Original verification pending."
+      "OCR text expanded with historic contacts and contact postal addresses. Sunnegga is one directory entry listing two apartment units, so 31 provisional unit candidates. Original verification pending.",
+      "Additional 2003 historical statistics, 2008/09 merger report, 1956 Hotel Pension Jäger advertisement, 1992 tourism-concept reference and 2017 village-history PDF identified. Context sources only; not property seeds."
     ]
   }
 }

@@ -7,5 +7,5 @@ test('archive cap, 45-locality index and source record counts',()=>{
  assert.ok(r.archiveBytes<=r.capBytes);
  assert.equal(r.populatedLocalities,1);
  assert.ok(r.recordFiles.some(x=>x.localityId==='tschiertschen'&&x.file==='properties.jsonl'&&x.records===31));
- assert.ok(r.recordFiles.some(x=>x.localityId==='tschiertschen'&&x.file==='documents.jsonl'&&x.records===12));
+ assert.ok(r.recordFiles.some(x=>x.localityId==='tschiertschen'&&x.file==='documents.jsonl'&&x.records===17));
 });

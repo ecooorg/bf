@@ -149,6 +149,71 @@
       "retrievedAt": "2026-12-01T15:40:00Z",
       "discoveryStatus": "discovered",
       "notes": "Historical research about second homes, hotel decline and holiday apartment rentals; contextual only."
+    },
+    {
+      "sourceId": "src-tsch-hls-history",
+      "localityId": "tschiertschen",
+      "sourceFamily": "public_documents_and_maps",
+      "title": "Historisches Lexikon der Schweiz — Tschiertschen",
+      "publisher": "HLS/DHS/DSS",
+      "url": "https://hls-dhs-dss.ch/de/articles/001586/2025-07-08/",
+      "sourceType": "historical_reference",
+      "publishedAt": "2025-07-08",
+      "retrievedAt": "2026-12-01T15:52:00Z",
+      "discoveryStatus": "discovered",
+      "notes": "Historical article reports 2003 accommodation capacity (164 hotel beds, 314 parahotel beds). CC BY-SA text; contextual only."
+    },
+    {
+      "sourceId": "src-tsch-fusion-2008",
+      "localityId": "tschiertschen",
+      "sourceFamily": "public_documents_and_maps",
+      "title": "Gemeindefusion Tschiertschen-Praden — Botschaft 2008/09",
+      "publisher": "Kanton Graubünden",
+      "url": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/Dokumentenliste/Heft%20Nr%2012%202008%202009%20TschiertschenPraden.pdf",
+      "sourceType": "cantonal_report_pdf",
+      "publishedAt": "2008-2009",
+      "retrievedAt": "2026-12-01T15:52:00Z",
+      "discoveryStatus": "discovered",
+      "notes": "Official fusion report gives historical community/tourism context, second-home conversions and settlement geography; not a property register."
+    },
+    {
+      "sourceId": "src-tsch-jaeger-1956-ad",
+      "localityId": "tschiertschen",
+      "sourceFamily": "historical_accommodation_catalogues",
+      "title": "Hotel-Pension Jäger advertisement (1956)",
+      "publisher": "Schweizer Alpen-Club periodical via e-periodica",
+      "url": "https://www.e-periodica.ch/cntmng?pid=sac-002%3A1956%3A34%3A%3A341#page=5",
+      "sourceType": "historical_advertisement",
+      "publishedAt": "1956",
+      "retrievedAt": "2026-12-01T15:52:00Z",
+      "discoveryStatus": "discovered",
+      "notes": "Historical advertisement names Hotel-Pension Jäger, owner family Ernst Thöni and accommodation details; pre-period lead for hotel history, not a modern independent residential unit."
+    },
+    {
+      "sourceId": "src-tsch-tourism-concept-1992",
+      "localityId": "tschiertschen",
+      "sourceFamily": "local_associations_and_directories",
+      "title": "Gedanken über die touristische Zukunft von Tschiertschen (1992)",
+      "publisher": "Pro Tschiertschen (referenced in 40-year anniversary publication)",
+      "url": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2021/06/210605_ProTsch_mitteilungen_20.pdf#page=10",
+      "sourceType": "association_historical_report_reference",
+      "publishedAt": "1992",
+      "retrievedAt": "2026-12-01T15:52:00Z",
+      "discoveryStatus": "discovered",
+      "notes": "Anniversary publication describes 1992 tourism concept and historic decline in hotel beds/logiernächte. Original 1992 brochure not located yet."
+    },
+    {
+      "sourceId": "src-tsch-village-history-pdf",
+      "localityId": "tschiertschen",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "title": "Geschichte Tschiertschen — village-history PDF",
+      "publisher": "Gemeinde Tschiertschen-Praden",
+      "url": "https://www.tschiertschen-praden.ch/wp-content/uploads/2017/05/Geschichte_Tschiertschen.pdf",
+      "sourceType": "municipal_history_pdf",
+      "publishedAt": "2017",
+      "retrievedAt": "2026-12-01T15:52:00Z",
+      "discoveryStatus": "discovered",
+      "notes": "Official historical PDF with hotel/pension/tourism history; source linked but full document not stored."
     }
   ]
 }

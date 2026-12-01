@@ -1,3 +1,8 @@
+## P132.7p — Archive source-family expansion (2026-12-01)
+
+- **CHANGE:** Tschiertschen has 17 source/document records across historical accommodation, tourism, public documents, local associations and historical articles. The 2015/16 brochure text now records 31 listings and 31 provisional unit candidates (two Sunnegga units); historic phone/contact mailing addresses and legible attributes are retained with provenance. Five contextual sources added (2003 HLS, 2008/09 fusion report, 1956 hotel advertisement, 1992 tourism concept reference, 2017 village history PDF).
+- **LIMITS:** Original directory not visually checked; OCR bed columns unclear, prices omitted. All 31 are provisional, owner/legal status and current contact validity unverified. Wayback/Common Crawl and 44 other localities remain unresearched. CI pending.
+
 ## P132.7o — Historical catalogue extraction expansion (2026-12-01)
 
 - **CHANGE:** Source transcription now includes 30 directory entries, historic phone/contact postal addresses and partly legible room/area/bed attributes. Sunnegga appears as two separate apartment units; archive holds 31 provisional unit candidates. Cards retain historic-contact labels and do not treat mailing addresses as property addresses.

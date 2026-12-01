@@ -1,3 +1,6 @@
+## C132 — P132.7p: expand Tschiertschen source inventory and correct 31-unit counts (2026-12-01)
+- Add historical HLS/2008 fusion/1956 hotel-ad/1992 tourism concept/2017 village-history sources. Tschiertschen archive reaches 17 source and document records; 31 unit candidates from 31 brochure listings, including two Sunnegga apartments. Correct tests for counts and source-title/extracted text.
+
 ## C132 — P132.7o: extract historical directory details and split unit records (2026-12-01)
 - Expand 2015/16 Tschiertschen brochure transcription with map grid, historic contacts, phones and legible room/area/capacity fields; distinguish contact postal address from rental address. Split Sunnegga into two unit candidates (31 candidates from 30 directory entries).
 - Update archive tests and coverage count. Original brochure still unverified; no current owner status asserted.
