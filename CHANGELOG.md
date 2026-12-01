@@ -1,3 +1,6 @@
+## C132 — P132.4w: remove escaped newlines from source-first regression
+- Correct the assertion line separators so the test suite and typecheck parse cleanly.
+
 ## C132 — P132.4v: repair diagnostics test source formatting
 - Fix escaped test line breaks and explicit-token handling.
 
