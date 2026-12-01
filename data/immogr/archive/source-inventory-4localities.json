@@ -609,9 +609,13 @@
       "title": "Porta Cultura FN XXII/057 Pension Brüesch extension, valley side (ca. 1953)",
       "url": "https://portacultura.gr.ch/records/657dd18a28b1447b9364cb7888876ca8",
       "period": "State Archive glass negative showing the extension and mountain view; freely viewable, reproduction copyright reserved.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending"
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
+      "rightsReview": "pending",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T19:50:46.734Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "tschiertschen-extra-11-porta-cultura-fn-xxii-060-hotel-alpina-exterior-ca-1",
