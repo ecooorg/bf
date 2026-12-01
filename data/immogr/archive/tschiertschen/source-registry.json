@@ -782,11 +782,26 @@
       "name": "Nossaistorgia 1944 aerial view with Hotel Pension Jäger",
       "canonicalUrl": "https://nossaistorgia.ch/documents/01k818s9hkvywthhxedq46j1q7",
       "canonicalDomain": "nossaistorgia.ch",
-      "sourceFamily": "local_associations_and_directories",
+      "sourceFamily": "museum_and_photo_archives",
       "firstSeenAt": "2026-12-01T17:20:04.406Z",
       "lastCheckedAt": "2026-12-01T17:20:04.406Z",
-      "rightsStatus": "pending",
-      "status": "metadata_only"
+      "rightsStatus": "CC BY-NC-ND; attribution required, non-commercial use only, no derivatives",
+      "status": "metadata_only",
+      "notes": "1944 aerial photograph of Hotel Pension Jäger, Tschiertschen; collection Albert Schocher. Image not copied due no-derivatives licence."
+    },
+    {
+      "sourceId": "src-tsch-rmc-h1993-799",
+      "localityId": "tschiertschen",
+      "sourceFamily": "museum_and_photo_archives",
+      "name": "Ansichtskarte Tschiertschen, Pension Brüesch (H1993.799)",
+      "canonicalUrl": "https://portacultura.gr.ch/records/RMC-111177",
+      "canonicalDomain": "portacultura.gr.ch",
+      "dateRange": "1915–1925",
+      "firstSeenAt": "2026-12-01T17:21:46.705Z",
+      "lastCheckedAt": "2026-12-01T17:21:46.705Z",
+      "rightsStatus": "Rights statement not present in catalogue result; reproduction permission review pending",
+      "status": "metadata_only",
+      "notes": "Museum catalogue record H1993.799: Ansichtskarte Tschiertschen, Pension Brüesch; alternative title 'Tschiertschen (1351 m ü. M.) Pension Brüesch Tschiertschen'; dated 1915–1925; technique Lichtdruck; material half-cardboard; image/text postcard, held by Rätisches Museum. Reproduction rights not stated in public record and require review."
     }
   ]
 }

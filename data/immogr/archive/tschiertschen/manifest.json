@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-01T17:20:04.406Z",
+  "updatedAt": "2026-12-01T17:21:46.705Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -116,8 +116,8 @@
       "label": "museum and photo archives",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 26,
-      "documentCount": 28,
+      "sourceCount": 28,
+      "documentCount": 30,
       "note": "Metadata-only capture; full source enumeration and rights/OCR review pending."
     },
     {
@@ -210,14 +210,14 @@
     }
   ],
   "totals": {
-    "sources": 58,
-    "documents": 62,
+    "sources": 59,
+    "documents": 63,
     "pages": 10,
     "entries": 221,
     "propertyRecords": 32
   },
   "completeness": {
-    "assessedAt": "2026-12-01T17:18:40.727Z",
+    "assessedAt": "2026-12-01T17:21:46.705Z",
     "complete": false,
     "unresolvedFamilies": [
       "historical_accommodation_catalogues",
@@ -247,7 +247,8 @@
       "Structured N10 Hurler subset added: 52 item-level catalogue descriptions explicitly/probably related to Tschiertschen, from the public 84-page, 751-photo finding aid. Original image files not copied; full 751-item scan remains open.",
       "Added e-periodica metadata for a 1924 Güdaspitz/Tschiertschen topography article, 1983 Tschiertschen–Valzeina social-history study, 1941 report of a Roman aureus below the cemetery, and bibliographic reference to the 1929 municipal constitution.",
       "Structured FN XXII Schmidli catalogue added: all 131 signatures FN XXII/001–131 are Tschiertschen items, mostly ca. 1953, including hotel interiors/exteriors, village views, farms and winter landscapes. Image binaries not copied; use rights internal, reproduction reserved.",
-      "Added Tschiertschen municipal archive register (72 charters, 1438–1799), church registers 1820–1876, protected schoolhouse file, federal census and PX-Web statistics, swisstopo historical maps, 2008 and 2024 municipal merger records, and State Archive external holdings index. Structured HLS population series 1803–2008 added; 152.2 MB federal census CSV not bulk-downloaded."
+      "Added Tschiertschen municipal archive register (72 charters, 1438–1799), church registers 1820–1876, protected schoolhouse file, federal census and PX-Web statistics, swisstopo historical maps, 2008 and 2024 municipal merger records, and State Archive external holdings index. Structured HLS population series 1803–2008 added; 152.2 MB federal census CSV not bulk-downloaded.",
+      "Captured metadata for Rätisches Museum postcard H1993.799 (Pension Brüesch, 1915–1925; reproduction rights pending) and clarified Nossaistorgia 1944 aerial photo licence CC BY-NC-ND; image not copied due no-derivatives restriction."
     ]
   }
 }
