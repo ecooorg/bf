@@ -803,6 +803,18 @@
       "lastCheckedAt": "2026-12-01T22:37:49.681Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e1bb1ada711a452e",
+      "localityId": "chur",
+      "name": "The Swiss observer : the journal of the Federation of Swiss Societies in the UK 12’444",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:journal=swo-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:38:18.284Z",
+      "lastCheckedAt": "2026-12-01T22:38:18.284Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
