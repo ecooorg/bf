@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-01T21:12:31.368Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-052991dfd7b3dcda",
+      "localityId": "praden",
+      "name": "Graubünden audiovisual portal",
+      "canonicalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kbg/online/av-portal/Seiten/av-portal.aspx",
+      "canonicalDomain": "www.gr.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-01T21:24:14.893Z",
+      "lastCheckedAt": "2026-12-01T21:24:14.893Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
