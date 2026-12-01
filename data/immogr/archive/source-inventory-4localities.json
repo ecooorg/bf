@@ -574,6 +574,39 @@
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-016",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "Porta Cultura FN XXII/094 Hotel/Pension Erika in winter (ca. 1953)",
+      "url": "https://portacultura.gr.ch/records/a6b3c021f7d04ec49b35f7f041b96bd0",
+      "period": "State Archive photograph by Josef Schmidli; black-and-white view of Hotel/Pension Erika in winter; freely viewable, reproduction copyright reserved.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-017",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "Porta Cultura FN XXII/088 Hotel/Pension Jäger with garden (ca. 1939)",
+      "url": "https://portacultura.gr.ch/records/96bcd6f802a447a585250517050d4f69",
+      "period": "State Archive glass negative by Josef Schmidli; Hotel/Pension Jäger with garden; freely viewable, reproduction copyright reserved.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
+    },
+    {
+      "recordId": "tschiertschen-extra-018",
+      "locality": "tschiertschen",
+      "family": "museum_and_photo_archives",
+      "title": "Porta Cultura FN XXII/058 Pension Brüesch garden terrace (ca. 1953)",
+      "url": "https://portacultura.gr.ch/records/71a01766e69746c9ac94cc7d0d32fb14",
+      "period": "State Archive glass negative by Josef Schmidli; garden terrace of Pension Brüesch, now Hotel Gürgaletsch; freely viewable, reproduction copyright reserved.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage."
