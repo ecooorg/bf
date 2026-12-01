@@ -19,6 +19,7 @@ This file is binding for every AI assistant and contributor. If another note, ch
 - Distinguish owner/landlord from host, manager, agency, platform, and tourism-office contact. Do not misattribute a host as legal owner.
 - No automated outreach, calls, messages, or enquiry submissions. Use lawful public sources only and respect robots, access controls, authentication, paywalls, CAPTCHA, privacy, and retention requirements.
 - Do not use pre-existing property lists, benchmark manifests, or property names/URLs/addresses/contacts under `data/` as search seeds, hints, enrichment, validation, or discovery inputs. Research starts from locality profile and independently discovered source families. Post-hoc comparison requires explicit Owner authorization after results are frozen.
+- Do not run `scripts/immogr-independent-benchmark.mjs` or `.github/workflows/immogr-independent-research.yml` as current research. They are retired technical experiments; post-hoc benchmark comparison requires explicit Owner authorization after results are frozen.
 - There is no active Surface A / Surface B split. Former five-fact CHF/month and room-count admission rules are retired and must never be applied.
 - An earlier source-first crawler or endpoint is not proof that this research method is implemented. Inspect code and report implementation status honestly.
 
