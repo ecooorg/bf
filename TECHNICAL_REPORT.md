@@ -1,3 +1,9 @@
+## P132.7m — CI test repair (2026-12-01)
+
+- **DIAGNOSIS:** CI Core failed because the new budget workflow violated the manual-only workflow policy and the archive isolation test used an escaped literal delimiter and stale 8-document count.
+- **CHANGE:** Budget workflow is now manual-only (audit also runs in Core CI). Correct JSONL split and expect 12 documents. Candidate labeling remains asserted.
+- **VALIDATION:** Typecheck passed; 2 Core tests failed in commit P132.7l. Repair committed; CI rerun required.
+
 ## P132.7l — Archive infrastructure and candidate labeling (2026-12-01)
 
 - **CHANGE:** Tschiertschen archive: 12 source/document records, 30 provisional directory-derived candidates. Context reports/articles are not used as property discovery seeds. UI explicitly labels candidates as unverified. Added 2 GB archive byte/schema audit, npm test and weekly/manual GitHub Actions gate.

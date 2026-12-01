@@ -7,7 +7,7 @@ test('ImmoGR button searches only the checked-in locality archive', async () => 
  const archive=await readFile(new URL('../server/immogr/locality-archive.ts',import.meta.url),'utf8');
  const server=await readFile(new URL('../server.ts',import.meta.url),'utf8');
  const manifest=JSON.parse(await readFile(new URL('../data/immogr/archive/tschiertschen/manifest.json',import.meta.url),'utf8'));
- const properties=(await readFile(new URL('../data/immogr/archive/tschiertschen/properties.jsonl',import.meta.url),'utf8')).trim().split(/\\r?\\n/).map(line=>JSON.parse(line));
+ const properties=(await readFile(new URL('../data/immogr/archive/tschiertschen/properties.jsonl',import.meta.url),'utf8')).trim().split(/\r?\n/).map(line=>JSON.parse(line));
  const documents=(await readFile(new URL('../data/immogr/archive/tschiertschen/documents.jsonl',import.meta.url),'utf8')).trim().split(/\\r?\\n/).map(line=>JSON.parse(line));
  assert.match(ui,/fetch\('\/api\/immogr\/search'/); assert.match(ui,/Искать в локальном архиве/);
  assert.match(ui,/immogr-archive-coverage/); assert.match(ui,/immogr-archive-documents/); assert.match(ui,/immogr-archive-query/); assert.doesNotMatch(ui,/source-first-benchmark|saved-cards|source-first-diagnostics/);
@@ -21,7 +21,7 @@ test('ImmoGR button searches only the checked-in locality archive', async () => 
  assert.match(ui,/Исторический кандидат · не проверен/);
  assert.ok(manifest.sourceFamilies.some(f=>f.status==='partially_collected' || f.status==='sources_discovered'));
  assert.equal(manifest.totals.propertyRecords,30); assert.equal(properties.length,30);
- assert.equal(manifest.totals.documents,8); assert.equal(documents.length,8);
+ assert.equal(manifest.totals.documents,12); assert.equal(documents.length,12);
  assert.ok(properties.every(p=>p.localityId==='tschiertschen' && p.evidence?.length && p.evidence[0].sourceId));
  assert.ok(documents.some(d=>d.documentId==='doc-tsch-2015-directory' && d.extractedText?.includes('Unterkunftsbroschüre')));
 });

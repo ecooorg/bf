@@ -1,3 +1,6 @@
+## C132 — P132.7m: fix archive isolation regression test and workflow governance (2026-12-01)
+- Repair JSONL newline parsing and updated document counts in archive tests; budget workflow remains manual-only per governance, while the archive audit is integrated into Core CI.
+
 ## C132 — P132.7l: source archive expansion, provisional labels and budget gate (2026-12-01)
 - Extend Tschiertschen source inventory with four contextual sources; archive now 12 sources/documents and remains incomplete. Correct 2015/16 entry count to 30.
 - Label historical candidate cards as unverified; add a 2 GB archive byte/schema audit and scheduled GitHub Actions gate. Repair archive population test expectations and docs allowlist.

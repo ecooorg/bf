@@ -1,15 +1,6 @@
 name: ImmoGR archive budget and integrity
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '20 6 * * 1'
-  push:
-    paths:
-      - 'data/immogr/archive/**'
-      - 'scripts/immogr-archive-budget.mjs'
-      - 'tests/immogr-archive-budget.test.mjs'
-      - 'package.json'
-      - 'package-lock.json'
 jobs:
   archive-audit:
     runs-on: ubuntu-latest
