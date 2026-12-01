@@ -1835,6 +1835,18 @@
       "lastCheckedAt": "2026-12-01T23:40:07.677Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bdc8ce1b3cb5791f",
+      "localityId": "passugg",
+      "name": "Vereinsnachrichten 67",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=AssociationNews&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:41:10.272Z",
+      "lastCheckedAt": "2026-12-01T23:41:10.272Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
