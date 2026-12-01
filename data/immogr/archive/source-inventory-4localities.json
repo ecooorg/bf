@@ -3215,17 +3215,22 @@
     },
     {
       "recordId": "src-3c717c17-662b264e",
-      "sourceId": "src-3c717c17-662b264e",
+      "sourceId": "src-ac044bc6f5690dbe",
       "locality": "praden",
       "family": "graubunden_open_data_discovery",
       "title": "Canton Graubünden open-data catalogue search: Praden",
       "url": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Praden&limit=20&offset=0",
       "period": "Public datasets catalogue",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "seedType": "discovery_query",
-      "discoveredFrom": "Public Canton Graubünden OpenDataSoft Explore API"
+      "discoveredFrom": "Public Canton Graubünden OpenDataSoft Explore API",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T21:53:42.279Z",
+      "finalUrl": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Praden&limit=20&offset=0",
+      "captureReason": "JSON_SEARCH_NO_RESULTS",
+      "capturedAt": "2026-12-01T21:53:42.279Z"
     },
     {
       "recordId": "src-0311e43b-594bbe62",
@@ -8680,7 +8685,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T21:53:34.873Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T21:53:42.279Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

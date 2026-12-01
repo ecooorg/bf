@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:11:52.408Z",
-  "updatedAt": "2026-12-01T21:53:10.274Z",
+  "updatedAt": "2026-12-01T21:53:42.279Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -99,11 +99,19 @@
       "status": "partially_collected",
       "sourceCount": 1,
       "documentCount": 1
+    },
+    {
+      "id": "graubunden_open_data_discovery",
+      "label": "graubunden_open_data_discovery",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
     }
   ],
   "totals": {
-    "sources": 25,
-    "documents": 25,
+    "sources": 26,
+    "documents": 26,
     "pages": 7,
     "entries": 0,
     "propertyRecords": 0

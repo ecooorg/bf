@@ -299,6 +299,18 @@
       "lastCheckedAt": "2026-12-01T21:53:10.274Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ac044bc6f5690dbe",
+      "localityId": "praden",
+      "name": "Canton Graubünden open-data catalogue search: Praden",
+      "canonicalUrl": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Praden&limit=20&offset=0",
+      "canonicalDomain": "data.gr.ch",
+      "sourceFamily": "graubunden_open_data_discovery",
+      "firstSeenAt": "2026-12-01T21:53:42.279Z",
+      "lastCheckedAt": "2026-12-01T21:53:42.279Z",
+      "rightsStatus": "pending",
+      "status": "metadata_only"
     }
   ]
 }
