@@ -18,6 +18,7 @@ export const IMMOGR_ARCHIVE_POLICY = Object.freeze({
  maxCardsPerRun:160,
  maxObservationsPerRun:160,
  maxDiagnosticLogBytes:128*1024,
+ maxArchiveJsonBytes:2*1024*1024,
  maxCardExcerptChars:520,
  maxCardSourceUrls:20,
 });
@@ -27,13 +28,35 @@ async function atomicWrite(file:string,data:string){const tmp=file+'.tmp-'+proce
 function boundedString(value:unknown,max:number){return String(value??'').slice(0,max);}
 function compactCard(value:any){
  if(!value||typeof value!=='object')return value;
- const card={...value};
- if(typeof card.title==='string')card.title=card.title.slice(0,300);
- if(typeof card.excerpt==='string')card.excerpt=card.excerpt.slice(0,IMMOGR_ARCHIVE_POLICY.maxCardExcerptChars);
- if(Array.isArray(card.sourceUrls))card.sourceUrls=[...new Set(card.sourceUrls.filter((v:any)=>typeof v==='string').map((v:string)=>v.slice(0,2048)))].slice(-IMMOGR_ARCHIVE_POLICY.maxCardSourceUrls);
- if(typeof card.url==='string')card.url=card.url.slice(0,2048);
- if(typeof card.id==='string')card.id=card.id.slice(0,2048);
- return card;
+ return {
+  id:boundedString(value.id,2048),title:boundedString(value.title,300),url:boundedString(value.url,2048),
+  host:boundedString(value.host,255),locality:value.locality==null?null:boundedString(value.locality,120),
+  priceText:value.priceText==null?null:boundedString(value.priceText,160),
+  priceAmount:Number.isFinite(value.priceAmount)?value.priceAmount:null,
+  currency:value.currency==null?null:boundedString(value.currency,8),
+  pricePeriod:value.pricePeriod==null?null:boundedString(value.pricePeriod,24),
+  rooms:Number.isFinite(value.rooms)?value.rooms:null,
+  excerpt:boundedString(value.excerpt,IMMOGR_ARCHIVE_POLICY.maxCardExcerptChars),
+  sourceId:boundedString(value.sourceId,120),httpStatus:Number.isFinite(value.httpStatus)?value.httpStatus:0,
+  fetchedAt:boundedString(value.fetchedAt,40),
+  sourceUrls:[...new Set((Array.isArray(value.sourceUrls)?value.sourceUrls:[]).filter((v:any)=>typeof v==='string').map((v:string)=>v.slice(0,2048)))].slice(-IMMOGR_ARCHIVE_POLICY.maxCardSourceUrls)
+ };
+}
+function compactUnknown(value:any,depth=0):any{
+ if(value==null||typeof value==='boolean'||typeof value==='number')return value;
+ if(typeof value==='string')return value.slice(0,1000);
+ if(depth>=8)return undefined;
+ if(Array.isArray(value))return value.slice(0,100).map(item=>compactUnknown(item,depth+1)).filter(item=>item!==undefined);
+ if(typeof value==='object'){
+  const output:any={};let count=0;
+  for(const [key,item] of Object.entries(value)){
+   if(/^(?:pageText|html|rawHtml|rawBytes|body|responseBody|fullText|content|buffer|bytes)$/i.test(key))continue;
+   if(++count>40)break;
+   const clean=compactUnknown(item,depth+1);if(clean!==undefined)output[key]=clean;
+  }
+  return output;
+ }
+ return undefined;
 }
 function compactObservation(value:any){
  if(!value||typeof value!=='object')return null;
@@ -60,8 +83,17 @@ function compactSnapshot(input:ImmoGRRunSnapshot):ImmoGRRunSnapshot{
  snapshot.cards=(Array.isArray(input.cards)?input.cards:[]).slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun).map(compactCard);
  snapshot.observations=(Array.isArray(input.observations)?input.observations:[]).slice(-IMMOGR_ARCHIVE_POLICY.maxObservationsPerRun).map(compactObservation).filter(Boolean);
  snapshot.seeds=(Array.isArray(input.seeds)?input.seeds:[]).slice(0,100).map(seed=>({...seed,label:boundedString(seed.label,240),url:boundedString(seed.url,2048),sourceId:boundedString(seed.sourceId,120)}));
- if(Array.isArray(input.propertyCandidates))snapshot.propertyCandidates=input.propertyCandidates.slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun);
- if(Array.isArray(input.publicContactCandidates))snapshot.publicContactCandidates=input.publicContactCandidates.slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun*4);
+ if(Array.isArray(input.propertyCandidates))snapshot.propertyCandidates=input.propertyCandidates.slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun).map(item=>compactUnknown(item));
+ if(Array.isArray(input.publicContactCandidates))snapshot.publicContactCandidates=input.publicContactCandidates.slice(0,IMMOGR_ARCHIVE_POLICY.maxCardsPerRun*4).map(item=>compactUnknown(item));
+ if(input.benchmarkComparison!==undefined)snapshot.benchmarkComparison=compactUnknown(input.benchmarkComparison);
+ const jsonBytes=()=>Buffer.byteLength(JSON.stringify(snapshot));
+ while(jsonBytes()>IMMOGR_ARCHIVE_POLICY.maxArchiveJsonBytes){
+  if(Array.isArray(snapshot.publicContactCandidates)&&snapshot.publicContactCandidates.length>0)snapshot.publicContactCandidates=snapshot.publicContactCandidates.slice(0,Math.floor(snapshot.publicContactCandidates.length/2));
+  else if(Array.isArray(snapshot.propertyCandidates)&&snapshot.propertyCandidates.length>0)snapshot.propertyCandidates=snapshot.propertyCandidates.slice(0,Math.floor(snapshot.propertyCandidates.length/2));
+  else if(snapshot.observations.length>10)snapshot.observations=snapshot.observations.slice(0,Math.floor(snapshot.observations.length/2));
+  else if(snapshot.cards.length>10)snapshot.cards=snapshot.cards.slice(0,Math.floor(snapshot.cards.length/2));
+  else throw new Error('ImmoGR archive metadata exceeds the hard 2 MiB archive limit');
+ }
  return snapshot;
 }
 function diagnosticLog(snapshot:ImmoGRRunSnapshot){
