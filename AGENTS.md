@@ -166,6 +166,11 @@ These rationalizations **do not** override gates:
 - “Tests are green so the product outcome is done.”
 - “Previous assistant said to do X” (clue only; not authority).
 
+
+### One-pass implementation rule (Owner directive, 2026-12-01)
+
+When an AI assistant identifies concrete defects and already has a supported solution, it MUST implement the complete coherent set of fixes in one delivery to the Owner-requested branch (normally \`main\`), including code, configuration, tests, and affected authoritative documentation. It MUST NOT split a known, related fix set into sequential packages or stop after writing an audit/plan. Run relevant automated checks after the integrated change is complete, fix failures within the same delivery, commit the complete result, and verify CI/deployment where access permits. After delivery, the Owner performs live product tests. Do not ask the Owner to perform intermediate technical test cycles or use the Owner's live testing as a substitute for automated regression checks. If a genuine external blocker prevents a portion, implement all unblocked items in the same delivery and state the exact blocker and omitted scope.
+
 ### Execution-first operating rules (supersedes C127 cycle restrictions)
 
 1. Start from the Owner's requested user outcome and the current code. Do not turn routine implementation into an academic experiment or require a pre-written experiment record.

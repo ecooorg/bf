@@ -201,7 +201,7 @@ export async function fetchImmoGRPage(value: string, options: FetcherOptions = {
         continue;
       }
       const contentType = response.headers.get('content-type') || '';
-      if (!response.ok) return { ok: false, requestedUrl, code: 'http_error', statusCode: response.status, detail: contentType.slice(0,120) };
+      if (response.status !== 200) return { ok: false, requestedUrl, code: response.status === 202 ? 'async_or_challenge_response' : 'http_error', statusCode: response.status, detail: contentType.slice(0,120) };
       if (/application\/pdf|\.pdf(?:$|[?#])/i.test(contentType + ' ' + current.pathname)) {
         const pdfBody = await readBounded(response, Math.min(maxBytes, 1_500_000));
         return { ok: true, page: { requestedUrl, finalUrl: current.toString(), statusCode: response.status, contentType: contentType || 'application/pdf', fetchedAt: new Date().toISOString(), html: '', bytes: pdfBody.bytes, rawBytes: pdfBody.rawBytes, contentFingerprint: createHash('sha256').update(pdfBody.rawBytes).digest('hex'), redirectCount: hop, retrievalMethod: 'direct_http' } };
@@ -209,6 +209,7 @@ export async function fetchImmoGRPage(value: string, options: FetcherOptions = {
       if (!/text\/html|application\/xhtml\+xml|application\/xml|text\/xml/i.test(contentType)) return { ok: false, requestedUrl, code: 'unsupported_content_type', statusCode: response.status, detail: contentType.slice(0,120) };
       const body = await readBounded(response, maxBytes);
       const html = body.text;
+      if (/(captcha|recaptcha|hcaptcha|turnstile|verify you are human|robot check|access denied|cloudflare challenge|unusual traffic|automated queries)/i.test(html.replace(/<script[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<style[^>]*>[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').slice(0,12000))) return { ok: false, requestedUrl, code: 'challenge_or_access_gate', statusCode: response.status };
       let finalHtml=html,finalBytes=body.bytes,retrievalMethod:'direct_http'|'jina_reader'='direct_http';
       if(options.useJinaFallback&&sparseClientRenderedHtml(html)&&!looksLikeAccessGate(html)&&!controller.signal.aborted){
         const readable=await fetchJinaReadable(current,options,fetchImpl,resolver,timeoutMs,maxBytes);

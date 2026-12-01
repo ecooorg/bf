@@ -213,15 +213,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         researchEndYear: new Date().getFullYear(),
       });
       seeds.push(...buildHistoricalSourceDiscoverySeeds(profile));
-      // Retain verified locality-specific source directories as independent source candidates.
-      if (localityId === 'tschiertschen') {
-        const seedPath = path.resolve(process.cwd(), 'config/immogr/tschiertschen-source-seeds.json');
-        const seedRegistry = JSON.parse(readFileSync(seedPath, 'utf8')) as { schemaVersion: number; seeds: Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}> };
-        if (seedRegistry.schemaVersion !== 1 || !Array.isArray(seedRegistry.seeds) || seedRegistry.seeds.length < 5) {
-          return res.status(503).json({ success: false, code: 'SOURCE_REGISTRY_INVALID', error: 'The independent source registry is invalid.' });
-        }
-        seeds.push(...seedRegistry.seeds);
-      }
+      // Legacy locality-specific crawler seeds are intentionally not runtime inputs.
       const runtimeSeeds: RegisteredTarget[] = seeds.map((seed, index) => ({
         benchmarkId: 'source-seed-' + index,
         benchmarkTitle: locality.name + ' source seed',
@@ -245,7 +237,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       }
       const completedAt = new Date().toISOString();
       
-      const diagnosticSnapshot = { schemaVersion: 1 as const, runId, localityId, localityName: locality.name, buildCommit, startedAt, completedAt, request: { concurrency: 5, timeoutMs: 14000, maxPages: 160, seedCount: seeds.length }, seeds: seeds.map(seed => ({ ...seed })), summary: report.summary, cards: report.cards, propertyCandidates, publicContactCandidates, observations: report.observations, ...(benchmarkComparison ? { benchmarkComparison } : {}), flags: { qualificationApplied: false as const, legacySearchInvoked: false as const, benchmarkTargetsUsedForSearch: false as const } };
+      const diagnosticSnapshot = { schemaVersion: 1 as const, runId, localityId, localityName: locality.name, buildCommit, startedAt, completedAt, request: { concurrency: 5, timeoutMs: 14000, maxPages: 160, seedCount: seeds.length }, seeds: seeds.map(seed => ({ ...seed })), summary: report.summary, cards: report.cards, propertyCandidates, publicContactCandidates, observations: report.observations, ...(benchmarkComparison ? { benchmarkComparison } : {}), flags: { qualificationApplied: true as const, legacySearchInvoked: false as const, benchmarkTargetsUsedForSearch: false as const } };
       const savedDiagnostics = await persistImmoGRRun(diagnosticSnapshot);
       const githubDiagnostics = await persistImmoGRRunToGitHub(diagnosticSnapshot);
       const responseObservations = report.observations.map(item => { const metadata = { ...item }; delete metadata.pageText; return metadata; });
@@ -253,8 +245,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       return res.json({
         success: true, mode: 'independent_source_research', runId, buildCommit, localityId, localityName: locality.name, startedAt,
         completedAt, summary: report.summary, cards: report.cards, propertyCandidates, publicContactCandidates, observations: responseObservations, diagnosticsSaved: true, diagnosticsSavedToGitHub: githubDiagnostics.saved, savedCardCount: githubDiagnostics.savedCardCount ?? null, savedCardsAdded: githubDiagnostics.savedCardsAdded ?? null, savedCardsUpdated: githubDiagnostics.savedCardsUpdated ?? null, savedCardsLimitReached: githubDiagnostics.savedCardsLimitReached ?? false, githubDiagnosticCommit: githubDiagnostics.commitSha ?? null, githubDiagnosticFailure: githubDiagnostics.saved ? null : githubDiagnostics.reason ?? 'unknown', diagnosticArchive: 'data/immogr/runs/' + diagnosticSnapshot.completedAt.replace(/[-:]/g, '').split('.')[0] + '_' + runId + '/result.json', ...(benchmarkComparison ? { benchmarkComparison } : {}),
-        qualificationApplied: false, legacySearchInvoked: false, benchmarkTargetsUsedForSearch: false, benchmarkTitlesLoadedForEvaluationOnly: localityId === 'tschiertschen',
-        disclaimer: 'Live crawl of locality catalogue/search seeds and discovered public detail pages. Benchmark targets are evaluation-only for Tschiertschen; they never seed retrieval or create cards. No rental price, duration or room-count filters are applied.'
+        qualificationApplied: true, legacySearchInvoked: false, benchmarkTargetsUsedForSearch: false, benchmarkTitlesLoadedForEvaluationOnly: localityId === 'tschiertschen',
+        disclaimer: 'Independent locality-scoped source discovery. Challenge pages are rejected and only evidence-qualified residential rental records become property cards. Historical PDF records retain document and entry provenance. No price, room-count, or current-availability filter is applied.'
       });
     } catch (error) {
       console.error('[ImmoGR] independent source research failed', String((error as Error)?.message || error).slice(0, 160));

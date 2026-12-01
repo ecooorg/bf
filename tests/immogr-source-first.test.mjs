@@ -119,11 +119,10 @@ test('same named accommodation from two registered hosts is represented by one c
   assert.equal(report.cards[0].title, 'Ferienhaus Montalin');
 });
 
-test('independent source registry does not contain benchmark target titles or detail URLs', async () => {
-  const registry = JSON.parse(await readFile(new URL('../config/immogr/tschiertschen-source-seeds.json', import.meta.url), 'utf8'));
-  assert.equal(registry.policy.benchmarkTargetsNotRuntimeInputs, true);
-  assert.ok(registry.seeds.length >= 5);
-  assert.ok(registry.seeds.every(seed => !/\/ukv\/house\//i.test(seed.url)));
+test('legacy locality-specific crawler seed registry is not loaded by the active search route', async () => {
+  const runtime = await readFile(new URL('../server/immogr/index.ts', import.meta.url), 'utf8');
+  assert.doesNotMatch(runtime, /tschiertschen-source-seeds\.json/);
+  assert.match(runtime, /Legacy locality-specific crawler seeds are intentionally not runtime inputs/);
 });
 test('utility pages such as booking and pricing are not turned into cards', async () => {
   const pages = ['https://owner.example/pricing.html','https://owner.example/booking.html','https://owner.example/contact.html'];
@@ -194,15 +193,11 @@ Praden Lagerhaus
   assert.equal(entries.some(entry => entry.title === 'Chur'), false);
 });
 
-test('runtime seed registry is independent and contains catalogue/search entry points, not benchmark detail URLs', async () => {
-  const seeds = JSON.parse(await readFile(new URL('../config/immogr/tschiertschen-source-seeds.json', import.meta.url), 'utf8'));
-  const benchmark = JSON.parse(await readFile(new URL('../config/immogr/tschiertschen-benchmark-targets.json', import.meta.url), 'utf8'));
-  const benchmarkUrls = new Set(benchmark.targets.flatMap(target => target.sourceUrls.map(source => source.url)));
-  assert.ok(seeds.seeds.length >= 10);
-  assert.ok(seeds.seeds.some(source => /ukv$|ukv\/search/i.test(new URL(source.url).pathname)));
-  assert.ok(seeds.seeds.some(source => /duckduckgo/i.test(source.url)));
-  assert.equal(seeds.seeds.some(source => benchmarkUrls.has(source.url)), false);
-  assert.equal(seeds.policy.benchmarkTargetsNotRuntimeInputs, true);
+test('active source discovery does not inject archived locality-specific seeds', async () => {
+  const runtime = await readFile(new URL('../server/immogr/index.ts', import.meta.url), 'utf8');
+  assert.doesNotMatch(runtime, /readFileSync\(seedPath/);
+  assert.doesNotMatch(runtime, /seedRegistry\.seeds/);
+  assert.match(runtime, /qualificationApplied: true/);
 });
 
 const SHOP_PAGE = (url, html) => ({ ok: true, page: { requestedUrl: url, finalUrl: url, statusCode: 200, contentType: 'text/html', fetchedAt: '2026-12-01T00:00:00.000Z', html, bytes: html.length, contentFingerprint: 'test', redirectCount: 0, retrievalMethod: 'direct_http' } });
@@ -378,4 +373,35 @@ test('PATCH 5: catalogue contact is only linked when the property source URL mat
   assert.equal(contacts[0].role,'tourism_office');
   assert.equal(contacts[0].directness,'intermediary_contact');
   assert.equal(contacts[0].roleConfidence,'explicit_text');
+});
+
+
+test('P0: challenge/search-engine pages and HTTP 202 responses never become property cards', async () => {
+  const report = await crawlRegisteredSources([{benchmarkId:'challenge',benchmarkTitle:'Tschiertschen',locality:'Tschiertschen',sourceUrls:[{label:'search',url:'https://html.duckduckgo.com/html/?q=ferienwohnung',sourceId:'search',format:'html'}]}], {
+    fetchPage: async url => ({ok:true,page:{requestedUrl:url,finalUrl:url,statusCode:202,contentType:'text/html',fetchedAt:'2026-12-01T00:00:00Z',html:'<html><body>challenge</body></html>',bytes:30,contentFingerprint:'x',redirectCount:0}}),
+  });
+  assert.equal(report.cards.length,0);
+  assert.equal(report.summary.fetchedPages,0);
+  assert.equal(report.observations[0].reason,'async_or_challenge_response');
+});
+
+test('P0: a Chur dwelling is rejected when Tschiertschen appears only in page breadcrumbs', async () => {
+  const html='<html><body><nav>Tschiertschen › Unterkünfte</nav><h1>Ferienwohnung Caluori</h1><main><p>Ferienwohnung in Chur, 7000 Chur. Vermietung als Ferienwohnung.</p></main></body></html>';
+  const report=await crawlRegisteredSources([{benchmarkId:'geo',benchmarkTitle:'Tschiertschen',locality:'Tschiertschen',excludedLocalities:['Chur'],sourceUrls:[{label:'detail',url:'https://owner.example/ferienwohnung-caluori',sourceId:'owner',format:'html'}]}],{fetchPage:async url=>SHOP_PAGE(url,html)});
+  assert.equal(report.cards.length,0);
+  assert.equal(report.summary.qualificationRejected,1);
+});
+
+test('P0: a Praden dwelling is not silently relabelled as Tschiertschen', async () => {
+  const html='<html><body><h1>Walserhaus</h1><p>Ferienhaus in Inner Praden. Vermietung als Ferienunterkunft.</p></body></html>';
+  const report=await crawlRegisteredSources([{benchmarkId:'geo',benchmarkTitle:'Tschiertschen',locality:'Tschiertschen',excludedLocalities:['Praden'],sourceUrls:[{label:'detail',url:'https://owner.example/walserhaus',sourceId:'owner',format:'html'}]}],{fetchPage:async url=>SHOP_PAGE(url,html)});
+  assert.equal(report.cards.length,0);
+});
+
+test('P0: only a property with residential-unit, rental and property-locality evidence becomes a card', async () => {
+  const html='<html><body><nav>Directory / Tschiertschen</nav><h1>Ferienwohnung Alpenblick</h1><main><p>Ferienwohnung Alpenblick in Tschiertschen, 7064. CHF 180 pro Nacht. 3 Zimmer.</p></main></body></html>';
+  const report=await crawlRegisteredSources([{benchmarkId:'qualified',benchmarkTitle:'Tschiertschen',locality:'Tschiertschen',sourceUrls:[{label:'historic accommodation directory',url:'https://owner.example/alpenblick',sourceId:'owner',format:'html'}]}],{fetchPage:async url=>SHOP_PAGE(url,html)});
+  assert.equal(report.cards.length,1);
+  assert.equal(report.cards[0].qualification,'evidence_qualified');
+  assert.equal(report.cards[0].evidenceType,'live_detail');
 });

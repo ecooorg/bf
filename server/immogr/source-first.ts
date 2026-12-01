@@ -3,7 +3,7 @@ import { extractLinks, extractText, getDocumentProxy } from 'unpdf';
 
 export type RegisteredSource = { label: string; url: string; sourceId: string; format: 'html' | 'pdf' };
 export type RegisteredTarget = { benchmarkId: string; benchmarkTitle: string; locality?: string; localityAliases?: string[]; excludedLocalities?: string[]; sourceUrls: RegisteredSource[] };
-export type SourceCard = { id: string; title: string; url: string; host: string; locality: string | null; priceText: string | null; priceAmount: number | null; currency: string | null; pricePeriod: string | null; rooms: number | null; excerpt: string; sourceId: string; httpStatus: number; fetchedAt: string; sourceUrls: string[] };
+export type SourceCard = { id: string; title: string; url: string; host: string; locality: string | null; priceText: string | null; priceAmount: number | null; currency: string | null; pricePeriod: string | null; rooms: number | null; excerpt: string; sourceId: string; httpStatus: number; fetchedAt: string; sourceUrls: string[]; qualification: 'evidence_qualified'; evidenceType: 'live_detail' | 'historical_catalogue_entry' };
 export type SourceQueueItem = { url: string; label: string; sourceId: string; format: 'html' | 'pdf'; localityName?: string; localityAliases?: string[]; excludedLocalities?: string[] };
 export type SourceObservation = { requestedUrl: string; finalUrl?: string; sourceId: string; label: string; status: 'retrieved' | 'failed' | 'unsupported'; reason?: string; httpStatus?: number; pageTitle?: string; textLength?: number; discoveredDetailUrls?: number; cardCreated?: boolean; pageText?: string; observedAt?: string; documentPageCount?: number; extractedEntryCount?: number; coverageStatus?: 'html_text' | 'pdf_text' | 'pdf_partial' | 'unreadable' };
 
@@ -123,6 +123,34 @@ function isAggregatorIndex(url: string): boolean {
 function localityIn(text: string, localityNames: readonly string[]): string | null {
   return localityMatch(text, localityNames);
 }
+function propertySectionText(html: string, text: string, title: string): string {
+  const heading = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '';
+  const anchor = decode(heading.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim() || title;
+  const index = anchor ? text.toLocaleLowerCase('de-CH').indexOf(anchor.toLocaleLowerCase('de-CH')) : -1;
+  return (index >= 0 ? text.slice(index, index + 1400) : text.slice(0, 1400)).trim();
+}
+function hasResidentialUnitEvidence(title: string, excerpt: string, isPdf: boolean): boolean {
+  const text = title + ' ' + excerpt;
+  return /ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|maien[sä]ss|apartment|appartement|wohnung|holiday (?:home|apartment)|vacation rental/i.test(text)
+    || (isPdf && /(?:^|\s)W(?:\s|$)|wohnung|haus|chalet/i.test(text));
+}
+function hasRentalEvidence(text: string, isPdf: boolean): boolean {
+  return /vermiet|miet|rent(?:al|ed|ing)?|ferien|holiday|vacation|unterkunft|accommodation|gästezimmer|guest.?room|pro nacht|per night|saison|season|beherberg/i.test(text)
+    || (isPdf && /(?:^|\s)W(?:\s|$)/.test(text));
+}
+function propertyLocalityEvidence(title: string, excerpt: string, localityNames: readonly string[], excluded: readonly string[]): string | null {
+  const evidence = title + ' ' + excerpt;
+  const matched = localityMatch(evidence, localityNames);
+  const excludedMatch = localityMatch(evidence, excluded);
+  return matched && !excludedMatch ? matched : null;
+}
+function isSearchEngineHost(host: string): boolean {
+  return /(^|\.)(duckduckgo|google|bing|search\.brave)\.[a-z.]+$|(^|\.)html\.duckduckgo\.com$/i.test(host);
+}
+function isChallengeHtml(html: string): boolean {
+  return /(captcha|recaptcha|hcaptcha|turnstile|verify you are human|robot check|access denied|cloudflare challenge|unusual traffic|automated queries)/i.test(visibleText(html).slice(0, 12000));
+}
+
 function priceFacts(text: string): { priceText: string | null; priceAmount: number | null; currency: string | null; pricePeriod: string | null } {
   const match = text.match(/(?:CHF|Fr)[^0-9]{0,3}(\d[\d'’.,]*)(?:\s*(?:\/|pro\s+)(Nacht|Woche|Monat|Tag|night|week|month))?/i) || text.match(/(\d[\d'’.,]*)\s*CHF(?:\s*(?:\/|pro\s+)(Nacht|Woche|Monat|Tag))?/i);
   if (!match) return { priceText: null, priceAmount: null, currency: null, pricePeriod: null };
@@ -189,7 +217,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
   
   let queueLimitDrops = Math.max(0, unique.size - queue.length);
   const observations: SourceObservation[] = []; const cards: SourceCard[] = [];
-  const hostNextStartAt = new Map<string, number>(); let cursor = 0; let fetched = 0; let failed = 0; let unsupported = 0; let catalogues = 0; let detailLinks = 0;
+  const hostNextStartAt = new Map<string, number>(); let cursor = 0; let fetched = 0; let failed = 0; let unsupported = 0; let catalogues = 0; let detailLinks = 0; let qualificationRejected = 0;
   const concurrency = Math.max(1, Math.min(8, Math.floor(options.concurrency || 6))); const timeoutMs = Math.max(4000, Math.min(20000, options.timeoutMs || 14000)); const maxPages = Math.max(1, Math.min(160, Math.floor(options.maxPages || 120)));
   const pause = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
   const worker = async () => {
@@ -200,6 +228,7 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
       const host = url.hostname.toLowerCase(); const scheduledAt = Math.max(Date.now(), hostNextStartAt.get(host) || 0); hostNextStartAt.set(host, scheduledAt + 650); const wait = scheduledAt - Date.now(); if (wait > 0) await pause(wait);
       const result = await fetchPage(url.toString(), { allowedHosts: [host], timeoutMs, maxBytes: 1_500_000, maxRedirects: 4, respectRobots: true, useJinaFallback: false, signal: options.signal });
       if (result.ok === false) { failed++; observations.push({ requestedUrl: task.url, sourceId: task.sourceId, label: task.label, status: 'failed', reason: result.code, httpStatus: result.statusCode }); continue; }
+      if (result.page.statusCode !== 200) { failed++; observations.push({ requestedUrl: task.url, finalUrl: result.page.finalUrl, sourceId: task.sourceId, label: task.label, status: 'failed', reason: result.page.statusCode === 202 ? 'async_or_challenge_response' : 'non_canonical_success_status', httpStatus: result.page.statusCode }); continue; }
       const finalUrl = result.page.finalUrl;
       const isPdfUrl = /\.pdf(?:$|[?#])/i.test(url.pathname);
       const isPdf = task.format === 'pdf' || isPdfUrl || /application\/pdf/i.test(result.page.contentType);
@@ -209,18 +238,19 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
         continue;
       }
       fetched++;
-      const html = result.page.html; let text = visibleText(html); let title = pageTitle(html); let pdfTextExtracted = false; let pdfLinks: string[] = []; let documentPageCount = 0; let extractedEntryCount = 0;
+      const html = result.page.html; let text = visibleText(html); let title = pageTitle(html);
+      if (!isPdf && isChallengeHtml(html)) { failed++; observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'failed', reason: 'challenge_or_access_gate', httpStatus: result.page.statusCode }); continue; } let pdfTextExtracted = false; let pdfLinks: string[] = []; let documentPageCount = 0; let extractedEntryCount = 0;
       if (isPdf) { try { if (!result.page.rawBytes) throw new Error('pdf_bytes_missing'); const pdf = await getDocumentProxy(result.page.rawBytes, { maxImageSize: 16000000 }); documentPageCount = pdf.numPages; if (pdf.numPages > 80) throw new Error('pdf_page_limit'); const extracted = await extractText(pdf, { mergePages: true }); text = String(extracted.text || '').slice(0, 90000); pdfTextExtracted = text.trim().length > 80; const linkResult = await extractLinks(pdf); pdfLinks = linkResult.links.flat().filter(value => /^https:\/\//i.test(value)); if (!title) title = text.split(/\r?\n/).map(line => line.trim()).find(line => line.length > 5 && line.length < 180) || ''; } catch (error) { unsupported++; observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'unsupported', reason: 'pdf_extraction_failed:' + String((error as Error)?.message || error).slice(0,100), httpStatus: result.page.statusCode }); continue; } }
       const paginationUrls = new Set(paginationLinksFrom(html, finalUrl));
       const localityNames = [...new Set([task.localityName || '', ...(task.localityAliases || [])].filter(Boolean))];
       const excludedLocalities = task.excludedLocalities || [];
       const childLinks = [...new Set([...linksFrom(html, finalUrl, localityNames, excludedLocalities, text), ...pdfLinks.filter(link => localityMatch(link, localityNames) !== null || localityMatch(text, localityNames) !== null), ...paginationUrls])];
-      const pdfEntries = pdfTextExtracted ? extractPdfAccommodationEntries(text).filter(entry => localityMatch(entry.excerpt, localityNames) !== null) : []; extractedEntryCount = pdfEntries.length;
+      const pdfEntries = pdfTextExtracted ? extractPdfAccommodationEntries(text).filter(entry => propertyLocalityEvidence(entry.title, entry.excerpt, localityNames, excludedLocalities) !== null && hasResidentialUnitEvidence(entry.title, entry.excerpt, true) && hasRentalEvidence(entry.title + ' ' + entry.excerpt, true)) : []; extractedEntryCount = pdfEntries.length;
       const catalog = !isDetailPath(finalUrl) && (isCatalogue(finalUrl) || pdfEntries.length >= 3 || (childLinks.length >= 3 && /unterk[uü]nfte|ferienwohnungen/i.test(title + ' ' + text.slice(0, 800)) && localityMatch(title + ' ' + text + ' ' + finalUrl, localityNames) !== null));
       let cardCreated = pdfEntries.length > 0;
       if (catalog) {
         catalogues++;
-        for (const entry of pdfEntries) { const propertyKey = normalizedPropertyKey(entry.title); const id = 'pdf-' + propertyKey.replace(/[^a-z0-9]+/g, '-').slice(0,70); if (!cards.some(card => normalizedPropertyKey(card.title) === propertyKey)) cards.push({ id, title: entry.title, url: canonicalSourceUrl(finalUrl), host: new URL(finalUrl).hostname, locality: localityIn(entry.excerpt, localityNames), priceText: null, priceAmount: null, currency: null, pricePeriod: null, rooms: roomCount(entry.excerpt), excerpt: entry.excerpt, sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)] }); }
+        for (const entry of pdfEntries) { const propertyKey = normalizedPropertyKey(entry.title); const id = 'pdf-' + propertyKey.replace(/[^a-z0-9]+/g, '-').slice(0,70); if (!cards.some(card => normalizedPropertyKey(card.title) === propertyKey && card.locality === propertyLocalityEvidence(entry.title, entry.excerpt, localityNames, excludedLocalities))) cards.push({ id, title: entry.title, url: canonicalSourceUrl(finalUrl), host: new URL(finalUrl).hostname, locality: localityIn(entry.excerpt, localityNames), priceText: null, priceAmount: null, currency: null, pricePeriod: null, rooms: roomCount(entry.excerpt), excerpt: entry.excerpt, sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)], qualification: 'evidence_qualified', evidenceType: 'historical_catalogue_entry' }); }
         const frontItems: SourceQueueItem[] = []; const paginationItems: SourceQueueItem[] = []; const backItems: SourceQueueItem[] = [];
         const externalQueuedPerHost = new Map<string, number>(); let externalCandidateCount = 0;
         for (const child of childLinks) {
@@ -244,20 +274,20 @@ export async function crawlRegisteredSources(targets: readonly RegisteredTarget[
         for (const item of acceptedBack) queued.add(item.url);
         queue.push(...acceptedBack); detailLinks += acceptedBack.length;
       }
-      const facts = priceFacts(text); const rooms = roomCount(text); const locality = localityIn(text + ' ' + finalUrl, localityNames);
+      const facts = priceFacts(text); const rooms = roomCount(text); const propertyText = propertySectionText(html, text, title); const locality = isPdf ? (pdfEntries.length ? propertyLocalityEvidence(pdfEntries[0].title, pdfEntries[0].excerpt, localityNames, excludedLocalities) : null) : propertyLocalityEvidence(title, propertyText, localityNames, excludedLocalities);
       const outsideTargetLocality = locality === null; const aggregatorIndex = isAggregatorIndex(finalUrl);
       const accommodation = /ferienwohnung|ferienhaus|ferienunterkunft|unterkunft|chalet|maien[sä]ss|holiday (?:home|apartment|rental)|vacation rental|appartement|wohnung|haus mieten/i.test(title + ' ' + text.slice(0, 5000));
       const utilityPage = /(?:preise|pricing|price|kontakt|contact|booking|buchen|belegung|availability|galerie|gallery|downloads?|impressum|agb|terms|datenschutz|privacy)(?:\.html)?(?:\/|$)/i.test(new URL(finalUrl).pathname) || /(?:preise|mietpreise|kontakt|buchen|belegungskalender|galerie|downloads|impressum|datenschutz)/i.test(title);
-      const detailPage = /\/ukv\/house\//i.test(new URL(finalUrl).pathname) || (!catalog && !utilityPage && accommodation && title.length > 2 && (locality !== null || /(?:\/listing\/|\/property\/|\/ferienwohnung|\/ferienhaus|\/unterkunft)/i.test(new URL(finalUrl).pathname)));
-      if (detailPage && title && !outsideTargetLocality && !catalog && !aggregatorIndex) {
+      const detailPage = !isSearchEngineHost(new URL(finalUrl).hostname) && (/\/ukv\/house\//i.test(new URL(finalUrl).pathname) || (!catalog && !utilityPage && accommodation && title.length > 2 && (locality !== null || /(?:\/listing\/|\/property\/|\/ferienwohnung|\/ferienhaus|\/unterkunft)/i.test(new URL(finalUrl).pathname))));
+      if (detailPage && !isSearchEngineHost(new URL(finalUrl).hostname) && title && !outsideTargetLocality && !catalog && !aggregatorIndex && hasResidentialUnitEvidence(title, propertyText, false) && hasRentalEvidence(title + ' ' + propertyText, false)) {
         const id = canonicalSourceUrl(finalUrl).replace(/\/$/, '');
         const propertyKey = normalizedPropertyKey(title);
         const duplicate = cards.some(card => card.id === id || (propertyKey.length >= 5 && normalizedPropertyKey(card.title) === propertyKey && card.locality === locality));
-        if (!duplicate) { cards.push({ id, title, url: canonicalSourceUrl(finalUrl), host, locality, ...facts, rooms, excerpt: text.slice(0, 520), sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)] }); cardCreated = true; } else { const existing = cards.find(card => card.id === id || (propertyKey.length >= 5 && normalizedPropertyKey(card.title) === propertyKey && card.locality === locality)); if (existing) { if (!existing.sourceUrls.includes(canonicalSourceUrl(finalUrl))) existing.sourceUrls.push(canonicalSourceUrl(finalUrl)); if (existing.url.toLowerCase().includes('.pdf') && !finalUrl.toLowerCase().includes('.pdf')) { existing.url = canonicalSourceUrl(finalUrl); existing.host = new URL(finalUrl).hostname; existing.title = title.length > existing.title.length ? title : existing.title; existing.sourceId = task.sourceId; existing.httpStatus = result.page.statusCode; } if (!existing.priceText && facts.priceText) Object.assign(existing, facts); if (existing.rooms == null && rooms != null) existing.rooms = rooms; if (text.length > existing.excerpt.length) existing.excerpt = text.slice(0, 520); } }
-      }
+        if (!duplicate) { cards.push({ id, title, url: canonicalSourceUrl(finalUrl), host, locality, ...facts, rooms, excerpt: text.slice(0, 520), sourceId: task.sourceId, httpStatus: result.page.statusCode, fetchedAt: result.page.fetchedAt, sourceUrls: [canonicalSourceUrl(finalUrl)], qualification: 'evidence_qualified', evidenceType: 'live_detail' }); cardCreated = true; } else { const existing = cards.find(card => card.id === id || (propertyKey.length >= 5 && normalizedPropertyKey(card.title) === propertyKey && card.locality === locality)); if (existing) { if (!existing.sourceUrls.includes(canonicalSourceUrl(finalUrl))) existing.sourceUrls.push(canonicalSourceUrl(finalUrl)); if (existing.url.toLowerCase().includes('.pdf') && !finalUrl.toLowerCase().includes('.pdf')) { existing.url = canonicalSourceUrl(finalUrl); existing.host = new URL(finalUrl).hostname; existing.title = title.length > existing.title.length ? title : existing.title; existing.sourceId = task.sourceId; existing.httpStatus = result.page.statusCode; } if (!existing.priceText && facts.priceText) Object.assign(existing, facts); if (existing.rooms == null && rooms != null) existing.rooms = rooms; if (text.length > existing.excerpt.length) existing.excerpt = text.slice(0, 520); } }
+      } else if (detailPage && title && !catalog && !aggregatorIndex) { qualificationRejected++; }
       observations.push({ requestedUrl: task.url, finalUrl, sourceId: task.sourceId, label: task.label, status: 'retrieved', httpStatus: result.page.statusCode, observedAt: result.page.fetchedAt, pageTitle: title || (pdfTextExtracted ? '(PDF text extracted)' : '(no title in fetched HTML)'), textLength: text.length, pageText: text, discoveredDetailUrls: childLinks.length, cardCreated, ...(isPdf ? { documentPageCount, extractedEntryCount, coverageStatus: pdfTextExtracted ? 'pdf_text' as const : 'pdf_partial' as const } : { coverageStatus: 'html_text' as const }), reason: aggregatorIndex ? 'aggregator_index_page_no_card' : pdfTextExtracted ? 'pdf_text_extracted' : undefined });
     }
   };
   await Promise.all(Array.from({ length: concurrency }, () => worker()));
-  return { cards, observations, summary: { registeredTargets: targets.length, uniqueSourceUrls: queue.length, attemptedUrls: observations.length, fetchedPages: fetched, failedPages: failed, unsupportedDocuments: unsupported, cataloguesExpanded: catalogues, cataloguePages: catalogues, discoveredDetailUrls: detailLinks, sourceCards: cards.length, pdfDocumentsRetrieved: observations.filter(item => item.documentPageCount != null).length, pdfPagesRead: observations.reduce((sum, item) => sum + (item.documentPageCount || 0), 0), pdfEntryCandidates: observations.reduce((sum, item) => sum + (item.extractedEntryCount || 0), 0), pagesWithText: observations.filter(item => item.coverageStatus === 'html_text' || item.coverageStatus === 'pdf_text').length, pagesWithPartialText: observations.filter(item => item.coverageStatus === 'pdf_partial').length, pagesWithCards: observations.filter(item => item.cardCreated).length, maxPages, maxQueuedUrls, queueLimitDrops } };
+  return { cards, observations, summary: { registeredTargets: targets.length, uniqueSourceUrls: queue.length, attemptedUrls: observations.length, fetchedPages: fetched, failedPages: failed, unsupportedDocuments: unsupported, cataloguesExpanded: catalogues, cataloguePages: catalogues, discoveredDetailUrls: detailLinks, sourceCards: cards.length, qualificationRejected, pdfDocumentsRetrieved: observations.filter(item => item.documentPageCount != null).length, pdfPagesRead: observations.reduce((sum, item) => sum + (item.documentPageCount || 0), 0), pdfEntryCandidates: observations.reduce((sum, item) => sum + (item.extractedEntryCount || 0), 0), pagesWithText: observations.filter(item => item.coverageStatus === 'html_text' || item.coverageStatus === 'pdf_text').length, pagesWithPartialText: observations.filter(item => item.coverageStatus === 'pdf_partial').length, pagesWithCards: observations.filter(item => item.cardCreated).length, maxPages, maxQueuedUrls, queueLimitDrops } };
 }

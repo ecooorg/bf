@@ -130,3 +130,16 @@ test('page fetcher cancels in-flight page requests when the source deadline abor
   assert.equal(result.ok, false);
   if (!result.ok) assert.equal(result.code, 'timeout');
 });
+
+
+test('page fetcher rejects HTTP 202 instead of treating a search challenge as retrieved content', async () => {
+  const result=await fetchImmoGRPage('https://example.com/search?q=rentals',{respectRobots:false,lookupImpl:publicLookup,fetchImpl:async()=>new Response('<html><body>challenge</body></html>',{status:202,headers:{'content-type':'text/html'}})});
+  assert.equal(result.ok,false);
+  if(!result.ok){assert.equal(result.code,'async_or_challenge_response');assert.equal(result.statusCode,202);}
+});
+
+test('page fetcher rejects CAPTCHA and access-gate HTML returned with HTTP 200', async () => {
+  const result=await fetchImmoGRPage('https://example.com/listing',{respectRobots:false,lookupImpl:publicLookup,fetchImpl:async()=>new Response('<html><body>Verify you are human CAPTCHA</body></html>',{status:200,headers:{'content-type':'text/html'}})});
+  assert.equal(result.ok,false);
+  if(!result.ok)assert.equal(result.code,'challenge_or_access_gate');
+});
