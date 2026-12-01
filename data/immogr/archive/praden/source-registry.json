@@ -1763,6 +1763,18 @@
       "lastCheckedAt": "2026-12-01T23:31:44.471Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-92f7e34952f67392",
+      "localityId": "praden",
+      "name": "Lehrpersonen Graubünden 22",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T23:32:25.580Z",
+      "lastCheckedAt": "2026-12-01T23:32:25.580Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
