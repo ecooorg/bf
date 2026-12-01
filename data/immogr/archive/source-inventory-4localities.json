@@ -9453,10 +9453,15 @@
       "title": "Français",
       "url": "https://www.e-periodica.ch/search?f:type=Appendix&lang=fr&q=passugg",
       "period": "Discovered as a linked public archive/document from Anhang 70",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:26:48.481Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:26:48.481Z"
     },
     {
       "recordId": "src-88dfaa6e4879d9d8",
@@ -45813,6 +45818,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Group&f:journal=ihz-001"
+    },
+    {
+      "recordId": "src-3c8709d57ec7dd99",
+      "sourceId": "src-3c8709d57ec7dd99",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "5",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&page=5",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Appendix&lang=fr&q=passugg"
+    },
+    {
+      "recordId": "src-9054c1509dd76add",
+      "sourceId": "src-9054c1509dd76add",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "6",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&page=6",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Appendix&lang=fr&q=passugg"
+    },
+    {
+      "recordId": "src-36b87d311d1296af",
+      "sourceId": "src-36b87d311d1296af",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "7",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&page=7",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Appendix&lang=fr&q=passugg"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -45833,7 +45877,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T23:26:39.281Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T23:26:48.481Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
