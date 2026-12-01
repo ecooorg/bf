@@ -1499,6 +1499,18 @@
       "lastCheckedAt": "2026-12-01T23:54:49.275Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-10a169302fc08130",
+      "localityId": "chur",
+      "name": "Stadtrat",
+      "canonicalUrl": "https://www.chur.ch/index.php/politikgemeinderat",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T23:55:31.176Z",
+      "lastCheckedAt": "2026-12-01T23:55:31.176Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
