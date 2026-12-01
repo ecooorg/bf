@@ -1,15 +1,24 @@
-import { mkdir, readFile, readdir, rename, writeFile, unlink } from 'node:fs/promises';
+import { mkdir, readFile, readdir, rename, writeFile, unlink, rm } from 'node:fs/promises';
 import path from 'node:path';
 export type ImmoGRRunSnapshot = {schemaVersion:1;runId:string;localityId:string;localityName:string;buildCommit:string|null;startedAt:string;completedAt:string;request:{concurrency:number;timeoutMs:number;maxPages:number;seedCount:number};seeds:Array<{label:string;url:string;sourceId:string;format:'html'|'pdf'}>;summary:Record<string,number>;cards:unknown[];observations:unknown[];benchmarkComparison?:unknown;flags:{qualificationApplied:false;legacySearchInvoked:false;benchmarkTargetsUsedForSearch:false}};
+const RETAIN_RUNS=30;
 function dataDir(){return path.resolve(process.env.IMMOGR_DATA_DIR||path.join(process.cwd(),'data','immogr'));}
 async function atomicWrite(file:string,data:string){const tmp=file+'.tmp-'+process.pid+'-'+Date.now();await writeFile(tmp,data,{encoding:'utf8',mode:0o600});await rename(tmp,file);}
 function diagnosticLog(snapshot:ImmoGRRunSnapshot,json:string){return ['ImmoGR source-first search diagnostic log','Run: '+snapshot.runId,'Locality: '+snapshot.localityName+' ('+snapshot.localityId+')','Started: '+snapshot.startedAt,'Completed: '+snapshot.completedAt,'Commit: '+(snapshot.buildCommit||'unknown'),'Summary: '+JSON.stringify(snapshot.summary),'Cards: '+snapshot.cards.length,'URL observations: '+snapshot.observations.length,'','Full snapshot follows:',json].join('\n');}
+function runFolderName(runId:string){return runId.replace(/[^a-zA-Z0-9_-]/g,'_');}
 export async function persistImmoGRRun(snapshot:ImmoGRRunSnapshot,root=dataDir()){
- const json=JSON.stringify(snapshot,null,2)+'\n',runDir=path.join(root,'runs');await mkdir(runDir,{recursive:true,mode:0o700});
- const archivePath=path.join(runDir,snapshot.runId+'.json'),latestPath=path.join(root,'latest-run.json');
- await atomicWrite(archivePath,json);await atomicWrite(latestPath,json);await atomicWrite(path.join(root,'latest-run.log'),diagnosticLog(snapshot,json));
- const archives=(await readdir(runDir)).filter(n=>/^[-\w]+\.json$/.test(n)).sort().reverse();for(const stale of archives.slice(30))await unlink(path.join(runDir,stale));
- return {latestPath,archivePath};
+ const json=JSON.stringify(snapshot,null,2)+'\n',log=diagnosticLog(snapshot,json),runDir=path.join(root,'runs'),folder=path.join(runDir,runFolderName(snapshot.runId));
+ await mkdir(runDir,{recursive:true,mode:0o700});
+ // Write an entire run into a staging directory, then rename it atomically. Never overwrite an existing run.
+ const stage=folder+'.tmp-'+process.pid+'-'+Date.now();await mkdir(stage,{recursive:false,mode:0o700});
+ try{await atomicWrite(path.join(stage,'result.json'),json);await atomicWrite(path.join(stage,'diagnostic.log'),log);await rename(stage,folder);}catch(error){await rm(stage,{recursive:true,force:true});throw error;}
+ const latestPath=path.join(root,'latest-run.json'),latestLogPath=path.join(root,'latest-run.log');
+ await atomicWrite(latestPath,json);await atomicWrite(latestLogPath,log);
+ const entries=await readdir(runDir,{withFileTypes:true}),dirs=entries.filter(e=>e.isDirectory()&&!e.name.includes('.tmp-')).map(e=>e.name).sort().reverse();
+ for(const stale of dirs.slice(RETAIN_RUNS))await rm(path.join(runDir,stale),{recursive:true,force:true});
+ // Clean legacy single-file archives only after a successful new directory archive.
+ for(const legacy of entries.filter(e=>e.isFile()&&/^[-\w]+\.json$/.test(e.name)))await unlink(path.join(runDir,legacy.name));
+ return {latestPath,latestLogPath,archivePath:path.join(folder,'result.json'),logPath:path.join(folder,'diagnostic.log'),archiveDirectory:folder};
 }
 export type GitHubDiagnosticsResult={saved:boolean;commitSha?:string;branch?:string;paths?:string[];reason?:string};
 export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,options:{token?:string;repository?:string;branch?:string;fetchImpl?:typeof fetch}={}):Promise<GitHubDiagnosticsResult>{
@@ -18,7 +27,16 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
  if(!/^[\w.-]+\/[\w.-]+$/.test(repository)||!/^[-\w./]+$/.test(branch)||branch.includes('..'))return {saved:false,reason:'invalid repository or branch configuration'};
  const fetchImpl=options.fetchImpl||fetch,api='https://api.github.com/repos/'+repository,headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
  async function request(url:string,method='GET',body?:unknown){const response=await fetchImpl(url,{method,headers:{...headers,...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});if(!response.ok){const text=(await response.text()).slice(0,300);throw new Error('GitHub API '+method+' '+response.status+': '+text);}return response.json() as Promise<any>;}
- const json=JSON.stringify(snapshot,null,2)+'\n',log=diagnosticLog(snapshot,json),files=[{path:'data/immogr/latest-run.json',content:json},{path:'data/immogr/latest-run.log',content:log},{path:'data/immogr/runs/'+snapshot.runId+'.json',content:json}];
- try{const ref=await request(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/'));const parentSha=ref.object.sha,base=await request(api+'/git/commits/'+parentSha);const blobs=await Promise.all(files.map(file=>request(api+'/git/blobs','POST',{content:file.content,encoding:'utf-8'})));const tree=await request(api+'/git/trees','POST',{base_tree:base.tree.sha,tree:files.map((file,i)=>({path:file.path,mode:'100644',type:'blob',sha:blobs[i].sha}))});const commit=await request(api+'/git/commits','POST',{message:'ImmoGR: archive source-first run '+snapshot.runId,tree:tree.sha,parents:[parentSha]});await request(api+'/git/refs/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/'),'PATCH',{sha:commit.sha,force:false});return {saved:true,commitSha:commit.sha,branch,paths:files.map(file=>file.path)};}catch(error){return {saved:false,reason:String((error as Error)?.message||error).slice(0,240)};}
+ const json=JSON.stringify(snapshot,null,2)+'\n',log=diagnosticLog(snapshot,json),basePath='data/immogr/runs/'+runFolderName(snapshot.runId),files=[{path:'data/immogr/latest-run.json',content:json},{path:'data/immogr/latest-run.log',content:log},{path:basePath+'/result.json',content:json},{path:basePath+'/diagnostic.log',content:log}];
+ try{
+  const ref=await request(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/')),parentSha=ref.object.sha,base=await request(api+'/git/commits/'+parentSha);
+  const existing=await request(api+'/git/trees/'+base.tree.sha+'?recursive=1'),archivedRunIds=[...new Set((existing.tree||[]).map((item:any)=>String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\/(?:result\.json|diagnostic\.log)$/)?.[1]).filter(Boolean))].sort().reverse();
+  const staleIds=archivedRunIds.filter((id:string)=>id!==runFolderName(snapshot.runId)).slice(RETAIN_RUNS-1),deletions=(existing.tree||[]).filter((item:any)=>staleIds.some((id:string)=>item.path.startsWith('data/immogr/runs/'+id+'/')) .map((item:any)=>({path:item.path,mode:item.mode||'100644',type:item.type||'blob',sha:null}));
+  const blobs=await Promise.all(files.map(file=>request(api+'/git/blobs','POST',{content:file.content,encoding:'utf-8'})));
+  const tree=await request(api+'/git/trees','POST',{base_tree:base.tree.sha,tree:[...files.map((file,i)=>({path:file.path,mode:'100644',type:'blob',sha:blobs[i].sha})),...deletions]});
+  const commit=await request(api+'/git/commits','POST',{message:'ImmoGR: archive run '+snapshot.runId+' (retain '+RETAIN_RUNS+')',tree:tree.sha,parents:[parentSha]});
+  await request(api+'/git/refs/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/'),'PATCH',{sha:commit.sha,force:false});
+  return {saved:true,commitSha:commit.sha,branch,paths:files.map(file=>file.path)};
+ }catch(error){return {saved:false,reason:String((error as Error)?.message||error).slice(0,240)};}
 }
 export async function readLatestImmoGRRun(root=dataDir()):Promise<ImmoGRRunSnapshot|null>{try{return JSON.parse(await readFile(path.join(root,'latest-run.json'),'utf8')) as ImmoGRRunSnapshot;}catch(e){if((e as NodeJS.ErrnoException).code==='ENOENT')return null;throw e;}}
