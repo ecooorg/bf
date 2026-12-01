@@ -1888,11 +1888,14 @@
       "title": "Porta Cultura search: Passugg",
       "url": "https://portacultura.gr.ch/search/?query=Passugg",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "seedType": "discovery_query",
-      "attempts": 0
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-01T21:33:00.669Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "seed-passugg-swiss_newspapers_discovery",
@@ -2940,7 +2943,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T21:31:50.271Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T21:33:00.669Z",
   "updatedAt": "2026-12-01T21:27:54.614Z"
 }
