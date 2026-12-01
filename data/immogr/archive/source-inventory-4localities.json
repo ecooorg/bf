@@ -11321,10 +11321,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/search?f:type=Article&lang=en&q=praden",
       "period": "Discovered as a linked public archive/document from Artikel 363",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Article"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Article",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:16:04.975Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Article",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:16:04.975Z"
     },
     {
       "recordId": "src-08d8d0c6ca5e6517",
@@ -40914,7 +40919,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-01T23:15:55.372Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-01T23:16:04.975Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
