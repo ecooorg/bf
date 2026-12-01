@@ -2063,6 +2063,18 @@
       "lastCheckedAt": "2026-12-01T23:55:21.580Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-02ef2ff987f3692c",
+      "localityId": "passugg",
+      "name": "Foundation for Research in Science and the Humanities",
+      "canonicalUrl": "https://openalex.org/funders/F4320333336",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-01T23:56:07.076Z",
+      "lastCheckedAt": "2026-12-01T23:56:07.076Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

@@ -10784,10 +10784,15 @@
       "title": "Foundation for Research in Science and the Humanities",
       "url": "https://openalex.org/funders/F4320333336",
       "period": "Discovered as a linked public archive/document from Research catalogue: Elevational Changes in Bacterial Microbiota Structure and Diversity in an Arthropod-Disease Vector",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://openalex.org/W3203563710"
+      "discoveredFrom": "https://openalex.org/W3203563710",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T23:56:07.076Z",
+      "finalUrl": "https://openalex.org/funders/F4320333336",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T23:56:07.076Z"
     },
     {
       "recordId": "src-1ce32d6f8c0ead64",
@@ -58077,7 +58082,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T23:55:58.272Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T23:56:07.076Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
