@@ -119,6 +119,18 @@
       "lastCheckedAt": "2026-12-01T21:39:34.779Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-9d7584b1724ef4a0",
+      "localityId": "passugg",
+      "name": "Memobase CC0 audiovisual heritage search: Passugg",
+      "canonicalUrl": "https://api.memobase.ch/record/search?q=Passugg&size=20",
+      "canonicalDomain": "api.memobase.ch",
+      "sourceFamily": "memobase_audiovisual_discovery",
+      "firstSeenAt": "2026-12-01T21:42:22.578Z",
+      "lastCheckedAt": "2026-12-01T21:42:22.578Z",
+      "rightsStatus": "CC0",
+      "status": "captured_text"
     }
   ]
 }

@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:24:22.104Z",
-  "updatedAt": "2026-12-01T21:39:34.779Z",
+  "updatedAt": "2026-12-01T21:42:22.578Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -83,11 +83,19 @@
       "status": "partially_collected",
       "sourceCount": 1,
       "documentCount": 1
+    },
+    {
+      "id": "memobase_audiovisual_discovery",
+      "label": "memobase_audiovisual_discovery",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 1,
+      "documentCount": 1
     }
   ],
   "totals": {
-    "sources": 10,
-    "documents": 10,
+    "sources": 11,
+    "documents": 11,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0
