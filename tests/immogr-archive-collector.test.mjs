@@ -2,6 +2,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality } from '../server/immogr/archive-collector.ts';
 
+test('archive collector skips retry cooldown records without starving other localities',()=>{
+ const delayed={locality:'tschiertschen',fullCaptureStatus:'pending',nextAttemptAt:'2999-01-01T00:00:00.000Z',url:'https://example.org/delayed'};
+ const eligible={locality:'praden',fullCaptureStatus:'pending',url:'https://example.org/eligible'};
+ assert.equal(selectNextArchiveLead([delayed,eligible]).url,eligible.url);
+});
+
 test('archive collector strictly prioritizes Tschiertschen then Praden, Passugg, Chur',()=>{
  const rows=['chur','passugg','praden','tschiertschen'].map(locality=>({locality,fullCaptureStatus:'pending',url:'https://example.org/'+locality}));
  assert.equal(selectNextArchiveLead(rows).locality,'tschiertschen');

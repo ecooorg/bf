@@ -9,9 +9,9 @@ const BUDGET_PATH = 'data/immogr/archive/storage-budget-4localities.json';
 const LOCALITIES = ['tschiertschen', 'praden', 'passugg', 'chur'] as const;
 const MAX_RESPONSE_BYTES = 15 * 1024 * 1024;
 const MAX_TEXT_CHARS = 100_000;
-const MAX_UNLICENSED_EXTRACT_CHARS = 6_000;
-const ARCHIVE_BATCH_SIZE = 10;
-const ARCHIVE_BATCH_BUDGET_MS = 180_000;
+const MAX_UNLICENSED_EXTRACT_CHARS = 2_000;
+const ARCHIVE_BATCH_SIZE = 20;
+const ARCHIVE_BATCH_BUDGET_MS = 240_000;
 const MAX_PDF_PAGES = 250;
 const MAX_TOTAL_BYTES = 500_000_000;
 let batchInFlight = false;
@@ -29,7 +29,7 @@ export function selectNextArchiveLead(records:Lead[],cursorLocality?:string):Lea
   const start=LOCALITIES.indexOf(cursorLocality as typeof LOCALITIES[number]);
   for(let offset=1;offset<=LOCALITIES.length;offset++){
     const locality=LOCALITIES[(Math.max(-1,start)+offset)%LOCALITIES.length];
-    const lead=records.find(x=>x.locality===locality && (x.fullCaptureStatus==='pending' || !x.fullCaptureStatus));
+    const lead=records.find(x=>x.locality===locality && (x.fullCaptureStatus==='pending' || !x.fullCaptureStatus) && (!x.nextAttemptAt || Date.parse(String(x.nextAttemptAt))<=Date.now()));
     if(lead)return lead;
   }
   return null;
@@ -113,17 +113,18 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
       // Wikipedia API search results.
       else if(Array.isArray(json?.query?.search)){for(const item of json.query.search){const title=String(item.title||'');const snippet=String(item.snippet||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();if(title){links.push({url:new URL('/wiki/'+encodeURIComponent(title.replace(/ /g,'_')),final.origin).toString(),label:'Wikipedia: '+title});lines.push(title+(snippet?' | '+snippet:''));}}}
       // Wikidata entity search.
-      else if(Array.isArray(json?.search)){for(const item of json.search){const id=String(item.id||'');const label=String(item.label||item.description||id);if(/^Q\d+$/.test(id)){links.push({url:'https://www.wikidata.org/wiki/'+id,label:'Wikidata: '+label});lines.push(id+' | '+label+' | '+String(item.description||''));}}}
+      else if(Array.isArray(json?.search)){for(const item of json.search){const id=String(item.id||'');const label=String(item.label||item.description||id);if(/^Q\d+$/.test(id)){links.push({url:'https://www.wikidata.org/wiki/'+id,label:'Wikidata: '+label});lines.push(id+' | '+label+' | '+String(item.description||''));}}if(json['search-continue']){const next=new URL(final.toString());next.searchParams.set('search-continue',String(json['search-continue']));links.push({url:next.toString(),label:'Search pagination continuation'});}}
       // Internet Archive advanced-search results.
-      else if(Array.isArray(json?.response?.docs)){for(const item of json.response.docs){const id=String(item.identifier||'');const title=String(item.title||id);if(id){links.push({url:'https://archive.org/details/'+encodeURIComponent(id),label:'Internet Archive: '+title});lines.push(title+' | '+id+' | '+String(item.date||'')+' | '+String(item.mediatype||''));}}}
+      else if(Array.isArray(json?.response?.docs)){for(const item of json.response.docs){const id=String(item.identifier||'');const title=String(item.title||id);if(id){links.push({url:'https://archive.org/details/'+encodeURIComponent(id),label:'Internet Archive: '+title});lines.push(title+' | '+id+' | '+String(item.date||'')+' | '+String(item.mediatype||''));}}const total=Number(json.response.numFound||0),rows=Number(final.searchParams.get('rows')||25),page=Number(final.searchParams.get('page')||1);if(total>page*rows&&page<8){const next=new URL(final.toString());next.searchParams.set('page',String(page+1));links.push({url:next.toString(),label:'Search pagination continuation'});}}
       // Google Books search.
-      else if(Array.isArray(json?.items)){for(const item of json.items){const id=String(item.id||'');const info=item.volumeInfo||{};const title=String(info.title||id);if(id){links.push({url:'https://books.google.com/books?id='+encodeURIComponent(id),label:'Book catalogue: '+title});lines.push(title+' | '+String(info.authors||'')+' | '+String(info.publishedDate||'')+' | '+String(info.description||'').slice(0,500));}}}
+      else if(Array.isArray(json?.items)){for(const item of json.items){const id=String(item.id||'');const info=item.volumeInfo||{};const title=String(info.title||id);if(id){links.push({url:'https://books.google.com/books?id='+encodeURIComponent(id),label:'Book catalogue: '+title});lines.push(title+' | '+String(info.authors||'')+' | '+String(info.publishedDate||'')+' | '+String(info.description||'').slice(0,500));}}const total=Number(json.totalItems||0),start=Number(final.searchParams.get('startIndex')||0),step=Number(final.searchParams.get('maxResults')||20);if(total>start+json.items.length&&start<80){const next=new URL(final.toString());next.searchParams.set('startIndex',String(start+step));links.push({url:next.toString(),label:'Search pagination continuation'});}}
       // OpenAlex works search results.
-      else if(Array.isArray(json?.results)){for(const item of json.results){const id=String(item.id||'');const title=String(item.title||id);const doi=String(item.doi||'');if(id){links.push({url:id,label:'Research catalogue: '+title});lines.push(title+' | '+String(item.publication_year||'')+' | '+String(item.type||'')+' | '+doi);}}}
+      else if(Array.isArray(json?.results)){for(const item of json.results){const id=String(item.id||'');const title=String(item.title||id);const doi=String(item.doi||'');if(id){links.push({url:id,label:'Research catalogue: '+title});lines.push(title+' | '+String(item.publication_year||'')+' | '+String(item.type||'')+' | '+doi);}}if(json.meta?.next_cursor){const next=new URL(final.toString());next.searchParams.set('cursor',String(json.meta.next_cursor));links.push({url:next.toString(),label:'Search pagination continuation'});}}
       // Wayback CDX rows (header row followed by snapshot records).
       else if(Array.isArray(json)&&json.length>1&&Array.isArray(json[0])){for(const row of json.slice(1)){if(row.length>=3&&/^\d{14}$/.test(String(row[1]))&&/^https?:\/\//.test(String(row[2]))){links.push({url:'https://web.archive.org/web/'+row[1]+'/'+row[2],label:'Wayback snapshot '+row[1]+' '+row[2]});}}}
       const normalized=normalizeArchiveDiscoveredLinks(links,final.toString()).slice(0,100);
-      return {status:lines.length>1?'captured_text':'metadata_only',title:lead.title,text:lines.join('\n').slice(0,MAX_TEXT_CHARS),contentType:type,finalUrl:final.toString(),reason:lines.length>1?undefined:'JSON_SEARCH_NO_RESULTS',discoveredLinks:normalized};
+      const extractLimit=mayStoreArchiveOriginal(lead.rightsReview)?MAX_TEXT_CHARS:MAX_UNLICENSED_EXTRACT_CHARS;
+      return {status:lines.length>1?'captured_text':'metadata_only',title:lead.title,text:lines.join('\n').slice(0,extractLimit),contentType:type,finalUrl:final.toString(),reason:lines.length>1?undefined:'JSON_SEARCH_NO_RESULTS',discoveredLinks:normalized};
     }catch(error){throw new Error('JSON_METADATA_PARSE_FAILED:'+String((error as Error)?.message||error).slice(0,100));}
   }
   if(type.includes('pdf') || final.pathname.toLowerCase().endsWith('.pdf') || (bytes[0]===0x25&&bytes[1]===0x50&&bytes[2]===0x44&&bytes[3]===0x46)){
@@ -170,6 +171,7 @@ async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>
       lead.attempts=attempts;lead.lastAttemptAt=now;const lastError=String((error as Error)?.message||error).slice(0,220);lead.lastError=lastError;
       const permanent=/SOURCE_HTTP_(401|403|404|410)|ACCESS_CHALLENGE|CROSS_HOST_REDIRECT_BLOCKED|URL_PRIVATE_HOST/.test(lastError);
       lead.fullCaptureStatus=permanent||attempts>=3?'manual_review':'pending';
+      if(!permanent&&attempts<3)lead.nextAttemptAt=new Date(Date.now()+Math.min(60,5*2**(attempts-1))*60_000).toISOString();else delete lead.nextAttemptAt;
       lead.failureClass=permanent?'access_restricted_or_not_found':'transient';
       lead.discoveryStatus='capture_attempted';
       inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
@@ -203,7 +205,7 @@ async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>
     if(family){family.sourceCount=sourceRows.filter((s:any)=>s.sourceFamily===lead.family).length;family.documentCount=docs.filter((d:any)=>d.sourceFamily===lead.family).length;family.status='partially_collected';}
     else fam.push({id:lead.family,label:lead.family,priority:1,status:'partially_collected',sourceCount:1,documentCount:1});
     manifest.sourceFamilies=fam;
-    lead.sourceId=sourceId;lead.attempts=0;delete lead.lastError;delete lead.failureClass;lead.lastAttemptAt=now;lead.finalUrl=capture.finalUrl;lead.fullCaptureStatus=capture.status;lead.captureReason=capture.reason||null;lead.capturedAt=now;lead.discoveryStatus='captured';inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
+    lead.sourceId=sourceId;lead.attempts=0;delete lead.nextAttemptAt;delete lead.lastError;delete lead.failureClass;lead.lastAttemptAt=now;lead.finalUrl=capture.finalUrl;lead.fullCaptureStatus=capture.status;lead.captureReason=capture.reason||null;lead.capturedAt=now;lead.discoveryStatus='captured';inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
     const stripSlash=(value:string)=>value.endsWith('/')?value.slice(0,-1):value;
     const canonicalLink=(value:string)=>{try{const u=new URL(decodeArchiveHtmlAttribute(value));u.hash='';return stripSlash(u.toString());}catch{return value;}};
     const knownUrls=new Set(records.map(r=>canonicalLink(r.url)));
