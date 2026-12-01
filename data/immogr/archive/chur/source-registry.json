@@ -1103,6 +1103,18 @@
       "lastCheckedAt": "2026-12-01T22:57:56.273Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7616dfd14b31e625",
+      "localityId": "chur",
+      "name": "Leichte Sprache",
+      "canonicalUrl": "https://www.chur.ch/index.php/_rtr/leichtesprache",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-01T22:59:40.685Z",
+      "lastCheckedAt": "2026-12-01T22:59:40.685Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

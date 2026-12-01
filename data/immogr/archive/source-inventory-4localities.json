@@ -5684,10 +5684,15 @@
       "title": "Leichte Sprache",
       "url": "https://www.chur.ch/index.php/_rtr/leichtesprache",
       "period": "Discovered as a linked public archive/document from Fotoalben",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/fotoalbum"
+      "discoveredFrom": "https://www.chur.ch/index.php/fotoalbum",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:59:40.685Z",
+      "finalUrl": "https://www.chur.ch/index.php/leichtesprache",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:59:40.685Z"
     },
     {
       "recordId": "src-f8321859e662a850",
@@ -32889,6 +32894,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Article&lang=fr&q=passugg"
+    },
+    {
+      "recordId": "src-5734c500c3c5a0cf",
+      "sourceId": "src-5734c500c3c5a0cf",
+      "locality": "chur",
+      "family": "municipal_and_tourism_archives",
+      "title": "Leichte Sprache (ausgewählt)",
+      "url": "https://www.chur.ch/index.php/leichtesprache",
+      "period": "Discovered as a linked public archive/document from Leichte Sprache",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.ch/index.php/_rtr/leichtesprache"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -32909,7 +32927,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T22:59:31.771Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-01T22:59:40.685Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
