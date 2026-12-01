@@ -959,6 +959,18 @@
       "lastCheckedAt": "2026-12-01T22:45:08.571Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5cda8b4beab65209",
+      "localityId": "passugg",
+      "name": "FemInfo / Verein Feministische Wissenschaft Schweiz = Association suisse femmes, féminisme, recherche Neu Zuletzt ergänzt 10.11.2026 2005-2024",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/fem-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-01T22:45:43.976Z",
+      "lastCheckedAt": "2026-12-01T22:45:43.976Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

@@ -7595,10 +7595,15 @@
       "title": "FemInfo / Verein Feministische Wissenschaft Schweiz = Association suisse femmes, féminisme, recherche Neu Zuletzt ergänzt 10.11.2026 2005-2024",
       "url": "https://www.e-periodica.ch/journals/fem-003",
       "period": "Discovered as a linked public archive/document from Alle Zeitschriften",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals"
+      "discoveredFrom": "https://www.e-periodica.ch/journals",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-01T22:45:43.976Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/fem-003",
+      "captureReason": null,
+      "capturedAt": "2026-12-01T22:45:43.976Z"
     },
     {
       "recordId": "src-4b67b2f899b06638",
@@ -25360,6 +25365,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf"
+    },
+    {
+      "recordId": "src-29aae56672c44167",
+      "sourceId": "src-29aae56672c44167",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/fem-003?lang=de",
+      "period": "Discovered as a linked public archive/document from FemInfo / Verein Feministische Wissenschaft Schweiz = Association suisse femmes, féminisme, recherche Neu Zuletzt ergänzt 10.11.2026 2005-2024",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/fem-003"
+    },
+    {
+      "recordId": "src-3099b8138271b9b8",
+      "sourceId": "src-3099b8138271b9b8",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/fem-003?lang=fr",
+      "period": "Discovered as a linked public archive/document from FemInfo / Verein Feministische Wissenschaft Schweiz = Association suisse femmes, féminisme, recherche Neu Zuletzt ergänzt 10.11.2026 2005-2024",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/fem-003"
+    },
+    {
+      "recordId": "src-5272ebc0f8e1c8c8",
+      "sourceId": "src-5272ebc0f8e1c8c8",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/fem-003?lang=en",
+      "period": "Discovered as a linked public archive/document from FemInfo / Verein Feministische Wissenschaft Schweiz = Association suisse femmes, féminisme, recherche Neu Zuletzt ergänzt 10.11.2026 2005-2024",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/fem-003"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -25380,7 +25424,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-01T22:45:36.072Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-01T22:45:43.976Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
