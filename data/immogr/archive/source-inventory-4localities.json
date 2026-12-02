@@ -11127,19 +11127,6 @@
       "capturedAt": "2026-12-02T17:38:02.759Z"
     },
     {
-      "recordId": "src-4002daa60a264128",
-      "locality": "cazis",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Cazis: Ein neuer Lehrgang erweitert die Sozialberufe um den Gemeindeanimator : ein Mann, der animiert und vernetzt",
-      "url": "https://www.e-periodica.ch/view/cuv-008/2020/91/330",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Cazis%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-80ba133fe0aea31a",
       "locality": "domleschg",
       "family": "internet_archive_discovery",
@@ -12025,8 +12012,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-02T17:46:42.747Z",
+  "collectionCursorLocality": "cazis",
+  "lastCollectionAt": "2026-12-02T17:46:47.252Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
