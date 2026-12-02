@@ -3743,6 +3743,18 @@
       "lastCheckedAt": "2026-12-02T03:09:19.776Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e61df0a11edf505b",
+      "localityId": "chur",
+      "name": "J.J.F.S. 28",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=J.J.F.S.&f:journal=swo-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:10:10.980Z",
+      "lastCheckedAt": "2026-12-02T03:10:10.980Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
