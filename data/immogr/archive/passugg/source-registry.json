@@ -2735,6 +2735,18 @@
       "lastCheckedAt": "2026-12-02T00:46:46.173Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f44f6fcf534857f4",
+      "localityId": "passugg",
+      "name": "Fischer, Hans 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Fischer,%20Hans&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T00:47:31.273Z",
+      "lastCheckedAt": "2026-12-02T00:47:31.273Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
