@@ -5471,6 +5471,18 @@
       "lastCheckedAt": "2026-12-02T07:15:08.554Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c30c4605bbb34667",
+      "localityId": "chur",
+      "name": "Zeige 18 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:20:14.942Z",
+      "lastCheckedAt": "2026-12-02T07:20:14.942Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
