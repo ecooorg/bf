@@ -7472,10 +7472,14 @@
       "title": "Stadtverwaltung",
       "url": "https://www.chur.ch/index.php/stadtverwaltung",
       "period": "Discovered as a linked public archive/document from Polizei Einsatzberichte Archiv",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/polizeinewsarchiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/polizeinewsarchiv",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T00:08:18.771Z",
+      "lastError": "SOURCE_HTTP_404",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-cac25438d2c96cf8",
@@ -62698,7 +62702,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:08:07.971Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:08:18.771Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
