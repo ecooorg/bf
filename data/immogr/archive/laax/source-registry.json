@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-02T17:57:41.551Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4d794b59043f8eb1",
+      "localityId": "laax",
+      "name": "Internet Archive record for Laax: bibliographie_tsunshan_10",
+      "canonicalUrl": "https://archive.org/details/bibliographie_tsunshan_10",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T17:57:46.247Z",
+      "lastCheckedAt": "2026-12-02T17:57:46.247Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
