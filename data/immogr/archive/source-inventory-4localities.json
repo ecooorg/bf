@@ -10678,15 +10678,15 @@
       "title": "Chur Winter Guide 2023/24 — accommodation index",
       "url": "https://www.chur.graubuenden.ch/sites/chur/files/2023-10/Winter%20Guide%202324_final.pdf",
       "period": "2023–2024",
-      "discoveryStatus": "discovered",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "sourceId": "src-6a3985e637c01dd5",
       "attempts": 0,
-      "lastAttemptAt": null,
-      "finalUrl": null,
+      "lastAttemptAt": "2026-12-02T11:45:45.109Z",
+      "finalUrl": "https://www.chur.graubuenden.ch/sites/chur/files/2023-10/Winter%20Guide%202324_final.pdf",
       "captureReason": null,
-      "capturedAt": null,
+      "capturedAt": "2026-12-02T11:45:45.109Z",
       "discoveredFrom": "Official Chur tourism publication; owner manual-upload source list"
     },
     {
@@ -10780,7 +10780,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T11:45:35.217Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T11:45:45.109Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

@@ -2327,6 +2327,18 @@
       "lastCheckedAt": "2026-12-02T11:45:06.906Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6a3985e637c01dd5",
+      "localityId": "chur",
+      "name": "Chur Winter Guide 2023/24 — accommodation index",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/sites/chur/files/2023-10/Winter%20Guide%202324_final.pdf",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T11:45:45.109Z",
+      "lastCheckedAt": "2026-12-02T11:45:45.109Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
