@@ -21307,10 +21307,15 @@
       "title": "Bl. 1012, Ed. 1984 : Singen (1986)",
       "url": "https://swisscollections.ch/Record/991097192449705501/HierarchyTree?recordID=991097192449705501",
       "period": "Discovered as a linked public archive/document from Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz [2016] © 2016 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991124172699705501?sid=268671152"
+      "discoveredFrom": "https://swisscollections.ch/Record/991124172699705501?sid=268671152",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:44:19.071Z",
+      "finalUrl": "https://swisscollections.ch/Record/991097192449705501/HierarchyTree?recordID=991097192449705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:44:19.071Z"
     },
     {
       "recordId": "src-202770c4c4441597",
@@ -70724,6 +70729,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:journal=neb-001"
+    },
+    {
+      "recordId": "src-e5b30b7b5f0a5ed2",
+      "sourceId": "src-e5b30b7b5f0a5ed2",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "Singen",
+      "url": "https://swisscollections.ch/Record/991097192449705501",
+      "period": "Discovered as a linked public archive/document from Bl. 1012, Ed. 1984 : Singen (1986)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991097192449705501/HierarchyTree?recordID=991097192449705501"
+    },
+    {
+      "recordId": "src-dcb71471c5440920",
+      "sourceId": "src-dcb71471c5440920",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991097192449705501/https&",
+      "period": "Discovered as a linked public archive/document from Bl. 1012, Ed. 1984 : Singen (1986)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991097192449705501/HierarchyTree?recordID=991097192449705501"
+    },
+    {
+      "recordId": "src-74bff3b5304010f1",
+      "sourceId": "src-74bff3b5304010f1",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991097192449705501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1012, Ed. 1984 : Singen (1986)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991097192449705501/HierarchyTree?recordID=991097192449705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -70744,7 +70788,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T00:44:08.279Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T00:44:19.071Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

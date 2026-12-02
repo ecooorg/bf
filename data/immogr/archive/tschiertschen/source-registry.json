@@ -3643,6 +3643,18 @@
       "lastCheckedAt": "2026-12-02T00:43:35.272Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8c180781a9ed3e95",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1012, Ed. 1984 : Singen (1986)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991097192449705501/HierarchyTree?recordID=991097192449705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:44:19.071Z",
+      "lastCheckedAt": "2026-12-02T00:44:19.071Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
