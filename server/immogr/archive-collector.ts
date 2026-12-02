@@ -545,7 +545,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       description:'Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.',
       rentalEpisodes:year?[{from:String(year),to:null,format:'catalogue publication; exact rental dates unverified',evidenceIds:[doc.documentId].filter(Boolean)}]:[],
       roles:[],contacts,mapReference:map?map[1]:null,rooms:rooms?Number((rooms[1]||rooms[2]).replace(',','.')):null,areaSqm:area?Number(area[1]||area[2]):null,
-      evidence:[{sourceId:doc.sourceId||'',documentId:doc.documentId||'',url:doc.url||'',title:doc.title||'',entry:title,quote:quote.slice(0,500),publishedAt:doc.publishedAt||null,retrievedAt:doc.retrievedAt||now,confidence:'medium'}],
+      evidence:[{sourceId:doc.sourceId||'',documentId:doc.documentId||'',url:doc.url||'',title:doc.title||'',entry:title,quote:detailQuote.slice(0,500),publishedAt:doc.publishedAt||null,retrievedAt:doc.retrievedAt||now,confidence:'medium'}],
       status:'needs_review',updatedAt:now,extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:family,publicationYear:year}}];
   });
 }
