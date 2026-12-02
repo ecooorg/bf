@@ -5,7 +5,8 @@ on:
     branches: [main]
     paths:
       - 'server/immogr/**'
-      - 'tests/immogr-archive-collector.test.mjs'\n      - 'data/immogr/archive/**'
+      - 'tests/immogr-archive-collector.test.mjs'
+      - 'data/immogr/archive/**'
       - '.github/workflows/immogr-archive.yml'
   workflow_dispatch:
 
