@@ -2327,6 +2327,18 @@
       "lastCheckedAt": "2026-12-02T01:16:06.174Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bbd81451c5638e38",
+      "localityId": "chur",
+      "name": "Schweizerische Bauzeitung 9’247",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:journal=sbz-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:18:40.876Z",
+      "lastCheckedAt": "2026-12-02T01:18:40.876Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
