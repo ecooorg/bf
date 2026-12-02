@@ -118,8 +118,30 @@ export function extractIIIFManifest(manifest:any):{title:string;text:string;page
 export function decodeArchiveHtmlAttribute(value:string):string{return value.replace(/&amp;/gi,'&').replace(/&#0*38;/gi,'&').replace(/&#x0*26;/gi,'&');}
 export function normalizeArchiveDiscoveredLinks(links:Array<{url:string;label:string;rightsReview?:string}>,baseUrl:string):Array<{url:string;label:string;rightsReview?:string}> {
   const seen=new Set<string>();const result:Array<{url:string;label:string;rightsReview?:string}> = [];
-  for(const link of links||[]){try{const target=new URL(decodeArchiveHtmlAttribute(link.url),baseUrl);target.hash='';const url=target.toString();if(!seen.has(url)){seen.add(url);result.push({url,label:link.label||url,...(link.rightsReview?{rightsReview:link.rightsReview}:{})});}}catch{}}
+  let baseHost='';try{baseHost=new URL(baseUrl).hostname.toLowerCase();}catch{return result;}
+  for(const link of links||[]){try{
+    const target=new URL(decodeArchiveHtmlAttribute(link.url),baseUrl);target.hash='';
+    if(target.hostname.toLowerCase()!==baseHost||isArchiveSearchListingUrl(target.toString()))continue;
+    const url=target.toString();if(!seen.has(url)){seen.add(url);result.push({url,label:link.label||url,...(link.rightsReview?{rightsReview:link.rightsReview}:{})});}
+  }catch{}}
   return result;
+}
+const EXPANSION_ALLOWED_FAMILIES=new Set([
+  'historical_accommodation_catalogues','current_tourism_catalogues','local_associations_and_directories',
+  'municipal_and_tourism_archives','public_documents_and_maps','historical_local_history',
+  'historical_newspapers_and_classifieds','historical_municipal_documents','historical_municipal_archives',
+  'historical_geography_and_topography','historical_cartography','municipal_reorganization',
+  'state_archive_catalogues','built_heritage_history','newspaper_archives','periodical_archives',
+  'wayback_discovery','internet_archive_discovery','e_periodica_discovery','swiss_newspapers_discovery',
+  'digitized_manuscripts','digitized_books','graubunden_open_data_discovery','hls_local_history',
+  'canton_archive_catalogue','city_archive_catalogue','porta_cultura_discovery','owner_websites'
+]);
+export function canExpandArchiveSourceFamily(family:string):boolean {
+  return EXPANSION_ALLOWED_FAMILIES.has(String(family||''));
+}
+export function isSameSiteUrl(baseUrl:string,targetUrl:string):boolean {
+  try { return new URL(baseUrl).hostname.toLowerCase()===new URL(targetUrl).hostname.toLowerCase(); }
+  catch { return false; }
 }
 export function inferArchiveLinkLocality(label:string,url:string,parentLocality:string):string {
   return inferLocalityFromText(label+' '+url)||parentLocality;
@@ -343,24 +365,23 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Rec
     const stripSlash=(value:string)=>value.endsWith('/')?value.slice(0,-1):value;
     const canonicalLink=(value:string)=>{try{const u=new URL(decodeArchiveHtmlAttribute(value));u.hash='';return stripSlash(u.toString());}catch{return value;}};
     const knownUrls=new Set(records.map(r=>canonicalLink(r.url)));
-    const parentHost=new URL(capture.finalUrl).hostname;
     const normalizedLinks=normalizeArchiveDiscoveredLinks(capture.discoveredLinks||[],capture.finalUrl);
-    const childLinks=mayExpandArchiveQueue(records,lead)?normalizedLinks.filter(link=>{try{
+    const childLinks=canExpandArchiveSourceFamily(lead.family)&&mayExpandArchiveQueue(records,lead)?normalizedLinks.filter(link=>{try{
       const u=safeUrl(link.url);
-      const sameHost=u.hostname===parentHost||u.hostname.endsWith('.'+parentHost);
-      const knownDiscoveryHost=['commons.wikimedia.org','upload.wikimedia.org','wikipedia.org','wikidata.org','archive.org','google.com','openalex.org','e-periodica.ch','e-newspaperarchives.ch','portacultura.gr.ch','web.archive.org'].some(host=>u.hostname===host||u.hostname.endsWith('.'+host));
+      const sameSite=isSameSiteUrl(capture.finalUrl,u.toString());
       const hint=(link.label+' '+u.pathname+' '+u.search).toLowerCase();
-      const archiveHint=/(archiv|geschichte|chronik|brosch|katalog|catalogue|catalog|karte|map|foto|bild|image|iiif|canvas|scan|museum|dokument|document|prospekt|tourismus|ortsnamen|publikation|wikipedia|wikidata|search|newspaper|periodical|collection|snapshot|book|commons|file|research|heritage|cultura|record|object|article|digital|manuscript|handschrift|letter|brief|journal|issue|volume|postcard|plan|report|index|item)/i.test(hint)||hint.includes('.pdf');
+      const archiveHint=/(archiv|geschichte|chronik|brosch|katalog|catalogue|catalog|karte|map|foto|bild|image|iiif|canvas|scan|museum|dokument|document|prospekt|tourismus|ortsnamen|publikation|newspaper|periodical|collection|snapshot|book|file|research|heritage|cultura|record|object|article|digital|manuscript|handschrift|letter|brief|journal|issue|volume|postcard|plan|report|index|item|unterkunft|ferienwohnung|ferienhaus|gastgeber)/i.test(hint)||hint.includes('.pdf');
       const localHint=hasLocalitySignal(locality,link.label+' '+u.toString()+' '+lead.title+' '+lead.url);
-      const excluded=/(booking|airbnb|vrbo|ferienwohnung|ferienhaus|unterkunft)/i.test(hint)||hint.includes('/ukv/house');
+      const blockedHost=/(^|\\.)(booking\\.com|airbnb\\.com|vrbo\\.com|homegate\\.ch|immoscout24\\.ch|comparis\\.ch|flatfox\\.ch|realadvisor\\.ch|tripadvisor\\.com|expedia\\.com|agoda\\.com|facebook\\.com|instagram\\.com|google\\.com|bing\\.com|yahoo\\.com)$/i.test(u.hostname);
+      const excluded=blockedHost||isArchiveSearchListingUrl(u.toString())||/[?&](utm_[^=]*|gclid|fbclid)=/i.test(u.search);
       const key=stripSlash(u.toString());
-      return !excluded&&!isArchiveJunkTitle(link.label)&&(sameHost||localHint||knownDiscoveryHost)&&archiveHint&&localHint&&!knownUrls.has(key);
+      return sameSite&&!excluded&&!isArchiveJunkTitle(link.label)&&archiveHint&&localHint&&!knownUrls.has(key);
     }catch{return false;}}).slice(0,12):[];
     for(const link of childLinks){
       const url=canonicalLink(link.url);
       knownUrls.add(stripSlash(url));
       const childLocality=inferArchiveLinkLocality(link.label,url,locality);
-      const childFamily=childLocality===locality?lead.family:'historical_local_history';
+      const childFamily=lead.family;
       records.push({recordId:stableArchiveId(url),sourceId:stableArchiveId(url),locality:childLocality,family:childFamily,title:link.label||url,url,period:'Discovered as a linked public archive/document from '+lead.title,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:link.rightsReview||lead.rightsReview||'pending',discoveredFrom:lead.url});
     }
     const updates:Record<string,any>={[docPath]:jsonl(docs),[registryPath]:JSON.stringify({sources:sourceRows},null,2)+'\n',[manifestPath]:JSON.stringify(manifest,null,2)+'\n'};

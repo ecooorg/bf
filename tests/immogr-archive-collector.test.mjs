@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES } from '../server/immogr/archive-locality-config.ts';
 
 test('archive collector skips retry cooldown records without starving configured localities',()=>{
@@ -84,13 +84,23 @@ test('archive links normalize HTML entities, remove fragments and infer locality
  const links=normalizeArchiveDiscoveredLinks([
   {url:'#cd-page-content',label:'skip'},
   {url:'#other',label:'archive section'},
-  {url:'fileservlet?type=file&amp;id=1000081&amp;s=abc',label:'archive-document.pdf'}
+  {url:'fileservlet?type=file&amp;id=1000081&amp;s=abc',label:'archive-document.pdf'},
+  {url:'https://external.example/archive.pdf',label:'external archive PDF'}
  ],'https://example.org/archive');
  assert.equal(links.length,2);
  assert.equal(links[0].url,'https://example.org/archive');
  assert.equal(links[1].url,'https://example.org/fileservlet?type=file&id=1000081&s=abc');
  assert.equal(inferArchiveLinkLocality(first.canonicalName+'.pdf','https://example.org/'+first.id,second.id),first.id);
  assert.equal(inferArchiveLinkLocality(second.canonicalName+'.pdf','https://example.org/'+second.id,first.id),second.id);
+});
+
+test('archive link expansion stays on the approved source host and family',()=>{
+ assert.equal(canExpandArchiveSourceFamily('historical_accommodation_catalogues'),true);
+ assert.equal(canExpandArchiveSourceFamily('owner_websites'),true);
+ assert.equal(canExpandArchiveSourceFamily('rental_portals'),false);
+ assert.equal(canExpandArchiveSourceFamily('wikipedia_discovery'),false);
+ assert.equal(isSameSiteUrl('https://example.org/archive','https://example.org/file.pdf'),true);
+ assert.equal(isSameSiteUrl('https://example.org/archive','https://external.example/file.pdf'),false);
 });
 
 test('collector writes permitted original bytes and includes binary byte length in cap accounting',async()=>{
