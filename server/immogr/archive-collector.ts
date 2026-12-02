@@ -348,17 +348,19 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
         extracted++;
         const values=[...byId.values()];
         const byIdMatch=byId.get(candidate.propertyId);
-        const identityMatch=values.find((item:any)=>{
-          if(String(item.propertyId)===candidate.propertyId)return false;
+        const matchesIdentity=(item:any,allowBuildingPrefix:boolean)=>{
           const existingName=normalizePropertyIdentity(item.displayName),candidateName=normalizePropertyIdentity(candidate.displayName);
-          if(existingName!==candidateName&&!existingName.startsWith(candidateName+' '))return false;
+          if(existingName!==candidateName&&(!allowBuildingPrefix||!existingName.startsWith(candidateName+' ')))return false;
           if(candidate.mapReference&&item.mapReference!==candidate.mapReference)return false;
           if(candidate.rooms!==null&&candidate.rooms!==undefined&&item.rooms!==candidate.rooms)return false;
           if(candidate.areaSqm!==null&&candidate.areaSqm!==undefined&&item.areaSqm!==candidate.areaSqm)return false;
           const sameNameAndMap=values.filter((other:any)=>{const name=normalizePropertyIdentity(other.displayName),baseName=normalizePropertyIdentity(candidate.displayName);return (name===baseName||name.startsWith(baseName+' '))&&(!candidate.mapReference||other.mapReference===candidate.mapReference);});
           return (candidate.rooms!=null||candidate.areaSqm!=null||sameNameAndMap.length===1);
-        });
-        const match=identityMatch||byIdMatch;
+        };
+        const identityMatch=values.find((item:any)=>String(item.propertyId)!==candidate.propertyId&&item.extraction?.method!=='scheduled_archive_catalogue_parser'&&matchesIdentity(item,true));
+        const legacyGeneratedMatch=values.find((item:any)=>String(item.propertyId)!==candidate.propertyId&&item.extraction?.method==='scheduled_archive_catalogue_parser'&&matchesIdentity(item,false));
+        const match=identityMatch||legacyGeneratedMatch||byIdMatch;
+        if(identityMatch&&legacyGeneratedMatch)byId.delete(String(legacyGeneratedMatch.propertyId));
         if(identityMatch&&byIdMatch)byId.delete(candidate.propertyId);
         if(!match){byId.set(candidate.propertyId,candidate);added++;continue;}
         const evidence=[...(match.evidence||[])];let changed=false;
