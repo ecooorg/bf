@@ -41,7 +41,7 @@ Use lawful public retrieval only. Respect robots, authentication, paywalls, CAPT
 | Capability | Status | Evidence / boundary |
 |---|---|---|
 | Locality-only archive search | IMPLEMENTED | The ImmoGR search endpoint reads the selected checked-in locality archive; no external-search fallback. |
-| Four locality profiles | IMPLEMENTED | Chur, Passugg, Praden and Tschiertschen are configured in the locality profile index. |
+| 45 locality profiles | IMPLEMENTED | The locality index contains the four calibration localities plus 41 additional targets; every target has a dedicated archive workspace. |
 | Scheduled source collection | IMPLEMENTED / PARTIAL | Render service `immogr` runs the resumable collector and persists state to `main`. Coverage and source-family completeness are not yet achieved. |
 | Admission/relevance filtering | IMPLEMENTED | Whole-phrase locality signal, date-window checks, junk-title and search-index rejection run before queue admission; current-tourism links are restricted to accommodation-related sources; non-accommodation tourism pages and IIIF stubs are excluded; captured content is checked before archiving. |
 | Queue ordering | IMPLEMENTED | New child links are not admitted while any relevant old pending source remains. Collection and property processing have in-process locks. |
@@ -56,7 +56,7 @@ Use lawful public retrieval only. Respect robots, authentication, paywalls, CAPT
 
 Latest source-year evidence is still sparse: Tschiertschen's main catalogue is 2015/16; Praden has three current regional-directory entries but no identified historical Praden catalogue; Chur candidates come from 2023, 2023/24 and 2024 guides; Passugg has no unit-level rental evidence. The configured 2006–2026 period is therefore not a completed 20-year archive.
 
-The live per-locality counts, pending/captured/manual-review source counts, family breakdown and 2006–2026 year coverage are in `data/immogr/archive/queue-summary.json` and the four locality manifests. Those files are the source of truth for changing counts; do not hard-code a previous snapshot into this document.
+The live per-locality counts, pending/captured/manual-review source counts, family breakdown and 2006–2026 year coverage are in `data/immogr/archive/queue-summary.json` and the 45 locality manifests. Those files are the source of truth for changing counts; do not hard-code a previous snapshot into this document.
 
 ## 6. Retired product concepts
 

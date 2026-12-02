@@ -8,7 +8,7 @@ ImmoGR builds a locality-specific register of independent residential units with
 
 ## Collection pipeline
 
-1. **Locality profile.** Use the configured canonical name, aliases, postal codes, boundary and research period for Chur, Passugg, Praden and Tschiertschen.
+1. **Locality profile.** Use the configured canonical name, aliases, postal codes, boundary and research period for all 45 targets in data/immogr/archive/locality-index.json; the four pilot localities remain calibration archives, not the target universe.
 2. **Approved source families.** Prioritise historical accommodation catalogues, tourist-office/municipal archives, local public documents and direct owner sources. Portals and aggregators are supporting sources only.
 3. **Admission before queue.** Reject junk titles, search-result/index pages, off-locality leads and sources outside the locality period. Require a whole-phrase locality signal in title, URL, period or parent source context. Re-check captured title/text before committing a document.
 4. **Drain before expansion.** Do not expand a new child-link batch while any relevant source in the existing queue is still pending. The collector and property processor use separate in-process locks.
@@ -24,10 +24,10 @@ ImmoGR builds a locality-specific register of independent residential units with
 - Search indexes and known junk titles are rejected before capture. Existing junk documents and source-registry rows are removed by the scheduled cleanup pass.
 - Automated text extraction is capped at 100,000 characters per source. Owner-supplied PDFs use a separate 1,500,000-character text ceiling; the former 2,000-character ceiling is not used. Original binary retention is still rights-gated.
 - PDF text layers are supported. OCR for image-only/scanned PDFs is not implemented; those require manual review or a text-layer copy.
-- Manual uploads are parsed for rental entries, not merely indexed as supporting evidence. The five currently stored PDFs are historical/background material rather than four-locality accommodation catalogues, so they do not by themselves populate the three empty catalogues.
+- Manual uploads are parsed for rental entries, not merely indexed as supporting evidence. The five currently stored PDFs are historical/background material rather than 45-locality accommodation catalogues, so they do not by themselves populate the three empty catalogues.
 - `data/immogr/archive/manual-upload-sources.md` contains owner-facing download/request links and filename rules. For regional guides, only entries explicitly tied to the target locality/postcode may be assigned.
 
-## Current completeness boundary
+## Initial four-locality calibration snapshot (historical baseline)
 
 Verified snapshot, 2026-12-02:
 

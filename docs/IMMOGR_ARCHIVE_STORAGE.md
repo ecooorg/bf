@@ -3,7 +3,7 @@
 ## Approved architecture
 The ImmoGR search button reads only committed locality archives on GitHub `main`. Source discovery/collection is separate from button search; no external provider fallback. Collection is invoked by the existing Render KeepAlive callback (3–4 minutes, jittered); no second scheduler is created.
 
-## Four-locality collection worker
+## 45-locality collection worker
 - `server/keepAlive.ts` performs its existing health visit and then calls the callback returned by `registerImmoGRRoutes`.
 - That callback invokes `runArchiveCollectionCycle()` in `server/immogr/archive-collector.ts`.
 - Each callback handles up to 20 pending source leads within a 4-minute time budget. Locality selection is round-robin. Transient failures back off for 5, 10 and 20 minutes so other records continue.
@@ -13,8 +13,17 @@ The ImmoGR search button reads only committed locality archives on GitHub `main`
 - Discovered HTML links are entity-decoded, fragments removed and deduplicated; child locality is inferred from the linked title/URL so a shared page cannot misclassify a Praden document as Tschiertschen.
 - The aggregate archive cap is 500,000,000 bytes, checked against every committed file under `data/immogr/archive/` (locality folders, inventory, seed catalog, indexes, README and budget files) before each write. Git history is not included in this working-tree cap.
 
+## 45-locality expansion — 2026-12-02
+
+- The locality index contains 45 unique targets: the original four calibration localities plus 41 newly enabled localities. All 45 have archive manifests, source registries, document and property JSONL files.
+- The source inventory contains 591 records: the pre-existing 525 records for the four pilot localities, 25 official municipal portal entrypoints (Chur plus 24 new municipality targets), and 41 exact-name Swiss newspaper archive query leads for the new targets. Each lead remains pending until fetched evidence independently confirms the locality.
+- Locality profiles currently include 25 official municipality domains verified through the Canton Graubünden municipality directory. The other 20 profiles use a parent-domain candidate and are deliberately restricted to archived URL paths containing the exact locality slug until the administrative relation is validated. Among the 41 new targets, 24 have a direct municipality domain and 17 have a parent-domain candidate.
+- The existing scheduled collector now performs five locality-specific Wayback CDX probes per successful 3–4 minute KeepAlive cycle, in round-robin order. Parent-domain candidates are queried only for exact locality-name paths. CDX results are leads, not evidence: fetched page title/text must independently contain the locality before a document can be committed.
+- The 41 new folders were initialized as empty workspaces. Zero source/document/property records mean collection is pending, not that no rental properties or historical sources exist. Their family coverage remains not_started until evidence is captured.
+- The checked-in archive working tree measured 49,078,621 bytes against the 500,000,000-byte cap at the expansion snapshot; the collector and CI budget gate continue to enforce the aggregate cap.
+
 ## Storage budget
-Project ceiling for the four current locality archives: **500,000,000 bytes**. The budget JSON allocates metadata 30 MB; cleaned text 150 MB; OCR 100 MB; structured indexes 20 MB; selected originals 180 MB; reserve 20 MB. Original PDFs and non-text binaries are now retained only when explicit reuse rights are recorded (Public Domain Mark, CC0, CC BY or CC BY-SA). NC/ND, internal, restricted and unknown-rights originals are not copied; their public source references, permitted text extracts and review status remain in the archive. Each retained original records its byte size and SHA-256.
+Project ceiling for all 45 locality archives: **500,000,000 bytes**. The budget JSON allocates metadata 30 MB; cleaned text 150 MB; OCR 100 MB; structured indexes 20 MB; selected originals 180 MB; reserve 20 MB. Original PDFs and non-text binaries are now retained only when explicit reuse rights are recorded (Public Domain Mark, CC0, CC BY or CC BY-SA). NC/ND, internal, restricted and unknown-rights originals are not copied; their public source references, permitted text extracts and review status remain in the archive. Each retained original records its byte size and SHA-256.
 
 ## Safety and completeness
 - Only public HTTPS sources are fetched; authentication, paywalls, CAPTCHAs and other access controls are not bypassed.
