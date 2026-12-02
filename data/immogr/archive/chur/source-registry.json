@@ -5495,6 +5495,18 @@
       "lastCheckedAt": "2026-12-02T07:21:45.342Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-82bd0a78582847ae",
+      "localityId": "chur",
+      "name": "Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde 896",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=bmb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:26:24.570Z",
+      "lastCheckedAt": "2026-12-02T07:26:24.570Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
