@@ -4199,6 +4199,18 @@
       "lastCheckedAt": "2026-12-02T03:45:30.977Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5dacb76db9fefb2f",
+      "localityId": "chur",
+      "name": "2 : Garten-Thermalschwimmbad und Hotels Verenahof und Ochsen (1959-1970)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432931305501/HierarchyTree?recordID=991170432931305501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:47:53.175Z",
+      "lastCheckedAt": "2026-12-02T03:47:53.175Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
