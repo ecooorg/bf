@@ -6011,6 +6011,18 @@
       "lastCheckedAt": "2026-12-02T04:55:47.377Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-41c86332ebc8c8b3",
+      "localityId": "praden",
+      "name": "Sonstiges 10",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Miscellaneous",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:56:40.279Z",
+      "lastCheckedAt": "2026-12-02T04:56:40.279Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
