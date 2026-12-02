@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-02T16:42:56.605Z",
+  "updatedAt": "2026-12-02T21:31:58.354Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -117,38 +117,6 @@
       "documentCount": 0
     },
     {
-      "id": "swiss_newspapers_discovery",
-      "label": "Swiss newspaper archive discovery",
-      "priority": 2,
-      "status": "not_started",
-      "sourceCount": 0,
-      "documentCount": 0
-    },
-    {
-      "id": "internet_archive_discovery",
-      "label": "Internet Archive catalogue discovery",
-      "priority": 2,
-      "status": "not_started",
-      "sourceCount": 0,
-      "documentCount": 0
-    },
-    {
-      "id": "porta_cultura_discovery",
-      "label": "Porta Cultura archive discovery",
-      "priority": 2,
-      "status": "not_started",
-      "sourceCount": 0,
-      "documentCount": 0
-    },
-    {
-      "id": "graubunden_open_data_discovery",
-      "label": "Graubünden open-data discovery",
-      "priority": 2,
-      "status": "not_started",
-      "sourceCount": 0,
-      "documentCount": 0
-    },
-    {
       "id": "swisscollections_bibliographic_discovery",
       "label": "SwissCollections bibliographic catalogue discovery",
       "priority": 2,
@@ -227,6 +195,38 @@
       "status": "not_started",
       "sourceCount": 0,
       "documentCount": 0
+    },
+    {
+      "id": "swiss_newspapers_discovery",
+      "label": "Swiss newspaper archive discovery",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "internet_archive_discovery",
+      "label": "Internet Archive catalogue discovery",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "porta_cultura_discovery",
+      "label": "Porta Cultura archive discovery",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "graubunden_open_data_discovery",
+      "label": "Graubünden open-data discovery",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
     }
   ],
   "totals": {
@@ -236,8 +236,45 @@
     "entries": 0,
     "propertyRecords": 0
   },
+  "completeness": {
+    "assessedAt": null,
+    "complete": false,
+    "unresolvedFamilies": [
+      "historical_accommodation_catalogues",
+      "municipal_and_tourism_archives",
+      "public_documents_and_maps",
+      "historical_newspapers_and_classifieds",
+      "owner_websites",
+      "wayback_snapshots",
+      "wayback_discovery",
+      "common_crawl",
+      "local_associations_and_directories",
+      "current_tourism_catalogues",
+      "supporting_property_sources",
+      "owner_supplied_public_exports",
+      "e_periodica_discovery",
+      "swisscollections_bibliographic_discovery",
+      "openalex_discovery",
+      "commons_image_discovery",
+      "wikipedia_discovery",
+      "wikidata_discovery",
+      "memobase_audiovisual_discovery",
+      "google_books_discovery",
+      "historical_photo_catalogue",
+      "e_manuscripta_discovery",
+      "e_rara_discovery",
+      "swiss_newspapers_discovery",
+      "internet_archive_discovery",
+      "porta_cultura_discovery",
+      "graubunden_open_data_discovery"
+    ],
+    "notes": [
+      "Archive workspace initialized for the 45-locality programme. Source discovery and capture are pending; zero records do not imply that no rental properties exist.",
+      "Dated residential accommodation entries are extracted into needs_review candidates; hotel/group accommodation and pre-period records are not residential property cards."
+    ]
+  },
   "processing": {
-    "lastProcessedAt": "2026-12-02T15:58:10.689Z",
+    "lastProcessedAt": "2026-12-02T21:31:58.354Z",
     "documentsScanned": 1,
     "extractedCandidates": 0,
     "newCards": 0,
@@ -245,7 +282,15 @@
     "deduplicatedCards": 0,
     "removedJunkDocuments": 0,
     "manualDocuments": 0,
-    "reviewRequired": 0
+    "reviewRequired": 0,
+    "documentExtraction": {
+      "doc-ec8449a371216730": {
+        "parserVersion": 6,
+        "textSha256": "fe2a94db7af745591beb31f8c9ee6de79f8cdcbca1df62c9a5276b5fab871b9d",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T21:31:58.354Z"
+      }
+    }
   },
   "yearCoverage": {
     "2006": {
@@ -353,32 +398,5 @@
       "publishedDocuments": 0,
       "propertyCandidates": 0
     }
-  },
-  "completeness": {
-    "assessedAt": null,
-    "complete": false,
-    "unresolvedFamilies": [
-      "historical_accommodation_catalogues",
-      "municipal_and_tourism_archives",
-      "public_documents_and_maps",
-      "historical_newspapers_and_classifieds",
-      "owner_websites",
-      "wayback_snapshots",
-      "wayback_discovery",
-      "common_crawl",
-      "local_associations_and_directories",
-      "current_tourism_catalogues",
-      "supporting_property_sources",
-      "owner_supplied_public_exports",
-      "e_periodica_discovery",
-      "swiss_newspapers_discovery",
-      "internet_archive_discovery",
-      "porta_cultura_discovery",
-      "graubunden_open_data_discovery"
-    ],
-    "notes": [
-      "Archive workspace initialized for the 45-locality programme. Source discovery and capture are pending; zero records do not imply that no rental properties exist.",
-      "Dated residential accommodation entries are extracted into needs_review candidates; hotel/group accommodation and pre-period records are not residential property cards."
-    ]
   }
 }
