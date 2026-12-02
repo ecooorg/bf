@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-234b3513c4c5175e",
+      "localityId": "rothenbrunnen",
+      "name": "Official municipality portal: Rothenbrunnen",
+      "canonicalUrl": "https://www.rothenbrunnen.ch/",
+      "canonicalDomain": "www.rothenbrunnen.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T17:08:19.157Z",
+      "lastCheckedAt": "2026-12-02T17:08:19.157Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
