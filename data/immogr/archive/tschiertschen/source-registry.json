@@ -8719,6 +8719,18 @@
       "lastCheckedAt": "2026-12-02T09:07:32.517Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-84c35dbb43c8c2fa",
+      "localityId": "tschiertschen",
+      "name": "hotelleriesuisse 48",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&f:editor=hotelleriesuisse",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T09:08:38.823Z",
+      "lastCheckedAt": "2026-12-02T09:08:38.823Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
