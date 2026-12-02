@@ -21175,10 +21175,15 @@
       "title": "Bl. 1012, Ed. 1966 : Singen (1967)",
       "url": "https://swisscollections.ch/Record/991031357069705501/HierarchyTree?recordID=991031357069705501",
       "period": "Discovered as a linked public archive/document from Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz [2016] © 2016 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991124172699705501?sid=268671152"
+      "discoveredFrom": "https://swisscollections.ch/Record/991124172699705501?sid=268671152",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:40:47.371Z",
+      "finalUrl": "https://swisscollections.ch/Record/991031357069705501/HierarchyTree?recordID=991031357069705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:40:47.371Z"
     },
     {
       "recordId": "src-e5639e3cfdc5a8bb",
@@ -69968,6 +69973,32 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991038600179705501/HierarchyTree?recordID=991038600179705501"
+    },
+    {
+      "recordId": "src-c0b87217383451b3",
+      "sourceId": "src-c0b87217383451b3",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "Singen",
+      "url": "https://swisscollections.ch/Record/991031357069705501",
+      "period": "Discovered as a linked public archive/document from Bl. 1012, Ed. 1966 : Singen (1967)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991031357069705501/HierarchyTree?recordID=991031357069705501"
+    },
+    {
+      "recordId": "src-1e4d810b104df55b",
+      "sourceId": "src-1e4d810b104df55b",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991031357069705501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1012, Ed. 1966 : Singen (1967)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991031357069705501/HierarchyTree?recordID=991031357069705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -69988,7 +70019,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T00:40:35.080Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T00:40:47.371Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

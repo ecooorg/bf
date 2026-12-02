@@ -3595,6 +3595,18 @@
       "lastCheckedAt": "2026-12-02T00:40:04.976Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bc6c16669215e3a7",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1012, Ed. 1966 : Singen (1967)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991031357069705501/HierarchyTree?recordID=991031357069705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:40:47.371Z",
+      "lastCheckedAt": "2026-12-02T00:40:47.371Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
