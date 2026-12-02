@@ -27738,10 +27738,15 @@
       "title": "Nr. 10, 1889 : Geologische Excursionskarte der Umgebungen von Bern / bearbeitet von Fr. Jenny, A. Ba...",
       "url": "https://swisscollections.ch/Record/991086953359705501/HierarchyTree?recordID=991086953359705501",
       "period": "Discovered as a linked public archive/document from Arosa von Joos Cadisch 1919-1921 ; herausgegeben von der Schweiz. Geol. Kommission unter Leitung von Alb. Heim 1922 1 Karte 1:25 000 ; E 9°31&#039;-E 9°43&#039;",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991008841159705501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991008841159705501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:24:50.975Z",
+      "finalUrl": "https://swisscollections.ch/Record/991086953359705501/HierarchyTree?recordID=991086953359705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:24:50.975Z"
     },
     {
       "recordId": "src-fb29cdb9542d752f",
@@ -82654,6 +82659,32 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=vpl-002&expand=journal"
+    },
+    {
+      "recordId": "src-68de4ed2ccfe6c7d",
+      "sourceId": "src-68de4ed2ccfe6c7d",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Geologische Excursionskarte de...",
+      "url": "https://swisscollections.ch/Record/991086953359705501",
+      "period": "Discovered as a linked public archive/document from Nr. 10, 1889 : Geologische Excursionskarte der Umgebungen von Bern / bearbeitet von Fr. Jenny, A. Ba...",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991086953359705501/HierarchyTree?recordID=991086953359705501"
+    },
+    {
+      "recordId": "src-146f2f7768ba0604",
+      "sourceId": "src-146f2f7768ba0604",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991086953359705501/&",
+      "period": "Discovered as a linked public archive/document from Nr. 10, 1889 : Geologische Excursionskarte der Umgebungen von Bern / bearbeitet von Fr. Jenny, A. Ba...",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991086953359705501/HierarchyTree?recordID=991086953359705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -82674,7 +82705,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:24:43.472Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:24:50.975Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

@@ -4279,6 +4279,18 @@
       "lastCheckedAt": "2026-12-02T01:24:07.972Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-aa9ed6ec0f44812a",
+      "localityId": "tschiertschen",
+      "name": "Nr. 10, 1889 : Geologische Excursionskarte der Umgebungen von Bern / bearbeitet von Fr. Jenny, A. Ba...",
+      "canonicalUrl": "https://swisscollections.ch/Record/991086953359705501/HierarchyTree?recordID=991086953359705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:24:50.975Z",
+      "lastCheckedAt": "2026-12-02T01:24:50.975Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

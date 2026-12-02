@@ -1,0 +1,154 @@
+Geologische Excursionskarte der Umgebungen von Bern 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Geologische Excursionskarte de... 
+
+ Geologische Excursionskarte der Umgebungen von Bern
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Geologische Excursionskarte der Umgebungen von Bern / bearbeitet von Fr. Jenny, A. Baltzer & E. Kissling 1885-89 ; herausgegeben von der geologischen Commission der schweiz. naturf. Gesellschaft - Bern , 1889 
+
+ 2 Karten : mehrfarbig ; je 38 x 83 cm 
+
+ Zürich, ZB, Kartensammlung , 16 Jd 16: 1: 2 , Südlicher Teil ( Südlicher Teil )
+
+ Zürich, ZB, Kartensammlung , 16 Jd 16: 1: 1 , Nördlicher Teil ( Nördlicher Teil )
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991086953359705501 
+
+ 005 
+ 20260706153106.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 090209s1889 sz | | ger 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0072900 
+ |e  E0073200 
+ |f  N0470000 
+ |g  N0465800 
+
+ 035 
+
+ |a  (swissbib)168129752-41slsp_network 
+
+ 035 
+
+ |a  168129752 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)005744201EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991086953359705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990057442010205508 
+ |9  (41SLSP_UZB)990057442010205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Geologische Excursionskarte der Umgebungen von Bern 
+ |c  bearbeitet von Fr. Jenny, A. Baltzer & E. Kissling 1885-89 ; herausgegeben von der geologischen Commission der schweiz. naturf. Gesellschaft 
+
+ 255 
+
+ |a  1:25 000 
+ |c  E 7°29'-E 7°32'/N 47°00'-N 46°58' 
+
+ 264 
+
+ 1 
+
+ |a  Bern 
+ |b  Topogr. Anstalt G. Kümmerly 
+ |c  1889 
+
+ 300 
+
+ |a  2 Karten 
+ |b  mehrfarbig 
+ |c  je 38 x 83 cm 
+
+ 490 
+ 1 
+
+ |a  Geologische Ka
