@@ -7499,6 +7499,18 @@
       "lastCheckedAt": "2026-12-02T08:33:12.903Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-85f6489d05ffb0a9",
+      "localityId": "passugg",
+      "name": "Les cahiers des Musées de Môtiers New Last added 29.06.2026 1985-2006",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/roc-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:35:23.448Z",
+      "lastCheckedAt": "2026-12-02T08:35:23.448Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
