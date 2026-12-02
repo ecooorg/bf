@@ -10873,11 +10873,17 @@
       "title": "SwissCollections record for Trin: Flims, Trin, Laax, Falera, Schluein, Sagogn : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:11 764 und ca. 1:12 500] ; E 9°12'-E 9°22'/N 46°50'-N 46°46' Zürich, ZB, Kartensammlung , 16 Jh 09: 28",
       "url": "https://swisscollections.ch/Record/991147805959705501?sid=268724192",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-fd1b9886201eee57",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:46:42.747Z",
+      "finalUrl": "https://swisscollections.ch/Record/991147805959705501?sid=268724192",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:46:42.747Z"
     },
     {
       "recordId": "src-121715e6db44d0e4",
@@ -12019,8 +12025,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rhazuns",
-  "lastCollectionAt": "2026-12-02T17:46:37.245Z",
+  "collectionCursorLocality": "trin",
+  "lastCollectionAt": "2026-12-02T17:46:42.747Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
