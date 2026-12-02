@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-ce9c571f815d8f68",
+      "localityId": "bonaduz",
+      "name": "Official municipality portal: Bonaduz",
+      "canonicalUrl": "https://www.bonaduz.ch/",
+      "canonicalDomain": "www.bonaduz.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:05:46.613Z",
+      "lastCheckedAt": "2026-12-02T16:05:46.613Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }

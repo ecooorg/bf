@@ -9400,11 +9400,17 @@
       "title": "Official municipality portal: Bonaduz",
       "url": "https://www.bonaduz.ch/",
       "period": "Official municipal entrypoint verified in Canton Graubünden municipality directory; gateway for local archive, publications, tourism and public records.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx",
-      "sourceType": "official_municipal_entrypoint"
+      "sourceType": "official_municipal_entrypoint",
+      "sourceId": "src-ce9c571f815d8f68",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T16:05:46.613Z",
+      "finalUrl": "https://bonaduz.ch/",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T16:05:46.613Z"
     },
     {
       "recordId": "municipal-churwalden",
@@ -10267,8 +10273,8 @@
     "note": "Official municipality homepages are navigation entrypoints only. They are not treated as property evidence; captured pages must independently mention the assigned locality, and linked pages are filtered by locality-specific evidence. Exact locality query leads are registered for the Swiss newspaper archive; results are admitted only when fetched page content independently confirms the locality.",
     "swissNewspaperQuerySeeds": 41
   },
-  "collectionCursorLocality": "araschgen",
-  "lastCollectionAt": "2026-12-02T16:05:29.906Z",
+  "collectionCursorLocality": "bonaduz",
+  "lastCollectionAt": "2026-12-02T16:05:46.613Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
