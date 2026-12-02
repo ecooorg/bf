@@ -13902,6 +13902,84 @@
       "finalUrl": "https://swisscollections.ch/Record/991171637257505501?sid=268737930",
       "captureReason": null,
       "capturedAt": "2026-12-02T21:52:41.848Z"
+    },
+    {
+      "recordId": "src-02a0901ab2270ba7",
+      "locality": "trin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin: Alkoholbekämpfung und Trinkerfürsorge in Graubünden 1920-1940",
+      "url": "https://www.e-periodica.ch/view/jgr-003/2022/152/62",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-af7a2682c3879ae3",
+      "locality": "trin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin: /view/jgr-003/2022/152/64",
+      "url": "https://www.e-periodica.ch/view/jgr-003/2022/152/64",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-35a12c8dcb7ff380",
+      "locality": "trin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin: /view/jgr-003/2022/152/65",
+      "url": "https://www.e-periodica.ch/view/jgr-003/2022/152/65",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-724122870cdeb70c",
+      "locality": "trin",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trin: Flims, Laax, Falera, Trin : Wanderkarte mit Wanderrouten [1995] 1 Karte 1:25 000 ; E 9°08'-E 9°22'/N 46°55'-N 46°46' Zürich, ZB, Kartensammlung , 16 Jh 48: 77",
+      "url": "https://swisscollections.ch/Record/991030422919705501?sid=268738321",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-aaabc3dfaab19772",
+      "locality": "trin",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trin: Flims, Laax, Falera, Sagogn, Trin : die weisse Arena = l'arena bianca = the white arena : mountain-biking Kartographische Bearbeitung: Orell Füssli Kartographie AG, Zürich ; Hrsg.: Kur- und Verkehrsvereine Flims, Laax, Falera, Trin und Sagogn [1995] 1 Karte in 3 Teilen auf 1 Blatt 1:50 000 ; E 9°10'-E 9°22'/N 46°52'-N 46°47' Zürich, ZB, Kartensammlung , 16 Jh 48: 164",
+      "url": "https://swisscollections.ch/Record/991155886369705501?sid=268738321",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b992e2c2e312bcf0",
+      "locality": "trin",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trin: Flims, Trin, Laax, Falera, Schluein, Sagogn : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:11 764 und ca. 1:12 500] ; E 9°12'-E 9°22'/N 46°50'-N 46°46' Zürich, ZB, Kartensammlung , 16 Jh 09: 28",
+      "url": "https://swisscollections.ch/Record/991147805959705501?sid=268738321",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14569,30 +14647,26 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T19:28:56.110Z",
-      "leadsAdded": 20,
+      "lastProbedAt": "2026-12-02T22:02:06.575Z",
+      "leadsAdded": 26,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
-        "internet_archive": "leads_added",
+        "internet_archive": "no_local_matches",
         "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:28:56.110Z"
@@ -15674,7 +15748,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "trimmis",
-  "lastDiscoveryAt": "2026-12-02T21:58:52.034Z",
+  "discoveryCursorLocality": "trin",
+  "lastDiscoveryAt": "2026-12-02T22:02:06.575Z",
   "propertyProcessingCursorLocality": "reichenau"
 }
