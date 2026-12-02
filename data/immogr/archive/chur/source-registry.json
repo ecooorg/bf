@@ -4907,6 +4907,18 @@
       "lastCheckedAt": "2026-12-02T05:57:36.309Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-acfbc4750b62f763",
+      "localityId": "chur",
+      "name": "[s.n.] 3’627",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:58:37.103Z",
+      "lastCheckedAt": "2026-12-02T05:58:37.103Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
