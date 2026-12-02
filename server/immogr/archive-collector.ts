@@ -9,6 +9,7 @@ const REPOSITORY = process.env.IMMOGR_GITHUB_REPOSITORY || 'ecooorg/bf';
 const TOKEN = process.env.IMMOGR_GITHUB_TOKEN || '';
 const INVENTORY_PATH = 'data/immogr/archive/source-inventory-4localities.json';
 const BUDGET_PATH = 'data/immogr/archive/storage-budget-4localities.json';
+const QUEUE_SUMMARY_PATH = 'data/immogr/archive/queue-summary.json';
 const LOCALITIES = ['tschiertschen', 'praden', 'passugg', 'chur'] as const;
 const MAX_RESPONSE_BYTES = 15 * 1024 * 1024;
 const MAX_TEXT_CHARS = 100_000;
@@ -28,11 +29,11 @@ export function mayStoreArchiveOriginal(rightsReview:string|undefined):boolean {
 }
 function updateByteLength(value:any):number {return typeof value==='string'?Buffer.byteLength(value,'utf8'):Buffer.from(String(value?.base64||''),'base64').byteLength;}
 export function archiveLocalityPriority(id:string):number { const i=LOCALITIES.indexOf(id as typeof LOCALITIES[number]); return i<0?999:i; }
-export function selectNextArchiveLead(records:Lead[],cursorLocality?:string):Lead|null {
+export function selectNextArchiveLead(records:Lead[],cursorLocality?:string,skipUrls:string[]=[]):Lead|null {
   const start=LOCALITIES.indexOf(cursorLocality as typeof LOCALITIES[number]);
   for(let offset=1;offset<=LOCALITIES.length;offset++){
     const locality=LOCALITIES[(Math.max(-1,start)+offset)%LOCALITIES.length];
-    const lead=records.find(x=>x.locality===locality && (x.fullCaptureStatus==='pending' || !x.fullCaptureStatus) && (!x.nextAttemptAt || Date.parse(String(x.nextAttemptAt))<=Date.now()));
+    const lead=records.find(x=>x.locality===locality && !skipUrls.includes(String(x.url||'')) && (x.fullCaptureStatus==='pending' || !x.fullCaptureStatus) && (!x.nextAttemptAt || Date.parse(String(x.nextAttemptAt))<=Date.now()));
     if(lead)return lead;
   }
   return null;
@@ -212,6 +213,21 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
 }
 function jsonl(rows:any[]):string{return rows.length?rows.map(x=>JSON.stringify(x)).join('\n')+'\n':'';}
 function parseJsonl(value:string):any[]{return value.split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line));}
+async function buildArchiveQueueSummary(inventory:any,entries:any[],now:string,updates:Record<string,any>={}):Promise<string>{
+ const records=Array.isArray(inventory.records)?inventory.records:[];const years=Array.from({length:21},(_,i)=>2006+i);
+ const summary:any={schemaVersion:1,generatedAt:now,period:{from:2006,to:2026},coverageBasis:{publishedDocuments:'explicit publishedAt metadata only',sourcePeriodClaims:'inventory period labels, not proof of a document for every year'},localities:{}};
+ for(const locality of LOCALITIES){
+  const rows=records.filter((r:any)=>r.locality===locality);const counts:any={pending:0,captured:0,metadata_only:0,manual_review:0,error:0,other:0};const byFamily:any={};
+  const bucket=(r:any)=>{const s=String(r.fullCaptureStatus||r.discoveryStatus||'pending');if(s==='pending'||!r.fullCaptureStatus)return 'pending';if(s==='metadata_only')return 'metadata_only';if(s==='manual_review')return 'manual_review';if(s.startsWith('captured'))return 'captured';if(s==='error'||s==='source_error')return 'error';return 'other';};
+  for(const r of rows){const s=bucket(r);counts[s]++;const family=String(r.family||'unknown');byFamily[family]??={pending:0,captured:0,metadata_only:0,manual_review:0,error:0,other:0,total:0};byFamily[family][s]++;byFamily[family].total++;}
+  const base='data/immogr/archive/'+locality;const docsText=updates[base+'/documents.jsonl']??await readExistingBlobFromTree(entries,base+'/documents.jsonl');const propsText=updates[base+'/properties.jsonl']??await readExistingBlobFromTree(entries,base+'/properties.jsonl');
+  const docs=parseJsonl(String(docsText||''));const manualDocs=await readManualUploadDocuments(locality);const properties=parseJsonl(String(propsText||''));const yearCoverage:any={};
+  for(const year of years){const foundYears=String('').match(/x/);const periodCounts=rows.filter((r:any)=>{const matches=String(r.period||'').match(/\b(?:200[6-9]|201[0-9]|202[0-6])\b/g)||[];if(matches.length>=2){const nums=matches.map(Number);return year>=Math.min(...nums)&&year<=Math.max(...nums);}return matches.map(Number).includes(year);}).length;const publishedDocuments=[...docs,...manualDocs].filter((d:any)=>String(d.publishedAt||'').slice(0,4)===String(year)).length;const propertyCandidates=properties.filter((p:any)=>(p.rentalEpisodes||[]).some((e:any)=>String(e.from||'').slice(0,4)===String(year))).length;yearCoverage[year]={sourcePeriodClaims:periodCounts,publishedDocuments,propertyCandidates};}
+  summary.localities[locality]={queue:{total:rows.length,...counts},byFamily,documents:docs.length+manualDocs.length,manualDocuments:manualDocs.length,propertyCandidates:properties.length,yearCoverage};
+ }
+ return JSON.stringify(summary,null,2)+'\n';
+}
+
 function emptyManifest(id:string,name:string,now:string):any{return {schemaVersion:1,archiveType:'immogr-locality-historical-archive',localityId:id,localityName:name,canton:'GR',researchPeriod:{from:id==='tschiertschen'?2006:2006,to:2026},createdAt:now,updatedAt:now,status:'collecting',sourceFamilies:[],totals:{sources:0,documents:0,pages:0,entries:0,propertyRecords:0},completeness:{assessedAt:null,complete:false,unresolvedFamilies:['source_discovery','historical_catalogues','municipal_archives','museum_and_photo_collections','newspapers_and_classifieds','wayback_snapshots','common_crawl'],notes:['Automated source-only collection is in progress; property extraction is disabled.']}};}
 async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>{
   try{
@@ -230,7 +246,8 @@ async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>
     const records=rawRecords.filter(isRelevantArchiveLead);
     const rejectedRecords=rawRecords.length-records.length;
     inventory.records=records;
-    const lead=selectNextArchiveLead(records,String(inventory.collectionCursorLocality||''));
+    const lead=selectNextArchiveLead(records,String(inventory.collectionCursorLocality||''),skipUrls);
+    activeLead=lead||undefined;
     if(!lead){if(rejectedRecords){const cleaned=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now:new Date().toISOString(),leadUrl:'immogr-relevance-cleanup'});return {status:'queue_cleaned',rejectedRecords,commitSha:cleaned.commitSha};}return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};}
     const locality=String(lead.locality);
     const now=new Date().toISOString();
@@ -305,16 +322,16 @@ async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>
     if(originalPath&&capture.originalBase64)updates[originalPath]={base64:capture.originalBase64};
     const result=await persistArchiveChanges({parentSha,entries,inventory,updates,now,leadUrl:lead.url});
     return {status:'captured',locality,sourceId,title:lead.title,captureStatus:capture.status,contentType:capture.contentType,textChars:capture.text.length,pageCount:capture.pageCount||0,commitSha:result.commitSha,archiveBytes:result.archiveBytes};
-  }catch(error){console.error('[ImmoGRArchive] cycle failed',String((error as Error)?.message||error).slice(0,220));return {status:'error',reason:String((error as Error)?.message||error).slice(0,220)};}
+  }catch(error){console.error('[ImmoGRArchive] cycle failed',String((error as Error)?.message||error).slice(0,220));return {status:'error',url:activeLead?.url,locality:activeLead?.locality,reason:String((error as Error)?.message||error).slice(0,220)};}
 }
 export async function runArchiveCollectionCycle():Promise<Record<string,unknown>>{
   if(batchInFlight)return {status:'skipped',reason:'batch_already_in_flight'};
-  batchInFlight=true;const started=Date.now();const results:Record<string,unknown>[]=[];
+  batchInFlight=true;const started=Date.now();const results:Record<string,unknown>[]=[];const skipUrls:string[]=[];
   try{
     for(let i=0;i<ARCHIVE_BATCH_SIZE&&Date.now()-started<ARCHIVE_BATCH_BUDGET_MS;i++){
-      const result=await runArchiveCollectionSingleCycle();results.push(result);
+      const result=await runArchiveCollectionSingleCycle(skipUrls);results.push(result);
       const status=String(result.status||'');
-      if(status==='idle'||status==='blocked'||status==='error'||status==='skipped')break;
+      if(status==='error'){const failedUrl=String(result.url||'');if(failedUrl){skipUrls.push(failedUrl);continue;}break;}if(status==='idle'||status==='blocked'||status==='skipped')break;
     }
     const captured=results.filter(x=>x.status==='captured').length;
     const errors=results.filter(x=>x.status==='source_error'||x.status==='error').length;
@@ -532,8 +549,9 @@ function mergeManifestAfterConflict(latestText:string,proposedText:string,docsTe
 }
 async function persistArchiveChanges(input:{parentSha:string;entries:any[];inventory:any;updates:Record<string,any>;now:string;leadUrl:string}):Promise<{commitSha:string;archiveBytes:number}>{
   let parentSha=input.parentSha;let entries=input.entries;let inventory=input.inventory;let updates:Record<string,any>={...input.updates};const {now,leadUrl}=input;
-  for(let attempt=0;attempt<2;attempt++){
-    const additions:Record<string,any>={...updates,[INVENTORY_PATH]:JSON.stringify(inventory,null,2)+'\n'};
+  for(let attempt=0;attempt<4;attempt++){
+    const queueSummary=await buildArchiveQueueSummary(inventory,entries,now,updates);
+     const additions:Record<string,any>={...updates,[QUEUE_SUMMARY_PATH]:queueSummary,[INVENTORY_PATH]:JSON.stringify(inventory,null,2)+'\n'};
     const baseEntries=entries.filter((x:any)=>x.type==='blob');
     let archiveBytes=baseEntries.filter((x:any)=>String(x.path||'').startsWith(ARCHIVE_ROOT_PATH)).reduce((n:number,x:any)=>n+Number(x.size||0),0);
     for(const [path,content] of Object.entries(additions)){const old:any=entries.find((x:any)=>x.path===path);archiveBytes-=Number(old?.size||0);archiveBytes+=updateByteLength(content);}
@@ -553,7 +571,7 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
       return {commitSha:newCommit.sha,archiveBytes};
     }catch(error){
       const message=String((error as Error)?.message||error);
-      if(attempt>0||!message.includes('GITHUB_PATCH_422')||!message.toLowerCase().includes('not a fast forward'))throw error;
+      if(attempt>=3||!message.includes('GITHUB_PATCH_422')||!message.toLowerCase().includes('not a fast forward'))throw error;
       const latestRef=await apiRequest('/git/ref/heads/main');parentSha=String(latestRef.object.sha);
       const latestCommit=await apiRequest('/git/commits/'+parentSha);
       const latestTree=await apiRequest('/git/trees/'+latestCommit.tree.sha+'?recursive=1');
@@ -564,8 +582,8 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
       const docsPath=Object.keys(updates).find(path=>path.endsWith('/documents.jsonl'));
       const registryPath=Object.keys(updates).find(path=>path.endsWith('/source-registry.json'));
       const manifestPath=Object.keys(updates).find(path=>path.endsWith('/manifest.json'));
-      if(docsPath)updates[docsPath]=mergeJsonlAfterConflict(await readExistingBlobFromTree(entries,docsPath),String(updates[docsPath]||''));
-      if(registryPath)updates[registryPath]=mergeRegistryAfterConflict(await readExistingBlobFromTree(entries,registryPath),String(updates[registryPath]||''));
+      if(docsPath){updates[docsPath]=jsonl(parseJsonl(mergeJsonlAfterConflict(await readExistingBlobFromTree(entries,docsPath),String(updates[docsPath]||''))).filter((doc:any)=>!isArchiveJunkDocument(doc)));}
+      if(registryPath){const mergedRegistry=JSON.parse(mergeRegistryAfterConflict(await readExistingBlobFromTree(entries,registryPath),String(updates[registryPath]||'')));const rows=Array.isArray(mergedRegistry)?mergedRegistry:(mergedRegistry.sources||[]);updates[registryPath]=JSON.stringify({sources:rows.filter((row:any)=>!isArchiveJunkTitle(String(row.name||'')))},null,2)+'\n';}
       if(manifestPath&&docsPath&&registryPath)updates[manifestPath]=mergeManifestAfterConflict(await readExistingBlobFromTree(entries,manifestPath),String(updates[manifestPath]||''),String(updates[docsPath]||''),String(updates[registryPath]||''),now);
       const propertyPaths=Object.keys(updates).filter(path=>path.endsWith('/properties.jsonl'));
       for(const propertyPath of propertyPaths){
