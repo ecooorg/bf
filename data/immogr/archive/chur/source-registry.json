@@ -1607,6 +1607,18 @@
       "lastCheckedAt": "2026-12-02T00:01:29.271Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-90d806e9c142e964",
+      "localityId": "chur",
+      "name": "Protokolle",
+      "canonicalUrl": "https://www.chur.ch/index.php/politikstadtrat/78265",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:02:06.577Z",
+      "lastCheckedAt": "2026-12-02T00:02:06.577Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
