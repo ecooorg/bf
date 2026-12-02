@@ -4343,6 +4343,18 @@
       "lastCheckedAt": "2026-12-02T02:28:06.971Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3255db4cf564e601",
+      "localityId": "praden",
+      "name": "Verein für Bündner Kulturforschung 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:29:12.581Z",
+      "lastCheckedAt": "2026-12-02T02:29:12.581Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
