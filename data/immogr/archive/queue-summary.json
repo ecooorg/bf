@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T18:19:15.882Z",
+  "generatedAt": "2026-12-02T18:19:23.284Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -5788,8 +5788,8 @@
     "rothenbrunnen": {
       "queue": {
         "total": 8,
-        "pending": 3,
-        "captured": 4,
+        "pending": 2,
+        "captured": 5,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -5815,8 +5815,8 @@
           "total": 1
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 3,
-          "captured": 3,
+          "pending": 2,
+          "captured": 4,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -5824,7 +5824,7 @@
           "total": 6
         }
       },
-      "documents": 2,
+      "documents": 3,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {
