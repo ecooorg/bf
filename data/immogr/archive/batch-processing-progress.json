@@ -43,7 +43,7 @@
     "rodels",
     "rothenbrunnen"
   ],
-  "currentLocality": null,
+  "currentLocality": "says",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -438,5 +438,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:38:41.535Z"
+  "updatedAt": "2026-12-02T21:38:42.860Z"
 }
