@@ -31,7 +31,7 @@ export default function ImmoGR() {
  }
  const cards=report?.cards||[];
  return <main data-testid="immogr-root" style={{maxWidth:1240,margin:'0 auto',padding:'16px 12px',color:'#eef4ff',fontFamily:'system-ui,sans-serif'}}>
-  <header style={{marginBottom:14}}><h1 style={{fontSize:27,margin:'0 0 3px'}}>ImmoGR · Исторический архив</h1>
+  <header style={{marginBottom:14}}><h1 style={{fontSize:27,margin:'0 0 3px'}}>ImmoGR · Каталог жилых объектов</h1>
    <p style={{color:'#9aadc5',fontSize:13,margin:0}}>Каталог самостоятельных жилых объектов и история их сдачи. Источники и архивные документы доступны внутри карточек.</p></header>
   <section data-testid="immogr-search" style={{display:'flex',flexWrap:'wrap',gap:8,marginBottom:14}}>
    <button type="button" data-testid="immogr-locality-select" onClick={()=>setSelectorOpen(v=>!v)} style={{flex:'1 1 190px',minHeight:44,padding:'9px 12px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700}}>Населённый пункт: {localityName} ▾</button>
