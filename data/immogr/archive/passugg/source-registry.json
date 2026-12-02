@@ -3371,6 +3371,18 @@
       "lastCheckedAt": "2026-12-02T01:26:46.383Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-41a5ad3b9a619199",
+      "localityId": "passugg",
+      "name": "Vereinsnachrichten 8",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=AssociationNews&f:author=%5Bs.n.%5D",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:27:32.171Z",
+      "lastCheckedAt": "2026-12-02T01:27:32.171Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
