@@ -8,7 +8,7 @@
 
 ### Technical record
 
-**Implementation:** Apply a numeric-pattern junk-title filter before queue selection and during stored-document cleanup. Extend the existing ImmoGR archive collector regression suite for counts 4, 12 and 45, including queue removal; register that suite in `docs/TEST_MAP.md`. Preserve the existing locality, date, rights and pending-queue gates. Hosted CI and Render verification are recorded after this commit.
+**Implementation:** Apply a numeric-pattern junk-title filter before queue selection and during stored-document cleanup. Extend the existing ImmoGR archive collector regression suite for counts 4, 12 and 45, including queue removal; register that suite in `docs/TEST_MAP.md`. Preserve the existing locality, date, rights and pending-queue gates. **Verification:** GitHub Core CI run 46866697523 passed TypeScript typecheck, core tests, source-first smoke and production build. Render deployment `dep-dc7vk2rbc2fs738ff6g0` is LIVE for commit `45f2eadc0e017ea2be4d66384feb53018a5fbbbe` (11:00:25 UTC). The first post-deploy collection pass removed 919 numbered `Zeige N mehr` UI records; the 11:05:46 UTC inventory check found zero remaining numbered UI controls and zero known junk titles in all four document and source-registry files. Queue after cleanup: 11,387 records, 92 pending, 10,703 manual_review, 0 errors.
 
 ## 2026-12-02 — P132.27 — restore and harden ImmoGR archive collector
 
