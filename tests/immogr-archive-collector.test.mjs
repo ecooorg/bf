@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES } from '../server/immogr/archive-locality-config.ts';
 
 test('archive collector skips retry cooldown records without starving configured localities',()=>{
@@ -413,4 +413,15 @@ test('catalogue evidence upgrades an unknown property unit type without overwrit
  assert.equal(reconcileUnitType('unknown','house'),'house');
  assert.equal(reconcileUnitType('house','apartment'),'house');
  assert.equal(reconcileUnitType('apartment','unknown'),'apartment');
+});
+
+test('IIIF stubs and E-Periodica navigation shells are not treated as full archive documents',()=>{
+ assert.equal(isArchiveJunkTitle('IIIF'),true);
+ const shell='E–Periodica\\nWeiter zur Navigation\\nWeiter zum Inhalt\\nErweiterte Suche\\nZeitschrift\\n'.repeat(35);
+ assert.equal(isEPeriodicaBoilerplateText(shell),true);
+ assert.equal(isEPeriodicaBoilerplateText(shell+' Ferienwohnung in Passugg zu vermieten, 7062 Passugg.'),false);
+ const locality=ARCHIVE_LOCALITIES.find(x=>x.id==='passugg')||ARCHIVE_LOCALITIES[0];
+ const result=prepareArchiveQueue([{locality:locality.id,family:'e_periodica_discovery',title:'IIIF',url:'https://www.e-periodica.ch/iiif/son-006:2014:108/manifest',period:'2014',fullCaptureStatus:'pending'}]);
+ assert.equal(result.records.length,0);
+ assert.equal(result.rejectedJunk,1);
 });
