@@ -16920,10 +16920,15 @@
       "title": "Deutsch",
       "url": "https://www.e-periodica.ch/search?lang=de&q=passugg&f:journal=sha-001",
       "period": "Discovered as a linked public archive/document from Schweizerisches Handelsamtsblatt = Feuille officielle suisse du commerce = Foglio ufficiale svizzero di commercio 203",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:58:01.171Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:58:01.171Z"
     },
     {
       "recordId": "src-ccda8613894076ca",
@@ -73610,6 +73615,32 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991056287699705501/HierarchyTree?recordID=991056287699705501"
+    },
+    {
+      "recordId": "src-97706062c3f9f452",
+      "sourceId": "src-97706062c3f9f452",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "9",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001&page=9",
+      "period": "Discovered as a linked public archive/document from Deutsch",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=passugg&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-984b3d9472863d7e",
+      "sourceId": "src-984b3d9472863d7e",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "10",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001&page=10",
+      "period": "Discovered as a linked public archive/document from Deutsch",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=passugg&f:journal=sha-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -73630,7 +73661,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T00:57:51.272Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T00:58:01.171Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
