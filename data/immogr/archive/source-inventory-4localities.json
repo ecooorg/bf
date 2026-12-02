@@ -11973,6 +11973,240 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-441bec325eff077f",
+      "locality": "tamins",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Tamins: Johann Gaudenz von Salis-Seewis (1762-1834)",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1963/5/31",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Tamins%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-41d6ae4f9b6d632b",
+      "locality": "tamins",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Tamins: /view/bjb-002/1963/5/35",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1963/5/35",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Tamins%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3eb2956ffe3d7677",
+      "locality": "tamins",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Tamins: /view/bjb-002/1963/5/36",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1963/5/36",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Tamins%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-df67cd37b4fe3835",
+      "locality": "tamins",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Tamins: Gemeinde Tamins : Schweiz. Grundbuchvermessung : Übersichtsplan Originalaufnahme: [Max] Zurbuchen ; photomech. Reprod.: E. Collioud & Co. 1934 1 Plan 1:10 000 ; E 9°20'34\"-E 9°27'22\"/N 46°54'18\"-N 46°49'04\" ; winkeltreue schiefachsige Zylinderprojektion Zürich, ZB, Kartensammlung , 5 Jh 07: 6",
+      "url": "https://swisscollections.ch/Record/991076790559705501?sid=268727509",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tamins%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-11d4c93df4b9e444",
+      "locality": "tamins",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Tamins: Domat / Ems, Felsberg, Tamins : Ortsplan mit Strassenverzeichnis [2006] 1 Plan 1:11 000 ; E 9°24'-E 9°29'/N 46°51'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 22",
+      "url": "https://swisscollections.ch/Record/991009221999705501?sid=268727509",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tamins%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a13d5dfbaa5c73fa",
+      "locality": "tamins",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Tamins: [Kraftwerke Reichenau - Tamins] Dokumentensammlung] 1958- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bi 188",
+      "url": "https://swisscollections.ch/Record/991054882499705501?sid=268727509",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tamins%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-472d6b5616c8bdb4",
+      "locality": "trimmis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trimmis: Unsere Hilfswerke",
+      "url": "https://www.e-periodica.ch/view/ims-004/1942/79/34",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trimmis%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-8591abce35d71a5b",
+      "locality": "trimmis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trimmis: /view/ims-004/1942/79/42",
+      "url": "https://www.e-periodica.ch/view/ims-004/1942/79/42",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trimmis%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-cd7c340430a81273",
+      "locality": "trimmis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trimmis: /view/ims-004/1942/79/47",
+      "url": "https://www.e-periodica.ch/view/ims-004/1942/79/47",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trimmis%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e3ca2fd978fb5a16",
+      "locality": "trimmis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trimmis: Landquart, Igis, Mastrils, Trimmis, Zizers, Says, Untervaz : Ortsplan [1998] 2 Pläne auf 1 Blatt [Ca. 1:11 500] ; E 9°31'-E 9°35'/N 46°58'-N 46°53' Zürich, ZB, Kartensammlung , 16 Jh 08: 20",
+      "url": "https://swisscollections.ch/Record/991083435699705501?sid=268727508",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trimmis%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-1d65fa7ba24393d4",
+      "locality": "trimmis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trimmis: Kanton Graubünden Ettlinger, Elisabeth 1954-1996 Dossier=File Basel, Universitätsbibliothek , UBH NL 374 : A:16",
+      "url": "https://swisscollections.ch/Record/991170525714205501?sid=268727508",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trimmis%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-80700d01c094c4c2",
+      "locality": "trimmis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trimmis: [Bizerba Busch AG (Waagenfabrik) - Chur/Trimmis] [Dokumentensammlung] 1952- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bg 311",
+      "url": "https://swisscollections.ch/Record/991095796219705501?sid=268727508",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trimmis%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f90943140607a884",
+      "locality": "trin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin: The water mites of the genus Partnunia Piersig, 1896 (Acari, Actinedida, Hydryphantidae)",
+      "url": "https://www.e-periodica.ch/view/enc-001/1992/15/18",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-730834115f07f6ab",
+      "locality": "trin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin: /view/enc-001/1992/15/24",
+      "url": "https://www.e-periodica.ch/view/enc-001/1992/15/24",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b6cfbc52d6da68b9",
+      "locality": "trin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin: /view/enc-001/1992/15/26",
+      "url": "https://www.e-periodica.ch/view/enc-001/1992/15/26",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-55accf2f1ad78009",
+      "locality": "trin",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trin: Flims, Laax, Falera, Trin : Wanderkarte mit Wanderrouten [1995] 1 Karte 1:25 000 ; E 9°08'-E 9°22'/N 46°55'-N 46°46' Zürich, ZB, Kartensammlung , 16 Jh 48: 77",
+      "url": "https://swisscollections.ch/Record/991030422919705501?sid=268727507",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-7ef3e5be76131605",
+      "locality": "trin",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trin: Flims, Laax, Falera, Sagogn, Trin : die weisse Arena = l'arena bianca = the white arena : mountain-biking Kartographische Bearbeitung: Orell Füssli Kartographie AG, Zürich ; Hrsg.: Kur- und Verkehrsvereine Flims, Laax, Falera, Trin und Sagogn [1995] 1 Karte in 3 Teilen auf 1 Blatt 1:50 000 ; E 9°10'-E 9°22'/N 46°52'-N 46°47' Zürich, ZB, Kartensammlung , 16 Jh 48: 164",
+      "url": "https://swisscollections.ch/Record/991155886369705501?sid=268727507",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-428074f6aabddd48",
+      "locality": "trin",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trin: Flims, Trin, Laax, Falera, Schluein, Sagogn : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:11 764 und ca. 1:12 500] ; E 9°12'-E 9°22'/N 46°50'-N 46°46' Zürich, ZB, Kartensammlung , 16 Jh 09: 28",
+      "url": "https://swisscollections.ch/Record/991147805959705501?sid=268727507",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12561,25 +12795,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T16:51:44.345Z",
-      "leadsAdded": 6,
+      "lastProbedAt": "2026-12-02T17:46:32.849Z",
+      "leadsAdded": 12,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "http_503",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_local_matches"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "http_503"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -12596,25 +12834,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T16:51:44.345Z",
-      "leadsAdded": 6,
+      "lastProbedAt": "2026-12-02T17:46:32.849Z",
+      "leadsAdded": 12,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "http_503",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "http_503"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -12631,26 +12873,30 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T16:51:44.345Z",
-      "leadsAdded": 7,
+      "lastProbedAt": "2026-12-02T17:46:32.849Z",
+      "leadsAdded": 13,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
-        "internet_archive": "leads_added",
-        "openalex": "no_results"
+        "internet_archive": "no_local_matches",
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
     },
@@ -13585,6 +13831,6 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "rhazuns",
-  "lastDiscoveryAt": "2026-12-02T17:42:40.249Z"
+  "discoveryCursorLocality": "trin",
+  "lastDiscoveryAt": "2026-12-02T17:46:32.849Z"
 }
