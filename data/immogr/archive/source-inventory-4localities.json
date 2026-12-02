@@ -14544,10 +14544,14 @@
       "title": "Bestellen in swisscovery",
       "url": "https://swisscollections.ch/Record/https&",
       "period": "Discovered as a linked public archive/document from Passugg: Kurhaus Passugg 1945-1945 Dossier=File Basel, Schweiz. Wirtschaftsarchiv , SWA PA 554 B 685 ( Band-Nr. 104 (Aktenzeichen 323/1) )",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991170523174905501?sid=268670759"
+      "discoveredFrom": "https://swisscollections.ch/Record/991170523174905501?sid=268670759",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T00:19:47.473Z",
+      "lastError": "SOURCE_HTTP_404",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-f6d7c548bd93753a",
@@ -65259,7 +65263,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T00:19:36.972Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T00:19:47.473Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
