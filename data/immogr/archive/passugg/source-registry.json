@@ -4751,6 +4751,18 @@
       "lastCheckedAt": "2026-12-02T03:08:22.375Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-977c530355cc8dca",
+      "localityId": "passugg",
+      "name": "SGB-Nachrichten / Schweizerischer Gehörlosenbund, Region Deutschschweiz 47",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizerischer%20Geh%C3%B6rlosenbund&f:journal=vpl-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:09:57.281Z",
+      "lastCheckedAt": "2026-12-02T03:09:57.281Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
