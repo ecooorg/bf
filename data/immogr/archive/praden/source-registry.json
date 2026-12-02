@@ -1223,6 +1223,18 @@
       "lastCheckedAt": "2026-12-02T21:10:38.718Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c7a4a4aaf8aa8994",
+      "localityId": "praden",
+      "name": "SwissCollections record for Praden: Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz 2024 1 Karte 1:25 000 ; E 9°32'01\"-E 9°46'02\"/N 46°52'40\"-N 46°45'56\" Luzern, ZHB , RK 30226 2024 Bern, UB Geografie , GIUB TK 1196 Solothurn, Zentralbibliothek , ZBS FH G 29/1196 Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1196 Ed 2024 Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1196:2024 ( Plano )",
+      "canonicalUrl": "https://swisscollections.ch/Record/991171889617505501?sid=268735783",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T21:17:38.314Z",
+      "lastCheckedAt": "2026-12-02T21:17:38.314Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

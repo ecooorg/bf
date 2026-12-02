@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:11:52.408Z",
-  "updatedAt": "2026-12-02T21:10:38.718Z",
+  "updatedAt": "2026-12-02T21:17:38.314Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -105,8 +105,8 @@
       "label": "Owner-supplied permitted public-source exports",
       "priority": 5,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "e_periodica_discovery",
@@ -121,8 +121,8 @@
       "label": "swisscollections_bibliographic_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 7,
-      "documentCount": 7
+      "sourceCount": 8,
+      "documentCount": 8
     },
     {
       "id": "openalex_discovery",
@@ -231,7 +231,7 @@
   ],
   "totals": {
     "sources": 103,
-    "documents": 102,
+    "documents": 103,
     "pages": 332,
     "entries": 0,
     "propertyRecords": 5
