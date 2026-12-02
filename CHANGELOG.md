@@ -1,3 +1,7 @@
+## C132 — P132.24: first production archive-processing baseline (2026-12-02)
+- Record the first successful Render processing pass: 602 Tschiertschen documents scanned, 31 catalogue entries evaluated, 32 unique property cards retained, 14 cards updated with evidence and one duplicate building-level card reconciled into unit records. No new unique unit was confirmed from this catalogue; Praden, Passugg and Chur currently have no qualifying individual rental entries in the captured documents.
+- Keep the ten-minute processor and independent 3–4 minute archive collector enabled. Synchronize package metadata to 132.24.
+
 ## C132 — P132.23: persist whole-house episode evidence merges (2026-12-02)
 - Detect evidence-ID additions to an existing rental episode even when the episode count is unchanged, ensuring new whole-house source references are committed to each affected unit card.
 - Synchronize package metadata to 132.23.
