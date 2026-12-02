@@ -1,0 +1,4 @@
+IIIF
+https://www.e-periodica.ch/iiif/bjb-002:1978:20::13/canvas |  |  | 
+https://www.e-periodica.ch/iiif/bjb-002:1978:20::14/canvas |  |  | 
+https://www.e-periodica.ch/iiif/bjb-002:1978:20::15/canvas |  |  | 
