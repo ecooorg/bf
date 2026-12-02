@@ -7631,6 +7631,18 @@
       "lastCheckedAt": "2026-12-02T08:51:38.219Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8cce4d3e07985c53",
+      "localityId": "passugg",
+      "name": "Deutsch",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/bwo-001?lang=de",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:52:43.125Z",
+      "lastCheckedAt": "2026-12-02T08:52:43.125Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
