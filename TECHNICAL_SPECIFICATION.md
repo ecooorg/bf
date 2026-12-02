@@ -179,7 +179,7 @@ A green test suite does not compensate for a missing, confusing, low-quality, or
 
 ## Documentation authority
 
-`AGENTS.md` defines working rules, the obligation map, the mandatory session-start protocol, and the authority hierarchy. This file defines product and technical requirements. `ROADMAP.md` owns the ordered programme plan while preserving completed phases. `TECHNICAL_REPORT.md` owns historical facts and evidence. The eight specialist documents under `docs/` cover architecture, API contracts, testing/acceptance, user-value evidence, security/privacy, operations/releases, data/artifacts, and active decisions. No old side document is an independent source of truth. There is no persistent next-patch assignment file: each session reconstructs state and selects its own task under `AGENTS.md`.
+`AGENTS.md` defines working rules, the obligation map, the mandatory session-start protocol, and the authority hierarchy. This file defines product and technical requirements. `ROADMAP.md` owns the ordered programme plan while preserving completed phases. `CHANGELOG.md` owns historical facts and evidence. The eight specialist documents under `docs/` cover architecture, API contracts, testing/acceptance, user-value evidence, security/privacy, operations/releases, data/artifacts, and active decisions. No old side document is an independent source of truth. There is no persistent next-patch assignment file: each session reconstructs state and selects its own task under `AGENTS.md`.
 
 ---
 
@@ -518,7 +518,7 @@ Bounded repair:
 
 Idempotency: job IDs; cache keys include prompt version (`PROMPT_VERSION`).
 
-**Project Mode recovery programme (owner-requested, 2026-11-06):** The four-patch implementation sequence, mode-isolation constraints, artifact visibility requirements, continuation/versioning behavior, and acceptance criteria are maintained in this specification (this section and the Project Mode API section) and `ROADMAP.md`. This programme supplements this pipeline description; implementation facts and verification evidence remain exclusively in `TECHNICAL_REPORT.md`. The programme must not alter Simple or Expert behavior.
+**Project Mode recovery programme (owner-requested, 2026-11-06):** The four-patch implementation sequence, mode-isolation constraints, artifact visibility requirements, continuation/versioning behavior, and acceptance criteria are maintained in this specification (this section and the Project Mode API section) and `ROADMAP.md`. This programme supplements this pipeline description; implementation facts and verification evidence remain exclusively in `CHANGELOG.md`. The programme must not alter Simple or Expert behavior.
 
 **Project Mode recovery programme — requirements (owner-requested, 2026-11-06; retained from the retired plan document).**
 
