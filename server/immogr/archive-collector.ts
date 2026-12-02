@@ -505,6 +505,8 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       status:'needs_review',updatedAt:now,extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:family,publicationYear:year}}];
   });
 }
+export function reconcileUnitType(existing:string,candidate:string):string { return existing&&existing!=='unknown'?existing:(candidate||existing||'unknown'); }
+
 export function isValidCurrentTourismPropertyRecord(property:any,localityId:string):boolean {
   if(String(property?.extraction?.sourceFamily||'')!=='current_tourism_catalogues')return true;
   const title=String(property.displayName||'');
@@ -610,6 +612,8 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
         if(identityMatch&&byIdMatch){byId.delete(candidate.propertyId);deduplicated++;}
         if(!match){byId.set(candidate.propertyId,candidate);added++;continue;}
         const evidence=[...(match.evidence||[])];let changed=false;
+        const unitType=reconcileUnitType(String(match.unitType||'unknown'),String(candidate.unitType||'unknown'));
+        if(unitType!==match.unitType)changed=true;
         for(const item of candidate.evidence||[])if(!evidence.some((other:any)=>other.documentId===item.documentId&&other.entry===item.entry&&other.url===item.url&&other.quote===item.quote)){evidence.push(item);changed=true;}
         const rentalEpisodes=[...(match.rentalEpisodes||[])];
         for(const incoming of candidate.rentalEpisodes||[]){
@@ -619,7 +623,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
           for(const evidenceId of incoming.evidenceIds||[])if(!ids.includes(evidenceId)){ids.push(evidenceId);changed=true;}
           if(ids.length)current.evidenceIds=ids;
         }
-        if(changed){byId.set(String(match.propertyId),{...match,evidence,rentalEpisodes,status:['verified','cross_checked_historical_current'].includes(match.status)?match.status:'needs_review',updatedAt:now});updated++;}
+        if(changed){byId.set(String(match.propertyId),{...match,evidence,rentalEpisodes,unitType,status:['verified','cross_checked_historical_current'].includes(match.status)?match.status:'needs_review',updatedAt:now});updated++;}
       }
     }
     const registryBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{"sources":[]}');
