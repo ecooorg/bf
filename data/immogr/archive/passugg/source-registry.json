@@ -2543,6 +2543,18 @@
       "lastCheckedAt": "2026-12-02T00:33:04.271Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-adb95417378a6fef",
+      "localityId": "passugg",
+      "name": "1 : Deutschland, Baden-Baden: Badhotel zum Hirsch - Prospekt (mit Zeichnungen) (1930-1940)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170493593905501/HierarchyTree?recordID=991170493593905501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:34:19.383Z",
+      "lastCheckedAt": "2026-12-02T00:34:19.383Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
