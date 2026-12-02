@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T10:05:16.038Z",
+  "generatedAt": "2026-12-02T10:05:32.034Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -13,8 +13,8 @@
     "tschiertschen": {
       "queue": {
         "total": 296,
-        "pending": 90,
-        "captured": 157,
+        "pending": 89,
+        "captured": 158,
         "metadata_only": 18,
         "manual_review": 31,
         "error": 0,
@@ -184,8 +184,8 @@
           "total": 1
         },
         "periodical_archives": {
-          "pending": 89,
-          "captured": 38,
+          "pending": 88,
+          "captured": 39,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -310,7 +310,7 @@
           "total": 1
         }
       },
-      "documents": 735,
+      "documents": 736,
       "manualDocuments": 0,
       "propertyCandidates": 32,
       "yearCoverage": {
