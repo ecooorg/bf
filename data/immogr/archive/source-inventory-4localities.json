@@ -13403,10 +13403,15 @@
       "title": "7",
       "url": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002&page=7",
       "period": "Discovered as a linked public archive/document from Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 518",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:07:56.078Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002&page=7",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:07:56.078Z"
     },
     {
       "recordId": "src-6b73dd74f4c0ed04",
@@ -62460,6 +62465,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?type=AllFields&filter[]=format_hierarchy_str_mv%3A0%2FPR%2F"
+    },
+    {
+      "recordId": "src-f53280032b0cca7a",
+      "sourceId": "src-f53280032b0cca7a",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=7&lang=de&f:journal=sha-002",
+      "period": "Discovered as a linked public archive/document from 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002&page=7"
+    },
+    {
+      "recordId": "src-f2339e02cc55e4c9",
+      "sourceId": "src-f2339e02cc55e4c9",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=7&lang=fr&f:journal=sha-002",
+      "period": "Discovered as a linked public archive/document from 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002&page=7"
+    },
+    {
+      "recordId": "src-4f627b05f49cd7d6",
+      "sourceId": "src-4f627b05f49cd7d6",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=7&lang=en&f:journal=sha-002",
+      "period": "Discovered as a linked public archive/document from 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002&page=7"
+    },
+    {
+      "recordId": "src-6c19dd2e35667133",
+      "sourceId": "src-6c19dd2e35667133",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "11",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002&page=11",
+      "period": "Discovered as a linked public archive/document from 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002&page=7"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -62480,7 +62537,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:07:44.373Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:07:56.078Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
