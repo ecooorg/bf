@@ -29957,10 +29957,15 @@
       "title": "Pionniers suisses de l'économie et de la technique New Last added 29.06.2026 1955-ff.",
       "url": "https://www.e-periodica.ch/journals/pif-001",
       "period": "Discovered as a linked public archive/document from English",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=en"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=en",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:41:30.761Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/pif-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:41:30.761Z"
     },
     {
       "recordId": "src-8afc0a1412879a30",
@@ -212555,6 +212560,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/view/muh-001/1746/1/225"
+    },
+    {
+      "recordId": "src-c55b098b3b3f507e",
+      "sourceId": "src-c55b098b3b3f507e",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/pif-001?lang=de",
+      "period": "Discovered as a linked public archive/document from Pionniers suisses de l'économie et de la technique New Last added 29.06.2026 1955-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/pif-001"
+    },
+    {
+      "recordId": "src-1e6339eeafdbf4fd",
+      "sourceId": "src-1e6339eeafdbf4fd",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/pif-001?lang=fr",
+      "period": "Discovered as a linked public archive/document from Pionniers suisses de l'économie et de la technique New Last added 29.06.2026 1955-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/pif-001"
+    },
+    {
+      "recordId": "src-25a7d8b887f0b8ce",
+      "sourceId": "src-25a7d8b887f0b8ce",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/pif-001?lang=en",
+      "period": "Discovered as a linked public archive/document from Pionniers suisses de l'économie et de la technique New Last added 29.06.2026 1955-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/pif-001"
+    },
+    {
+      "recordId": "src-8721e016cb19b01e",
+      "sourceId": "src-8721e016cb19b01e",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Schweizer Pioniere der Wirtschaft und Technik",
+      "url": "https://www.e-periodica.ch/digbib/volumes?UID=piw-001",
+      "period": "Discovered as a linked public archive/document from Pionniers suisses de l'économie et de la technique New Last added 29.06.2026 1955-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/pif-001"
+    },
+    {
+      "recordId": "src-36f0ae32fe118c47",
+      "sourceId": "src-36f0ae32fe118c47",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Swiss pioneers of economics and technology",
+      "url": "https://www.e-periodica.ch/digbib/volumes?UID=pie-001",
+      "period": "Discovered as a linked public archive/document from Pionniers suisses de l'économie et de la technique New Last added 29.06.2026 1955-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/pif-001"
+    },
+    {
+      "recordId": "src-b64c215f1df62461",
+      "sourceId": "src-b64c215f1df62461",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Schweizer Pioniere der Wirtschaft und Technik. Sonderpublikationen",
+      "url": "https://www.e-periodica.ch/digbib/volumes?UID=pis-001",
+      "period": "Discovered as a linked public archive/document from Pionniers suisses de l'économie et de la technique New Last added 29.06.2026 1955-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/pif-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -212575,7 +212658,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:41:12.548Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:41:30.761Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
