@@ -62,8 +62,8 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
     manifest.totals.propertyRecords === properties.length &&
     manifest.totals.documents === documents.length
   ));
-  assert.ok(ui.includes('Исторический кандидат · не проверен'));
-  assert.ok(ui.includes('Историческая и текущая запись · владелец не подтверждён'));
+  assert.ok(ui.includes('Исторический кандидат · проверка не завершена'));
+  assert.ok(ui.includes('Историческое и текущее подтверждение'));
   assert.ok(archives.some(row => row.manifest.sourceFamilies.some(f => f.status === 'partially_collected' || f.status === 'sources_discovered')));
   assert.ok(allProperties.length > 0);
   assert.ok(allProperties.some(p => p.status === 'cross_checked_historical_current'));
