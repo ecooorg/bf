@@ -2927,6 +2927,18 @@
       "lastCheckedAt": "2026-12-02T02:05:52.075Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4864d320ae91643b",
+      "localityId": "chur",
+      "name": "Schweizerisches Handelsamtsblatt = Feuille officielle suisse du commerce = Foglio ufficiale svizzero di commercio 23’384",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&f:journal=sha-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:06:41.974Z",
+      "lastCheckedAt": "2026-12-02T02:06:41.974Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
