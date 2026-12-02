@@ -16,8 +16,8 @@ const LOCALITIES = ARCHIVE_LOCALITY_IDS;
 const MAX_RESPONSE_BYTES = 15 * 1024 * 1024;
 const MAX_TEXT_CHARS = 100_000;
 const MAX_UNLICENSED_EXTRACT_CHARS = MAX_TEXT_CHARS; // Owner-directed personal archive; original binary rights gate remains in force
-const ARCHIVE_BATCH_SIZE = 8;
-const ARCHIVE_BATCH_BUDGET_MS = 240_000;
+const ARCHIVE_BATCH_SIZE = 2;
+const ARCHIVE_BATCH_BUDGET_MS = 150_000;
 const MAX_PDF_PAGES = 250;
 const MAX_TOTAL_BYTES = 500_000_000;
 const ARCHIVE_SOURCE_FAMILIES = [
@@ -484,6 +484,11 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untra
     return {status:'captured',locality,sourceId,title:lead.title,captureStatus:capture.status,contentType:capture.contentType,textChars:capture.text.length,pageCount:capture.pageCount||0,commitSha:result.commitSha,archiveBytes:result.archiveBytes};
   }catch(error){const reason=String((error as Error)?.message||error).slice(0,220);console.error('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'archive-collector',event:'source_capture_failed',runId,localityId:activeLead?.locality||null,sourceId:activeLead?stableArchiveId(activeLead.url):null,sourceFamily:activeLead?.family||null,errorCode:reason}));return {status:'error',url:activeLead?.url,locality:activeLead?.locality,reason};}
 }
+export function selectNextDiscoveryLocality<T extends {id:string}>(targets:T[],cursor:string):T|null {
+  if(!targets.length)return null;
+  const start=targets.findIndex(item=>item.id===cursor);
+  return targets[(Math.max(-1,start)+1)%targets.length]||null;
+}
 export function parseWaybackCdxResponse(payload:string):Array<{original:string;timestamp:string;statuscode:string;mimetype:string;digest:string}>{
   let rows:any;try{rows=JSON.parse(payload);}catch{return [];}
   if(!Array.isArray(rows)||rows.length<2||!Array.isArray(rows[0]))return [];
@@ -523,7 +528,7 @@ async function fetchCatalogueLeadBatch(locality:any,provider:'e_periodica'|'swis
       leads.push({recordId:stableArchiveId(item.url),locality:locality.id,family:provider==='e_periodica'?'e_periodica_discovery':'swisscollections_bibliographic_discovery',title:(provider==='e_periodica'?'E-Periodica record for ':'SwissCollections record for ')+locality.canonicalName+': '+item.title,url:item.url,period:'Public archival catalogue record; locality relevance requires capture validation.',discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:queryUrl,sourceType:'public_catalogue_record'});
       known.add(item.url);
     }
-    return {leads,status:leads.length?'leads_added':'no_results',nextPage:leads.length?(page>=3?1:page+1):1,queryUrl};
+    return {leads,status:leads.length?'leads_added':'no_results',nextPage:page>=3?1:page+1,queryUrl};
   }catch(error){return {leads:[],status:'error:'+String((error as Error)?.message||error).slice(0,100),nextPage:1,queryUrl};}
 }
 
@@ -537,7 +542,7 @@ async function fetchInternetArchiveLeadBatch(locality:any,page:number,known:Set<
     const period=archivePeriodForLocality(locality.id);const docs=parseInternetArchiveSearchResponse(raw);const leads:any[]=[];
     for(const doc of docs){if(leads.length>=3)break;const evidence=doc.title+' '+doc.description;if(!hasLocalitySignal(locality.id,evidence)||!/(graubünden|graubunden|grisons|switzerland|schweiz)/i.test(evidence))continue;const year=Number(doc.date.match(/(?:19|20)\d{2}/)?.[0]||0);if(year&&(year<period.from||year>period.to))continue;const url='https://archive.org/details/'+encodeURIComponent(doc.identifier);if(known.has(url))continue;leads.push({recordId:stableArchiveId(url),locality:locality.id,family:'internet_archive_discovery',title:'Internet Archive record for '+name+': '+(doc.title||doc.identifier),url,period:'Public digital archive record; locality and regional context require capture validation.',discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:queryUrl,sourceType:'public_archive_catalogue_record'});known.add(url);}
     const total=Number(JSON.parse(raw)?.response?.numFound||0);
-    return {leads,status:leads.length?'leads_added':total?'no_local_matches':'no_results',nextPage:leads.length&&page<3? page+1:1,queryUrl};
+    return {leads,status:leads.length?'leads_added':total?'no_local_matches':'no_results',nextPage:page>=3?1:page+1,queryUrl};
   }catch(error){return {leads:[],status:'error:'+String((error as Error)?.message||error).slice(0,100),nextPage:1,queryUrl};}
 }
 async function fetchOpenAlexLeadBatch(locality:any,cursor:string,pages:number,known:Set<string>):Promise<{leads:any[];status:string;nextCursor:string;nextPages:number;queryUrl:string}>{
@@ -571,8 +576,10 @@ async function discoverNextArchiveSources():Promise<Record<string,unknown>>{
   const inventory=JSON.parse(await readExistingBlobFromTree(entries,INVENTORY_PATH));
   const targets=ARCHIVE_LOCALITIES.filter(item=>Array.isArray(item.sourceDomains)&&item.sourceDomains.length>0);
   if(!targets.length)return {status:'idle',reason:'NO_VERIFIED_SOURCE_DOMAINS'};
-  const cursor=String(inventory.discoveryCursorLocality||'');const startIndex=targets.findIndex(item=>item.id===cursor);
-  const batch=Array.from({length:Math.min(3,targets.length)},(_,offset)=>targets[(startIndex+1+offset+targets.length)%targets.length]);
+  const cursor=String(inventory.discoveryCursorLocality||'');
+  const nextLocality=selectNextDiscoveryLocality(targets,cursor);
+  if(!nextLocality)return {status:'idle',reason:'NO_VERIFIED_SOURCE_DOMAINS'};
+  const batch=[nextLocality];
   const known=new Set<string>((inventory.records||[]).map((row:any)=>String(row.url||'')));
   const outcomes=await Promise.all(batch.map(async locality=>{
     const domainProfile=locality.sourceDomains?.[0];if(!domainProfile)return {locality:locality.id,domain:'',leads:[],providers:{},ePage:1,sPage:1,iaPage:1,openAlexCursor:'*',openAlexPages:0};
@@ -583,7 +590,7 @@ async function discoverNextArchiveSources():Promise<Record<string,unknown>>{
     const task=inventory.discoveryTasks?.find((item:any)=>item.locality===locality.id);
     const ePage=Math.max(1,Math.min(3,Number(task?.ePeriodicaNextPage||1)));const sPage=Math.max(1,Math.min(3,Number(task?.swissCollectionsNextPage||1)));const iaPage=Math.max(1,Math.min(3,Number(task?.internetArchiveNextPage||1)));const oaCursor=String(task?.openAlexCursor||'*');const oaPages=Number(task?.openAlexPages||0);
     const [wayback,ePeriodica,swissCollections,internetArchive,openAlex]=await Promise.all([
-      (async()=>{try{const response=await fetch(query.toString(),{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public archival index research)','Accept':'application/json'},signal:AbortSignal.timeout(12000)});if(!response.ok)return {leads:[],status:'http_'+response.status};const cdx=parseWaybackCdxResponse(await response.text());const leads:any[]=[];const period=archivePeriodForLocality(locality.id);for(const row of cdx){if(leads.length>=3)break;const year=Number(String(row.timestamp).slice(0,4));if(!Number.isInteger(year)||year<period.from||year>period.to)continue;let original:URL;try{original=new URL(row.original);}catch{continue;}if(original.hostname!==domain&&!original.hostname.endsWith('.'+domain))continue;if(!domainProfile.localitySpecific&&!waybackSlug(original.pathname).includes(slug))continue;const mime=String(row.mimetype||'').toLowerCase();if(!['text/html','application/pdf','application/xhtml+xml'].includes(mime))continue;const snapshot='https://web.archive.org/web/'+row.timestamp+'id_/'+row.original;if(known.has(snapshot)||isArchiveSearchListingUrl(snapshot))continue;leads.push({recordId:stableArchiveId(snapshot),locality:locality.id,family:'wayback_discovery',title:'Wayback snapshot candidate for '+locality.canonicalName+': '+original.pathname.slice(0,180),url:snapshot,period:'Wayback CDX capture '+year,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:'Official municipal domain '+domain,sourceType:'public_archive_snapshot'});known.add(snapshot);}return {leads,status:leads.length?'leads_added':'no_candidates'};}catch(error){return {leads:[],status:'error:'+String((error as Error)?.message||error).slice(0,100)};}})(),
+      (async()=>{try{if(task?.lastWaybackProbedAt&&Date.now()-Date.parse(String(task.lastWaybackProbedAt))<24*60*60_000)return {leads:[],status:'cooldown_24h'};const response=await fetch(query.toString(),{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public archival index research)','Accept':'application/json'},signal:AbortSignal.timeout(12000)});if(!response.ok)return {leads:[],status:'http_'+response.status};const cdx=parseWaybackCdxResponse(await response.text());const leads:any[]=[];const period=archivePeriodForLocality(locality.id);for(const row of cdx){if(leads.length>=3)break;const year=Number(String(row.timestamp).slice(0,4));if(!Number.isInteger(year)||year<period.from||year>period.to)continue;let original:URL;try{original=new URL(row.original);}catch{continue;}if(original.hostname!==domain&&!original.hostname.endsWith('.'+domain))continue;if(!domainProfile.localitySpecific&&!waybackSlug(original.pathname).includes(slug))continue;const mime=String(row.mimetype||'').toLowerCase();if(!['text/html','application/pdf','application/xhtml+xml'].includes(mime))continue;const snapshot='https://web.archive.org/web/'+row.timestamp+'id_/'+row.original;if(known.has(snapshot)||isArchiveSearchListingUrl(snapshot))continue;leads.push({recordId:stableArchiveId(snapshot),locality:locality.id,family:'wayback_discovery',title:'Wayback snapshot candidate for '+locality.canonicalName+': '+original.pathname.slice(0,180),url:snapshot,period:'Wayback CDX capture '+year,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:'Official municipal domain '+domain,sourceType:'public_archive_snapshot'});known.add(snapshot);}return {leads,status:leads.length?'leads_added':'no_candidates'};}catch(error){return {leads:[],status:'error:'+String((error as Error)?.message||error).slice(0,100)};}})(),
       fetchCatalogueLeadBatch(locality,'e_periodica',ePage,known),
       fetchCatalogueLeadBatch(locality,'swisscollections',sPage,known),
       fetchInternetArchiveLeadBatch(locality,iaPage,known),
@@ -596,8 +603,8 @@ async function discoverNextArchiveSources():Promise<Record<string,unknown>>{
   for(const outcome of outcomes){
     const task=inventory.discoveryTasks.find((item:any)=>item.locality===outcome.locality);
     const providerErrors=Object.entries(outcome.providers).filter(([,status]:any)=>String(status).startsWith('error')||String(status).startsWith('http_'));
-    if(task){task.lastProbedAt=now;task.lastProvider='wayback_e_periodica_swisscollections_internet_archive_openalex';task.lastProviderStatuses=outcome.providers;task.lastStatus=outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates';task.lastErrorProviders=providerErrors;task.ePeriodicaNextPage=outcome.ePage;task.swissCollectionsNextPage=outcome.sPage;task.internetArchiveNextPage=outcome.iaPage;task.openAlexCursor=outcome.openAlexCursor;task.openAlexPages=outcome.openAlexPages;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
-    else inventory.discoveryTasks.push({locality:outcome.locality,lastProbedAt:now,lastProvider:'wayback_e_periodica_swisscollections_internet_archive_openalex',lastProviderStatuses:outcome.providers,lastStatus:outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates',lastErrorProviders:providerErrors,ePeriodicaNextPage:outcome.ePage,swissCollectionsNextPage:outcome.sPage,internetArchiveNextPage:outcome.iaPage,openAlexCursor:outcome.openAlexCursor,openAlexPages:outcome.openAlexPages,leadsAdded:outcome.leads.length});
+    if(task){task.lastProbedAt=now;if(outcome.providers.wayback!=='cooldown_24h')task.lastWaybackProbedAt=now;task.lastProvider='wayback_e_periodica_swisscollections_internet_archive_openalex';task.lastProviderStatuses=outcome.providers;task.lastStatus=outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates';task.lastErrorProviders=providerErrors;task.ePeriodicaNextPage=outcome.ePage;task.swissCollectionsNextPage=outcome.sPage;task.internetArchiveNextPage=outcome.iaPage;task.openAlexCursor=outcome.openAlexCursor;task.openAlexPages=outcome.openAlexPages;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
+    else inventory.discoveryTasks.push({locality:outcome.locality,lastProbedAt:now,lastWaybackProbedAt:now,lastProvider:'wayback_e_periodica_swisscollections_internet_archive_openalex',lastProviderStatuses:outcome.providers,lastStatus:outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates',lastErrorProviders:providerErrors,ePeriodicaNextPage:outcome.ePage,swissCollectionsNextPage:outcome.sPage,internetArchiveNextPage:outcome.iaPage,openAlexCursor:outcome.openAlexCursor,openAlexPages:outcome.openAlexPages,leadsAdded:outcome.leads.length});
     for(const lead of outcome.leads){if(!inventory.records.some((row:any)=>row.url===lead.url&&row.locality===lead.locality))added.push(lead);}
   }
   if(added.length)inventory.records=[...(inventory.records||[]),...added];
@@ -630,6 +637,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
 
 const PROPERTY_LOCALITIES = ARCHIVE_LOCALITIES.map(locality=>({id:locality.id,name:locality.canonicalName}));
 const PROPERTY_LOCALITIES_PER_CYCLE = 1;
+const PROPERTY_EXTRACTION_PARSER_VERSION = 1;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
   if(!localities.length)return [];
@@ -786,7 +794,11 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
   for(const locality of localityBatch){
     const localityStarted=Date.now();
     const base='data/immogr/archive/'+locality.id;
-    console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'locality_processing_started',runId,localityId:locality.id,localityName:locality.name,memory:memory()}));
+    const storedProperties=parseJsonl(await readExistingBlobFromTree(entries,base+'/properties.jsonl')||'');
+    const manifestBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/manifest.json')||'{}');
+    const documentExtractionState={...(manifestBefore.processing?.documentExtraction||{})};
+    let extractionStateChanged=false,skippedUnchangedDocuments=0;
+    console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'locality_processing_started',runId,localityId:locality.id,localityName:locality.name,savedCardsLoaded:storedProperties.length,memory:memory()}));
     const storedDocs=parseJsonl(await readExistingBlobFromTree(entries,base+'/documents.jsonl')||'');
     const docs:any[]=[];const removedDocs:any[]=[];const manualReviewSourceIds=new Set<string>();const extractedTextByDocumentId=new Map<string,string>();
     for(const doc of storedDocs){
@@ -802,17 +814,24 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     }
     const manualDocs=await readManualUploadDocuments(locality.id);
     const allDocs=[...docs,...manualDocs];
-    const storedProperties=parseJsonl(await readExistingBlobFromTree(entries,base+'/properties.jsonl')||'');
     console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'locality_archive_loaded',runId,localityId:locality.id,sourceDocuments:storedDocs.length,retainedDocuments:docs.length,removedDocuments:removedDocs.length,manualDocuments:manualDocs.length,properties:storedProperties.length,documentTextChars:docs.reduce((sum:number,doc:any)=>sum+String(doc.extractedText||'').length,0),memory:memory()}));
     const properties=storedProperties.filter((item:any)=>isValidCurrentTourismPropertyRecord(item,locality.id));
     const byId=new Map<string,any>(properties.map((item:any)=>[String(item.propertyId),item]));
     let extracted=0,added=0,updated=0,deduplicated=0;
     for(const doc of allDocs){
       if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds|owner_supplied_public_exports/.test(String(doc.sourceFamily||'')))continue;
-      let text=String(doc.extractedText||extractedTextByDocumentId.get(String(doc.documentId||''))||'');
+      const documentId=String(doc.documentId||doc.sourceId||'');
+      const knownTextSha=String(doc.textSha256||doc.sha256||'');
+      const priorExtraction=documentExtractionState[documentId];
+      if(priorExtraction?.parserVersion===PROPERTY_EXTRACTION_PARSER_VERSION&&knownTextSha&&priorExtraction.textSha256===knownTextSha){skippedUnchangedDocuments++;continue;}
+      let text=String(doc.extractedText||extractedTextByDocumentId.get(documentId)||'');
       if(!text&&doc.textPath)text=await readExistingBlobFromTree(entries,String(doc.textPath)).catch(()=> '');
       if(!text)continue;
+      const textSha256=knownTextSha||createHash('sha256').update(text).digest('hex');
+      if(priorExtraction?.parserVersion===PROPERTY_EXTRACTION_PARSER_VERSION&&priorExtraction.textSha256===textSha256){skippedUnchangedDocuments++;continue;}
       const documentCandidates=extractArchivedRentalCandidates(doc,locality,text,now);
+      documentExtractionState[documentId]={parserVersion:PROPERTY_EXTRACTION_PARSER_VERSION,textSha256,candidateCount:documentCandidates.length,processedAt:now};
+      extractionStateChanged=true;
       console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'document_extraction_completed',runId,localityId:locality.id,documentId:doc.documentId||null,sourceId:doc.sourceId||null,sourceFamily:doc.sourceFamily||'unknown',title:String(doc.title||'').slice(0,180),textChars:text.length,pageCount:Number(doc.pageCount||0),candidateCount:documentCandidates.length,extractionMethod:'scheduled_archive_catalogue_parser'}));
       for(const candidate of documentCandidates){
         extracted++;
@@ -886,11 +905,10 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     const retainedDocSourceIds=new Set(docs.map((doc:any)=>String(doc.sourceId||'')));
     const sourceIsJunk=(row:any)=>!manualReviewSourceIds.has(String(row.sourceId||''))&&(isArchiveJunkTitle(String(row.name||''))||isArchiveSearchListingUrl(row.canonicalUrl||row.url)||isIrrelevantCurrentTourismSource(String(row.sourceFamily||''),String(row.name||''),String(row.canonicalUrl||row.url||''))||isOutsideArchivePeriod(locality.id,[row.name,row.period,archiveUrlEvidence(row.canonicalUrl||row.url)].join(' '))||(!hasLocalitySignal(locality.id,[row.name,archiveUrlEvidence(row.canonicalUrl||row.url),row.period,row.discoveredFrom].join(' '))&&!retainedDocSourceIds.has(String(row.sourceId||''))));
     const removedSearchSources=rowsBefore.filter(sourceIsJunk).length;
-    const manifestBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/manifest.json')||'{}');
     const expectedOwnerSources=manualDocs.filter((doc:any)=>doc.sourceFamily==='owner_supplied_public_exports').length;
     const currentOwnerFamily=(manifestBefore.sourceFamilies||[]).find((family:any)=>family.id==='owner_supplied_public_exports');
     const existingFamilyIds=new Set((manifestBefore.sourceFamilies||[]).map((family:any)=>String(family.id)));const needsManifestRefresh=manifestBefore.localityId!==locality.id||manifestBefore.localityName!==locality.name||!manifestBefore.researchPeriod||!Array.isArray(manifestBefore.sourceFamilies)||ARCHIVE_SOURCE_FAMILIES.some(([family])=>!existingFamilyIds.has(family))||Number(manifestBefore.totals?.sources??-1)!==rowsBefore.length-removedSearchSources+manualDocs.length||Number(manifestBefore.totals?.documents??-1)!==docs.length||Number(manifestBefore.totals?.propertyRecords??-1)!==byId.size||Number(manifestBefore.processing?.manualDocuments??-1)!==manualDocs.length||Number(currentOwnerFamily?.sourceCount||0)!==expectedOwnerSources;
-    if(added||updated||deduplicated||removedDocs.length||removedSearchSources||needsManifestRefresh){
+    if(added||updated||deduplicated||removedDocs.length||removedSearchSources||needsManifestRefresh||extractionStateChanged){
       const rows=rowsBefore.map((row:any)=>manualReviewSourceIds.has(String(row.sourceId||''))?{...row,status:'manual_review',manualReviewReason:'EPERIODICA_FULLTEXT_OR_OCR_REQUIRED'}:row);
       for(const row of inventory.records||[])if(manualReviewSourceIds.has(String(row.sourceId||''))){row.fullCaptureStatus='manual_review';row.manualReviewReason='EPERIODICA_FULLTEXT_OR_OCR_REQUIRED';}
       const removedIds=new Set(removedDocs.map((doc:any)=>String(doc.sourceId||'')));
@@ -912,7 +930,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
       manifest.totals={...(manifest.totals||{}),sources:sourceRowsForManifest.length+manualDocs.length,documents:docs.length,pages:docs.reduce((n:number,d:any)=>n+Number(d.pageCount||0),0),propertyRecords:finalProperties.length};
       manifest.sourceFamilies=(manifest.sourceFamilies||[]).map((family:any)=>{const sourceCount=sourceRowsForManifest.filter((row:any)=>row.sourceFamily===family.id).length+manualDocs.filter((doc:any)=>doc.sourceFamily===family.id).length;const documentCount=docs.filter((doc:any)=>doc.sourceFamily===family.id).length+manualDocs.filter((doc:any)=>doc.sourceFamily===family.id).length;return {...family,sourceCount,documentCount,...(family.id==='owner_supplied_public_exports'?{status:sourceCount?'partially_collected':'not_started'}:{})};});
       if(!manifest.sourceFamilies.some((family:any)=>family.id==='owner_supplied_public_exports'))manifest.sourceFamilies.push({id:'owner_supplied_public_exports',label:'Owner-supplied permitted public-source exports',priority:5,status:manualDocs.length?'partially_collected':'not_started',sourceCount:manualDocs.length,documentCount:manualDocs.length});
-      manifest.processing={lastProcessedAt:now,documentsScanned:allDocs.length,extractedCandidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,removedJunkDocuments:removedDocs.length,manualDocuments:manualDocs.length,reviewRequired:finalProperties.filter((item:any)=>item.status==='needs_review').length};
+      manifest.processing={...(manifestBefore.processing||{}),lastProcessedAt:now,documentsScanned:allDocs.length,extractedCandidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,removedJunkDocuments:removedDocs.length,manualDocuments:manualDocs.length,reviewRequired:finalProperties.filter((item:any)=>item.status==='needs_review').length,documentExtraction:documentExtractionState};
       manifest.updatedAt=now;updates[base+'/manifest.json']=JSON.stringify(manifest,null,2)+'\n';
     }
     const manifestPath=base+'/manifest.json';
@@ -933,7 +951,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     }
     byLocality[locality.id]={documents:docs.length+manualDocs.length,existingCards:properties.length,candidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,totalCards:byId.size};
     propertyProcessingCursorLocality=locality.id;
-    console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'locality_processing_completed',runId,localityId:locality.id,...byLocality[locality.id],durationMs:Date.now()-localityStarted,memory:memory()}));
+    console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'locality_processing_completed',runId,localityId:locality.id,...byLocality[locality.id],skippedUnchangedDocuments,extractionStateChanged,durationMs:Date.now()-localityStarted,memory:memory()}));
   }
   const changedPaths=Object.keys(updates);
   if(!changedPaths.length){

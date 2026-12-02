@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, selectPropertyProcessingBatch, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, selectPropertyProcessingBatch, selectNextDiscoveryLocality, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 
 test('archive collector skips retry cooldown records without starving configured localities',()=>{
@@ -518,4 +518,34 @@ test('P132.31 property processing selects a bounded round-robin locality batch',
  assert.equal(wrap[0].id,localities[0].id);
  assert.equal(selectPropertyProcessingBatch(localities,'',3).length,3);
  assert.deepEqual(selectPropertyProcessingBatch([], '', 1),[]);
+});
+
+
+test('P132.32 discovery rotates one locality per cycle without restarting at the first locality',()=>{
+ const targets=ARCHIVE_LOCALITIES.slice(0,4).map(item=>({id:item.id}));
+ assert.equal(selectNextDiscoveryLocality(targets,'')?.id,targets[0].id);
+ assert.equal(selectNextDiscoveryLocality(targets,targets[0].id)?.id,targets[1].id);
+ assert.equal(selectNextDiscoveryLocality(targets,targets[1].id)?.id,targets[2].id);
+ assert.equal(selectNextDiscoveryLocality(targets,targets[3].id)?.id,targets[0].id);
+ assert.equal(selectNextDiscoveryLocality([],' '),null);
+});
+test('P132.32 discovery cursors advance across empty pages and Wayback probes are cooled down',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
+ assert.match(collector,/nextPage:page>=3\?1:page\+1/);
+ assert.match(collector,/lastWaybackProbedAt.*24\*60\*60_000/);
+ assert.match(collector,/selectNextDiscoveryLocality\(targets,cursor\)/);
+ assert.doesNotMatch(collector,/length:Math\.min\(3,targets\.length\)/);
+});
+test('P132.32 unchanged archive documents are not re-parsed and saved cards load before extraction',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
+ const cards=collector.indexOf("const storedProperties=parseJsonl(await readExistingBlobFromTree(entries,base+'/properties.jsonl')");
+ const docs=collector.indexOf("const storedDocs=parseJsonl(await readExistingBlobFromTree(entries,base+'/documents.jsonl')");
+ assert.ok(cards>=0&&docs>cards);
+ assert.match(collector,/priorExtraction\?\.parserVersion===PROPERTY_EXTRACTION_PARSER_VERSION/);
+ assert.match(collector,/documentExtraction:documentExtractionState/);
+ assert.match(collector,/skippedUnchangedDocuments/);
+ assert.match(collector,/const ARCHIVE_BATCH_SIZE = 2/);
+ assert.match(collector,/const ARCHIVE_BATCH_BUDGET_MS = 150_000/);
 });

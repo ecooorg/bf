@@ -1,5 +1,18 @@
 # BiForge — Changelog
 
+## 2026-12-02 — P132.32 — resume ImmoGR locality discovery and skip unchanged documents
+
+### Change record
+
+Saved locality cards now load first and persist across searches; collection resumes from saved provider cursors and adds only new source evidence. Acquisition and extraction budgets are bounded to reduce GitHub and Render load.
+
+### Technical record
+
+- **CHANGE:** One locality is probed per discovery cycle; provider page cursors advance even on empty pages, known source URLs are deduplicated, and Wayback CDX is limited to once per locality per 24 hours.
+- **CHANGE:** Capture is capped at two sources / 150 seconds per KeepAlive cycle; property processing remains one locality per 10-minute cycle.
+- **CHANGE:** Persist document extraction checkpoints by parser version and text SHA-256; unchanged documents are skipped without re-download/re-parse, while new evidence merges into saved cards.
+- **TEST:** Added regression coverage for discovery rotation, cursor progression, saved-card-first loading and extraction checkpoints. CI/deploy verification: PENDING.
+
 ## 2026-12-02 — P132.31 — bound ImmoGR memory and add end-to-end diagnostics
 
 ### Change record

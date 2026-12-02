@@ -258,3 +258,13 @@ Every residential home in the locality that has ever been rented, short-term or 
 6. Historical saved-card registers and failed-run snapshots are not promoted automatically into the archive. Every imported record must have source provenance and pass locality/unit/evidence validation.
 7. Simple Direct, Expert and Project Mode are out of scope and must remain behaviorally unchanged.
 8. The initial Tschiertschen archive manifest is an empty inventory workspace (2006–2026), not a claim that source collection is complete or that no properties exist.
+
+
+## 18. Incremental archive and processing contract (Owner, 2026-12-02)
+
+1. For every locality, load and return existing saved property records from `properties.jsonl` first. These records remain visible while archive collection continues separately; do not clear or rebuild a locality's saved cards when a new search is requested.
+2. The button is a deterministic local archive query only. It may match saved cards and show additional source-document matches already present in the archive, but it must not start external search or treat an existing card as a new discovery seed.
+3. Collection resumes from persisted locality and provider cursors in the GitHub `main` inventory. Discovery handles one locality per collector cycle; catalogue page cursors advance even when a page contains no new leads. Previously recorded URLs are excluded from new queue admission. Wayback CDX is re-probed no more than once per locality per 24 hours.
+4. The collector captures at most two pending sources per KeepAlive cycle and uses a 150-second work budget. Property extraction handles one locality per 10-minute processing cycle. Keep the GitHub text cache byte-bounded and never load all locality archives into one process heap.
+5. Property extraction checkpoints each document by parser version and extracted-text SHA-256. If neither changes, skip downloading/re-parsing that document; existing property cards may still receive new evidence from genuinely new or changed documents. Increment the parser version only when a deliberate full reprocessing is required.
+6. New evidence merges into existing property identity. Do not duplicate a property merely because another source or catalogue entry was discovered. Keep all archive writes on GitHub `main` with non-force ref updates.

@@ -82,3 +82,11 @@ The production archive collector and property-card processor emit structured JSO
 Property-card processing is round-robin and bounded to one locality per cycle. It must not parse all 45 locality document/property archives into one Node.js heap at once. The raw GitHub text cache is bounded by both entry count and total bytes and excludes large blobs. Locality selection advances in-process between cycles; a process restart may restart the round-robin cursor without losing archive data or processing eligibility.
 
 Diagnostic counts distinguish source documents, extracted candidates, saved property records, evidence, rental episodes, owner-role attribution, and public contacts. A candidate is not a verified property or an owner record. Render memory and run diagnostics are operational evidence, not proof of complete archive coverage.
+
+
+## 10. Incremental discovery and extraction budgets (2026-12-02)
+
+- The locality search reads saved `properties.jsonl` records before document matching. It does not clear cards or invoke external search.
+- The collector rotates one locality per discovery cycle, persists provider cursors even when a page contains no new leads, and deduplicates against the saved source inventory. Wayback CDX has a 24-hour per-locality cooldown.
+- Each KeepAlive collection cycle captures at most two sources within 150 seconds. Property processing remains one locality per 10-minute cycle.
+- A document extraction checkpoint records parser version, text SHA-256 and candidate count. Unchanged documents are skipped without re-downloading or parsing their text; only new or changed evidence is processed. Existing property records are loaded first and merged rather than rebuilt.
