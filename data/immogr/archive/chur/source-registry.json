@@ -2567,6 +2567,18 @@
       "lastCheckedAt": "2026-12-02T08:23:31.357Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5f3bee7cef474d8c",
+      "localityId": "chur",
+      "name": "in Graubünden. Sonderausstellung, Chur , Rätisches Museum, 23.03.2018-09.09.2018. 1er Salon du vinyle",
+      "canonicalUrl": "https://www.e-periodica.ch/view/ran-001/2018/105/44",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:34:44.262Z",
+      "lastCheckedAt": "2026-12-02T10:34:44.262Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
