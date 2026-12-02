@@ -3475,6 +3475,18 @@
       "lastCheckedAt": "2026-12-02T00:32:06.379Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c0281c9795cfed63",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1011, Ed. 1976 : Beggingen (1979)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991072111549705501/HierarchyTree?recordID=991072111549705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:32:45.075Z",
+      "lastCheckedAt": "2026-12-02T00:32:45.075Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
