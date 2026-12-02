@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-02T09:52:25.884Z",
+  "updatedAt": "2026-12-02T10:00:21.153Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -153,7 +153,7 @@
       "common_crawl"
     ],
     "notes": [
-      "Automated source-only collection is in progress; property extraction is disabled."
+      "Dated residential accommodation entries are extracted into needs_review candidates; hotel/group accommodation and pre-period records are not residential property cards."
     ]
   }
 }
