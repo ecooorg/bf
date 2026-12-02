@@ -2207,6 +2207,18 @@
       "lastCheckedAt": "2026-12-02T00:05:43.475Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d079ed24947d60c1",
+      "localityId": "passugg",
+      "name": "Über swisscollections",
+      "canonicalUrl": "https://swisscollections.ch/About",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:06:29.872Z",
+      "lastCheckedAt": "2026-12-02T00:06:29.872Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
