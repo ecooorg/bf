@@ -12467,6 +12467,279 @@
       "finalUrl": "https://swisscollections.ch/Record/991062654079705501?sid=268728594",
       "captureReason": null,
       "capturedAt": "2026-12-02T18:19:15.882Z"
+    },
+    {
+      "recordId": "src-85d746b3647e69f1",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Praden: Gegenwart und Vergangenheit am Churwaldner Berg",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1987/29/147",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Praden%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-9beba2a93ddc7343",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Praden: /view/bjb-002/1987/29/149",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1987/29/149",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Praden%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-16e7168249d57500",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Praden: /view/bjb-002/1987/29/150",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1987/29/150",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Praden%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-1ca452c3a848f45f",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Praden: Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:10 500 und 1:14 000 ; E 9°34'-E 9°43'/N 46°51'-N 46°45' Zürich, ZB, Kartensammlung , 16 Jh 09: 45",
+      "url": "https://swisscollections.ch/Record/991062654079705501?sid=268728789",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Praden%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-9b60ef7c791d02bf",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Praden: Arosa, Langwies, Peist, Molinis, St. Peter, Pagig, Lüen, Castiel, Calfreisen, Praden, Tschiertschen : Ortsplan 2005 2 Pläne und 4 Vogelschaukarten auf 1 Bl. [Ca. 1:10 750 und ca. 1:14 100] ; E 9°34'-E 9°42'/N 46°51'-N 46°46' Zürich, ZB, Kartensammlung , 16 Jh 09: 20",
+      "url": "https://swisscollections.ch/Record/991063682719705501?sid=268728789",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Praden%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f6bb016bdf330d02",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Praden: Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz 2024 1 Karte 1:25 000 ; E 9°32'01\"-E 9°46'02\"/N 46°52'40\"-N 46°45'56\" Luzern, ZHB , RK 30226 2024 Bern, UB Geografie , GIUB TK 1196 Solothurn, Zentralbibliothek , ZBS FH G 29/1196 Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1196 Ed 2024 Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1196:2024 ( Plano )",
+      "url": "https://swisscollections.ch/Record/991171889617505501?sid=268728789",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Praden%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5d836c7ce4075fed",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Passugg: Band 27 (1985)",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/195",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Passugg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-11e45951536ea11b",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Passugg: /view/bjb-002/1985/27/198",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/198",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Passugg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a5ee0b82f303238b",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Passugg: /view/bjb-002/1985/27/200",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/200",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Passugg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-be6cab8139b83ddf",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Passugg: Exkursionskarte von Passugg und Umgebung R. Wildberger ; Hofer & Co 1918 1 Karte 1:20 000 Zürich, ZB, Kartensammlung , 16 Jh 07: 12 Expl 2 Zürich, ZB, Kartensammlung , 16 Jh 07: 12",
+      "url": "https://swisscollections.ch/Record/991082545399705501?sid=268728788",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-7b12dc84217f31cd",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Passugg: Die Heilquellen von Passugg bei Chur von Dr. Ad. v. Planta-Reichenau 1867 Chur : Druck der Offizin von J.A. Pradella Zürich, ZB, Alte Drucke und Rara , Md L 493 Zürich, ZB, Alte Drucke und Rara , Md U 218: a , _",
+      "url": "https://swisscollections.ch/Record/991114874039705501?sid=268728788",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-abc219f8890baeea",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Passugg: [Allegra Passugger Heilquellen AG - Churwalden/Passugg] [Dokumentensammlung] 1929- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I F 324",
+      "url": "https://swisscollections.ch/Record/991131832659705501?sid=268728788",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-76c39af39fb063cd",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Chur: Naturforschende Gesellschaft Graubündens in Chur",
+      "url": "https://www.e-periodica.ch/view/sng-007/1983/163/168",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Chur%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-ee7ca71533c8a78c",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Chur: /view/sng-007/1983/163/169",
+      "url": "https://www.e-periodica.ch/view/sng-007/1983/163/169",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Chur%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e01c3d4ec4741178",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Chur: Naturforschende Gesellschaft Graubündens in Chur",
+      "url": "https://www.e-periodica.ch/view/sng-007/1984/164/175",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Chur%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d2fc57a37cf5a261",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Chur: [Staatsarchiv des Kantons Graubünden - Chur] [Dokumentensammlung] 1961- Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 599",
+      "url": "https://swisscollections.ch/Record/991040080869705501?sid=268728787",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-522249b1d3d89362",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Chur: Rekursschrift gegen das Gesetz betreffend Ausgabe von Banknoten in Graubünden, 1877/78, (An den h. Bundesrath der schweiz. Eidgenossenschaft [gerichtet durch den] Verwaltungsrath der) Bank für Graubünden in Chur. 1878 Chur : Gengel Aarau, Aargauer Kantonsbibliothek , AKB BrQ 36/1",
+      "url": "https://swisscollections.ch/Record/991171257555905501?sid=268728787",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-0cf25f9d163593cd",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Chur: Staatskalender Graubünden : = Annuario del Cantone dei Grigioni = Annuari dal Chantun Grischun Chur : Staatskanzlei Luzern, ZHB , F2.208.sa:1838 , 1838 Luzern, ZHB , F2.208.sa:1839 , 1839 Luzern, ZHB , F2.208.sa:1901 , 1901 Luzern, ZHB , F2.208.sa:1819 , 1819 Luzern, ZHB , F2.208.sa:1902 , 1902 Luzern, ZHB , 821.8:1772 , 1772 Luzern, ZHB , 821.8:1812 , 1812 Luzern, ZHB , 821.8:1781 , 1781 Luzern, ",
+      "url": "https://swisscollections.ch/Record/991013486969705501?sid=268728787",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-538048543f78fafe",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Blatt XIV. Altorf-Chur. G.H. Dufour direxit. Ann. 1859. Mullhaupt sculpsit. Stempelmann scripsit. H. Koegel, imp. (to accompay) Topographische Karte der Schweiz ... G. H. Dufour. 1833-1863.",
+      "url": "https://archive.org/details/dr_blatt-xiv-altorf-chur-gh-dufour-direxit-ann-1859-mullhaupt-sculpsit-13220015",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-91c48124960bfdba",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Jochstrasse 15, 7000 Chur, Switzerland - Bells of the St. Martin Church Chur",
+      "url": "https://archive.org/details/aporee_64716_74705",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-e1e2b5d7a72c3943",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Rätier - Act on Impulse (2010)",
+      "url": "https://archive.org/details/ratier-actonimpulse-2010",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12510,32 +12783,32 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:29:46.366Z",
-      "leadsAdded": 7,
+      "lastProbedAt": "2026-12-02T18:22:25.971Z",
+      "leadsAdded": 16,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
-        "e_periodica": "http_503",
+        "wayback": "http_503",
+        "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "leads_added",
-        "openalex": "leads_added"
+        "openalex": "http_401"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "http_503"
         ],
         [
-          "e_periodica",
-          "http_503"
+          "openalex",
+          "http_401"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
-      "openAlexCursor": "Ils4LjYyOTkzMDUsIDE2MzExNDU2MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMzIwMDgyMTc4NiddIg==",
-      "openAlexPages": 1
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "araschgen",
@@ -12899,29 +13172,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:29:46.366Z",
-      "leadsAdded": 3,
+      "lastProbedAt": "2026-12-02T18:22:25.971Z",
+      "leadsAdded": 9,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
-        "e_periodica": "http_503",
+        "wayback": "http_503",
+        "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "http_503"
         ],
         [
-          "e_periodica",
-          "http_503"
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -12938,29 +13211,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:29:46.366Z",
-      "leadsAdded": 3,
+      "lastProbedAt": "2026-12-02T18:22:25.971Z",
+      "leadsAdded": 9,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
-        "e_periodica": "http_503",
+        "wayback": "http_503",
+        "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "http_503"
         ],
         [
-          "e_periodica",
-          "http_503"
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -14262,6 +14535,6 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "tschiertschen",
-  "lastDiscoveryAt": "2026-12-02T18:19:01.483Z"
+  "discoveryCursorLocality": "chur",
+  "lastDiscoveryAt": "2026-12-02T18:22:25.971Z"
 }
