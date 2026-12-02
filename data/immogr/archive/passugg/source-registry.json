@@ -1295,6 +1295,18 @@
       "lastCheckedAt": "2026-12-02T11:41:48.507Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-63d693143085b577",
+      "localityId": "passugg",
+      "name": "Artikel Tagung Aula Uni Zürich : gleiche Chancen auf dem Bildungsweg Rüegg, Susanne; Hess-Klein, Caroline; Rüdishüli, Bernhard",
+      "canonicalUrl": "https://www.e-periodica.ch/view/son-006/2006/100/31",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T11:41:59.114Z",
+      "lastCheckedAt": "2026-12-02T11:41:59.114Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
