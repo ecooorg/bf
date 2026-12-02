@@ -2435,6 +2435,18 @@
       "lastCheckedAt": "2026-12-02T00:26:27.670Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f507aa5b85ad73ef",
+      "localityId": "passugg",
+      "name": "6 : Schéma uniforme pour la désignation des locaux dans les plans d'inventaire: Positions supplément...",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522956805501/HierarchyTree?recordID=991170522956805501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:27:08.972Z",
+      "lastCheckedAt": "2026-12-02T00:27:08.972Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
