@@ -5599,6 +5599,18 @@
       "lastCheckedAt": "2026-12-02T03:00:51.371Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fb2bd3c563f19e74",
+      "localityId": "tschiertschen",
+      "name": "Kapitel 8",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Chapter&f:author=Saulle%20Hippenmeyer,%20Immacolata",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T03:01:46.882Z",
+      "lastCheckedAt": "2026-12-02T03:01:46.882Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
