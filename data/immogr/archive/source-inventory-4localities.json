@@ -11294,11 +11294,17 @@
       "title": "OpenAlex scholarly record for Laax: Digital omvandling av en skidort: En fallstudie",
       "url": "https://openalex.org/W7113327082",
       "period": "Scholarly catalogue record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://api.openalex.org/works?search=Laax%20Graub%C3%BCnden%20Switzerland%20accommodation%20history&per-page=20&cursor=*",
-      "sourceType": "public_scholarly_catalogue_record"
+      "sourceType": "public_scholarly_catalogue_record",
+      "sourceId": "src-fc3e188be61a826b",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:57:52.448Z",
+      "finalUrl": "https://openalex.org/works/W7113327082",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:57:52.448Z"
     },
     {
       "recordId": "src-4cf16e76add82b3b",
@@ -12084,7 +12090,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "laax",
-  "lastCollectionAt": "2026-12-02T17:57:46.247Z",
+  "lastCollectionAt": "2026-12-02T17:57:52.448Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

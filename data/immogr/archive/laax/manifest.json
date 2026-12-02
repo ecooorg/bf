@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-02T17:57:46.247Z",
+  "updatedAt": "2026-12-02T17:57:52.448Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -129,8 +129,8 @@
       "label": "OpenAlex scholarly catalogue discovery",
       "priority": 3,
       "status": "not_started",
-      "sourceCount": 0,
-      "documentCount": 0
+      "sourceCount": 1,
+      "documentCount": 1
     },
     {
       "id": "commons_image_discovery",
@@ -230,8 +230,8 @@
     }
   ],
   "totals": {
-    "sources": 5,
-    "documents": 5,
+    "sources": 6,
+    "documents": 6,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0

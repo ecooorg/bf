@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-02T17:57:46.247Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fc3e188be61a826b",
+      "localityId": "laax",
+      "name": "OpenAlex scholarly record for Laax: Digital omvandling av en skidort: En fallstudie",
+      "canonicalUrl": "https://openalex.org/W7113327082",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-02T17:57:52.448Z",
+      "lastCheckedAt": "2026-12-02T17:57:52.448Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
