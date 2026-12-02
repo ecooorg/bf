@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-bd5ad349eef99dfa",
+      "localityId": "thusis",
+      "name": "Official municipality portal: Thusis",
+      "canonicalUrl": "https://www.thusis.ch/",
+      "canonicalDomain": "www.thusis.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:52:12.742Z",
+      "lastCheckedAt": "2026-12-02T16:52:12.742Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
