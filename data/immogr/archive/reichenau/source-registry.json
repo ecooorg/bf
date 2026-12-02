@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-02T19:06:09.707Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e9a10d4a3a02bc87",
+      "localityId": "reichenau",
+      "name": "SwissCollections record for Reichenau: Prospekt, nach welchem die Herrschaft von Reichenau und Damins schon seit dem 2ten Aprill des Jahrs 1793 eine Erziehungs- und Schul-Anstalt in ihrem Schlosse Reichenau, in der Republik Graubünden eröfnet ... hat [1795?] [Erscheinungsort nicht ermittelbar] : [Verlag nicht ermittelbar] Basel, Universitätsbibliothek , UBH Falk 2949:10",
+      "canonicalUrl": "https://swisscollections.ch/Record/991095237759705501?sid=268730728",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T19:06:16.113Z",
+      "lastCheckedAt": "2026-12-02T19:06:16.113Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
