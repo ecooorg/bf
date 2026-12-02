@@ -363,7 +363,15 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
         if(!match){byId.set(candidate.propertyId,candidate);added++;continue;}
         const evidence=[...(match.evidence||[])];let changed=false;
         for(const item of candidate.evidence||[])if(!evidence.some((other:any)=>other.documentId===item.documentId&&other.entry===item.entry&&other.url===item.url)){evidence.push(item);changed=true;}
-        if(changed){byId.set(String(match.propertyId),{...match,evidence,status:['verified','cross_checked_historical_current'].includes(match.status)?match.status:'needs_review',updatedAt:now});updated++;}
+        const rentalEpisodes=[...(match.rentalEpisodes||[])];
+        for(const incoming of candidate.rentalEpisodes||[]){
+          const current=rentalEpisodes.find((episode:any)=>String(episode.from||'')===String(incoming.from||''));
+          if(!current){rentalEpisodes.push(incoming);changed=true;continue;}
+          const ids=[...(current.evidenceIds||[])];
+          for(const evidenceId of incoming.evidenceIds||[])if(!ids.includes(evidenceId)){ids.push(evidenceId);changed=true;}
+          if(ids.length)current.evidenceIds=ids;
+        }
+        if(changed){byId.set(String(match.propertyId),{...match,evidence,rentalEpisodes,status:['verified','cross_checked_historical_current'].includes(match.status)?match.status:'needs_review',updatedAt:now});updated++;}
       }
     }
     if(added||updated){
