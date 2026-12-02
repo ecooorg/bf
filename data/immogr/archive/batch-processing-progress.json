@@ -28,9 +28,10 @@
     "untervaz",
     "zizers",
     "cazis",
-    "domleschg"
+    "domleschg",
+    "flasch"
   ],
-  "currentLocality": "flasch",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -290,8 +291,18 @@
       "processedLocalities": [
         "domleschg"
       ]
+    },
+    {
+      "localityId": "flasch",
+      "status": "completed",
+      "commitSha": "941ac9d27014d1235ef71e9aadbf756e5725313f",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "flasch"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:36:27.241Z"
+  "updatedAt": "2026-12-02T21:36:32.673Z"
 }
