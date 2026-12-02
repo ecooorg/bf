@@ -2435,6 +2435,18 @@
       "lastCheckedAt": "2026-12-02T01:31:53.280Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3ac9886045a02b37",
+      "localityId": "chur",
+      "name": "Staatssekretariat für Wirtschaft 28’234",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:32:47.481Z",
+      "lastCheckedAt": "2026-12-02T01:32:47.481Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
