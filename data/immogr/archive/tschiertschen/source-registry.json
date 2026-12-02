@@ -7687,6 +7687,18 @@
       "lastCheckedAt": "2026-12-02T10:17:58.915Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-449cef60a74f538e",
+      "localityId": "tschiertschen",
+      "name": "1899 : Stiftungsurkunde der \"ewigen Mess\" zu Tschiertschen vom Jahre 1488 (1899)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991103690689705501/HierarchyTree?recordID=991103690689705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T10:20:16.296Z",
+      "lastCheckedAt": "2026-12-02T10:20:16.296Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
