@@ -5207,6 +5207,18 @@
       "lastCheckedAt": "2026-12-02T03:45:16.373Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-42f091b78e16d006",
+      "localityId": "passugg",
+      "name": "Nachruf 14",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=arts,%20architecture&f:type=Obituary",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:46:09.972Z",
+      "lastCheckedAt": "2026-12-02T03:46:09.972Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
