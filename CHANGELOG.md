@@ -1,3 +1,7 @@
+## C132 — P132.11: catalogue entry qualification correction (2026-12-02)
+- Recognize numbered accommodation-catalogue entries as rental candidates even when OCR text omits a rental keyword on the individual row; retain review-required status and evidence provenance.
+- Synchronize package metadata to 132.11.
+
 ## C132 — P132.10: scheduled historical rental-card extraction (2026-12-02)
 - Add an idempotent local-archive processor for all four ImmoGR localities. It extracts conservative, evidence-linked rental candidates from archived accommodation catalogues, preserves existing property cards, and records per-locality processing coverage.
 - Schedule processing every 10 minutes through GitHub Actions; archive acquisition remains an independent process. Generated candidates are explicitly marked for review.
