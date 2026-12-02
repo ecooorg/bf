@@ -2459,6 +2459,18 @@
       "lastCheckedAt": "2026-12-02T18:22:50.882Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-538048543f78fafe",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Blatt XIV. Altorf-Chur. G.H. Dufour direxit. Ann. 1859. Mullhaupt sculpsit. Stempelmann scripsit. H. Koegel, imp. (to accompay) Topographische Karte der Schweiz ... G. H. Dufour. 1833-1863.",
+      "canonicalUrl": "https://archive.org/details/dr_blatt-xiv-altorf-chur-gh-dufour-direxit-ann-1859-mullhaupt-sculpsit-13220015",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T18:23:25.085Z",
+      "lastCheckedAt": "2026-12-02T18:23:25.085Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

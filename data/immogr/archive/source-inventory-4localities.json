@@ -12563,11 +12563,17 @@
       "title": "Internet Archive record for Chur: Blatt XIV. Altorf-Chur. G.H. Dufour direxit. Ann. 1859. Mullhaupt sculpsit. Stempelmann scripsit. H. Koegel, imp. (to accompay) Topographische Karte der Schweiz ... G. H. Dufour. 1833-1863.",
       "url": "https://archive.org/details/dr_blatt-xiv-altorf-chur-gh-dufour-direxit-ann-1859-mullhaupt-sculpsit-13220015",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-538048543f78fafe",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T18:23:25.085Z",
+      "finalUrl": "https://archive.org/details/dr_blatt-xiv-altorf-chur-gh-dufour-direxit-ann-1859-mullhaupt-sculpsit-13220015",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T18:23:25.085Z"
     },
     {
       "recordId": "src-91c48124960bfdba",
@@ -12621,8 +12627,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T18:23:15.284Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T18:23:25.085Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
