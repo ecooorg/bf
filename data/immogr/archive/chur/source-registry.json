@@ -1691,6 +1691,18 @@
       "lastCheckedAt": "2026-12-02T00:06:40.490Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-af9787a144d41afe",
+      "localityId": "chur",
+      "name": "Information für Menschen mit Sehbehinderung",
+      "canonicalUrl": "https://www.chur.ch/index.php/infosehbehinderung",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:07:32.976Z",
+      "lastCheckedAt": "2026-12-02T00:07:32.976Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
