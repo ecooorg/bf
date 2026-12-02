@@ -5255,6 +5255,18 @@
       "lastCheckedAt": "2026-12-02T06:48:31.064Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6507a14d087b1ac4",
+      "localityId": "chur",
+      "name": "Lehrpersonen Graubünden 6’264",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:editor=Lehrpersonen%20Graub%C3%BCnden&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:52:56.774Z",
+      "lastCheckedAt": "2026-12-02T06:52:56.774Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
