@@ -6763,6 +6763,18 @@
       "lastCheckedAt": "2026-12-02T04:49:51.471Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c85f53ecd53743d6",
+      "localityId": "tschiertschen",
+      "name": "Artikel 154",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=social%20sciences&f:type=Article",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T04:50:45.777Z",
+      "lastCheckedAt": "2026-12-02T04:50:45.777Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
