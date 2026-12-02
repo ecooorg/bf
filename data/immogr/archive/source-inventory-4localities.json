@@ -29903,10 +29903,15 @@
       "title": "Bulletin de la Société botanique de Genève New Last added 29.06.2026 1923-1951",
       "url": "https://www.e-periodica.ch/journals/sau-002",
       "period": "Discovered as a linked public archive/document from English",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=en"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=en",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:33:12.903Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/sau-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:33:12.903Z"
     },
     {
       "recordId": "src-85f6489d05ffb0a9",
@@ -211676,6 +211681,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=editor&page=10"
+    },
+    {
+      "recordId": "src-8052785bacb1a121",
+      "sourceId": "src-8052785bacb1a121",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/sau-002?lang=de",
+      "period": "Discovered as a linked public archive/document from Bulletin de la Société botanique de Genève New Last added 29.06.2026 1923-1951",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sau-002"
+    },
+    {
+      "recordId": "src-1661379aec9bab0b",
+      "sourceId": "src-1661379aec9bab0b",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/sau-002?lang=fr",
+      "period": "Discovered as a linked public archive/document from Bulletin de la Société botanique de Genève New Last added 29.06.2026 1923-1951",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sau-002"
+    },
+    {
+      "recordId": "src-ca30a407d1cc314e",
+      "sourceId": "src-ca30a407d1cc314e",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/sau-002?lang=en",
+      "period": "Discovered as a linked public archive/document from Bulletin de la Société botanique de Genève New Last added 29.06.2026 1923-1951",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sau-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -211696,7 +211740,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:32:57.196Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:33:12.903Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
