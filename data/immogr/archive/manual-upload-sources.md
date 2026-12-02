@@ -10,10 +10,10 @@ This is a retrieval list, not a claim that the linked brochures are complete for
 
 ## Praden
 
-- Kurhaus Praden official accommodation profile (26-person group accommodation; current rooms/facilities): https://www.tschiertschen.ch/de/uebersicht-unterkuenfte/kurhaus-praden
+- Kurhaus Praden official profile (26-person group accommodation; context only, not a residential-unit candidate): https://www.tschiertschen.ch/de/uebersicht-unterkuenfte/kurhaus-praden
 - Official Tschiertschen-Praden brochures page (request separate historic Praden accommodation/gastgeber lists for 2006–2026): https://www.tschiertschen.ch/de/service/information/broschueren
 - Tourism-office contact for historical editions: https://www.tschiertschen.ch/de/service/ueber-uns/kontakt
-- Owner upload filename example: `praden_2025_kurhaus_praden.pdf`
+- Owner upload filename example: `praden_2025_ferienwohnungen.pdf` (request the actual private Ferienwohnung/Ferienhaus directory; do not use the Kurhaus group-accommodation page as a residential listing)
 
 ## Passugg
 
@@ -21,14 +21,14 @@ This is a retrieval list, not a claim that the linked brochures are complete for
 - EHL New Student Guide (2023; institutional campus/hotel context only): https://info.ehl.edu/hubfs/web/docs/EHL-New-Student-Guide-Passugg.pdf
 - EHL Passugg Professional Path brochure (2025; school-hotel context only): https://info.ehl.edu/hubfs/DL_Docs/EHL-HF-Brochure-EN.pdf.pdf
 - EHL Passugg HoKo brochure (2026; states 225 school-hotel rooms; not a residential-unit catalogue): https://info.ehl.edu/hubfs/DL_Docs/Brochure-HOKO-DE.pdf
-- EHL accommodation portal (may require owner/institution login; request historical room inventories or annual fact sheets): https://housing.ssth.ch/StarRezPortalXPassugg/FEE1E476/33/373/Home-Home
+- EHL accommodation portal (may require owner/institution login; institutional school-hotel rooms only, not independent residential apartments): https://housing.ssth.ch/StarRezPortalXPassugg/FEE1E476/33/373/Home-Home
 - EHL history of the Passugg hotel/school site: https://passugg.ehl.edu/de/ueber-uns/geschichte
 - Owner upload filename examples: `passugg_2023_ehl_student_guide.pdf`, `passugg_2026_ehl_hoko.pdf`
 
 ## Chur
 
 - Chur Tourismus accommodation directory (March 2024; hotels and room counts, context only—not residential apartment candidates): https://www.chur.graubuenden.ch/sites/chur/files/2024-03/uebernachten-in-chur_hotels.pdf
-- Chur Summer Guide 2023 (accommodation section around pages 48–50): https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf
+- Chur Summer Guide 2023 (accommodation section around pages 48–50; regional guide, only entries explicitly located in Chur/7000 are eligible): https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf
 - Chur Winter Guide 2023/24 (accommodation index): https://www.chur.graubuenden.ch/sites/chur/files/2023-10/Winter%20Guide%202324_final.pdf
 - Chur Tourismus sales manual (accommodation section): https://www.chur.graubuenden.ch/sites/chur/files/d7/generic_files/verkaufshandbuch_-_sales_manual.pdf
 - Current Chur Tourismus accommodation directory: https://www.chur.graubuenden.ch/de/unterkuenfte
@@ -40,4 +40,4 @@ This is a retrieval list, not a claim that the linked brochures are complete for
 - Porta Cultura and Rätisches Museum image records remain metadata-only unless the relevant reuse permission is established. Do not upload restricted images as property evidence.
 - The SWA Hotel Pension Jäger dossier is dated 1945–46, outside the 2006–2026 research period, and a similarly named owner PDF is already present. It is not a priority upload.
 - The five existing owner PDFs remain in `manual_uploads`: `Geschichte_Praden.pdf`, `Geschichte_Tschiertschen.pdf`, the two Rätisches Museum annual reports, and `Tschiertschen Hotel Pension Jäger.pdf`. Only filenames containing a locality token are routed. The museum reports named only `JB23`/`JB24` are deliberately unassigned; issue numbers do not establish locality. `Tschiertschen Hotel Pension Jäger.pdf` is pre-period and hotel-only, so it does not create residential candidates.
-- To complete the target period, request the missing annual/seasonal `Unterkunftsverzeichnis` / `Gastgeberverzeichnis` editions for each locality, ideally one PDF per year or season from 2006 through 2026. Rename each locality-specific file with the locality token before placing it in the folder. For Passugg, request private Ferienwohnung/Ferienhaus listings if any exist; EHL school-hotel room lists are contextual only. For any regional brochure, upload the complete PDF only if the locality is explicit in each relevant entry, or split out the locality-specific pages first.
+- To complete the target period, request the missing annual/seasonal `Unterkunftsverzeichnis` / `Gastgeberverzeichnis` editions for each locality, ideally one PDF per year or season from 2006 through 2026. Rename each locality-specific file with the locality token before placing it in the folder. For Passugg, request private Ferienwohnung/Ferienhaus listings if any exist; EHL school-hotel room lists are contextual only. For Praden, request private Ferienwohnung/Ferienhaus directories rather than group-accommodation profiles. For any regional brochure, upload the complete PDF only if the locality is explicit in each relevant entry, or split out the locality-specific pages first.
