@@ -5927,6 +5927,18 @@
       "lastCheckedAt": "2026-12-02T08:20:51.588Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9fdb50f3f4773caa",
+      "localityId": "chur",
+      "name": "Nigrizia (Vérone). North-Africa (Londres). Baptist missionary Herald (Londres). Church missionary Intelligencer and Record (Londres). Missionary Herald (Boston)",
+      "canonicalUrl": "https://www.e-periodica.ch/view/aec-001/1889/10/485",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:21:56.783Z",
+      "lastCheckedAt": "2026-12-02T08:21:56.783Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
