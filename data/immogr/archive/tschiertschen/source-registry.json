@@ -4591,6 +4591,18 @@
       "lastCheckedAt": "2026-12-02T01:45:14.280Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-71709f03d6ce39b6",
+      "localityId": "tschiertschen",
+      "name": "Camenisch, C. 4",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Camenisch,%20C.&f:journal=bmb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T01:45:59.871Z",
+      "lastCheckedAt": "2026-12-02T01:45:59.871Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
