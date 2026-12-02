@@ -5171,6 +5171,18 @@
       "lastCheckedAt": "2026-12-02T03:42:35.579Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a8b90953d83beb4f",
+      "localityId": "passugg",
+      "name": "Heft 162",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=arts,%20architecture&f:type=Issue",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:43:28.571Z",
+      "lastCheckedAt": "2026-12-02T03:43:28.571Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
