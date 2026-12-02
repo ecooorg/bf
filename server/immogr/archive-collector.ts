@@ -283,7 +283,7 @@ async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>
       const excluded=/(booking|airbnb|vrbo|ferienwohnung|ferienhaus|unterkunft)/i.test(hint)||hint.includes('/ukv/house');
       const key=stripSlash(u.toString());
       return !excluded&&!isArchiveJunkTitle(link.label)&&(sameHost||localHint||knownDiscoveryHost)&&archiveHint&&localHint&&!knownUrls.has(key);
-    }catch{return false;}}).slice(0,12);
+    }catch{return false;}}).slice(0,12):[];
     for(const link of childLinks){
       const url=canonicalLink(link.url);
       knownUrls.add(stripSlash(url));
