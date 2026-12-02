@@ -10311,11 +10311,15 @@
       "title": "Swiss newspaper archive search: Rothenbrunnen",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Rothenbrunnen",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
-      "sourceType": "public_archive_search_query"
+      "sourceType": "public_archive_search_query",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T16:49:40.811Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "swiss-press-says",
@@ -10720,8 +10724,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rodels",
-  "lastCollectionAt": "2026-12-02T16:49:20.009Z",
+  "collectionCursorLocality": "rothenbrunnen",
+  "lastCollectionAt": "2026-12-02T16:49:40.811Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
