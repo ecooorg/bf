@@ -4703,6 +4703,18 @@
       "lastCheckedAt": "2026-12-02T02:54:50.974Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-55f668481a8b6390",
+      "localityId": "praden",
+      "name": "Artikel 363",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Article&expand=author",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:56:10.583Z",
+      "lastCheckedAt": "2026-12-02T02:56:10.583Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
