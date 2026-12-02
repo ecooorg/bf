@@ -47,9 +47,10 @@
     "sils-im-domleschg",
     "st-peter",
     "summaprada",
-    "thusis"
+    "thusis",
+    "valbella"
   ],
-  "currentLocality": "valbella",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -502,8 +503,19 @@
       "processedLocalities": [
         "thusis"
       ]
+    },
+    {
+      "localityId": "valbella",
+      "status": "idle",
+      "reason": "no_new_property_evidence",
+      "commitSha": "00672e506e537736da03d6ebed96406d929508c6",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "valbella"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:39:26.666Z"
+  "updatedAt": "2026-12-02T21:39:28.848Z"
 }
