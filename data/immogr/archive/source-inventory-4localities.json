@@ -9607,11 +9607,17 @@
       "title": "Official municipality portal: Cazis",
       "url": "https://www.cazis.ch/",
       "period": "Official municipal entrypoint verified in Canton Graubünden municipality directory; gateway for local archive, publications, tourism and public records.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx",
-      "sourceType": "official_municipal_entrypoint"
+      "sourceType": "official_municipal_entrypoint",
+      "sourceId": "src-0718c33f3130970e",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T16:42:16.612Z",
+      "finalUrl": "https://cazis.ch/",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T16:42:16.612Z"
     },
     {
       "recordId": "municipal-domleschg",
@@ -10503,8 +10509,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "zizers",
-  "lastCollectionAt": "2026-12-02T16:42:09.099Z",
+  "collectionCursorLocality": "cazis",
+  "lastCollectionAt": "2026-12-02T16:42:16.612Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

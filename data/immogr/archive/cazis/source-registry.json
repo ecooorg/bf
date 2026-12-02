@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-0718c33f3130970e",
+      "localityId": "cazis",
+      "name": "Official municipality portal: Cazis",
+      "canonicalUrl": "https://www.cazis.ch/",
+      "canonicalDomain": "www.cazis.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:42:16.612Z",
+      "lastCheckedAt": "2026-12-02T16:42:16.612Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
