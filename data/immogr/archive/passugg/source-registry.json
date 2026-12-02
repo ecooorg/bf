@@ -7943,6 +7943,18 @@
       "lastCheckedAt": "2026-12-02T09:26:19.722Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-291f7275a3097bb6",
+      "localityId": "passugg",
+      "name": "1976 &ndash; 2025",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/wel-004",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:27:27.920Z",
+      "lastCheckedAt": "2026-12-02T09:27:27.920Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

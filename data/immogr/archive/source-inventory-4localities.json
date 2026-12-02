@@ -33701,10 +33701,15 @@
       "title": "1976 &ndash; 2025",
       "url": "https://www.e-periodica.ch/journals/wel-004",
       "period": "Discovered as a linked public archive/document from Hydrosuisse Journal : Journal für Wasserkraft, Wasserbau und Ökologie = journal pour force hydraulique, protection contre les crues, écologie Neu Zuletzt ergänz",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals/wel-005"
+      "discoveredFrom": "https://www.e-periodica.ch/journals/wel-005",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:27:27.920Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/wel-004",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:27:27.920Z"
     },
     {
       "recordId": "src-79f8765ade9a7bd5",
@@ -222680,6 +222685,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001&page=2"
+    },
+    {
+      "recordId": "src-cb45238f22ed49e6",
+      "sourceId": "src-cb45238f22ed49e6",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/wel-004?lang=de",
+      "period": "Discovered as a linked public archive/document from 1976 &ndash; 2025",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/wel-004"
+    },
+    {
+      "recordId": "src-3305d682c059a5f6",
+      "sourceId": "src-3305d682c059a5f6",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/wel-004?lang=fr",
+      "period": "Discovered as a linked public archive/document from 1976 &ndash; 2025",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/wel-004"
+    },
+    {
+      "recordId": "src-258eaf08222cd872",
+      "sourceId": "src-258eaf08222cd872",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/wel-004?lang=en",
+      "period": "Discovered as a linked public archive/document from 1976 &ndash; 2025",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/wel-004"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -222700,7 +222744,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T09:27:10.929Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T09:27:27.920Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
