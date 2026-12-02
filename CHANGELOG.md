@@ -1,5 +1,16 @@
 # BiForge — Changelog
 
+## 2026-12-02 — P132.33 — persist ImmoGR processing cursor across restarts
+
+### Change record
+
+Persist the property-processing locality cursor in the main archive inventory so Render restarts cannot repeatedly restart the round-robin at the first locality, including when a locality has no new evidence.
+
+### Technical record
+
+- **CHANGE:** Every processing cycle advances and commits the cursor; idle cycles persist cursor-only updates. Collection and extraction remain bounded as documented in P132.32.
+- **TEST:** Extend the archive collector contract test to assert durable cursor selection and idle persistence. CI/deploy verification: NOT_RUN.
+
 ## 2026-12-02 — P132.32 — resume ImmoGR locality discovery and skip unchanged documents
 
 ### Change record

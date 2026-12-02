@@ -548,4 +548,6 @@ test('P132.32 unchanged archive documents are not re-parsed and saved cards load
  assert.match(collector,/skippedUnchangedDocuments/);
  assert.match(collector,/const ARCHIVE_BATCH_SIZE = 2/);
  assert.match(collector,/const ARCHIVE_BATCH_BUDGET_MS = 150_000/);
+ assert.match(collector,/inventory\.propertyProcessingCursorLocality/);
+ assert.match(collector,/leadUrl:'immogr-property-processing-cursor'/);
 });

@@ -789,7 +789,8 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
   const entries=tree.tree||[];
   const inventory=JSON.parse(await readExistingBlobFromTree(entries,INVENTORY_PATH)||'{}');
   const updates:Record<string,any>={},byLocality:Record<string,any>={};
-  const localityBatch=selectPropertyProcessingBatch(PROPERTY_LOCALITIES,propertyProcessingCursorLocality,PROPERTY_LOCALITIES_PER_CYCLE);
+  const savedPropertyCursor=String(inventory.propertyProcessingCursorLocality||propertyProcessingCursorLocality||'');
+  const localityBatch=selectPropertyProcessingBatch(PROPERTY_LOCALITIES,savedPropertyCursor,PROPERTY_LOCALITIES_PER_CYCLE);
   console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'archive_snapshot_loaded',runId,commitSha:parentSha,treeEntries:entries.length,archiveTreeEntries:entries.filter((item:any)=>String(item.path||'').startsWith(ARCHIVE_ROOT_PATH)).length,selectedLocalities:localityBatch.map(item=>item.id),memory:memory()}));
   for(const locality of localityBatch){
     const localityStarted=Date.now();
@@ -951,11 +952,13 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     }
     byLocality[locality.id]={documents:docs.length+manualDocs.length,existingCards:properties.length,candidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,totalCards:byId.size};
     propertyProcessingCursorLocality=locality.id;
+    inventory.propertyProcessingCursorLocality=locality.id;
     console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'locality_processing_completed',runId,localityId:locality.id,...byLocality[locality.id],skippedUnchangedDocuments,extractionStateChanged,durationMs:Date.now()-localityStarted,memory:memory()}));
   }
   const changedPaths=Object.keys(updates);
   if(!changedPaths.length){
-    const report={status:'idle',reason:'no_new_property_evidence',runId,processedLocalities:localityBatch.map(item=>item.id),nextCursor:propertyProcessingCursorLocality,byLocality,durationMs:Date.now()-started};
+    const saved=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:'immogr-property-processing-cursor'});
+    const report={status:'idle',reason:'no_new_property_evidence',runId,commitSha:saved.commitSha,processedLocalities:localityBatch.map(item=>item.id),nextCursor:propertyProcessingCursorLocality,byLocality,durationMs:Date.now()-started};
     console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'processing_cycle_completed',...report,memory:memory()}));
     return report;
   }
