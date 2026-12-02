@@ -13297,6 +13297,71 @@
       "finalUrl": "https://swisscollections.ch/Record/991037196629705501?sid=268733603",
       "captureReason": null,
       "capturedAt": "2026-12-02T20:16:23.914Z"
+    },
+    {
+      "recordId": "src-f63f862e82b24b2a",
+      "locality": "mastrils",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Mastrils: Tibeterinnen und Tibeter in Graubünden",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1999/41/136",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Mastrils%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-be8162d044454886",
+      "locality": "mastrils",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Mastrils: /view/bjb-002/1999/41/138",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1999/41/138",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Mastrils%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2baebf2cf2f208fb",
+      "locality": "mastrils",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Mastrils: /view/bjb-002/1999/41/140",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1999/41/140",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Mastrils%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d7e3d1c6b7f3e043",
+      "locality": "mastrils",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Mastrils: Landquart, Igis, Mastrils, Trimmis, Zizers, Says, Untervaz : Ortsplan [1998] 2 Pläne auf 1 Blatt [Ca. 1:11 500] ; E 9°31'-E 9°35'/N 46°58'-N 46°53' Zürich, ZB, Kartensammlung , 16 Jh 08: 20",
+      "url": "https://swisscollections.ch/Record/991083435699705501?sid=268733729",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Mastrils%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-99fa5cb059e30307",
+      "locality": "mastrils",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Mastrils: Prokop Von Templin Als Mensch, Prediger Und Dichter Dissertatio ... Vorgelegt Von P. Veit Gadient, O. M. Cap., Aus Mastrils (Kt. Graubünden) 1912 Regensburg : Verlag von J. Habbel Zürich, ZB, Alte Drucke und Rara , AWB 3040",
+      "url": "https://swisscollections.ch/Record/991051691939705501?sid=268733729",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Mastrils%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14648,8 +14713,8 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T18:08:49.174Z",
-      "leadsAdded": 10,
+      "lastProbedAt": "2026-12-02T20:19:21.352Z",
+      "leadsAdded": 15,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
@@ -14669,11 +14734,12 @@
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T20:19:21.352Z"
     },
     {
       "locality": "parpan",
@@ -15105,7 +15171,7 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "malans",
-  "lastDiscoveryAt": "2026-12-02T20:16:18.068Z",
+  "discoveryCursorLocality": "mastrils",
+  "lastDiscoveryAt": "2026-12-02T20:19:21.352Z",
   "propertyProcessingCursorLocality": "domat-ems"
 }
