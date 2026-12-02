@@ -3575,6 +3575,18 @@
       "lastCheckedAt": "2026-12-02T01:32:25.970Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-91215bef4b23882f",
+      "localityId": "praden",
+      "name": "Zeige 20 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:journal=bmb-001&expand=author",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:33:10.873Z",
+      "lastCheckedAt": "2026-12-02T01:33:10.873Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
