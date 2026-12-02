@@ -4799,6 +4799,18 @@
       "lastCheckedAt": "2026-12-02T05:05:03.978Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9efbdc3bcdac79a9",
+      "localityId": "chur",
+      "name": "Search pagination continuation",
+      "canonicalUrl": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=60&continue=gsroffset%7C%7C",
+      "canonicalDomain": "commons.wikimedia.org",
+      "sourceFamily": "commons_image_discovery",
+      "firstSeenAt": "2026-12-02T05:06:46.381Z",
+      "lastCheckedAt": "2026-12-02T05:06:46.381Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

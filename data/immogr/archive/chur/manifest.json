@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-02T05:05:03.978Z",
+  "updatedAt": "2026-12-02T05:06:46.381Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -49,8 +49,8 @@
       "label": "commons_image_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 10,
-      "documentCount": 10
+      "sourceCount": 11,
+      "documentCount": 11
     },
     {
       "id": "wikidata_discovery",
@@ -134,8 +134,8 @@
     }
   ],
   "totals": {
-    "sources": 400,
-    "documents": 385,
+    "sources": 401,
+    "documents": 386,
     "pages": 158,
     "entries": 0,
     "propertyRecords": 0
