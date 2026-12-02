@@ -1,3 +1,7 @@
+## C132 — P132.20: prefer established unit cards over generated duplicates (2026-12-02)
+- Prefer existing unit-level property records over previously generated building-level candidates when room count, area and map reference identify the same unit. Remove the duplicate candidate after transferring its evidence.
+- Synchronize package metadata to 132.20.
+
 ## C132 — P132.19: distinguish repeated catalogue entries by unit characteristics (2026-12-02)
 - Include map reference, room count and floor area in deterministic candidate IDs so two apartments with the same building name remain separate cards. Evidence de-duplication now distinguishes different catalogue quotations for repeated names.
 - Synchronize package metadata to 132.19.
