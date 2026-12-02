@@ -25,9 +25,10 @@
     "trin",
     "trin-digg",
     "trin-mulin",
-    "untervaz"
+    "untervaz",
+    "zizers"
   ],
-  "currentLocality": "zizers",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -257,8 +258,18 @@
       "processedLocalities": [
         "untervaz"
       ]
+    },
+    {
+      "localityId": "zizers",
+      "status": "completed",
+      "commitSha": "da4c1a95335244cb36302d529f179644217d0444",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "zizers"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:36:04.875Z"
+  "updatedAt": "2026-12-02T21:36:10.581Z"
 }
