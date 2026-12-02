@@ -1,0 +1,191 @@
+Neunkirch 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Neunkirch 
+
+ Neunkirch: Klettgau - Schleitheim - Rheinfall
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Neunkirch : Klettgau - Schleitheim - Rheinfall - Wabern , [2017] 
+
+ 1 Karte : farbig ; 48 x 70 cm, gefaltet 19 x 13 cm 
+
+ Solothurn, Zentralbibliothek , ZBS GB 326/1031 F 
+
+ Bern, UB Speichermagazin , BeM KAF 249 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1031 Ed 2017 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1031:2017 ( Plano )
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991107035149705501 
+
+ 005 
+ 20260707151640.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 201011s2017 sz |||||| | | ||ger d 
+
+ 020 
+
+ |a  9783302010311 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0082413 
+ |e  E0083820 
+ |f  N0474524 
+ |g  N0473847 
+
+ 035 
+
+ |a  (swissbib)223432474-41slsp_network 
+
+ 035 
+
+ |a  223432474 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)006762773DSV01 
+
+ 035 
+
+ |a  (NEBIS)011108092EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991107035149705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9967627730105504 
+ |9  (41SLSP_UBS)9967627730105504 
+
+ 035 
+
+ |a  (41SLSP_UZB)990111080920205508 
+ |9  (41SLSP_UZB)990111080920205508 
+
+ 035 
+
+ |a  (41SLSP_UBE)99116858994805511 
+ |9  (41SLSP_UBE)99116858994805511 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9967627730105528 
+ |9  (41SLSP_ZBS)9967627730105528 
+
+ 040 
+
+ |a  SzZuIDS BS/BE B400 
+ |b  ger 
+ |e  rda 
+ |d  CH-ZuSLS 
+
+ 041 
+ 0 
+
+ |a  ger 
+
+ 082 
+ 1 
+ 4 
+
+ |a  910 
+ |2  15 
+
+ 082 
+ 1 
+ 4 
+
+ |a  914.94 
+ |2  15 
+
+ 110 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |0  (DE-588)1084574-4 
+ |e  Kartograf 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Neunkirch 
+ |b  Klettgau - Schleitheim - Rheinfall 
+
+ 250 
+
+ |a

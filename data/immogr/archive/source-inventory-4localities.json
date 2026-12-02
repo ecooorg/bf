@@ -25443,10 +25443,15 @@
       "title": "Bl. 1031, Ed. 2017 : Neunkirch (2017)",
       "url": "https://swisscollections.ch/Record/991107035149705501/HierarchyTree?recordID=991107035149705501",
       "period": "Discovered as a linked public archive/document from Arosa [1975?] 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&#039;56&quot; ; winkeltreue schiefachsige Zylinderproje",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991006041939705501?sid=268671152"
+      "discoveredFrom": "https://swisscollections.ch/Record/991006041939705501?sid=268671152",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:07:32.179Z",
+      "finalUrl": "https://swisscollections.ch/Record/991107035149705501/HierarchyTree?recordID=991107035149705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:07:32.179Z"
     },
     {
       "recordId": "src-14275b1a35e396bb",
@@ -75991,6 +75996,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991090972509705501/HierarchyTree?recordID=991090972509705501"
+    },
+    {
+      "recordId": "src-c56f707e7b02286e",
+      "sourceId": "src-c56f707e7b02286e",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Neunkirch",
+      "url": "https://swisscollections.ch/Record/991107035149705501",
+      "period": "Discovered as a linked public archive/document from Bl. 1031, Ed. 2017 : Neunkirch (2017)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991107035149705501/HierarchyTree?recordID=991107035149705501"
+    },
+    {
+      "recordId": "src-67d69b17fc1a0856",
+      "sourceId": "src-67d69b17fc1a0856",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991107035149705501/https&",
+      "period": "Discovered as a linked public archive/document from Bl. 1031, Ed. 2017 : Neunkirch (2017)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991107035149705501/HierarchyTree?recordID=991107035149705501"
+    },
+    {
+      "recordId": "src-c264be985e622413",
+      "sourceId": "src-c264be985e622413",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991107035149705501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1031, Ed. 2017 : Neunkirch (2017)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991107035149705501/HierarchyTree?recordID=991107035149705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -76011,7 +76055,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T01:07:22.471Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T01:07:32.179Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
