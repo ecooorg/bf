@@ -24773,10 +24773,15 @@
       "title": "Bergen, Taxiservice von und nach Chur. Wie können Sie Fontana Passugg unterstützen? • Mit... Bildungsstätte Fontana Passugg Wir bringen Gehörlose, Schwerhörige,",
       "url": "https://www.e-periodica.ch/view/son-006/2006/100/173",
       "period": "Discovered as a linked public archive/document from 3",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&page=3"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&page=3",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T05:59:21.406Z",
+      "finalUrl": "https://www.e-periodica.ch/view/son-006/2006/100/173",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T05:59:21.406Z"
     },
     {
       "recordId": "src-c4112ee2c8208dd3",
@@ -181443,7 +181448,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T05:59:06.711Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T05:59:21.406Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
