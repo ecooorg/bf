@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-02T17:18:57.564Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b7e49a7461a146b2",
+      "localityId": "malans",
+      "name": "SwissCollections record for Malans: [Älplibahn Malans Genossenschaft] [Dokumentensammlung] 1992-2007 Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 729",
+      "canonicalUrl": "https://swisscollections.ch/Record/991037196629705501?sid=268727925",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T18:09:48.559Z",
+      "lastCheckedAt": "2026-12-02T18:09:48.559Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
