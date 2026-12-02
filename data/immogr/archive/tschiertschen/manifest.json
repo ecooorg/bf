@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-02T06:21:57.324Z",
+  "updatedAt": "2026-12-02T06:23:29.793Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -318,7 +318,7 @@
     "documents": 601,
     "pages": 58,
     "entries": 237,
-    "propertyRecords": 32
+    "propertyRecords": 34
   },
   "completeness": {
     "assessedAt": "2026-12-01T17:42:41.324Z",
@@ -356,5 +356,13 @@
       "Added 11 direct Porta Cultura/State Archive item-level records: municipal dossier A I/20b 122; Skihaus Furklis photo; Zeznas aerial photograph; six Schmidli FN XXII hotel/interior photos; two Hurler N10 Café Weisshorn photos. Original images not copied; internal/copyright restrictions retained.",
       "Added local history, architectural history of Hotel Alpina, Swiss National Library e-newspaperarchives and geographical catalogue, and ETH Library e-periodica search leads. Newspaper/journal copyrights vary; metadata and citations only pending item-level rights review."
     ]
+  },
+  "processing": {
+    "lastProcessedAt": "2026-12-02T06:23:29.793Z",
+    "documentsScanned": 601,
+    "extractedCandidates": 31,
+    "newCards": 2,
+    "updatedCards": 0,
+    "reviewRequired": 2
   }
 }
