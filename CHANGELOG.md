@@ -8,7 +8,7 @@
 
 ### Technical record
 
-**Implementation:** When `runArchivePropertyProcessingCycle()` returns `skipped` with `archive_collection_in_flight`, schedule a single unref'ed retry after 45 seconds. Repeated overlap reschedules the retry; normal ten-minute cadence remains unchanged. Add a regression assertion to the existing archive collector suite. Hosted CI and Render verification are recorded after this commit.
+**Implementation:** When `runArchivePropertyProcessingCycle()` returns `skipped` with `archive_collection_in_flight`, schedule a single unref'ed retry after 45 seconds. Repeated overlap reschedules the retry; normal ten-minute cadence remains unchanged. Add a regression assertion to the existing archive collector suite. **Verification:** Targeted ImmoGR archive regression workflow run 46868849121 passed. Core CI run 46869150462 passed all tests, source-first smoke and production build after the diagnostics workflow-policy test was updated to permit the scoped, provider-free ImmoGR regression workflow. Render deployment `dep-dc7vq2vs0eoc73d42od0` is LIVE for commit `3a122ac45a966c99c81e5ecd7aac630e8113a08a` (11:16:02 UTC). The post-deploy property processor ran at 11:16:31 UTC with no errors; it found no new candidates in Praden, Passugg or Chur. Queue at 11:17:43 UTC: 598 records, 71 pending, 68 manual_review, 0 errors. Known junk-title matches are zero in the inventory, all four document files and all four source registries. The 45-second retry branch is regression-covered; no runtime overlap occurred during this verification window.
 
 ## 2026-12-02 — P132.28 — reject numbered archive UI controls
 
