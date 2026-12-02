@@ -6551,6 +6551,18 @@
       "lastCheckedAt": "2026-12-02T06:03:12.812Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b7984501f8a0c6ab",
+      "localityId": "praden",
+      "name": "IIIF",
+      "canonicalUrl": "https://www.e-periodica.ch/iiif/bjb-002:1973:15::9/manifest",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:04:10.401Z",
+      "lastCheckedAt": "2026-12-02T06:04:10.401Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
