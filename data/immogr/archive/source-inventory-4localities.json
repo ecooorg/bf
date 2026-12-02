@@ -28206,10 +28206,15 @@
       "title": "Bl. 1034, Ed. 2010 : Kreuzlingen (2010)",
       "url": "https://swisscollections.ch/Record/991151862809705501/HierarchyTree?recordID=991151862809705501",
       "period": "Discovered as a linked public archive/document from Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz [2016] © 2016 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991124172699705501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991124172699705501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:32:14.278Z",
+      "finalUrl": "https://swisscollections.ch/Record/991151862809705501/HierarchyTree?recordID=991151862809705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:32:14.278Z"
     },
     {
       "recordId": "src-93f5c4f65a692bf7",
@@ -85631,6 +85636,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&expand=author"
+    },
+    {
+      "recordId": "src-8720a05cd9998bbc",
+      "sourceId": "src-8720a05cd9998bbc",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Kreuzlingen",
+      "url": "https://swisscollections.ch/Record/991151862809705501",
+      "period": "Discovered as a linked public archive/document from Bl. 1034, Ed. 2010 : Kreuzlingen (2010)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991151862809705501/HierarchyTree?recordID=991151862809705501"
+    },
+    {
+      "recordId": "src-60df07949e1362ea",
+      "sourceId": "src-60df07949e1362ea",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991151862809705501/https&",
+      "period": "Discovered as a linked public archive/document from Bl. 1034, Ed. 2010 : Kreuzlingen (2010)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991151862809705501/HierarchyTree?recordID=991151862809705501"
+    },
+    {
+      "recordId": "src-dd80c333895f8fe9",
+      "sourceId": "src-dd80c333895f8fe9",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991151862809705501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1034, Ed. 2010 : Kreuzlingen (2010)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991151862809705501/HierarchyTree?recordID=991151862809705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -85651,7 +85695,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:31:53.280Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:32:14.278Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
