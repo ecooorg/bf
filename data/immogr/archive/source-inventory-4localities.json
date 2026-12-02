@@ -10711,11 +10711,17 @@
       "title": "E-Periodica record for Landquart: Das Tor zu Graubünden : Das Alpenrhein Village bei Landquart , ein Einkaufszentrum aus 90 Häuschen",
       "url": "https://www.e-periodica.ch/view/hoc-001/2010/23/29",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=Landquart%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-3cf0a90815a43f57",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:12:16.060Z",
+      "finalUrl": "https://www.e-periodica.ch/view/hoc-001/2010/23/29",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:12:16.060Z"
     },
     {
       "recordId": "src-2bce75dad454aab2",
@@ -11358,8 +11364,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "haldenstein",
-  "lastCollectionAt": "2026-12-02T17:12:10.863Z",
+  "collectionCursorLocality": "landquart",
+  "lastCollectionAt": "2026-12-02T17:12:16.060Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

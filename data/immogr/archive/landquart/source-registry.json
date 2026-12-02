@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-02T16:38:49.901Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3cf0a90815a43f57",
+      "localityId": "landquart",
+      "name": "E-Periodica record for Landquart: Das Tor zu Graubünden : Das Alpenrhein Village bei Landquart , ein Einkaufszentrum aus 90 Häuschen",
+      "canonicalUrl": "https://www.e-periodica.ch/view/hoc-001/2010/23/29",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T17:12:16.060Z",
+      "lastCheckedAt": "2026-12-02T17:12:16.060Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
