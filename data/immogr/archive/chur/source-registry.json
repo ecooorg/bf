@@ -6167,6 +6167,18 @@
       "lastCheckedAt": "2026-12-02T08:52:58.618Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-34c32f1f2c00ead9",
+      "localityId": "chur",
+      "name": "Artikel 58’566",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Article&expand=author",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:54:36.826Z",
+      "lastCheckedAt": "2026-12-02T08:54:36.826Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
