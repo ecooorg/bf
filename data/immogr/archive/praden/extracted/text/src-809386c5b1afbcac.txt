@@ -1,0 +1,199 @@
+Steckborn 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Steckborn 
+
+ Steckborn
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Steckborn / Wabern , 1992 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Bern, UB Speichermagazin , BeM ZB AL 549 f : 1033:1990 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1033 Ed 1990 
+
+ LEADER 
+ 00000nem a2200000uc 4500 
+
+ 001 
+ 991000385199705501 
+
+ 005 
+ 20210207193428.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 201012s1992 sz | | ger 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0085210 
+ |e  E0090620 
+ |f  N0474506 
+ |g  N0473827 
+
+ 035 
+
+ |a  (swissbib)238853403-41slsp_network 
+
+ 035 
+
+ |a  238853403 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)005879701DSV01 
+
+ 035 
+
+ |a  (NEBIS)004951356EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991000385199705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990049513560205508 
+ |9  (41SLSP_UZB)990049513560205508 
+
+ 035 
+
+ |a  (41SLSP_UBE)99116874232105511 
+ |9  (41SLSP_UBE)99116874232105511 
+
+ 040 
+
+ |a  SzZuIDS BS/BE B429 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  gg 
+ |2  SzZuIDS BS/BE 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Steckborn 
+
+ 250 
+
+ |a  Gesamtnachführung 1990 
+
+ 255 
+
+ |a  1:25 000 
+ |b  winkeltreue schiefachsige Zylinderprojektion 
+ |c  E 8°52'10"-E 9°06'20"/N 47°45'06"-N 47°38'27" 
+
+ 264 
+
+ 1 
+
+ |a  Wabern 
+ |b  Bundesamt für Landestopographie 
+ |c  1992 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  48 x 70 cm, gef. 19 x 13 cm 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 490 
+ 1 
+
+ |a  Landeskarte der Schweiz 1:25 000 
+ |v  Bl. 1033, Ed. 1990 
+
+ 500 
+
+ |a  Nachführung Deutschland 1988-1991 
+
+ 500 
+
+ |a  Teil Deutschland ist Wiedergabe der Karten des Landesvermessung
