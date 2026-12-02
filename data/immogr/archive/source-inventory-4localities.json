@@ -14531,19 +14531,6 @@
       "capturedAt": "2026-12-02T23:44:32.251Z"
     },
     {
-      "recordId": "src-dad487954f061c0e",
-      "sourceId": "src-dad487954f061c0e",
-      "locality": "st-peter",
-      "family": "internet_archive_discovery",
-      "title": "download 1 file",
-      "url": "https://archive.org/download/clementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon/__ia_thumb.jpg",
-      "period": "Discovered as a linked public archive/document from Internet Archive record for St. Peter: Muzio Clementi, CONCERTO PER PIANOFORTE E ORCHESTRA - Els Biesemans, Andrea Marcon",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/details/clementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon"
-    },
-    {
       "recordId": "src-27eb2a9887a79e81",
       "sourceId": "src-27eb2a9887a79e81",
       "locality": "st-peter",
@@ -14697,8 +14684,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T23:54:18.849Z",
+  "collectionCursorLocality": "st-peter",
+  "lastCollectionAt": "2026-12-02T23:54:25.155Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
