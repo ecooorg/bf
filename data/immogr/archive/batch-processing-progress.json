@@ -14,7 +14,7 @@
     "domat-ems",
     "felsberg"
   ],
-  "currentLocality": null,
+  "currentLocality": "haldenstein",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -110,5 +110,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:16.804Z"
+  "updatedAt": "2026-12-02T21:24:18.173Z"
 }
