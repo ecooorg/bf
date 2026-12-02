@@ -3907,6 +3907,18 @@
       "lastCheckedAt": "2026-12-02T01:00:13.282Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4c0a547b652ba320",
+      "localityId": "tschiertschen",
+      "name": "Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde",
+      "canonicalUrl": "https://swisscollections.ch/Record/991031289979705501/HierarchyTree?recordID=991031289979705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:00:57.676Z",
+      "lastCheckedAt": "2026-12-02T01:00:57.676Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
