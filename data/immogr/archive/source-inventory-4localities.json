@@ -18196,10 +18196,15 @@
       "title": "Profil : die Stellenbörse für Hotellerie, Gastronomie und Tourismus = la bourse de l'emploi pour la restauration, l'hôtellerie et le tourisme",
       "url": "https://www.e-periodica.ch/view/htr-005/2016/0/324",
       "period": "Discovered as a linked public archive/document from hotelleriesuisse 22",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:42:49.871Z",
+      "finalUrl": "https://www.e-periodica.ch/view/htr-005/2016/0/324",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:42:49.871Z"
     },
     {
       "recordId": "src-7e531f7677e4fb6f",
@@ -91160,7 +91165,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T01:42:39.476Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T01:42:49.871Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
