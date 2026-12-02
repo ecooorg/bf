@@ -1,3 +1,8 @@
+## C132 — P132.10: scheduled historical rental-card extraction (2026-12-02)
+- Add an idempotent local-archive processor for all four ImmoGR localities. It extracts conservative, evidence-linked rental candidates from archived accommodation catalogues, preserves existing property cards, and records per-locality processing coverage.
+- Schedule processing every 10 minutes through GitHub Actions; archive acquisition remains an independent process. Generated candidates are explicitly marked for review.
+- Add an operational guide and synchronize package metadata to 132.10.
+
 ## C132 — P132.9: index owner-supplied manual PDFs (2026-12-02)
 - Read locality-matched PDFs from `data/immogr/archive/manual_uploads/`, extract searchable text, register source/document metadata, and attach exact-name/address/alias matches as supporting card evidence; ignore non-PDFs and preserve rights-review status.
 
