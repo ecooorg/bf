@@ -35078,10 +35078,15 @@
       "title": "2",
       "url": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein&page=2",
       "period": "Discovered as a linked public archive/document from Bündnerischer Lehrerverein 44",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:05:43.674Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein&page=2",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:05:43.674Z"
     },
     {
       "recordId": "src-471772c85fa9d477",
@@ -148175,6 +148180,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&f:editor=Schweizer%20Hotelier-Verein"
+    },
+    {
+      "recordId": "src-b75697cdec654252",
+      "sourceId": "src-b75697cdec654252",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=2&f:editor=B%C3%BCndnerischer+Lehrerverein&lang=de",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein&page=2"
+    },
+    {
+      "recordId": "src-a24752d14d5d096b",
+      "sourceId": "src-a24752d14d5d096b",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=2&f:editor=B%C3%BCndnerischer+Lehrerverein&lang=fr",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein&page=2"
+    },
+    {
+      "recordId": "src-b226bbcb1392eb77",
+      "sourceId": "src-b226bbcb1392eb77",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=2&f:editor=B%C3%BCndnerischer+Lehrerverein&lang=en",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein&page=2"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -148195,7 +148239,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T04:05:31.074Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T04:05:43.674Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
