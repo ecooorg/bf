@@ -3923,6 +3923,18 @@
       "lastCheckedAt": "2026-12-02T02:04:11.971Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2e0c7e0742f9e212",
+      "localityId": "passugg",
+      "name": "Lehrpersonen Graubünden 5",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Jenny,%20Georg&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:05:39.181Z",
+      "lastCheckedAt": "2026-12-02T02:05:39.181Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
