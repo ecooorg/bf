@@ -2987,6 +2987,18 @@
       "lastCheckedAt": "2026-12-02T02:10:24.880Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ee114e9b9a4756ad",
+      "localityId": "chur",
+      "name": "Zeige 45 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&expand=journal",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:11:20.183Z",
+      "lastCheckedAt": "2026-12-02T02:11:20.183Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
