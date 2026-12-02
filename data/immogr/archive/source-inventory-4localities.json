@@ -12008,6 +12008,123 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-79e05ce047683e21",
+      "locality": "trin-digg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Digg: Annexe III : liste des donateurs 1914",
+      "url": "https://www.e-periodica.ch/view/rab-002/1914/14/30",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Digg%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5324539b64fe869e",
+      "locality": "trin-digg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Digg: /view/rab-002/1914/14/31",
+      "url": "https://www.e-periodica.ch/view/rab-002/1914/14/31",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Digg%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-7f0198631835403a",
+      "locality": "trin-digg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Digg: /view/rab-002/1914/14/33",
+      "url": "https://www.e-periodica.ch/view/rab-002/1914/14/33",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Digg%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-24ea7a0fbb0c8a38",
+      "locality": "trin-mulin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Mulin: Band 66 (1933-1934)",
+      "url": "https://www.e-periodica.ch/view/bso-002/1933/66/931",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f3127e44fe52d877",
+      "locality": "trin-mulin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Mulin: /view/bso-002/1933/66/932",
+      "url": "https://www.e-periodica.ch/view/bso-002/1933/66/932",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-054139a4e1c00552",
+      "locality": "trin-mulin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Mulin: /view/bso-002/1933/66/936",
+      "url": "https://www.e-periodica.ch/view/bso-002/1933/66/936",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-985b904aebf58fd1",
+      "locality": "untervaz",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Untervaz: Unsere Fonds",
+      "url": "https://www.e-periodica.ch/view/ims-005/1950/87/93",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-cdfcfb448d46eeba",
+      "locality": "untervaz",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Untervaz: /view/ims-005/1950/87/95",
+      "url": "https://www.e-periodica.ch/view/ims-005/1950/87/95",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-9d2b2cdb7320253b",
+      "locality": "untervaz",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Untervaz: /view/ims-005/1950/87/116",
+      "url": "https://www.e-periodica.ch/view/ims-005/1950/87/116",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12713,25 +12830,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T16:53:33.168Z",
-      "leadsAdded": 4,
+      "lastProbedAt": "2026-12-02T17:53:54.446Z",
+      "leadsAdded": 7,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "http_503",
         "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "swisscollections": "error:fetch failed",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "http_503"
+        ],
+        [
+          "swisscollections",
+          "error:fetch failed"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -12748,25 +12873,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T16:53:33.168Z",
-      "leadsAdded": 5,
+      "lastProbedAt": "2026-12-02T17:53:54.446Z",
+      "leadsAdded": 8,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "http_503",
         "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "swisscollections": "error:fetch failed",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "http_503"
+        ],
+        [
+          "swisscollections",
+          "error:fetch failed"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -12818,25 +12951,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T16:53:33.168Z",
-      "leadsAdded": 6,
+      "lastProbedAt": "2026-12-02T17:53:54.446Z",
+      "leadsAdded": 9,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "swisscollections": "error:fetch failed",
         "internet_archive": "no_results",
-        "openalex": "no_local_matches"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
+        ],
+        [
+          "swisscollections",
+          "error:fetch failed"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -13632,6 +13773,6 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "trin",
-  "lastDiscoveryAt": "2026-12-02T17:46:32.849Z"
+  "discoveryCursorLocality": "untervaz",
+  "lastDiscoveryAt": "2026-12-02T17:53:54.446Z"
 }

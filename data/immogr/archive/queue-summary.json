@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:51:47.156Z",
+  "generatedAt": "2026-12-02T17:53:54.446Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3168,8 +3168,8 @@
     },
     "trin-digg": {
       "queue": {
-        "total": 2,
-        "pending": 0,
+        "total": 5,
+        "pending": 3,
         "captured": 1,
         "metadata_only": 0,
         "manual_review": 1,
@@ -3194,6 +3194,15 @@
           "error": 0,
           "other": 0,
           "total": 1
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 1,
@@ -3309,8 +3318,8 @@
     },
     "trin-mulin": {
       "queue": {
-        "total": 3,
-        "pending": 0,
+        "total": 6,
+        "pending": 3,
         "captured": 2,
         "metadata_only": 0,
         "manual_review": 1,
@@ -3335,6 +3344,15 @@
           "error": 0,
           "other": 0,
           "total": 2
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 2,
@@ -3450,8 +3468,8 @@
     },
     "untervaz": {
       "queue": {
-        "total": 5,
-        "pending": 0,
+        "total": 8,
+        "pending": 3,
         "captured": 4,
         "metadata_only": 0,
         "manual_review": 1,
@@ -3478,13 +3496,13 @@
           "total": 1
         },
         "e_periodica_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 3,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 3
+          "total": 6
         }
       },
       "documents": 4,
