@@ -24,9 +24,10 @@
     "trimmis",
     "trin",
     "trin-digg",
-    "trin-mulin"
+    "trin-mulin",
+    "untervaz"
   ],
-  "currentLocality": "untervaz",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -246,8 +247,18 @@
       "processedLocalities": [
         "trin-mulin"
       ]
+    },
+    {
+      "localityId": "untervaz",
+      "status": "completed",
+      "commitSha": "0fee62645ca5631217507761fd6c5fe9523580a4",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "untervaz"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:35:57.125Z"
+  "updatedAt": "2026-12-02T21:36:03.415Z"
 }
