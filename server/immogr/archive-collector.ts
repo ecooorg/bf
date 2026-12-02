@@ -508,7 +508,7 @@ async function discoverNextWaybackLeads():Promise<Record<string,unknown>>{
   if(!targets.length)return {status:'idle',reason:'NO_VERIFIED_SOURCE_DOMAINS'};
   const cursor=String(inventory.discoveryCursorLocality||'');const startIndex=targets.findIndex(item=>item.id===cursor);
   const batch=Array.from({length:Math.min(5,targets.length)},(_,offset)=>targets[(startIndex+1+offset+targets.length)%targets.length]);
-  const known=new Set((inventory.records||[]).map((row:any)=>String(row.url||'')));
+  const known=new Set<string>((inventory.records||[]).map((row:any)=>String(row.url||'')));
   const outcomes=await Promise.all(batch.map(async locality=>{
     const domainProfile=locality.sourceDomains?.[0];if(!domainProfile)return {locality:locality.id,domain:'',leads:[],status:'no_source_domain'};
     const domain=String(domainProfile.domain||'').toLowerCase().replace(/^https?:\/\//,'').replace(/\/$/,'');
