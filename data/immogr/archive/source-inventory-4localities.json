@@ -10247,10 +10247,15 @@
       "title": "IIIF",
       "url": "https://www.e-periodica.ch/iiif/son-006:2006:100::338/manifest",
       "period": "Discovered as a linked public archive/document from Fontana Passugg bé wird in der traditionellen afrikanischen Musik sowohl als Solo- und... riesigen Spass und sein ein völlig Bildung, Begegnung, Kultur: In Pass",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/view/son-006/2006/100/172"
+      "discoveredFrom": "https://www.e-periodica.ch/view/son-006/2006/100/172",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:41:27.116Z",
+      "finalUrl": "https://www.e-periodica.ch/iiif/son-006:2006:100::338/manifest",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:41:27.116Z"
     },
     {
       "recordId": "src-2b205afc9819c422",
@@ -10638,6 +10643,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:41:15.911Z",
+  "lastCollectionAt": "2026-12-02T11:41:27.116Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
