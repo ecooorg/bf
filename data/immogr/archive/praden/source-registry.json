@@ -3167,6 +3167,18 @@
       "lastCheckedAt": "2026-12-02T01:05:49.071Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3f40f4901912269a",
+      "localityId": "praden",
+      "name": "Bl. 1031, Ed. 2014 : Neunkirch (2014)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991139155519705501/HierarchyTree?recordID=991139155519705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:06:53.972Z",
+      "lastCheckedAt": "2026-12-02T01:06:53.972Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
