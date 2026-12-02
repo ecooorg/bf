@@ -8677,10 +8677,15 @@
       "title": "6 Planung, Bau, Erschliessung",
       "url": "https://www.chur.ch/index.php/planung",
       "period": "Discovered as a linked public archive/document from Feuerwehr Einsatzberichte Archiv",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/einsatzberichtearchiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/einsatzberichtearchiv",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:26:38.072Z",
+      "finalUrl": "https://www.chur.ch/index.php/planung/kapitel/92",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:26:38.072Z"
     },
     {
       "recordId": "src-25ba3fb2e4698266",
@@ -67151,7 +67156,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:26:27.670Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:26:38.072Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
