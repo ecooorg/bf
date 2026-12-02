@@ -395,7 +395,7 @@ test('current tourism queues exclude unrelated attractions while retaining accom
  assert.equal(isIrrelevantCurrentTourismSource('current_tourism_catalogues','Klettern und Bouldern','https://www.chur.graubuenden.ch/de/aktivitaeten/klettern-bouldern'),true);
  assert.equal(isIrrelevantCurrentTourismSource('current_tourism_catalogues','Hotels','https://www.chur.graubuenden.ch/en/booking/accommodation/hotels'),true);
  assert.equal(isIrrelevantCurrentTourismSource('current_tourism_catalogues','Holiday apartments','https://www.chur.graubuenden.ch/en/booking/accommodation/holiday-apartments'),false);
- assert.equal(isIrrelevantCurrentTourismSource('current_tourism_catalogues','Broschüren','https://www.chur.graubuenden.ch/de/service/broschueren'),false);
+ assert.equal(isIrrelevantCurrentTourismSource('current_tourism_catalogues','Broschüren','https://www.chur.graubuenden.ch/de/service/broschueren'),true);
  assert.equal(isIrrelevantCurrentTourismSource('current_tourism_catalogues','Chur guest-card accommodation partners directory','https://www.chur.graubuenden.ch/de/angebot/gaestekarte-chur'),false);
  const locality=ARCHIVE_LOCALITIES.find(x=>x.id==='chur')||ARCHIVE_LOCALITIES[0];
  const result=prepareArchiveQueue([
