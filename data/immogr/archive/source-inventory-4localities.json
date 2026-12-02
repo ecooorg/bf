@@ -37615,10 +37615,15 @@
       "title": "Earth and Planetary Sciences",
       "url": "https://openalex.org/fields/19",
       "period": "Discovered as a linked public archive/document from Research catalogue: Cosmogenic and Geological Evidence for the Occurrence of a Ma-Long Feedback between Uplift and Denudation, Chur Region, Swiss Alps",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://openalex.org/W3195642066"
+      "discoveredFrom": "https://openalex.org/W3195642066",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:20:12.875Z",
+      "finalUrl": "https://openalex.org/fields/19",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-02T03:20:12.875Z"
     },
     {
       "recordId": "src-c7c6fb714c0afa2c",
@@ -132890,7 +132895,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T03:19:59.971Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T03:20:12.875Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

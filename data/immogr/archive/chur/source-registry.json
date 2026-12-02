@@ -3875,6 +3875,18 @@
       "lastCheckedAt": "2026-12-02T03:19:22.274Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2715ef361e1fca80",
+      "localityId": "chur",
+      "name": "Earth and Planetary Sciences",
+      "canonicalUrl": "https://openalex.org/fields/19",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-02T03:20:12.875Z",
+      "lastCheckedAt": "2026-12-02T03:20:12.875Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }
