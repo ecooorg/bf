@@ -9707,10 +9707,15 @@
       "title": "IIIF",
       "url": "https://www.e-periodica.ch/iiif/son-006:2014:108::320/manifest",
       "period": "Discovered as a linked public archive/document from Der (Bildungs-) Pioniergeist von Passugg lebt weiter!",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/view/son-006/2014/108/154"
+      "discoveredFrom": "https://www.e-periodica.ch/view/son-006/2014/108/154",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:35:05.809Z",
+      "finalUrl": "https://www.e-periodica.ch/iiif/son-006:2014:108::320/manifest",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:35:05.809Z"
     },
     {
       "recordId": "src-3ba51c8165ac7af5",
@@ -10488,6 +10493,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:34:54.612Z",
+  "lastCollectionAt": "2026-12-02T11:35:05.809Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
