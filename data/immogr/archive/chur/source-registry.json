@@ -2363,6 +2363,18 @@
       "lastCheckedAt": "2026-12-02T11:50:39.909Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d878f6c9bf5f397e",
+      "localityId": "chur",
+      "name": "Chur regional accommodation directory — Chur/7000 entries only",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/de/unterkuenfte",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T11:50:51.321Z",
+      "lastCheckedAt": "2026-12-02T11:50:51.321Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

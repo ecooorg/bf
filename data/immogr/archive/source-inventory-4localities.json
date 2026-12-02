@@ -10732,15 +10732,15 @@
       "title": "Chur regional accommodation directory — Chur/7000 entries only",
       "url": "https://www.chur.graubuenden.ch/de/unterkuenfte",
       "period": "Current directory; verify Chur/7000 entries only",
-      "discoveryStatus": "discovered",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "sourceId": "src-d878f6c9bf5f397e",
       "attempts": 0,
-      "lastAttemptAt": null,
-      "finalUrl": null,
+      "lastAttemptAt": "2026-12-02T11:50:51.321Z",
+      "finalUrl": "https://www.chur.graubuenden.ch/de/unterkuenfte",
       "captureReason": null,
-      "capturedAt": null,
+      "capturedAt": "2026-12-02T11:50:51.321Z",
       "discoveredFrom": "Official Chur tourism directory; owner manual-upload source list"
     },
     {
@@ -10760,6 +10760,84 @@
       "captureReason": null,
       "capturedAt": "2026-12-02T11:45:35.217Z",
       "discoveredFrom": "Official Chur Tourismus accommodation directory; owner manual-upload source list; Praden/7063 entry-level verification required"
+    },
+    {
+      "recordId": "src-494a058f0ae3f6ca",
+      "sourceId": "src-494a058f0ae3f6ca",
+      "locality": "chur",
+      "family": "current_tourism_catalogues",
+      "title": "Klettern und Bouldern",
+      "url": "https://www.chur.graubuenden.ch/de/aktivitaeten/ganzjaehrig/klettern-bouldern",
+      "period": "Discovered as a linked public archive/document from Chur regional accommodation directory — Chur/7000 entries only",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte"
+    },
+    {
+      "recordId": "src-05a2375a306801cc",
+      "sourceId": "src-05a2375a306801cc",
+      "locality": "chur",
+      "family": "current_tourism_catalogues",
+      "title": "Churer Stadtplan entdecken",
+      "url": "https://www.chur.graubuenden.ch/sites/chur/files/2023-06/stadtplan-de-chur.pdf",
+      "period": "Discovered as a linked public archive/document from Chur regional accommodation directory — Chur/7000 entries only",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte"
+    },
+    {
+      "recordId": "src-2dd8a4046ccf47b5",
+      "sourceId": "src-2dd8a4046ccf47b5",
+      "locality": "chur",
+      "family": "current_tourism_catalogues",
+      "title": "Broschüren",
+      "url": "https://www.chur.graubuenden.ch/de/service/broschueren",
+      "period": "Discovered as a linked public archive/document from Chur regional accommodation directory — Chur/7000 entries only",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte"
+    },
+    {
+      "recordId": "src-0cb50e7be14cfb7d",
+      "sourceId": "src-0cb50e7be14cfb7d",
+      "locality": "chur",
+      "family": "current_tourism_catalogues",
+      "title": "Zusammenarbeit Chur Tourismus",
+      "url": "https://www.chur.graubuenden.ch/de/partner",
+      "period": "Discovered as a linked public archive/document from Chur regional accommodation directory — Chur/7000 entries only",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte"
+    },
+    {
+      "recordId": "src-ee4e35aa6c66c6ae",
+      "sourceId": "src-ee4e35aa6c66c6ae",
+      "locality": "chur",
+      "family": "current_tourism_catalogues",
+      "title": "Touren",
+      "url": "https://www.chur.graubuenden.ch/de/touren-planer",
+      "period": "Discovered as a linked public archive/document from Chur regional accommodation directory — Chur/7000 entries only",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte"
+    },
+    {
+      "recordId": "src-4fdfbdbd19e9ba70",
+      "sourceId": "src-4fdfbdbd19e9ba70",
+      "locality": "chur",
+      "family": "current_tourism_catalogues",
+      "title": "Anmelden",
+      "url": "https://www.chur.graubuenden.ch/de/chur-newsletter",
+      "period": "Discovered as a linked public archive/document from Chur regional accommodation directory — Chur/7000 entries only",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -10781,6 +10859,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T11:50:39.909Z",
+  "lastCollectionAt": "2026-12-02T11:50:51.321Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
