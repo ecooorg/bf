@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T16:54:00.160Z",
+  "generatedAt": "2026-12-02T16:54:04.765Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1555,10 +1555,10 @@
     "felsberg": {
       "queue": {
         "total": 2,
-        "pending": 1,
+        "pending": 0,
         "captured": 1,
         "metadata_only": 0,
-        "manual_review": 0,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -1573,10 +1573,10 @@
           "total": 1
         },
         "swiss_newspapers_discovery": {
-          "pending": 1,
+          "pending": 0,
           "captured": 0,
           "metadata_only": 0,
-          "manual_review": 0,
+          "manual_review": 1,
           "error": 0,
           "other": 0,
           "total": 1
