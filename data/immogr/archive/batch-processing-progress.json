@@ -48,7 +48,7 @@
     "st-peter",
     "summaprada"
   ],
-  "currentLocality": null,
+  "currentLocality": "thusis",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -494,5 +494,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:39:17.533Z"
+  "updatedAt": "2026-12-02T21:39:19.083Z"
 }
