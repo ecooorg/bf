@@ -27,6 +27,14 @@ test('historical accommodation parser extracts numbered directory entries withou
  assert.equal(candidates[1].unitType,'house');
 });
 
+test('unknown room-count metadata does not misclassify an entire residential unit as a hotel room',()=>{
+ const locality=ARCHIVE_LOCALITIES.find(item=>item.id==='chur');
+ const doc={documentId:'unknown-unit-type',sourceId:'unknown-unit-type',localityId:'chur',sourceFamily:'historical_accommodation_catalogues',title:'Unterkunftsverzeichnis Chur 2015',url:'https://example.org/chur-directory',publishedAt:'2015-01-01'};
+ const candidates=extractArchivedRentalCandidates(doc,{id:'chur',name:locality.canonicalName},'1. Alpenblick — Owner: Example; type unknown; rooms unknown; map A2; 7000 Chur','2026-12-02T00:00:00.000Z');
+ assert.equal(candidates.length,1);
+ assert.equal(candidates[0].unitType,'unknown');
+});
+
 test('self-test parses the committed Tschiertschen historical directory into individual homes',async()=>{
  const {readFile}=await import('node:fs/promises');
  const archive=await readFile(new URL('../data/immogr/archive/tschiertschen/documents.jsonl',import.meta.url),'utf8');
