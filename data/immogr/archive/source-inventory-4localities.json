@@ -13476,6 +13476,45 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Sils%20im%20Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-52aeed33732e994d",
+      "locality": "summaprada",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Summaprada: LGR Organisation : zum Herausnehmen",
+      "url": "https://www.e-periodica.ch/view/jbl-002/2000/59/421",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Summaprada%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-88d377b776a84bd0",
+      "locality": "summaprada",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Summaprada: /view/jbl-002/2000/59/422",
+      "url": "https://www.e-periodica.ch/view/jbl-002/2000/59/422",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Summaprada%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-46618f50254b3cee",
+      "locality": "summaprada",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Summaprada: Amtliches",
+      "url": "https://www.e-periodica.ch/view/jbl-002/2001/61/204",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Summaprada%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15187,8 +15226,8 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T18:14:56.677Z",
-      "leadsAdded": 6,
+      "lastProbedAt": "2026-12-02T20:53:02.731Z",
+      "leadsAdded": 9,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "http_503",
@@ -15208,11 +15247,12 @@
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T20:53:02.731Z"
     },
     {
       "locality": "thusis",
@@ -15293,7 +15333,7 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "st-peter",
-  "lastDiscoveryAt": "2026-12-02T20:49:43.105Z",
+  "discoveryCursorLocality": "summaprada",
+  "lastDiscoveryAt": "2026-12-02T20:53:02.731Z",
   "propertyProcessingCursorLocality": "igis"
 }
