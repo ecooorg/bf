@@ -4211,6 +4211,18 @@
       "lastCheckedAt": "2026-12-02T03:47:53.175Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2578451558a082ee",
+      "localityId": "chur",
+      "name": "1 : Das Garten-Thermal-Schwimmbad Baden (1970)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170496964605501/HierarchyTree?recordID=991170496964605501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:48:45.980Z",
+      "lastCheckedAt": "2026-12-02T03:48:45.980Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
