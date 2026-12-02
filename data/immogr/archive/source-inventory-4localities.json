@@ -17278,10 +17278,15 @@
       "title": "[s.n.] 26",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:journal=jbl-002",
       "period": "Discovered as a linked public archive/document from Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun 190",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=jbl-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=jbl-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:12:23.079Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:journal=jbl-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:12:23.079Z"
     },
     {
       "recordId": "src-ba80822db2cff485",
@@ -77242,6 +77247,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991012139519705501/HierarchyTree?recordID=991012139519705501"
+    },
+    {
+      "recordId": "src-aa05bdd56d705e6c",
+      "sourceId": "src-aa05bdd56d705e6c",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&lang=de&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from [s.n.] 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-52dd827649157c90",
+      "sourceId": "src-52dd827649157c90",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&lang=fr&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from [s.n.] 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-fd4aefbfa18628fe",
+      "sourceId": "src-fd4aefbfa18628fe",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&lang=en&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from [s.n.] 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-9708f0513ef9c30d",
+      "sourceId": "src-9708f0513ef9c30d",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Lehrpersonen Graubünden 26",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen%20Graub%C3%BCnden&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from [s.n.] 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-bf6128c7675c9fd8",
+      "sourceId": "src-bf6128c7675c9fd8",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 26",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:author=%5Bs.n.%5D&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from [s.n.] 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-61f28ae894a6ba18",
+      "sourceId": "src-61f28ae894a6ba18",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:journal=jbl-002&page=2",
+      "period": "Discovered as a linked public archive/document from [s.n.] 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-237d338137053b12",
+      "sourceId": "src-237d338137053b12",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "3",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:journal=jbl-002&page=3",
+      "period": "Discovered as a linked public archive/document from [s.n.] 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:journal=jbl-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -77262,7 +77358,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T01:12:12.271Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T01:12:23.079Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
