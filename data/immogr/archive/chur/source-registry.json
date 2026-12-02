@@ -2171,6 +2171,18 @@
       "lastCheckedAt": "2026-12-02T00:46:55.881Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-847c70ebb4063621",
+      "localityId": "chur",
+      "name": "Chur 1949 1 Karte 1:100 000 ; E 8°53&#039;25&quot;-E 9°54&#039;17&quot;/N 47°08&#039;28&quot;-N 46°38&#039;50&quot; Bern, UB Speichermagazin , BeM RAD 24389 ( M",
+      "canonicalUrl": "https://swisscollections.ch/Record/991130646719705501?sid=268671766",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:47:42.180Z",
+      "lastCheckedAt": "2026-12-02T00:47:42.180Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
