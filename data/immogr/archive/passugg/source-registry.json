@@ -2687,6 +2687,18 @@
       "lastCheckedAt": "2026-12-02T00:43:15.371Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e013aea9f846ee7b",
+      "localityId": "passugg",
+      "name": "[s.n.] 36",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T00:43:56.976Z",
+      "lastCheckedAt": "2026-12-02T00:43:56.976Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
