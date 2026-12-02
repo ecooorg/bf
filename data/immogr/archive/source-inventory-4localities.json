@@ -93163,10 +93163,15 @@
       "title": "Band 2",
       "url": "https://www.e-periodica.ch/search?q=chur&f:type=Volume&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft",
       "period": "Discovered as a linked public archive/document from Staatssekretariat für Wirtschaft 28’234",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:13:27.823Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Volume&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:13:27.823Z"
     },
     {
       "recordId": "src-cfb05dbac8995606",
@@ -220151,6 +220156,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-002&page=3"
+    },
+    {
+      "recordId": "src-cd099c5fa5f8765c",
+      "sourceId": "src-cd099c5fa5f8765c",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Volume&q=chur&f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=de",
+      "period": "Discovered as a linked public archive/document from Band 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Volume&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft"
+    },
+    {
+      "recordId": "src-b28f99eb6d886a21",
+      "sourceId": "src-b28f99eb6d886a21",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Volume&q=chur&f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=fr",
+      "period": "Discovered as a linked public archive/document from Band 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Volume&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft"
+    },
+    {
+      "recordId": "src-41617bded0237b5d",
+      "sourceId": "src-41617bded0237b5d",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Volume&q=chur&f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=en",
+      "period": "Discovered as a linked public archive/document from Band 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Volume&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft"
+    },
+    {
+      "recordId": "src-c617e8e71c38ea23",
+      "sourceId": "src-c617e8e71c38ea23",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 2",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:topic=social%20sciences&f:type=Volume&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft",
+      "period": "Discovered as a linked public archive/document from Band 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Volume&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -220171,7 +220228,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T09:13:10.421Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T09:13:27.823Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

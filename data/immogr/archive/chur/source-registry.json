@@ -6335,6 +6335,18 @@
       "lastCheckedAt": "2026-12-02T09:12:19.619Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5292864ba4a54a14",
+      "localityId": "chur",
+      "name": "Band 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Volume&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:13:27.823Z",
+      "lastCheckedAt": "2026-12-02T09:13:27.823Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
