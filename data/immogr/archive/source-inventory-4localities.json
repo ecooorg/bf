@@ -20230,10 +20230,15 @@
       "title": "Rossel, A. 2",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:editor=Schweizer%20Hotelier-Verein",
       "period": "Discovered as a linked public archive/document from Schweizer Hotelier-Verein 686",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizer%20Hotelier-Verein"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizer%20Hotelier-Verein",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:29:24.671Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:editor=Schweizer%20Hotelier-Verein",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:29:24.671Z"
     },
     {
       "recordId": "src-a37a960e37ea20c6",
@@ -113149,6 +113154,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+    },
+    {
+      "recordId": "src-7cfdde34df0a9e88",
+      "sourceId": "src-7cfdde34df0a9e88",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel%2C+A.&f:editor=Schweizer+Hotelier-Verein&lang=de",
+      "period": "Discovered as a linked public archive/document from Rossel, A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:editor=Schweizer%20Hotelier-Verein"
+    },
+    {
+      "recordId": "src-0d2992bdc083da1e",
+      "sourceId": "src-0d2992bdc083da1e",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel%2C+A.&f:editor=Schweizer+Hotelier-Verein&lang=fr",
+      "period": "Discovered as a linked public archive/document from Rossel, A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:editor=Schweizer%20Hotelier-Verein"
+    },
+    {
+      "recordId": "src-a237deb17230ec32",
+      "sourceId": "src-a237deb17230ec32",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel%2C+A.&f:editor=Schweizer+Hotelier-Verein&lang=en",
+      "period": "Discovered as a linked public archive/document from Rossel, A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:editor=Schweizer%20Hotelier-Verein"
+    },
+    {
+      "recordId": "src-9e9ab3ee49cc7792",
+      "sourceId": "src-9e9ab3ee49cc7792",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:author=Rossel,%20A.&f:editor=Schweizer%20Hotelier-Verein",
+      "period": "Discovered as a linked public archive/document from Rossel, A. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:editor=Schweizer%20Hotelier-Verein"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -113169,7 +113226,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T02:29:12.581Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T02:29:24.671Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

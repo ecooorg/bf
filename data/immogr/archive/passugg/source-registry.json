@@ -4223,6 +4223,18 @@
       "lastCheckedAt": "2026-12-02T02:28:37.571Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-25d8e475e888d50c",
+      "localityId": "passugg",
+      "name": "Rossel, A. 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Rossel,%20A.&f:editor=Schweizer%20Hotelier-Verein",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:29:24.671Z",
+      "lastCheckedAt": "2026-12-02T02:29:24.671Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
