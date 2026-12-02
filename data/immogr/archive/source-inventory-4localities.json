@@ -7597,10 +7597,15 @@
       "title": "Online-Schalter",
       "url": "https://www.chur.ch/index.php/online-schalter",
       "period": "Discovered as a linked public archive/document from Polizei Einsatzberichte Archiv",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/polizeinewsarchiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/polizeinewsarchiv",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:17:19.673Z",
+      "finalUrl": "https://www.chur.ch/index.php/online-schalter",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:17:19.673Z"
     },
     {
       "recordId": "src-6a518d523696247a",
@@ -64729,7 +64734,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:17:09.780Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:17:19.673Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

@@ -1775,6 +1775,18 @@
       "lastCheckedAt": "2026-12-02T00:16:38.972Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-14c60b85cf9dc672",
+      "localityId": "chur",
+      "name": "Online-Schalter",
+      "canonicalUrl": "https://www.chur.ch/index.php/online-schalter",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:17:19.673Z",
+      "lastCheckedAt": "2026-12-02T00:17:19.673Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
