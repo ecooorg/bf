@@ -3983,6 +3983,18 @@
       "lastCheckedAt": "2026-12-02T03:27:57.682Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ef44ad03b0793f2e",
+      "localityId": "chur",
+      "name": "[Baumwoll-Spinnerei Chur (Textilunternehmen)] [Dokumentensammlung] 1868-1870 Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bd 111",
+      "canonicalUrl": "https://swisscollections.ch/Record/991128943499705501?sid=268677750",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T03:28:50.371Z",
+      "lastCheckedAt": "2026-12-02T03:28:50.371Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

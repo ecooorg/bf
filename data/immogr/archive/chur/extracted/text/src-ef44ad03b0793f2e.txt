@@ -1,0 +1,190 @@
+[Baumwoll-Spinnerei Chur (Textilunternehmen)] 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ [Baumwoll-Spinnerei Chur (Text... 
+
+ [Baumwoll-Spinnerei Chur (Textilunternehmen)]
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ [Baumwoll-Spinnerei Chur (Textilunternehmen)] / 1868-1870 
+
+ 1 Mappe 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bd 111 
+
+ LEADER 
+ 00000npc a2200000 c 4500 
+
+ 001 
+ 991128943499705501 
+
+ 005 
+ 20250825084809.0 
+
+ 007 
+ cr#||||||||||| 
+
+ 008 
+ 040212i18681870sz 00| | ger 
+
+ 019 
+
+ |a  Hybride Titelaufnahme im Rahmen des DI-ZAS-Projekts 
+ |5  IDSBB/29.05.2020/A125 
+
+ 035 
+
+ |a  (swissbib)04097846X-41slsp_network 
+
+ 035 
+
+ |a  04097846X 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)003152900DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991128943499705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9931529000105504 
+ |9  (41SLSP_UBS)9931529000105504 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A125 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 082 
+ 1 
+ 4 
+
+ |a  330 
+ |2  15 
+
+ 110 
+ 2 
+
+ |a  Baumwoll-Spinnerei Chur 
+ |0  (DE-588)1086644999 
+ |4  aut 
+
+ 245 
+ 1 
+ 0 
+
+ |a  [Baumwoll-Spinnerei Chur (Textilunternehmen)] 
+ |p  [Dokumentensammlung] 
+
+ 264 
+
+ 0 
+
+ |c  1868-1870 
+
+ 300 
+
+ |a  1 Mappe 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 337 
+
+ |b  c 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 338 
+
+ |b  cr 
+ |2  rdacarrier 
+
+ 520 
+
+ |a  Statuten, Geschäftsordnung (1868); Jahres- sowie Geschäftsberichte, darunter auch Liquitations-Bericht (1868-1870) [Finanzwesen, Bilanzen] [Textilindustrie/Spinnereien/Spinnerei/Baumwolle Schweiz (Graubünden/Kanton)] 
+ |5  IDSBB/12.02.2004/bs-swa/op 
+
+ 650 
+
+ 7 
+
+ |a  Textilindustrie 
+ |0  (DE-STW)13145-2 
+ |2  stw 
+
+ 690 
+
+ |a 
