@@ -1,0 +1,197 @@
+Neunkirch 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Neunkirch 
+
+ Neunkirch
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Neunkirch / Wabern , 2003 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1031 Ed 2003 
+
+ Bern, UB Speichermagazin , BeM ZB AL 549 f : 1031:2003 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1031:2003 ( Plano )
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991116758239705501 
+
+ 005 
+ 20260707154647.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 201011s2003 sz | | ger d 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0082413 
+ |e  E0083820 
+ |f  N0474524 
+ |g  N0473847 
+
+ 035 
+
+ |a  (swissbib)223425826-41slsp_network 
+
+ 035 
+
+ |a  223425826 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)002857186DSV01 
+
+ 035 
+
+ |a  (NEBIS)004592371EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991116758239705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9928571860105504 
+ |9  (41SLSP_UBS)9928571860105504 
+
+ 035 
+
+ |a  (41SLSP_UBE)99116916651505511 
+ |9  (41SLSP_UBE)99116916651505511 
+
+ 035 
+
+ |a  (41SLSP_UZB)990045923710205508 
+ |9  (41SLSP_UZB)990045923710205508 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A100 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  gg 
+ |2  SzZuIDS BS/BE 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Neunkirch 
+
+ 250 
+
+ |a  Gesamtnachführung 2000, Ausg. 2003 
+
+ 255 
+
+ |a  1:25 000 
+ |b  winkeltreue schiefachsige Zylinderprojektion 
+ |c  E 8°24'13"-E 8°38'20"/N 47°45'24"-N 47°38'47" 
+
+ 264 
+
+ 1 
+
+ |a  Wabern 
+ |b  Bundesamt für Landestopographie 
+ |c  2003 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  48 x 70 cm, gef. 19 x 13 cm 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 490 
+ 1 
+
+ |a  Landeskarte d
