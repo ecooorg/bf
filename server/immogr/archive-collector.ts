@@ -41,7 +41,7 @@ export function selectNextArchiveLead(records:Lead[],cursorLocality?:string,skip
 export function stableArchiveId(url:string):string { return 'src-'+createHash('sha256').update(url).digest('hex').slice(0,16); }
 
 export function hasLocalitySignal(locality:string,value:string):boolean {
-  const words=String(value||'').toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').split(' ').filter(Boolean);
+  const words=String(value||'').toLowerCase().replaceAll('ä','a').replaceAll('ö','o').replaceAll('ü','u').replaceAll('é','e').replaceAll('è','e').replaceAll('ê','e').replaceAll('ô','o').replaceAll('à','a').replaceAll('ç','c').replace(/[^a-z0-9]+/g,' ').split(' ').filter(Boolean);
   const aliases:Record<string,string[]>={tschiertschen:['tschiertschen','tschierschen','7064'],praden:['praden','7063'],passugg:['passugg','7062'],chur:['chur','7000']};
   return (aliases[locality]||[locality]).some(token=>words.includes(token));
 }
@@ -53,6 +53,17 @@ export function isRelevantArchiveLead(lead:Lead):boolean {
   const locality=String(lead.locality||'');
   return LOCALITIES.includes(locality as typeof LOCALITIES[number])&&!isArchiveJunkTitle(String(lead.title||''))&&hasLocalitySignal(locality,[lead.title,lead.url,lead.period,lead.discoveredFrom].join(' '));
 }
+export function prepareArchiveQueue(records:Lead[]):{records:Lead[];rejectedJunk:number;manualReviewCount:number}{
+ const retained:Lead[]=[];let rejectedJunk=0;let manualReviewCount=0;
+ for(const row of records){
+  if(isArchiveJunkTitle(String(row.title||''))){rejectedJunk++;continue;}
+  const pending=row.fullCaptureStatus==='pending'||!row.fullCaptureStatus;
+  if(pending&&!isRelevantArchiveLead(row)){retained.push({...row,fullCaptureStatus:'manual_review',manualReviewReason:'Missing whole-word locality signal in title, URL, period or parent source context'});manualReviewCount++;continue;}
+  retained.push(row);
+ }
+ return {records:retained,rejectedJunk,manualReviewCount};
+}
+
 export function mayExpandArchiveQueue(records:Lead[],currentLead:Lead):boolean {
   return !records.some(row=>row!==currentLead&&(row.fullCaptureStatus==='pending'||!row.fullCaptureStatus)&&isRelevantArchiveLead(row));
 }
@@ -252,12 +263,14 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Rec
     const readText=async(path:string,fallback:string)=>{const item:any=blobs.get(path);if(!item)return fallback;return decodeBlob(await apiRequest('/git/blobs/'+item.sha));};
     const inventory=JSON.parse(await readText(INVENTORY_PATH,'{}'));
     const rawRecords:Lead[]=Array.isArray(inventory.records)?inventory.records:[];
-    const records=rawRecords.filter(isRelevantArchiveLead);
-    const rejectedRecords=rawRecords.length-records.length;
+    const preparedQueue=prepareArchiveQueue(rawRecords);
+    const records=preparedQueue.records;
+    const rejectedRecords=preparedQueue.rejectedJunk;
+    const manualReviewCount=preparedQueue.manualReviewCount;
     inventory.records=records;
     const lead=selectNextArchiveLead(records,String(inventory.collectionCursorLocality||''),skipUrls);
     activeLead=lead||undefined;
-    if(!lead){if(rejectedRecords){const cleaned=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now:new Date().toISOString(),leadUrl:'immogr-relevance-cleanup'});return {status:'queue_cleaned',rejectedRecords,commitSha:cleaned.commitSha};}return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};}
+    if(!lead){if(rejectedRecords||manualReviewCount){const cleaned=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now:new Date().toISOString(),leadUrl:'immogr-relevance-cleanup'});return {status:'queue_cleaned',rejectedRecords,manualReviewCount,commitSha:cleaned.commitSha};}return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};}
     const locality=String(lead.locality);
     const now=new Date().toISOString();
     const sourceId=stableArchiveId(lead.url);
