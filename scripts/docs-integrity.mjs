@@ -11,7 +11,7 @@ const required = [
   ['AGENTS.md', ['Single-source-of-truth map', 'Obligation map', 'Mandatory protocol for the beginning of every session', 'BIO-004', 'prescribe the next session’s task', 'Documentation layout (binding)']],
   ['TECHNICAL_SPECIFICATION.md', ['CURRENT NORMATIVE CONTRACT', 'Product success is user value, not test completion', 'Architect has one mode and one completion contract']],
   ['ROADMAP.md', ['CURRENT ROADMAP CONTROL', 'There is no persistent `NEXT_PATCH.md`', 'Current known high-priority product gap (revalidate every session)', 'Roadmap and history rules']],
-  ['TECHNICAL_REPORT.md', ['CURRENT EVIDENCE NOTE', 'Evidence boundary']],
+  ['CHANGELOG.md', ['CURRENT EVIDENCE NOTE', 'Evidence boundary']],
   ['CHANGELOG.md', ['Session governance and documentation consolidation']],
   ['README.md', ['AGENTS.md', 'direct-to-owner rental prospecting research system', 'docs/IMMOGR_MISSION_AND_METHOD.md']],
   ['docs/ARCHITECTURE.md', ['Architect user-flow invariant', 'Information quality workflow']],
@@ -51,6 +51,7 @@ const agents = readFileSync(join(root, 'AGENTS.md'), 'utf8');
 for (const obligation of ['BIO-001','BIO-002','BIO-003','BIO-004','BIO-005','BIO-006','BIO-007','BIO-008','BIO-009']) {
   if (!agents.includes(obligation)) fail(`AGENTS.md obligation map missing ${obligation}`);
 }
+if (existsSync(join(root, 'TECHNICAL_REPORT.md'))) fail('root TECHNICAL_REPORT.md is retired; all records belong in CHANGELOG.md');
 if (existsSync(join(root, 'NEXT_PATCH.md'))) fail('root NEXT_PATCH.md is retired and must be deleted');
 else ok('No persistent NEXT_PATCH.md assignment file');
 const retiredDocs = [
