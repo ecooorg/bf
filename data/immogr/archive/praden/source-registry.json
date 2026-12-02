@@ -4643,6 +4643,18 @@
       "lastCheckedAt": "2026-12-02T02:50:40.579Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6c1727aae0411741",
+      "localityId": "praden",
+      "name": "Naturwissenschaften 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=sciences&f:author=Sprecher,%20F.",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:51:37.073Z",
+      "lastCheckedAt": "2026-12-02T02:51:37.073Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
