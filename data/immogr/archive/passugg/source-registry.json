@@ -527,6 +527,18 @@
       "lastCheckedAt": "2026-12-02T11:17:11.073Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c0a45195f9b5e7a7",
+      "localityId": "passugg",
+      "name": "IIIF",
+      "canonicalUrl": "https://www.e-periodica.ch/iiif/htr-005:2014:0::1244/manifest",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T11:17:33.371Z",
+      "lastCheckedAt": "2026-12-02T11:17:33.371Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
