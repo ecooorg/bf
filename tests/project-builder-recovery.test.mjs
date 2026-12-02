@@ -707,7 +707,7 @@ test('P127.32 installs Chromium only when runtime checking is enabled and shares
   try {
     const results = await Promise.all([ensureChromiumInstalled(executable, install, true), ensureChromiumInstalled(executable, install, true), ensureChromiumInstalled(executable, install, true)]);
     assert.equal(installs, 1, 'parallel jobs share one browser download');
-    assert.equal(results.filter(Boolean).length, 1);
+    assert.ok(results.every(Boolean), 'all concurrent checks observed the missing browser and awaited the shared installation');
     assert.equal(await ensureChromiumInstalled(executable, install, true), false, 'later checks reuse the installed browser');
     await rm(executable);
     await assert.rejects(() => ensureChromiumInstalled(executable, install, false), /chromium_not_installed/);
