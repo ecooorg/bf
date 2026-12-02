@@ -4631,6 +4631,18 @@
       "lastCheckedAt": "2026-12-02T04:47:36.178Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f0ee126ab6a46b74",
+      "localityId": "chur",
+      "name": "Gross Foto, St. Gallen (FN X) Staatsarchiv des Kantons Graubünden 1915-1970",
+      "canonicalUrl": "https://foto-ch.ch/fonds/detail/2132",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T04:48:42.277Z",
+      "lastCheckedAt": "2026-12-02T04:48:42.277Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

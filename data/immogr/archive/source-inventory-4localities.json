@@ -79390,10 +79390,15 @@
       "title": "Gross Foto, St. Gallen (FN X) Staatsarchiv des Kantons Graubünden 1915-1970",
       "url": "https://foto-ch.ch/fonds/detail/2132",
       "period": "Discovered as a linked public archive/document from Foto Gross",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203"
+      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:48:42.277Z",
+      "finalUrl": "https://foto-ch.ch/fonds/detail/2132",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:48:42.277Z"
     },
     {
       "recordId": "src-46a3a38578ed1e2d",
@@ -163426,6 +163431,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&expand=topic"
+    },
+    {
+      "recordId": "src-8964a89512cf5ee4",
+      "sourceId": "src-8964a89512cf5ee4",
+      "locality": "chur",
+      "family": "historical_photo_catalogue",
+      "title": "Staatsarchiv des Kantons Graubünden",
+      "url": "https://foto-ch.ch/organisations/detail/189",
+      "period": "Discovered as a linked public archive/document from Gross Foto, St. Gallen (FN X) Staatsarchiv des Kantons Graubünden 1915-1970",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://foto-ch.ch/fonds/detail/2132"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -163446,7 +163464,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T04:48:27.071Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T04:48:42.277Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
