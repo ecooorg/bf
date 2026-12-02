@@ -1139,6 +1139,18 @@
       "lastCheckedAt": "2026-12-02T11:39:20.716Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c6daacde94770dc3",
+      "localityId": "passugg",
+      "name": "Rubrik Offener Brief zum Leserbrief vom Montag 26. September 2005 : Ja zu Integration mit der Gehörlosigkeit",
+      "canonicalUrl": "https://www.e-periodica.ch/view/son-006/2006/100/13",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T11:39:32.508Z",
+      "lastCheckedAt": "2026-12-02T11:39:32.508Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

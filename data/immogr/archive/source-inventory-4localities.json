@@ -10067,10 +10067,15 @@
       "title": "Rubrik Offener Brief zum Leserbrief vom Montag 26. September 2005 : Ja zu Integration mit der Gehörlosigkeit",
       "url": "https://www.e-periodica.ch/view/son-006/2006/100/13",
       "period": "Discovered as a linked public archive/document from Trommelwochenende in der Bildungsstätte Fontana in Passugg",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/view/son-006/2006/100/171"
+      "discoveredFrom": "https://www.e-periodica.ch/view/son-006/2006/100/171",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:39:32.508Z",
+      "finalUrl": "https://www.e-periodica.ch/view/son-006/2006/100/13",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:39:32.508Z"
     },
     {
       "recordId": "src-6a3f27bbfd3d25ec",
@@ -10588,6 +10593,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:39:20.716Z",
+  "lastCollectionAt": "2026-12-02T11:39:32.508Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
