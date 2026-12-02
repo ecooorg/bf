@@ -1,0 +1,170 @@
+Deutschland, Baden-Baden: Badhotel zum Hirsch 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Deutschland, Baden-Baden: Badh... 
+
+ Deutschland, Baden-Baden: Badhotel zum Hirsch
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Deutschland, Baden-Baden: Badhotel zum Hirsch / Ca. 1930-ca. 1940 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA PA 601 HAS 001.1.2 
+
+ LEADER 
+ 00000npmaa2200000 c 4500 
+
+ 001 
+ 991170432973705501 
+
+ 005 
+ 20240904183047.0 
+
+ 008 
+ 200512q19301940xx ger d 
+
+ 019 
+
+ |a  Exemplarspezifische Aufnahme, gesperrt für Veränderungen und das Anhängen von Signaturen. 
+ |5  HAN/11.11.2020/bmt 
+
+ 035 
+
+ |a  (HAN)000368715DSV05 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170432973705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972408091205504 
+ |9  (41SLSP_UBS)9972408091205504 
+
+ 040 
+
+ |a  CH-001880-7 
+ |b  ger 
+ |e  HAN-Katalogisierungsregeln 
+
+ 046 
+
+ |a  q 
+ |c  1930 
+ |e  1940 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Deutschland, Baden-Baden: Badhotel zum Hirsch 
+
+ 264 
+
+ 0 
+
+ |c  Ca. 1930-ca. 1940 
+
+ 336 
+
+ |b  xxx 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nz 
+ |2  rdacarrier 
+
+ 351 
+
+ |c  Teilserie=Sub-series=Sous-série 
+
+ 490 
+ 1 
+
+ |a  Verbandsarchiv Schweizer Hotelierverein (hotelleriesuisse). 1, Prospectus / Prospekte. A, Hotels im Ausland 
+ |v  2 
+
+ 546 
+
+ |a  Deutsch 
+
+ 583 
+ 0 
+
+ |b  Verzeichnung=Description=Inventaire 
+ |c  12.05.2020 
+ |i  Automatisiert nach HAN-Import 
+
+ 583 
+ 0 
+
+ |b  Verzeichnung=Description=Inventaire 
+ |f  ISAD(G) / HAN Katalogisierungsregeln für Archivbestände 
+ |i  Detailliert 
+
+ 830 
+
+ 0 
+
+ |a  Verbandsarchiv Schweizer Hotelierverein (hotelleriesuisse). 1, Prospectus / Prospekte. A, Hotels im Ausland 
+ |v  2 
+ |w  (HAN)000368712DSV0

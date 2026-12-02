@@ -2531,6 +2531,18 @@
       "lastCheckedAt": "2026-12-02T00:32:26.471Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-599e975df96a5ebe",
+      "localityId": "passugg",
+      "name": "2 : Deutschland, Baden-Baden: Badhotel zum Hirsch (1930-1940)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432973705501/HierarchyTree?recordID=991170432973705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:33:04.271Z",
+      "lastCheckedAt": "2026-12-02T00:33:04.271Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
