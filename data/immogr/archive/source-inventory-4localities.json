@@ -13803,6 +13803,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/details/11280165bsb"
+    },
+    {
+      "recordId": "src-49861e4fc49a7336",
+      "locality": "haldenstein",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Haldenstein: Betrachtungen zu den Fundmünzen des Kantons Thurgau : geografische Herkunft und Nominalstruktur",
+      "url": "https://www.e-periodica.ch/view/smb-001/2022/72/30",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Haldenstein%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-67f281c528c10b8e",
+      "locality": "haldenstein",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Haldenstein: /view/smb-001/2022/72/33",
+      "url": "https://www.e-periodica.ch/view/smb-001/2022/72/33",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Haldenstein%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b972f98d9a5eb797",
+      "locality": "haldenstein",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Haldenstein: /view/smb-001/2022/72/34",
+      "url": "https://www.e-periodica.ch/view/smb-001/2022/72/34",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Haldenstein%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-fd2b9e243c1ed8ba",
+      "locality": "haldenstein",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Haldenstein: Haldenstein [anonym] ; [nach Bullinger] 1757 / 1790 1 Zeichnung Zürich, ZB, Graphische Sammlung , STF Bullinger, Johann Balthasar XVII, 136",
+      "url": "https://swisscollections.ch/Record/991093657799705501?sid=268736636",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Haldenstein%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-0b869a13456b24ab",
+      "locality": "haldenstein",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Haldenstein: Gemeinde Haldenstein : Flurnamen durch Lorenz Gasser und Mithelfer in den Jahren 1986/87 zusammengetragen [1992] 1 Karte 1:10 000 ; E 9°27'-E 9°33'/N 46°54'-N 46°51' Zürich, ZB, Kartensammlung , 5 Jh 38: 1",
+      "url": "https://swisscollections.ch/Record/991010945149705501?sid=268736636",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Haldenstein%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2c8c41b5e10f13fc",
+      "locality": "haldenstein",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Haldenstein: [Graubünden] Hrsg. BAW-Bündner Wanderwege ; Verkehrsvereine [1990]-[1992] 2 Karten 1:40 000 Zürich, ZB, Kartensammlung , 16 Jh 88: 2",
+      "url": "https://swisscollections.ch/Record/991026430609705501?sid=268736636",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Haldenstein%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14066,11 +14144,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T18:45:12.846Z",
-      "leadsAdded": 18,
+      "lastProbedAt": "2026-12-02T21:27:07.427Z",
+      "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
@@ -14079,17 +14157,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "http_503"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:45:12.846Z"
@@ -15611,7 +15685,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "felsberg",
-  "lastDiscoveryAt": "2026-12-02T21:25:10.395Z",
+  "discoveryCursorLocality": "haldenstein",
+  "lastDiscoveryAt": "2026-12-02T21:27:07.427Z",
   "propertyProcessingCursorLocality": "maladers"
 }
