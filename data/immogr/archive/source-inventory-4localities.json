@@ -13209,11 +13209,17 @@
       "title": "SwissCollections record for Maienfeld: Disentis/Mustér : Oberalp - Greina - Sumvitg Redaktion: Vital Eggenberger, Maienfeld (Skirouten); Martin Maier, Bern (Schneeschuhrouten) : mit Schneeschuh-, Ski- und Snowboardrouten Schweiz 2016 © 2015 1 Karte 1:50 000 ; E 8°36'45\"-E 9°04'32\"/N 46°46'59\"-N 46°33'42\" ; winkeltreue schiefachsige Zylinderprojektion Solothurn, Zentralbibliothek , ZBS FH G 32/01/256 Zürich, ZB, Kartensammlung , 4 Hb 88",
       "url": "https://swisscollections.ch/Record/991019668699705501?sid=268733302",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maienfeld%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-28f15b7ea28c987c",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T20:09:29.322Z",
+      "finalUrl": "https://swisscollections.ch/Record/991019668699705501?sid=268733302",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T20:09:29.322Z"
     },
     {
       "recordId": "src-5b019493d5acd5b8",
@@ -13293,8 +13299,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "lenzerheide",
-  "lastCollectionAt": "2026-12-02T20:09:23.719Z",
+  "collectionCursorLocality": "maienfeld",
+  "lastCollectionAt": "2026-12-02T20:09:29.322Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
