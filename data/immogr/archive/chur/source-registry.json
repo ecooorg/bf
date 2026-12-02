@@ -5855,6 +5855,18 @@
       "lastCheckedAt": "2026-12-02T08:13:46.886Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7f198d38878f9661",
+      "localityId": "chur",
+      "name": "Français",
+      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=Faure%2C+Charles",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:15:19.185Z",
+      "lastCheckedAt": "2026-12-02T08:15:19.185Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
