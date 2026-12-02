@@ -4291,6 +4291,18 @@
       "lastCheckedAt": "2026-12-02T01:24:50.975Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fb29cdb9542d752f",
+      "localityId": "tschiertschen",
+      "name": "No. 17 : Geologische Karte des Diorit-Gebietes von Disentis bis Brigels / Leo Wehrli ; Schweiz. Geol...",
+      "canonicalUrl": "https://swisscollections.ch/Record/991076428289705501/HierarchyTree?recordID=991076428289705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:25:38.077Z",
+      "lastCheckedAt": "2026-12-02T01:25:38.077Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

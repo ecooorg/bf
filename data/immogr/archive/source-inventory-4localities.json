@@ -27771,10 +27771,15 @@
       "title": "No. 17 : Geologische Karte des Diorit-Gebietes von Disentis bis Brigels / Leo Wehrli ; Schweiz. Geol...",
       "url": "https://swisscollections.ch/Record/991076428289705501/HierarchyTree?recordID=991076428289705501",
       "period": "Discovered as a linked public archive/document from Arosa von Joos Cadisch 1919-1921 ; herausgegeben von der Schweiz. Geol. Kommission unter Leitung von Alb. Heim 1922 1 Karte 1:25 000 ; E 9°31&#039;-E 9°43&#039;",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991008841159705501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991008841159705501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:25:38.077Z",
+      "finalUrl": "https://swisscollections.ch/Record/991076428289705501/HierarchyTree?recordID=991076428289705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:25:38.077Z"
     },
     {
       "recordId": "src-b380502e0765c701",
@@ -83116,6 +83121,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=M%C3%BCller,%20Iso"
+    },
+    {
+      "recordId": "src-c638d7031efcdd15",
+      "sourceId": "src-c638d7031efcdd15",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Geologische Karte des Diorit-G...",
+      "url": "https://swisscollections.ch/Record/991076428289705501",
+      "period": "Discovered as a linked public archive/document from No. 17 : Geologische Karte des Diorit-Gebietes von Disentis bis Brigels / Leo Wehrli ; Schweiz. Geol...",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991076428289705501/HierarchyTree?recordID=991076428289705501"
+    },
+    {
+      "recordId": "src-8895d92fd76a24ad",
+      "sourceId": "src-8895d92fd76a24ad",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991076428289705501/&",
+      "period": "Discovered as a linked public archive/document from No. 17 : Geologische Karte des Diorit-Gebietes von Disentis bis Brigels / Leo Wehrli ; Schweiz. Geol...",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991076428289705501/HierarchyTree?recordID=991076428289705501"
+    },
+    {
+      "recordId": "src-961110064f025eee",
+      "sourceId": "src-961110064f025eee",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Online via e-rara.ch ; Volltext",
+      "url": "https://swisscollections.ch/Record/991076428289705501/http&",
+      "period": "Discovered as a linked public archive/document from No. 17 : Geologische Karte des Diorit-Gebietes von Disentis bis Brigels / Leo Wehrli ; Schweiz. Geol...",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991076428289705501/HierarchyTree?recordID=991076428289705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -83136,7 +83180,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:25:26.472Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:25:38.077Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

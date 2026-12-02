@@ -1,0 +1,181 @@
+Geologische Karte des Diorit-Gebietes von Disentis bis Brigels 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Geologische Karte des Diorit-G... 
+
+ Geologische Karte des Diorit-Gebietes von Disentis bis Brigels
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Geologische Karte des Diorit-Gebietes von Disentis bis Brigels / Leo Wehrli ; Schweiz. Geologische Kommission - Winterthur , 1894 
+
+ 1 Karte : mehrfarbig ; 24 x 35 cm 
+
+ Zürich, ZB, Kartensammlung , 3 Jh 16: 1 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991076428289705501 
+
+ 005 
+ 20250730164603.0 
+
+ 008 
+ 880218s1894 sz | || | | ||ger|d 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.3931/e-rara-30738 
+ |2  doi 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  50000 
+ |d  E0085000 
+ |e  E0090400 
+ |f  N0464700 
+ |g  N0464100 
+
+ 035 
+
+ |a  (swissbib)130617644-41slsp_network 
+
+ 035 
+
+ |a  130617644 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)000416767EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991076428289705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990004167670205508 
+ |9  (41SLSP_UZB)990004167670205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Geologische Karte des Diorit-Gebietes von Disentis bis Brigels 
+ |c  Leo Wehrli ; Schweiz. Geologische Kommission 
+
+ 255 
+
+ |a  1:50 000 
+ |c  E 8°50'-E 9°04'/N 46°47'-N 46°41' 
+
+ 264 
+
+ 1 
+
+ |a  Winterthur 
+ |b  J. Schlumpf 
+ |c  1894 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  24 x 35 cm 
+
+ 490 
+ 1 
+
+ |a  Geologische Karte der Schweiz, Spezialkarten 
+ |v  No. 17 
+
+ 650 
+
+ 7 
+
+ |a  Geologie 
+ |2  idszbzzk 
+
+ 650 
+
+ 7 
+
+ |a  GEOLOGISCHE KARTEN 
+ |9  ger 
+ |0  (ETHUDK)000036712 
+ |2  ethudk 
+
+ 650 
+
+ 
