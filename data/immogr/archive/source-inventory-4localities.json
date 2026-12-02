@@ -13381,11 +13381,17 @@
       "title": "Internet Archive record for Says: WIA News 2015-12-06",
       "url": "https://archive.org/details/wia-news_2015-12-06",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-c605c888df1f835b",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T20:53:07.617Z",
+      "finalUrl": "https://archive.org/details/wia-news_2015-12-06",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T20:53:07.617Z"
     },
     {
       "recordId": "src-da2f5e5adb2f32c0",
@@ -13476,45 +13482,6 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Sils%20im%20Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
       "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-52aeed33732e994d",
-      "locality": "summaprada",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Summaprada: LGR Organisation : zum Herausnehmen",
-      "url": "https://www.e-periodica.ch/view/jbl-002/2000/59/421",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Summaprada%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-88d377b776a84bd0",
-      "locality": "summaprada",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Summaprada: /view/jbl-002/2000/59/422",
-      "url": "https://www.e-periodica.ch/view/jbl-002/2000/59/422",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Summaprada%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-46618f50254b3cee",
-      "locality": "summaprada",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Summaprada: Amtliches",
-      "url": "https://www.e-periodica.ch/view/jbl-002/2001/61/204",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Summaprada%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13542,8 +13509,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rothenbrunnen",
-  "lastCollectionAt": "2026-12-02T20:49:56.922Z",
+  "collectionCursorLocality": "says",
+  "lastCollectionAt": "2026-12-02T20:53:07.617Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-02T18:15:47.384Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c605c888df1f835b",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: WIA News 2015-12-06",
+      "canonicalUrl": "https://archive.org/details/wia-news_2015-12-06",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T20:53:07.617Z",
+      "lastCheckedAt": "2026-12-02T20:53:07.617Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
