@@ -173669,10 +173669,15 @@
       "title": "Partnerschaft zwischen Chur Tourismus und Tschiertschen- Praden Arosa Tourismus und «Vier Pfoten... von Tschiertschen- Praden (v. L): Johann-Georg Bircher, Tour",
       "url": "https://www.e-periodica.ch/view/htr-005/2019/0/159",
       "period": "Discovered as a linked public archive/document from hotelleriesuisse 6",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:46:17.413Z",
+      "finalUrl": "https://www.e-periodica.ch/view/htr-005/2019/0/159",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:46:17.413Z"
     },
     {
       "recordId": "src-a1f8d51f9e215f2b",
@@ -182707,7 +182712,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T10:45:58.814Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T10:46:17.413Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
