@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 
 test('archive collector skips retry cooldown records without starving configured localities',()=>{
@@ -476,4 +476,14 @@ test('Wayback CDX discovery parser keeps only successful public captures',()=>{
  assert.equal(rows.length,2);
  assert.equal(rows[0].original,'https://www.chur.ch/archiv');
  assert.equal(rows[1].mimetype,'application/pdf');
+});
+
+test('E-Periodica and SwissCollections catalogue discovery extracts only direct record pages',()=>{
+ const e=extractArchiveCatalogueLinks('<a href="/view/htr-005/2014/0/1045">Passugg mit der Welt vernetzt</a><a href="/search?q=Passugg">Search</a>','https://www.e-periodica.ch/search?q=Passugg','/view/');
+ assert.equal(e.length,1);
+ assert.equal(e[0].url,'https://www.e-periodica.ch/view/htr-005/2014/0/1045');
+ assert.match(e[0].title,/Passugg/);
+ const s=extractArchiveCatalogueLinks('<a href="/Record/991123555019705501?sid=123">Umgebungskarte von Passugg</a><a href="/Search/Results?lookfor=Passugg">Search</a>','https://swisscollections.ch/Search/Results?lookfor=Passugg','/Record/');
+ assert.equal(s.length,1);
+ assert.match(s[0].url,/swisscollections\.ch\/Record\/991123555019705501/);
 });
