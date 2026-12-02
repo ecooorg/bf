@@ -4403,6 +4403,18 @@
       "lastCheckedAt": "2026-12-02T04:10:31.383Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-32ee13501f287942",
+      "localityId": "chur",
+      "name": "A : [leer] Allgemeines und Einzelnes (1990-2000)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432117605501/HierarchyTree?recordID=991170432117605501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T04:11:28.383Z",
+      "lastCheckedAt": "2026-12-02T04:11:28.383Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
