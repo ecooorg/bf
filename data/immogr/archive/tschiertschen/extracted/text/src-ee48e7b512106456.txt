@@ -1,0 +1,194 @@
+Kreuzlingen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Kreuzlingen 
+
+ Kreuzlingen
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Kreuzlingen / Wabern , 2004 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Bern, UB Speichermagazin , BeM ZB AL 549 f : 1034:2004 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1034:2004 ( Plano )
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991018642569705501 
+
+ 005 
+ 20260701162915.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 990209s2004 sz | | ger d 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0090612 
+ |e  E0092024 
+ |f  N0474500 
+ |g  N0473819 
+
+ 035 
+
+ |a  (swissbib)050218328-41slsp_network 
+
+ 035 
+
+ |a  050218328 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)003594697DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991018642569705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9935946970105504 
+ |9  (41SLSP_UBS)9935946970105504 
+
+ 035 
+
+ |a  (41SLSP_UBE)99116817890905511 
+ |9  (41SLSP_UBE)99116817890905511 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A100 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  gg 
+ |2  SzZuIDS BS/BE 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Kreuzlingen 
+
+ 250 
+
+ |a  Gesamtnachführung 2002, Ausg. 2004 
+
+ 255 
+
+ |a  1:25 000 
+ |c  E 9°06'12"-E 9°20'24"/N 47°45'00"-N 47°38'19" 
+
+ 264 
+
+ 1 
+
+ |a  Wabern 
+ |b  Bundesamt für Landestopographie 
+ |c  2004 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  48 x 70 cm, gef. 19 x 13 cm 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 490 
+ 1 
+
+ |a  Landeskarte der Schweiz 1:25 000 
+ |v  Bl. 1034, Ed. 2004 
+
+ 500 
+
+ |a  Der deutsche Gebietsanteil ist eine Wiedergabe der Topographischen Karte des Landesvermessungsamtes Baden-Württemberg (Gesamtnachführung 2002) 
+
+ 595 
+
+ |d  

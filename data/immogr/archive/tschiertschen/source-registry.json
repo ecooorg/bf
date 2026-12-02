@@ -4351,6 +4351,18 @@
       "lastCheckedAt": "2026-12-02T01:29:11.772Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ee48e7b512106456",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1034, Ed. 2004 : Kreuzlingen (2004)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991018642569705501/HierarchyTree?recordID=991018642569705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:29:55.376Z",
+      "lastCheckedAt": "2026-12-02T01:29:55.376Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
