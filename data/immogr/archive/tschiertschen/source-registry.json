@@ -1377,42 +1377,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-d9eea24f80e33985",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T22:07:35.118Z",
-      "lastCheckedAt": "2026-12-01T22:07:35.118Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-322999817e1c5659",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T22:08:15.174Z",
-      "lastCheckedAt": "2026-12-01T22:08:15.174Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-8feccae39e98e816",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T22:09:55.478Z",
-      "lastCheckedAt": "2026-12-01T22:09:55.478Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-b0c70f4d5717dc74",
       "localityId": "tschiertschen",
       "name": "Heft 1’553",
@@ -2265,42 +2229,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-c937e4eb59b40cbc",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:11:26.472Z",
-      "lastCheckedAt": "2026-12-01T23:11:26.472Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-772e8a4ae60abc1a",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:12:08.975Z",
-      "lastCheckedAt": "2026-12-01T23:12:08.975Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-08d367ce9973ea3e",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:12:50.080Z",
-      "lastCheckedAt": "2026-12-01T23:12:50.080Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-ea2d2b9338849cd2",
       "localityId": "tschiertschen",
       "name": "Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 593",
@@ -2405,42 +2333,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-01T23:19:33.978Z",
       "lastCheckedAt": "2026-12-01T23:19:33.978Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-56e1fdc59cf7c927",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Article&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:20:12.173Z",
-      "lastCheckedAt": "2026-12-01T23:20:12.173Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-76a0114de91bb68c",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Article&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:20:49.774Z",
-      "lastCheckedAt": "2026-12-01T23:20:49.774Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-4dff60c3be4eef07",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Article&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:21:58.976Z",
-      "lastCheckedAt": "2026-12-01T23:21:58.976Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -2553,42 +2445,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-70370f59eaf1a859",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Group&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:30:06.571Z",
-      "lastCheckedAt": "2026-12-01T23:30:06.571Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-54159c9a4952b02e",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Group&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:30:51.471Z",
-      "lastCheckedAt": "2026-12-01T23:30:51.471Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d732837c1bdd86fa",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Group&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:31:34.478Z",
-      "lastCheckedAt": "2026-12-01T23:31:34.478Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-1f3bf58ce1e730b8",
       "localityId": "tschiertschen",
       "name": "Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde 65",
@@ -2693,42 +2549,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-01T23:38:20.778Z",
       "lastCheckedAt": "2026-12-01T23:38:20.778Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-8e8dc3bd650c4c06",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Advertising&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:39:04.890Z",
-      "lastCheckedAt": "2026-12-01T23:39:04.890Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-afd70c1e8c2154ad",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Advertising&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:39:47.184Z",
-      "lastCheckedAt": "2026-12-01T23:39:47.184Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-6fd6dbdcc026e386",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Advertising&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:40:32.276Z",
-      "lastCheckedAt": "2026-12-01T23:40:32.276Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -2841,42 +2661,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-4dda39caf037d134",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Index&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:48:12.072Z",
-      "lastCheckedAt": "2026-12-01T23:48:12.072Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-c9f521ed73078eec",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Index&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:49:01.782Z",
-      "lastCheckedAt": "2026-12-01T23:49:01.782Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-6ae01541585c63f5",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Index&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:49:46.271Z",
-      "lastCheckedAt": "2026-12-01T23:49:46.271Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-7db206db0c0015d8",
       "localityId": "tschiertschen",
       "name": "Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun 19",
@@ -2981,42 +2765,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-01T23:56:28.178Z",
       "lastCheckedAt": "2026-12-01T23:56:28.178Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-eeabae0e3d2f6095",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:57:04.074Z",
-      "lastCheckedAt": "2026-12-01T23:57:04.074Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-26081edaa6eff3d6",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:57:42.973Z",
-      "lastCheckedAt": "2026-12-01T23:57:42.973Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-ce4e4e52e34e8cb8",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-01T23:58:21.472Z",
-      "lastCheckedAt": "2026-12-01T23:58:21.472Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -3129,42 +2877,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-86b13d28eb9af8f0",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:journal=sha-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T00:06:06.178Z",
-      "lastCheckedAt": "2026-12-02T00:06:06.178Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b192b7a447dc6bfa",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&f:journal=sha-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T00:06:51.875Z",
-      "lastCheckedAt": "2026-12-02T00:06:51.875Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-16878a1660e8407e",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&f:journal=sha-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T00:07:44.373Z",
-      "lastCheckedAt": "2026-12-02T00:07:44.373Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-6c162aedef82900a",
       "localityId": "tschiertschen",
       "name": "Staatssekretariat für Wirtschaft 593",
@@ -3269,42 +2981,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T00:18:09.472Z",
       "lastCheckedAt": "2026-12-02T00:18:09.472Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-4fbb1aa180bc15a8",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T00:18:48.483Z",
-      "lastCheckedAt": "2026-12-02T00:18:48.483Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-aef7578565d8092c",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T00:19:26.672Z",
-      "lastCheckedAt": "2026-12-02T00:19:26.672Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-f778c2093764db40",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T00:20:02.675Z",
-      "lastCheckedAt": "2026-12-02T00:20:02.675Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -4485,42 +4161,6 @@
       "status": "manual_review"
     },
     {
-      "sourceId": "src-0e4df264f6e81600",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:journal=bmb-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T01:38:36.981Z",
-      "lastCheckedAt": "2026-12-02T01:38:36.981Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-75b53f1a5ba7b909",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&f:journal=bmb-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T01:39:21.770Z",
-      "lastCheckedAt": "2026-12-02T01:39:21.770Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-1520a2d962e292b9",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&f:journal=bmb-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T01:40:19.579Z",
-      "lastCheckedAt": "2026-12-02T01:40:19.579Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-bda2620fa9567ccb",
       "localityId": "tschiertschen",
       "name": "Inhaltsverzeichnis 7",
@@ -4625,42 +4265,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T01:47:27.082Z",
       "lastCheckedAt": "2026-12-02T01:47:27.082Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b4963ae651fb4811",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:journal=slz-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T01:48:51.970Z",
-      "lastCheckedAt": "2026-12-02T01:48:51.970Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-342479d2e1a5ac0f",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&f:journal=slz-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T01:49:36.871Z",
-      "lastCheckedAt": "2026-12-02T01:49:36.871Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-95fd57dbddde7240",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&f:journal=slz-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T01:50:20.379Z",
-      "lastCheckedAt": "2026-12-02T01:50:20.379Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -4773,42 +4377,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-bbd01a70204e610a",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:journal=bmb-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T01:58:18.975Z",
-      "lastCheckedAt": "2026-12-02T01:58:18.975Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-fc61477f5f9c6fc3",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&f:journal=bmb-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T01:59:03.874Z",
-      "lastCheckedAt": "2026-12-02T01:59:03.874Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-aaf549553f4c347c",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&f:journal=bmb-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T01:59:48.672Z",
-      "lastCheckedAt": "2026-12-02T01:59:48.672Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-c99fc3d7075dd089",
       "localityId": "tschiertschen",
       "name": "Bibliographie 11",
@@ -4913,42 +4481,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T02:07:44.071Z",
       "lastCheckedAt": "2026-12-02T02:07:44.071Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-bb4692fea67e2555",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&expand=journal",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:08:30.377Z",
-      "lastCheckedAt": "2026-12-02T02:08:30.377Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-ac0ab3f530cb7e2b",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&expand=journal",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:09:45.080Z",
-      "lastCheckedAt": "2026-12-02T02:09:45.080Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-5a477ecde9049d67",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&expand=journal",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:10:38.282Z",
-      "lastCheckedAt": "2026-12-02T02:10:38.282Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -5061,42 +4593,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-6abb1ae5ca934fe7",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:author=%5Bs.n.%5D",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:20:54.980Z",
-      "lastCheckedAt": "2026-12-02T02:20:54.980Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-bc06bd3165689f7a",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&f:author=%5Bs.n.%5D",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:21:43.273Z",
-      "lastCheckedAt": "2026-12-02T02:21:43.273Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-c682622d08692716",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&f:author=%5Bs.n.%5D",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:22:30.482Z",
-      "lastCheckedAt": "2026-12-02T02:22:30.482Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-138acc4a7c4d7930",
       "localityId": "tschiertschen",
       "name": "Kapitel 4",
@@ -5201,42 +4697,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T02:30:42.376Z",
       "lastCheckedAt": "2026-12-02T02:30:42.376Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-59b0dce5b0b01a77",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:author=Coaz%2C+C.",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:31:32.574Z",
-      "lastCheckedAt": "2026-12-02T02:31:32.574Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-761042c7c4be865e",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&f:author=Coaz%2C+C.",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:32:19.278Z",
-      "lastCheckedAt": "2026-12-02T02:32:19.278Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-de6566ec3a26f726",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&f:author=Coaz%2C+C.",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:33:40.779Z",
-      "lastCheckedAt": "2026-12-02T02:33:40.779Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -5349,42 +4809,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-7dcc4315a819031f",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:author=Berther%2C+Norbert",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:43:00.879Z",
-      "lastCheckedAt": "2026-12-02T02:43:00.879Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d465bd21dc5d9c3d",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&f:author=Berther%2C+Norbert",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:43:46.279Z",
-      "lastCheckedAt": "2026-12-02T02:43:46.279Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-6ebfa09ff4806ce9",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&f:author=Berther%2C+Norbert",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:44:32.078Z",
-      "lastCheckedAt": "2026-12-02T02:44:32.078Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-007004e21f2ec225",
       "localityId": "tschiertschen",
       "name": "Bibliographie 8",
@@ -5469,42 +4893,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-5e887169a0e89402",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:author=Daum%2C+Marlise",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:51:25.283Z",
-      "lastCheckedAt": "2026-12-02T02:51:25.283Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-198477b19e127d2a",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&f:author=Daum%2C+Marlise",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:52:13.779Z",
-      "lastCheckedAt": "2026-12-02T02:52:13.779Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-0c0668722c259cc3",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&f:author=Daum%2C+Marlise",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:53:01.871Z",
-      "lastCheckedAt": "2026-12-02T02:53:01.871Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-44ac074981a5320a",
       "localityId": "tschiertschen",
       "name": "Bibliographie 8",
@@ -5561,42 +4949,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T02:57:35.677Z",
       "lastCheckedAt": "2026-12-02T02:57:35.677Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-2a58c78887eaf3f2",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:author=Saulle+Hippenmeyer%2C+Immacolata",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:58:23.681Z",
-      "lastCheckedAt": "2026-12-02T02:58:23.681Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-bffd73bec79fb2ad",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&f:author=Saulle+Hippenmeyer%2C+Immacolata",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T02:59:12.779Z",
-      "lastCheckedAt": "2026-12-02T02:59:12.779Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-aa72cfc68225cabe",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&f:author=Saulle+Hippenmeyer%2C+Immacolata",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T03:00:51.371Z",
-      "lastCheckedAt": "2026-12-02T03:00:51.371Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -5709,42 +5061,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-79a11a1ad0cbaa2b",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&expand=author",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T03:10:25.277Z",
-      "lastCheckedAt": "2026-12-02T03:10:25.277Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-ad398b799b6ca7b8",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&expand=author",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T03:11:15.882Z",
-      "lastCheckedAt": "2026-12-02T03:11:15.882Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-c578b2a78253144a",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&expand=author",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T03:12:07.570Z",
-      "lastCheckedAt": "2026-12-02T03:12:07.570Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-315b499072050738",
       "localityId": "tschiertschen",
       "name": "Heft 1’553",
@@ -5849,42 +5165,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T03:20:25.679Z",
       "lastCheckedAt": "2026-12-02T03:20:25.679Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-429289605bcbb579",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T03:21:17.076Z",
-      "lastCheckedAt": "2026-12-02T03:21:17.076Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-39e6a25b31801a81",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T03:22:39.172Z",
-      "lastCheckedAt": "2026-12-02T03:22:39.172Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-93bbd8d904354c58",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T03:23:31.071Z",
-      "lastCheckedAt": "2026-12-02T03:23:31.071Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -5997,42 +5277,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-c494aba96b6003b8",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=F.+Pieth&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T03:32:49.871Z",
-      "lastCheckedAt": "2026-12-02T03:32:49.871Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-8b20e0f5b3ced437",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=F.+Pieth&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T03:33:42.179Z",
-      "lastCheckedAt": "2026-12-02T03:33:42.179Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-3d2fa150db339150",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=F.+Pieth&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T03:34:35.881Z",
-      "lastCheckedAt": "2026-12-02T03:34:35.881Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-aeeda53a6542686f",
       "localityId": "tschiertschen",
       "name": "Artikel 107",
@@ -6137,42 +5381,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T03:43:53.172Z",
       "lastCheckedAt": "2026-12-02T03:43:53.172Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b34bcee599a9679a",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Schweizerischer+Lehrerverein&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T03:44:48.576Z",
-      "lastCheckedAt": "2026-12-02T03:44:48.576Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-6e8bf4bcf66ad478",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Schweizerischer+Lehrerverein&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T03:45:43.484Z",
-      "lastCheckedAt": "2026-12-02T03:45:43.484Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d78975719668deab",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Schweizerischer+Lehrerverein&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T03:48:06.472Z",
-      "lastCheckedAt": "2026-12-02T03:48:06.472Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -6285,42 +5493,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-3df3ffdf0c839f1d",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Schweizer+Hotelier-Verein&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T03:59:53.784Z",
-      "lastCheckedAt": "2026-12-02T03:59:53.784Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-3cc75603426b2661",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Schweizer+Hotelier-Verein&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T04:03:17.873Z",
-      "lastCheckedAt": "2026-12-02T04:03:17.873Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-7e14b3b2be19a8bc",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Schweizer+Hotelier-Verein&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T04:04:25.675Z",
-      "lastCheckedAt": "2026-12-02T04:04:25.675Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-c6654d4d99bf12bc",
       "localityId": "tschiertschen",
       "name": "Heft 101",
@@ -6425,42 +5597,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T04:18:54.874Z",
       "lastCheckedAt": "2026-12-02T04:18:54.874Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-70866bae6b016ee1",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T04:19:48.275Z",
-      "lastCheckedAt": "2026-12-02T04:19:48.275Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-1e599b480c2ec738",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T04:20:40.582Z",
-      "lastCheckedAt": "2026-12-02T04:20:40.582Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d5a632b7be37aa5f",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T04:21:32.080Z",
-      "lastCheckedAt": "2026-12-02T04:21:32.080Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -6573,42 +5709,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-0c3e82fe894a4acf",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&expand=editor",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T04:34:48.079Z",
-      "lastCheckedAt": "2026-12-02T04:34:48.079Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-ab71b3f621e3d13a",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&expand=editor",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T04:35:38.182Z",
-      "lastCheckedAt": "2026-12-02T04:35:38.182Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b0099ffa2cb21454",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&expand=editor",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T04:36:31.378Z",
-      "lastCheckedAt": "2026-12-02T04:36:31.378Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-d8600cb554d1b872",
       "localityId": "tschiertschen",
       "name": "Heft 1’553",
@@ -6713,42 +5813,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T04:46:00.576Z",
       "lastCheckedAt": "2026-12-02T04:46:00.576Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-c7c6fb714c0afa2c",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=social+sciences&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T04:46:54.671Z",
-      "lastCheckedAt": "2026-12-02T04:46:54.671Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-7e5a9cf4d058b95b",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=social+sciences&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T04:47:49.871Z",
-      "lastCheckedAt": "2026-12-02T04:47:49.871Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-c1d8431f53719c97",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=social+sciences&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T04:48:55.371Z",
-      "lastCheckedAt": "2026-12-02T04:48:55.371Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -6861,42 +5925,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-4d023e50d3f0acfa",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T05:02:28.480Z",
-      "lastCheckedAt": "2026-12-02T05:02:28.480Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-1eb3a569598f2095",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T05:03:24.179Z",
-      "lastCheckedAt": "2026-12-02T05:03:24.179Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-42c81b03342e85ec",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T05:04:22.385Z",
-      "lastCheckedAt": "2026-12-02T05:04:22.385Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-e70ca352073febc9",
       "localityId": "tschiertschen",
       "name": "Artikel 285",
@@ -6957,18 +5985,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-b5790230180061f3",
-      "localityId": "tschiertschen",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T05:12:07.483Z",
-      "lastCheckedAt": "2026-12-02T05:12:07.483Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-c6945f4a108cde7c",
       "localityId": "tschiertschen",
       "name": "Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde 186",
@@ -7001,42 +6017,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T05:15:22.675Z",
       "lastCheckedAt": "2026-12-02T05:15:22.675Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-852eed87ee0ad160",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=arts%2C+architecture&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T05:18:10.083Z",
-      "lastCheckedAt": "2026-12-02T05:18:10.083Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-7d50885957b1203d",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=arts%2C+architecture&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T05:21:33.576Z",
-      "lastCheckedAt": "2026-12-02T05:21:33.576Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-36c7462c53cd7317",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=arts%2C+architecture&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T05:22:30.675Z",
-      "lastCheckedAt": "2026-12-02T05:22:30.675Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -7149,42 +6129,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-83941173706e7f06",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=technology&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T05:34:26.251Z",
-      "lastCheckedAt": "2026-12-02T05:34:26.251Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-f8b80a4e98fff3e4",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=technology&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T05:41:46.311Z",
-      "lastCheckedAt": "2026-12-02T05:41:46.311Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-efe98cbeff55a672",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=technology&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T05:42:59.109Z",
-      "lastCheckedAt": "2026-12-02T05:42:59.109Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-544217f802c98b9d",
       "localityId": "tschiertschen",
       "name": "Rubrik 85",
@@ -7293,42 +6237,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-ae512bbf1b48ce6d",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=sciences&lang=de&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T05:56:52.002Z",
-      "lastCheckedAt": "2026-12-02T05:56:52.002Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-3ad831d7193b3f05",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=sciences&lang=fr&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T05:57:50.005Z",
-      "lastCheckedAt": "2026-12-02T05:57:50.005Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-e7ea666c07bf60b0",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=sciences&lang=en&q=tschiertschen",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T05:58:51.105Z",
-      "lastCheckedAt": "2026-12-02T05:58:51.105Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-790e1e2f9f2604aa",
       "localityId": "tschiertschen",
       "name": "Artikel 85",
@@ -7389,18 +6297,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-a59f1aace730c6e4",
-      "localityId": "tschiertschen",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=sciences&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T06:04:54.909Z",
-      "lastCheckedAt": "2026-12-02T06:04:54.909Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-7ec950d6dc007534",
       "localityId": "tschiertschen",
       "name": "Jahresbericht der Naturforschenden Gesellschaft Graubünden 48",
@@ -7433,42 +6329,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T06:08:35.705Z",
       "lastCheckedAt": "2026-12-02T06:08:35.705Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-bfb517265ff163d4",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&expand=topic",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T06:09:34.710Z",
-      "lastCheckedAt": "2026-12-02T06:09:34.710Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-2e1df680aaec02e3",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&expand=topic",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T06:10:35.010Z",
-      "lastCheckedAt": "2026-12-02T06:10:35.010Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-84a289956194607d",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&expand=topic",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T06:13:54.951Z",
-      "lastCheckedAt": "2026-12-02T06:13:54.951Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -7677,42 +6537,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-ca6a94b027fe1341",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&page=2",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T06:48:45.366Z",
-      "lastCheckedAt": "2026-12-02T06:48:45.366Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b828345123d3ffd2",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&page=2",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T06:53:11.166Z",
-      "lastCheckedAt": "2026-12-02T06:53:11.166Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-dd564676bc6cdfd7",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&page=2",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T06:54:14.771Z",
-      "lastCheckedAt": "2026-12-02T06:54:14.771Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-ff9bf2af74f62c3b",
       "localityId": "tschiertschen",
       "name": "Zeige 13 mehr",
@@ -7781,42 +6605,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T07:02:34.225Z",
       "lastCheckedAt": "2026-12-02T07:02:34.225Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-e81f819346bb1c7f",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&page=3",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T07:04:20.525Z",
-      "lastCheckedAt": "2026-12-02T07:04:20.525Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-f54ae571cc76c86e",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&page=3",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T07:05:21.125Z",
-      "lastCheckedAt": "2026-12-02T07:05:21.125Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-3c6a46303704bfa0",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&page=3",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T07:06:34.820Z",
-      "lastCheckedAt": "2026-12-02T07:06:34.820Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -7917,42 +6705,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-8323516d65ef9123",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&page=4",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T07:22:14.038Z",
-      "lastCheckedAt": "2026-12-02T07:22:14.038Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-20b5f05d60e5ef47",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&page=4",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T07:26:39.963Z",
-      "lastCheckedAt": "2026-12-02T07:26:39.963Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-25097bfdab39ec45",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&page=4",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T07:27:43.466Z",
-      "lastCheckedAt": "2026-12-02T07:27:43.466Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-29241e76ce29a94a",
       "localityId": "tschiertschen",
       "name": "Zeige 45 mehr",
@@ -8033,42 +6785,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T07:41:05.825Z",
       "lastCheckedAt": "2026-12-02T07:41:05.825Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-bc50f7d817762648",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&page=5",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T07:42:11.630Z",
-      "lastCheckedAt": "2026-12-02T07:42:11.630Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-1744efedb9c0e0e7",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&page=5",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T07:43:34.831Z",
-      "lastCheckedAt": "2026-12-02T07:43:34.831Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-5f996224b1b6b26b",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&page=5",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T07:45:58.207Z",
-      "lastCheckedAt": "2026-12-02T07:45:58.207Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -8157,42 +6873,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-b051659cb695a2e2",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&page=6",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T07:59:44.676Z",
-      "lastCheckedAt": "2026-12-02T07:59:44.676Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-3cb9f7d8effb102c",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&page=6",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T08:01:34.478Z",
-      "lastCheckedAt": "2026-12-02T08:01:34.478Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d55eb9454b3adcfb",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&page=6",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T08:02:51.486Z",
-      "lastCheckedAt": "2026-12-02T08:02:51.486Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-4e4a0c3d33764d8e",
       "localityId": "tschiertschen",
       "name": "Zeige 13 mehr",
@@ -8277,42 +6957,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-73caa3010dafc6fc",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&page=7",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T08:14:03.181Z",
-      "lastCheckedAt": "2026-12-02T08:14:03.181Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-ea61ea57d605a0c5",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&page=7",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T08:15:34.286Z",
-      "lastCheckedAt": "2026-12-02T08:15:34.286Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-4dfe88cde84b5aab",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&page=7",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T08:16:40.379Z",
-      "lastCheckedAt": "2026-12-02T08:16:40.379Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-ce5524b14ab10437",
       "localityId": "tschiertschen",
       "name": "Zeige 13 mehr",
@@ -8381,42 +7025,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T08:23:50.959Z",
       "lastCheckedAt": "2026-12-02T08:23:50.959Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-ff52dc75661cfd40",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&page=8",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T08:24:58.863Z",
-      "lastCheckedAt": "2026-12-02T08:24:58.863Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-7392824da9daa8f7",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&page=8",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T08:26:01.557Z",
-      "lastCheckedAt": "2026-12-02T08:26:01.557Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-1b1891e435a560b6",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&page=8",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T08:28:39.229Z",
-      "lastCheckedAt": "2026-12-02T08:28:39.229Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -8505,42 +7113,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-050a4f5b021d5116",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&page=9",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T08:45:11.725Z",
-      "lastCheckedAt": "2026-12-02T08:45:11.725Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-a39e59b1cdeb9db0",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&page=9",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T08:46:18.332Z",
-      "lastCheckedAt": "2026-12-02T08:46:18.332Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-092b7997e3d3a9da",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&page=9",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T08:47:22.917Z",
-      "lastCheckedAt": "2026-12-02T08:47:22.917Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-a822e876f168882b",
       "localityId": "tschiertschen",
       "name": "Zeige 13 mehr",
@@ -8609,42 +7181,6 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T08:54:54.422Z",
       "lastCheckedAt": "2026-12-02T08:54:54.422Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-16693b63bf09d864",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&page=10",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T08:55:59.630Z",
-      "lastCheckedAt": "2026-12-02T08:55:59.630Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-4391a927fc11685a",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&page=10",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T08:57:04.022Z",
-      "lastCheckedAt": "2026-12-02T08:57:04.022Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-4c8f89adb6cd8f0c",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&page=10",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T08:58:09.328Z",
-      "lastCheckedAt": "2026-12-02T08:58:09.328Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     },
@@ -8865,42 +7401,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-4fc5e0a01df69cf9",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=tschiertschen&lang=de&f:journal=sha-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T09:23:40.023Z",
-      "lastCheckedAt": "2026-12-02T09:23:40.023Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-276f9e6603f04100",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=tschiertschen&lang=fr&f:journal=sha-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T09:25:45.329Z",
-      "lastCheckedAt": "2026-12-02T09:25:45.329Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-0cf8d1ddf004c2dc",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=tschiertschen&lang=en&f:journal=sha-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T09:26:52.426Z",
-      "lastCheckedAt": "2026-12-02T09:26:52.426Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-a9b5ce83b589885c",
       "localityId": "tschiertschen",
       "name": "Staatssekretariat für Wirtschaft 593",
@@ -9009,42 +7509,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-82175ece21d2df87",
-      "localityId": "tschiertschen",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=tschiertschen&lang=de&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T09:40:20.926Z",
-      "lastCheckedAt": "2026-12-02T09:40:20.926Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-2818ad755e9b4412",
-      "localityId": "tschiertschen",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=tschiertschen&lang=fr&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T09:41:41.620Z",
-      "lastCheckedAt": "2026-12-02T09:41:41.620Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-af5ea721e4a01215",
-      "localityId": "tschiertschen",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=tschiertschen&lang=en&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T09:42:47.419Z",
-      "lastCheckedAt": "2026-12-02T09:42:47.419Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-e49bfe979f066687",
       "localityId": "tschiertschen",
       "name": "Staatssekretariat für Wirtschaft 572",
@@ -9125,6 +7589,18 @@
       "sourceFamily": "periodical_archives",
       "firstSeenAt": "2026-12-02T10:05:32.034Z",
       "lastCheckedAt": "2026-12-02T10:05:32.034Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d4c13a33acce3c2a",
+      "localityId": "tschiertschen",
+      "name": "BÖS-&#x27; Sporthotel Edelweiß 7064 Tschiertschen GR Fur Schulreisen und Schulferienlager Prospekte verlangen durch Familie W. Mathys, Kuchenchef Telefon 081 -3",
+      "canonicalUrl": "https://www.e-periodica.ch/view/scs-003/1971/58/437",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T10:06:53.060Z",
+      "lastCheckedAt": "2026-12-02T10:06:53.060Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
     }

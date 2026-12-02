@@ -6267,10 +6267,15 @@
       "title": "BÖS-&#x27; Sporthotel Edelweiß 7064 Tschiertschen GR Fur Schulreisen und Schulferienlager Prospekte verlangen durch Familie W. Mathys, Kuchenchef Telefon 081 -3",
       "url": "https://www.e-periodica.ch/view/scs-003/1971/58/437",
       "period": "Discovered as a linked public archive/document from Schweizer Schule 3",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&f:journal=scs-003"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&f:journal=scs-003",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:06:53.060Z",
+      "finalUrl": "https://www.e-periodica.ch/view/scs-003/1971/58/437",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:06:53.060Z"
     },
     {
       "recordId": "src-7f7e073057610ee8",
@@ -7604,7 +7609,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T10:05:50.140Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T10:06:53.060Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
