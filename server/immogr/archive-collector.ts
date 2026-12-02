@@ -456,14 +456,18 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
         const removedIds=new Set(removedDocs.map((doc:any)=>String(doc.sourceId||'')));
         const retainedIds=new Set(docs.map((doc:any)=>String(doc.sourceId||'')));
         const nextRows=rows.filter((row:any)=>!removedIds.has(String(row.sourceId||''))||retainedIds.has(String(row.sourceId||'')));
-        updates[base+'/source-registry.json']=JSON.stringify({sources:nextRows},null,2)+'\\n';
+        updates[base+'/source-registry.json']=JSON.stringify({sources:nextRows},null,2)+'\n';
         const retainedPaths=new Set(docs.map((doc:any)=>String(doc.textPath||'')).filter(Boolean));
         for(const doc of removedDocs){const path=String(doc.textPath||'');if(path&&!retainedPaths.has(path))updates[path]=null;}
       }
       const finalProperties=[...byId.values()].sort((a:any,b:any)=>String(a.displayName).localeCompare(String(b.displayName),'de-CH'));
       updates[base+'/properties.jsonl']=jsonl(finalProperties);
       const manifest=JSON.parse(await readExistingBlobFromTree(entries,base+'/manifest.json')||'{}');
-      manifest.totals={...(manifest.totals||{}),documents:docs.length,propertyRecords:finalProperties.length};
+      const registryForManifest=JSON.parse(String(updates[base+'/source-registry.json']||await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{\"sources\":[]}'));
+      const sourceRowsForManifest=Array.isArray(registryForManifest)?registryForManifest:(registryForManifest.sources||[]);
+      manifest.totals={...(manifest.totals||{}),sources:sourceRowsForManifest.length+manualDocs.length,documents:docs.length+manualDocs.length,pages:docs.reduce((n:number,d:any)=>n+Number(d.pageCount||0),0)+manualDocs.reduce((n:number,d:any)=>n+Number(d.pageCount||0),0),propertyRecords:finalProperties.length};
+      manifest.sourceFamilies=(manifest.sourceFamilies||[]).map((family:any)=>({...family,sourceCount:sourceRowsForManifest.filter((row:any)=>row.sourceFamily===family.id).length+manualDocs.filter((doc:any)=>doc.sourceFamily===family.id).length,documentCount:docs.filter((doc:any)=>doc.sourceFamily===family.id).length+manualDocs.filter((doc:any)=>doc.sourceFamily===family.id).length}));
+      if(!manifest.sourceFamilies.some((family:any)=>family.id==='owner_supplied_public_exports'))manifest.sourceFamilies.push({id:'owner_supplied_public_exports',label:'Owner-supplied permitted public-source exports',priority:5,status:manualDocs.length?'partially_collected':'not_started',sourceCount:manualDocs.length,documentCount:manualDocs.length});
       manifest.processing={lastProcessedAt:now,documentsScanned:allDocs.length,extractedCandidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,removedJunkDocuments:removedDocs.length,manualDocuments:manualDocs.length,reviewRequired:finalProperties.filter((item:any)=>item.status==='needs_review').length};
       manifest.updatedAt=now;updates[base+'/manifest.json']=JSON.stringify(manifest,null,2)+'\n';
     }
