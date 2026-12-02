@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-02T18:52:12.261Z",
+  "updatedAt": "2026-12-02T19:41:24.499Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -121,8 +121,8 @@
       "label": "SwissCollections bibliographic catalogue discovery",
       "priority": 2,
       "status": "not_started",
-      "sourceCount": 2,
-      "documentCount": 2
+      "sourceCount": 1,
+      "documentCount": 1
     },
     {
       "id": "openalex_discovery",
@@ -230,8 +230,8 @@
     }
   ],
   "totals": {
-    "sources": 5,
-    "documents": 5,
+    "sources": 4,
+    "documents": 4,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0
@@ -274,7 +274,7 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T17:47:32.158Z",
+    "lastProcessedAt": "2026-12-02T19:41:24.499Z",
     "documentsScanned": 4,
     "extractedCandidates": 0,
     "newCards": 0,
@@ -282,7 +282,33 @@
     "deduplicatedCards": 0,
     "removedJunkDocuments": 1,
     "manualDocuments": 0,
-    "reviewRequired": 0
+    "reviewRequired": 0,
+    "documentExtraction": {
+      "doc-4428d68a416bbdb5": {
+        "parserVersion": 2,
+        "textSha256": "a4ec470d8d35af56940634bb90c536f4e675cee013052bb224001336dd5e6e5c",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T19:41:24.499Z"
+      },
+      "doc-3cf0a90815a43f57": {
+        "parserVersion": 2,
+        "textSha256": "fa07c44fe404856c682a2766df9eae4a4de93bc7ba16a164c48c7a5f865b26a5",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T19:41:24.499Z"
+      },
+      "doc-2bce75dad454aab2": {
+        "parserVersion": 2,
+        "textSha256": "e5cad0dec4a627ef4daf1c61970193038592c2192d8e63779bca2be4c230138f",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T19:41:24.499Z"
+      },
+      "doc-668d6e4b228ebeb3": {
+        "parserVersion": 2,
+        "textSha256": "9d0a6f65eddc46fd37c549233984ec763706588e5034e837671f686239a0e7c1",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T19:41:24.499Z"
+      }
+    }
   },
   "yearCoverage": {
     "2006": {
