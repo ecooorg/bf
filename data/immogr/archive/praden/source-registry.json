@@ -8303,6 +8303,18 @@
       "lastCheckedAt": "2026-12-02T10:05:50.140Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-764de14028d3755f",
+      "localityId": "praden",
+      "name": "&#x2F;Aménagement du torrent) 1252, 2835 - Agriculture 3338, 3381 Praden GR. Ortsnamen 2380 Prättigau GR",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bib-003/1991/67/363",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:07:17.660Z",
+      "lastCheckedAt": "2026-12-02T10:07:17.660Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
