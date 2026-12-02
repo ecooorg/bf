@@ -311,7 +311,7 @@ function extractArchivedRentalCandidates(doc:any,locality:{id:string;name:string
     const area=quote.match(/(?:\b(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$)|\b(?:area|fläche)\s*(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$))/i);
     const map=quote.match(/\bmap\s*([A-Z]\d{1,2})\b/i);
     const unitType=/wohnung|apartment|appartement/i.test(quote)?'apartment':/chalet/i.test(quote)?'chalet':/haus|house/i.test(quote)?'house':/zimmer|room/i.test(quote)?'room':'unknown';
-    const propertyId='rental-'+createHash('sha256').update([locality.id,doc.documentId||doc.url,normalizePropertyIdentity(title)].join('|')).digest('hex').slice(0,18);
+    const propertyId='rental-'+createHash('sha256').update([locality.id,doc.documentId||doc.url,normalizePropertyIdentity(title),map?map[1]:'',rooms?(rooms[1]||rooms[2]).replace(',','.'): '',area?(area[1]||area[2]):''].join('|')).digest('hex').slice(0,18);
     return [{propertyId,localityId:locality.id,displayName:title,unitType,address:null,aliases:[],
       description:'Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.',
       rentalEpisodes:year?[{from:String(year),to:null,format:'catalogue publication; exact rental dates unverified',evidenceIds:[doc.documentId].filter(Boolean)}]:[],
@@ -362,7 +362,7 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
         if(identityMatch&&byIdMatch)byId.delete(candidate.propertyId);
         if(!match){byId.set(candidate.propertyId,candidate);added++;continue;}
         const evidence=[...(match.evidence||[])];let changed=false;
-        for(const item of candidate.evidence||[])if(!evidence.some((other:any)=>other.documentId===item.documentId&&other.entry===item.entry&&other.url===item.url)){evidence.push(item);changed=true;}
+        for(const item of candidate.evidence||[])if(!evidence.some((other:any)=>other.documentId===item.documentId&&other.entry===item.entry&&other.url===item.url&&other.quote===item.quote)){evidence.push(item);changed=true;}
         const rentalEpisodes=[...(match.rentalEpisodes||[])];
         for(const incoming of candidate.rentalEpisodes||[]){
           const current=rentalEpisodes.find((episode:any)=>String(episode.from||'')===String(incoming.from||''));
