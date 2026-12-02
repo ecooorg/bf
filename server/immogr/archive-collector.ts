@@ -511,7 +511,7 @@ async function discoverNextWaybackLeads():Promise<Record<string,unknown>>{
   const known=new Set((inventory.records||[]).map((row:any)=>String(row.url||'')));
   const outcomes=await Promise.all(batch.map(async locality=>{
     const domainProfile=locality.sourceDomains?.[0];if(!domainProfile)return {locality:locality.id,domain:'',leads:[],status:'no_source_domain'};
-    const domain=String(domainProfile.domain||'').toLowerCase().replace(/^https?:\\/\\//,'').replace(/\\/$/,'');
+    const domain=String(domainProfile.domain||'').toLowerCase().replace(/^https?:\/\//,'').replace(/\/$/,'');
     const slug=waybackSlug(locality.canonicalName);
     const archiveTerms='archiv|geschichte|history|chronik|brosch|unterkunft|ferien|gastgeber|tourismus|publikation|ferienwohnung|ferienhaus|apartment|chalet|vermiet';
     const urlPattern=domainProfile.localitySpecific?archiveTerms:escapeArchiveRegex(slug);
