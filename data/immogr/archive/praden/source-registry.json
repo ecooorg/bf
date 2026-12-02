@@ -5051,6 +5051,18 @@
       "lastCheckedAt": "2026-12-02T03:22:53.175Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9993093bcb517468",
+      "localityId": "praden",
+      "name": "Coaz, C. 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz,%20C.&f:editor=F.%20Pieth",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:23:43.277Z",
+      "lastCheckedAt": "2026-12-02T03:23:43.277Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
