@@ -2339,6 +2339,18 @@
       "lastCheckedAt": "2026-12-02T11:45:45.109Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7ae4c3c88057fe0a",
+      "localityId": "chur",
+      "name": "Chur begeistert 2024 — accommodation section, page 9",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/sites/chur/files/2024-05/chur-begeistert-web.pdf",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T11:50:22.315Z",
+      "lastCheckedAt": "2026-12-02T11:50:22.315Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
