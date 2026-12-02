@@ -181,6 +181,9 @@ test('P132.27 GitHub fast-forward conflicts retry and a source error does not ab
  const {readFile}=await import('node:fs/promises');
  const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
  assert.match(collector,/for\(let attempt=0;attempt<4;attempt\+\+\)/);
+ assert.match(collector,/message\.includes\('GITHUB_PATCH_422'\)/);
+ assert.match(collector,/propertyProcessingInFlight/);
+ assert.match(collector,/runArchivePropertyProcessingCycleUnlocked/);
  assert.match(collector,/skipUrls\.push\(failedUrl\)/);
  assert.match(collector,/if\(status==='error'\)/);
 });
