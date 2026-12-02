@@ -13904,19 +13904,6 @@
       "capturedAt": "2026-12-02T21:52:41.848Z"
     },
     {
-      "recordId": "src-af7a2682c3879ae3",
-      "locality": "trin",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Trin: /view/jgr-003/2022/152/64",
-      "url": "https://www.e-periodica.ch/view/jgr-003/2022/152/64",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-35a12c8dcb7ff380",
       "locality": "trin",
       "family": "e_periodica_discovery",
@@ -13969,7 +13956,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-02T22:02:11.648Z",
+  "lastCollectionAt": "2026-12-02T22:02:19.749Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
