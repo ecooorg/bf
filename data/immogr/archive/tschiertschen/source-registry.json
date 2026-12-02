@@ -4099,6 +4099,18 @@
       "lastCheckedAt": "2026-12-02T01:12:55.671Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-47703e787f144eca",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1034, Ed. 1972 : Kreuzlingen (1975)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991061347079705501/HierarchyTree?recordID=991061347079705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:13:36.978Z",
+      "lastCheckedAt": "2026-12-02T01:13:36.978Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
