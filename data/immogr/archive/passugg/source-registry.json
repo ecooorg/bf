@@ -6899,6 +6899,18 @@
       "lastCheckedAt": "2026-12-02T07:09:33.025Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0e532e3a22143183",
+      "localityId": "passugg",
+      "name": ".— an. Prospekte durch das Verkehrsbureau. BAD PASSUGG Das Schweizer „Vichy&quot;. 830 Meter Uber Meer",
+      "canonicalUrl": "https://www.e-periodica.ch/view/slz-002/1924/69/451",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:10:38.221Z",
+      "lastCheckedAt": "2026-12-02T07:10:38.221Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
