@@ -14067,6 +14067,84 @@
       "finalUrl": "https://swisscollections.ch/Record/991131082519705501?sid=268738764",
       "captureReason": null,
       "capturedAt": "2026-12-02T22:18:25.854Z"
+    },
+    {
+      "recordId": "src-f134317c9939ebae",
+      "locality": "domleschg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domleschg: Beitrag zur Kenntnis der Schmetterlingsfauna des Domleschgs und Heinzenbergs, Kanton Graubünden , Schweiz (Lepidoptera)",
+      "url": "https://www.e-periodica.ch/view/enh-003/2006/56/9",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domleschg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5c2e94659b8df1c0",
+      "locality": "domleschg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domleschg: /view/enh-003/2006/56/10",
+      "url": "https://www.e-periodica.ch/view/enh-003/2006/56/10",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domleschg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5dc2b336306e6724",
+      "locality": "domleschg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domleschg: /view/enh-003/2006/56/432",
+      "url": "https://www.e-periodica.ch/view/enh-003/2006/56/432",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domleschg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-675e2121771f6f25",
+      "locality": "domleschg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domleschg: Sarganserland, Chur-Domleschg : Velokarte mit den offiziellen Routen \"Veloland Schweiz\" in Zusammenarb. mit: Verkehrs-Club der Schweiz VCS 2005 1 Karte 1:60 000 ; E 9°09'-E 9°38'/N 47°11'-N 46°39' ; winkeltreue, schiefachsige Zylinderprojektion Zürich, ZB, Kartensammlung , 16 Hb 88: 2: 13 Ed 2005",
+      "url": "https://swisscollections.ch/Record/991077991239705501?sid=268739031",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-ac52b4483afce923",
+      "locality": "domleschg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domleschg: Sargans, Chur, Domleschg : Velokarte mit Mountain-Bike-Routen = carte cycliste avec routes VTT Hrsg.: Verkehrs-Club der Schweiz (VCS) 1995 1 Karte 1:60 000 ; E 9°09'-E 9°38'/N 47°11'-N 46°39' Zürich, ZB, Kartensammlung , 16 Hb 88: 2: 17 Ed 1995",
+      "url": "https://swisscollections.ch/Record/991014480699705501?sid=268739031",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-4ef687e106be919d",
+      "locality": "domleschg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domleschg: Thusis, Heinzenberg, Domleschg : Wanderkarte Kartogr. Bearbeitung: Orell Füssli Kartographie AG, Zürich ; Hrsg.: Tourismusforum Heinzenberg-Domleschg, in Zusammenarbeit mit BAW Bündner Wanderwege [2003] 1 Karte in 2 Teilen 1:25 000 ; E 9°18'-E 9°32'/N 46°51'-N 46°35' Zürich, ZB, Kartensammlung , 16 Jh 49: 54",
+      "url": "https://swisscollections.ch/Record/991110517109705501?sid=268739031",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14990,11 +15068,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T19:52:33.467Z",
-      "leadsAdded": 16,
+      "lastProbedAt": "2026-12-02T22:21:40.018Z",
+      "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_local_matches",
@@ -15003,17 +15081,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:52:33.467Z"
@@ -15815,7 +15889,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "cazis",
-  "lastDiscoveryAt": "2026-12-02T22:18:20.956Z",
+  "discoveryCursorLocality": "domleschg",
+  "lastDiscoveryAt": "2026-12-02T22:21:40.018Z",
   "propertyProcessingCursorLocality": "tamins"
 }
