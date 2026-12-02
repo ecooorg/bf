@@ -35009,10 +35009,15 @@
       "title": "Valer, M. 1",
       "url": "https://www.e-periodica.ch/search?q=praden&f:author=Valer,%20M.&f:editor=B%C3%BCndnerischer%20Lehrerverein",
       "period": "Discovered as a linked public archive/document from Bündnerischer Lehrerverein 44",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:02:35.772Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Valer,%20M.&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:02:35.772Z"
     },
     {
       "recordId": "src-a2573a133828d691",
@@ -146932,6 +146937,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?f:editor=Schweizer+Hotelier-Verein&lang=de&q=tschiertschen"
+    },
+    {
+      "recordId": "src-9d330ab87a3892d6",
+      "sourceId": "src-9d330ab87a3892d6",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Valer%2C+M.&f:editor=B%C3%BCndnerischer+Lehrerverein&lang=de",
+      "period": "Discovered as a linked public archive/document from Valer, M. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Valer,%20M.&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+    },
+    {
+      "recordId": "src-19b8f6010194e0a3",
+      "sourceId": "src-19b8f6010194e0a3",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Valer%2C+M.&f:editor=B%C3%BCndnerischer+Lehrerverein&lang=fr",
+      "period": "Discovered as a linked public archive/document from Valer, M. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Valer,%20M.&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+    },
+    {
+      "recordId": "src-92cf4909d95e0963",
+      "sourceId": "src-92cf4909d95e0963",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Valer%2C+M.&f:editor=B%C3%BCndnerischer+Lehrerverein&lang=en",
+      "period": "Discovered as a linked public archive/document from Valer, M. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Valer,%20M.&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+    },
+    {
+      "recordId": "src-7bf49b9571b2fe9d",
+      "sourceId": "src-7bf49b9571b2fe9d",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:author=Valer,%20M.&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "period": "Discovered as a linked public archive/document from Valer, M. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Valer,%20M.&f:editor=B%C3%BCndnerischer%20Lehrerverein"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -146952,7 +147009,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T03:59:53.784Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T04:02:35.772Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

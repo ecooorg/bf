@@ -5459,6 +5459,18 @@
       "lastCheckedAt": "2026-12-02T03:59:13.073Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-effdab17c35d1f05",
+      "localityId": "praden",
+      "name": "Valer, M. 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Valer,%20M.&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:02:35.772Z",
+      "lastCheckedAt": "2026-12-02T04:02:35.772Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
