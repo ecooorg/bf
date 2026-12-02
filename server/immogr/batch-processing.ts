@@ -126,13 +126,14 @@ async function execute(progress: ImmoGRBatchProgress): Promise<void> {
   }
 }
 
-export async function startOrResumeImmoGRBatch(): Promise<{ started: boolean; progress: ImmoGRBatchProgress }> {
+export async function startOrResumeImmoGRBatch(options: { restartCompleted?: boolean } = {}): Promise<{ started: boolean; progress: ImmoGRBatchProgress }> {
   if (active && activePromise) {
     const progress = await readImmoGRBatchProgress();
     if (!progress) throw new Error('BATCH_PROGRESS_UNAVAILABLE');
     return { started: false, progress };
   }
   let progress = await readImmoGRBatchProgress();
+  if (progress?.status === 'completed' && progress.completedLocalities.length === 45 && !options.restartCompleted) return { started: false, progress };
   if (progress?.status === 'completed' && progress.completedLocalities.length === 45) {
     progress = { ...progress, runId: randomUUID(), status: 'running', completedLocalities: [], currentLocality: null, results: [], startedAt: new Date().toISOString(), updatedAt: new Date().toISOString(), finishedAt: undefined, error: undefined };
   } else if (!progress || progress.status !== 'running') {
