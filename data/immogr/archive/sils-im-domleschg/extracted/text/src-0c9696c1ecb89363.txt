@@ -1,0 +1,452 @@
+Ruines de Realta 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Ruines de Realta 
+
+ Ruines de Realta
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: graphik@zb.uzh.ch 
+
+ Kurzformat 
+
+ Ruines de Realta / [Charles-Rodolphe Weibel-Comtesse] = Hoch-Realta - [Erscheinungsort nicht ermittelbar] , [ca. 1840] 
+
+ 1 Lithographie : Bild 13,3 x 20,3 cm, Blatt 21,4 x 30,2 cm 
+
+ Zürich, ZB, Graphische Sammlung , Realta GR I, 4 
+
+ LEADER 
+ 00000nkm a2200000 c 4500 
+
+ 001 
+ 991106555259705501 
+
+ 005 
+ 20241216173610.0 
+
+ 008 
+ 061113s1840 sz ||| i|zxx 
+
+ 035 
+
+ |a  (swissbib)164027726-41slsp_network 
+
+ 035 
+
+ |a  164027726 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)005266837EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991106555259705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990052668370205508 
+ |9  (41SLSP_UZB)990052668370205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Ruines de Realta 
+ |c  [Charles-Rodolphe Weibel-Comtesse] = Hoch-Realta 
+
+ 246 
+ 1 
+ 1 
+
+ |a  Hoch-Realta 
+
+ 264 
+
+ 1 
+
+ |a  [Erscheinungsort nicht ermittelbar] 
+ |b  [Verlag nicht ermittelbar] 
+ |c  [ca. 1840] 
+
+ 300 
+
+ |a  1 Lithographie 
+ |c  Bild 13,3 x 20,3 cm, Blatt 21,4 x 30,2 cm 
+
+ 500 
+
+ |a  Oben links "III", oben rechts "No. 39" 
+
+ 500 
+
+ |a  Aus "Album de la Suisse pittoresque publié par Weibel-Comtesse à Neuchâtel, 1836-1842" 
+
+ 510 
+ 0 
+
+ |a  Graubünden in alten Ansichten (Rhät. Museum Chur, 2002), S. 332; Weber S. 199, Nr. 135 
+
+ 520 
+
+ |a  Burganlage Hohenrätien von Osten 
+
+ 651 
+
+ 7 
+
+ |a  Realta (Graubünden, Schweiz) 
+ |2  idszbzzg 
+
+ 651 
+
+ 7 
+
+ |a  Sils im Domleschg 
+ |2  idszbzzg 
+
+ 655 
+
+ 7 
+
+ |a  Grafik 
+ |2  gnd-content 
+
+ 700 
+ 1 
+
+ |a  Weibel-Comtesse, Charles Rodolphe 
+ |d  1796-1856 
+ |0  (DE-588)1089413211 
+
+ 852 
+ 4 
+
+ |b  Z02 
+ |c  GSM 
+ |j  Realta GR I, 4 
+ |9  (41SLSP_UZB)990052668370205508 
+
+ 900 
+
+ |a  IDSZ1ZH 
+
+ 900 
+
+ |a  IDSZ2zbzmix200611e 
+ |c  IDSZ2schn 
+
+ 949 
+
+ |c  GSM 
+ |p  70 
+ |j  Realta GR I, 4 
+ |b  Z02 
+ |9  (41SLSP_UZB)990052668370205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990052668370205508 
+ |9  (41SLSP_UZB)990052668370205508 
+
+ 993 
+
+ |a  000006023 
+ |x  uzb-ZG 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990052668370205508 
+
+ AVD 
+ 0 
+
+ |b  12464303370005508 
+ |u  https://slsp-uzb.alma.exlibrisgroup.com/view/delivery/41SLSP_UZB/12464303370005508/13464316000005508 
+ |e  Vorschaubild 
+ |s  1 file/s (jpg) 
+ |m  2020-11-09 14:31:27 
+ |g  Z02 
+ |i  VIEW 
+ |d  https://slsp-uzb.alma.exlibrisgroup.com/view/delivery/thumbnail/41SLSP_UZB/12464303370005508 
+ |n  2020-11-09 14:31:48 
+ |k  System 
+ |l  System 
+ |c  https://slsp-uzb.alma.exlibrisgroup.com/discovery/delivery/41SLSP_UZB:UZB/12464303370005508 
+ |9  (41SLSP_UZB)990052668370205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Graphische Sammlung , Realta GR I, 4 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Grafik 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Digitalisat: 
+
+ Vorschaubild , 1 file/s (jpg) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Ruines de Realta / [Charles-Rodolphe Weibel-Comtesse] = Hoch-Realta 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ [Erscheinungsort nicht ermittelbar] , [Verlag nicht ermittelbar] , [ca. 1840] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Lithographie ; Bild 13,3 x 20,3 cm, Blatt 21,4 x 30,2 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Person: 
+
+ Weibel-Comtesse, Charles Rodolphe (1796-1856) GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ [Erscheinungsort nicht ermittelbar] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alternativtitel: 
+
+ Hoch-Realta 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Realta (Graubünden, Schweiz) 
+
+ Sils im Domleschg 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Grafik 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Inhalt und innere Ordnung
+
+ Inhalt: 
+
+ Burganlage Hohenrätien von Osten 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Anmerkungen
+
+ Allgemeine Anmerkung: 
+
+ Oben links "III", oben rechts "No. 39" 
+
+ Aus "Album de la Suisse pittoresque publié par Weibel-Comtesse à Neuchâtel, 1836-1842" 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sprache, Schrift: 
+
+ Kein sprachlicher Inhalt 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Bibliographischer Nachweis: 
+
+ Graubünden in alten Ansichten (Rhät. Museum Chur, 2002), S. 332; Weber S. 199, Nr. 135 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991106555259705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)164027726-41slsp_network 
+
+ 164027726 
+
+ (NEBIS)005266837EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991106555259705501 
+
+ (41SLSP_UZB)990052668370205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen
