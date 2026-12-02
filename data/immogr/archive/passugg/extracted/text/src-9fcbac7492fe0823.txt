@@ -1,0 +1,48 @@
+Hilfe 
+
+ Hilfe zur erweiterten Suche
+
+ Suchfelder 
+
+ Suchgruppen 
+
+ Suchfelder 
+
+ Wenn Sie das erste Mal die erweiterte Suche aufrufen, erscheinen
+ verschiedene Suchfelder. In jedem Feld können Sie einen Suchbegriff
+ eingeben. Folgende Suchoperatoren 
+ sind erlaubt.
+
+ Jedes Eingabefeld ist mit einem Auswahlmenü versehen, mit welchem Sie das
+ Suchfeld auswählen können (z.B. Titel, Autor). Sie können Suchfelder beliebig kombinieren.
+
+ Mit der Einstellung "Suchbedingung" können Sie die Relation zwischen den
+ einzelnen Feldern innerhalb einer Suchgruppe festlegen.
+
+ "Mit ALLEN Wörtern" - Gibt nur die Treffer zurück, die alle Wörter
+ bzw. Phrasen enthalten (entspricht dem booleschen UND).
+
+ "Mit IRGENDEINEM der Wörter" - Gibt die Treffer zurück, die mindestens
+ eines der Wörter oder Phrasen enthalten (entspricht dem booleschen ODER).
+
+ "OHNE die Wörter" - Gibt alle Treffer zurück, die nicht die
+ angegebenen Wörter oder Phrasen enthalten (entspricht dem booleschen NICHT).
+
+ Mit der Schaltfläche "Suchfeld hinzufügen" können weitere Suchfelder
+ hinzugefügt werden und mit den Kreuzchen können sie wieder entfernt werden.
+
+ Suchgruppen 
+
+ Manche Suchen sind komplizierter und eine einfache Suche über verschiedene Felder
+ reicht hierfür nicht aus. Beispiel: Sie wollen nach Titeln zur Geschichte Indiens und
+ Chinas suchen. Wenn Sie die Suchbegriffe in das Feld "Mit ALLEN Wörtern"
+ eingeben, so erhalten Sie nur die Titel, welche die Geschichte von Indien
+ UND China behandeln. Verwenden Sie die Suchbedingung "Mit IRGENDEINEM der
+ Wörter", so erhalten Sie auch Titel, die nichts mit China oder Indien
+ zu tun haben sondern nur den Begriff "Geschichte" enthalten.
+
+ Mit Suchgruppen können Sie Suchfelder zu einer Suche gruppieren. Jedes
+ Mal, wenn Sie die Schaltfläche "Suchgruppe hinzufügen" anwählen, wird eine
+ neue Gruppe von Suchfeldern hinzugefügt. Sie können auch Gruppen mit dem Kreuzchen,
+ das rechts oben in einer Gruppe erscheint wenn mindestens zwei Gruppen angezeigt werden,
+ wie
