@@ -1979,6 +1979,18 @@
       "lastCheckedAt": "2026-12-02T00:29:17.072Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-625c29cad6cca1d7",
+      "localityId": "chur",
+      "name": "Stadtplan",
+      "canonicalUrl": "https://www.chur.ch/index.php/ortsplan",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:30:28.972Z",
+      "lastCheckedAt": "2026-12-02T00:30:28.972Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
