@@ -11,9 +11,10 @@
     "araschgen",
     "bonaduz",
     "churwalden",
-    "domat-ems"
+    "domat-ems",
+    "felsberg"
   ],
-  "currentLocality": "felsberg",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -95,8 +96,19 @@
       "processedLocalities": [
         "domat-ems"
       ]
+    },
+    {
+      "localityId": "felsberg",
+      "status": "idle",
+      "reason": "no_new_property_evidence",
+      "commitSha": "0608abf6650df791f9c8c679fdc252ce96f16b6b",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "felsberg"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:14.242Z"
+  "updatedAt": "2026-12-02T21:24:16.804Z"
 }
