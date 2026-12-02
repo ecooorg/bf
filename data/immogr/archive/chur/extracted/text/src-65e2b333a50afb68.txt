@@ -1,0 +1,186 @@
+Ordnungen und Bräuche eines Ehrs. Handwerks der Tischmacheren in der Stadt Chur 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Ordnungen und Bräuche eines Eh... 
+
+ Ordnungen und Bräuche eines Ehrs. Handwerks der Tischmacheren in der Stadt Chur
+
+ Meisser, S. 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Ordnungen und Bräuche eines Ehrs. Handwerks der Tischmacheren in der Stadt Chur / [Erscheinungsort nicht ermittelbar] , [1899] 
+
+ 1 Bd. 
+
+ LEADER 
+ 00000naa a22000002c 4500 
+
+ 001 
+ 991053454039705501 
+
+ 005 
+ 20201223015019.0 
+
+ 008 
+ 080228s1899 sz 00| | ger 
+
+ 035 
+
+ |a  (swissbib)005748771-41slsp_network 
+
+ 035 
+
+ |a  005748771 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSLU)000881966ILU01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991053454039705501 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914316147605505 
+ |9  (41SLSP_RZS)9914316147605505 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A258 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Meisser, S. 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Ordnungen und Bräuche eines Ehrs. Handwerks der Tischmacheren in der Stadt Chur 
+
+ 264 
+
+ 1 
+
+ |a  [Erscheinungsort nicht ermittelbar] 
+ |b  [Verlag nicht ermittelbar] 
+ |c  [1899] 
+
+ 300 
+
+ |a  1 Bd. 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 773 
+ 0 
+
+ |t  Bündnerisches Monatsblatt 
+ |g  1899 
+ |g  yr:1899/1902 
+ |g  no:1899/1902 
+ |q  1899 
+ |w  (IDSLU)000247891ILU01 
+
+ 986 
+
+ |a  (41SLSP_RZS)9914316147605505 
+ |9  (41SLSP_RZS)9914316147605505 
+
+ 990 
+
+ |f  medea 484979 
+ |9  LOCAL 
+ |9  (41SLSP_RZS)9914316147605505 
+
+ 998 
+
+ |a  no_inventory_analytical 
+ |9  local 
+ |9  (41SLSP_RZS)9914316147605505 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basi

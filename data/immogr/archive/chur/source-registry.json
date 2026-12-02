@@ -4535,6 +4535,18 @@
       "lastCheckedAt": "2026-12-02T04:26:52.576Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-65e2b333a50afb68",
+      "localityId": "chur",
+      "name": "1899 : Ordnungen und Bräuche eines Ehrs. Handwerks der Tischmacheren in der Stadt Chur (1899)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991053454039705501/HierarchyTree?recordID=991053454039705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T04:40:28.175Z",
+      "lastCheckedAt": "2026-12-02T04:40:28.175Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

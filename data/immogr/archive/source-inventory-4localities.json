@@ -78892,10 +78892,15 @@
       "title": "1899 : Ordnungen und Bräuche eines Ehrs. Handwerks der Tischmacheren in der Stadt Chur (1899)",
       "url": "https://swisscollections.ch/Record/991053454039705501/HierarchyTree?recordID=991053454039705501",
       "period": "Discovered as a linked public archive/document from Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991031289979705501/HierarchyTree?recordID=991031289979705501"
+      "discoveredFrom": "https://swisscollections.ch/Record/991031289979705501/HierarchyTree?recordID=991031289979705501",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:40:28.175Z",
+      "finalUrl": "https://swisscollections.ch/Record/991053454039705501/HierarchyTree?recordID=991053454039705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:40:28.175Z"
     },
     {
       "recordId": "src-449cef60a74f538e",
@@ -159964,6 +159969,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:journal=egh-001"
+    },
+    {
+      "recordId": "src-76a7a6b6821fe035",
+      "sourceId": "src-76a7a6b6821fe035",
+      "locality": "chur",
+      "family": "historical_local_history",
+      "title": "Ordnungen und Bräuche eines Eh...",
+      "url": "https://swisscollections.ch/Record/991053454039705501",
+      "period": "Discovered as a linked public archive/document from 1899 : Ordnungen und Bräuche eines Ehrs. Handwerks der Tischmacheren in der Stadt Chur (1899)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991053454039705501/HierarchyTree?recordID=991053454039705501"
+    },
+    {
+      "recordId": "src-0367c2561c4b39a4",
+      "sourceId": "src-0367c2561c4b39a4",
+      "locality": "chur",
+      "family": "historical_local_history",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991053454039705501/https&",
+      "period": "Discovered as a linked public archive/document from 1899 : Ordnungen und Bräuche eines Ehrs. Handwerks der Tischmacheren in der Stadt Chur (1899)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991053454039705501/HierarchyTree?recordID=991053454039705501"
+    },
+    {
+      "recordId": "src-c46401229e2ba811",
+      "sourceId": "src-c46401229e2ba811",
+      "locality": "chur",
+      "family": "historical_local_history",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991053454039705501/&",
+      "period": "Discovered as a linked public archive/document from 1899 : Ordnungen und Bräuche eines Ehrs. Handwerks der Tischmacheren in der Stadt Chur (1899)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991053454039705501/HierarchyTree?recordID=991053454039705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -159984,7 +160028,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T04:40:13.572Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T04:40:28.175Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
