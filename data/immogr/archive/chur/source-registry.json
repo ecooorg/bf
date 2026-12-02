@@ -3263,6 +3263,18 @@
       "lastCheckedAt": "2026-12-02T02:32:07.671Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-30a8decb545a9926",
+      "localityId": "chur",
+      "name": "ASMZ : Sicherheit Schweiz : Allgemeine schweizerische Militärzeitschrift 326",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&f:journal=asm-004",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:33:28.478Z",
+      "lastCheckedAt": "2026-12-02T02:33:28.478Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
