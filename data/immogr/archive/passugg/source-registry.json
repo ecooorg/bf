@@ -4919,6 +4919,18 @@
       "lastCheckedAt": "2026-12-02T03:21:42.382Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-69041878b8fac79e",
+      "localityId": "passugg",
+      "name": "Anhang 70",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&expand=editor",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:23:05.576Z",
+      "lastCheckedAt": "2026-12-02T03:23:05.576Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
