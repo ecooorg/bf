@@ -5147,6 +5147,18 @@
       "lastCheckedAt": "2026-12-02T03:30:08.282Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0077d6ba26081e2f",
+      "localityId": "praden",
+      "name": "Anhang 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Appendix&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:31:16.082Z",
+      "lastCheckedAt": "2026-12-02T03:31:16.082Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
