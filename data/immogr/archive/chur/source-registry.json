@@ -2687,6 +2687,18 @@
       "lastCheckedAt": "2026-12-02T10:58:12.720Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5959abbdc2b57221",
+      "localityId": "chur",
+      "name": "Zeitalters der Erleuchtung, Seelisberg Stiftung las Rosas Rojas, Chur 1 1 8 Stiftung Ortsbild",
+      "canonicalUrl": "https://www.e-periodica.ch/view/sha-002/2006/124/7831",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:59:47.113Z",
+      "lastCheckedAt": "2026-12-02T10:59:47.113Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

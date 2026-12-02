@@ -91911,10 +91911,15 @@
       "title": "Zeitalters der Erleuchtung, Seelisberg Stiftung las Rosas Rojas, Chur 1 1 8 Stiftung Ortsbild",
       "url": "https://www.e-periodica.ch/view/sha-002/2006/124/7831",
       "period": "Discovered as a linked public archive/document from Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 4’804",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&f:journal=sha-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&f:journal=sha-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:59:47.113Z",
+      "finalUrl": "https://www.e-periodica.ch/view/sha-002/2006/124/7831",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:59:47.113Z"
     },
     {
       "recordId": "src-add666536633ca33",
@@ -182837,7 +182842,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T10:58:45.017Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T10:59:47.113Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
