@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, safeUrl, isArchiveJunkTitle, hasLocalitySignal, isRelevantArchiveLead, mayExpandArchiveQueue } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, safeUrl, isArchiveJunkTitle, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue } from '../server/immogr/archive-collector.ts';
 
 test('archive collector skips retry cooldown records without starving other localities',()=>{
  const delayed={locality:'tschiertschen',fullCaptureStatus:'pending',nextAttemptAt:'2999-01-01T00:00:00.000Z',url:'https://example.org/delayed'};
@@ -148,6 +148,8 @@ test('P132.27 archive admission rejects known noise and requires a whole-word lo
  assert.equal(isArchiveJunkTitle('Les cahiers des Musées de Môtiers'),true);
  assert.equal(isArchiveJunkTitle('Vayson de Pradenne'),true);
  assert.equal(hasLocalitySignal('praden','Vayson de Pradenne'),false);
+ assert.equal(hasLocalitySignal('passugg','Passugg'),true);
+ assert.equal(hasLocalitySignal('chur','Chur'),true);
  assert.equal(hasLocalitySignal('praden','Unterkunft Praden 2015'),true);
  assert.equal(isRelevantArchiveLead({locality:'praden',title:'Vayson de Pradenne',url:'https://example.org/?q=praden'}),false);
  assert.equal(isRelevantArchiveLead({locality:'praden',title:'Unterkunft Praden',url:'https://example.org/praden'}),true);
@@ -209,4 +211,18 @@ test('P132.27 source and GitHub request timeouts retry with bounded backoff',asy
  assert.ok(collector.includes('timeouts=[9000,18000,30000]'));
  assert.ok(collector.includes('fetchPublicWithRetries(start,requestHeaders)'));
  assert.ok(collector.includes('if(!isTimeoutError(error)||attempt===2)'));
+});
+
+test('P132.27 locality filter retains uncertain leads as manual_review instead of deleting a whole locality queue',()=>{
+ const passugg={locality:'passugg',title:'Passugg accommodation source',url:'https://example.org/passugg',fullCaptureStatus:'pending'};
+ const chur={locality:'chur',title:'Chur accommodation source',url:'https://example.org/chur',fullCaptureStatus:'pending'};
+ const uncertain={locality:'chur',title:'Regional archive index',url:'https://example.org/archive',fullCaptureStatus:'pending'};
+ const junk={locality:'praden',title:'Vayson de Pradenne',url:'https://example.org/?q=praden',fullCaptureStatus:'pending'};
+ const result=prepareArchiveQueue([passugg,chur,uncertain,junk]);
+ assert.equal(result.records.length,3);
+ assert.equal(result.rejectedJunk,1);
+ assert.equal(result.manualReviewCount,1);
+ assert.equal(result.records.find(x=>x.url===passugg.url).fullCaptureStatus,'pending');
+ assert.equal(result.records.find(x=>x.url===chur.url).fullCaptureStatus,'pending');
+ assert.equal(result.records.find(x=>x.url===uncertain.url).fullCaptureStatus,'manual_review');
 });
