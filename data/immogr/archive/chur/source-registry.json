@@ -3383,6 +3383,18 @@
       "lastCheckedAt": "2026-12-02T02:41:10.071Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-09ed8baf12d31b29",
+      "localityId": "chur",
+      "name": "Rubrik 51’230",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Group&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:42:47.780Z",
+      "lastCheckedAt": "2026-12-02T02:42:47.780Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
