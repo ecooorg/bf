@@ -26,6 +26,15 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   };
   console.info('[ImmoGR] locality archive routes ready', { localityCount: IMMOGR_LOCALITIES.length, externalSearchProviders: false });
 
+  if (process.env.NODE_ENV === 'production' && process.env.IMMOGR_BATCH_AUTOSTART === 'true') {
+    const batchAutoStartTimer = setTimeout(() => {
+      void startOrResumeImmoGRBatch().then(result => {
+        console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'property-card-batch', event: 'startup_batch_resume', started: result.started, runId: result.progress.runId, completed: result.progress.completedLocalities.length, total: result.progress.totalLocalities }));
+      }).catch(error => console.error('[ImmoGRBatch] startup resume failed', String((error as Error)?.message || error).slice(0, 180)));
+    }, 120_000);
+    batchAutoStartTimer.unref?.();
+  }
+
   // Keep the local property-card processor independent from the 3–4 minute source collector.
   if (process.env.NODE_ENV === 'production' && process.env.IMMOGR_GITHUB_TOKEN) {
     let propertyProcessorInFlight = false;
@@ -256,7 +265,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     if (!requireOwner(req, res)) return;
     res.setHeader('Cache-Control', 'no-store');
     try {
-      const result = await startOrResumeImmoGRBatch();
+      const result = await startOrResumeImmoGRBatch({ restartCompleted: true });
       return res.status(result.started ? 202 : 200).json({ success: true, ...result, totalLocalities: IMMOGR_LOCALITIES.length });
     } catch (error) {
       console.error('[ImmoGRBatch] could not start batch', String((error as Error)?.message || error).slice(0, 180));
