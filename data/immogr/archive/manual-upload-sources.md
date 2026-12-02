@@ -5,6 +5,7 @@ This is a retrieval list, not a claim that the linked brochures are complete for
 ## Tschiertschen
 
 - Official brochures (current Winter 2025/26, Summer 2025, guest information; request archived editions 2006–2026 from Info Tschiertschen-Praden): https://www.tschiertschen.ch/de/service/information/broschueren
+- Direct Winter 2025/26 brochure covering Tschiertschen and Praden: https://www.chur.graubuenden.ch/sites/chur/files/2025-12/tschiertschen_winter_broschuere_2025-2026.pdf
 - Winter Guide 2023/24 (regional accommodation index includes Tschiertschen): https://www.chur.graubuenden.ch/sites/chur/files/2023-10/Winter%20Guide%202324_final.pdf
 - Owner upload filename example: `tschiertschen_2023-24_winter_guide.pdf`
 
@@ -20,15 +21,18 @@ This is a retrieval list, not a claim that the linked brochures are complete for
 - EHL Passugg Campus Directives (2026; institutional school-hotel context only, not independent residential units): https://info.ehl.edu/hubfs/DL_Docs/EHL_SSTH_CampusDirectives_Passugg.pdf
 - EHL New Student Guide (2023; institutional campus/hotel context only): https://info.ehl.edu/hubfs/web/docs/EHL-New-Student-Guide-Passugg.pdf
 - EHL Passugg Professional Path brochure (2025; school-hotel context only): https://info.ehl.edu/hubfs/DL_Docs/EHL-HF-Brochure-EN.pdf.pdf
-- EHL Passugg HoKo brochure (2026; states 225 school-hotel rooms; not a residential-unit catalogue): https://info.ehl.edu/hubfs/DL_Docs/Brochure-HOKO-DE.pdf
+- EHL Passugg HoKo brochure (2026; school-hotel/student accommodation context, not a residential-unit catalogue): https://info.ehl.edu/hubfs/DL_Docs/Brochure-HOKO-DE.pdf
 - EHL accommodation portal (may require owner/institution login; institutional school-hotel rooms only, not independent residential apartments): https://housing.ssth.ch/StarRezPortalXPassugg/FEE1E476/33/373/Home-Home
 - EHL history of the Passugg hotel/school site: https://passugg.ehl.edu/de/ueber-uns/geschichte
+- EHL Campus Passugg current facts (225 students live on campus; around 160 single/double rooms, school hotel and student villages): https://passugg.ehl.edu/en/campus
 - Owner upload filename examples: `passugg_2023_ehl_student_guide.pdf`, `passugg_2026_ehl_hoko.pdf`
 
 ## Chur
 
 - Chur Tourismus accommodation directory (March 2024; hotels and room counts, context only—not residential apartment candidates): https://www.chur.graubuenden.ch/sites/chur/files/2024-03/uebernachten-in-chur_hotels.pdf
-- Chur Summer Guide 2023 (accommodation section around pages 48–50; regional guide, only entries explicitly located in Chur/7000 are eligible): https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf
+- Chur Summer Guide 2023 (accommodation section pages 48–51; regional guide, only entries explicitly located in Chur/7000 are eligible): https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf
+- Chur begeistert 2024 (page 9 lists hotel partners plus Ferienwohnung Caluori, Guest House Chur and Solution-Grischun Apartments): https://www.chur.graubuenden.ch/sites/chur/files/2024-05/chur-begeistert-web.pdf
+- Current Chur guest-card accommodation partners (separates Ferienwohnungen/Appartements from hotels): https://www.chur.graubuenden.ch/de/angebot/gaestekarte-chur
 - Chur Winter Guide 2023/24 (accommodation index): https://www.chur.graubuenden.ch/sites/chur/files/2023-10/Winter%20Guide%202324_final.pdf
 - Chur Tourismus sales manual (accommodation section): https://www.chur.graubuenden.ch/sites/chur/files/d7/generic_files/verkaufshandbuch_-_sales_manual.pdf
 - Current Chur Tourismus accommodation directory: https://www.chur.graubuenden.ch/de/unterkuenfte
