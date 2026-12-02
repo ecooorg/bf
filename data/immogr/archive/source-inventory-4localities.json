@@ -30284,10 +30284,15 @@
       "title": "Annalas da la Societad Retorumantscha 5",
       "url": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf&f:journal=ann-001",
       "period": "Discovered as a linked public archive/document from Collenberg, Adolf 6",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:26:27.578Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf&f:journal=ann-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:26:27.578Z"
     },
     {
       "recordId": "src-8e58f59e5899708f",
@@ -111901,6 +111906,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=%5Bs.n.%5D&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-f33798d6a0ebf9fa",
+      "sourceId": "src-f33798d6a0ebf9fa",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg%2C+Adolf&lang=de&f:journal=ann-001",
+      "period": "Discovered as a linked public archive/document from Annalas da la Societad Retorumantscha 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf&f:journal=ann-001"
+    },
+    {
+      "recordId": "src-f51ee35cb0e310a8",
+      "sourceId": "src-f51ee35cb0e310a8",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg%2C+Adolf&lang=fr&f:journal=ann-001",
+      "period": "Discovered as a linked public archive/document from Annalas da la Societad Retorumantscha 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf&f:journal=ann-001"
+    },
+    {
+      "recordId": "src-66fa2df9169638a7",
+      "sourceId": "src-66fa2df9169638a7",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg%2C+Adolf&lang=en&f:journal=ann-001",
+      "period": "Discovered as a linked public archive/document from Annalas da la Societad Retorumantscha 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf&f:journal=ann-001"
+    },
+    {
+      "recordId": "src-06b608a68f969b30",
+      "sourceId": "src-06b608a68f969b30",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Societad Retorumantscha 5",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf&f:editor=Societad%20Retorumantscha&f:journal=ann-001",
+      "period": "Discovered as a linked public archive/document from Annalas da la Societad Retorumantscha 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf&f:journal=ann-001"
+    },
+    {
+      "recordId": "src-0f406070bd422113",
+      "sourceId": "src-0f406070bd422113",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Sprache 5",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=language&f:author=Collenberg,%20Adolf&f:journal=ann-001",
+      "period": "Discovered as a linked public archive/document from Annalas da la Societad Retorumantscha 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf&f:journal=ann-001"
+    },
+    {
+      "recordId": "src-ee267dd8748e5657",
+      "sourceId": "src-ee267dd8748e5657",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Literatur 5",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=literature&f:author=Collenberg,%20Adolf&f:journal=ann-001",
+      "period": "Discovered as a linked public archive/document from Annalas da la Societad Retorumantscha 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf&f:journal=ann-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -111921,7 +112004,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T02:26:15.977Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T02:26:27.578Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
