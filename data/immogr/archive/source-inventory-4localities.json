@@ -27009,10 +27009,15 @@
       "title": "Inhaltsverzeichnis 1",
       "url": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:journal=sha-001",
       "period": "Discovered as a linked public archive/document from Schweizerisches Handelsamtsblatt = Feuille officielle suisse du commerce = Foglio ufficiale svizzero di commercio 23’417",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:53:39.579Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:journal=sha-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:53:39.579Z"
     },
     {
       "recordId": "src-0d58c2b29f0e0ab1",
@@ -122014,6 +122019,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?f:editor=Lehrpersonen+Graub%C3%BCnden&lang=de&q=passugg"
+    },
+    {
+      "recordId": "src-d4acfbe17e5c01e9",
+      "sourceId": "src-d4acfbe17e5c01e9",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=TableOfContent&q=chur&lang=de&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-4c7b0ba6c18f6cdb",
+      "sourceId": "src-4c7b0ba6c18f6cdb",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=TableOfContent&q=chur&lang=fr&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-8e27934794e3b21f",
+      "sourceId": "src-8e27934794e3b21f",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=TableOfContent&q=chur&lang=en&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-89ea2d6cc9d28d98",
+      "sourceId": "src-89ea2d6cc9d28d98",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Schweizerisches Handelsamtsblatt = Feuille officielle suisse du commerce = Foglio ufficiale svizzero di commercio",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-75de5795128e48db",
+      "sourceId": "src-75de5795128e48db",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Staatssekretariat für Wirtschaft 1",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-84ee57b0c19c6ecf",
+      "sourceId": "src-84ee57b0c19c6ecf",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:topic=social%20sciences&f:type=TableOfContent&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:journal=sha-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -122034,7 +122117,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T02:53:27.176Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T02:53:39.579Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
