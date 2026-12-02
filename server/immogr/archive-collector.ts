@@ -440,7 +440,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
   const rows:any[]=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
   if(/owner_supplied_public_exports|current_tourism_catalogues|historical_accommodation_catalogues/.test(family)){
     const known=new Set(rows.map((match:any)=>String(match[2]||'').trim().toLowerCase()));
-    const lines=text.split(/\r?\n/).map(value=>value.trim());
+    const lines=text.split(/(?:\\n|\r?\n)/).map(value=>value.trim());
     let residentialSection=false;
     for(const line of lines){
       const isShortHeading=line.length<150&&!line.includes(',')&&!/\d/.test(line);
@@ -466,7 +466,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
   return rows.flatMap((match:any)=>{
     const title=String(match[2]||'').trim().replace(/[,:;]+$/,'');
     const quote=(title+' — '+String(match[3]||'').trim()).replace(/\s+/g,' ');
-    const regionalManual=/owner_supplied_public_exports|current_tourism_catalogues|historical_accommodation_catalogues/.test(family)&&(inferLocalityFromText([doc.title,doc.url,text.slice(0,18000)].filter(Boolean).join(' '))!==locality.id||/guide|sommer|winter|region|directory|unterkunftsverzeichnis|gastgeberverzeichnis|sales[_ -]?manual/i.test(String(doc.title||'')));
+    const documentTitle=String(doc.title||'');const regionalManual=family==='owner_supplied_public_exports'?/guide|sommer|winter|region|brosch|sales[_ -]?manual/i.test(documentTitle):/current_tourism_catalogues|historical_accommodation_catalogues/.test(family)&&/guide|sommer|winter|regional|directory|unterkunftsverzeichnis|gastgeberverzeichnis/i.test(documentTitle);
     if(regionalManual&&!hasLocalitySignal(locality.id,quote))return [];
     if(family==='owner_supplied_public_exports'&&!/ferienwohnung|ferienhaus|unterkunft|gastgeber|apartment|appartement|wohnung|chalet/i.test(quote))return [];
     if(title.length<2||(!/ferien|unterkunft|vermiet|miet|apartment|wohnung|chalet|holiday|rental|zimmer|haus/i.test(quote)&&!/historical_accommodation_catalogues|current_tourism_catalogues/.test(family)))return [];
