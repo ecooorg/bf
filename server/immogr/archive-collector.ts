@@ -645,7 +645,7 @@ const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
 ]);
 export function isPropertyExtractionSourceFamily(family:string):boolean { return PROPERTY_EXTRACTION_SOURCE_FAMILIES.has(String(family||'')); }
 // Bump to reprocess already-captured text from newly eligible historic source families.
-const PROPERTY_EXTRACTION_PARSER_VERSION = 2;
+const PROPERTY_EXTRACTION_PARSER_VERSION = 3;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
   if(!localities.length)return [];
@@ -667,6 +667,33 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
   const documentTitle=String(doc.title||'');
   const regionalManual=family==='owner_supplied_public_exports'?/guide|sommer|winter|region|brosch|sales[_ -]?manual/i.test(documentTitle):/current_tourism_catalogues|historical_accommodation_catalogues/.test(family)&&(inferLocalityFromText([doc.title,doc.url,text.slice(0,18000)].filter(Boolean).join(' '))!==locality.id||/guide|sommer|winter|regional|directory|unterkunftsverzeichnis|gastgeberverzeichnis/i.test(documentTitle));
   const rows:any[]=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
+  // Historic accommodation directories are not consistently OCR'd: some use a numbered
+  // title line followed by owner/address/specification lines instead of "Name — details".
+  // Restrict this fallback to directory-like sources, never generic bibliographic records.
+  const directoryLike=family==='historical_accommodation_catalogues'||/unterkunft|ferienwohnung|ferienhaus|accommodation|gastgeber|holiday[- ]?(?:home|apartment)/i.test(documentTitle);
+  if(directoryLike){
+    const seenLines=new Set(rows.map((match:any)=>String(match[2]||'').trim().toLowerCase()));
+    const lines=text.split(/\r?\n/).map(value=>value.trim()).filter(Boolean);
+    for(let index=0;index<lines.length;index++){
+      const numbered=lines[index].match(/^\s*(\d{1,3})[.)]\s+(.{3,120}?)\s*$/);
+      if(!numbered)continue;
+      const raw=numbered[2].trim();
+      const split=raw.match(/^(.{2,90}?)\s*(?:[—–-]|[;|]|\t)\s*(.{8,500})$/);
+      const title=String(split?.[1]||raw).replace(/[,:;]+$/,'').trim();
+      if(title.length<3||seenLines.has(title.toLowerCase())||/^(?:inhalt|seite|index|register|unterkünfte|ferienwohnungen|hotels?)$/i.test(title))continue;
+      const detailLines=split?.[2]?[split[2]]:[];
+      if(!detailLines.length){
+        for(let next=index+1;next<Math.min(lines.length,index+7);next++){
+          if(/^\s*\d{1,3}[.)]\s+/.test(lines[next]))break;
+          if(lines[next].length<=500)detailLines.push(lines[next]);
+        }
+      }
+      const detail=detailLines.join(' — ').trim();
+      if(!detail)continue;
+      rows.push([null,numbered[1],title,detail]);
+      seenLines.add(title.toLowerCase());
+    }
+  }
   if(isPropertyExtractionSourceFamily(family)){
     const known=new Set(rows.map((match:any)=>String(match[2]||'').trim().toLowerCase()));
     const lines=text.split(/(?:\\n|\r?\n)/).map(value=>value.trim()).filter(Boolean);
