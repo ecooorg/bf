@@ -10266,10 +10266,15 @@
       "title": "196 schmied hier in Chur ; sechzig Jahre nach ihrer Konfirmation wird sie in der grossen Ausstellung über zeitgenössischen Schmuck im Landesmuseum in Zürich ihr",
       "url": "https://www.e-periodica.ch/view/bmb-002/2023/0/230",
       "period": "Discovered as a linked public archive/document from Bündner Monatsblatt : Zeitschrift für Bündner Geschichte, Landeskunde und Baukultur 9",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=bmb-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=bmb-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:19:08.778Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-002/2023/0/230",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:19:08.778Z"
     },
     {
       "recordId": "src-e916d381a0b4fe0e",
@@ -10344,7 +10349,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:18:58.981Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T11:19:08.778Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

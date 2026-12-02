@@ -2291,6 +2291,18 @@
       "lastCheckedAt": "2026-12-02T11:18:37.271Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0c277d989aad5c04",
+      "localityId": "chur",
+      "name": "196 schmied hier in Chur ; sechzig Jahre nach ihrer Konfirmation wird sie in der grossen Ausstellung über zeitgenössischen Schmuck im Landesmuseum in Zürich ihr",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bmb-002/2023/0/230",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T11:19:08.778Z",
+      "lastCheckedAt": "2026-12-02T11:19:08.778Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
