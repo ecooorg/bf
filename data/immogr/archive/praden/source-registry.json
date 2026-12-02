@@ -4979,6 +4979,18 @@
       "lastCheckedAt": "2026-12-02T03:17:01.576Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fbd21e9d12680ce5",
+      "localityId": "praden",
+      "name": "Artikel 59",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Article&f:editor=F.%20Pieth",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:18:03.279Z",
+      "lastCheckedAt": "2026-12-02T03:18:03.279Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
