@@ -14755,10 +14755,15 @@
       "title": "Prelinger Archives",
       "url": "https://archive.org/details/prelinger",
       "period": "Discovered as a linked public archive/document from Internet Archive: Cho Praden Khao Den 22 Dec 2017",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://archive.org/details/ChoPradenKhaoDen22Dec2017"
+      "discoveredFrom": "https://archive.org/details/ChoPradenKhaoDen22Dec2017",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:42:25.471Z",
+      "finalUrl": "https://archive.org/details/prelinger",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:42:25.471Z"
     },
     {
       "recordId": "src-cc43838cdcdeb6f3",
@@ -70221,7 +70226,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:41:25.472Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:42:25.471Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

@@ -2795,6 +2795,18 @@
       "lastCheckedAt": "2026-12-02T00:40:57.472Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6ff5e2ec04dec776",
+      "localityId": "praden",
+      "name": "Prelinger Archives",
+      "canonicalUrl": "https://archive.org/details/prelinger",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:42:25.471Z",
+      "lastCheckedAt": "2026-12-02T00:42:25.471Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
