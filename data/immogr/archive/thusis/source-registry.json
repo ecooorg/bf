@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-02T17:54:13.053Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e5966775da862cc7",
+      "localityId": "thusis",
+      "name": "SwissCollections record for Thusis: Geschichte der Reformation von Graubünden : aus zuverlässigen Quellen sorgfältig geschöpft, und auf Befehl der Hochwürdigen, im Juni zu Schuls im Unterengadin gehaltenen evangel. Synode, als Denkmal der dritten Sekular-Jubelfeier der Bündnerischen Reformation herausgegeben von Leonhard Truog, Pfarrer in Thusis, Mitglied des evang. Kantonal-Kirchenraths und Vice-Dekan des Löbl. grauen obern Bundes ",
+      "canonicalUrl": "https://swisscollections.ch/Record/991003504729705501?sid=268728592",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T18:19:08.389Z",
+      "lastCheckedAt": "2026-12-02T18:19:08.389Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
