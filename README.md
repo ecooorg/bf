@@ -17,3 +17,7 @@ Read before any ImmoGR task:
 8. `data/immogr_universal_search_methodology.md` — compatibility pointer to the canonical method.
 
 Historical crawler reports, old prompts, benchmark files, portal registries, and property lists are not search instructions or discovery seeds. Do not use property lists under `data/` as search inputs.
+
+## Project history
+
+`CHANGELOG.md` is the single canonical history for product changes, technical implementation details, and verification evidence. The former `TECHNICAL_REPORT.md` has been retired; its historical records are consolidated into `CHANGELOG.md`.
