@@ -37766,10 +37766,15 @@
       "title": "Rubrik 1",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
       "period": "Discovered as a linked public archive/document from Verein für Bündner Kulturforschung 107",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:28:47.580Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:28:47.580Z"
     },
     {
       "recordId": "src-2793a6a3c12ac6b7",
@@ -155482,6 +155487,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?f:topic=sciences&lang=de&q=passugg"
+    },
+    {
+      "recordId": "src-e8a293d5c9958470",
+      "sourceId": "src-e8a293d5c9958470",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=tschiertschen&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=de",
+      "period": "Discovered as a linked public archive/document from Rubrik 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+    },
+    {
+      "recordId": "src-2622bf41c45c1a40",
+      "sourceId": "src-2622bf41c45c1a40",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=tschiertschen&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=fr",
+      "period": "Discovered as a linked public archive/document from Rubrik 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+    },
+    {
+      "recordId": "src-240f2cd52f69e545",
+      "sourceId": "src-240f2cd52f69e545",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=tschiertschen&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=en",
+      "period": "Discovered as a linked public archive/document from Rubrik 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+    },
+    {
+      "recordId": "src-4118cf07173997d7",
+      "sourceId": "src-4118cf07173997d7",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Geschichte, Geografie 1",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:type=Group&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "period": "Discovered as a linked public archive/document from Rubrik 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -155502,7 +155559,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T04:28:38.277Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T04:28:47.580Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
