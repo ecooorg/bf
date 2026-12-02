@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-02T22:29:20.144Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f98476f1e595d32e",
+      "localityId": "flims",
+      "name": "SwissCollections record for Flims: Exkursionskarte für Flims und Umgebung [191-?] 1 Karte 1:25 000 Zürich, ZB, Kartensammlung , 16 Jh 47: 18",
+      "canonicalUrl": "https://swisscollections.ch/Record/991139397129705501?sid=268739387",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T22:32:37.849Z",
+      "lastCheckedAt": "2026-12-02T22:32:37.849Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
