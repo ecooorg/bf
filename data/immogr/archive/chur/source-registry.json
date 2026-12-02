@@ -3419,6 +3419,18 @@
       "lastCheckedAt": "2026-12-02T02:44:20.673Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-108afa416f1b9172",
+      "localityId": "chur",
+      "name": "Vereinsnachrichten 6’997",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:45:06.871Z",
+      "lastCheckedAt": "2026-12-02T02:45:06.871Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
