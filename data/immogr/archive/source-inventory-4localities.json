@@ -22639,10 +22639,15 @@
       "title": "Bericht in der Aroser Zeitung vom 4.2.22",
       "url": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2022/02/wzaz_2022-02-04_S20-24.pdf",
       "period": "Discovered as a linked public archive/document from mehr...",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/neues-bauen-im-alten-dorfbild"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/neues-bauen-im-alten-dorfbild",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:56:59.871Z",
+      "finalUrl": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2022/02/wzaz_2022-02-04_S20-24.pdf",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:56:59.871Z"
     },
     {
       "recordId": "src-3c2e3f66faad203a",
@@ -73463,7 +73468,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:56:47.473Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:56:59.871Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

@@ -3011,6 +3011,18 @@
       "lastCheckedAt": "2026-12-02T00:55:40.271Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-95b6d2c94ab1d2aa",
+      "localityId": "praden",
+      "name": "Bericht in der Aroser Zeitung vom 4.2.22",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2022/02/wzaz_2022-02-04_S20-24.pdf",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-02T00:56:59.871Z",
+      "lastCheckedAt": "2026-12-02T00:56:59.871Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
