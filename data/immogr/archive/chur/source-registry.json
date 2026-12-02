@@ -2963,6 +2963,18 @@
       "lastCheckedAt": "2026-12-02T02:08:19.171Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4c3733fad5dea788",
+      "localityId": "chur",
+      "name": "Schweizerische Lehrerzeitung 3’902",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&f:journal=slz-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:09:04.673Z",
+      "lastCheckedAt": "2026-12-02T02:09:04.673Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
