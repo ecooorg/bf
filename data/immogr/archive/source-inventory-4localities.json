@@ -15670,10 +15670,15 @@
       "title": "Buchbesprechung 3",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:journal=neb-001",
       "period": "Discovered as a linked public archive/document from Nebelspalter : das Humor- und Satire-Magazin 368",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=neb-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=neb-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:42:35.178Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:journal=neb-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:42:35.178Z"
     },
     {
       "recordId": "src-947f7260eec16e39",
@@ -70206,6 +70211,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991033374759705501/HierarchyTree?recordID=991033374759705501"
+    },
+    {
+      "recordId": "src-5fcb44a17188a5b3",
+      "sourceId": "src-5fcb44a17188a5b3",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=BookReview&q=passugg&lang=de&f:journal=neb-001",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:journal=neb-001"
+    },
+    {
+      "recordId": "src-32b2927956c862b0",
+      "sourceId": "src-32b2927956c862b0",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=BookReview&q=passugg&lang=fr&f:journal=neb-001",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:journal=neb-001"
+    },
+    {
+      "recordId": "src-42d07de3d44777ad",
+      "sourceId": "src-42d07de3d44777ad",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=BookReview&q=passugg&lang=en&f:journal=neb-001",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:journal=neb-001"
+    },
+    {
+      "recordId": "src-f37527cbfaca6a44",
+      "sourceId": "src-f37527cbfaca6a44",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Nebelspalter : das Humor- und Satire-Magazin",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:journal=neb-001"
+    },
+    {
+      "recordId": "src-f5e88a40dc578a25",
+      "sourceId": "src-f5e88a40dc578a25",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Lektor, Johannes 2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:author=Lektor,%20Johannes&f:journal=neb-001",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:journal=neb-001"
+    },
+    {
+      "recordId": "src-d4d9bbb10ee3fe21",
+      "sourceId": "src-d4d9bbb10ee3fe21",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Scarpi, N.O. 1",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:author=Scarpi,%20N.O.&f:journal=neb-001",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:journal=neb-001"
+    },
+    {
+      "recordId": "src-c228aee2b2613a94",
+      "sourceId": "src-c228aee2b2613a94",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Künste, Architektur 3",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=arts,%20architecture&f:type=BookReview&f:journal=neb-001",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:journal=neb-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -70226,7 +70322,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T00:42:25.471Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T00:42:35.178Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

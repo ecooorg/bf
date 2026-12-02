@@ -2663,6 +2663,18 @@
       "lastCheckedAt": "2026-12-02T00:41:06.573Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a456059652ab07d7",
+      "localityId": "passugg",
+      "name": "Buchbesprechung 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T00:42:35.178Z",
+      "lastCheckedAt": "2026-12-02T00:42:35.178Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
