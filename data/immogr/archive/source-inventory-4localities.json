@@ -24485,10 +24485,15 @@
       "title": "Zeige 4 mehr",
       "url": "https://www.e-periodica.ch/search?q=passugg&expand=topic&page=2",
       "period": "Discovered as a linked public archive/document from 2",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&page=2"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&page=2",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T05:33:04.155Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&expand=topic&page=2",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T05:33:04.155Z"
     },
     {
       "recordId": "src-2fa6a8ce01c8ca12",
@@ -174675,6 +174680,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=sciences&f:type=Index"
+    },
+    {
+      "recordId": "src-1302605ecfa8dff0",
+      "sourceId": "src-1302605ecfa8dff0",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&expand=topic&page=2&lang=de",
+      "period": "Discovered as a linked public archive/document from Zeige 4 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=topic&page=2"
+    },
+    {
+      "recordId": "src-004fd2f0af312d94",
+      "sourceId": "src-004fd2f0af312d94",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&expand=topic&page=2&lang=fr",
+      "period": "Discovered as a linked public archive/document from Zeige 4 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=topic&page=2"
+    },
+    {
+      "recordId": "src-6e6b340d4eea88d5",
+      "sourceId": "src-6e6b340d4eea88d5",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&expand=topic&page=2&lang=en",
+      "period": "Discovered as a linked public archive/document from Zeige 4 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=topic&page=2"
+    },
+    {
+      "recordId": "src-2472cb89c18c6b14",
+      "sourceId": "src-2472cb89c18c6b14",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Zeige 45 mehr",
+      "url": "https://www.e-periodica.ch/search?q=passugg&expand=topic,journal&page=2",
+      "period": "Discovered as a linked public archive/document from Zeige 4 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=topic&page=2"
+    },
+    {
+      "recordId": "src-99fde56200312c16",
+      "sourceId": "src-99fde56200312c16",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Zeige 45 mehr",
+      "url": "https://www.e-periodica.ch/search?q=passugg&expand=topic,author&page=2",
+      "period": "Discovered as a linked public archive/document from Zeige 4 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=topic&page=2"
+    },
+    {
+      "recordId": "src-a98b5bfd6d084e60",
+      "sourceId": "src-a98b5bfd6d084e60",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Zeige 45 mehr",
+      "url": "https://www.e-periodica.ch/search?q=passugg&expand=topic,editor&page=2",
+      "period": "Discovered as a linked public archive/document from Zeige 4 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=topic&page=2"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -174695,7 +174778,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T05:32:47.952Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T05:33:04.155Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
