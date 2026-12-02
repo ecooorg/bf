@@ -461,6 +461,17 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
       if(docsPath)updates[docsPath]=mergeJsonlAfterConflict(await readExistingBlobFromTree(entries,docsPath),String(updates[docsPath]||''));
       if(registryPath)updates[registryPath]=mergeRegistryAfterConflict(await readExistingBlobFromTree(entries,registryPath),String(updates[registryPath]||''));
       if(manifestPath&&docsPath&&registryPath)updates[manifestPath]=mergeManifestAfterConflict(await readExistingBlobFromTree(entries,manifestPath),String(updates[manifestPath]||''),String(updates[docsPath]||''),String(updates[registryPath]||''),now);
+      const propertyPaths=Object.keys(updates).filter(path=>path.endsWith('/properties.jsonl'));
+      for(const propertyPath of propertyPaths){
+        const latestProperties=parseJsonl(await readExistingBlobFromTree(entries,propertyPath)||'');
+        updates[propertyPath]=jsonl(mergeArchiveRecords(latestProperties,parseJsonl(String(updates[propertyPath]||'')),['propertyId']));
+        const manifestPath=propertyPath.replace(/properties\\.jsonl$/,'manifest.json');
+        if(updates[manifestPath]){
+          const manifest=JSON.parse(String(updates[manifestPath]));
+          manifest.totals={...(manifest.totals||{}),propertyRecords:parseJsonl(String(updates[propertyPath]||'')).length};
+          updates[manifestPath]=JSON.stringify(manifest,null,2)+'\\n';
+        }
+      }
     }
   }
   throw new Error('ARCHIVE_COMMIT_RETRY_EXHAUSTED');
