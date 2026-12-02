@@ -43,9 +43,10 @@
     "rodels",
     "rothenbrunnen",
     "says",
-    "scharans"
+    "scharans",
+    "sils-im-domleschg"
   ],
-  "currentLocality": "sils-im-domleschg",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -457,8 +458,18 @@
       "processedLocalities": [
         "scharans"
       ]
+    },
+    {
+      "localityId": "sils-im-domleschg",
+      "status": "completed",
+      "commitSha": "3d29f822e6b1e85a9e4687ef1b8cd89e09d78be5",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "sils-im-domleschg"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:38:58.132Z"
+  "updatedAt": "2026-12-02T21:39:06.696Z"
 }
