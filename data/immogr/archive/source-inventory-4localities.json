@@ -89056,10 +89056,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/search?lang=en&q=chur&f:author=M%C3%BCller%2C+Iso",
       "period": "Discovered as a linked public archive/document from Müller, Iso 224",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=M%C3%BCller,%20Iso"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=M%C3%BCller,%20Iso",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T07:36:29.066Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=M%C3%BCller,%20Iso",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T07:36:29.066Z"
     },
     {
       "recordId": "src-815672dc82f48170",
@@ -201959,7 +201964,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T07:35:59.174Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T07:36:29.066Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
