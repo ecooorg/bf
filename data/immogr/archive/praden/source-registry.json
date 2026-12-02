@@ -5699,6 +5699,18 @@
       "lastCheckedAt": "2026-12-02T04:30:14.174Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4959dfc0c364258d",
+      "localityId": "praden",
+      "name": "Heft 863",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:type=Issue",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:31:09.180Z",
+      "lastCheckedAt": "2026-12-02T04:31:09.180Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
