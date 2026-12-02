@@ -1007,7 +1007,7 @@ async function runArchivePropertyProcessingCycleUnlocked(requestedLocalityId?:st
     return report;
   }
   const saved=await persistArchiveChanges({parentSha,entries,inventory,updates,now,leadUrl:'immogr-property-processing'});
-  const report={status:'completed',runId,commitSha:saved.commitSha,archiveBytes:saved.archiveBytes,changedPaths,processedLocalities:localityBatch.map(item=>item.id),nextCursor:requestedLocalityId?String(inventory.propertyProcessingCursorLocality||'')||null:propertyProcessingCursorLocality,durationMs:Date.now()-started};
+  const report={status:'completed',runId,commitSha:saved.commitSha,archiveBytes:saved.archiveBytes,changedPaths,processedLocalities:localityBatch.map(item=>item.id),nextCursor:requestedLocalityId?String(inventory.propertyProcessingCursorLocality||'')||null:propertyProcessingCursorLocality,byLocality,durationMs:Date.now()-started};
   console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'processing_cycle_completed',...report,memory:memory()}));
   return report;
 }
