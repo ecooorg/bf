@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-02T18:19:53.189Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f534826dc3add521",
+      "localityId": "sils-im-domleschg",
+      "name": "SwissCollections record for Sils im Domleschg: Ruines de Realta [Charles-Rodolphe Weibel-Comtesse] = Hoch-Realta 1840 1 Lithographie Zürich, ZB, Graphische Sammlung , Realta GR I, 4",
+      "canonicalUrl": "https://swisscollections.ch/Record/991106555259705501?sid=268728340",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T18:23:08.195Z",
+      "lastCheckedAt": "2026-12-02T18:23:08.195Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
