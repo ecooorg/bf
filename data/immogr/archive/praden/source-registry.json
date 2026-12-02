@@ -8159,6 +8159,18 @@
       "lastCheckedAt": "2026-12-02T09:36:24.522Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-42aec8b2e26a21c7",
+      "localityId": "praden",
+      "name": "Français",
+      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=fr&f:journal=slz-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:37:35.819Z",
+      "lastCheckedAt": "2026-12-02T09:37:35.819Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
