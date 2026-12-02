@@ -5039,6 +5039,18 @@
       "lastCheckedAt": "2026-12-02T03:31:29.678Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ff8d3950fd0dff4c",
+      "localityId": "passugg",
+      "name": "Artikel 281",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:type=Article",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:32:23.572Z",
+      "lastCheckedAt": "2026-12-02T03:32:23.572Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
