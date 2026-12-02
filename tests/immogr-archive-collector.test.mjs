@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES } from '../server/immogr/archive-locality-config.ts';
 
 test('archive collector skips retry cooldown records without starving configured localities',()=>{
@@ -376,4 +376,17 @@ test('regional accommodation listings join the locality line to the property ent
  assert.equal(candidates[1].unitType,'house');
  const noisy=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},'Unterkünfte\\nGuest House Chur\\ninfo@guesthouse-chur.ch\\nMögliche Belegung Zimmer/Wohnung 1\\nKOMFORT-WOHNUNG\\nCafé, Bar, Goldschmiede Atelier\\nFerienwohnung Tobelmatte\\nTschiertschen\\nAegerta 18','2026-12-02T00:00:00.000Z');
  assert.equal(noisy.length,0);
+});
+
+test('current tourism candidate reconciliation removes group listings and off-locality units',()=>{
+ const pradenValid={displayName:'Ferienwohnung Tobelmatte',unitType:'apartment',extraction:{sourceFamily:'current_tourism_catalogues'},evidence:[{title:'Tschiertschen Unterkünfte',url:'https://shop.churtourismus.ch/Tschiertschen/ukv',quote:'Ferienwohnung Tobelmatte — Praden — Tobelmatte 175'}]};
+ const pradenWrong={displayName:'Ferienhaus Aegerta',unitType:'house',extraction:{sourceFamily:'current_tourism_catalogues'},evidence:[{title:'Tschiertschen Unterkünfte',url:'https://shop.churtourismus.ch/Tschiertschen/ukv',quote:'Ferienhaus Aegerta — Tschiertschen — Aegerta 18'}]};
+ const guestHouse={displayName:'Guest House Chur',unitType:'unknown',extraction:{sourceFamily:'current_tourism_catalogues'},evidence:[{title:'Chur Summer Guide',url:'https://chur.example/guide.pdf',quote:'Guest House Chur — 7000 Chur'}]};
+ const hotelApartment={displayName:'Hotel Alpenrose',unitType:'apartment',extraction:{sourceFamily:'current_tourism_catalogues'},evidence:[{title:'Chur Summer Guide',url:'https://chur.example/guide.pdf',quote:'Hotel Alpenrose — self-contained Ferienwohnung, 7000 Chur'}]};
+ const historical={displayName:'Aegerta',unitType:'house',extraction:{sourceFamily:'historical_accommodation_catalogues'},evidence:[]};
+ assert.equal(isValidCurrentTourismPropertyRecord(pradenValid,'praden'),true);
+ assert.equal(isValidCurrentTourismPropertyRecord(pradenWrong,'praden'),false);
+ assert.equal(isValidCurrentTourismPropertyRecord(guestHouse,'chur'),false);
+ assert.equal(isValidCurrentTourismPropertyRecord(hotelApartment,'chur'),true);
+ assert.equal(isValidCurrentTourismPropertyRecord(historical,'tschiertschen'),true);
 });
