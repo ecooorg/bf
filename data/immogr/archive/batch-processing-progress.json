@@ -18,9 +18,10 @@
     "landquart",
     "maladers",
     "malix",
-    "reichenau"
+    "reichenau",
+    "rhazuns"
   ],
-  "currentLocality": "rhazuns",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -179,8 +180,19 @@
       "processedLocalities": [
         "reichenau"
       ]
+    },
+    {
+      "localityId": "rhazuns",
+      "status": "idle",
+      "reason": "no_new_property_evidence",
+      "commitSha": "97eb71c62a2cf1bf60623de0a8e64481feaec6d8",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "rhazuns"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:44.878Z"
+  "updatedAt": "2026-12-02T21:24:47.315Z"
 }
