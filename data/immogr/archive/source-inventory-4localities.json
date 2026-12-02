@@ -25426,10 +25426,15 @@
       "title": "Français",
       "url": "https://www.e-periodica.ch/search?f:type=AssociationNews&lang=fr&q=chur",
       "period": "Discovered as a linked public archive/document from Vereinsnachrichten 6’997",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:27:42.171Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:27:42.171Z"
     },
     {
       "recordId": "src-73acc1f467b26aaf",
@@ -112594,6 +112599,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizer%20Hotelier-Verein&f:journal=htr-003"
+    },
+    {
+      "recordId": "src-25d89f59d6b7b69e",
+      "sourceId": "src-25d89f59d6b7b69e",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "4",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&page=4",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=AssociationNews&lang=fr&q=chur"
+    },
+    {
+      "recordId": "src-7e2cca11c4e555f9",
+      "sourceId": "src-7e2cca11c4e555f9",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "5",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&page=5",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=AssociationNews&lang=fr&q=chur"
+    },
+    {
+      "recordId": "src-fc58a948c1e17894",
+      "sourceId": "src-fc58a948c1e17894",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "6",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&page=6",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=AssociationNews&lang=fr&q=chur"
+    },
+    {
+      "recordId": "src-9f9dec4fdaea996f",
+      "sourceId": "src-9f9dec4fdaea996f",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "7",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&page=7",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=AssociationNews&lang=fr&q=chur"
+    },
+    {
+      "recordId": "src-4485faf8a34b374d",
+      "sourceId": "src-4485faf8a34b374d",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "8",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&page=8",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=AssociationNews&lang=fr&q=chur"
+    },
+    {
+      "recordId": "src-d1d1a1bfee012d9b",
+      "sourceId": "src-d1d1a1bfee012d9b",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "9",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&page=9",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=AssociationNews&lang=fr&q=chur"
+    },
+    {
+      "recordId": "src-11f3f82a857fe715",
+      "sourceId": "src-11f3f82a857fe715",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "10",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&page=10",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=AssociationNews&lang=fr&q=chur"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -112614,7 +112710,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T02:27:30.772Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T02:27:42.171Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
