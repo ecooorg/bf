@@ -14026,10 +14026,15 @@
       "title": "Cover Art",
       "url": "https://archive.org/details/coverartarchive",
       "period": "Discovered as a linked public archive/document from Internet Archive: Thairath Cho Praden 7 Dec 2016",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://archive.org/details/ThairathChoPraden7Dec2016"
+      "discoveredFrom": "https://archive.org/details/ThairathChoPraden7Dec2016",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:30:50.571Z",
+      "finalUrl": "https://archive.org/details/coverartarchive",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:30:50.571Z"
     },
     {
       "recordId": "src-ea2b8e96597c9c65",
@@ -67988,7 +67993,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:30:39.471Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:30:50.571Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

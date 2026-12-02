@@ -2627,6 +2627,18 @@
       "lastCheckedAt": "2026-12-02T00:30:08.082Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-dcbc6c175c715906",
+      "localityId": "praden",
+      "name": "Cover Art",
+      "canonicalUrl": "https://archive.org/details/coverartarchive",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:30:50.571Z",
+      "lastCheckedAt": "2026-12-02T00:30:50.571Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
