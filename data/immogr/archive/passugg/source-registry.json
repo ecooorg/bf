@@ -2483,6 +2483,18 @@
       "lastCheckedAt": "2026-12-02T00:29:07.772Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-14ff699b0677e9e9",
+      "localityId": "passugg",
+      "name": "1 : Prospectus / Prospekte (1851-1999)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432974005501/HierarchyTree?recordID=991170432974005501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:30:18.480Z",
+      "lastCheckedAt": "2026-12-02T00:30:18.480Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
