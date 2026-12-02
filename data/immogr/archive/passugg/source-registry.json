@@ -7259,6 +7259,18 @@
       "lastCheckedAt": "2026-12-02T08:05:19.598Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a9933e888553011d",
+      "localityId": "passugg",
+      "name": "Jahresbericht / Schweizerisches Tropeninstitut = Annual report / Swiss Tropical Institute Neu Zuletzt ergänzt 24.09.2026 1944-1991",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/sti-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:06:51.985Z",
+      "lastCheckedAt": "2026-12-02T08:06:51.985Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
