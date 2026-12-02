@@ -2543,6 +2543,18 @@
       "lastCheckedAt": "2026-12-02T12:03:42.731Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-63fc8e3ca88ed1b3",
+      "localityId": "chur",
+      "name": "Rail travel offers",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/en/booking/offers/rail-travel-offers",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T12:04:51.840Z",
+      "lastCheckedAt": "2026-12-02T12:04:51.840Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
