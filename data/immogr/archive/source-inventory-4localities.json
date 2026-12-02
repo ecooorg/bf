@@ -14092,6 +14092,84 @@
       "finalUrl": "https://swisscollections.ch/Record/991112841319705501?sid=268739219",
       "captureReason": null,
       "capturedAt": "2026-12-02T22:25:33.342Z"
+    },
+    {
+      "recordId": "src-a33de8a76c927472",
+      "locality": "flims",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Flims: Eigenständig und lebensfähig : Ausstellung \"Werdende Wahrzeichen. Architektur- und Landschaftsprojekte für Graubünden \" in Flims",
+      "url": "https://www.e-periodica.ch/view/wbw-004/2006/93/166",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-91b6ea91552981f6",
+      "locality": "flims",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Flims: /view/wbw-004/2006/93/167",
+      "url": "https://www.e-periodica.ch/view/wbw-004/2006/93/167",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-8943a8d24e74b8c0",
+      "locality": "flims",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Flims: Sportanlagen und Gemeinde : Aufwendung für Bau, Betrieb und Unterhalt im gesamtschweizerischen Vergleich 1970 bis 1974",
+      "url": "https://www.e-periodica.ch/view/mgd-002/1979/36/231",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-fb3f2cff8b95c950",
+      "locality": "flims",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Flims: Exkursionskarte für Flims und Umgebung [192-?] 1 Karte 1:25 000 Zürich, ZB, Kartensammlung , 16 Jh 47: 20",
+      "url": "https://swisscollections.ch/Record/991041605229705501?sid=268739387",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Flims%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-30629e957295139a",
+      "locality": "flims",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Flims: Exkursionskarte für Flims und Umgebung [190-?] 1 Karte 1:25 000 ; E 9°14'-E 9°20'/N 53°02'-N 48°05' Zürich, ZB, Kartensammlung , 16 Jh 47: 19",
+      "url": "https://swisscollections.ch/Record/991067058949705501?sid=268739387",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Flims%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f98476f1e595d32e",
+      "locality": "flims",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Flims: Exkursionskarte für Flims und Umgebung [191-?] 1 Karte 1:25 000 Zürich, ZB, Kartensammlung , 16 Jh 47: 18",
+      "url": "https://swisscollections.ch/Record/991139397129705501?sid=268739387",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Flims%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15087,30 +15165,26 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T19:54:50.143Z",
-      "leadsAdded": 21,
+      "lastProbedAt": "2026-12-02T22:29:09.983Z",
+      "leadsAdded": 27,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
-        "internet_archive": "leads_added",
+        "internet_archive": "no_local_matches",
         "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "http_503"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:54:50.143Z"
@@ -15836,7 +15910,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "flasch",
-  "lastDiscoveryAt": "2026-12-02T22:25:29.207Z",
+  "discoveryCursorLocality": "flims",
+  "lastDiscoveryAt": "2026-12-02T22:29:09.983Z",
   "propertyProcessingCursorLocality": "trimmis"
 }
