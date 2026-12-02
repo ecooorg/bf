@@ -1,0 +1,195 @@
+Friedrichshafen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Friedrichshafen 
+
+ Friedrichshafen
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Friedrichshafen / Wabern , 1993 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Bern, UB Speichermagazin , BeM ZB AL 549 f : 1035:1988 
+
+ Luzern, ZHB , RK 30226 1988 , Ausgabejahr TK: 8323 (88), Ausg. 1993 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1035 Ed 1988 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1035:1993 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991109884169705501 
+
+ 005 
+ 20260707150843.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 201011s1993 sz | | ger 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0092006 
+ |e  E0093419 
+ |f  N0474442 
+ |g  N0473759 
+
+ 035 
+
+ |a  (swissbib)213295628-41slsp_network 
+
+ 035 
+
+ |a  213295628 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)002592910DSV01 
+
+ 035 
+
+ |a  (NEBIS)004600458EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991109884169705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9925929100105504 
+ |9  (41SLSP_UBS)9925929100105504 
+
+ 035 
+
+ |a  (41SLSP_UZB)990046004580205508 
+ |9  (41SLSP_UZB)990046004580205508 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914868084505505 
+ |9  (41SLSP_RZS)9914868084505505 
+
+ 035 
+
+ |a  (41SLSP_UBE)99116793739905511 
+ |9  (41SLSP_UBE)99116793739905511 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A100 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  gg 
+ |2  SzZuIDS BS/BE 
+
+ 072 
+
+ 7 
+
+ |a  622 
+ |2  IDS LU 
+
+ 082 
+ 0 
+ 4 
+
+ |a  912 
+ |2  22 
+
+ 084 
+
+ |a  RK 30226 
+ |2  rvk 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Friedrichshafen 
+
+ 250 
+
+ |a  [Gesamtnachführung] 1988 
+
+ 255 
+
+ |a  1:25 000 
+ |b  winkeltreue schiefachsige Zylinderprojektion 
+ |c  E 9°20'06"-E 9°34'19"/N 47°44'42"-N 47°37'59" 
+
+ 264 
+
+ 1 
+
+ |a

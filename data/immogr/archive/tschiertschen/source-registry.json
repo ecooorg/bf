@@ -4447,6 +4447,18 @@
       "lastCheckedAt": "2026-12-02T01:35:19.177Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fbe081b6a5ac6e53",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1035, Ed. 1988 : Friedrichshafen (1993)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991109884169705501/HierarchyTree?recordID=991109884169705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:36:21.176Z",
+      "lastCheckedAt": "2026-12-02T01:36:21.176Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

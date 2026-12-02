@@ -28371,10 +28371,15 @@
       "title": "Bl. 1035, Ed. 1988 : Friedrichshafen (1993)",
       "url": "https://swisscollections.ch/Record/991109884169705501/HierarchyTree?recordID=991109884169705501",
       "period": "Discovered as a linked public archive/document from Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz [2016] © 2016 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991124172699705501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991124172699705501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:36:21.176Z",
+      "finalUrl": "https://swisscollections.ch/Record/991109884169705501/HierarchyTree?recordID=991109884169705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:36:21.176Z"
     },
     {
       "recordId": "src-83b7b9ea8cf46228",
@@ -87603,6 +87608,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:editor=Deutschschweizerische%20Ordinarienkonferenz"
+    },
+    {
+      "recordId": "src-4cc6aa2d577e167d",
+      "sourceId": "src-4cc6aa2d577e167d",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Friedrichshafen",
+      "url": "https://swisscollections.ch/Record/991109884169705501",
+      "period": "Discovered as a linked public archive/document from Bl. 1035, Ed. 1988 : Friedrichshafen (1993)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991109884169705501/HierarchyTree?recordID=991109884169705501"
+    },
+    {
+      "recordId": "src-ca4ed3ba90c63a44",
+      "sourceId": "src-ca4ed3ba90c63a44",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991109884169705501/https&",
+      "period": "Discovered as a linked public archive/document from Bl. 1035, Ed. 1988 : Friedrichshafen (1993)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991109884169705501/HierarchyTree?recordID=991109884169705501"
+    },
+    {
+      "recordId": "src-a60de58fe41e0b99",
+      "sourceId": "src-a60de58fe41e0b99",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991109884169705501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1035, Ed. 1988 : Friedrichshafen (1993)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991109884169705501/HierarchyTree?recordID=991109884169705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -87623,7 +87667,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:35:52.179Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:36:21.176Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
