@@ -5627,6 +5627,18 @@
       "lastCheckedAt": "2026-12-02T04:34:04.476Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-aaa7bfa502211882",
+      "localityId": "passugg",
+      "name": "Kapitel 14",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:type=Chapter",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:35:15.385Z",
+      "lastCheckedAt": "2026-12-02T04:35:15.385Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
