@@ -9,9 +9,17 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-02T14:14:26.507Z",
+  "updatedAt": "2026-12-02T16:42:56.605Z",
   "status": "collecting",
   "sourceFamilies": [
+    {
+      "id": "historical_accommodation_catalogues",
+      "label": "Historical accommodation catalogues and brochures",
+      "priority": 1,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
     {
       "id": "municipal_and_tourism_archives",
       "label": "municipal_and_tourism_archives",
@@ -29,6 +37,46 @@
       "documentCount": 1
     },
     {
+      "id": "historical_newspapers_and_classifieds",
+      "label": "Historical newspapers and local classifieds",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "owner_websites",
+      "label": "Individual owner and landlord websites",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "wayback_snapshots",
+      "label": "Internet Archive Wayback snapshots",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "wayback_discovery",
+      "label": "Wayback CDX discovery leads",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "common_crawl",
+      "label": "Common Crawl archived captures",
+      "priority": 3,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
       "id": "local_associations_and_directories",
       "label": "local_associations_and_directories",
       "priority": 1,
@@ -37,26 +85,26 @@
       "documentCount": 0
     },
     {
-      "id": "wikipedia_discovery",
-      "label": "wikipedia_discovery",
+      "id": "current_tourism_catalogues",
+      "label": "current_tourism_catalogues",
       "priority": 1,
       "status": "partially_collected",
+      "sourceCount": 5,
+      "documentCount": 4
+    },
+    {
+      "id": "supporting_property_sources",
+      "label": "Supporting property and intermediary sources",
+      "priority": 5,
+      "status": "not_started",
       "sourceCount": 0,
       "documentCount": 0
     },
     {
-      "id": "commons_image_discovery",
-      "label": "commons_image_discovery",
-      "priority": 1,
-      "status": "partially_collected",
-      "sourceCount": 3,
-      "documentCount": 3
-    },
-    {
-      "id": "wikidata_discovery",
-      "label": "wikidata_discovery",
-      "priority": 1,
-      "status": "partially_collected",
+      "id": "owner_supplied_public_exports",
+      "label": "Owner-supplied permitted public-source exports",
+      "priority": 5,
+      "status": "not_started",
       "sourceCount": 0,
       "documentCount": 0
     },
@@ -69,8 +117,8 @@
       "documentCount": 17
     },
     {
-      "id": "internet_archive_discovery",
-      "label": "internet_archive_discovery",
+      "id": "swisscollections_bibliographic_discovery",
+      "label": "swisscollections_bibliographic_discovery",
       "priority": 1,
       "status": "partially_collected",
       "sourceCount": 12,
@@ -85,6 +133,30 @@
       "documentCount": 16
     },
     {
+      "id": "commons_image_discovery",
+      "label": "commons_image_discovery",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 3,
+      "documentCount": 3
+    },
+    {
+      "id": "wikipedia_discovery",
+      "label": "wikipedia_discovery",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "wikidata_discovery",
+      "label": "wikidata_discovery",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
       "id": "memobase_audiovisual_discovery",
       "label": "memobase_audiovisual_discovery",
       "priority": 1,
@@ -93,12 +165,60 @@
       "documentCount": 0
     },
     {
-      "id": "swisscollections_bibliographic_discovery",
-      "label": "swisscollections_bibliographic_discovery",
+      "id": "google_books_discovery",
+      "label": "Google Books catalogue discovery",
+      "priority": 4,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "historical_photo_catalogue",
+      "label": "historical_photo_catalogue",
+      "priority": 1,
+      "status": "partially_collected",
+      "sourceCount": 11,
+      "documentCount": 11
+    },
+    {
+      "id": "e_manuscripta_discovery",
+      "label": "e-manuscripta manuscript archive discovery",
+      "priority": 3,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "e_rara_discovery",
+      "label": "e-rara digital books archive discovery",
+      "priority": 3,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "swiss_newspapers_discovery",
+      "label": "Swiss newspaper archive discovery",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "internet_archive_discovery",
+      "label": "internet_archive_discovery",
       "priority": 1,
       "status": "partially_collected",
       "sourceCount": 12,
       "documentCount": 12
+    },
+    {
+      "id": "porta_cultura_discovery",
+      "label": "Porta Cultura archive discovery",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "graubunden_open_data_discovery",
@@ -117,36 +237,12 @@
       "documentCount": 1
     },
     {
-      "id": "historical_photo_catalogue",
-      "label": "historical_photo_catalogue",
-      "priority": 1,
-      "status": "partially_collected",
-      "sourceCount": 11,
-      "documentCount": 11
-    },
-    {
       "id": "historical_local_history",
       "label": "historical_local_history",
       "priority": 1,
       "status": "partially_collected",
       "sourceCount": 1,
       "documentCount": 1
-    },
-    {
-      "id": "owner_supplied_public_exports",
-      "label": "Owner-supplied permitted public-source exports",
-      "priority": 5,
-      "status": "not_started",
-      "sourceCount": 0,
-      "documentCount": 0
-    },
-    {
-      "id": "current_tourism_catalogues",
-      "label": "current_tourism_catalogues",
-      "priority": 1,
-      "status": "partially_collected",
-      "sourceCount": 5,
-      "documentCount": 4
     }
   ],
   "totals": {
@@ -160,24 +256,49 @@
     "assessedAt": null,
     "complete": false,
     "unresolvedFamilies": [
+      "historical_accommodation_catalogues",
+      "municipal_and_tourism_archives",
+      "public_documents_and_maps",
+      "historical_newspapers_and_classifieds",
+      "owner_websites",
+      "wayback_snapshots",
+      "wayback_discovery",
+      "common_crawl",
+      "local_associations_and_directories",
+      "current_tourism_catalogues",
+      "supporting_property_sources",
+      "owner_supplied_public_exports",
+      "e_periodica_discovery",
+      "swisscollections_bibliographic_discovery",
+      "openalex_discovery",
+      "commons_image_discovery",
+      "wikipedia_discovery",
+      "wikidata_discovery",
+      "memobase_audiovisual_discovery",
+      "google_books_discovery",
+      "historical_photo_catalogue",
+      "e_manuscripta_discovery",
+      "e_rara_discovery",
+      "swiss_newspapers_discovery",
+      "internet_archive_discovery",
+      "porta_cultura_discovery",
+      "graubunden_open_data_discovery",
       "source_discovery",
       "historical_catalogues",
       "municipal_archives",
       "museum_and_photo_collections",
-      "newspapers_and_classifieds",
-      "wayback_snapshots",
-      "common_crawl"
+      "newspapers_and_classifieds"
     ],
     "notes": [
       "Dated residential accommodation entries are extracted into needs_review candidates; hotel/group accommodation and pre-period records are not residential property cards."
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T14:14:26.507Z",
+    "lastProcessedAt": "2026-12-02T16:42:56.605Z",
     "documentsScanned": 183,
-    "extractedCandidates": 10,
+    "extractedCandidates": 9,
     "newCards": 0,
-    "updatedCards": 2,
+    "updatedCards": 0,
     "deduplicatedCards": 0,
     "removedJunkDocuments": 0,
     "manualDocuments": 0,
