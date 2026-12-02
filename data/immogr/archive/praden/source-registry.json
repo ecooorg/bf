@@ -6035,6 +6035,18 @@
       "lastCheckedAt": "2026-12-02T05:01:47.580Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-35692f0d94c2099c",
+      "localityId": "praden",
+      "name": "Vereinsnachrichten 4",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=AssociationNews",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:02:44.180Z",
+      "lastCheckedAt": "2026-12-02T05:02:44.180Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
