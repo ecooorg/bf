@@ -12684,10 +12684,14 @@
       "title": "Bestellen in swisscovery",
       "url": "https://swisscollections.ch/Record/https&",
       "period": "Discovered as a linked public archive/document from SwissCollections record for Churwalden: Churwalden : klimatischer Höhenkurort, Ct. Graubünden, Schweiz [189-] Aarau : Atelier artistique Müller & Co Zürich, ZB, Weitere Sammlungen , A Bro 4940",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991081534819705501?sid=268729296"
+      "discoveredFrom": "https://swisscollections.ch/Record/991081534819705501?sid=268729296",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T18:35:49.236Z",
+      "lastError": "SOURCE_HTTP_404",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-f6d7c548bd93753a",
@@ -12797,8 +12801,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "domat-ems",
-  "lastCollectionAt": "2026-12-02T18:35:42.641Z",
+  "collectionCursorLocality": "churwalden",
+  "lastCollectionAt": "2026-12-02T18:35:49.236Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
