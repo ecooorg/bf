@@ -4811,6 +4811,18 @@
       "lastCheckedAt": "2026-12-02T05:06:46.381Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-00b0581afd0b6648",
+      "localityId": "chur",
+      "name": "Original image: File:Key to the classed catalogue for the languages and literatures (IA keytoclassedcata00rowerich).pdf",
+      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Key_to_the_classed_catalogue_for_the_languages_and_literatures_%28IA_keytoclassedcata00rowerich%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "canonicalDomain": "upload.wikimedia.org",
+      "sourceFamily": "commons_image_discovery",
+      "firstSeenAt": "2026-12-02T05:24:06.482Z",
+      "lastCheckedAt": "2026-12-02T05:24:06.482Z",
+      "rightsStatus": "Public domain",
+      "status": "captured_text"
     }
   ]
 }
