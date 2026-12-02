@@ -13088,6 +13088,123 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Fl%C3%A4sch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-384f8a3970a3e4c5",
+      "locality": "flims",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Flims: Unsere Missionsstationen",
+      "url": "https://www.e-periodica.ch/view/ims-004/1943/80/51",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-ac6a54cdf7fc085c",
+      "locality": "flims",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Flims: /view/ims-004/1943/80/98",
+      "url": "https://www.e-periodica.ch/view/ims-004/1943/80/98",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-745e29a28b4810e9",
+      "locality": "flims",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Flims: /view/ims-004/1943/80/101",
+      "url": "https://www.e-periodica.ch/view/ims-004/1943/80/101",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-8246ee057129af0d",
+      "locality": "flims",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Flims: Flims, Graubünden Schweiz Ca. 1920 Dokument=Item=Pièce Basel, Schweiz. Wirtschaftsarchiv , SWA PA 618 HAS 056.1.7017.1-4",
+      "url": "https://swisscollections.ch/Record/991170496926505501?sid=268732668",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Flims%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e5535a7a0a977d9d",
+      "locality": "flims",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Flims: Flims, Graubünden, Schweiz : [Vogelschaukarte] [gemalt von] M. Bieder [1974?] 1 Vogelschaukarte Nicht massstabgetreu ; E 9°00'-E 9°23'/N 47°00'-N 46°45' Zürich, ZB, Kartensammlung , 16 Jh 08: 30",
+      "url": "https://swisscollections.ch/Record/991115702239705501?sid=268732668",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Flims%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c742513fe4f54274",
+      "locality": "flims",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Flims: Flims : Flurnamenkarte Entwurf: H. Anliker 1958 ; Zeichnung: M. Niklaus und G. Grosjean 1960 [2006] 1 Karte 1:25 000 ; E 9°13'-E 9°21'/N 46°53'-N 46°48'",
+      "url": "https://swisscollections.ch/Record/991107202369705501?sid=268732668",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Flims%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d5241b81c72347f7",
+      "locality": "flims",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Flims: Stove",
+      "url": "https://archive.org/details/mma_stove_191259",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-a5c33b6fd026c61c",
+      "locality": "flims",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Flims: Off Season - Hors saison (1992) De Daniel Schmid ( 1992) – Trailer",
+      "url": "https://archive.org/details/hors-saison-de-daniel-schmid-1992-trailer",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-88c80e696b480dd2",
+      "locality": "flims",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Flims: Beresina (or The Last Days Of Switzerland) 1999 360p Trailer",
+      "url": "https://archive.org/details/beresina-or-the-last-days-of-switzerland-1999-360p-trailer",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14159,14 +14276,14 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T18:00:59.944Z",
-      "leadsAdded": 12,
+      "lastProbedAt": "2026-12-02T19:54:50.143Z",
+      "leadsAdded": 21,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "http_503",
         "e_periodica": "leads_added",
-        "swisscollections": "error:fetch failed",
-        "internet_archive": "no_local_matches",
+        "swisscollections": "leads_added",
+        "internet_archive": "leads_added",
         "openalex": "http_429"
       },
       "lastStatus": "leads_added",
@@ -14176,19 +14293,16 @@
           "http_503"
         ],
         [
-          "swisscollections",
-          "error:fetch failed"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T19:54:50.143Z"
     },
     {
       "locality": "grusch",
@@ -14909,7 +15023,7 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "flasch",
-  "lastDiscoveryAt": "2026-12-02T19:53:43.259Z",
+  "discoveryCursorLocality": "flims",
+  "lastDiscoveryAt": "2026-12-02T19:54:50.143Z",
   "propertyProcessingCursorLocality": "churwalden"
 }
