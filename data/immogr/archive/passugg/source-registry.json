@@ -7607,6 +7607,18 @@
       "lastCheckedAt": "2026-12-02T08:48:55.424Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4a1a02629b66a9f6",
+      "localityId": "passugg",
+      "name": "Français",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/oag-001?lang=fr",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:50:34.129Z",
+      "lastCheckedAt": "2026-12-02T08:50:34.129Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
