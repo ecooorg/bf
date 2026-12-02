@@ -1667,6 +1667,18 @@
       "lastCheckedAt": "2026-12-02T00:05:10.478Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a57035357729cbab",
+      "localityId": "chur",
+      "name": "Abstimmungs- und Wahlvorlagen",
+      "canonicalUrl": "https://www.chur.ch/index.php/abstimmungen/vorlagen",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:05:55.371Z",
+      "lastCheckedAt": "2026-12-02T00:05:55.371Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
