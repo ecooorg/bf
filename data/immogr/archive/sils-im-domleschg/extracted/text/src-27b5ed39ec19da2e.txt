@@ -1,0 +1,514 @@
+Sils-Domleschg Ehrenfels 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Sils-Domleschg Ehrenfels 
+
+ Sils-Domleschg Ehrenfels
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: graphik@zb.uzh.ch 
+
+ Kurzformat 
+
+ Sils-Domleschg Ehrenfels / R Rahn - [Schweiz] , 28 Sept 91 [i.e. 28.9.1891] 
+
+ 1 Zeichnung : Feder in Schwarz über Bleistift ; Bild und Blatt 13,9 x 20,1 cm 
+
+ Zürich, ZB, Graphische Sammlung , Rahn XXVI, 54 
+
+ LEADER 
+ 00000nkm a2200000 c 4500 
+
+ 001 
+ 991154508359705501 
+
+ 005 
+ 20201126033710.0 
+
+ 007 
+ ki ||| 
+
+ 008 
+ 080618s1891 sz ||| i|zxx 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.7891/e-manuscripta-31753 
+ |2  doi 
+
+ 035 
+
+ |a  (swissbib)198742711-41slsp_network 
+
+ 035 
+
+ |a  198742711 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)010186138EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991154508359705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990101861380205508 
+ |9  (41SLSP_UZB)990101861380205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Sils-Domleschg Ehrenfels 
+ |c  R Rahn 
+
+ 264 
+
+ 1 
+
+ |a  [Schweiz] 
+ |c  28 Sept 91 [i.e. 28.9.1891] 
+
+ 300 
+
+ |a  1 Zeichnung 
+ |b  Feder in Schwarz über Bleistift 
+ |c  Bild und Blatt 13,9 x 20,1 cm 
+
+ 510 
+ 0 
+
+ |a  Die Zeichnung ist abgebildet in: Otto P. Clavadetscher, Werner Meyer: Das Burgenbuch von Graubünden, Zürich 1984, S. 141 
+
+ 520 
+
+ |a  Dargestellt werden zwei Aussenansichten der Burgruine Ehrenfels in Sils im Domleschg 
+
+ 590 
+
+ |a  Aus dem Nachlass Johann Rudolf Rahn 
+
+ 651 
+
+ 7 
+
+ |a  Burg Ehrenfels 
+ |g  Sils im Domleschg 
+ |0  (DE-588)1065631073 
+ |2  gnd 
+
+ 655 
+
+ 7 
+
+ |a  Zeichnung 
+ |2  gnd-content 
+
+ 700 
+ 1 
+
+ |a  Rahn, Johann Rudolf 
+ |d  1841-1912 
+ |0  (DE-588)118833561 
+
+ 700 
+ 1 
+
+ |a  Rahn, Johann Rudolf 
+ |d  1841-1912 
+ |0  (DE-588)118833561 
+ |e  früherer Eigentümer 
+ |4  fmo 
+
+ 852 
+ 4 
+
+ |b  Z02 
+ |c  GSM 
+ |j  Rahn XXVI, 54 
+ |9  (41SLSP_UZB)990101861380205508 
+
+ 856 
+ 4 
+
+ |u  http://dx.doi.org/10.7891/e-manuscripta-31753 
+ |z  Digitalisat in e-manuscripta 
+ |3  Volltext 
+
+ 900 
+
+ |a  IDSZ1ZH 
+
+ 900 
+
+ |a  IDSZ2zbzmix201407e 
+ |c  IDSZ2berg 
+ |d  IDSZ2zbzswk201407p 
+ |e  IDSZ2berg 
+
+ 900 
+
+ |a  IDSZ5rahn 
+
+ 900 
+
+ |f  IDSZ1Z01emanuscripta 
+
+ 900 
+
+ |a  IDSZ5GPM 
+
+ 900 
+
+ |a  IDSZ5BSO 
+
+ 900 
+
+ |a  IDSIxunikat 
+
+ 949 
+
+ |c  GSM 
+ |p  70 
+ |j  Rahn XXVI, 54 
+ |b  Z02 
+ |9  (41SLSP_UZB)990101861380205508 
+
+ 965 
+
+ |a  Ansicht [Formschlagwort Sondersammlungen] 
+ |2  uzb-ZG 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990101861380205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990101861380205508 
+ |9  (41SLSP_UZB)990101861380205508 
+
+ 993 
+
+ |a  000011666_1 
+ |x  uzb-ZG 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990101861380205508 
+
+ AVD 
+ 0 
+
+ |b  12463874090005508 
+ |u  https://slsp-uzb.alma.exlibrisgroup.com/view/delivery/41SLSP_UZB/12463874090005508/13463888690005508 
+ |e  Vorschaubild 
+ |s  1 file/s (jpg) 
+ |m  2020-11-09 13:58:52 
+ |g  Z02 
+ |i  VIEW 
+ |d  https://slsp-uzb.alma.exlibrisgroup.com/view/delivery/thumbnail/41SLSP_UZB/12463874090005508 
+ |n  2020-11-09 13:59:12 
+ |k  System 
+ |l  System 
+ |c  https://slsp-uzb.alma.exlibrisgroup.com/discovery/delivery/41SLSP_UZB:UZB/12463874090005508 
+ |9  (41SLSP_UZB)990101861380205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Angaben zum Objekt 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Graphische Sammlung , Rahn XXVI, 54 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Zeichnung 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Digitalisat: 
+
+ Digitalisat in e-manuscripta ; Volltext 
+
+ Vorschaubild , 1 file/s (jpg) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Sils-Domleschg Ehrenfels / R Rahn 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ [Schweiz] , 28 Sept 91 [i.e. 28.9.1891] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Zeichnung : Feder in Schwarz über Bleistift ; Bild und Blatt 13,9 x 20,1 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Person: 
+
+ VorbesitzerIn 
+
+ Rahn, Johann Rudolf (1841-1912) GND 
+
+ (weitere ohne Rolle) 
+
+ Rahn, Johann Rudolf (1841-1912) GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ [Schweiz] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Burg Ehrenfels , Sils im Domleschg GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Zeichnung 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Ansicht [Formschlagwort Sondersammlungen] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Inhalt und innere Ordnung
+
+ Inhalt: 
+
+ Dargestellt werden zwei Aussenansichten der Burgruine Ehrenfels in Sils im Domleschg 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Kein sprachlicher Inhalt 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Bibliographischer Nachweis: 
+
+ Die Zeichnung ist abgebildet in: Otto P. Clavadetscher, Werner Meyer: Das Burgenbuch von Graubünden, Zürich 1984, S. 141 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Angaben zum Objekt
+
+ Anmerkungen zum Exemplar: 
+
+ Aus dem Nachlass Johann Rudolf Rahn 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991154508359705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)198742711-41slsp_network 
+
+ 198742711 
+
+ (NEBIS)010186138EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991154508359705501 
+
+ (41SLSP_UZB)990101861380205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Digital Object Identifier: 
+
+ 10.7891/e-manuscripta-31753 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Angaben zum Objekt 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

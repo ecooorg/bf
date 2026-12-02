@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-02T16:51:54.345Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-27b5ed39ec19da2e",
+      "localityId": "sils-im-domleschg",
+      "name": "SwissCollections record for Sils im Domleschg: Sils-Domleschg Ehrenfels R Rahn 1891 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 54",
+      "canonicalUrl": "https://swisscollections.ch/Record/991154508359705501?sid=268725982",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T17:22:12.563Z",
+      "lastCheckedAt": "2026-12-02T17:22:12.563Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
