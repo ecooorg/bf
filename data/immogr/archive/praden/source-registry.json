@@ -4787,6 +4787,18 @@
       "lastCheckedAt": "2026-12-02T03:01:59.971Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0ad81c115d88f1a5",
+      "localityId": "praden",
+      "name": "Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun 57",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-002&expand=author",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:02:51.281Z",
+      "lastCheckedAt": "2026-12-02T03:02:51.281Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
