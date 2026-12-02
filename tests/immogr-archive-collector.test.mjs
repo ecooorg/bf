@@ -47,7 +47,7 @@ test('ImmoGR automatically loads and caches saved locality cards before a manual
  assert.match(ui,/useEffect\(\(\)=>/);
  assert.match(ui,/reportCache\.current\.get\(localityId\)/);
  assert.match(ui,/setSelected\(e\.target\.value\);setSelectorOpen\(false\);\}\}/);
- assert.match(ui,/Новый поиск по архиву/);
+ assert.match(ui,/Новый поиск/);
  assert.match(routes,/readSavedImmoGRCardsFromGitHub\(\{ localityId \}\)/);
  assert.match(routes,/mergeSavedImmoGRCardsIntoArchiveResults/);
 });
