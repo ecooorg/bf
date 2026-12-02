@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:53:59.350Z",
+  "generatedAt": "2026-12-02T17:54:03.351Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3009,8 +3009,8 @@
     },
     "trin": {
       "queue": {
-        "total": 5,
-        "pending": 2,
+        "total": 4,
+        "pending": 1,
         "captured": 1,
         "metadata_only": 0,
         "manual_review": 2,
@@ -3044,15 +3044,6 @@
           "error": 0,
           "other": 0,
           "total": 2
-        },
-        "internet_archive_discovery": {
-          "pending": 1,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
         }
       },
       "documents": 1,
