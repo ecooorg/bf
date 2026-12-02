@@ -3107,6 +3107,18 @@
       "lastCheckedAt": "2026-12-02T01:10:07.174Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-28a84fe4f43cdbb4",
+      "localityId": "passugg",
+      "name": "Buchbesprechung 5",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:11:03.775Z",
+      "lastCheckedAt": "2026-12-02T01:11:03.775Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
