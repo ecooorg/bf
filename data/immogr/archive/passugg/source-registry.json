@@ -6347,6 +6347,18 @@
       "lastCheckedAt": "2026-12-02T05:56:21.606Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a2eb7d003cd68e92",
+      "localityId": "passugg",
+      "name": "Trommelwochenende in der Bildungsstätte Fontana in Passugg",
+      "canonicalUrl": "https://www.e-periodica.ch/view/son-006/2006/100/171",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:57:22.412Z",
+      "lastCheckedAt": "2026-12-02T05:57:22.412Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
