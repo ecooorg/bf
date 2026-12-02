@@ -3859,6 +3859,18 @@
       "lastCheckedAt": "2026-12-02T00:57:30.780Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3b652ea4b5d6cc88",
+      "localityId": "tschiertschen",
+      "name": "17 : Ascona: Antico Albergo Quattrini (1944)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522955205501/HierarchyTree?recordID=991170522955205501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:58:18.272Z",
+      "lastCheckedAt": "2026-12-02T00:58:18.272Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
