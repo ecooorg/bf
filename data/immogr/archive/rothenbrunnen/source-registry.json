@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-02T21:14:13.322Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9768bbd9d2280075",
+      "localityId": "rothenbrunnen",
+      "name": "SwissCollections record for Rothenbrunnen: Bad Rothenbrunnen in Graubünden Christian Tarnuzzer 1897 Zürich : Orell Füssli Zürich, ZB, Weitere Sammlungen , DU 1690",
+      "canonicalUrl": "https://swisscollections.ch/Record/991053461359705501?sid=268741473",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T23:13:51.745Z",
+      "lastCheckedAt": "2026-12-02T23:13:51.745Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
