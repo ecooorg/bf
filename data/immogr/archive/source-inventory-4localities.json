@@ -47214,10 +47214,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=en&f:journal=slz-002",
       "period": "Discovered as a linked public archive/document from Schweizerische Lehrerzeitung 16",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=slz-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=slz-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:39:25.226Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=slz-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:39:25.226Z"
     },
     {
       "recordId": "src-f2ef3b2db7514ea8",
@@ -225319,7 +225324,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T09:38:50.418Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T09:39:25.226Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
