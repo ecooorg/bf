@@ -27634,10 +27634,15 @@
       "title": "[s.n.] 7",
       "url": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=jbl-002",
       "period": "Discovered as a linked public archive/document from Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun 57",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:40:31.173Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=jbl-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:40:31.173Z"
     },
     {
       "recordId": "src-65d0130967221a3b",
@@ -89567,6 +89572,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:topic=history,%20geography"
+    },
+    {
+      "recordId": "src-9a84a15f4793457f",
+      "sourceId": "src-9a84a15f4793457f",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&lang=de&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from [s.n.] 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-c5820a1b5fbbacfd",
+      "sourceId": "src-c5820a1b5fbbacfd",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&lang=fr&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from [s.n.] 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-49b13cbc93ebd708",
+      "sourceId": "src-49b13cbc93ebd708",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&lang=en&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from [s.n.] 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-02353f3c61a57c04",
+      "sourceId": "src-02353f3c61a57c04",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Lehrpersonen Graubünden 7",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen%20Graub%C3%BCnden&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from [s.n.] 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-960b7a78b0500cd9",
+      "sourceId": "src-960b7a78b0500cd9",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 7",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:author=%5Bs.n.%5D&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from [s.n.] 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=jbl-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -89587,7 +89657,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T01:40:19.579Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T01:40:31.173Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
