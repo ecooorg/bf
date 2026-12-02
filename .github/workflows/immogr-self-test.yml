@@ -1,4 +1,5 @@
 name: ImmoGR archive self-test
+# Dedicated read-only regression and build gate for ImmoGR.
 on:
   workflow_dispatch:
   push:
