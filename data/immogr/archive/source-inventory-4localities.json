@@ -79936,10 +79936,15 @@
       "title": "Fotos",
       "url": "https://foto-ch.ch/about/entities/photos",
       "period": "Discovered as a linked public archive/document from Über fotoCH",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/about"
+      "discoveredFrom": "https://foto-ch.ch/about",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T05:05:03.978Z",
+      "finalUrl": "https://foto-ch.ch/about/entities/photos",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T05:05:03.978Z"
     },
     {
       "recordId": "src-45e13c64ba62c643",
@@ -168087,7 +168092,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T05:04:50.074Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T05:05:03.978Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
