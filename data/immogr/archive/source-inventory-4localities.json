@@ -10488,6 +10488,266 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Haldenstein%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3bb08fd11ddcbf95",
+      "locality": "igis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Igis: Bistum Chur",
+      "url": "https://www.e-periodica.ch/view/ims-004/1949/86/38",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Igis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-109abfebbcf346ae",
+      "locality": "igis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Igis: /view/ims-004/1949/86/73",
+      "url": "https://www.e-periodica.ch/view/ims-004/1949/86/73",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Igis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-411f070693d69057",
+      "locality": "igis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Igis: /view/ims-004/1949/86/75",
+      "url": "https://www.e-periodica.ch/view/ims-004/1949/86/75",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Igis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c0af1aed9a2f0026",
+      "locality": "igis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Igis: [Darlehenskasse - Igis] [Dokumentensammlung] 1921 Basel, Schweiz. Wirtschaftsarchiv , SWA Banken 865",
+      "url": "https://swisscollections.ch/Record/991006471549705501?sid=268723742",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Igis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-392210af2f68b66e",
+      "locality": "igis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Igis: [Baugenossenschaft Igis - Landquart] [Dokumentensammlung] 1919 Basel, Schweiz. Wirtschaftsarchiv , SWA H + I H 407",
+      "url": "https://swisscollections.ch/Record/991002618459705501?sid=268723742",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Igis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-4939e1bea4f11b10",
+      "locality": "igis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Igis: [Landqart AG - Igis/Landquart] [Dokumentensammlung] 1918- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Be 48",
+      "url": "https://swisscollections.ch/Record/991141214149705501?sid=268723742",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Igis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-71107a482eb636b0",
+      "locality": "igis",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Igis: CIA Reading Room cia-rdp91-00403r000200730028-5: FR:ZYSSET H TO:PEREZ A",
+      "url": "https://archive.org/details/cia-readingroom-document-cia-rdp91-00403r000200730028-5",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Igis%22%20OR%20description%3A%22Igis%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-3cf0a90815a43f57",
+      "locality": "landquart",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Landquart: Das Tor zu Graubünden : Das Alpenrhein Village bei Landquart , ein Einkaufszentrum aus 90 Häuschen",
+      "url": "https://www.e-periodica.ch/view/hoc-001/2010/23/29",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Landquart%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-50a1816e5a3732d1",
+      "locality": "landquart",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Landquart: Unsere Rechnungen : 1. Januar bis 31. Dezember 1947",
+      "url": "https://www.e-periodica.ch/view/ims-004/1947/84/189",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Landquart%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c526e031eb143a30",
+      "locality": "landquart",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Landquart: /view/ims-004/1947/84/191",
+      "url": "https://www.e-periodica.ch/view/ims-004/1947/84/191",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Landquart%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-893d3683a3bac1f2",
+      "locality": "landquart",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Landquart: [LANDI Graubünden AG - Landquart] [Dokumentensammlung] 1993- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I C 709",
+      "url": "https://swisscollections.ch/Record/991092706399705501?sid=268723746",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Landquart%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2bce75dad454aab2",
+      "locality": "landquart",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Landquart: [Bündner Weinbauverein - Graubünden Wein - Landquart] [Dokumentensammlung] 2009- Basel, Schweiz. Wirtschaftsarchiv , SWA Bv Aa 548",
+      "url": "https://swisscollections.ch/Record/991119521719705501?sid=268723746",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Landquart%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2ab725f32d559d94",
+      "locality": "landquart",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Landquart: [Stiftung ÖKK/ÖKK Holding (Versicherungsunternehmen) - Landquart] [Dokumentensammlung] 1967- Basel, Schweiz. Wirtschaftsarchiv , SWA Bv K 35",
+      "url": "https://swisscollections.ch/Record/991125330669705501?sid=268723746",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Landquart%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-668d6e4b228ebeb3",
+      "locality": "landquart",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Landquart: ★ 4K 🇨🇭 Samedan - Zernez - Landquart freight car view/ cab ride, Switzerland [05.2021]",
+      "url": "https://archive.org/details/youtube-4DcMcAHrURw",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Landquart%22%20OR%20description%3A%22Landquart%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-065e91fa3d13330d",
+      "locality": "maladers",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Maladers: Die Sammlung in den Pfarreien",
+      "url": "https://www.e-periodica.ch/view/ims-005/1953/90/77",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maladers%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-566cb5e40224afb7",
+      "locality": "maladers",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Maladers: /view/ims-005/1953/90/78",
+      "url": "https://www.e-periodica.ch/view/ims-005/1953/90/78",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maladers%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-24a1eaa5aa992c4d",
+      "locality": "maladers",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Maladers: /view/ims-005/1953/90/97",
+      "url": "https://www.e-periodica.ch/view/ims-005/1953/90/97",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maladers%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-52c4e3c4ab4e7f21",
+      "locality": "maladers",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Maladers: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:12 500] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 26",
+      "url": "https://swisscollections.ch/Record/991057426449705501?sid=268723744",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-dc25b64d547f1dc9",
+      "locality": "maladers",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Maladers: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan [2002] 2 Pläne auf 1 Blatt [Ca. 1:12 200] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 4",
+      "url": "https://swisscollections.ch/Record/991088883309705501?sid=268723744",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-ecddaf3c96be34cf",
+      "locality": "maladers",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Maladers: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:12 500 ; E 9°24'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 44",
+      "url": "https://swisscollections.ch/Record/991116601799705501?sid=268723744",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -10751,8 +11011,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T16:45:08.708Z",
+      "leadsAdded": 7,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "leads_added",
+        "openalex": "no_local_matches"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "landquart",
@@ -10766,8 +11046,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T16:45:08.708Z",
+      "leadsAdded": 7,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "leads_added",
+        "openalex": "no_local_matches"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "maladers",
@@ -10781,8 +11081,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T16:45:08.708Z",
+      "leadsAdded": 6,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "no_results",
+        "openalex": "no_results"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "malix",
@@ -11310,6 +11630,6 @@
       "leadsAdded": 0
     }
   ],
-  "discoveryCursorLocality": "haldenstein",
-  "lastDiscoveryAt": "2026-12-02T16:41:39.904Z"
+  "discoveryCursorLocality": "maladers",
+  "lastDiscoveryAt": "2026-12-02T16:45:08.708Z"
 }
