@@ -18610,10 +18610,15 @@
       "title": "Chronik für den Monat August 1914",
       "url": "https://www.e-periodica.ch/view/bmb-001/1914/0/375",
       "period": "Discovered as a linked public archive/document from Coaz, C. 11",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C."
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:52:11.472Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-001/1914/0/375",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:52:11.472Z"
     },
     {
       "recordId": "src-a0b555bd0b14f108",
@@ -95156,6 +95161,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-89571e10c62ea86e",
+      "sourceId": "src-89571e10c62ea86e",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1914:0/manifest",
+      "period": "Discovered as a linked public archive/document from Chronik für den Monat August 1914",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1914/0/375"
+    },
+    {
+      "recordId": "src-2c781206299decd9",
+      "sourceId": "src-2c781206299decd9",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1914:0::717/manifest",
+      "period": "Discovered as a linked public archive/document from Chronik für den Monat August 1914",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1914/0/375"
+    },
+    {
+      "recordId": "src-48d8dc9012d10e61",
+      "sourceId": "src-48d8dc9012d10e61",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1914:0::718/manifest",
+      "period": "Discovered as a linked public archive/document from Chronik für den Monat August 1914",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1914/0/375"
+    },
+    {
+      "recordId": "src-5e5955fc81c62c6e",
+      "sourceId": "src-5e5955fc81c62c6e",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1914:0::719/manifest",
+      "period": "Discovered as a linked public archive/document from Chronik für den Monat August 1914",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1914/0/375"
+    },
+    {
+      "recordId": "src-37b8aebf065ba175",
+      "sourceId": "src-37b8aebf065ba175",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1914:0::499/manifest",
+      "period": "Discovered as a linked public archive/document from Chronik für den Monat August 1914",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1914/0/375"
+    },
+    {
+      "recordId": "src-4159b3e74e1be3a8",
+      "sourceId": "src-4159b3e74e1be3a8",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Artikel Das Bild des Umschlags [s.n.]",
+      "url": "https://www.e-periodica.ch/view/bmb-001/1914/0/21",
+      "period": "Discovered as a linked public archive/document from Chronik für den Monat August 1914",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1914/0/375"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -95176,7 +95259,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T01:52:00.172Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T01:52:11.472Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

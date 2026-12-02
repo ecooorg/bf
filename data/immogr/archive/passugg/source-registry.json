@@ -3731,6 +3731,18 @@
       "lastCheckedAt": "2026-12-02T01:51:28.071Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-68529c9da3337971",
+      "localityId": "passugg",
+      "name": "Chronik für den Monat August 1914",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bmb-001/1914/0/375",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:52:11.472Z",
+      "lastCheckedAt": "2026-12-02T01:52:11.472Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
