@@ -3671,6 +3671,18 @@
       "lastCheckedAt": "2026-12-02T03:03:21.480Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e154bb5297ac0e46",
+      "localityId": "chur",
+      "name": "Werbung 28",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:journal=swo-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:04:14.272Z",
+      "lastCheckedAt": "2026-12-02T03:04:14.272Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
