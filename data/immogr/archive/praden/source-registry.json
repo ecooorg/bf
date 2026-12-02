@@ -3827,6 +3827,18 @@
       "lastCheckedAt": "2026-12-02T01:49:48.881Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-116f98fa4524a288",
+      "localityId": "praden",
+      "name": "Valer, M. 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Valer,%20M.&f:journal=jbl-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:50:32.875Z",
+      "lastCheckedAt": "2026-12-02T01:50:32.875Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
