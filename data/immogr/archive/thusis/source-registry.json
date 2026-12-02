@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-02T17:30:19.164Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d43e39c2c737853a",
+      "localityId": "thusis",
+      "name": "SwissCollections record for Thusis: Thusis par A. Rumpf [1881?] Zurich : Orell Füssli Zürich, ZB, Verlagsbucharchiv , VAR 130: 1881:32",
+      "canonicalUrl": "https://swisscollections.ch/Record/991146253719705501?sid=268726200",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T17:41:11.868Z",
+      "lastCheckedAt": "2026-12-02T17:41:11.868Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

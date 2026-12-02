@@ -11592,11 +11592,17 @@
       "title": "SwissCollections record for Thusis: Thusis par A. Rumpf [1881?] Zurich : Orell Füssli Zürich, ZB, Verlagsbucharchiv , VAR 130: 1881:32",
       "url": "https://swisscollections.ch/Record/991146253719705501?sid=268726200",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Thusis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-d43e39c2c737853a",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:41:11.868Z",
+      "finalUrl": "https://swisscollections.ch/Record/991146253719705501?sid=268726200",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:41:11.868Z"
     },
     {
       "recordId": "src-a8d1152bec5b2354",
@@ -11907,8 +11913,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "sils-im-domleschg",
-  "lastCollectionAt": "2026-12-02T17:41:06.672Z",
+  "collectionCursorLocality": "thusis",
+  "lastCollectionAt": "2026-12-02T17:41:11.868Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
