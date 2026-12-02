@@ -3763,6 +3763,18 @@
       "lastCheckedAt": "2026-12-02T00:51:45.182Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-3364a9e428715a4c",
+      "localityId": "tschiertschen",
+      "name": "9 : Ascona: Albergo Riposo (1944)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522956105501/HierarchyTree?recordID=991170522956105501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:52:30.081Z",
+      "lastCheckedAt": "2026-12-02T00:52:30.081Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
