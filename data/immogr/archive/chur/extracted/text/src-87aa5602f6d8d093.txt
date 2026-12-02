@@ -1,0 +1,206 @@
+Visp 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Visp 
+
+ Visp
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Visp / Bern , 1915 
+
+ 1 Karte 
+
+ Solothurn, Zentralbibliothek , ZBS GB 89/14 
+
+ LEADER 
+ 00000nem a22000002c 4500 
+
+ 001 
+ 991064343099705501 
+
+ 005 
+ 20260706152122.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 201012s1915 sz | | und 
+
+ 019 
+
+ |a  Konversion aus Toporama-Daten. Autopsie der Vorlage und Ausbau auf IDS-Normalniveau erwünscht. Feld 019 nach Ausbau bitte löschen. Anhängen von Exemplaren erwünscht. 
+ |5  NEBIS/04.10.2012/ETH-BIB/SUZO 
+
+ 019 
+
+ |a  Datenkonversion ZB Solothurn 
+ |5  IDSBB/28.08.2016/blu 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  100000 
+ |d  E0072006 
+ |e  E0080359 
+ |f  N0462759 
+ |g  N0454716 
+
+ 035 
+
+ |a  (swissbib)23379476X-41slsp_network 
+
+ 035 
+
+ |a  23379476X 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)007526622EBI01 
+
+ 035 
+
+ |a  (NEBIS)007526549EBI01 
+
+ 035 
+
+ |a  (IDSBB)006589632DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991064343099705501 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9965896320105528 
+ |9  (41SLSP_ZBS)9965896320105528 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Visp 
+
+ 255 
+
+ |a  1:100 000 
+ |c  E 7°20'06"-E 8°03'59"/N 46°27'59"-N 45°47'16" 
+
+ 264 
+
+ 1 
+
+ |a  Bern 
+ |b  Eidg. Landestopographie 
+ |c  1915 
+
+ 300 
+
+ |a  1 Karte 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 490 
+ 1 
+
+ |a  Topographische Karte der Schweiz 1:100 000 
+ |v  Bl. 2, Ed. 1915 
+
+ 655 
+
+ 7 
+
+ |a  Karte 
+ |2  gnd-content 
+
+ 830 
+
+ 0 
+
+ |a  Topographische Karte der Schweiz 1:100 000 
+ |p  Ueberdruck 
+ |v  2/1915 
+ |w  (NEBIS)000464575EBI01 
+
+ 852 
+ 4 
+
+ |b  A150 
+ |c  150MV 
+ |j  ZBS GB 89/1
