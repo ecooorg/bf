@@ -6047,6 +6047,18 @@
       "lastCheckedAt": "2026-12-02T05:02:44.180Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7bd1d36b24844053",
+      "localityId": "praden",
+      "name": "Zeige 5 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:03:39.075Z",
+      "lastCheckedAt": "2026-12-02T05:03:39.075Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
