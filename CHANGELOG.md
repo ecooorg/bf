@@ -1,18 +1,18 @@
 # BiForge — Changelog
 
-## 2026-12-02 — P132.25B — install Project Mode Chromium on first use
+## 2026-12-02 — P132.26 — remove redundant historical docs archive
 
 ### Change record
 
-**Summary:** Remove Chromium downloads from Render builds. When `PROJECT_RUNTIME_CHECK=true`, Project Mode installs Playwright's matching browser on the first runtime check only; concurrent jobs share one installation. ImmoGR and ordinary deploys do not invoke the browser installer. Package metadata synchronized to 132.25b.
+**Summary:** Remove the obsolete `docs/LOG/` nested archive from the working tree. Its historical material is already consolidated into this canonical changelog and remains recoverable from Git history. This restores the enforced flat `docs/` layout. The P132.25b lazy Project Mode Chromium change remains in effect: Chromium is not downloaded during Render builds. When `PROJECT_RUNTIME_CHECK=true`, Project Mode installs Playwright's matching browser on the first runtime check only; concurrent jobs share one installation. ImmoGR and ordinary deploys do not invoke the browser installer. Package metadata synchronized to 132.25b.
 
 ### Technical record
 
 **Implementation:** Verify the browser executable, invoke the local Playwright CLI only when missing, and verify it before launch. Browser installation is outside the build command. Installation failures remain skipped runtime checks, never generated-page defects.
 
-**Regression coverage:** Disabled feature gate, concurrent first-use installation, reuse after install, and fail-closed behavior when installation is not permitted. Hosted CI and Render deployment pending verification.
+**Regression coverage:** Existing governance coverage enforces a flat `docs/` layout; Core CI verifies this cleanup. P132.25b runtime tests cover the disabled feature gate, concurrent first-use installation, reuse after install, and fail-closed behavior when installation is not permitted.
 
-This is the single canonical project history and evidence record. It combines every record formerly held in `CHANGELOG.md` and `TECHNICAL_REPORT.md`, preserving both change descriptions and technical implementation/verification notes. Matching patch records are grouped together; records without a matching patch remain present as separate entries. Numbered patch entries are ordered strictly by patch identifier in descending natural/numeric order (including dotted components and letter suffixes); calendar dates are metadata and do not override patch order. Non-patch historical records follow the numbered patch sequence. Historical source files under `docs/LOG/` are retained as archives, not current instructions.
+This is the single canonical project history and evidence record. It combines every record formerly held in `CHANGELOG.md` and `TECHNICAL_REPORT.md`, preserving both change descriptions and technical implementation/verification notes. Matching patch records are grouped together; records without a matching patch remain present as separate entries. Numbered patch entries are ordered strictly by patch identifier in descending natural/numeric order (including dotted components and letter suffixes); calendar dates are metadata and do not override patch order. Non-patch historical records follow the numbered patch sequence. Historical source records formerly duplicated under `docs/LOG/` are consolidated here; original commits remain recoverable in Git history.
 
 ## 2026-12-02 — P132.25A — align archive snapshot regression counts
 
