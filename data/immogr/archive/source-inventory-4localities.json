@@ -32806,10 +32806,15 @@
       "title": "6",
       "url": "https://www.e-periodica.ch/search?q=praden&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=6",
       "period": "Discovered as a linked public archive/document from Staatssekretariat für Wirtschaft 802",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:11:28.473Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=6",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:11:28.473Z"
     },
     {
       "recordId": "src-c7f46493b134020a",
@@ -129053,6 +129058,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&expand=author"
+    },
+    {
+      "recordId": "src-2b6564bf369ccdbf",
+      "sourceId": "src-2b6564bf369ccdbf",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=6&f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=de",
+      "period": "Discovered as a linked public archive/document from 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=6"
+    },
+    {
+      "recordId": "src-e9f3daf311a10fbd",
+      "sourceId": "src-e9f3daf311a10fbd",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=6&f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=fr",
+      "period": "Discovered as a linked public archive/document from 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=6"
+    },
+    {
+      "recordId": "src-b9dace56918646dd",
+      "sourceId": "src-b9dace56918646dd",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=6&f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=en",
+      "period": "Discovered as a linked public archive/document from 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=6"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -129073,7 +129117,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T03:11:15.882Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T03:11:28.473Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
