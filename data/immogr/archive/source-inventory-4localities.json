@@ -10760,6 +10760,24 @@
       "finalUrl": "https://www.chur.graubuenden.ch/en/booking/accommodation/holiday-apartments",
       "captureReason": null,
       "capturedAt": "2026-12-02T12:02:27.454Z"
+    },
+    {
+      "recordId": "chur-owner-current-guest-card-partners-retry",
+      "locality": "chur",
+      "family": "current_tourism_catalogues",
+      "title": "Chur guest-card accommodation partners directory",
+      "url": "https://www.chur.graubuenden.ch/de/angebot/gaestekarte-chur",
+      "period": "Current directory; verify independent residential units only",
+      "discoveryStatus": "discovered",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "sourceId": "src-a182a1334d38f53e",
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "finalUrl": null,
+      "captureReason": null,
+      "capturedAt": null,
+      "discoveredFrom": "Official Chur tourism guest-card accommodation partners directory; re-queued after relevance filter correction"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -10782,5 +10800,5 @@
   },
   "collectionCursorLocality": "chur",
   "lastCollectionAt": "2026-12-02T12:07:10.343Z",
-  "updatedAt": "2026-12-01T21:35:52.115Z"
+  "updatedAt": "2026-12-02T12:14:38.362Z"
 }
