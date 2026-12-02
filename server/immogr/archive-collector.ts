@@ -82,7 +82,7 @@ export function prepareArchiveQueue(records:Lead[]):{records:Lead[];rejectedJunk
  for(const row of records){
   const locality=String(row.locality||'');
   if(!LOCALITIES.includes(locality)){rejectedIrrelevant++;continue;}
-  if(isArchiveJunkTitle(String(row.title||''))||isArchiveSearchListingUrl(row.url)){rejectedJunk++;continue;}
+  if(isArchiveJunkTitle(String(row.title||''))||isArchiveSearchListingUrl(row.url)||isIrrelevantCurrentTourismSource(String(row.family||''),String(row.title||''),String(row.url||''))){rejectedJunk++;continue;}
   const evidence=[row.title,archiveUrlEvidence(row.url),row.period,archiveUrlEvidence(row.discoveredFrom)].join(' ');
   if(isOutsideArchivePeriod(locality,evidence)||!hasLocalitySignal(locality,evidence)){rejectedIrrelevant++;continue;}
   if(row.fullCaptureStatus==='manual_review')manualReviewCount++;
@@ -94,12 +94,20 @@ export function prepareArchiveQueue(records:Lead[]):{records:Lead[];rejectedJunk
 export function mayExpandArchiveQueue(records:Lead[],currentLead:Lead):boolean {
   return !records.some(row=>row!==currentLead&&(row.fullCaptureStatus==='pending'||!row.fullCaptureStatus)&&isRelevantArchiveLead(row));
 }
+export function isIrrelevantCurrentTourismSource(family:string,title:string,url=''):boolean {
+  if(String(family||'')!=='current_tourism_catalogues')return false;
+  const evidence=String(title||'')+' '+String(url||'');
+  const residentialHint=/ferienwohnung|ferienhaus|holiday apartment|holiday home|unterkunft|accommodation|gastgeber|rental|apartment|appartement|chalet|studio|walserhaus|ukv|brochure|brosch/i.test(evidence);
+  const nonResidential=/klettern|bouldern|stadtplan|touren|museen?|museum|cultural|guided[ -]?city|day[ -]?trips?|culinary|rail[ -]?travel|newsletter|anmelden|partner|hotels?|restaurant|caf[eé]|bar|active[ -]?offers|sports?/i.test(evidence);
+  return !residentialHint||nonResidential;
+}
+
 export function isArchiveJunkDocument(doc:any,localityId=''):boolean {
   const title=String(doc.title||'');
   const publisherTitle=String(doc.publisherTitle||'');
   const locality=String(localityId||doc.localityId||doc.locality||'');
   const url=doc.url||doc.sourceUrl;
-  if(isArchiveJunkTitle(title)||isArchiveJunkTitle(publisherTitle)||isArchiveSearchListingUrl(url))return true;
+  if(isArchiveJunkTitle(title)||isArchiveJunkTitle(publisherTitle)||isArchiveSearchListingUrl(url)||isIrrelevantCurrentTourismSource(String(doc.sourceFamily||doc.family||''),title,String(url||'')))return true;
   const evidence=[title,publisherTitle,archiveUrlEvidence(url),doc.period,doc.sourcePeriod,doc.publishedAt,doc.extractedText].filter(Boolean).join(' ');
   if(locality&&(isOutsideArchivePeriod(locality,evidence)||!hasLocalitySignal(locality,evidence)))return true;
   return false;
@@ -397,7 +405,7 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Rec
       const blockedHost=blockedHosts.some(host=>u.hostname===host||u.hostname.endsWith('.'+host));
       const excluded=blockedHost||isArchiveSearchListingUrl(u.toString())||/[?&](utm_[^=]*|gclid|fbclid)=/i.test(u.search);
       const key=stripSlash(u.toString());
-      return sameSite&&!excluded&&!isArchiveJunkTitle(link.label)&&archiveHint&&localHint&&!knownUrls.has(key);
+      return sameSite&&!excluded&&!isArchiveJunkTitle(link.label)&&archiveHint&&localHint&&!knownUrls.has(key)&&!isIrrelevantCurrentTourismSource(lead.family,link.label,u.toString());
     }catch{return false;}}).slice(0,12):[];
     for(const link of childLinks){
       const url=canonicalLink(link.url);
@@ -617,7 +625,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     const registryBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{"sources":[]}');
     const rowsBefore=Array.isArray(registryBefore)?registryBefore:(registryBefore.sources||[]);
     const retainedDocSourceIds=new Set(docs.map((doc:any)=>String(doc.sourceId||'')));
-    const sourceIsJunk=(row:any)=>isArchiveJunkTitle(String(row.name||''))||isArchiveSearchListingUrl(row.canonicalUrl||row.url)||isOutsideArchivePeriod(locality.id,[row.name,row.period,archiveUrlEvidence(row.canonicalUrl||row.url)].join(' '))||(!hasLocalitySignal(locality.id,[row.name,archiveUrlEvidence(row.canonicalUrl||row.url),row.period].join(' '))&&!retainedDocSourceIds.has(String(row.sourceId||'')));
+    const sourceIsJunk=(row:any)=>isArchiveJunkTitle(String(row.name||''))||isArchiveSearchListingUrl(row.canonicalUrl||row.url)||isIrrelevantCurrentTourismSource(String(row.sourceFamily||''),String(row.name||''),String(row.canonicalUrl||row.url||''))||isOutsideArchivePeriod(locality.id,[row.name,row.period,archiveUrlEvidence(row.canonicalUrl||row.url)].join(' '))||(!hasLocalitySignal(locality.id,[row.name,archiveUrlEvidence(row.canonicalUrl||row.url),row.period].join(' '))&&!retainedDocSourceIds.has(String(row.sourceId||'')));
     const removedSearchSources=rowsBefore.filter(sourceIsJunk).length;
     const manifestBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/manifest.json')||'{}');
     const expectedOwnerSources=manualDocs.filter((doc:any)=>doc.sourceFamily==='owner_supplied_public_exports').length;
