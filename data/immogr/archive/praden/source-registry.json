@@ -6719,6 +6719,18 @@
       "lastCheckedAt": "2026-12-02T06:32:19.774Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-65765a2d2bff3b83",
+      "localityId": "praden",
+      "name": "Bibliographie der Schweizergeschichte",
+      "canonicalUrl": "https://www.e-periodica.ch/view/sfm-002/2007/0/156",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:33:31.578Z",
+      "lastCheckedAt": "2026-12-02T06:33:31.578Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
