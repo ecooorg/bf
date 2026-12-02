@@ -19767,10 +19767,15 @@
       "title": "Stadtarchiv Chur",
       "url": "https://foto-ch.ch/organisations/detail/350",
       "period": "Discovered as a linked public archive/document from fotoCH: Chur old town and outskirts collection",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/fonds/detail/4276"
+      "discoveredFrom": "https://foto-ch.ch/fonds/detail/4276",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:01:39.077Z",
+      "finalUrl": "https://foto-ch.ch/organisations/detail/350",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:01:39.077Z"
     },
     {
       "recordId": "src-786650552795f721",
@@ -74582,6 +74587,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001&page=2"
+    },
+    {
+      "recordId": "src-f84704d303a1a88e",
+      "sourceId": "src-f84704d303a1a88e",
+      "locality": "chur",
+      "family": "historical_photo_catalogue",
+      "title": "Ansichtskarten (Chur) .st0 { fill-rule: evenodd; clip-rule: evenodd; } Jean Gaberell, Lienhard &amp; Salzborn, Wehrli AG, Max Künzli, Domenic Mischol, Jules Gei",
+      "url": "https://foto-ch.ch/fonds/detail/4275",
+      "period": "Discovered as a linked public archive/document from Stadtarchiv Chur",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350"
+    },
+    {
+      "recordId": "src-0782e5415aaaadd7",
+      "sourceId": "src-0782e5415aaaadd7",
+      "locality": "chur",
+      "family": "historical_photo_catalogue",
+      "title": "Mathis, Katarzyna: Anfänge der Churer Fotografie [Ausstellungstafeln, online] , Chur: Stadtarchiv, 2019 [Onlinezugriff Juni 2023]: https://www.chur.ch/_docn/201",
+      "url": "https://foto-ch.ch/literature/detail/26606",
+      "period": "Discovered as a linked public archive/document from Stadtarchiv Chur",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350"
+    },
+    {
+      "recordId": "src-61f3013c0d5c7a31",
+      "sourceId": "src-61f3013c0d5c7a31",
+      "locality": "chur",
+      "family": "historical_photo_catalogue",
+      "title": "Jecklin, Ursula (Hg.): Churer Stadtgeschichte. Band 1 und 2 , Chur: Verlag Bündner Monatsblatt 1993.",
+      "url": "https://foto-ch.ch/literature/detail/21522",
+      "period": "Discovered as a linked public archive/document from Stadtarchiv Chur",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350"
+    },
+    {
+      "recordId": "src-a2753d906b35bbb1",
+      "sourceId": "src-a2753d906b35bbb1",
+      "locality": "chur",
+      "family": "historical_photo_catalogue",
+      "title": "Erinnerungen fürs Fotoalbum. Bilder aus dem Nachlass des Churer Studiofotografen Walter Goetz (1897–1971) Chur, Stadtgalerie, Stadtarchiv",
+      "url": "https://foto-ch.ch/exhibitions/detail/19818",
+      "period": "Discovered as a linked public archive/document from Stadtarchiv Chur",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350"
+    },
+    {
+      "recordId": "src-f0b8fba8bc1532e7",
+      "sourceId": "src-f0b8fba8bc1532e7",
+      "locality": "chur",
+      "family": "historical_photo_catalogue",
+      "title": "Mach Platz! Der Kornplatz einst und jetzt Chur, Stadtgalerie, Stadtarchiv",
+      "url": "https://foto-ch.ch/exhibitions/detail/19819",
+      "period": "Discovered as a linked public archive/document from Stadtarchiv Chur",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350"
+    },
+    {
+      "recordId": "src-fab35872e1d42de7",
+      "sourceId": "src-fab35872e1d42de7",
+      "locality": "chur",
+      "family": "historical_photo_catalogue",
+      "title": "Im Churer Untergrund. Eine Abwasser-Geschichte Chur, Stadtgalerie, Stadtarchiv",
+      "url": "https://foto-ch.ch/exhibitions/detail/19820",
+      "period": "Discovered as a linked public archive/document from Stadtarchiv Chur",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350"
+    },
+    {
+      "recordId": "src-0639aca83fa368e4",
+      "sourceId": "src-0639aca83fa368e4",
+      "locality": "chur",
+      "family": "historical_photo_catalogue",
+      "title": "Architektenträume. Projekte für das Grabenschulhaus in Chur (1891/92) Chur, Stadtgalerie, Stadtarchiv",
+      "url": "https://foto-ch.ch/exhibitions/detail/19821",
+      "period": "Discovered as a linked public archive/document from Stadtarchiv Chur",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -74602,7 +74698,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T01:01:26.876Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T01:01:39.077Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

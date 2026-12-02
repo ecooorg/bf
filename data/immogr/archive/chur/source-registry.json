@@ -2243,6 +2243,18 @@
       "lastCheckedAt": "2026-12-02T01:00:46.871Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8eb91256121de597",
+      "localityId": "chur",
+      "name": "Stadtarchiv Chur",
+      "canonicalUrl": "https://foto-ch.ch/organisations/detail/350",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T01:01:39.077Z",
+      "lastCheckedAt": "2026-12-02T01:01:39.077Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
