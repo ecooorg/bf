@@ -8623,10 +8623,15 @@
       "title": "3 Gesundheit, Soziales",
       "url": "https://www.chur.ch/index.php/gesundheit",
       "period": "Discovered as a linked public archive/document from Feuerwehr Einsatzberichte Archiv",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/einsatzberichtearchiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/einsatzberichtearchiv",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:23:52.272Z",
+      "finalUrl": "https://www.chur.ch/index.php/gesundheit/kapitel/89",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:23:52.272Z"
     },
     {
       "recordId": "src-9feea65d3db03a7a",
@@ -66493,7 +66498,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:23:43.271Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:23:52.272Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

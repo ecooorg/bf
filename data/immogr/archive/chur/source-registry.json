@@ -1883,6 +1883,18 @@
       "lastCheckedAt": "2026-12-02T00:23:13.676Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5e18f1b285016d6c",
+      "localityId": "chur",
+      "name": "3 Gesundheit, Soziales",
+      "canonicalUrl": "https://www.chur.ch/index.php/gesundheit",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:23:52.272Z",
+      "lastCheckedAt": "2026-12-02T00:23:52.272Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
