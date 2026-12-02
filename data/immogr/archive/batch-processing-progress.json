@@ -15,9 +15,10 @@
     "felsberg",
     "haldenstein",
     "igis",
-    "landquart"
+    "landquart",
+    "maladers"
   ],
-  "currentLocality": "maladers",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -143,8 +144,19 @@
       "processedLocalities": [
         "landquart"
       ]
+    },
+    {
+      "localityId": "maladers",
+      "status": "idle",
+      "reason": "no_new_property_evidence",
+      "commitSha": "5c5a7f0906d0f73c4fefc63016633d98ce9d0ddd",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "maladers"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:30.850Z"
+  "updatedAt": "2026-12-02T21:24:35.093Z"
 }
