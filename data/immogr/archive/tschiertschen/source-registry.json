@@ -3895,6 +3895,18 @@
       "lastCheckedAt": "2026-12-02T00:59:33.071Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-be4e656e12339afb",
+      "localityId": "tschiertschen",
+      "name": "20 : Basel: Hotel Münchnerhof (1944)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522954805501/HierarchyTree?recordID=991170522954805501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:00:13.282Z",
+      "lastCheckedAt": "2026-12-02T01:00:13.282Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

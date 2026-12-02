@@ -24317,10 +24317,15 @@
       "title": "20 : Basel: Hotel Münchnerhof (1944)",
       "url": "https://swisscollections.ch/Record/991170522954805501/HierarchyTree?recordID=991170522954805501",
       "period": "Discovered as a linked public archive/document from Tschiertschen: Hotel Pension Jäger 1945-1946 Dossier=File Basel, Schweiz. Wirtschaftsarchiv , SWA PA 554 B 560 ( Band-Nr. 95 (Aktenzeichen 468/1) )",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991170522882405501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522882405501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:00:13.282Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170522954805501/HierarchyTree?recordID=991170522954805501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:00:13.282Z"
     },
     {
       "recordId": "src-ba8128b5d462f487",
@@ -74105,6 +74110,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-4d8ef71ab2372774",
+      "sourceId": "src-4d8ef71ab2372774",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Basel: Hotel Münchnerhof",
+      "url": "https://swisscollections.ch/Record/991170522954805501",
+      "period": "Discovered as a linked public archive/document from 20 : Basel: Hotel Münchnerhof (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522954805501/HierarchyTree?recordID=991170522954805501"
+    },
+    {
+      "recordId": "src-db2ea540e305fead",
+      "sourceId": "src-db2ea540e305fead",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991170522954805501/https&",
+      "period": "Discovered as a linked public archive/document from 20 : Basel: Hotel Münchnerhof (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522954805501/HierarchyTree?recordID=991170522954805501"
+    },
+    {
+      "recordId": "src-0c0eed09fa11d1f7",
+      "sourceId": "src-0c0eed09fa11d1f7",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991170522954805501/&",
+      "period": "Discovered as a linked public archive/document from 20 : Basel: Hotel Münchnerhof (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522954805501/HierarchyTree?recordID=991170522954805501"
+    },
+    {
+      "recordId": "src-16f86e87aa3ca667",
+      "sourceId": "src-16f86e87aa3ca667",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Digitalisat in e-manuscripta",
+      "url": "https://swisscollections.ch/Record/991170522954805501/http&",
+      "period": "Discovered as a linked public archive/document from 20 : Basel: Hotel Münchnerhof (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522954805501/HierarchyTree?recordID=991170522954805501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -74125,7 +74182,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:00:05.376Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:00:13.282Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
