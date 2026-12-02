@@ -45644,10 +45644,15 @@
       "title": "10",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&page=10",
       "period": "Discovered as a linked public archive/document from Français",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=fr&q=praden"
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=fr&q=praden",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:03:54.217Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&page=10",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:03:54.217Z"
     },
     {
       "recordId": "src-f0fb845ed8bf7a57",
@@ -217700,6 +217705,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author&page=10"
+    },
+    {
+      "recordId": "src-b65df834e6ca5e20",
+      "sourceId": "src-b65df834e6ca5e20",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&page=10&lang=de",
+      "period": "Discovered as a linked public archive/document from 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&page=10"
+    },
+    {
+      "recordId": "src-79bf4343f86266f6",
+      "sourceId": "src-79bf4343f86266f6",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&page=10&lang=fr",
+      "period": "Discovered as a linked public archive/document from 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&page=10"
+    },
+    {
+      "recordId": "src-65e0f45a55d60985",
+      "sourceId": "src-65e0f45a55d60985",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&page=10&lang=en",
+      "period": "Discovered as a linked public archive/document from 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&page=10"
+    },
+    {
+      "recordId": "src-06f0f6eaf4649968",
+      "sourceId": "src-06f0f6eaf4649968",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Zeige 15 mehr",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&expand=journal&page=10",
+      "period": "Discovered as a linked public archive/document from 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&page=10"
+    },
+    {
+      "recordId": "src-6012bc01a0c65193",
+      "sourceId": "src-6012bc01a0c65193",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Zeige 8 mehr",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&expand=editor&page=10",
+      "period": "Discovered as a linked public archive/document from 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&page=10"
+    },
+    {
+      "recordId": "src-6983dd90fe0ba0d9",
+      "sourceId": "src-6983dd90fe0ba0d9",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "14",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&page=14",
+      "period": "Discovered as a linked public archive/document from 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&page=10"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -217720,7 +217803,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T09:03:37.528Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T09:03:54.217Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
