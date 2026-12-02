@@ -5063,6 +5063,18 @@
       "lastCheckedAt": "2026-12-02T03:23:43.277Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7ad01d27e20d95bd",
+      "localityId": "praden",
+      "name": "Conrad, H. 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Conrad,%20H.&f:editor=F.%20Pieth",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:24:35.478Z",
+      "lastCheckedAt": "2026-12-02T03:24:35.478Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

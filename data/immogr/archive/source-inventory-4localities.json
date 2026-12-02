@@ -33500,10 +33500,15 @@
       "title": "Conrad, H. 2",
       "url": "https://www.e-periodica.ch/search?q=praden&f:author=Conrad,%20H.&f:editor=F.%20Pieth",
       "period": "Discovered as a linked public archive/document from F. Pieth 83",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=F.%20Pieth"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=F.%20Pieth",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:24:35.478Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Conrad,%20H.&f:editor=F.%20Pieth",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:24:35.478Z"
     },
     {
       "recordId": "src-b96e9850a91106a4",
@@ -134429,6 +134434,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=social%20sciences&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft"
+    },
+    {
+      "recordId": "src-2d45b1865fc7787c",
+      "sourceId": "src-2d45b1865fc7787c",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Conrad%2C+H.&f:editor=F.+Pieth&lang=de",
+      "period": "Discovered as a linked public archive/document from Conrad, H. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Conrad,%20H.&f:editor=F.%20Pieth"
+    },
+    {
+      "recordId": "src-22067aedb4806975",
+      "sourceId": "src-22067aedb4806975",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Conrad%2C+H.&f:editor=F.+Pieth&lang=fr",
+      "period": "Discovered as a linked public archive/document from Conrad, H. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Conrad,%20H.&f:editor=F.%20Pieth"
+    },
+    {
+      "recordId": "src-19880a5595420db3",
+      "sourceId": "src-19880a5595420db3",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Conrad%2C+H.&f:editor=F.+Pieth&lang=en",
+      "period": "Discovered as a linked public archive/document from Conrad, H. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Conrad,%20H.&f:editor=F.%20Pieth"
+    },
+    {
+      "recordId": "src-b21f07e097dcf6be",
+      "sourceId": "src-b21f07e097dcf6be",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Geschichte, Geografie 2",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:author=Conrad,%20H.&f:editor=F.%20Pieth",
+      "period": "Discovered as a linked public archive/document from Conrad, H. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Conrad,%20H.&f:editor=F.%20Pieth"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -134449,7 +134506,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T03:24:21.579Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T03:24:35.478Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
