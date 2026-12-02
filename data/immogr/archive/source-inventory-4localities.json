@@ -81519,10 +81519,15 @@
       "title": "File:Mediæval art, from the peace of the church to the eve of the renaissance, 312-1350 (IA cu31924020694562).pdf | Public domain | The metadata below describe the original scanning. Follow the \"All Files: HTTP\" link in the \"View the book\" box to the left to find XML files that contain more metadata about the original images and the derived formats (OCR results, PDF etc.). See also the  What is the directory structure for the texts?  FAQ for information about file content and naming conventions.\n \n Subjects: Art, Medieval",
       "url": "https://commons.wikimedia.org/wiki/File:Medi%C3%A6val_art,_from_the_peace_of_the_church_to_the_eve_of_the_renaissance,_312-1350_(IA_cu31924020694562).pdf",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "Public domain",
-      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C"
+      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T05:34:15.361Z",
+      "lastError": "Invalid PDF structure.",
+      "nextAttemptAt": "2026-12-02T05:39:15.753Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-4bb3aa4470b6fe04",
@@ -175091,7 +175096,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T05:34:02.055Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T05:34:15.361Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
