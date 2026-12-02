@@ -76445,10 +76445,15 @@
       "title": "3 : Präsidentenkonferenz (1990-2004)",
       "url": "https://swisscollections.ch/Record/991170522817505501/HierarchyTree?recordID=991170522817505501",
       "period": "Discovered as a linked public archive/document from Chur 1988-1997 Dossier=File Basel, Schweiz. Wirtschaftsarchiv , SWA PA 535 C 5 ( Benutzung eingeschränkt )",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991170522814505501?sid=268671766"
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522814505501?sid=268671766",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:20:27.975Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170522817505501/HierarchyTree?recordID=991170522817505501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:20:27.975Z"
     },
     {
       "recordId": "src-69b6279dd001e9a1",
@@ -152980,6 +152985,32 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=FrontMatter"
+    },
+    {
+      "recordId": "src-bfbae9fa2bcc3159",
+      "sourceId": "src-bfbae9fa2bcc3159",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Präsidentenkonferenz",
+      "url": "https://swisscollections.ch/Record/991170522817505501",
+      "period": "Discovered as a linked public archive/document from 3 : Präsidentenkonferenz (1990-2004)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522817505501/HierarchyTree?recordID=991170522817505501"
+    },
+    {
+      "recordId": "src-a4bfc18208a0e537",
+      "sourceId": "src-a4bfc18208a0e537",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991170522817505501/&",
+      "period": "Discovered as a linked public archive/document from 3 : Präsidentenkonferenz (1990-2004)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522817505501/HierarchyTree?recordID=991170522817505501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -153000,7 +153031,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T04:20:14.872Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T04:20:27.975Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

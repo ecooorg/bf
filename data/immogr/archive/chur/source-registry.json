@@ -4475,6 +4475,18 @@
       "lastCheckedAt": "2026-12-02T04:19:35.473Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9b2ccea019f8ebf3",
+      "localityId": "chur",
+      "name": "3 : Präsidentenkonferenz (1990-2004)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522817505501/HierarchyTree?recordID=991170522817505501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T04:20:27.975Z",
+      "lastCheckedAt": "2026-12-02T04:20:27.975Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
