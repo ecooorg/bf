@@ -5,7 +5,7 @@ import { readFile } from 'node:fs/promises';
 async function readJsonl(url) {
  try {
   const text=await readFile(url,'utf8');
-  return text.trim()?text.trim().split(/\\r?\\n/).map(line=>JSON.parse(line)):[];
+  return text.trim()?text.trim().split('\n').map(line=>JSON.parse(line.replace(/\r$/,''))):[];
  } catch(error) {
   if(error?.code==='ENOENT')return [];
   throw error;
@@ -29,16 +29,28 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
  }));
  const allProperties=archives.flatMap(row=>row.properties);
  const allDocuments=archives.flatMap(row=>row.documents);
- assert.match(ui,/fetch\\('\/api\\/immogr\\/search'/); assert.match(ui,/Искать в локальном архиве/);
- assert.match(ui,/immogr-archive-coverage/); assert.match(ui,/immogr-archive-documents/); assert.match(ui,/immogr-archive-query/); assert.doesNotMatch(ui,/source-first-benchmark|saved-cards|source-first-diagnostics/);
- assert.match(routes,/searchLocalityArchive\\(localityId, query\\)/); assert.match(routes,/externalSearchProvidersInvoked: false/);
- assert.match(routes,/RETIRED_EXTERNAL_DISCOVERY/); assert.doesNotMatch(routes,/buildProviderDiscoveryQueries|collectProviderDiscoverySources|dependencies\\.search|crawlRegisteredSources/);
- assert.match(archive,/data\\/immogr\\/archive/); assert.match(archive,/properties\\.jsonl/); assert.match(archive,/sourceFamiliesUnresolved/); assert.match(archive,/documentMatches/); assert.match(archive,/documentText\\(localityId, document\\)/);
- assert.match(server,/registerImmoGRRoutes\\(app, \\{ appAuthEnabled: APP_AUTH_ENABLED, authenticated \\}\\)/); assert.doesNotMatch(server,/runImmoGRProviderSearch/);
+ assert.ok(ui.includes("fetch('/api/immogr/search'"));
+ assert.ok(ui.includes('Искать в локальном архиве'));
+ assert.ok(ui.includes('immogr-archive-coverage'));
+ assert.ok(ui.includes('immogr-archive-documents'));
+ assert.ok(ui.includes('immogr-archive-query'));
+ assert.doesNotMatch(ui,/source-first-benchmark|saved-cards|source-first-diagnostics/);
+ assert.ok(routes.includes('searchLocalityArchive(localityId, query)'));
+ assert.ok(routes.includes('externalSearchProvidersInvoked: false'));
+ assert.ok(routes.includes('RETIRED_EXTERNAL_DISCOVERY'));
+ assert.doesNotMatch(routes,/buildProviderDiscoveryQueries|collectProviderDiscoverySources|dependencies\.search|crawlRegisteredSources/);
+ assert.ok(archive.includes('data/immogr/archive'));
+ assert.ok(archive.includes('properties.jsonl'));
+ assert.ok(archive.includes('sourceFamiliesUnresolved'));
+ assert.ok(archive.includes('documentMatches'));
+ assert.ok(archive.includes('documentText(localityId, document)'));
+ assert.ok(server.includes('registerImmoGRRoutes(app, { appAuthEnabled: APP_AUTH_ENABLED, authenticated })'));
+ assert.doesNotMatch(server,/runImmoGRProviderSearch/);
  assert.ok(archives.every(({target,manifest,properties,documents})=>{
   return manifest.localityId===target.id&&manifest.completeness.complete===false&&manifest.totals.propertyRecords===properties.length&&manifest.totals.documents===documents.length;
  }));
- assert.match(ui,/Исторический кандидат · не проверен/); assert.match(ui,/Историческая и текущая запись · владелец не подтверждён/);
+ assert.ok(ui.includes('Исторический кандидат · не проверен'));
+ assert.ok(ui.includes('Историческая и текущая запись · владелец не подтверждён'));
  assert.ok(archives.some(row=>row.manifest.sourceFamilies.some(f=>f.status==='partially_collected'||f.status==='sources_discovered')));
  assert.ok(allProperties.length>0);
  assert.ok(allProperties.some(p=>p.status==='cross_checked_historical_current'));
