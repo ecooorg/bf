@@ -4391,6 +4391,18 @@
       "lastCheckedAt": "2026-12-02T02:40:56.975Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-67c876b96ffdd5c2",
+      "localityId": "passugg",
+      "name": "7",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=7",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:42:35.675Z",
+      "lastCheckedAt": "2026-12-02T02:42:35.675Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
