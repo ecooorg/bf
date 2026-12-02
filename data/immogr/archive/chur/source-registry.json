@@ -2723,6 +2723,18 @@
       "lastCheckedAt": "2026-12-02T11:06:02.622Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ddf24770a00b8311",
+      "localityId": "chur",
+      "name": "Mitteilungen über die kirchl....",
+      "canonicalUrl": "https://swisscollections.ch/Record/991053453989705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T11:07:12.530Z",
+      "lastCheckedAt": "2026-12-02T11:07:12.530Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
