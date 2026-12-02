@@ -26,7 +26,7 @@ export type ArchiveDocument = {
  textPath?: string; sha256?: string; archiveUrl?: string; accessStatus?: string; rightsStatus?: string; entryCount?: number;
 };
 export type ArchiveSearchCard = {
- id: string; title: string; url: string; host: string; locality: string; priceText: string | null; priceAmount: number | null;
+ id: string; title: string; url: string; host: string; locality: string; address: string | null; unitType: ArchiveProperty['unitType']; priceText: string | null; priceAmount: number | null;
  currency: string | null; pricePeriod: string | null; rooms: number | null; excerpt: string; sourceId: string;
  status?: string;
  httpStatus: number; fetchedAt: string; evidence: ArchiveEvidence[];
@@ -140,7 +140,7 @@ export async function searchLocalityArchive(localityId: string, query = '', limi
   const first = evidence[0];
   cards.push({ id: property.propertyId, title: property.displayName, url: first?.url || '',
    host: (() => { try { return new URL(first?.url || '').hostname; } catch { return ''; } })(),
-   locality: locality.name, priceText: null, priceAmount: null, currency: null, pricePeriod: null, rooms: null,
+   locality: locality.name, address: property.address || null, unitType: property.unitType || 'unknown', priceText: null, priceAmount: null, currency: null, pricePeriod: null, rooms: null,
    excerpt: [property.address, property.description, first?.quote].filter(Boolean).join(' · ').slice(0, 1200),
    sourceId: first?.sourceId || '', httpStatus: 0, fetchedAt: first?.retrievedAt || property.updatedAt || '',
    evidence, rentalEpisodes: property.rentalEpisodes || [], roles: property.roles || [], contacts: property.contacts || [],
@@ -152,7 +152,8 @@ export async function searchLocalityArchive(localityId: string, query = '', limi
       excerpt: documentExcerpt(document.extractedText || '', [normalize(property.displayName)]),
       sourceFamily: document.sourceFamily, pageCount: document.pageCount, sha256: document.sha256 })) });
  }
- cards.sort((a, b) => b.score - a.score || a.title.localeCompare(b.title, 'de-CH'));
+ const statusRank = (status: string) => status === 'cross_checked_historical_current' ? 0 : status === 'verified' ? 1 : status === 'provisional_historical_candidate' ? 2 : status === 'needs_review' ? 3 : 4;
+ cards.sort((a, b) => b.score - a.score || statusRank(a.status || '') - statusRank(b.status || '') || b.evidence.length - a.evidence.length || a.title.localeCompare(b.title, 'de-CH'));
  const documentMatches = (await Promise.all(archive.documents.map(async document => {
   const content = await documentText(localityId, document);
   const searchable = normalize([document.title, document.publisher, document.sourceFamily, document.url, document.archiveUrl, content].join(' '));
