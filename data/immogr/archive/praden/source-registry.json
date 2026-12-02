@@ -1151,6 +1151,18 @@
       "lastCheckedAt": "2026-12-02T10:46:17.413Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9a793b204188abcc",
+      "localityId": "praden",
+      "name": "Praden entries in the regional Tschiertschen accommodation directory — 7063/Praden entries only",
+      "canonicalUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv",
+      "canonicalDomain": "shop.churtourismus.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T11:45:35.217Z",
+      "lastCheckedAt": "2026-12-02T11:45:35.217Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

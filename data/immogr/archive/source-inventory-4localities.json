@@ -10750,15 +10750,15 @@
       "title": "Praden entries in the regional Tschiertschen accommodation directory — 7063/Praden entries only",
       "url": "https://shop.churtourismus.ch/Tschiertschen/ukv",
       "period": "Current regional directory; accept only entries explicitly identifying Praden or postal code 7063",
-      "discoveryStatus": "discovered",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "sourceId": "src-9a793b204188abcc",
       "attempts": 0,
-      "lastAttemptAt": null,
-      "finalUrl": null,
+      "lastAttemptAt": "2026-12-02T11:45:35.217Z",
+      "finalUrl": "https://shop.churtourismus.ch/Tschiertschen/ukv",
       "captureReason": null,
-      "capturedAt": null,
+      "capturedAt": "2026-12-02T11:45:35.217Z",
       "discoveredFrom": "Official Chur Tourismus accommodation directory; owner manual-upload source list; Praden/7063 entry-level verification required"
     }
   ],
@@ -10780,7 +10780,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T11:45:06.906Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T11:45:35.217Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
