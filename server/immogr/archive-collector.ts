@@ -471,45 +471,50 @@ async function discoverNextWaybackLeads():Promise<Record<string,unknown>>{
   const inventory=JSON.parse(decodeBlob(await apiRequest('/git/blobs/'+inventoryItem.sha)));
   const targets=ARCHIVE_LOCALITIES.filter(item=>Array.isArray(item.sourceDomains)&&item.sourceDomains.length>0);
   if(!targets.length)return {status:'idle',reason:'NO_VERIFIED_SOURCE_DOMAINS'};
-  const cursor=String(inventory.discoveryCursorLocality||'');
-  const start=targets.findIndex(item=>item.id===cursor);
-  const locality=targets[(start+1+targets.length)%targets.length];
-  const domainProfile=locality.sourceDomains?.[0];if(!domainProfile)return {status:'idle',reason:'NO_SOURCE_DOMAIN',locality:locality.id};
-  const domain=String(domainProfile.domain||'').toLowerCase().replace(/^https?:\/\//,'').replace(/\/$/,'');
-  const slug=waybackSlug(locality.canonicalName);
-  const archiveTerms='archiv|geschichte|history|chronik|brosch|unterkunft|ferien|gastgeber|tourismus|publikation|ferienwohnung|ferienhaus|apartment|chalet|vermiet';
-  const urlPattern=domainProfile.localitySpecific?archiveTerms:escapeArchiveRegex(slug);
-  const query=new URL('https://web.archive.org/cdx/search/cdx');
-  query.searchParams.set('url',domain+'/*');query.searchParams.set('output','json');
-  query.searchParams.set('fl','original,timestamp,statuscode,mimetype,digest');
-  query.searchParams.append('filter','statuscode:200');query.searchParams.append('filter','mimetype:text/html|application/pdf');
-  query.searchParams.append('filter','original:.*('+urlPattern+').*');query.searchParams.set('collapse','urlkey');query.searchParams.set('limit','80');
-  const response=await fetch(query.toString(),{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public archival index research)','Accept':'application/json'},signal:AbortSignal.timeout(12000)});
-  if(!response.ok)throw new Error('WAYBACK_CDX_HTTP_'+response.status);
-  const cdx=parseWaybackCdxResponse(await response.text());
+  const cursor=String(inventory.discoveryCursorLocality||'');const startIndex=targets.findIndex(item=>item.id===cursor);
+  const batch=Array.from({length:Math.min(5,targets.length)},(_,offset)=>targets[(startIndex+1+offset+targets.length)%targets.length]);
   const known=new Set((inventory.records||[]).map((row:any)=>String(row.url||'')));
-  const leads:any[]=[];
-  for(const row of cdx){
-    if(leads.length>=8)break;
-    const year=Number(String(row.timestamp).slice(0,4));const period=archivePeriodForLocality(locality.id);if(!Number.isInteger(year)||year<period.from||year>period.to)continue;
-    let original:URL;try{original=new URL(row.original);}catch{continue;}
-    if(original.hostname!==domain&&!original.hostname.endsWith('.'+domain))continue;
-    if(!domainProfile.localitySpecific&&!waybackSlug(original.pathname).includes(slug))continue;
-    const mime=String(row.mimetype||'').toLowerCase();if(!['text/html','application/pdf','application/xhtml+xml'].includes(mime))continue;
-    const snapshot='https://web.archive.org/web/'+row.timestamp+'id_/'+row.original;
-    if(known.has(snapshot)||isArchiveSearchListingUrl(snapshot))continue;
-    leads.push({recordId:stableArchiveId(snapshot),locality:locality.id,family:'wayback_discovery',title:'Wayback snapshot candidate for '+locality.canonicalName+': '+original.pathname.slice(0,180),url:snapshot,period:'Wayback CDX capture '+year,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:'Official municipal domain '+domain});
-    known.add(snapshot);
-  }
-  const now=new Date().toISOString();
-  inventory.discoveryCursorLocality=locality.id;inventory.lastDiscoveryAt=now;
+  const outcomes=await Promise.all(batch.map(async locality=>{
+    const domainProfile=locality.sourceDomains?.[0];if(!domainProfile)return {locality:locality.id,domain:'',leads:[],status:'no_source_domain'};
+    const domain=String(domainProfile.domain||'').toLowerCase().replace(/^https?:\/\//,'').replace(/\/$/,'');
+    const slug=waybackSlug(locality.canonicalName);
+    const archiveTerms='archiv|geschichte|history|chronik|brosch|unterkunft|ferien|gastgeber|tourismus|publikation|ferienwohnung|ferienhaus|apartment|chalet|vermiet';
+    const urlPattern=domainProfile.localitySpecific?archiveTerms:escapeArchiveRegex(slug);
+    const query=new URL('https://web.archive.org/cdx/search/cdx');
+    query.searchParams.set('url',domain+'/*');query.searchParams.set('output','json');
+    query.searchParams.set('fl','original,timestamp,statuscode,mimetype,digest');
+    query.searchParams.append('filter','statuscode:200');query.searchParams.append('filter','mimetype:text/html|application/pdf');
+    query.searchParams.append('filter','original:.*('+urlPattern+').*');query.searchParams.set('collapse','urlkey');query.searchParams.set('limit','80');
+    try{
+      const response=await fetch(query.toString(),{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public archival index research)','Accept':'application/json'},signal:AbortSignal.timeout(12000)});
+      if(!response.ok)return {locality:locality.id,domain,leads:[],status:'http_'+response.status};
+      const cdx=parseWaybackCdxResponse(await response.text());const leads:any[]=[];const period=archivePeriodForLocality(locality.id);
+      for(const row of cdx){
+        if(leads.length>=8)break;
+        const year=Number(String(row.timestamp).slice(0,4));if(!Number.isInteger(year)||year<period.from||year>period.to)continue;
+        let original:URL;try{original=new URL(row.original);}catch{continue;}
+        if(original.hostname!==domain&&!original.hostname.endsWith('.'+domain))continue;
+        if(!domainProfile.localitySpecific&&!waybackSlug(original.pathname).includes(slug))continue;
+        const mime=String(row.mimetype||'').toLowerCase();if(!['text/html','application/pdf','application/xhtml+xml'].includes(mime))continue;
+        const snapshot='https://web.archive.org/web/'+row.timestamp+'id_/'+row.original;
+        if(known.has(snapshot)||isArchiveSearchListingUrl(snapshot))continue;
+        leads.push({recordId:stableArchiveId(snapshot),locality:locality.id,family:'wayback_discovery',title:'Wayback snapshot candidate for '+locality.canonicalName+': '+original.pathname.slice(0,180),url:snapshot,period:'Wayback CDX capture '+year,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:'Official municipal domain '+domain});
+      }
+      return {locality:locality.id,domain,localitySpecific:domainProfile.localitySpecific,leads,status:leads.length?'leads_added':'no_candidates'};
+    }catch(error){return {locality:locality.id,domain,leads:[],status:'error',reason:String((error as Error)?.message||error).slice(0,160)};}
+  }));
+  const now=new Date().toISOString();inventory.discoveryCursorLocality=batch[batch.length-1].id;inventory.lastDiscoveryAt=now;
   inventory.discoveryTasks=Array.isArray(inventory.discoveryTasks)?inventory.discoveryTasks:[];
-  const task=inventory.discoveryTasks.find((item:any)=>item.locality===locality.id);
-  if(task){task.lastProbedAt=now;task.lastProvider='wayback_cdx';task.lastStatus=leads.length?'leads_added':'no_candidates';task.leadsAdded=Number(task.leadsAdded||0)+leads.length;}
-  else inventory.discoveryTasks.push({locality:locality.id,canonicalName:locality.canonicalName,lastProbedAt:now,lastProvider:'wayback_cdx',lastStatus:leads.length?'leads_added':'no_candidates',leadsAdded:leads.length});
-  if(leads.length)inventory.records=[...(inventory.records||[]),...leads];
-  const saved=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:'wayback-discovery:'+locality.id});
-  return {status:leads.length?'leads_added':'probed_no_candidates',locality:locality.id,domain,localitySpecific:domainProfile.localitySpecific,leadsAdded:leads.length,commitSha:saved.commitSha};
+  const added:any[]=[];
+  for(const outcome of outcomes){
+    const task=inventory.discoveryTasks.find((item:any)=>item.locality===outcome.locality);
+    if(task){task.lastProbedAt=now;task.lastProvider='wayback_cdx';task.lastStatus=outcome.status;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
+    else inventory.discoveryTasks.push({locality:outcome.locality,lastProbedAt:now,lastProvider:'wayback_cdx',lastStatus:outcome.status,leadsAdded:outcome.leads.length});
+    for(const lead of outcome.leads){if(!known.has(lead.url)){known.add(lead.url);added.push(lead);}}
+  }
+  if(added.length)inventory.records=[...(inventory.records||[]),...added];
+  const saved=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:'wayback-discovery:'+batch.map(item=>item.id).join(',')});
+  return {status:added.length?'leads_added':'probed_no_candidates',localitiesProbed:outcomes.map(x=>x.locality),leadsAdded:added.length,perLocality:outcomes.map(x=>({locality:x.locality,status:x.status,leads:x.leads.length,domain:x.domain})),commitSha:saved.commitSha};
 }
 
 export async function runArchiveCollectionCycle():Promise<Record<string,unknown>>{
