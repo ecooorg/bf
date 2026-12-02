@@ -39,7 +39,7 @@ export function auditArchive(repoRoot=root){
    for(const row of parsed)if(row.localityId&&row.localityId!==loc.id)throw new Error('Wrong localityId in '+loc.id+'/'+name);
    counts[name]=parsed.length;summary.push({localityId:loc.id,file:name,records:parsed.length,bytes:size});
   }
-  if(manifest.totals){if(manifest.totals.sources!==sources.length)throw new Error('Source count mismatch: '+loc.id);if(manifest.totals.documents!==(counts['documents.jsonl']||0))throw new Error('Document count mismatch: '+loc.id);if(manifest.totals.propertyRecords!==(counts['properties.jsonl']||0))throw new Error('Property count mismatch: '+loc.id);}
+  if(manifest.totals){const ownerFamily=(manifest.sourceFamilies||[]).find(family=>family.id==='owner_supplied_public_exports');const ownerSourceCount=Number(ownerFamily?.sourceCount||0);if(manifest.totals.sources!==sources.length+ownerSourceCount)throw new Error('Source count mismatch: '+loc.id);if(Number(manifest.processing?.manualDocuments||0)!==ownerSourceCount)throw new Error('Manual source count mismatch: '+loc.id);if(ownerSourceCount>manualUploadCounts[loc.id])throw new Error('Manual upload file count mismatch: '+loc.id);if(manifest.totals.documents!==(counts['documents.jsonl']||0))throw new Error('Document count mismatch: '+loc.id);if(manifest.totals.propertyRecords!==(counts['properties.jsonl']||0))throw new Error('Property count mismatch: '+loc.id);}
  }
  const git=spawnSync('git',['count-objects','-vH'],{cwd:repoRoot,encoding:'utf8'});
  const pack=(git.status===0?(git.stdout||'').split(/\r?\n/).find(x=>x.startsWith('size-pack:')):null)||'size-pack: unavailable';
