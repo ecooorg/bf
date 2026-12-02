@@ -6919,6 +6919,18 @@
       "lastCheckedAt": "2026-12-02T05:06:59.576Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-24c2fc87cb4af375",
+      "localityId": "tschiertschen",
+      "name": "Kapitel 27",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:type=Chapter",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T05:09:30.071Z",
+      "lastCheckedAt": "2026-12-02T05:09:30.071Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
