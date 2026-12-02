@@ -24702,10 +24702,15 @@
       "title": "1853 : Ulysses von Salis (1853)",
       "url": "https://swisscollections.ch/Record/991053453949705501/HierarchyTree?recordID=991053453949705501",
       "period": "Discovered as a linked public archive/document from Stiftungsurkunde der &quot;ewigen Mess&quot; zu Tschiertschen vom Jahre 1488 1899 [Erscheinungsort nicht ermittelbar]",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991103690689705501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991103690689705501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:03:17.275Z",
+      "finalUrl": "https://swisscollections.ch/Record/991053453949705501/HierarchyTree?recordID=991053453949705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:03:17.275Z"
     },
     {
       "recordId": "src-0a83be3ab4719e5e",
@@ -75121,6 +75126,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://foto-ch.ch/about"
+    },
+    {
+      "recordId": "src-45e13c64ba62c643",
+      "sourceId": "src-45e13c64ba62c643",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Ulysses von Salis",
+      "url": "https://swisscollections.ch/Record/991053453949705501",
+      "period": "Discovered as a linked public archive/document from 1853 : Ulysses von Salis (1853)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991053453949705501/HierarchyTree?recordID=991053453949705501"
+    },
+    {
+      "recordId": "src-ba66d5cecbbef5af",
+      "sourceId": "src-ba66d5cecbbef5af",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991053453949705501/https&",
+      "period": "Discovered as a linked public archive/document from 1853 : Ulysses von Salis (1853)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991053453949705501/HierarchyTree?recordID=991053453949705501"
+    },
+    {
+      "recordId": "src-064107940de88e64",
+      "sourceId": "src-064107940de88e64",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991053453949705501/&",
+      "period": "Discovered as a linked public archive/document from 1853 : Ulysses von Salis (1853)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991053453949705501/HierarchyTree?recordID=991053453949705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -75141,7 +75185,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:03:06.071Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:03:17.275Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

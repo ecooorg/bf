@@ -3943,6 +3943,18 @@
       "lastCheckedAt": "2026-12-02T01:02:32.771Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-223171758448ebcd",
+      "localityId": "tschiertschen",
+      "name": "1853 : Ulysses von Salis (1853)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991053453949705501/HierarchyTree?recordID=991053453949705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:03:17.275Z",
+      "lastCheckedAt": "2026-12-02T01:03:17.275Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
