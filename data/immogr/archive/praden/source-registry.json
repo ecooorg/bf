@@ -3935,6 +3935,18 @@
       "lastCheckedAt": "2026-12-02T01:56:56.972Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a33c478ac2a95480",
+      "localityId": "praden",
+      "name": "Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 518",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002&expand=journal",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:57:42.974Z",
+      "lastCheckedAt": "2026-12-02T01:57:42.974Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
