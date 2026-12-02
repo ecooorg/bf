@@ -359,9 +359,8 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Rec
     const commit=await apiRequest('/git/commits/'+parentSha);
     const tree=await apiRequest('/git/trees/'+commit.tree.sha+'?recursive=1');
     if(tree.truncated)throw new Error('GITHUB_TREE_TRUNCATED');
-    const entries=tree.tree||[];
-    const blobs=new Map(entries.filter((x:any)=>x.type==='blob').map((x:any)=>[x.path,x]));
-    const readText=async(path:string,fallback:string)=>{const item:any=blobs.get(path);if(!item)return fallback;return decodeBlob(await apiRequest('/git/blobs/'+item.sha));};
+    const entries=tree.tree||[];(entries as any).__refSha=parentSha;
+    const readText=async(path:string,fallback:string)=>{const item=entries.find((x:any)=>x.path===path);if(!item)return fallback;return readExistingBlobFromTree(entries,path);};
     const inventory=JSON.parse(await readText(INVENTORY_PATH,'{}'));
     const rawRecords:Lead[]=Array.isArray(inventory.records)?inventory.records:[];
     const preparedQueue=prepareArchiveQueue(rawRecords);
@@ -948,7 +947,7 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
       const latestCommit=await apiRequest('/git/commits/'+parentSha);
       const latestTree=await apiRequest('/git/trees/'+latestCommit.tree.sha+'?recursive=1');
       if(latestTree.truncated)throw new Error('GITHUB_TREE_TRUNCATED_DURING_RETRY');
-      entries=latestTree.tree||[];
+      entries=latestTree.tree||[];(entries as any).__refSha=parentSha;
       const latestInventory=JSON.parse(await readExistingBlobFromTree(entries,INVENTORY_PATH)||'{}');
       inventory=mergeInventoryAfterConflict(latestInventory,inventory,leadUrl);
       const docsPath=Object.keys(updates).find(path=>path.endsWith('/documents.jsonl'));
