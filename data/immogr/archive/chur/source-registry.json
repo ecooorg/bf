@@ -4127,6 +4127,18 @@
       "lastCheckedAt": "2026-12-02T03:39:22.574Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1d4d521729ff752f",
+      "localityId": "chur",
+      "name": "1 : Aarau (1962)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432931705501/HierarchyTree?recordID=991170432931705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:41:04.284Z",
+      "lastCheckedAt": "2026-12-02T03:41:04.284Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
