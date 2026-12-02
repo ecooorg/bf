@@ -3707,6 +3707,18 @@
       "lastCheckedAt": "2026-12-02T01:41:15.079Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-24917d40cd2cb368",
+      "localityId": "praden",
+      "name": "A.S. 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=A.S.&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:41:57.372Z",
+      "lastCheckedAt": "2026-12-02T01:41:57.372Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
