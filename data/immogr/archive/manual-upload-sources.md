@@ -6,15 +6,15 @@ This is a retrieval list, not a claim that public brochures cover every year fro
 
 - Historical accommodation brochure (2015/16), with a dedicated `Ferienwohnungen` section and named apartments, addresses and room/area details: https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre
 - Current official accommodation directory: https://shop.churtourismus.ch/Tschiertschen/ukv
-- Official brochures/archive page; request the missing seasonal/yearly accommodation lists for 2006–2026: https://www.tschiertschen.ch/de/service/information/broschueren
+- Brochure landing page (currently a newsletter sign-up, not an archive of past accommodation editions); use it only to request missing seasonal/yearly lists for 2006–2026: https://www.tschiertschen.ch/de/service/information/broschueren
 - Winter Guide 2023/24, regional accommodation index; upload only entries explicitly located in the target locality: https://www.chur.graubuenden.ch/sites/chur/files/2023-10/Winter%20Guide%202324_final.pdf
 - Example filename: `Tschiertschen_Unterkunftsbroschuere_2015-16.pdf`
 
 ## Praden
 
-- Historical accommodation brochure (2015/16): https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre
+- Historical accommodation brochure (2015/16): https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — the captured text currently has no Praden/7063 entry signal. Do not assign Tschiertschen apartments to Praden; upload a distinct Praden edition or a page with an explicit Praden address/postcode.
 - Current official regional accommodation directory; inspect only entries whose address or postal code identifies Praden: https://shop.churtourismus.ch/Tschiertschen/ukv
-- Official brochures/archive page; request private Ferienwohnung/Ferienhaus lists for 2006–2026: https://www.tschiertschen.ch/de/service/information/broschueren
+- Brochure landing page (currently a newsletter sign-up, not an archive of past accommodation editions); contact the tourism office for private Ferienwohnung/Ferienhaus lists for 2006–2026: https://www.tschiertschen.ch/de/service/information/broschueren
 - Kurhaus Praden profile (26-person group accommodation; background only, not an independent dwelling candidate): https://www.tschiertschen.ch/de/uebersicht-unterkuenfte/kurhaus-praden
 - Tourism-office contact for archived editions: https://www.tschiertschen.ch/de/service/ueber-uns/kontakt
 - Example filename: `Praden_Ferienwohnungen_2015-16.pdf`
