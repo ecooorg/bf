@@ -48,7 +48,7 @@
     "thusis",
     "valbella"
   ],
-  "phase": "45-locality programme: source discovery and archival collection enabled; 4 calibration archives retained; 41 new locality profiles now carry official municipal domains or explicitly unverified parent-domain candidates",
+  "phase": "45-locality archive programme; original four locality source leads preserved; new localities enabled for independent source discovery and collection",
   "aggregateCapBytes": 500000000,
   "aggregateCapMB": 500,
   "records": [
@@ -9398,11 +9398,9 @@
       "Wayback Machine CDX",
       "Staatsarchiv Graubünden Archive Information System",
       "Archives Online",
-      "Porta Cultura",
-      "Wayback CDX direct archive index",
-      "Official municipality portals listed by Canton Graubünden"
+      "Porta Cultura"
     ],
-    "policy": "No general web search engine is called by the collector. Query official municipal domains and public archive indexes only. Parent-domain candidates require exact locality slug in the archived URL; every fetched page must contain the locality in its own title/text. No cross-locality property transfer."
+    "policy": "Bounded public catalogue research only. Each locality must be independently validated; no property facts are copied between localities. Respect access restrictions, robots and rate limits."
   },
   "collectionCursorLocality": "chur",
   "lastCollectionAt": "2026-12-02T12:14:49.380Z",
