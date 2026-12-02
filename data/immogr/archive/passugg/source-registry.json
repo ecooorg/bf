@@ -4607,6 +4607,18 @@
       "lastCheckedAt": "2026-12-02T02:57:12.177Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a5d823a351ebd51f",
+      "localityId": "passugg",
+      "name": "Vereinsnachrichten 27",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=AssociationNews&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:57:58.671Z",
+      "lastCheckedAt": "2026-12-02T02:57:58.671Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
