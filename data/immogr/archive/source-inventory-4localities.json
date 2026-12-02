@@ -10967,10 +10967,15 @@
       "title": "Hotels",
       "url": "https://www.chur.graubuenden.ch/en/booking/accommodation/hotels",
       "period": "Discovered as a linked public archive/document from EN",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.graubuenden.ch/en/newsletter-0"
+      "discoveredFrom": "https://www.chur.graubuenden.ch/en/newsletter-0",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T12:02:15.451Z",
+      "finalUrl": "https://www.chur.graubuenden.ch/en/booking/accommodation/hotels",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T12:02:15.451Z"
     },
     {
       "recordId": "src-362d2745aa7c7fdf",
@@ -11070,6 +11075,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T12:02:02.852Z",
+  "lastCollectionAt": "2026-12-02T12:02:15.451Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
