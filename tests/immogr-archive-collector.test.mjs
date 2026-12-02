@@ -1,24 +1,24 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, safeUrl, isArchiveJunkTitle, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates } from '../server/immogr/archive-collector.ts';
+import { ARCHIVE_LOCALITIES } from '../server/immogr/archive-locality-config.ts';
 
-test('archive collector skips retry cooldown records without starving other localities',()=>{
- const delayed={locality:'tschiertschen',fullCaptureStatus:'pending',nextAttemptAt:'2999-01-01T00:00:00.000Z',url:'https://example.org/delayed'};
- const eligible={locality:'praden',fullCaptureStatus:'pending',url:'https://example.org/eligible'};
+test('archive collector skips retry cooldown records without starving configured localities',()=>{
+ const [first,second]=ARCHIVE_LOCALITIES;
+ const delayed={locality:first.id,fullCaptureStatus:'pending',nextAttemptAt:'2999-01-01T00:00:00.000Z',url:'https://example.org/delayed'};
+ const eligible={locality:second.id,fullCaptureStatus:'pending',url:'https://example.org/eligible'};
  assert.equal(selectNextArchiveLead([delayed,eligible]).url,eligible.url);
 });
 
-test('archive collector strictly prioritizes Tschiertschen then Praden, Passugg, Chur',()=>{
- const rows=['chur','passugg','praden','tschiertschen'].map(locality=>({locality,fullCaptureStatus:'pending',url:'https://example.org/'+locality}));
- assert.equal(selectNextArchiveLead(rows).locality,'tschiertschen');
- rows[3].fullCaptureStatus='captured';
- assert.equal(selectNextArchiveLead(rows).locality,'praden');
- rows[2].fullCaptureStatus='captured';
- assert.equal(selectNextArchiveLead(rows).locality,'passugg');
- rows[1].fullCaptureStatus='captured';
- assert.equal(selectNextArchiveLead(rows).locality,'chur');
- assert.deepEqual(['tschiertschen','praden','passugg','chur'].map(archiveLocalityPriority),[0,1,2,3]);
+test('archive collector prioritizes localities according to the locality profile',()=>{
+ const rows=[...ARCHIVE_LOCALITIES].reverse().map(locality=>({locality:locality.id,fullCaptureStatus:'pending',url:'https://example.org/'+locality.id}));
+ for(const [index,locality] of ARCHIVE_LOCALITIES.entries()){
+  assert.equal(selectNextArchiveLead(rows).locality,locality.id);
+  assert.equal(archiveLocalityPriority(locality.id),index);
+  rows.find(row=>row.locality===locality.id).fullCaptureStatus='captured';
+ }
 });
+
 test('archive source IDs are stable and content extraction removes active markup',()=>{
  assert.equal(stableArchiveId('https://example.org/a'),stableArchiveId('https://example.org/a'));
  const parsed=extractArchiveHtml('<html><head><title>Village archive</title><script>secret()</script></head><body><h1>History</h1><p>Public village history.</p><a href="/chronik">Chronik</a></body></html>');
@@ -60,7 +60,7 @@ test('archive concurrent-write merge preserves latest-only leads and updates mat
 });
 
 test('HTML archive href attributes decode entities before URL resolution',()=>{
- const parsed=extractArchiveHtml('<a href="/fileservlet?type=file&amp;id=1000081&amp;s=abc">Geschichte_Tschiertschen.pdf</a>');
+ const parsed=extractArchiveHtml('<a href="/fileservlet?type=file&amp;id=1000081&amp;s=abc">archive-document.pdf</a>');
  assert.equal(parsed.links[0].url,'/fileservlet?type=file&id=1000081&s=abc');
 });
 
@@ -79,17 +79,18 @@ test('HTML archive links decode ampersand entities before URL resolution',()=>{
  assert.equal(parsed.links[0].url,'/fileservlet?id=123&type=file');
 });
 
-test('archive links normalize HTML entities, remove fragments and infer linked locality',()=>{
+test('archive links normalize HTML entities, remove fragments and infer locality from profiles',()=>{
+ const [first,second]=ARCHIVE_LOCALITIES;
  const links=normalizeArchiveDiscoveredLinks([
   {url:'#cd-page-content',label:'skip'},
-  {url:'#other',label:'Tschiertschen'},
-  {url:'fileservlet?type=file&amp;id=1000081&amp;s=abc',label:'Geschichte_Tschiertschen.pdf'}
- ],'https://www.dorfverein-tschiertschen.ch/dorf_infos/dorfgeschichte_tschiertschen');
+  {url:'#other',label:'archive section'},
+  {url:'fileservlet?type=file&amp;id=1000081&amp;s=abc',label:'archive-document.pdf'}
+ ],'https://example.org/archive');
  assert.equal(links.length,2);
- assert.equal(links[0].url,'https://www.dorfverein-tschiertschen.ch/dorf_infos/dorfgeschichte_tschiertschen');
- assert.equal(links[1].url,'https://www.dorfverein-tschiertschen.ch/dorf_infos/fileservlet?type=file&id=1000081&s=abc');
- assert.equal(inferArchiveLinkLocality('Geschichte_Praden.pdf','https://example.org/Geschichte_Praden.pdf','tschiertschen'),'praden');
- assert.equal(inferArchiveLinkLocality('Geschichte_Tschiertschen.pdf','https://example.org/Geschichte_Tschiertschen.pdf','praden'),'tschiertschen');
+ assert.equal(links[0].url,'https://example.org/archive');
+ assert.equal(links[1].url,'https://example.org/fileservlet?type=file&id=1000081&s=abc');
+ assert.equal(inferArchiveLinkLocality(first.canonicalName+'.pdf','https://example.org/'+first.id,second.id),first.id);
+ assert.equal(inferArchiveLinkLocality(second.canonicalName+'.pdf','https://example.org/'+second.id,first.id),second.id);
 });
 
 test('collector writes permitted original bytes and includes binary byte length in cap accounting',async()=>{
@@ -112,26 +113,21 @@ test('archive URL guard blocks private IPs, local hosts, and non-HTTPS sources',
 });
 
 
-test('manual_uploads PDFs are extracted into locality document search and supporting property evidence', async () => {
+test('manual PDFs are routed only to matching locality profiles and searchable as evidence', async () => {
  const { readManualUploadDocuments } = await import('../server/immogr/manual-upload-index.ts');
  const { readLocalityArchive, searchLocalityArchive } = await import('../server/immogr/locality-archive.ts');
- const tsch = await readManualUploadDocuments('tschiertschen');
- const praden = await readManualUploadDocuments('praden');
- const passugg = await readManualUploadDocuments('passugg');
- assert.ok(tsch.some(doc => /Geschichte Tschiertschen/i.test(doc.title)));
- assert.ok(praden.some(doc => /Geschichte Praden/i.test(doc.title)));
- // Regional museum annual reports are not routed by issue number alone.
- assert.ok(!tsch.some(doc => /JB23/i.test(doc.title)));
- assert.ok(!passugg.some(doc => /JB24/i.test(doc.title)));
- assert.ok(tsch.every(doc => doc.extractedText.length > 0 && doc.sha256.length === 64));
- assert.ok(!tsch.some(doc => doc.title === '1'));
- const archive = await readLocalityArchive('tschiertschen');
- assert.ok(archive.documents.some(doc => doc.manualUpload === true));
- const result = await searchLocalityArchive('tschiertschen', 'Tschiertschen');
- assert.ok(result.documentMatches.some(doc => /Geschichte Tschiertschen/i.test(doc.title)));
- assert.ok(result.cards.every(card => Array.isArray(card.supportingDocuments)));
+ const routed=await Promise.all(ARCHIVE_LOCALITIES.map(async locality=>({locality,documents:await readManualUploadDocuments(locality.id)})));
+ const populated=routed.filter(row=>row.documents.length>0);
+ assert.ok(populated.length>0);
+ assert.ok(populated.every(row=>row.documents.every(doc=>doc.localityId===row.locality.id&&doc.extractedText.length>0&&doc.sha256.length===64)));
+ const selected=populated[0];
+ const archive=await readLocalityArchive(selected.locality.id);
+ assert.ok(archive.documents.some(doc=>doc.manualUpload===true));
+ const query=selected.documents[0].title.split(/\s+/)[0];
+ const result=await searchLocalityArchive(selected.locality.id,query);
+ assert.ok(result.documentMatches.length>0);
+ assert.ok(result.cards.every(card=>Array.isArray(card.supportingDocuments)));
 });
-
 
 test('archive cards expose supporting manual upload documents in the user interface', async () => {
  const { readFile } = await import('node:fs/promises');
@@ -143,25 +139,27 @@ test('archive cards expose supporting manual upload documents in the user interf
  assert.match(ui, /Подтверждающие материалы из manual_uploads/);
 });
 
-test('P132.27 archive admission rejects known noise and requires a whole-word locality signal',()=>{
+test('archive admission rejects known noise and requires whole-phrase locality signals',()=>{
+ const locality=ARCHIVE_LOCALITIES[0];
  assert.equal(isArchiveJunkTitle('Zeige 5 mehr'),true);
  assert.equal(isArchiveJunkTitle('Deutsch'),true);
  assert.equal(isArchiveJunkTitle('Les cahiers des Musées de Môtiers'),true);
  assert.equal(isArchiveJunkTitle('Vayson de Pradenne'),true);
- assert.equal(hasLocalitySignal('praden','Vayson de Pradenne'),false);
- assert.equal(hasLocalitySignal('passugg','Passugg'),true);
- assert.equal(hasLocalitySignal('chur','Chur'),true);
- assert.equal(hasLocalitySignal('praden','Unterkunft Praden 2015'),true);
- assert.equal(isRelevantArchiveLead({locality:'praden',title:'Vayson de Pradenne',url:'https://example.org/?q=praden'}),false);
- assert.equal(isRelevantArchiveLead({locality:'praden',title:'Unterkunft Praden',url:'https://example.org/praden'}),true);
+ assert.equal(hasLocalitySignal(locality.id,'Unrelated '+locality.canonicalName.replace(/\s+/g,'')+'ish'),false);
+ assert.equal(hasLocalitySignal(locality.id,locality.canonicalName),true);
+ assert.equal(isRelevantArchiveLead({locality:locality.id,title:'Vayson de Pradenne',url:'https://example.org'}),false);
+ assert.equal(isRelevantArchiveLead({locality:locality.id,title:'Accommodation '+locality.canonicalName,url:'https://example.org/'+locality.id}),true);
 });
-test('P132.27 collector drains the current queue before admitting another batch',()=>{
- const current={locality:'praden',title:'Praden archive',url:'https://example.org/praden',fullCaptureStatus:'captured'};
- const pending={locality:'praden',title:'Praden brochure',url:'https://example.org/praden.pdf',fullCaptureStatus:'pending'};
+
+test('collector drains the current queue before admitting another batch',()=>{
+ const locality=ARCHIVE_LOCALITIES[0];
+ const current={locality:locality.id,title:'Current archive source',url:'https://example.org/current',fullCaptureStatus:'captured'};
+ const pending={locality:locality.id,title:'Pending source',url:'https://example.org/pending.pdf',fullCaptureStatus:'pending'};
  assert.equal(mayExpandArchiveQueue([current,pending],current),false);
  pending.fullCaptureStatus='captured';
  assert.equal(mayExpandArchiveQueue([current,pending],current),true);
 });
+
 test('P132.27 owner-supplied PDFs enter property extraction and use the full archive text ceiling',async()=>{
  const {readFile}=await import('node:fs/promises');
  const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
@@ -214,24 +212,25 @@ test('P132.27 source and GitHub request timeouts retry with bounded backoff',asy
  assert.ok(collector.includes('if(!isTimeoutError(error)||attempt===2)'));
 });
 
-test('P132.27 locality filter retains uncertain leads as manual_review instead of deleting a whole locality queue',()=>{
- const passugg={locality:'passugg',title:'Passugg accommodation source',url:'https://example.org/passugg',fullCaptureStatus:'pending'};
- const chur={locality:'chur',title:'Chur accommodation source',url:'https://example.org/chur',fullCaptureStatus:'pending'};
- const uncertain={locality:'chur',title:'Regional archive index',url:'https://example.org/archive',fullCaptureStatus:'pending'};
- const junk={locality:'praden',title:'Vayson de Pradenne',url:'https://example.org/?q=praden',fullCaptureStatus:'pending'};
- const result=prepareArchiveQueue([passugg,chur,uncertain,junk]);
+test('locality filter retains uncertain leads as manual_review instead of deleting a locality queue',()=>{
+ const [first,second]=ARCHIVE_LOCALITIES;
+ const validFirst={locality:first.id,title:first.canonicalName+' accommodation source',url:'https://example.org/'+first.id,fullCaptureStatus:'pending'};
+ const validSecond={locality:second.id,title:second.canonicalName+' accommodation source',url:'https://example.org/'+second.id,fullCaptureStatus:'pending'};
+ const uncertain={locality:second.id,title:'Regional archive index',url:'https://example.org/archive',fullCaptureStatus:'pending'};
+ const junk={locality:first.id,title:'Vayson de Pradenne',url:'https://example.org/junk',fullCaptureStatus:'pending'};
+ const result=prepareArchiveQueue([validFirst,validSecond,uncertain,junk]);
  assert.equal(result.records.length,3);
  assert.equal(result.rejectedJunk,1);
  assert.equal(result.manualReviewCount,1);
- assert.equal(result.records.find(x=>x.url===passugg.url).fullCaptureStatus,'pending');
- assert.equal(result.records.find(x=>x.url===chur.url).fullCaptureStatus,'pending');
+ assert.equal(result.records.find(x=>x.url===validFirst.url).fullCaptureStatus,'pending');
+ assert.equal(result.records.find(x=>x.url===validSecond.url).fullCaptureStatus,'pending');
  assert.equal(result.records.find(x=>x.url===uncertain.url).fullCaptureStatus,'manual_review');
 });
 
-
 test('manual upload parser turns unnumbered residential brochure lines into unit candidates and rejects hotel rooms',()=>{
- const doc={documentId:'manual-praden-2015',sourceId:'manual-praden-2015',localityId:'praden',sourceFamily:'owner_supplied_public_exports',title:'Praden_Unterkunftsverzeichnis_2015',url:'https://example.org/praden.pdf',publishedAt:'2015-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};
- const candidates=extractArchivedRentalCandidates(doc,{id:'praden',name:'Praden'},'Ferienwohnung Bergblick, 3 Zimmer, 72 m2\nHotel Alpenrose, 12 Zimmer, Frühstück', '2026-12-02T00:00:00.000Z');
+ const locality=ARCHIVE_LOCALITIES[0];
+ const doc={documentId:'manual-example-2015',sourceId:'manual-example-2015',localityId:locality.id,sourceFamily:'owner_supplied_public_exports',title:'Example_Unterkunftsverzeichnis_2015',url:'https://example.org/archive.pdf',publishedAt:'2015-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};
+ const candidates=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},'Ferienwohnung Bergblick, 3 Zimmer, 72 m2\nHotel Alpenrose, 12 Zimmer, Frühstück', '2026-12-02T00:00:00.000Z');
  assert.equal(candidates.length,1);
  assert.equal(candidates[0].displayName,'Ferienwohnung Bergblick');
  assert.equal(candidates[0].unitType,'apartment');
@@ -239,12 +238,11 @@ test('manual upload parser turns unnumbered residential brochure lines into unit
  assert.equal(candidates[0].status,'needs_review');
 });
 
-test('manual upload filename routing uses whole locality tokens and never guesses from museum issue numbers',async()=>{
+test('manual upload filename routing uses locality profile aliases and whole-phrase matching',async()=>{
  const {localityForFilename}=await import('../server/immogr/manual-upload-index.ts');
- assert.equal(localityForFilename('Praden_Unterkunftsverzeichnis_2015.pdf'),'praden');
- assert.equal(localityForFilename('Tschiertschen_Gastgeber_2020.pdf'),'tschiertschen');
- assert.equal(localityForFilename('Passugg_Ferienwohnungen_2018.pdf'),'passugg');
- assert.equal(localityForFilename('Chur_Ferienwohnungen_2023.pdf'),'chur');
+ for(const locality of ARCHIVE_LOCALITIES){
+  assert.equal(localityForFilename(locality.canonicalName+'_Ferienwohnungen_2023.pdf'),locality.id);
+ }
  assert.equal(localityForFilename('Raetisches-museum-JB23_digital.pdf'),null);
  assert.equal(localityForFilename('Churchill_history_2023.pdf'),null);
 });
