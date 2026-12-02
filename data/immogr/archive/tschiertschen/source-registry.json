@@ -6643,6 +6643,18 @@
       "lastCheckedAt": "2026-12-02T04:39:43.278Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c62ff30cc8719e94",
+      "localityId": "tschiertschen",
+      "name": "Werbung 88",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Advertising&expand=editor",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T04:40:40.782Z",
+      "lastCheckedAt": "2026-12-02T04:40:40.782Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
