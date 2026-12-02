@@ -5795,6 +5795,18 @@
       "lastCheckedAt": "2026-12-02T04:37:39.686Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-22271333b8985913",
+      "localityId": "praden",
+      "name": "Zeige 40 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&expand=journal",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:38:34.272Z",
+      "lastCheckedAt": "2026-12-02T04:38:34.272Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
