@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T21:01:09.627Z",
+  "generatedAt": "2026-12-02T21:03:27.735Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -12,8 +12,8 @@
   "localities": {
     "tschiertschen": {
       "queue": {
-        "total": 124,
-        "pending": 0,
+        "total": 130,
+        "pending": 6,
         "captured": 107,
         "metadata_only": 7,
         "manual_review": 10,
@@ -148,13 +148,13 @@
           "total": 3
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 44,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 45
+          "total": 48
         },
         "periodical_archives": {
           "pending": 0,
@@ -164,6 +164,15 @@
           "error": 0,
           "other": 0,
           "total": 14
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 85,

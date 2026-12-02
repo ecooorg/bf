@@ -13532,6 +13532,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Thusis%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-365b43f06daa0287",
+      "locality": "tschiertschen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Tschiertschen: Veranstaltungen",
+      "url": "https://www.e-periodica.ch/view/sle-001/1949/53/506",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Tschiertschen%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-6a97ada83ab47552",
+      "locality": "tschiertschen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Tschiertschen: Archiv für historische Kunstdenkmäler",
+      "url": "https://www.e-periodica.ch/view/jsn-001/1938/47/276",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Tschiertschen%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-96f141845d0ea940",
+      "locality": "tschiertschen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Tschiertschen: /view/jsn-001/1938/47/297",
+      "url": "https://www.e-periodica.ch/view/jsn-001/1938/47/297",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Tschiertschen%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e7c1af1d3ca38a32",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Tschiertschen: [Bergbahnen Tschiertschen AG] [Dokumentensammlung] 1972- Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 703",
+      "url": "https://swisscollections.ch/Record/991140137839705501?sid=268735680",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c8d9c8a5e649e504",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Tschiertschen: Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:10 500 und 1:14 000 ; E 9°34'-E 9°43'/N 46°51'-N 46°45' Zürich, ZB, Kartensammlung , 16 Jh 09: 45",
+      "url": "https://swisscollections.ch/Record/991062654079705501?sid=268735680",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b5f81dbc086d340d",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Tschiertschen: Arosa, Langwies, Peist, Molinis, St. Peter, Pagig, Lüen, Castiel, Calfreisen, Praden, Tschiertschen : Ortsplan 2005 2 Pläne und 4 Vogelschaukarten auf 1 Bl. [Ca. 1:10 750 und ca. 1:14 100] ; E 9°34'-E 9°42'/N 46°51'-N 46°46' Zürich, ZB, Kartensammlung , 16 Jh 09: 20",
+      "url": "https://swisscollections.ch/Record/991063682719705501?sid=268735680",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14368,8 +14446,8 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T18:19:01.483Z",
-      "leadsAdded": 12,
+      "lastProbedAt": "2026-12-02T21:03:27.735Z",
+      "leadsAdded": 18,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
@@ -14389,11 +14467,12 @@
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T21:03:27.735Z"
     },
     {
       "locality": "untervaz",
@@ -15352,7 +15431,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "valbella",
-  "lastDiscoveryAt": "2026-12-02T20:59:34.498Z",
+  "discoveryCursorLocality": "tschiertschen",
+  "lastDiscoveryAt": "2026-12-02T21:03:27.735Z",
   "propertyProcessingCursorLocality": "landquart"
 }
