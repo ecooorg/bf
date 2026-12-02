@@ -379,5 +379,5 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   // Temporary owner-token pilot: four localities × four selected sources, sequentially.
   // It uses search-engine grounding only; it never fetches source listing pages.
   app.post('/api/immogr/pilot', (req, res) => { if (!requireOwner(req, res)) return; return res.status(410).json({ success: false, code: 'LEGACY_SEARCH_DISABLED', error: 'Provider-based pilot search is disabled.' }); });
-  return async () => { const result = await runArchiveCollectionCycle(); console.info('[ImmoGRArchive] scheduled collection cycle', result); }; // Reuses the existing 10–12 minute Render KeepAlive callback.
+  return async () => { const result = await runArchiveCollectionCycle(); console.info('[ImmoGRArchive] scheduled collection cycle', result); }; // Reuses the existing 3–4 minute Render KeepAlive callback.
 }
