@@ -19,14 +19,22 @@
         "7006",
         "7007"
       ],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2006,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "seeded_partial",
-      "archivePriority": 4
+      "profileStatus": "municipality_domain_verified",
+      "archivePriority": 4,
+      "sourceDomains": [
+        {
+          "domain": "www.chur.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "araschgen",
@@ -43,7 +51,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.chur.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "bonaduz",
@@ -54,13 +70,21 @@
         "Bonaduz"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.bonaduz.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "churwalden",
@@ -71,13 +95,21 @@
         "Churwalden"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.churwalden.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "domat-ems",
@@ -88,13 +120,21 @@
         "Domat/Ems"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.domat-ems.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "felsberg",
@@ -105,13 +145,21 @@
         "Felsberg"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.felsberg.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "haldenstein",
@@ -128,7 +176,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.chur.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "igis",
@@ -145,7 +201,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.landquart.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "landquart",
@@ -156,13 +220,21 @@
         "Landquart"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.landquart.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "maladers",
@@ -179,7 +251,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.chur.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "malix",
@@ -196,7 +276,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.churwalden.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "passugg",
@@ -215,8 +303,16 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "seeded_partial",
-      "archivePriority": 3
+      "profileStatus": "parent_domain_candidate_pending",
+      "archivePriority": 3,
+      "sourceDomains": [
+        {
+          "domain": "www.churwalden.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "praden",
@@ -235,8 +331,16 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "seeded_partial",
-      "archivePriority": 2
+      "profileStatus": "parent_domain_candidate_pending",
+      "archivePriority": 2,
+      "sourceDomains": [
+        {
+          "domain": "www.tschiertschen-praden.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "reichenau",
@@ -253,7 +357,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.tamins.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "rhazuns",
@@ -264,13 +376,21 @@
         "Rhäzüns"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.rhaezuens.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "tamins",
@@ -281,13 +401,21 @@
         "Tamins"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.tamins.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "trimmis",
@@ -298,13 +426,21 @@
         "Trimmis"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.trimmis.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "trin",
@@ -315,13 +451,21 @@
         "Trin"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.trin.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "trin-digg",
@@ -338,7 +482,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.trin.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "trin-mulin",
@@ -355,7 +507,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.trin.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "tschiertschen",
@@ -375,8 +535,16 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "seeded_partial",
-      "archivePriority": 1
+      "profileStatus": "parent_domain_candidate_pending",
+      "archivePriority": 1,
+      "sourceDomains": [
+        {
+          "domain": "www.tschiertschen-praden.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "untervaz",
@@ -387,13 +555,21 @@
         "Untervaz"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.untervaz.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "zizers",
@@ -404,13 +580,21 @@
         "Zizers"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.zizers.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "cazis",
@@ -421,13 +605,21 @@
         "Cazis"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.cazis.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "domleschg",
@@ -438,13 +630,21 @@
         "Domleschg"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.domleschg.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "flasch",
@@ -455,13 +655,21 @@
         "Fläsch"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.flaesch.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "flims",
@@ -472,13 +680,21 @@
         "Flims"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.gemeindeflims.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "grusch",
@@ -489,13 +705,21 @@
         "Grüsch"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.gruesch.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "jenins",
@@ -506,13 +730,21 @@
         "Jenins"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.jenins.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "laax",
@@ -523,13 +755,21 @@
         "Laax"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.laax-gr.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "lenzerheide",
@@ -546,7 +786,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.vazobervaz.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "maienfeld",
@@ -557,13 +805,21 @@
         "Maienfeld"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.maienfeld.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "malans",
@@ -574,13 +830,21 @@
         "Malans"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.malans.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "mastrils",
@@ -597,7 +861,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.landquart.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "parpan",
@@ -614,7 +886,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.churwalden.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "pratval",
@@ -631,7 +911,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.domleschg.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "rodels",
@@ -648,7 +936,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.domleschg.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "rothenbrunnen",
@@ -659,13 +955,21 @@
         "Rothenbrunnen"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.rothenbrunnen.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "says",
@@ -682,7 +986,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.trimmis.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "scharans",
@@ -693,13 +1005,21 @@
         "Scharans"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.scharans.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "sils-im-domleschg",
@@ -710,13 +1030,21 @@
         "Sils im Domleschg"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.sils-id.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "st-peter",
@@ -733,7 +1061,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.gemeindearosa.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "summaprada",
@@ -750,7 +1086,15 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.cazis.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "thusis",
@@ -761,13 +1105,21 @@
         "Thusis"
       ],
       "postcodes": [],
-      "boundaryReview": "pending",
+      "boundaryReview": "official_municipality",
       "period": {
         "from": 2007,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "municipality_domain_verified",
+      "sourceDomains": [
+        {
+          "domain": "www.thusis.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     },
     {
       "id": "valbella",
@@ -784,8 +1136,17 @@
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "canonical_name_only"
+      "profileStatus": "parent_domain_candidate_pending",
+      "sourceDomains": [
+        {
+          "domain": "www.vazobervaz.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ]
     }
   ],
-  "note": "All 45 locality targets are enabled for archive collection. For the 41 newly enabled targets, only canonical names are confirmed; postcodes and exact boundaries remain unverified. Do not infer or fabricate them."
+  "note": "All 45 locality targets are enabled for archive collection. For the 41 newly enabled targets, only canonical names are confirmed; postcodes and exact boundaries remain unverified. Do not infer or fabricate them.",
+  "sourceDiscoveryPolicy": "Discover only through independently verified official municipal domains and direct public archive indexes. For parent-domain candidates, only URL paths containing the exact locality slug are eligible until the locality-to-municipality relation is verified. A Wayback result is only a lead; fetched page text must independently contain the locality before archival admission."
 }

@@ -1,7 +1,7 @@
 {
   "budgetVersion": 1,
-  "maximumTotalBytes": 2000000000,
-  "scope": "all 45 localities and indexes",
+  "maximumTotalBytes": 500000000,
+  "scope": "all 45 locality archives, source inventories, extracted text and selected permitted originals",
   "allocationsMB": {
     "metadata": 100,
     "cleanText": 600,
@@ -10,13 +10,13 @@
     "selectedOriginals": 700,
     "reserve": 100
   },
-  "enforcementStatus": "CI_gate_implemented_pending_successful_run",
+  "enforcementStatus": "CI_gate_and_collector_enforced",
   "measurement": {
-    "workingTreeBytes": 131346,
+    "workingTreeBytes": 48823470,
     "gitObjectStoreBytes": null,
-    "measuredAt": "2026-12-01",
-    "measurementSource": "GitHub committed tree API; excludes .git history",
-    "note": "Full Git object storage/history not measured; shallow CI checkout pack size is not a repository-history measurement."
+    "measuredAt": "2026-12-02T15:47:57.642Z",
+    "measurementSource": "GitHub committed archive tree; excludes Git history",
+    "note": "Measured before this discovery expansion. Collector recalculates the exact aggregate size before every archive commit."
   },
   "rules": [
     "Deduplicate using computed SHA-256 hashes.",

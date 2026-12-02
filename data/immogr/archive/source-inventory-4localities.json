@@ -48,7 +48,7 @@
     "thusis",
     "valbella"
   ],
-  "phase": "45-locality archive programme; original four locality source leads preserved; new localities enabled for independent source discovery and collection",
+  "phase": "45-locality programme: source discovery and archival collection enabled; 4 calibration archives retained; 41 new locality profiles now carry official municipal domains or explicitly unverified parent-domain candidates",
   "aggregateCapBytes": 500000000,
   "aggregateCapMB": 500,
   "records": [
@@ -9398,11 +9398,691 @@
       "Wayback Machine CDX",
       "Staatsarchiv Graubünden Archive Information System",
       "Archives Online",
-      "Porta Cultura"
+      "Porta Cultura",
+      "Wayback CDX direct archive index",
+      "Official municipality portals listed by Canton Graubünden"
     ],
-    "policy": "Bounded public catalogue research only. Each locality must be independently validated; no property facts are copied between localities. Respect access restrictions, robots and rate limits."
+    "policy": "No general web search engine is called by the collector. Query official municipal domains and public archive indexes only. Parent-domain candidates require exact locality slug in the archived URL; every fetched page must contain the locality in its own title/text. No cross-locality property transfer."
   },
   "collectionCursorLocality": "chur",
   "lastCollectionAt": "2026-12-02T12:14:49.380Z",
-  "updatedAt": "2026-12-02T16:07:00+01:00"
+  "updatedAt": "2026-12-02T16:07:00+01:00",
+  "discoveryTasks": [
+    {
+      "locality": "chur",
+      "canonicalName": "Chur",
+      "sourceDomains": [
+        {
+          "domain": "www.chur.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "araschgen",
+      "canonicalName": "Araschgen",
+      "sourceDomains": [
+        {
+          "domain": "www.chur.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "bonaduz",
+      "canonicalName": "Bonaduz",
+      "sourceDomains": [
+        {
+          "domain": "www.bonaduz.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "churwalden",
+      "canonicalName": "Churwalden",
+      "sourceDomains": [
+        {
+          "domain": "www.churwalden.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "domat-ems",
+      "canonicalName": "Domat/Ems",
+      "sourceDomains": [
+        {
+          "domain": "www.domat-ems.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "felsberg",
+      "canonicalName": "Felsberg",
+      "sourceDomains": [
+        {
+          "domain": "www.felsberg.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "haldenstein",
+      "canonicalName": "Haldenstein",
+      "sourceDomains": [
+        {
+          "domain": "www.chur.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "igis",
+      "canonicalName": "Igis",
+      "sourceDomains": [
+        {
+          "domain": "www.landquart.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "landquart",
+      "canonicalName": "Landquart",
+      "sourceDomains": [
+        {
+          "domain": "www.landquart.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "maladers",
+      "canonicalName": "Maladers",
+      "sourceDomains": [
+        {
+          "domain": "www.chur.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "malix",
+      "canonicalName": "Malix",
+      "sourceDomains": [
+        {
+          "domain": "www.churwalden.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "passugg",
+      "canonicalName": "Passugg",
+      "sourceDomains": [
+        {
+          "domain": "www.churwalden.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "praden",
+      "canonicalName": "Praden",
+      "sourceDomains": [
+        {
+          "domain": "www.tschiertschen-praden.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "reichenau",
+      "canonicalName": "Reichenau",
+      "sourceDomains": [
+        {
+          "domain": "www.tamins.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "rhazuns",
+      "canonicalName": "Rhäzüns",
+      "sourceDomains": [
+        {
+          "domain": "www.rhaezuens.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "tamins",
+      "canonicalName": "Tamins",
+      "sourceDomains": [
+        {
+          "domain": "www.tamins.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "trimmis",
+      "canonicalName": "Trimmis",
+      "sourceDomains": [
+        {
+          "domain": "www.trimmis.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "trin",
+      "canonicalName": "Trin",
+      "sourceDomains": [
+        {
+          "domain": "www.trin.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "trin-digg",
+      "canonicalName": "Trin Digg",
+      "sourceDomains": [
+        {
+          "domain": "www.trin.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "trin-mulin",
+      "canonicalName": "Trin Mulin",
+      "sourceDomains": [
+        {
+          "domain": "www.trin.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "tschiertschen",
+      "canonicalName": "Tschiertschen",
+      "sourceDomains": [
+        {
+          "domain": "www.tschiertschen-praden.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "untervaz",
+      "canonicalName": "Untervaz",
+      "sourceDomains": [
+        {
+          "domain": "www.untervaz.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "zizers",
+      "canonicalName": "Zizers",
+      "sourceDomains": [
+        {
+          "domain": "www.zizers.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "cazis",
+      "canonicalName": "Cazis",
+      "sourceDomains": [
+        {
+          "domain": "www.cazis.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "domleschg",
+      "canonicalName": "Domleschg",
+      "sourceDomains": [
+        {
+          "domain": "www.domleschg.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "flasch",
+      "canonicalName": "Fläsch",
+      "sourceDomains": [
+        {
+          "domain": "www.flaesch.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "flims",
+      "canonicalName": "Flims",
+      "sourceDomains": [
+        {
+          "domain": "www.gemeindeflims.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "grusch",
+      "canonicalName": "Grüsch",
+      "sourceDomains": [
+        {
+          "domain": "www.gruesch.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "jenins",
+      "canonicalName": "Jenins",
+      "sourceDomains": [
+        {
+          "domain": "www.jenins.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "laax",
+      "canonicalName": "Laax",
+      "sourceDomains": [
+        {
+          "domain": "www.laax-gr.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "lenzerheide",
+      "canonicalName": "Lenzerheide",
+      "sourceDomains": [
+        {
+          "domain": "www.vazobervaz.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "maienfeld",
+      "canonicalName": "Maienfeld",
+      "sourceDomains": [
+        {
+          "domain": "www.maienfeld.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "malans",
+      "canonicalName": "Malans",
+      "sourceDomains": [
+        {
+          "domain": "www.malans.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "mastrils",
+      "canonicalName": "Mastrils",
+      "sourceDomains": [
+        {
+          "domain": "www.landquart.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "parpan",
+      "canonicalName": "Parpan",
+      "sourceDomains": [
+        {
+          "domain": "www.churwalden.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "pratval",
+      "canonicalName": "Pratval",
+      "sourceDomains": [
+        {
+          "domain": "www.domleschg.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "rodels",
+      "canonicalName": "Rodels",
+      "sourceDomains": [
+        {
+          "domain": "www.domleschg.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "rothenbrunnen",
+      "canonicalName": "Rothenbrunnen",
+      "sourceDomains": [
+        {
+          "domain": "www.rothenbrunnen.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "says",
+      "canonicalName": "Says",
+      "sourceDomains": [
+        {
+          "domain": "www.trimmis.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "scharans",
+      "canonicalName": "Scharans",
+      "sourceDomains": [
+        {
+          "domain": "www.scharans.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "sils-im-domleschg",
+      "canonicalName": "Sils im Domleschg",
+      "sourceDomains": [
+        {
+          "domain": "www.sils-id.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "st-peter",
+      "canonicalName": "St. Peter",
+      "sourceDomains": [
+        {
+          "domain": "www.gemeindearosa.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "summaprada",
+      "canonicalName": "Summaprada",
+      "sourceDomains": [
+        {
+          "domain": "www.cazis.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "thusis",
+      "canonicalName": "Thusis",
+      "sourceDomains": [
+        {
+          "domain": "www.thusis.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    },
+    {
+      "locality": "valbella",
+      "canonicalName": "Valbella",
+      "sourceDomains": [
+        {
+          "domain": "www.vazobervaz.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": null,
+      "leadsAdded": 0
+    }
+  ],
+  "discoveryCursorLocality": "chur"
 }
