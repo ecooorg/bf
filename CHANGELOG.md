@@ -1,3 +1,7 @@
+## C132 — P132.22: reconcile whole-house listings with unit cards (2026-12-02)
+- When a whole-house catalogue entry's rooms and area equal the combined footprint of two or more independently listed apartments at the same map reference, attach whole-property evidence to those unit cards instead of creating a duplicate building-level rental card.
+- Synchronize package metadata to 132.22.
+
 ## C132 — P132.21: persist candidate cleanup (2026-12-02)
 - Count card de-duplication as a data change so obsolete generated duplicates are committed even when their evidence is already present on the established unit card.
 - Synchronize package metadata to 132.21.
