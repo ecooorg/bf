@@ -6227,6 +6227,18 @@
       "lastCheckedAt": "2026-12-02T08:59:41.022Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8df74c142f154f9f",
+      "localityId": "chur",
+      "name": "Zeige 21 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&expand=type,author",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:00:49.025Z",
+      "lastCheckedAt": "2026-12-02T09:00:49.025Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
