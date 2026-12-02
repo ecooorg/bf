@@ -1,0 +1,443 @@
+[World Ethic Forum (Gemeinnütziger Verein) - Scharans] 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ [World Ethic Forum (Gemeinnütz... 
+
+ [World Ethic Forum (Gemeinnütziger Verein) - Scharans]
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ [World Ethic Forum (Gemeinnütziger Verein) - Scharans] / 2021- 
+
+ 1 Mappe 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 1196 
+
+ LEADER 
+ 00000npc a2200000 c 4500 
+
+ 001 
+ 991172586540905501 
+
+ 005 
+ 20251008144851.0 
+
+ 008 
+ 250807i20219999sz r 000 0 ger d 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991172586540905501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9973007492205504 
+ |9  (41SLSP_UBS)9973007492205504 
+
+ 040 
+
+ |a  CH-ZuSLS UBS A125 
+ |b  ger 
+ |e  rda 
+
+ 041 
+
+ |a  ger 
+ |a  fre 
+
+ 082 
+ 7 
+ 4 
+
+ |a  330 
+ |2  23sdnb 
+
+ 110 
+ 2 
+
+ |a  World Ethic Forum 
+ |0  (DE-588)1373332115 
+ |4  aut 
+
+ 245 
+ 1 
+ 0 
+
+ |a  [World Ethic Forum (Gemeinnütziger Verein) - Scharans] 
+ |p  [Dokumentensammlung] 
+
+ 264 
+
+ 0 
+
+ |c  2021- 
+
+ 300 
+
+ |a  1 Mappe 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 337 
+
+ |b  c 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 338 
+
+ |b  cr 
+ |2  rdacarrier 
+
+ 520 
+
+ |a  Kurzprofil (2024) ; Medienspiegel/Zeitungsausschnitte (2021-) [Konferenz/Konferenzen/Kongress/Kongresse//Interessenvertretung/Interessenpolitik/Verbandspolitik/Verband/Verein/Umweltpolitik/Naturschutz/Naturschützer/Gewässerschutz/Umweltschutz/Ökologie/Nachhaltigkeit/Internationale Beziehungen/Wirtschaftspolitik/Sozialpolitik/Umweltpolitik /Schweiz (Graubünden/Kanton)] 
+ |5  ubs-A125/07.08.2025/mba 
+
+ 650 
+
+ 7 
+
+ |a  Umweltwirtschaft 
+ |0  (DE-STW)12928-3 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Interessenvertretung 
+ |0  (DE-STW)10984-3 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Naturschutz 
+ |0  (DE-STW)15746-1 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Umweltpolitik 
+ |0  (DE-STW)15768-5 
+ |2  stw 
+
+ 651 
+
+ 7 
+
+ |a  Schweiz 
+ |0  (DE-588)4053881-3 
+ |2  gnd 
+
+ 852 
+ 4 
+
+ |b  A125 
+ |c  125DO 
+ |j  SWA Institute 1196 
+ |9  (41SLSP_UBS)9973007492205504 
+
+ 856 
+
+ |u  https://ub-zas.ub.unibas.ch/popup?popupid=9973007492205504 
+ |z  Onlinezugriff auf den Volltext der einzelnen Zeitungsausschnitte, archiviert von Basel UB Wirtschaft - SWA 
+
+ 900 
+
+ |a  IDSIxhybrid-el 
+
+ 900 
+
+ |a  IDSIxunikat 
+
+ 947 
+
+ |a  https://ub-zas.ub.unibas.ch/popup?popupid=9973007492205504 
+ |b  A125 
+ |c  Elektronische / digitalisierte Zeitungsartikel 
+ |u  https://slsp-ubs.primo.exlibrisgroup.com/discovery/openurl?institution=41SLSP_UBS&vid=41SLSP_UBS:live&?u.ignore_date_coverage=true&rft.mms_id=9973007492205504 
+ |9  (41SLSP_UBS)9973007492205504 
+
+ 949 
+
+ |c  125DO 
+ |p  12 
+ |j  SWA Institute 1196 
+ |b  A125 
+ |9  (41SLSP_UBS)9973007492205504 
+
+ 986 
+
+ |a  (41SLSP_UBS)9973007492205504 
+ |9  (41SLSP_UBS)9973007492205504 
+
+ 990 
+
+ |f  doksF 
+ |9  local 
+ |9  (41SLSP_UBS)9973007492205504 
+
+ 990 
+
+ |f  doksEZS 
+ |9  local 
+ |9  (41SLSP_UBS)9973007492205504 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 1196 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Firmen und Organisationen 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Link: 
+
+ Elektronische / digitalisierte Zeitungsartikel 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ [World Ethic Forum (Gemeinnütziger Verein) - Scharans] 
+
+ [Dokumentensammlung] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Entstehungsangaben: 
+
+ 2021- 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Mappe 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Körperschaft: 
+
+ VerfasserIn 
+
+ World Ethic Forum GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Sachbegriff: 
+
+ Umweltwirtschaft 
+
+ Interessenvertretung 
+
+ Naturschutz 
+
+ Umweltpolitik 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Schweiz GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Inhalt und innere Ordnung
+
+ Inhalt: 
+
+ Kurzprofil (2024) ; Medienspiegel/Zeitungsausschnitte (2021-) [Konferenz/Konferenzen/Kongress/Kongresse//Interessenvertretung/Interessenpolitik/Verbandspolitik/Verband/Verein/Umweltpolitik/Naturschutz/Naturschützer/Gewässerschutz/Umweltschutz/Ökologie/Nachhaltigkeit/Internationale Beziehungen/Wirtschaftspolitik/Sozialpolitik/Umweltpolitik /Schweiz (Graubünden/Kanton)] ; ubs-A125/07.08.2025/mba 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Deutsch , Französisch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991172586540905501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (EXLNZ-41SLSP_NETWORK)991172586540905501 
+
+ (41SLSP_UBS)9973007492205504 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen
