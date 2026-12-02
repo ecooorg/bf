@@ -4463,6 +4463,18 @@
       "lastCheckedAt": "2026-12-02T02:37:05.778Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-44f42e8c125711f4",
+      "localityId": "praden",
+      "name": "Romania (Societat de Students Romontschs) 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Maissen,%20Felici&f:editor=Romania%20%28Societat%20de%20Students%20Romontschs%29",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:38:18.079Z",
+      "lastCheckedAt": "2026-12-02T02:38:18.079Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
