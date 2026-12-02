@@ -13157,6 +13157,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Laax%22%20OR%20description%3A%22Laax%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
       "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-cfedd41124cb64ed",
+      "locality": "lenzerheide",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Lenzerheide: Band 119 (1951)",
+      "url": "https://www.e-periodica.ch/view/skz-004/1951/119/668",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Lenzerheide%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f3f6cc09ea8f5191",
+      "locality": "lenzerheide",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Lenzerheide: /view/skz-004/1951/119/677",
+      "url": "https://www.e-periodica.ch/view/skz-004/1951/119/677",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Lenzerheide%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-0a45fccb0d8dca1a",
+      "locality": "lenzerheide",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Lenzerheide: Band 121 (1953)",
+      "url": "https://www.e-periodica.ch/view/skz-004/1953/121/87",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Lenzerheide%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-36534ca526da1881",
+      "locality": "lenzerheide",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Lenzerheide: Lenzerheide : mit Wandervorschlägen / Winterwege Kartographie und Druck: Orell Füssli Kartographie AG, Zürich [2013] 1 Karte 1:25 000 ; E 9°27'-E 9°41'/N 46°51'-N 46°39' Zürich, ZB, Kartensammlung , 16 Jh 49: 59",
+      "url": "https://swisscollections.ch/Record/991088004429705501?sid=268733165",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Lenzerheide%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2fd56b8f56b9baa6",
+      "locality": "lenzerheide",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Lenzerheide: Lenzerheide : Valbella, Parpan : Airphoto BAW Bündner Wanderwege 2001 1 Luftbildkarte 1: 15 000 Luzern, ZHB , KA 221:8",
+      "url": "https://swisscollections.ch/Record/991014741009705501?sid=268733165",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Lenzerheide%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-183ffa7a59de7d73",
+      "locality": "lenzerheide",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Lenzerheide: Arosa - Lenzerheide : Wanderkarte = carta escursionistica = carte pédestre = hiking map Wanderwege Graubünden Wanderwege Graubünden [2022] © 2022 1 Karte 1:25 000 ; E 9°26'-E 9°50'/N 46°52'-N 46°40' ; UTM Zürich, ZB, Kartensammlung , 16 Jh 49: 82",
+      "url": "https://swisscollections.ch/Record/991171278910105501?sid=268733165",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Lenzerheide%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14388,13 +14466,13 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T18:04:44.855Z",
-      "leadsAdded": 9,
+      "lastProbedAt": "2026-12-02T20:05:41.327Z",
+      "leadsAdded": 15,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
-        "swisscollections": "error:fetch failed",
+        "swisscollections": "leads_added",
         "internet_archive": "no_local_matches",
         "openalex": "http_429"
       },
@@ -14402,22 +14480,19 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
-        ],
-        [
-          "swisscollections",
-          "error:fetch failed"
+          "error:The operation was aborted due to timeout"
         ],
         [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T20:05:41.327Z"
     },
     {
       "locality": "maienfeld",
@@ -14966,7 +15041,7 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "laax",
-  "lastDiscoveryAt": "2026-12-02T20:02:11.409Z",
+  "discoveryCursorLocality": "lenzerheide",
+  "lastDiscoveryAt": "2026-12-02T20:05:41.327Z",
   "propertyProcessingCursorLocality": "churwalden"
 }
