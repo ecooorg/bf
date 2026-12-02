@@ -6575,6 +6575,18 @@
       "lastCheckedAt": "2026-12-02T06:28:50.373Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0897bf6009701b21",
+      "localityId": "passugg",
+      "name": "Eine Notiz zum Bühnenbildner Thomas Zindel",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bjb-002/2000/42/74",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:30:53.604Z",
+      "lastCheckedAt": "2026-12-02T06:30:53.604Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
