@@ -2,6 +2,12 @@
 
 This is the single canonical project history and evidence record. It combines every record formerly held in `CHANGELOG.md` and `TECHNICAL_REPORT.md`, preserving both change descriptions and technical implementation/verification notes. Matching patch records are grouped together; records without a matching patch remain present as separate entries. Entries are ordered newest first. Historical source files under `docs/LOG/` are retained as archives, not current instructions.
 
+## CURRENT EVIDENCE NOTE
+
+### Evidence boundary
+
+This unified history records implementation facts and verification evidence only to the extent supported by source, test, CI, or deployment observations. Unrun checks remain explicitly marked `NOT_RUN`; documentation is not proof that unverified behavior works.
+
 ## 2026-12-02 — P132.25A — align archive snapshot regression counts
 
 ### Change record
