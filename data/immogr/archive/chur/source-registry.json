@@ -4763,6 +4763,18 @@
       "lastCheckedAt": "2026-12-02T05:02:15.078Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0bf50d1cd645c7e4",
+      "localityId": "chur",
+      "name": "Frauenfeld in historischen Bildern Frauenfeld, Genius Media AG",
+      "canonicalUrl": "https://foto-ch.ch/exhibitions/detail/8637",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T05:03:09.981Z",
+      "lastCheckedAt": "2026-12-02T05:03:09.981Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -79753,10 +79753,15 @@
       "title": "Frauenfeld in historischen Bildern Frauenfeld, Genius Media AG",
       "url": "https://foto-ch.ch/exhibitions/detail/8637",
       "period": "Discovered as a linked public archive/document from Foto Gross",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203"
+      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T05:03:09.981Z",
+      "finalUrl": "https://foto-ch.ch/exhibitions/detail/8637",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T05:03:09.981Z"
     },
     {
       "recordId": "src-410871892a10ac7c",
@@ -167475,7 +167480,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T05:02:57.272Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T05:03:09.981Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
