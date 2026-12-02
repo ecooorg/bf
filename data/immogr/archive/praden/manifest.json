@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:11:52.408Z",
-  "updatedAt": "2026-12-02T02:29:12.581Z",
+  "updatedAt": "2026-12-02T02:30:03.671Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -65,8 +65,8 @@
       "label": "e_periodica_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 216,
-      "documentCount": 215
+      "sourceCount": 217,
+      "documentCount": 216
     },
     {
       "id": "internet_archive_discovery",
@@ -110,8 +110,8 @@
     }
   ],
   "totals": {
-    "sources": 363,
-    "documents": 362,
+    "sources": 364,
+    "documents": 363,
     "pages": 332,
     "entries": 0,
     "propertyRecords": 0

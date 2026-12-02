@@ -4355,6 +4355,18 @@
       "lastCheckedAt": "2026-12-02T02:29:12.581Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-feaf3511e3d64be5",
+      "localityId": "praden",
+      "name": "Sprache 5",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=language&f:author=Collenberg,%20Adolf",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:30:03.671Z",
+      "lastCheckedAt": "2026-12-02T02:30:03.671Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
