@@ -1,0 +1,199 @@
+Neunkirch 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Neunkirch 
+
+ Neunkirch
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Neunkirch / Wabern , [1980] 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1031 Ed 1976 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991077870959705501 
+
+ 005 
+ 20201228184632.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 030929s1980 sz | | ger 
+
+ 019 
+
+ |a  Erscheinungsjahr nach Schweizer Buch (1980) Nr. 3613 
+ |5  NEBIS/ZBZ 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0082413 
+ |e  E0083820 
+ |f  N0474524 
+ |g  N0473847 
+
+ 035 
+
+ |a  (swissbib)16149787X-41slsp_network 
+
+ 035 
+
+ |a  16149787X 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)004950793EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991077870959705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990049507930205508 
+ |9  (41SLSP_UZB)990049507930205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Neunkirch 
+
+ 250 
+
+ |a  Gesamtnachführung 1976 
+
+ 255 
+
+ |a  1:25 000 
+ |b  winkeltreue schiefachsige Zylinderprojektion 
+ |c  E 8°24'13"-E 8°38'20"/N 47°45'24"-N 47°38'47" 
+
+ 264 
+
+ 1 
+
+ |a  Wabern 
+ |b  Bundesamt für Landestopographie 
+ |c  [1980] 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  48 x 70 cm, gef. 19 x 13 cm 
+
+ 490 
+ 1 
+
+ |a  Landeskarte der Schweiz 1:25 000 
+ |v  Bl. 1031, Ed. 1976 
+
+ 595 
+
+ |d  672 500 
+ |e  690 000 
+ |f  290 000 
+ |g  278 000 
+
+ 650 
+
+ 7 
+
+ |a  NEUNKIRCH (KANTON SCHAFFHAUSEN) 
+ |9  ger 
+ |0  (ETHUDK)000005401 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  TOPOGRAPHISCHE KARTEN 
+ |9  ger 
+ |0  (ETHUDK)000036772 
+ |2  ethudk 
+
+ 651 
+
+ 7 
+
+ |a  Klettgau 
+ |0  (DE-588)4398925-1 
+ |2  gnd 
+
+ 655 
+
+ 
