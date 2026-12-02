@@ -2459,6 +2459,18 @@
       "lastCheckedAt": "2026-12-02T12:01:11.043Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1159b92f9338d261",
+      "localityId": "chur",
+      "name": "Day trips",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/en/booking/offers/day-trips-excursions",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T12:01:24.051Z",
+      "lastCheckedAt": "2026-12-02T12:01:24.051Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

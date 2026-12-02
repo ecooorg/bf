@@ -10895,10 +10895,15 @@
       "title": "Day trips",
       "url": "https://www.chur.graubuenden.ch/en/booking/offers/day-trips-excursions",
       "period": "Discovered as a linked public archive/document from EN",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.graubuenden.ch/en/newsletter-0"
+      "discoveredFrom": "https://www.chur.graubuenden.ch/en/newsletter-0",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T12:01:24.051Z",
+      "finalUrl": "https://www.chur.graubuenden.ch/en/booking/offers/day-trips-excursions",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T12:01:24.051Z"
     },
     {
       "recordId": "src-71051a6f738ce79e",
@@ -11050,6 +11055,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T12:01:11.043Z",
+  "lastCollectionAt": "2026-12-02T12:01:24.051Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
