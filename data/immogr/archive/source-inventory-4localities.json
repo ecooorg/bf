@@ -12588,11 +12588,17 @@
       "title": "Internet Archive record for Chur: Jochstrasse 15, 7000 Chur, Switzerland - Bells of the St. Martin Church Chur",
       "url": "https://archive.org/details/aporee_64716_74705",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-91c48124960bfdba",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T18:26:52.467Z",
+      "finalUrl": "https://archive.org/details/aporee_64716_74705",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T18:26:52.467Z"
     },
     {
       "recordId": "src-e1e2b5d7a72c3943",
@@ -12606,58 +12612,6 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
       "sourceType": "public_archive_catalogue_record"
-    },
-    {
-      "recordId": "src-ef8b2dc530b0ccff",
-      "locality": "araschgen",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Araschgen: Band 36 (1963)",
-      "url": "https://www.e-periodica.ch/view/arl-001/1963/36/303",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Araschgen%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-338fee3c34a4bd36",
-      "locality": "araschgen",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Araschgen: Band 36 (1963)",
-      "url": "https://www.e-periodica.ch/view/arl-001/1963/36/381",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Araschgen%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-327796fd5f3869a6",
-      "locality": "araschgen",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Araschgen: Chronik für den Monat Mai 1927",
-      "url": "https://www.e-periodica.ch/view/bmb-001/1927/0/234",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Araschgen%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-d1bb5662f134b744",
-      "locality": "araschgen",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Araschgen: Exkursionskarte von Passugg und Umgebung R. Wildberger ; Hofer & Co 1918 1 Karte 1:20 000 Zürich, ZB, Kartensammlung , 16 Jh 07: 12 Expl 2 Zürich, ZB, Kartensammlung , 16 Jh 07: 12",
-      "url": "https://swisscollections.ch/Record/991082545399705501?sid=268729027",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Araschgen%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12685,8 +12639,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "sils-im-domleschg",
-  "lastCollectionAt": "2026-12-02T18:23:34.388Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T18:26:52.467Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

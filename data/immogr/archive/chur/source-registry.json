@@ -2471,6 +2471,18 @@
       "lastCheckedAt": "2026-12-02T18:23:25.085Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-91c48124960bfdba",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Jochstrasse 15, 7000 Chur, Switzerland - Bells of the St. Martin Church Chur",
+      "canonicalUrl": "https://archive.org/details/aporee_64716_74705",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T18:26:52.467Z",
+      "lastCheckedAt": "2026-12-02T18:26:52.467Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
