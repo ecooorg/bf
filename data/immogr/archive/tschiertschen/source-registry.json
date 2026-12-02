@@ -3919,6 +3919,18 @@
       "lastCheckedAt": "2026-12-02T01:00:57.676Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7ab761a406909bee",
+      "localityId": "tschiertschen",
+      "name": "1852 : Georg Jenatsch (1852)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991106714529705501/HierarchyTree?recordID=991106714529705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:01:49.874Z",
+      "lastCheckedAt": "2026-12-02T01:01:49.874Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

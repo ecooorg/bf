@@ -24646,10 +24646,15 @@
       "title": "1852 : Georg Jenatsch (1852)",
       "url": "https://swisscollections.ch/Record/991106714529705501/HierarchyTree?recordID=991106714529705501",
       "period": "Discovered as a linked public archive/document from Stiftungsurkunde der &quot;ewigen Mess&quot; zu Tschiertschen vom Jahre 1488 1899 [Erscheinungsort nicht ermittelbar]",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991103690689705501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991103690689705501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:01:49.874Z",
+      "finalUrl": "https://swisscollections.ch/Record/991106714529705501/HierarchyTree?recordID=991106714529705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:01:49.874Z"
     },
     {
       "recordId": "src-57e77248d381c562",
@@ -74678,6 +74683,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://foto-ch.ch/organisations/detail/350"
+    },
+    {
+      "recordId": "src-21fca34e1da5d6ae",
+      "sourceId": "src-21fca34e1da5d6ae",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Georg Jenatsch",
+      "url": "https://swisscollections.ch/Record/991106714529705501",
+      "period": "Discovered as a linked public archive/document from 1852 : Georg Jenatsch (1852)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991106714529705501/HierarchyTree?recordID=991106714529705501"
+    },
+    {
+      "recordId": "src-ed4563a0299ffbd5",
+      "sourceId": "src-ed4563a0299ffbd5",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991106714529705501/https&",
+      "period": "Discovered as a linked public archive/document from 1852 : Georg Jenatsch (1852)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991106714529705501/HierarchyTree?recordID=991106714529705501"
+    },
+    {
+      "recordId": "src-1c175fce442324f5",
+      "sourceId": "src-1c175fce442324f5",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991106714529705501/&",
+      "period": "Discovered as a linked public archive/document from 1852 : Georg Jenatsch (1852)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991106714529705501/HierarchyTree?recordID=991106714529705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -74698,7 +74742,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:01:39.077Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:01:49.874Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
