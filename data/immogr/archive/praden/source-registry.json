@@ -4151,6 +4151,18 @@
       "lastCheckedAt": "2026-12-02T02:12:36.678Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-df699bdf03141e3a",
+      "localityId": "praden",
+      "name": "Bündnerischer Lehrerverein 38",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:13:28.779Z",
+      "lastCheckedAt": "2026-12-02T02:13:28.779Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
