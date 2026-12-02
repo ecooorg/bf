@@ -497,6 +497,18 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       status:'needs_review',updatedAt:now,extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:family,publicationYear:year}}];
   });
 }
+export function isValidCurrentTourismPropertyRecord(property:any,localityId:string):boolean {
+  if(String(property?.extraction?.sourceFamily||'')!=='current_tourism_catalogues')return true;
+  const title=String(property.displayName||'');
+  const evidence=Array.isArray(property.evidence)?property.evidence:[];
+  const explicitTitle=/ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|chalet|studio|walserhaus/i.test(title);
+  const explicitSelfContained=evidence.some((item:any)=>/self[- ]contained\s+(?:ferienwohnung|apartment|appartement|studio)/i.test(String(item.quote||'')));
+  const generic=/mögliche belegung|zimmer\/wohnung|zum erreichen|kategorien\s+1\s+bis\s+5|musskriterien|info@|^café$|^(?:ferienwohnungen?|ferienhäuser?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus)$/i.test(title);
+  const groupTitle=/hotel|guest\s*house|guesthouse|pension|gasthof|gasthaus|hostel|camping|café|restaurant|bar/i.test(title);
+  const localityEvidence=evidence.some((item:any)=>hasLocalitySignal(localityId,[item.title,item.url,item.quote].filter(Boolean).join(' ')));
+  return property.unitType!=='room'&&!generic&&(explicitTitle||explicitSelfContained)&&(!groupTitle||explicitTitle||explicitSelfContained)&&localityEvidence;
+}
+
 /** Process already captured locality documents into evidence-linked rental candidates. */
 export async function runArchivePropertyProcessingCycle():Promise<Record<string,unknown>> {
   if(batchInFlight||propertyProcessingInFlight)return {status:'skipped',reason:batchInFlight?'archive_collection_in_flight':'property_processing_in_flight'};
@@ -533,7 +545,8 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     }
     const manualDocs=await readManualUploadDocuments(locality.id);
     const allDocs=[...docs,...manualDocs];
-    const properties=parseJsonl(await readExistingBlobFromTree(entries,base+'/properties.jsonl')||'');
+    const storedProperties=parseJsonl(await readExistingBlobFromTree(entries,base+'/properties.jsonl')||'');
+    const properties=storedProperties.filter((item:any)=>isValidCurrentTourismPropertyRecord(item,locality.id));
     const byId=new Map<string,any>(properties.map((item:any)=>[String(item.propertyId),item]));
     let extracted=0,added=0,updated=0,deduplicated=0;
     for(const doc of allDocs){
