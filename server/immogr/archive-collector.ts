@@ -41,6 +41,7 @@ const ARCHIVE_SOURCE_FAMILIES = [
 ] as const;
 let batchInFlight = false;
 let propertyProcessingInFlight = false;
+let githubRateLimitUntil = 0;
 
 type Lead = { recordId:string; locality:string; family:string; title:string; url:string; period?:string; discoveryStatus?:string; fullCaptureStatus?:string; rightsReview?:string; attempts?:number; [key:string]:unknown };
 export function mayStoreArchiveOriginal(rightsReview:string|undefined):boolean {
@@ -237,13 +238,15 @@ async function fetchPublicWithRetries(start:URL,headers:Record<string,string>):P
 }
 
 async function apiRequest(path:string,method='GET',body?:unknown):Promise<any>{
+  if(Date.now()<githubRateLimitUntil)throw new Error('GITHUB_RATE_LIMIT_COOLDOWN_UNTIL:'+new Date(githubRateLimitUntil).toISOString());
   for(let attempt=0;attempt<3;attempt++){
     let response:Response;try{response=await fetch(API+'/'+REPOSITORY+path,{method,headers:{Authorization:'Bearer '+TOKEN,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(7000)});}catch(error){if(!isTimeoutError(error)||attempt===2)throw error;await new Promise(resolve=>setTimeout(resolve,500*(attempt+1)));continue;}
     if(response.ok)return response.json();
-    const message=(await response.text()).slice(0,180);const rateLimited=(response.status===403||response.status===429)&&(/rate limit|secondary rate|abuse/i.test(message)||response.headers.get('x-ratelimit-remaining')==='0');
-    const retryable=rateLimited||response.status===429||response.status>=500;
+    const message=(await response.text()).slice(0,180);const rateLimited=response.status===429||(response.status===403&&(/rate limit|secondary rate|abuse/i.test(message)||response.headers.get('x-ratelimit-remaining')==='0'));
+    if(rateLimited){const reset=Number(response.headers.get('x-ratelimit-reset')||0);const retryAfter=Number(response.headers.get('retry-after')||0);githubRateLimitUntil=reset>0?reset*1000+1000:Date.now()+Math.max(60_000,retryAfter*1000);console.warn('[ImmoGRArchive] GitHub API rate limit; pausing archive writes until '+new Date(githubRateLimitUntil).toISOString());throw new Error('GITHUB_RATE_LIMITED_UNTIL:'+new Date(githubRateLimitUntil).toISOString()+':'+message);}
+    const retryable=response.status>=500;
     if(!retryable||attempt===2)throw new Error('GITHUB_'+method+'_'+response.status+':'+message);
-    const retryAfter=Number(response.headers.get('retry-after')||0);const delay=Math.min(20_000,Math.max(retryAfter*1000,1000*2**attempt));await new Promise(resolve=>setTimeout(resolve,delay));
+    await new Promise(resolve=>setTimeout(resolve,1000*2**attempt));
   }
   throw new Error('GITHUB_RETRY_EXHAUSTED');
 }
@@ -545,6 +548,7 @@ async function discoverNextArchiveSources():Promise<Record<string,unknown>>{
 }
 
 export async function runArchiveCollectionCycle():Promise<Record<string,unknown>>{
+  if(Date.now()<githubRateLimitUntil)return {status:'rate_limited',retryAt:new Date(githubRateLimitUntil).toISOString()};
   if(batchInFlight||propertyProcessingInFlight)return {status:'skipped',reason:batchInFlight?'batch_already_in_flight':'property_processing_in_flight'};
   batchInFlight=true;const started=Date.now();const results:Record<string,unknown>[]=[];const skipUrls:string[]=[];
   try{
@@ -684,6 +688,7 @@ export function isValidCurrentTourismPropertyRecord(property:any,localityId:stri
 
 /** Process already captured locality documents into evidence-linked rental candidates. */
 export async function runArchivePropertyProcessingCycle():Promise<Record<string,unknown>> {
+  if(Date.now()<githubRateLimitUntil)return {status:'rate_limited',retryAt:new Date(githubRateLimitUntil).toISOString()};
   if(batchInFlight||propertyProcessingInFlight)return {status:'skipped',reason:batchInFlight?'archive_collection_in_flight':'property_processing_in_flight'};
   propertyProcessingInFlight=true;
   try{return await runArchivePropertyProcessingCycleUnlocked();}
@@ -915,10 +920,10 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
     budget.enforcement='automated aggregate byte cap enforced before each archive commit; Git history excluded from working-tree measurement';
     let budgetText='';for(let pass=0;pass<4;pass++){budget.measurement={measured:true,bytes:archiveBytes,measuredAt:now};budgetText=JSON.stringify(budget,null,2)+'\n';const corrected=bytesWithoutBudget+updateByteLength(budgetText);if(corrected===archiveBytes)break;archiveBytes=corrected;}
     budget.measurement={measured:true,bytes:archiveBytes,measuredAt:now};budgetText=JSON.stringify(budget,null,2)+'\n';archiveBytes=bytesWithoutBudget+updateByteLength(budgetText);budget.measurement.bytes=archiveBytes;budgetText=JSON.stringify(budget,null,2)+'\n';
-    if(archiveBytes>MAX_TOTAL_BYTES)throw new Error('FOUR_LOCALITY_ARCHIVE_CAP_REACHED:'+archiveBytes);
+    if(archiveBytes>MAX_TOTAL_BYTES)throw new Error('IMMOGR_ARCHIVE_CAP_REACHED:'+archiveBytes);
     additions[BUDGET_PATH]=budgetText;
     const treeItems:any[]=[];
-    for(const [path,content] of Object.entries(additions)){if(content===null){treeItems.push({path,mode:'100644',type:'blob',sha:null});continue;}const binary=typeof content!=='string';const created=await apiRequest('/git/blobs','POST',{content:binary?content.base64:content,encoding:binary?'base64':'utf-8'});treeItems.push({path,mode:'100644',type:'blob',sha:created.sha});}
+    for(const [path,content] of Object.entries(additions)){if(content===null){treeItems.push({path,mode:'100644',type:'blob',sha:null});continue;}if(typeof content==='string'){treeItems.push({path,mode:'100644',type:'blob',content});continue;}const created=await apiRequest('/git/blobs','POST',{content:content.base64,encoding:'base64'});treeItems.push({path,mode:'100644',type:'blob',sha:created.sha});}
     const baseTree=await getBaseTreeSha(parentSha);
     const newTree=await apiRequest('/git/trees','POST',{base_tree:baseTree,tree:treeItems});
     const newCommit=await apiRequest('/git/commits','POST',{message:'[skip render] [skip ci] ImmoGR archive capture '+now,tree:newTree.sha,parents:[parentSha]});
