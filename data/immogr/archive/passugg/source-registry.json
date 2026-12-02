@@ -4787,6 +4787,18 @@
       "lastCheckedAt": "2026-12-02T03:11:41.373Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b70076b3a4e45c8b",
+      "localityId": "passugg",
+      "name": "«Kommunikation» an der Bildungsstätte für Gehörlose, Schwerhörige und Spätertaubte in Passugg",
+      "canonicalUrl": "https://www.e-periodica.ch/view/vpl-002/2002/2/100",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:12:34.272Z",
+      "lastCheckedAt": "2026-12-02T03:12:34.272Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
