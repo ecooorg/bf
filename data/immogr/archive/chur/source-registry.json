@@ -4955,6 +4955,18 @@
       "lastCheckedAt": "2026-12-02T06:02:31.302Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-708a7eda890085b6",
+      "localityId": "chur",
+      "name": "Zacher, Alfred 38",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Zacher,%20Alfred&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:03:40.606Z",
+      "lastCheckedAt": "2026-12-02T06:03:40.606Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
