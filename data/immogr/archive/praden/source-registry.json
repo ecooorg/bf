@@ -2711,6 +2711,18 @@
       "lastCheckedAt": "2026-12-02T00:35:37.772Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-716d1857d820e6f4",
+      "localityId": "praden",
+      "name": "Shareware CD-ROMs",
+      "canonicalUrl": "https://archive.org/details/cdbbsarchive",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:36:24.179Z",
+      "lastCheckedAt": "2026-12-02T00:36:24.179Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
