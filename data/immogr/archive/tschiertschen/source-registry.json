@@ -3439,6 +3439,18 @@
       "lastCheckedAt": "2026-12-02T00:29:31.974Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5a1992e2817822de",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1011, Ed. 1956 : Beggingen (1956)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991034772509705501/HierarchyTree?recordID=991034772509705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:30:39.471Z",
+      "lastCheckedAt": "2026-12-02T00:30:39.471Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
