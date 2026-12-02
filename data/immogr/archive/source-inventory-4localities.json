@@ -83247,10 +83247,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/search?lang=en&q=chur&f:journal=neb-001",
       "period": "Discovered as a linked public archive/document from Nebelspalter : das Humor- und Satire-Magazin 12’086",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=neb-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=neb-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T05:47:38.800Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:journal=neb-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T05:47:38.800Z"
     },
     {
       "recordId": "src-6a1605060af2f835",
@@ -177612,7 +177617,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T05:47:24.005Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T05:47:38.800Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
