@@ -47306,10 +47306,15 @@
       "title": "Nachdiplomstudiums an der Swiss School of Tourism and Hospitality (SSTH) in Passugg . Er plant seinen... eröffnen, alles andere lässt mich in China auf der Stel",
       "url": "https://www.e-periodica.ch/view/htr-005/2012/0/1585",
       "period": "Discovered as a linked public archive/document from HTR Hotel-Revue 33",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:journal=htr-005"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:journal=htr-005",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:53:27.612Z",
+      "finalUrl": "https://www.e-periodica.ch/view/htr-005/2012/0/1585",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:53:27.612Z"
     },
     {
       "recordId": "src-7b55c2958019aeb1",
@@ -182757,7 +182762,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T10:53:09.910Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T10:53:27.612Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

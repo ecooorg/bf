@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T10:53:09.910Z",
+  "generatedAt": "2026-12-02T10:53:27.612Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -772,8 +772,8 @@
     "passugg": {
       "queue": {
         "total": 3599,
-        "pending": 84,
-        "captured": 97,
+        "pending": 83,
+        "captured": 98,
         "metadata_only": 9,
         "manual_review": 3409,
         "error": 0,
@@ -853,8 +853,8 @@
           "total": 1
         },
         "e_periodica_discovery": {
-          "pending": 84,
-          "captured": 70,
+          "pending": 83,
+          "captured": 71,
           "metadata_only": 0,
           "manual_review": 2948,
           "error": 0,
@@ -952,7 +952,7 @@
           "total": 1
         }
       },
-      "documents": 109,
+      "documents": 110,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {
