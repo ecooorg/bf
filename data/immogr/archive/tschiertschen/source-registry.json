@@ -4579,6 +4579,18 @@
       "lastCheckedAt": "2026-12-02T01:44:29.675Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-93fc9b0039692f1f",
+      "localityId": "tschiertschen",
+      "name": "Mooser, Anton 4",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Mooser,%20Anton&f:journal=bmb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T01:45:14.280Z",
+      "lastCheckedAt": "2026-12-02T01:45:14.280Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
