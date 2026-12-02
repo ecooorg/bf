@@ -2495,6 +2495,18 @@
       "lastCheckedAt": "2026-12-02T00:30:18.480Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7d6710e5b04077cd",
+      "localityId": "passugg",
+      "name": "A : Hotels im Ausland (1900-1990)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432973905501/HierarchyTree?recordID=991170432973905501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:30:59.274Z",
+      "lastCheckedAt": "2026-12-02T00:30:59.274Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
