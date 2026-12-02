@@ -7427,6 +7427,18 @@
       "lastCheckedAt": "2026-12-02T08:23:15.055Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9ff448cc0112b442",
+      "localityId": "passugg",
+      "name": "ZeitBild Nouveau Dernier ajout 29.06.2026 1969-1994",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/zbi-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:24:25.856Z",
+      "lastCheckedAt": "2026-12-02T08:24:25.856Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

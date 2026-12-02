@@ -29381,10 +29381,15 @@
       "title": "ZeitBild Nouveau Dernier ajout 29.06.2026 1969-1994",
       "url": "https://www.e-periodica.ch/journals/zbi-002",
       "period": "Discovered as a linked public archive/document from Français",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=fr"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=fr",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:24:25.856Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/zbi-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:24:25.856Z"
     },
     {
       "recordId": "src-7bf9a043fd540073",
@@ -210510,6 +210515,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&page=11"
+    },
+    {
+      "recordId": "src-bf17dbfd3abf1ce2",
+      "sourceId": "src-bf17dbfd3abf1ce2",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/zbi-002?lang=de",
+      "period": "Discovered as a linked public archive/document from ZeitBild Nouveau Dernier ajout 29.06.2026 1969-1994",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/zbi-002"
+    },
+    {
+      "recordId": "src-0e303e0f499b7ffc",
+      "sourceId": "src-0e303e0f499b7ffc",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/zbi-002?lang=fr",
+      "period": "Discovered as a linked public archive/document from ZeitBild Nouveau Dernier ajout 29.06.2026 1969-1994",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/zbi-002"
+    },
+    {
+      "recordId": "src-d3a82726872c3580",
+      "sourceId": "src-d3a82726872c3580",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/zbi-002?lang=en",
+      "period": "Discovered as a linked public archive/document from ZeitBild Nouveau Dernier ajout 29.06.2026 1969-1994",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/zbi-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -210530,7 +210574,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:24:07.253Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:24:25.856Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
