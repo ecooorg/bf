@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-d5a53d69e6be2676",
+      "localityId": "rhazuns",
+      "name": "Official municipality portal: Rhäzüns",
+      "canonicalUrl": "https://www.rhaezuens.ch/",
+      "canonicalDomain": "www.rhaezuens.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:39:08.200Z",
+      "lastCheckedAt": "2026-12-02T16:39:08.200Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
