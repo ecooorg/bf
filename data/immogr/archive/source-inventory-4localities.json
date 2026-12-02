@@ -13324,56 +13324,23 @@
       "sourceType": "public_catalogue_record"
     },
     {
-      "recordId": "src-858a453787bcb946",
-      "locality": "rodels",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Rodels: Erinnerungen an Fürstenau",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/29",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rodels%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-d6baf2c928be7613",
-      "locality": "rodels",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Rodels: /view/bjb-002/1989/31/30",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/30",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rodels%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-efb2d91e05da8f29",
-      "locality": "rodels",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Rodels: /view/bjb-002/1989/31/40",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/40",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rodels%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-686cb77862f816e2",
       "locality": "rodels",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Rodels: Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] 2011 5 Pläne auf 1 Blatt 1:12 500 ; E 9°21'-E 9°28'/N 46°50'-N 46°40' Zürich, ZB, Kartensammlung , 16 Jh 09: 46",
       "url": "https://swisscollections.ch/Record/991037386339705501?sid=268734189",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rodels%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-686cb77862f816e2",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T20:29:06.921Z",
+      "finalUrl": "https://swisscollections.ch/Record/991037386339705501?sid=268734189",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T20:29:06.921Z"
     },
     {
       "recordId": "src-14a00854b995fa40",
@@ -13381,19 +13348,6 @@
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Rodels: Notariatsprotokoll von Peter Raschèr (Petrus Rasinus) Raschèr, Peter 1569 - 1578; enthält Streudaten: 1595 Dokument=Item=Pièce Zürich, ZB, Handschriftenabteilung , Ms Z IV 306 ( 1 Arbeitstag Bestellfrist )",
       "url": "https://swisscollections.ch/Record/ZBCc359585f47034e0ab947d00c43a63cc6?sid=268734189",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rodels%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-302708077a0673b5",
-      "locality": "rodels",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Rodels: Rahn, Johann Rudolf (1841-1912) : Nachlass 1853 - 1911 Bestand=Fonds Zürich, ZB, Graphische Sammlung , Rahn ( 1 Arbeitstag Bestellfrist )",
-      "url": "https://swisscollections.ch/Record/ZBCec08048bd706473192dbceaf0eda255d?sid=268734189",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
@@ -13427,8 +13381,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "pratval",
-  "lastCollectionAt": "2026-12-02T20:25:49.537Z",
+  "collectionCursorLocality": "rodels",
+  "lastCollectionAt": "2026-12-02T20:29:06.921Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
