@@ -19,7 +19,7 @@ export function auditArchive(repoRoot=root){
  const manualUploadCounts={};
  const manualDir=path.join(archive,'manual_uploads');
  const manualFiles=fs.existsSync(manualDir)?fs.readdirSync(manualDir).filter(name=>/\\.pdf$/i.test(name)):[];
- const normalizeTokenText=value=>' '+String(value||'').normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()+' ';
+ const normalizeTokenText=value=>' '+String(value||'').toLowerCase().replaceAll('ä','a').replaceAll('ö','o').replaceAll('ü','u').replaceAll('é','e').replaceAll('è','e').replaceAll('ê','e').replaceAll('ô','o').replaceAll('à','a').replaceAll('ç','c').replace(/[^a-z0-9]+/g,' ').trim()+' ';
  for(const loc of targets){
   const aliases=[loc.id,loc.canonicalName,...(loc.aliases||[])].filter(Boolean).map(normalizeTokenText);
   manualUploadCounts[loc.id]=manualFiles.filter(name=>{const normalized=normalizeTokenText(name);return aliases.some(alias=>normalized.includes(alias));}).length;
