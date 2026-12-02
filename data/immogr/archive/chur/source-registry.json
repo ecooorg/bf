@@ -4643,6 +4643,18 @@
       "lastCheckedAt": "2026-12-02T04:48:42.277Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-46a3a38578ed1e2d",
+      "localityId": "chur",
+      "name": "Foto Gross Staatsarchiv Appenzell Ausserrhoden 1925–1960",
+      "canonicalUrl": "https://foto-ch.ch/fonds/detail/2439",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T04:49:36.683Z",
+      "lastCheckedAt": "2026-12-02T04:49:36.683Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
