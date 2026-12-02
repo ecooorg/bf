@@ -4427,6 +4427,18 @@
       "lastCheckedAt": "2026-12-02T04:12:20.272Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c8a5381f6dba8d41",
+      "localityId": "chur",
+      "name": "1 : Generalversammlung (1978-2005)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522818005501/HierarchyTree?recordID=991170522818005501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T04:13:12.673Z",
+      "lastCheckedAt": "2026-12-02T04:13:12.673Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
