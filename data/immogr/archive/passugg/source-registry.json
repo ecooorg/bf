@@ -5519,6 +5519,18 @@
       "lastCheckedAt": "2026-12-02T04:21:58.773Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fbb4e29253cd8351",
+      "localityId": "passugg",
+      "name": "Gesundheitsnachrichten / A. Vogel 43",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:journal=vgn-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:23:13.776Z",
+      "lastCheckedAt": "2026-12-02T04:23:13.776Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
