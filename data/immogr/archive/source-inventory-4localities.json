@@ -81722,10 +81722,10 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Public domain",
       "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-02T05:44:39.008Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-02T05:55:38.408Z",
       "lastError": "Invalid PDF structure.",
-      "nextAttemptAt": "2026-12-02T05:49:39.610Z",
+      "nextAttemptAt": "2026-12-02T06:05:38.704Z",
       "failureClass": "transient"
     },
     {
@@ -179423,7 +179423,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T05:55:25.210Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T05:55:38.408Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
