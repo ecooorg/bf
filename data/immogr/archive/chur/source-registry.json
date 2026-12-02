@@ -6491,6 +6491,18 @@
       "lastCheckedAt": "2026-12-02T09:28:48.217Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2bee794c3f24fac1",
+      "localityId": "chur",
+      "name": "Werbung 28",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:30:10.333Z",
+      "lastCheckedAt": "2026-12-02T09:30:10.333Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

@@ -93943,10 +93943,15 @@
       "title": "Werbung 28",
       "url": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom",
       "period": "Discovered as a linked public archive/document from Federation of Swiss Societies in the United Kingdom 12’444",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:30:10.333Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:30:10.333Z"
     },
     {
       "recordId": "src-508895c5079b31b0",
@@ -223492,6 +223497,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/journals/aid-001?lang=fr"
+    },
+    {
+      "recordId": "src-6d009ea8c533ba66",
+      "sourceId": "src-6d009ea8c533ba66",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Advertising&q=chur&f:editor=Federation+of+Swiss+Societies+in+the+United+Kingdom&lang=de",
+      "period": "Discovered as a linked public archive/document from Werbung 28",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
+    },
+    {
+      "recordId": "src-bdbca883a77b3c44",
+      "sourceId": "src-bdbca883a77b3c44",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Advertising&q=chur&f:editor=Federation+of+Swiss+Societies+in+the+United+Kingdom&lang=fr",
+      "period": "Discovered as a linked public archive/document from Werbung 28",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
+    },
+    {
+      "recordId": "src-18b44248b7c96b9f",
+      "sourceId": "src-18b44248b7c96b9f",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Advertising&q=chur&f:editor=Federation+of+Swiss+Societies+in+the+United+Kingdom&lang=en",
+      "period": "Discovered as a linked public archive/document from Werbung 28",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
+    },
+    {
+      "recordId": "src-b8deecccd0965a71",
+      "sourceId": "src-b8deecccd0965a71",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 28",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:topic=social%20sciences&f:type=Advertising&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom",
+      "period": "Discovered as a linked public archive/document from Werbung 28",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
+    },
+    {
+      "recordId": "src-04cf0f344a4c484e",
+      "sourceId": "src-04cf0f344a4c484e",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "2",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom&page=2",
+      "period": "Discovered as a linked public archive/document from Werbung 28",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
+    },
+    {
+      "recordId": "src-cc977869f8dca855",
+      "sourceId": "src-cc977869f8dca855",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "3",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom&page=3",
+      "period": "Discovered as a linked public archive/document from Werbung 28",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -223512,7 +223595,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T09:29:54.418Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T09:30:10.333Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
