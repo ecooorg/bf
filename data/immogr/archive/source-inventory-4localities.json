@@ -10633,11 +10633,16 @@
       "title": "Wayback snapshot candidate for Domat/Ems: /_docn/4078495/Willkommenbroschuere_DomatEms_2022.pdf",
       "url": "https://web.archive.org/web/20230531004105id_/https://www.domat-ems.ch/_docn/4078495/Willkommenbroschuere_DomatEms_2022.pdf",
       "period": "Wayback CDX capture 2023",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.domat-ems.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T17:22:34.367Z",
+      "lastError": "Invalid PDF structure.",
+      "nextAttemptAt": "2026-12-02T17:27:36.766Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-ff818601567b7d03",
@@ -11616,8 +11621,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "churwalden",
-  "lastCollectionAt": "2026-12-02T17:22:29.662Z",
+  "collectionCursorLocality": "domat-ems",
+  "lastCollectionAt": "2026-12-02T17:22:34.367Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
