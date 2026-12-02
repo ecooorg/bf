@@ -70,9 +70,9 @@ test('ImmoGR foreground button is bound only to the checked-in locality archive'
   assert.match(app, /data-testid="start-immogr"/);
   assert.match(main, /path === '\/immogr'/);
   assert.match(page, /data-testid="immogr-source-first-search"/);
-  assert.match(page, /Новый поиск/);
+  assert.match(page, /Запустить поиск/);
   assert.match(page, /fetch\('\/api\/immogr\/search'/);
-  assert.match(page, /immogr-archive-coverage/);
+  assert.match(page, /immogr-candidate-cards/);
   assert.match(server, /registerImmoGRRoutes\(app,/);
   assert.doesNotMatch(server, /runImmoGRProviderSearch/);
   assert.match(engine, /searchLocalityArchive\(localityId, query\)/);
@@ -141,12 +141,16 @@ test('ImmoGR instructions enforce the direct-to-owner historical rental prospect
 });
 
 
-test('ImmoGR exposes archive coverage and evidence-backed property cards only', () => {
+test('ImmoGR shows only locality selection, search action and rental-register-style property cards', () => {
   const immo = read('src/ImmoGR.tsx');
-  assert.match(immo, /data-testid="immogr-archive-status"/);
-  assert.match(immo, /data-testid="immogr-archive-coverage"/);
+  assert.match(immo, /Выбрать населённый пункт/);
+  assert.match(immo, /Запустить поиск/);
   assert.match(immo, /data-testid="immogr-candidate-cards"/);
-  assert.match(immo, /Публичные контакты/);
+  for (const label of ['Адрес:', 'Владелец:', 'Контакты:', 'Характеристики:', 'Цена \/ тариф:', 'Источники:']) assert.ok(immo.includes(label), label);
+  assert.match(immo, /#0b5394/);
+  assert.match(immo, /#cc0000/);
+  assert.match(immo, /href=\{source\.url\}/);
+  assert.doesNotMatch(immo, /immogr-archive-status|immogr-archive-coverage|immogr-archive-documents|Каталог жилых объектов|История сдачи/);
   assert.doesNotMatch(immo, /data-testid="immogr-prospect-filter"/);
   assert.doesNotMatch(immo, /data-testid="immogr-property-prospect"/);
 });
