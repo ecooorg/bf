@@ -371,11 +371,11 @@ Order: WP0 → (WP1 ‖ WP2) → WP3 → WP4 → WP5 → WP6; WP7 only on eviden
 - Added request, generation, rotation, search-degradation and HTTP response lifecycle diagnostic events.
 - HTTP response completion is not treated as proof of client rendering; client render/user-visible success remains `NOT_OBSERVED` pending a client acknowledgement.
 - Full Core CI, typecheck, production build, browser E2E, live provider/file tests and deployment remain `NOT_RUN`.
-- Evidence and verification limits: `TECHNICAL_REPORT.md` — P126.3.
+- Evidence and verification limits: `CHANGELOG.md` — P126.3.
 
 ### P126.2 — SEARCH DECOUPLING
 
-- Status: implementation added in patch 126.2; automated verification status is recorded in `TECHNICAL_REPORT.md`.
+- Status: implementation added in patch 126.2; automated verification status is recorded in `CHANGELOG.md`.
 - Search is an optional bounded side operation on the Simple direct route. Explicit search and configured automatic freshness candidates can trigger it; successful evidence is passed to Gemini, while failure/timeout/disabled states are disclosed without blocking generation.
 - Production packaging copies `config/source-policy.json` to `dist-server/config/source-policy.json`.
 - Live provider behaviour, hosted CI and deployed user outcome remain `NOT_RUN` until independently observed.
@@ -386,7 +386,7 @@ Order: WP0 → (WP1 ‖ WP2) → WP3 → WP4 → WP5 → WP6; WP7 only on eviden
 - Simple route uses a dedicated direct handler path, short system instruction, natural conversation history, existing attachment processing, Gemini model order and shared Gemini key pool.
 - The legacy intelligence pipeline is bypassed for ordinary Simple turns. Expert and distress/SafetyBox turns remain on their existing path.
 - Existing response envelope is preserved. P126.2 search decoupling is recorded separately above; P126.3 reliability validation/diagnostics and P126.4 30-scenario user-level comparison remain open.
-- Evidence and verification limits: `TECHNICAL_REPORT.md` — P126.1.
+- Evidence and verification limits: `CHANGELOG.md` — P126.1.
 
 ### P124.17 — Direct Gemini pass-through
 
@@ -394,12 +394,12 @@ The Conversational route now defaults to a single direct Gemini text call. Searc
 
 ## Project Mode recovery programme (owner request, 2026-11-06)
 
-Four sequential patches are tracked; implementation state is authoritative in `TECHNICAL_REPORT.md`, requirements and acceptance are in `TECHNICAL_SPECIFICATION.md`.
+Four sequential patches are tracked; implementation state is authoritative in `CHANGELOG.md`, requirements and acceptance are in `TECHNICAL_SPECIFICATION.md`.
 
 - **P127.5 — Build Reliability:** validator path normalization, explicit static-site execution contract, and regression coverage. Implemented in patch archive; full verification status remains separately recorded.
 - **P127.6 — Project Continuation:** continue an existing project from immutable source/version context with bounded text-source ingestion. Implemented in patch archive; binary-source continuation remains limited.
 - **P127.7 — Project Workspace:** project-scoped immutable-version inventory, version-specific downloads, artifact integrity inspection, and ZIP entry listing. Implemented; verification pending.
-- **P127.8 — Recovery and Acceptance:** atomic stale-job leasing across server replicas; recovery tests; preserve Project Mode route/UI boundaries; verify project-scoped versioned artifact downloads. IMPLEMENTED; automated verification pending where dependencies/runtime are unavailable. Browser E2E and live DB recovery remain NOT_RUN. Acceptance status: see `TECHNICAL_REPORT.md` (P127.8a).
+- **P127.8 — Recovery and Acceptance:** atomic stale-job leasing across server replicas; recovery tests; preserve Project Mode route/UI boundaries; verify project-scoped versioned artifact downloads. IMPLEMENTED; automated verification pending where dependencies/runtime are unavailable. Browser E2E and live DB recovery remain NOT_RUN. Acceptance status: see `CHANGELOG.md` (P127.8a).
 
 All four patches are Project Mode-only. Simple and Expert prompts, routes, model selection, response behavior, and interfaces are protected by regression tests.
 
@@ -426,14 +426,14 @@ Detail: historical cycle notes (consolidated); decisions: `docs/DECISIONS.md` D-
 - Status (P125.6): active CI = Core CI + Answer Quality (+ Dependabot/CodeQL platform); retired product workflows documented; live production dialogue `NOT_RUN` until release patch equals 125.6 and Navigator confirms user outcome.
 - Status (P125.3): WP3 step-1 audit + search routing/grounding (items 1, 2, 5, 6, 7); WP2 group B applied (P125.2); IANA/EUR-Lex deferred.
 - Status (P125.2, documentation and data): WP3 scope extended with search routing and answer grounding (historical cycle notes (consolidated), section 4); WP2 group B now applied by default, IANA and EUR-Lex reconciliation `OPEN`; live `NOT_RUN`.
-- Status: WP1 and WP2 implemented in P125.1 with the limits recorded in `TECHNICAL_REPORT.md`; C125 code path through P125.5; production user-outcome evidence `NOT_RUN` until release equals 125.5. Earlier status (P124.40): all `OPEN`.
+- Status: WP1 and WP2 implemented in P125.1 with the limits recorded in `CHANGELOG.md`; C125 code path through P125.5; production user-outcome evidence `NOT_RUN` until release equals 125.5. Earlier status (P124.40): all `OPEN`.
 
 ## P124.35 — Universal follow-up context and evidence relevance (2026-11-03)
 
 - [x] Cross-domain follow-up resolution using the immediately preceding user task; deterministic fallback preserves the resolved query when the planner provider is unavailable.
 - [x] Query/topic/place relevance validation; numeric evidence is required only for requests whose content requires numeric/time/measurement data.
 - [x] Cross-domain regression corpus integrated into `test:core`; tests cover context retention, topic-switch isolation, provider/planner failure, personal-data exclusion and non-numeric factual evidence.
-- [ ] Hosted CI, normal typecheck/build, live provider acceptance and deployed user-level outcomes remain `NOT_RUN`/`BLOCKED` as recorded in `TECHNICAL_REPORT.md`.
+- [ ] Hosted CI, normal typecheck/build, live provider acceptance and deployed user-level outcomes remain `NOT_RUN`/`BLOCKED` as recorded in `CHANGELOG.md`.
 
 ## P124.22 — Web-search live-data remediation programme (owner-approved scope, 2026-11-03)
 
@@ -593,7 +593,7 @@ C123 is superseded as the active development cycle. Its implementation history a
 | expert-verify | Green including browser e2e after spawn PATH fixes |
 | UX | Stage readiness + synthesis quality panel |
 
-**Detail:** historical cycle notes (consolidated) §E, `CHANGELOG.md` P122.*, `TECHNICAL_REPORT.md`.
+**Detail:** historical cycle notes (consolidated) §E, `CHANGELOG.md` P122.*, `CHANGELOG.md`.
 
 ### Patch sequence (historical)
 
@@ -650,7 +650,7 @@ Required work sequence:
 
 ## Current documentation and session model
 
-Canonical governance and the mandatory session-start protocol live in `AGENTS.md`. Product requirements live in `TECHNICAL_SPECIFICATION.md`; this file owns the ordered programme plan, dependencies, completed stages, and current priorities; `TECHNICAL_REPORT.md` records factual state and evidence. `CHANGELOG.md` records patch history.
+Canonical governance and the mandatory session-start protocol live in `AGENTS.md`. Product requirements live in `TECHNICAL_SPECIFICATION.md`; this file owns the ordered programme plan, dependencies, completed stages, and current priorities; `CHANGELOG.md` records factual state and evidence. `CHANGELOG.md` records patch history.
 
 There is no persistent `NEXT_PATCH.md` and no pre-written assignment that the next session should blindly execute. At the beginning of every session, the assistant must reconstruct current state, verify material prior claims, trace open mandatory obligations, and independently formulate a task for that session according to `AGENTS.md`. This roadmap informs that choice but does not replace it.
 
@@ -674,7 +674,7 @@ Older note (superseded for the dual-path UI claim): reconstructed sources previo
 
 ## Roadmap and history rules
 
-Keep completed phases and their historical descriptions. Add new status at the top or in the relevant current section; add new historical events at the top of `CHANGELOG.md` and `TECHNICAL_REPORT.md`. Never erase prior milestones or rewrite historical evidence to make the current plan look cleaner. Older phase text may mention retired task/handoff documents; those mentions are historical, not a request to recreate them.
+Keep completed phases and their historical descriptions. Add new status at the top or in the relevant current section; add new historical events at the top of `CHANGELOG.md` and `CHANGELOG.md`. Never erase prior milestones or rewrite historical evidence to make the current plan look cleaner. Older phase text may mention retired task/handoff documents; those mentions are historical, not a request to recreate them.
 
 ---
 
