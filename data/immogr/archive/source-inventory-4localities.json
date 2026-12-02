@@ -13502,6 +13502,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Sils%20im%20Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3dfac743770a2732",
+      "locality": "st-peter",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for St. Peter: Unsere Hilfswerke",
+      "url": "https://www.e-periodica.ch/view/ims-004/1946/83/26",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=St.%20Peter%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-ef47487d86daebbb",
+      "locality": "st-peter",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for St. Peter: /view/ims-004/1946/83/27",
+      "url": "https://www.e-periodica.ch/view/ims-004/1946/83/27",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=St.%20Peter%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-175376758a486809",
+      "locality": "st-peter",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for St. Peter: /view/ims-004/1946/83/28",
+      "url": "https://www.e-periodica.ch/view/ims-004/1946/83/28",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=St.%20Peter%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c7d24326462c1197",
+      "locality": "st-peter",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for St. Peter: Blum, Robert (1900-1994) : Nachlass Blum, Robert ca. 1900 - 1994 Bestand=Fonds Zürich, ZB, Musikabteilung , Mus NL 8 ( 1 Arbeitstag Bestellfrist )",
+      "url": "https://swisscollections.ch/Record/ZBC5f13e1bb09d743779c72b8b86bbaa019?sid=268735138",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=St.%20Peter%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-fe8497860db25148",
+      "locality": "st-peter",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for St. Peter: Roth-Dalbert, Anny (1900-2004) : Nachlass Roth-Dalbert, Anny ca. 1900 - 2004 Bestand=Fonds Zürich, ZB, Musikabteilung , Mus NL 138 ( 1 Arbeitstag Bestellfrist )",
+      "url": "https://swisscollections.ch/Record/ZBC665c8b2e7bc54dff97162d315f5826e5?sid=268735138",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=St.%20Peter%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-fbaf5e903e86db39",
+      "locality": "st-peter",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for St. Peter: Hartl, Franz (1913-2003) : Nachlass Hartl, Franz ca. 1913 - 2003 Bestand=Fonds Zürich, ZB, Musikabteilung , Mus NL 127 ( 7 Arbeitstage Bestellfrist )",
+      "url": "https://swisscollections.ch/Record/ZBCe85786e2fe414fcda47e260994ffc276?sid=268735138",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=St.%20Peter%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15173,15 +15251,15 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T18:14:56.677Z",
-      "leadsAdded": 18,
+      "lastProbedAt": "2026-12-02T20:49:43.105Z",
+      "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "http_503",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
-        "internet_archive": "leads_added",
-        "openalex": "http_401"
+        "internet_archive": "no_local_matches",
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
@@ -15191,14 +15269,15 @@
         ],
         [
           "openalex",
-          "http_401"
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T20:49:43.105Z"
     },
     {
       "locality": "summaprada",
@@ -15318,7 +15397,7 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "sils-im-domleschg",
-  "lastDiscoveryAt": "2026-12-02T20:46:30.784Z",
+  "discoveryCursorLocality": "st-peter",
+  "lastDiscoveryAt": "2026-12-02T20:49:43.105Z",
   "propertyProcessingCursorLocality": "haldenstein"
 }
