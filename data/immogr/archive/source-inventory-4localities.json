@@ -25616,10 +25616,15 @@
       "title": "Bl. 1032, Ed. 1978 : Diessenhofen (1980)",
       "url": "https://swisscollections.ch/Record/991012139519705501/HierarchyTree?recordID=991012139519705501",
       "period": "Discovered as a linked public archive/document from Arosa [1975?] 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&#039;56&quot; ; winkeltreue schiefachsige Zylinderproje",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991006041939705501?sid=268671152"
+      "discoveredFrom": "https://swisscollections.ch/Record/991006041939705501?sid=268671152",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:12:12.271Z",
+      "finalUrl": "https://swisscollections.ch/Record/991012139519705501/HierarchyTree?recordID=991012139519705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:12:12.271Z"
     },
     {
       "recordId": "src-3d0d430baa9d30fd",
@@ -77198,6 +77203,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991047580919705501/HierarchyTree?recordID=991047580919705501"
+    },
+    {
+      "recordId": "src-343b85c909215dda",
+      "sourceId": "src-343b85c909215dda",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Diessenhofen",
+      "url": "https://swisscollections.ch/Record/991012139519705501",
+      "period": "Discovered as a linked public archive/document from Bl. 1032, Ed. 1978 : Diessenhofen (1980)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991012139519705501/HierarchyTree?recordID=991012139519705501"
+    },
+    {
+      "recordId": "src-1553d794c1a1b223",
+      "sourceId": "src-1553d794c1a1b223",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991012139519705501/https&",
+      "period": "Discovered as a linked public archive/document from Bl. 1032, Ed. 1978 : Diessenhofen (1980)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991012139519705501/HierarchyTree?recordID=991012139519705501"
+    },
+    {
+      "recordId": "src-32c058e0583b52fc",
+      "sourceId": "src-32c058e0583b52fc",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991012139519705501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1032, Ed. 1978 : Diessenhofen (1980)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991012139519705501/HierarchyTree?recordID=991012139519705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -77218,7 +77262,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T01:12:00.673Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T01:12:12.271Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
