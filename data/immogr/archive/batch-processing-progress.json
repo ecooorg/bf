@@ -11,7 +11,7 @@
     "araschgen",
     "bonaduz"
   ],
-  "currentLocality": null,
+  "currentLocality": "churwalden",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -76,5 +76,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:23:57.149Z"
+  "updatedAt": "2026-12-02T21:23:58.518Z"
 }
