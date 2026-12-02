@@ -25449,10 +25449,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/search?f:type=AssociationNews&lang=en&q=chur",
       "period": "Discovered as a linked public archive/document from Vereinsnachrichten 6’997",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:28:49.184Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:28:49.184Z"
     },
     {
       "recordId": "src-958c367470ce4b4f",
@@ -112946,7 +112951,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T02:28:37.571Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T02:28:49.184Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
