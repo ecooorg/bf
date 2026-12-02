@@ -3659,6 +3659,18 @@
       "lastCheckedAt": "2026-12-02T03:02:26.671Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b0d5abfbceff85cc",
+      "localityId": "chur",
+      "name": "Nachruf 281",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Obituary&f:journal=swo-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:03:21.480Z",
+      "lastCheckedAt": "2026-12-02T03:03:21.480Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
