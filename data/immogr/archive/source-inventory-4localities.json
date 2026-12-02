@@ -11571,11 +11571,17 @@
       "title": "SwissCollections record for Thusis: Thusis, Cant. Graubünden [..]ttker dess. ; C. Huber sc. 1860 1 Druckgraphik Zürich, ZB, Graphische Sammlung , Thusis I, 7",
       "url": "https://swisscollections.ch/Record/991050121969705501?sid=268726200",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Thusis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-f0e6478e6f2a743f",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:30:19.164Z",
+      "finalUrl": "https://swisscollections.ch/Record/991050121969705501?sid=268726200",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:30:19.164Z"
     },
     {
       "recordId": "src-d43e39c2c737853a",
@@ -11759,8 +11765,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-02T17:30:13.763Z",
+  "collectionCursorLocality": "thusis",
+  "lastCollectionAt": "2026-12-02T17:30:19.164Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
