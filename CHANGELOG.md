@@ -1,3 +1,16 @@
+## 2026-12-02 — P132.38 — respect locality-scoped archive context when extracting historic entries
+
+### Change record
+
+Fix historical directory extraction incorrectly treating a locality-specific archive as a regional catalogue when its entries list contact addresses outside the locality. The selected locality context is now taken from the document title, publisher, URL and opening text; locality-scoped catalogues no longer lose valid property entries solely because owners live elsewhere. Bump parser version to reprocess prior checkpoints.
+
+### Technical record
+
+- **Parser:** Replace fragile locality inference across the full document and seasonal-title heuristic with explicit locality context from document metadata and opening text. Regional catalogues without locality context still require per-entry locality evidence.
+- **Reprocessing:** Parser version 4 forces all existing archive documents to be reconsidered once; unchanged documents are skipped on subsequent runs.
+- **TEST:** Add a real archive regression that reads the committed Tschiertschen 2015 directory and asserts extraction of at least 25 independent entries, plus OCR-style numbered-entry fixture.
+- **VERIFY:** Dedicated ImmoGR Actions workflow and Render production deploy to be checked.
+
 ## 2026-12-02 — P132.37 — improve historical directory extraction and add autonomous ImmoGR verification
 
 ### Change record
