@@ -26885,10 +26885,15 @@
       "title": "Bl. 1034 : Kreuzlingen (1957-2016)",
       "url": "https://swisscollections.ch/Record/991173060800405501/HierarchyTree?recordID=991173060800405501",
       "period": "Discovered as a linked public archive/document from Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz 2024 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&#039;56&q",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991171889617505501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991171889617505501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:11:22.572Z",
+      "finalUrl": "https://swisscollections.ch/Record/991173060800405501/HierarchyTree?recordID=991173060800405501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:11:22.572Z"
     },
     {
       "recordId": "src-6e10cfb32d621997",
@@ -76926,6 +76931,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-2a4de48847bf524b",
+      "sourceId": "src-2a4de48847bf524b",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Kreuzlingen",
+      "url": "https://swisscollections.ch/Record/991173060800405501",
+      "period": "Discovered as a linked public archive/document from Bl. 1034 : Kreuzlingen (1957-2016)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991173060800405501/HierarchyTree?recordID=991173060800405501"
+    },
+    {
+      "recordId": "src-9c042684b0cb561e",
+      "sourceId": "src-9c042684b0cb561e",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991173060800405501/https&",
+      "period": "Discovered as a linked public archive/document from Bl. 1034 : Kreuzlingen (1957-2016)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991173060800405501/HierarchyTree?recordID=991173060800405501"
+    },
+    {
+      "recordId": "src-bfca0ac127d7f0fb",
+      "sourceId": "src-bfca0ac127d7f0fb",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991173060800405501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1034 : Kreuzlingen (1957-2016)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991173060800405501/HierarchyTree?recordID=991173060800405501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -76946,7 +76990,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:11:15.273Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:11:22.572Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
