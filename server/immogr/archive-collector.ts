@@ -52,7 +52,7 @@ function archiveUrlEvidence(value:any):string {
   try { const url=new URL(raw); return url.hostname+' '+url.pathname; } catch { return raw; }
 }
 export function isArchiveSearchListingUrl(value:any):boolean {
-  try { const url=new URL(String(value||'')); return /\/search\/?$/i.test(url.pathname); } catch { return false; }
+  try { const url=new URL(String(value||'')); const pathname=url.pathname.toLowerCase(); return pathname==='/search'||pathname.endsWith('/search')||pathname.endsWith('/search/'); } catch { return false; }
 }
 export function isRelevantArchiveLead(lead:Lead):boolean {
   const locality=String(lead.locality||'');
