@@ -79055,10 +79055,15 @@
       "title": "Ansichtskarten (Chur) .st0 { fill-rule: evenodd; clip-rule: evenodd; } Jean Gaberell, Lienhard &amp; Salzborn, Wehrli AG, Max Künzli, Domenic Mischol, Jules Gei",
       "url": "https://foto-ch.ch/fonds/detail/4275",
       "period": "Discovered as a linked public archive/document from Stadtarchiv Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350"
+      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:41:24.278Z",
+      "finalUrl": "https://foto-ch.ch/fonds/detail/4275",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:41:24.278Z"
     },
     {
       "recordId": "src-0782e5415aaaadd7",
@@ -160459,7 +160464,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T04:41:09.477Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T04:41:24.278Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

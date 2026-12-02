@@ -4547,6 +4547,18 @@
       "lastCheckedAt": "2026-12-02T04:40:28.175Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f84704d303a1a88e",
+      "localityId": "chur",
+      "name": "Ansichtskarten (Chur) .st0 { fill-rule: evenodd; clip-rule: evenodd; } Jean Gaberell, Lienhard &amp; Salzborn, Wehrli AG, Max Künzli, Domenic Mischol, Jules Gei",
+      "canonicalUrl": "https://foto-ch.ch/fonds/detail/4275",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T04:41:24.278Z",
+      "lastCheckedAt": "2026-12-02T04:41:24.278Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
