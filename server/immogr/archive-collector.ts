@@ -565,8 +565,12 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     }
     const registryBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{"sources":[]}');
     const rowsBefore=Array.isArray(registryBefore)?registryBefore:(registryBefore.sources||[]);
-    const removedSearchSources=rowsBefore.filter((row:any)=>isArchiveSearchListingUrl(row.canonicalUrl||row.url)).length;
-    if(added||updated||deduplicated||removedDocs.length||removedSearchSources){
+    const removedSearchSources=rowsBefore.filter((row:any)=>isArchiveSearchListingUrl(row.canonicalUrl||row.url)||isOutsideArchivePeriod(locality.id,[row.title,row.period,archiveUrlEvidence(row.canonicalUrl||row.url)].join(' '))).length;
+    const manifestBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/manifest.json')||'{}');
+    const expectedOwnerSources=manualDocs.filter((doc:any)=>doc.sourceFamily==='owner_supplied_public_exports').length;
+    const currentOwnerFamily=(manifestBefore.sourceFamilies||[]).find((family:any)=>family.id==='owner_supplied_public_exports');
+    const needsManifestRefresh=Number(manifestBefore.totals?.sources??-1)!==rowsBefore.length-removedSearchSources+manualDocs.length||Number(manifestBefore.totals?.documents??-1)!==docs.length||Number(manifestBefore.totals?.propertyRecords??-1)!==byId.size||Number(manifestBefore.processing?.manualDocuments??-1)!==manualDocs.length||Number(currentOwnerFamily?.sourceCount||0)!==expectedOwnerSources;
+    if(added||updated||deduplicated||removedDocs.length||removedSearchSources||needsManifestRefresh){
       const rows=rowsBefore;
       const removedIds=new Set(removedDocs.map((doc:any)=>String(doc.sourceId||'')));
       const retainedIds=new Set(docs.map((doc:any)=>String(doc.sourceId||'')));
@@ -578,11 +582,11 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
       for(const doc of removedDocs){const path=String(doc.textPath||'');if(path&&!retainedPaths.has(path))updates[path]=null;}
       const finalProperties=[...byId.values()].sort((a:any,b:any)=>String(a.displayName).localeCompare(String(b.displayName),'de-CH'));
       updates[base+'/properties.jsonl']=jsonl(finalProperties);
-      const manifest=JSON.parse(await readExistingBlobFromTree(entries,base+'/manifest.json')||'{}');
+      const manifest=manifestBefore;
       const registryForManifest=JSON.parse(String(updates[base+'/source-registry.json']||await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{\"sources\":[]}'));
       const sourceRowsForManifest=Array.isArray(registryForManifest)?registryForManifest:(registryForManifest.sources||[]);
       manifest.totals={...(manifest.totals||{}),sources:sourceRowsForManifest.length+manualDocs.length,documents:docs.length,pages:docs.reduce((n:number,d:any)=>n+Number(d.pageCount||0),0),propertyRecords:finalProperties.length};
-      manifest.sourceFamilies=(manifest.sourceFamilies||[]).map((family:any)=>({...family,sourceCount:sourceRowsForManifest.filter((row:any)=>row.sourceFamily===family.id).length+manualDocs.filter((doc:any)=>doc.sourceFamily===family.id).length,documentCount:docs.filter((doc:any)=>doc.sourceFamily===family.id).length+manualDocs.filter((doc:any)=>doc.sourceFamily===family.id).length}));
+      manifest.sourceFamilies=(manifest.sourceFamilies||[]).map((family:any)=>{const sourceCount=sourceRowsForManifest.filter((row:any)=>row.sourceFamily===family.id).length+manualDocs.filter((doc:any)=>doc.sourceFamily===family.id).length;const documentCount=docs.filter((doc:any)=>doc.sourceFamily===family.id).length+manualDocs.filter((doc:any)=>doc.sourceFamily===family.id).length;return {...family,sourceCount,documentCount,...(family.id==='owner_supplied_public_exports'?{status:sourceCount?'partially_collected':'not_started'}:{})};});
       if(!manifest.sourceFamilies.some((family:any)=>family.id==='owner_supplied_public_exports'))manifest.sourceFamilies.push({id:'owner_supplied_public_exports',label:'Owner-supplied permitted public-source exports',priority:5,status:manualDocs.length?'partially_collected':'not_started',sourceCount:manualDocs.length,documentCount:manualDocs.length});
       manifest.processing={lastProcessedAt:now,documentsScanned:allDocs.length,extractedCandidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,removedJunkDocuments:removedDocs.length,manualDocuments:manualDocs.length,reviewRequired:finalProperties.filter((item:any)=>item.status==='needs_review').length};
       manifest.updatedAt=now;updates[base+'/manifest.json']=JSON.stringify(manifest,null,2)+'\n';
