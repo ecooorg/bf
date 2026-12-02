@@ -191,5 +191,5 @@ test('P132.27 dated manual PDFs can produce review candidates; pre-period Jäger
  assert.ok(manualIndex.includes('reportYear=stem.match(/JB(0[6-9]|1[0-9]|2[0-6])/i)'));
  assert.ok(manualIndex.includes('publishedAt:'));
  assert.ok(collector.includes('family===\'owner_supplied_public_exports\'&&!years.length'));
- assert.ok(collector.includes('hotel|pension|gasthof|kurhaus'));
+ assert.ok(!collector.includes('hotel|pension|gasthof|kurhaus'));
 });
