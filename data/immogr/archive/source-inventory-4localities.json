@@ -42269,10 +42269,15 @@
       "title": "Zeitschrift Heimatschutz = Patrimoine",
       "url": "https://www.e-periodica.ch/journals/hei-001",
       "period": "Discovered as a linked public archive/document from *&amp;£} y i a k —^ *&gt; * ggpf Der Dorfeingang von Tschiertschen , ein Bild, wie es sich jedem neu... Pfarrhaus von der Gemeinde Tschiertschen als Verwaltungs",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/view/hei-001/1972/67/251"
+      "discoveredFrom": "https://www.e-periodica.ch/view/hei-001/1972/67/251",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T06:37:50.871Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/hei-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T06:37:50.871Z"
     },
     {
       "recordId": "src-108b394a20de3747",
@@ -189758,6 +189763,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=type&page=6"
+    },
+    {
+      "recordId": "src-8d0715c95846fa61",
+      "sourceId": "src-8d0715c95846fa61",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/hei-001?lang=de",
+      "period": "Discovered as a linked public archive/document from Zeitschrift Heimatschutz = Patrimoine",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/hei-001"
+    },
+    {
+      "recordId": "src-47e719fea3db4590",
+      "sourceId": "src-47e719fea3db4590",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/hei-001?lang=fr",
+      "period": "Discovered as a linked public archive/document from Zeitschrift Heimatschutz = Patrimoine",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/hei-001"
+    },
+    {
+      "recordId": "src-5630c785fcff2a3c",
+      "sourceId": "src-5630c785fcff2a3c",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/hei-001?lang=en",
+      "period": "Discovered as a linked public archive/document from Zeitschrift Heimatschutz = Patrimoine",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/hei-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -189778,7 +189822,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T06:37:36.366Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T06:37:50.871Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

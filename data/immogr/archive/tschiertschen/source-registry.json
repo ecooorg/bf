@@ -7579,6 +7579,18 @@
       "lastCheckedAt": "2026-12-02T06:36:50.362Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cdd0937c1b6f5f0d",
+      "localityId": "tschiertschen",
+      "name": "Zeitschrift Heimatschutz = Patrimoine",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/hei-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T06:37:50.871Z",
+      "lastCheckedAt": "2026-12-02T06:37:50.871Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
