@@ -1583,6 +1583,18 @@
       "lastCheckedAt": "2026-12-02T00:00:01.880Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d3cfbf0c711ca18f",
+      "localityId": "chur",
+      "name": "Behörden- und Kommissionsmitglieder",
+      "canonicalUrl": "https://www.chur.ch/index.php/behoerdenmitglieder",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:00:45.771Z",
+      "lastCheckedAt": "2026-12-02T00:00:45.771Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
