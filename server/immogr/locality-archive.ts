@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { IMMOGR_LOCALITIES } from './localities.ts';
+import { readManualUploadDocuments } from './manual-upload-index.ts';
 export type ArchiveCoverageStatus = 'not_started' | 'sources_discovered' | 'partially_collected' | 'collected' | 'unavailable' | 'manual_review';
 export type ArchiveSourceFamily = { id: string; label: string; priority: number; status: ArchiveCoverageStatus; sourceCount: number; documentCount: number; note?: string };
 export type LocalityArchiveManifest = {
@@ -142,7 +143,13 @@ export async function searchLocalityArchive(localityId: string, query = '', limi
    excerpt: [property.address, property.description, first?.quote].filter(Boolean).join(' · ').slice(0, 1200),
    sourceId: first?.sourceId || '', httpStatus: 0, fetchedAt: first?.retrievedAt || property.updatedAt || '',
    evidence, rentalEpisodes: property.rentalEpisodes || [], roles: property.roles || [], contacts: property.contacts || [],
-   status: property.status || 'unverified', score: terms.length ? matched.length / terms.length : 1 });
+   status: property.status || 'unverified', score: terms.length ? matched.length / terms.length : 1,
+   supportingDocuments: archive.documents.filter(document => document.extractedText &&
+    [property.displayName, property.address, ...(property.aliases || [])].filter(Boolean).some(value => {
+     const needle = normalize(value); return needle.length >= 5 && normalize(document.extractedText).includes(needle);
+    })).slice(0, 5).map(document => ({ id: document.documentId, title: document.title, url: document.url,
+      excerpt: documentExcerpt(document.extractedText || '', [normalize(property.displayName)]),
+      sourceFamily: document.sourceFamily, pageCount: document.pageCount, sha256: document.sha256 })) });
  }
  cards.sort((a, b) => b.score - a.score || a.title.localeCompare(b.title, 'de-CH'));
  const documentMatches = (await Promise.all(archive.documents.map(async document => {
