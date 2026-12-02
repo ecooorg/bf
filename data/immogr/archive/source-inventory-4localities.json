@@ -87552,10 +87552,15 @@
       "title": "Zeige 45 mehr",
       "url": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&expand=journal",
       "period": "Discovered as a linked public archive/document from [s.n.] 24’429",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T07:28:28.772Z",
+      "lastError": "SOURCE_HTTP_503",
+      "nextAttemptAt": "2026-12-02T07:33:29.224Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-988c5bd4f9728bf1",
@@ -200299,7 +200304,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T07:28:13.467Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T07:28:28.772Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
