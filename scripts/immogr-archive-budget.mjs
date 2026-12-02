@@ -16,6 +16,14 @@ export function auditArchive(repoRoot=root){
  const bytes=files.reduce((n,f)=>n+fs.statSync(f).size,0);
  if(bytes>budget.maximumTotalBytes)throw new Error('Archive over budget: '+bytes+' > '+budget.maximumTotalBytes);
  const summary=[];
+ const manualUploadCounts={};
+ const manualDir=path.join(archive,'manual_uploads');
+ const manualFiles=fs.existsSync(manualDir)?fs.readdirSync(manualDir).filter(name=>/\\.pdf$/i.test(name)):[];
+ const normalizeTokenText=value=>' '+String(value||'').normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()+' ';
+ for(const loc of targets){
+  const aliases=[loc.id,loc.canonicalName,...(loc.aliases||[])].filter(Boolean).map(normalizeTokenText);
+  manualUploadCounts[loc.id]=manualFiles.filter(name=>{const normalized=normalizeTokenText(name);return aliases.some(alias=>normalized.includes(alias));}).length;
+ }
  for(const loc of targets){
   const dir=path.join(archive,loc.id);if(!fs.existsSync(dir))continue;
   const manifestFile=path.join(dir,'manifest.json');if(!fs.existsSync(manifestFile))throw new Error('Missing manifest for '+loc.id);
@@ -31,10 +39,10 @@ export function auditArchive(repoRoot=root){
    for(const row of parsed)if(row.localityId&&row.localityId!==loc.id)throw new Error('Wrong localityId in '+loc.id+'/'+name);
    counts[name]=parsed.length;summary.push({localityId:loc.id,file:name,records:parsed.length,bytes:size});
   }
-  if(manifest.totals){if(manifest.totals.sources!==sources.length)throw new Error('Source count mismatch: '+loc.id);if(manifest.totals.documents!==(counts['documents.jsonl']||0))throw new Error('Document count mismatch: '+loc.id);if(manifest.totals.propertyRecords!==(counts['properties.jsonl']||0))throw new Error('Property count mismatch: '+loc.id);}
+  if(manifest.totals){if(manifest.totals.sources!==sources.length)throw new Error('Source count mismatch: '+loc.id);if(manifest.totals.documents!==(counts['documents.jsonl']||0)+manualUploadCounts[loc.id])throw new Error('Document count mismatch: '+loc.id);if(manifest.totals.propertyRecords!==(counts['properties.jsonl']||0))throw new Error('Property count mismatch: '+loc.id);}
  }
  const git=spawnSync('git',['count-objects','-vH'],{cwd:repoRoot,encoding:'utf8'});
  const pack=(git.status===0?(git.stdout||'').split(/\r?\n/).find(x=>x.startsWith('size-pack:')):null)||'size-pack: unavailable';
- return {archiveBytes:bytes,capBytes:budget.maximumTotalBytes,files:files.length,targetLocalities:targets.length,populatedLocalities:targets.filter(x=>fs.existsSync(path.join(archive,x.id,'manifest.json'))).length,recordFiles:summary,gitObjectPack:pack};
+ return {archiveBytes:bytes,capBytes:budget.maximumTotalBytes,files:files.length,targetLocalities:targets.length,populatedLocalities:targets.filter(x=>fs.existsSync(path.join(archive,x.id,'manifest.json'))).length,recordFiles:summary,manualUploadCounts,gitObjectPack:pack};
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){try{const result=auditArchive();console.log(JSON.stringify(result,null,2));console.log('Archive budget/schema audit PASS');}catch(e){console.error('Archive budget/schema audit FAIL:',e.message);process.exit(1);}}
