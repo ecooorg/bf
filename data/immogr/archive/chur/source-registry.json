@@ -4355,6 +4355,18 @@
       "lastCheckedAt": "2026-12-02T04:03:58.077Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4fedd54659b382b4",
+      "localityId": "chur",
+      "name": "3 : Systor AG, Zürich (1970)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522724005501/HierarchyTree?recordID=991170522724005501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T04:05:17.172Z",
+      "lastCheckedAt": "2026-12-02T04:05:17.172Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
