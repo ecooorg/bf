@@ -4559,6 +4559,18 @@
       "lastCheckedAt": "2026-12-02T02:44:44.278Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5b9d431acccc4c5a",
+      "localityId": "praden",
+      "name": "Schweizerisches Archiv für Volkskunde = Archives suisses des traditions populaires 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:journal=sav-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:45:31.480Z",
+      "lastCheckedAt": "2026-12-02T02:45:31.480Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

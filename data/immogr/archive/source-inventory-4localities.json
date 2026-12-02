@@ -31395,10 +31395,15 @@
       "title": "Schweizerisches Archiv für Volkskunde = Archives suisses des traditions populaires 1",
       "url": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:journal=sav-001",
       "period": "Discovered as a linked public archive/document from Sprecher, F. 5",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F."
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:45:31.480Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:journal=sav-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:45:31.480Z"
     },
     {
       "recordId": "src-06516506e8851ce3",
@@ -118470,6 +118475,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=ReferenceList&f:author=Berther,%20Norbert"
+    },
+    {
+      "recordId": "src-1ad96fd0d7fed64b",
+      "sourceId": "src-1ad96fd0d7fed64b",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher%2C+F.&lang=de&f:journal=sav-001",
+      "period": "Discovered as a linked public archive/document from Schweizerisches Archiv für Volkskunde = Archives suisses des traditions populaires 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:journal=sav-001"
+    },
+    {
+      "recordId": "src-b9d808f219a56cdb",
+      "sourceId": "src-b9d808f219a56cdb",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher%2C+F.&lang=fr&f:journal=sav-001",
+      "period": "Discovered as a linked public archive/document from Schweizerisches Archiv für Volkskunde = Archives suisses des traditions populaires 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:journal=sav-001"
+    },
+    {
+      "recordId": "src-68c5c81a79ebb06d",
+      "sourceId": "src-68c5c81a79ebb06d",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher%2C+F.&lang=en&f:journal=sav-001",
+      "period": "Discovered as a linked public archive/document from Schweizerisches Archiv für Volkskunde = Archives suisses des traditions populaires 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:journal=sav-001"
+    },
+    {
+      "recordId": "src-7a67a7990f6eb547",
+      "sourceId": "src-7a67a7990f6eb547",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Autor Sprecher, F.",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:journal=sav-001",
+      "period": "Discovered as a linked public archive/document from Schweizerisches Archiv für Volkskunde = Archives suisses des traditions populaires 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:journal=sav-001"
+    },
+    {
+      "recordId": "src-3b2fd28d313e0ba6",
+      "sourceId": "src-3b2fd28d313e0ba6",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Schweizerische Gesellschaft für Volkskunde 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:editor=Schweizerische%20Gesellschaft%20f%C3%BCr%20Volkskunde&f:journal=sav-001",
+      "period": "Discovered as a linked public archive/document from Schweizerisches Archiv für Volkskunde = Archives suisses des traditions populaires 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:journal=sav-001"
+    },
+    {
+      "recordId": "src-ec42368444b385a3",
+      "sourceId": "src-ec42368444b385a3",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:author=Sprecher,%20F.&f:journal=sav-001",
+      "period": "Discovered as a linked public archive/document from Schweizerisches Archiv für Volkskunde = Archives suisses des traditions populaires 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:journal=sav-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -118490,7 +118573,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T02:45:18.871Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T02:45:31.480Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
