@@ -20309,13 +20309,12 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_New-York_Evangelist_1887-07-21-_Vol_58_Iss_29_%28IA_sim_evangelist-and-religious-review_1887-07-21_58_29%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Public domain",
       "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=20&continue=gsroffset%7C%7C",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-02T01:18:00.577Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-02T01:29:04.671Z",
       "lastError": "SOURCE_TOO_LARGE",
-      "nextAttemptAt": "2026-12-02T01:28:00.771Z",
       "failureClass": "transient"
     },
     {
@@ -84258,7 +84257,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T01:28:52.881Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T01:29:04.671Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
