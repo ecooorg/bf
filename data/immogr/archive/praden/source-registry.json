@@ -2507,6 +2507,18 @@
       "lastCheckedAt": "2026-12-02T00:21:34.771Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d9b0568205cd617a",
+      "localityId": "praden",
+      "name": "Texts icon An illustration of an open book. Texts",
+      "canonicalUrl": "https://archive.org/details/texts",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:22:38.272Z",
+      "lastCheckedAt": "2026-12-02T00:22:38.272Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
