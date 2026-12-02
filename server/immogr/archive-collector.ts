@@ -440,6 +440,8 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
   const rows:any[]=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
   if(/owner_supplied_public_exports|current_tourism_catalogues|historical_accommodation_catalogues/.test(family)){
     const known=new Set(rows.map((match:any)=>String(match[2]||'').trim().toLowerCase()));
+    const documentTitle=String(doc.title||'');
+    const regionalManual=family==='owner_supplied_public_exports'?/guide|sommer|winter|region|brosch|sales[_ -]?manual/i.test(documentTitle):/current_tourism_catalogues|historical_accommodation_catalogues/.test(family)&&/guide|sommer|winter|regional|directory|unterkunftsverzeichnis|gastgeberverzeichnis/i.test(documentTitle);
     const lines=text.split(/(?:\\n|\r?\n)/).map(value=>value.trim()).filter(Boolean);
     let residentialSection=false;
     for(let lineIndex=0;lineIndex<lines.length;lineIndex++){
@@ -462,7 +464,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
         const next=lines[nextIndex];
         if(/^details\b/i.test(next))break;
         const nextIsHeading=next.length<150&&!next.includes(',')&&!/\d/.test(next)&&/ferienwohnungen|holiday apartments|holiday flats|ferienhauser|holiday homes|appartements|hotels?|pensionen?|gasthauser?|gasthofe?|camping|hostels?/i.test(next);
-        if(nextIsHeading||/ferienwohnung|ferienhaus|apartment|appartement|wohnung|chalet|studio|walserhaus/i.test(next)||/^\s*[A-Za-z]\s+.{3,90}(?:,\s*|$)/.test(next))break;
+        if(nextIsHeading||/ferienwohnung|ferienhaus|apartment|appartement|wohnung|chalet|studio|walserhaus/i.test(next)||/^\s*[A-Za-z]\s+[A-Z][A-Za-z]/.test(next))break;
         blockLines.push(next);
       }
       const quote=blockLines.join(' — ');
@@ -471,7 +473,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       if(!explicitResidential&&!contextualResidential)continue;
       if(regionalManual&&!blockHasLocality)continue;
       const titleSource=codedRow?.[1]||line.split(/[—–:|,;]/)[0];
-      const title=titleSource.replace(/^[-•*\d.)\s]+/,'').trim().slice(0,90);
+      const title=titleSource.replace(/&#0*39;/g,"'").replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/^[-•*\d.)\s]+/,'').trim().slice(0,90);
       if(title.length>=3&&!known.has(title.toLowerCase())){rows.push([null,null,title,quote]);known.add(title.toLowerCase());}
     }
   }
