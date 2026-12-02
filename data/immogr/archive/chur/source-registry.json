@@ -5483,6 +5483,18 @@
       "lastCheckedAt": "2026-12-02T07:20:14.942Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4f06436005189398",
+      "localityId": "chur",
+      "name": "Bibliographie der Schweizergeschichte = Bibliographie de l'histoire suisse 1’114",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=bsg-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:21:45.342Z",
+      "lastCheckedAt": "2026-12-02T07:21:45.342Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
