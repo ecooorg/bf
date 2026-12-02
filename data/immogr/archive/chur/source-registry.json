@@ -4331,6 +4331,18 @@
       "lastCheckedAt": "2026-12-02T03:59:39.883Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9f3e58606e365afc",
+      "localityId": "chur",
+      "name": "1 : E. Christen AG, Basel (1942-1972)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522724205501/HierarchyTree?recordID=991170522724205501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T04:03:04.679Z",
+      "lastCheckedAt": "2026-12-02T04:03:04.679Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
