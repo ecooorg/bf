@@ -1,3 +1,6 @@
+## C132 — P132.9: index owner-supplied manual PDFs (2026-12-02)
+- Read locality-matched PDFs from `data/immogr/archive/manual_uploads/`, extract searchable text, register source/document metadata, and attach exact-name/address/alias matches as supporting card evidence; ignore non-PDFs and preserve rights-review status.
+
 ## C132 — P132.8p: expanded Tschiertschen archival item coverage (2026-12-01)
 - Add 11 direct State Archive / Porta Cultura item-level metadata records: municipal dossier A I/20b 122; Skihaus Furklis photo; Zeznas aerial photo; six Schmidli FN XXII hotel/interior photos; two Hurler N10 Café Weisshorn photos. Rights restrictions are retained; original images are not copied.
 - Current inventory: 92 source leads (Tschiertschen 62, Praden 10, Passugg 8, Chur 12). Tschiertschen has 75 documents, 72 source records and 232 structured entries. 64 leads remain pending; 23 metadata-only, 3 manual-review and 2 captured-text.

@@ -88,7 +88,10 @@ export async function readLocalityArchive(localityId: string) {
  const documents = await readJsonl<ArchiveDocument>(archivePath(localityId, 'documents.jsonl'));
  const properties = await readJsonl<ArchiveProperty>(archivePath(localityId, 'properties.jsonl'));
  return {
-  manifest, sources: sources.filter(item => item && item.localityId === localityId && typeof item.sourceId === 'string'),
+  manifest, sources: [...sources.filter(item => item && item.localityId === localityId && typeof item.sourceId === 'string'),
+   ...manualDocuments.map(document => ({ sourceId: document.sourceId, localityId, sourceFamily: document.sourceFamily,
+    title: document.title, url: document.url, retrievedAt: document.retrievedAt, sourceType: 'owner_supplied_pdf',
+    discoveryStatus: 'text_extracted', rightsStatus: document.rightsStatus }))],
   documents: documents.filter(item => item && item.localityId === localityId && typeof item.documentId === 'string'),
   properties: properties.filter(item => item && item.localityId === localityId && typeof item.propertyId === 'string' && typeof item.displayName === 'string' && Array.isArray(item.evidence)),
  };

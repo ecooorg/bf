@@ -110,3 +110,23 @@ test('archive URL guard blocks private IPs, local hosts, and non-HTTPS sources',
  assert.throws(()=>safeUrl('https://user:pass@example.org/a'),/URL_NOT_PUBLIC_HTTPS/);
  assert.equal(safeUrl('https://example.org/a').hostname,'example.org');
 });
+
+
+test('manual_uploads PDFs are extracted into locality document search and supporting property evidence', async () => {
+ const { readManualUploadDocuments } = await import('../server/immogr/manual-upload-index.ts');
+ const { readLocalityArchive, searchLocalityArchive } = await import('../server/immogr/locality-archive.ts');
+ const tsch = await readManualUploadDocuments('tschiertschen');
+ const praden = await readManualUploadDocuments('praden');
+ const passugg = await readManualUploadDocuments('passugg');
+ assert.ok(tsch.some(doc => /Geschichte Tschiertschen/i.test(doc.title)));
+ assert.ok(praden.some(doc => /Geschichte Praden/i.test(doc.title)));
+ assert.ok(tsch.some(doc => /JB23/i.test(doc.title)));
+ assert.ok(passugg.some(doc => /JB24/i.test(doc.title)));
+ assert.ok(tsch.every(doc => doc.extractedText.length > 0 && doc.sha256.length === 64));
+ assert.ok(!tsch.some(doc => doc.title === '1'));
+ const archive = await readLocalityArchive('tschiertschen');
+ assert.ok(archive.documents.some(doc => doc.manualUpload === true));
+ const result = await searchLocalityArchive('tschiertschen', 'Tschiertschen');
+ assert.ok(result.documentMatches.some(doc => /Geschichte Tschiertschen/i.test(doc.title)));
+ assert.ok(result.cards.every(card => Array.isArray(card.supportingDocuments)));
+});

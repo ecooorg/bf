@@ -1,3 +1,7 @@
+## P132.9 — Manual PDF intake indexing (2026-12-02)
+- **CHANGE:** Added locality-aware, cached PDF text extraction from `manual_uploads/`; document search and exact property-name/address/alias supporting evidence now include those uploads. Binary files remain unchanged; rights remain unassessed.
+- **NOT_RUN:** TypeScript, archive tests, CI, Render deployment and live card verification; no local execution environment was available.
+
 ## P132.8p — Expanded Tschiertschen item-level archive coverage (2026-12-01)
 
 - **NEW RECORDS:** Added 11 direct Porta Cultura / Staatsarchiv item records: A I/20b 122 municipal dossier; FR I/kl/2125 Skihaus Furklis photo; FR XXIV/053 Zeznas aerial photo; FN XXII/050, 052, 053, 057, 058, 086 Schmidli hotel photos; N10.498 and N10.504 Hurler Café Weisshorn photos. Records include date ranges, formats, access and rights notes. Images are not copied where copyright/internal restrictions apply.
