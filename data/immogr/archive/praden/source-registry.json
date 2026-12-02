@@ -3155,6 +3155,18 @@
       "lastCheckedAt": "2026-12-02T01:05:08.682Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b79f6329372e1ac6",
+      "localityId": "praden",
+      "name": "Bl. 1031, Ed. 2008 : Neunkirch (2008)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991108127349705501/HierarchyTree?recordID=991108127349705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:05:49.071Z",
+      "lastCheckedAt": "2026-12-02T01:05:49.071Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
