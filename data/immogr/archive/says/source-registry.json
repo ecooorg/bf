@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-02T18:15:02.884Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e2c4238e525d92e7",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: Corona Investigative Committee, Session 91",
+      "canonicalUrl": "https://archive.org/details/investigative_corona_committee_date_91",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T18:15:47.384Z",
+      "lastCheckedAt": "2026-12-02T18:15:47.384Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

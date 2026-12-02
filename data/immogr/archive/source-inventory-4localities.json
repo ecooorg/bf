@@ -12266,11 +12266,17 @@
       "title": "Internet Archive record for Says: Corona Investigative Committee, Session 91",
       "url": "https://archive.org/details/investigative_corona_committee_date_91",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-e2c4238e525d92e7",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T18:15:47.384Z",
+      "finalUrl": "https://archive.org/details/investigative_corona_committee_date_91",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T18:15:47.384Z"
     },
     {
       "recordId": "src-a4486a6330cb1807",
@@ -12420,8 +12426,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rothenbrunnen",
-  "lastCollectionAt": "2026-12-02T18:15:40.286Z",
+  "collectionCursorLocality": "says",
+  "lastCollectionAt": "2026-12-02T18:15:47.384Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
