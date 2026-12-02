@@ -1,4 +1,4 @@
-import { readLocalityArchiveStatus, searchLocalityArchive } from './locality-archive.ts';
+import { mergeSavedImmoGRCardsIntoArchiveResults, readLocalityArchiveStatus, searchLocalityArchive } from './locality-archive.ts';
 import { runArchiveCollectionCycle, runArchivePropertyProcessingCycle } from './archive-collector.ts';
 import type { Express } from 'express';
 import { randomUUID } from 'node:crypto';
@@ -245,8 +245,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'search_started', requestId, localityId, queryLength: query.length }));
     try {
       const result = await searchLocalityArchive(localityId, query);
-      console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'search_completed', requestId, localityId, queryLength: query.length, durationMs: Date.now() - startedAt, summary: result.summary, cardsReturned: result.cards.length, cardsWithEvidence: result.cards.filter((card: any) => card.evidence?.length).length, cardsWithOwnerRole: result.cards.filter((card: any) => card.roles?.some((role: any) => /owner|landlord/i.test(String(role.role || '')))).length, cardsWithPublicContacts: result.cards.filter((card: any) => card.contacts?.length).length, documentMatchesReturned: result.documentMatches.length }));
-      return res.json({ success: true, mode: 'github_locality_archive', externalSearchProvidersInvoked: false, ...result });
+      const savedCards = query ? [] : await readSavedImmoGRCardsFromGitHub({ localityId });
+      const cards = mergeSavedImmoGRCardsIntoArchiveResults(result.cards, savedCards, result.localityName);
+      const combined = { ...result, cards, summary: { ...result.summary, savedCards: savedCards.length, searchMatches: cards.length } };
+      console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'search_completed', requestId, localityId, queryLength: query.length, durationMs: Date.now() - startedAt, summary: combined.summary, cardsReturned: cards.length, cardsWithEvidence: cards.filter((card: any) => card.evidence?.length).length, cardsWithOwnerRole: cards.filter((card: any) => card.roles?.some((role: any) => /owner|landlord/i.test(String(role.role || '')))).length, cardsWithPublicContacts: cards.filter((card: any) => card.contacts?.length).length, documentMatchesReturned: result.documentMatches.length }));
+      return res.json({ success: true, mode: 'github_locality_archive', externalSearchProvidersInvoked: false, ...combined });
     }
     catch (error) {
       const code = String((error as Error)?.message || error);

@@ -125,6 +125,32 @@ function documentExcerpt(content: string, terms: string[]) {
   const start = Math.max(0, first - 180);
   return content.slice(start, start + 520).replace(/\s+/g, ' ').trim();
 }
+export function mergeSavedImmoGRCardsIntoArchiveResults(archiveCards:any[],savedCards:any[],localityName:string):any[] {
+ const merged=(Array.isArray(archiveCards)?archiveCards:[]).map(card=>({...card,evidence:[...(card.evidence||[])]}));
+ const byUrl=new Map<string,any>();
+ const keyOf=(value:string)=>{try{const url=new URL(value);url.hash='';return url.toString().replace(/[/]+$/,'');}catch{return String(value||'').trim();}};
+ for(const card of merged){for(const value of [card.url,...(card.evidence||[]).map((item:any)=>item.url)].filter(Boolean)){const key=keyOf(String(value));if(key&&!byUrl.has(key))byUrl.set(key,card);}}
+ for(const saved of Array.isArray(savedCards)?savedCards:[]){
+  const url=String(saved?.url||'');if(!(url.startsWith('https://')||url.startsWith('http://'))||!String(saved?.title||'').trim())continue;
+  const evidenceUrls=[...new Set([url,...(Array.isArray(saved.sourceUrls)?saved.sourceUrls:[])].filter((value:any)=>typeof value==='string'&&(value.startsWith('https://')||value.startsWith('http://'))))];
+  const legacyEvidence=evidenceUrls.map((evidenceUrl:string)=>({sourceId:String(saved.sourceId||''),url:evidenceUrl,title:String(saved.title||''),quote:String(saved.excerpt||'').slice(0,500),retrievedAt:saved.fetchedAt||saved.lastSeenAt||null,confidence:'unassessed'}));
+  const existing=evidenceUrls.map(keyOf).map(key=>byUrl.get(key)).find(Boolean);
+  if(existing){
+   const evidence=[...(existing.evidence||[])];
+   for(const item of legacyEvidence)if(!evidence.some((prior:any)=>prior.url===item.url&&prior.sourceId===item.sourceId))evidence.push(item);
+   existing.evidence=evidence;existing.excerpt=existing.excerpt||String(saved.excerpt||'').slice(0,1200);
+   existing.priceText=existing.priceText||saved.priceText||null;existing.rooms=existing.rooms??saved.rooms??null;continue;
+  }
+  const card={id:String(saved.id||url),title:String(saved.title),url,host:String(saved.host||(()=>{try{return new URL(url).hostname;}catch{return '';}})()),
+   locality:String(saved.locality||localityName),address:null,unitType:'unknown',priceText:saved.priceText||null,priceAmount:saved.priceAmount??null,
+   currency:saved.currency||null,pricePeriod:saved.pricePeriod||null,rooms:saved.rooms??null,areaSqm:null,mapReference:null,bedsText:null,
+   excerpt:String(saved.excerpt||'').slice(0,1200),sourceId:String(saved.sourceId||''),httpStatus:Number(saved.httpStatus||0),fetchedAt:String(saved.fetchedAt||saved.lastSeenAt||''),
+   evidence:legacyEvidence,rentalEpisodes:[],roles:[],contacts:[],supportingDocuments:[],status:'saved_legacy_result'};
+  merged.push(card);for(const evidenceUrl of evidenceUrls){const key=keyOf(evidenceUrl);if(key&&!byUrl.has(key))byUrl.set(key,card);}
+ }
+ return merged;
+}
+
 export async function searchLocalityArchive(localityId: string, query = '', limit = 100) {
  const locality = safeLocality(localityId), archive = await readLocalityArchive(localityId), terms = normalize(query).split(/\s+/).filter(Boolean);
  const cards: Array<ArchiveSearchCard & { score: number }> = [];

@@ -1,3 +1,17 @@
+## 2026-12-02 — P132.35 — restore saved-card-first locality view and historic archive extraction
+
+### Change record
+
+Selecting a locality now immediately loads and displays its previously saved cards. The archive search API merges legacy durable saved-run cards with canonical locality property records, deduplicating matching source URLs. Historic newspaper, Wayback, E-Periodica, SwissCollections and other eligible archive documents now reach the property extractor.
+
+### Technical record
+
+- **UI:** Auto-load saved locality results on selection, cache them per locality, preserve visible cards during refresh, and guard against stale responses.
+- **Persistence visibility:** Reuse the durable saved-card register in the archive-search response while keeping locality properties JSONL as the canonical archive property store.
+- **Extraction:** Expand the explicit eligible source-family allowlist; bump parser version so unchanged captured text is reprocessed once under the expanded parser.
+- **TEST:** Add regression tests for saved-card merging, automatic locality loading, historical archive-family extraction, and the bounded capture batch.
+- **VERIFY:** GitHub Actions and Render deployment verification pending.
+
 # BiForge — Changelog
 
 ## 2026-12-02 — P132.34 — distinguish extracted-text hashes from source-file hashes

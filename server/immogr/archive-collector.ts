@@ -637,7 +637,15 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
 
 const PROPERTY_LOCALITIES = ARCHIVE_LOCALITIES.map(locality=>({id:locality.id,name:locality.canonicalName}));
 const PROPERTY_LOCALITIES_PER_CYCLE = 1;
-const PROPERTY_EXTRACTION_PARSER_VERSION = 1;
+const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
+  'historical_accommodation_catalogues','current_tourism_catalogues','owner_websites','rental_portals','classifieds','owner_supplied_public_exports',
+  'historical_newspapers_and_classifieds','historical_municipal_documents','historical_municipal_archives','municipal_and_tourism_archives','public_documents_and_maps',
+  'newspaper_archives','periodical_archives','wayback_discovery','wayback_snapshots','internet_archive_discovery','e_periodica_discovery',
+  'swisscollections_bibliographic_discovery','swiss_newspapers_discovery','common_crawl','local_associations_and_directories','porta_cultura_discovery'
+]);
+export function isPropertyExtractionSourceFamily(family:string):boolean { return PROPERTY_EXTRACTION_SOURCE_FAMILIES.has(String(family||'')); }
+// Bump to reprocess already-captured text from newly eligible historic source families.
+const PROPERTY_EXTRACTION_PARSER_VERSION = 2;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
   if(!localities.length)return [];
@@ -650,12 +658,12 @@ function normalizePropertyIdentity(value:string):string {
 }
 export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name:string},text:string,now:string):any[] {
   const family=String(doc.sourceFamily||'');
-  if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds|owner_supplied_public_exports/.test(family))return [];
+  if(!isPropertyExtractionSourceFamily(family))return [];
   if(String(doc.localityId||'')!==locality.id&&!normalizePropertyIdentity(text.slice(0,18000)).includes(normalizePropertyIdentity(locality.name)))return [];
   const documentTitle=String(doc.title||'');
   const regionalManual=family==='owner_supplied_public_exports'?/guide|sommer|winter|region|brosch|sales[_ -]?manual/i.test(documentTitle):/current_tourism_catalogues|historical_accommodation_catalogues/.test(family)&&(inferLocalityFromText([doc.title,doc.url,text.slice(0,18000)].filter(Boolean).join(' '))!==locality.id||/guide|sommer|winter|regional|directory|unterkunftsverzeichnis|gastgeberverzeichnis/i.test(documentTitle));
   const rows:any[]=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
-  if(/owner_supplied_public_exports|current_tourism_catalogues|historical_accommodation_catalogues/.test(family)){
+  if(isPropertyExtractionSourceFamily(family)){
     const known=new Set(rows.map((match:any)=>String(match[2]||'').trim().toLowerCase()));
     const lines=text.split(/(?:\\n|\r?\n)/).map(value=>value.trim()).filter(Boolean);
     for(let lineIndex=0;lineIndex<lines.length;lineIndex++){
@@ -727,8 +735,9 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
     const addressCandidate=samePartAddress||addressBefore||addressAfter||null;
     const localityLabel=localityPartIndex>=0?addressParts[localityPartIndex]:locality.name;
     const address=addressCandidate?(samePartAddress?addressCandidate:addressCandidate+', '+localityLabel):null;
-    const contactRole=family==='historical_accommodation_catalogues'||family==='owner_supplied_public_exports'&&year?'Historical public-source contact; ownership and current status unverified':'Public listing contact; legal ownership unverified';
-    const directness=family==='historical_accommodation_catalogues'||family==='owner_supplied_public_exports'&&year?'historical_public_listing':'public_listing';
+    const historicalSource=/historical|newspaper|periodical|wayback|internet_archive|e_periodica|swisscollections|porta_cultura|common_crawl/i.test(family)||(family==='owner_supplied_public_exports'&&Boolean(year));
+    const contactRole=historicalSource?'Historical public-source contact; ownership and current status unverified':'Public listing contact; legal ownership unverified';
+    const directness=historicalSource?'historical_public_listing':'public_listing';
     const contacts:any[]=[];
     for(const match of detailQuote.matchAll(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi)){
       const value=String(match[0]).toLowerCase();
@@ -820,7 +829,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     const byId=new Map<string,any>(properties.map((item:any)=>[String(item.propertyId),item]));
     let extracted=0,added=0,updated=0,deduplicated=0;
     for(const doc of allDocs){
-      if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds|owner_supplied_public_exports/.test(String(doc.sourceFamily||'')))continue;
+      if(!isPropertyExtractionSourceFamily(String(doc.sourceFamily||'')))continue;
       const documentId=String(doc.documentId||doc.sourceId||'');
       const knownTextSha=String(doc.textSha256||'');
       const priorExtraction=documentExtractionState[documentId];

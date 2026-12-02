@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 type ArchiveEvidence = { sourceId: string; documentId?: string; url: string; title?: string; page?: number | null; entry?: string | null; quote?: string; publishedAt?: string | null; retrievedAt?: string | null; confidence?: string };
 type ArchiveCard = { id: string; title: string; url: string; host: string; locality: string; address?: string | null; unitType?: string; rooms?: number | null; areaSqm?: number | null; mapReference?: string | null; bedsText?: string | null; priceText?: string | null; excerpt: string; sourceId: string; status?: string; evidence: ArchiveEvidence[]; rentalEpisodes: Array<{ from?: string | null; to?: string | null; format?: string }>; roles: Array<{ name: string; role: string; confidence?: string }>; contacts: Array<{ type: string; value: string; role: string; directness?: string }>; supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt: string; sourceFamily: string; pageCount?: number; sha256?: string }> };
 type DocumentMatch = { id: string; title: string; url: string; archiveUrl?: string | null; publisher?: string | null; sourceFamily: string; publishedAt?: string | null; retrievedAt: string; excerpt: string; score: number };
@@ -29,29 +29,43 @@ function PropertyCard({card}:{card:ArchiveCard}) {
  </article>;
 }
 export default function ImmoGR() {
- const [selected,setSelected]=useState('tschiertschen'),[selectorOpen,setSelectorOpen]=useState(false),[busy,setBusy]=useState(false);
+ const [selected,setSelected]=useState('tschiertschen'),[selectorOpen,setSelectorOpen]=useState(false),[busy,setBusy]=useState(false),[loadingSaved,setLoadingSaved]=useState(false);
  const [report,setReport]=useState<ArchiveReport|null>(null),[error,setError]=useState('');
+ const reportCache=useRef(new Map<string,ArchiveReport>()),requestSequence=useRef(0);
+ useEffect(()=>{
+  let active=true;const localityId=selected,sequence=++requestSequence.current;
+  setReport(reportCache.current.get(localityId)||null);setError('');setBusy(false);setLoadingSaved(true);
+  void fetch('/api/immogr/search',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({localityId})})
+   .then(async response=>{const body=await response.json().catch(()=>({}));if(!response.ok||!body.success)throw new Error(body.error||('Archive load failed ('+response.status+')'));return body as ArchiveReport;})
+   .then(body=>{if(active&&sequence===requestSequence.current){reportCache.current.set(localityId,body);setReport(body);}})
+   .catch(reason=>{if(active&&sequence===requestSequence.current)setError(reason instanceof Error?reason.message:'Не удалось загрузить сохранённые карточки');})
+   .finally(()=>{if(active&&sequence===requestSequence.current)setLoadingSaved(false);});
+  return ()=>{active=false;};
+ },[selected]);
  async function runSearch() {
-  setBusy(true);setError('');
+  const localityId=selected,sequence=++requestSequence.current;
+  setBusy(true);setLoadingSaved(false);setError('');
   try {
-   const r=await fetch('/api/immogr/search',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({localityId:selected})});
+   const r=await fetch('/api/immogr/search',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({localityId})});
    const b=await r.json().catch(()=>({}));if(!r.ok||!b.success)throw new Error(b.error||('Archive search failed ('+r.status+')'));
-   setReport(b as ArchiveReport);
-  } catch(e) { setError(e instanceof Error?e.message:'Не удалось выполнить поиск'); }
-  finally { setBusy(false); }
+   if(sequence===requestSequence.current){const next=b as ArchiveReport;reportCache.current.set(localityId,next);setReport(next);}
+  } catch(e) { if(sequence===requestSequence.current)setError(e instanceof Error?e.message:'Не удалось выполнить поиск'); }
+  finally { if(sequence===requestSequence.current)setBusy(false); }
  }
- const cards=report?.cards||[];
+ const cards=report?.localityId===selected?report.cards||[]:[];
  const localityName=LOCALITIES.find(([id])=>id===selected)?.[1]||'Tschiertschen';
  return <main data-testid="immogr-root" style={{maxWidth:1240,margin:'0 auto',padding:'12px',fontFamily:'system-ui,sans-serif'}}>
   <section data-testid="immogr-search" style={{display:'flex',flexWrap:'wrap',gap:8,marginBottom:12}}>
    <button type="button" data-testid="immogr-locality-select" onClick={()=>setSelectorOpen(v=>!v)} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700}}>Выбрать населённый пункт: {localityName} ▾</button>
-   <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Поиск…':'Запустить поиск'}</button>
+   <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Обновление…':'Новый поиск по архиву'}</button>
   </section>
   {selectorOpen&&<div style={{marginBottom:12,padding:10,border:'1px solid #29435f',borderRadius:9,background:'#0d1b2c'}}>
-   <select aria-label="Населённый пункт" data-testid="immogr-locality-dropdown" value={selected} onChange={e=>{setSelected(e.target.value);setSelectorOpen(false);setReport(null);setError('');}} style={{width:'100%',minHeight:44,borderRadius:7,padding:8,color:'#eef4ff',background:'#14283e',border:'1px solid #52708e'}}>{LOCALITIES.map(([id,name])=><option key={id} value={id}>{name}</option>)}</select>
+   <select aria-label="Населённый пункт" data-testid="immogr-locality-dropdown" value={selected} onChange={e=>{setSelected(e.target.value);setSelectorOpen(false);}} style={{width:'100%',minHeight:44,borderRadius:7,padding:8,color:'#eef4ff',background:'#14283e',border:'1px solid #52708e'}}>{LOCALITIES.map(([id,name])=><option key={id} value={id}>{name}</option>)}</select>
   </div>}
   {error&&<div role="alert" style={{padding:10,marginBottom:12,borderRadius:8,background:'#38271f',border:'1px solid #79523c',color:'#ffd0bd'}}>{error}</div>}
   <section aria-label="Карточки объектов" aria-live="polite">
+   {loadingSaved&&cards.length===0&&<p role="status" data-testid="immogr-saved-cards-loading">Загружаю ранее сохранённые карточки…</p>}
+   {!loadingSaved&&!error&&cards.length===0&&<p data-testid="immogr-empty-archive">Для этого населённого пункта пока нет сохранённых карточек.</p>}
    {cards.length>0&&<div data-testid="immogr-candidate-cards" style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,380px),1fr))',gap:12,alignItems:'start'}}>
     {cards.map(card=><PropertyCard key={card.id} card={card}/>)}
    </div>}

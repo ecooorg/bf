@@ -1,7 +1,45 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, selectPropertyProcessingBatch, selectNextDiscoveryLocality, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, selectPropertyProcessingBatch, selectNextDiscoveryLocality, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
+
+test('historic newspaper and archive document families are eligible for rental-card extraction',()=>{
+ const locality=ARCHIVE_LOCALITIES.find(item=>item.id==='chur');
+ const text='1. Ferienwohnung Bergblick — 7000 Chur, 3 Zimmer, ehemals zur Ferienvermietung angeboten';
+ for(const family of ['historical_newspapers_and_classifieds','wayback_discovery','e_periodica_discovery','swisscollections_bibliographic_discovery']){
+  assert.equal(isPropertyExtractionSourceFamily(family),true);
+  const candidates=extractArchivedRentalCandidates({documentId:'historic-'+family,sourceId:'historic-'+family,localityId:'chur',sourceFamily:family,title:'Historic local archive 2015',url:'https://example.org/archive',publishedAt:'2015-01-01'},
+   {id:'chur',name:locality.canonicalName},text,'2026-12-02T00:00:00.000Z');
+  assert.equal(candidates.length,1,family);
+  assert.equal(candidates[0].displayName,'Ferienwohnung Bergblick');
+ }
+ assert.equal(isPropertyExtractionSourceFamily('wikidata_discovery'),false);
+});
+
+test('saved historical run cards are merged into locality archive cards and deduplicated by source URL',async()=>{
+ const {mergeSavedImmoGRCardsIntoArchiveResults}=await import('../server/immogr/locality-archive.ts');
+ const archiveCard={id:'property-1',title:'Bergblick',url:'https://example.org/flat',locality:'Chur',evidence:[{sourceId:'archive',url:'https://example.org/flat',title:'Archive'}],roles:[],contacts:[],rentalEpisodes:[]};
+ const saved=[{id:'https://example.org/flat',title:'Bergblick old run',url:'https://example.org/flat',localityId:'chur',locality:'Chur',sourceId:'legacy',sourceUrls:['https://example.org/flat','https://example.org/other'],excerpt:'Old saved evidence',fetchedAt:'2026-12-01'},
+  {id:'https://example.org/second',title:'Second saved property',url:'https://example.org/second',localityId:'chur',locality:'Chur',sourceId:'legacy-2',excerpt:'Persisted before the archive card parser'}];
+ const merged=mergeSavedImmoGRCardsIntoArchiveResults([archiveCard],saved,'Chur');
+ assert.equal(merged.length,2);
+ assert.equal(merged[0].id,'property-1');
+ assert.ok(merged[0].evidence.some(item=>item.sourceId==='legacy'&&item.url==='https://example.org/other'));
+ assert.equal(merged[1].status,'saved_legacy_result');
+ assert.equal(merged[1].title,'Second saved property');
+});
+
+test('ImmoGR automatically loads and caches saved locality cards before a manual archive search',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
+ const routes=await readFile(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
+ assert.match(ui,/useEffect\(\(\)=>/);
+ assert.match(ui,/reportCache\.current\.get\(localityId\)/);
+ assert.match(ui,/setSelected\(e\.target\.value\);setSelectorOpen\(false\);\}\}/);
+ assert.match(ui,/Новый поиск по архиву/);
+ assert.match(routes,/readSavedImmoGRCardsFromGitHub\(\{ localityId \}\)/);
+ assert.match(routes,/mergeSavedImmoGRCardsIntoArchiveResults/);
+});
 
 test('archive collector skips retry cooldown records without starving configured localities',()=>{
  const [first,second]=ARCHIVE_LOCALITIES;
@@ -39,7 +77,7 @@ test('existing KeepAlive callback is wired to archive collection without touchin
  assert.match(routes,/return async \(\) => \{ const result = await runArchiveCollectionCycle\(\)/);
  assert.match(keepAlive,/onScheduledVisit\(\)/);
  assert.match(collector,/message:'\[skip render\] \[skip ci\] ImmoGR archive capture/);
-  assert.match(collector,/ARCHIVE_BATCH_SIZE = 8/);
+  assert.match(collector,/ARCHIVE_BATCH_SIZE = 2/);
  assert.match(collector,/numFound/);assert.match(collector,/startIndex/);assert.match(collector,/next_cursor/);assert.match(collector,/search-continue/);assert.match(collector,/hydra:member/);assert.match(collector,/hydra:next/);assert.match(collector,/json\?\.datasets/);assert.match(collector,/json\?\.records/);assert.match(collector,/api\/explore\/v2\.1/);assert.match(collector,/secondary rate/);assert.match(collector,/GITHUB_RETRY_EXHAUSTED/);assert.match(collector,/ARCHIVE_ROOT_PATH='data\/immogr\/archive\//);
  assert.match(keepAlive,/cadence 3–4 min/);assert.match(keepAlive,/scheduled visit deferred while archive batch is running/);assert.match(keepAlive,/schedule\(nextGapMs\(\)\)/);
  const changed=['server/immogr/archive-collector.ts','server/immogr/index.ts','server/keepAlive.ts'];
