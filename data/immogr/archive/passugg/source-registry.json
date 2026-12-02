@@ -5663,6 +5663,18 @@
       "lastCheckedAt": "2026-12-02T04:37:02.183Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2eeda37a483b725e",
+      "localityId": "passugg",
+      "name": "Jahresbericht der Naturforschenden Gesellschaft Graubünden 55",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:journal=ngg-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:37:53.577Z",
+      "lastCheckedAt": "2026-12-02T04:37:53.577Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
