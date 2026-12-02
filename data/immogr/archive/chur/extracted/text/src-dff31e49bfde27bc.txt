@@ -1,0 +1,326 @@
+Conzession des Kantons Graubünden für den Bau einer Eisenbahn von Chur bis zur Kantonsgrenze auf dem Lukmanier 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Conzession des Kantons Graubün... 
+
+ Conzession des Kantons Graubünden für den Bau einer Eisenbahn von Chur bis zur Kantonsgrenze auf dem Lukmanier
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Conzession des Kantons Graubünden für den Bau einer Eisenbahn von Chur bis zur Kantonsgrenze auf dem Lukmanier / [der Kleine Rath des Kantons Graubünden] - Schweiz , 1857 
+
+ 14 Seiten 
+
+ Aarau, Aargauer Kantonsbibliothek , AKB Br 40/0 
+
+ LEADER 
+ 00000nam a22000004c 4500 
+
+ 001 
+ 991171271701305501 
+
+ 005 
+ 20231127085802.0 
+
+ 008 
+ 110113s1857 sz 00 ger 
+
+ 035 
+
+ |a  (ABN)000556442ABN01 
+
+ 035 
+
+ |a  (OCoLC)757920009 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991171271701305501 
+
+ 035 
+
+ |a  (41SLSP_ABN)990005564420108281 
+ |9  (41SLSP_ABN)990005564420108281 
+
+ 040 
+
+ |a  SGBN SGSTI 
+ |b  ger 
+ |d  CH-ZuSLS ABN AKB 
+ |e  kids 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Conzession des Kantons Graubünden für den Bau einer Eisenbahn von Chur bis zur Kantonsgrenze auf dem Lukmanier 
+ |c  [der Kleine Rath des Kantons Graubünden] 
+
+ 264 
+
+ 1 
+
+ |a  Schweiz 
+ |b  [Verlag nicht ermittelbar] 
+ |c  1857 
+
+ 300 
+
+ |a  14 Seiten 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 710 
+ 1 
+
+ |a  Graubünden 
+ |b  Kleiner Rat 
+
+ 852 
+ 4 
+
+ |b  AKB 
+ |c  AKBMA 
+ |j  AKB Br 40/0 
+ |9  (41SLSP_ABN)990005564420108281 
+
+ 949 
+
+ |c  AKBMA 
+ |p  38 
+ |j  AKB Br 40/0 
+ |b  AKB 
+ |9  (41SLSP_ABN)990005564420108281 
+
+ 958 
+ 1 
+
+ |a  Graubünden 
+ |b  Kleiner Rat 
+ |7  710 
+ |9  LOCAL 
+ |9  (41SLSP_ABN)990005564420108281 
+
+ 986 
+
+ |a  (41SLSP_ABN)990005564420108281 
+ |9  (41SLSP_ABN)990005564420108281 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Aarau, Aargauer Kantonsbibliothek , AKB Br 40/0 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Alte Drucke und Rara 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Conzession des Kantons Graubünden für den Bau einer Eisenbahn von Chur bis zur Kantonsgrenze auf dem Lukmanier / [der Kleine Rath des Kantons Graubünden] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Schweiz , [Verlag nicht ermittelbar] , 1857 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 14 Seiten 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Körperschaft: 
+
+ Graubünden , Kleiner Rat 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ Schweiz 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991171271701305501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (ABN)000556442ABN01 
+
+ (OCoLC)757920009 
+
+ (EXLNZ-41SLSP_NETWORK)991171271701305501 
+
+ (41SLSP_ABN)990005564420108281 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

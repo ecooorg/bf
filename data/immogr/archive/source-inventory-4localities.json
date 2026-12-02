@@ -13622,82 +13622,23 @@
       "capturedAt": "2026-12-02T21:10:46.021Z"
     },
     {
-      "recordId": "src-b32094b552199640",
-      "locality": "chur",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Chur: Protokoll der Delegiertenversammlung des Verbandes Lehrerinnen und Lehrer Graubünden : vom 26. September 2003, 13.30 Uhr an der PFH Chur",
-      "url": "https://www.e-periodica.ch/view/jbl-002/2003/65/178",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Chur%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-05adf0b9f18005a2",
-      "locality": "chur",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Chur: /view/jbl-002/2003/65/182",
-      "url": "https://www.e-periodica.ch/view/jbl-002/2003/65/182",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Chur%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-a79935af0781bc32",
-      "locality": "chur",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Chur: Die Churer Fleischtorte : ein Kochrezept aus dem Kanton Graubünden",
-      "url": "https://www.e-periodica.ch/view/hoc-001/1994/7/74",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Chur%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-dff31e49bfde27bc",
       "locality": "chur",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Chur: Conzession des Kantons Graubünden für den Bau einer Eisenbahn von Chur bis zur Kantonsgrenze auf dem Lukmanier [der Kleine Rath des Kantons Graubünden] 1857 Schweiz : [Verlag nicht ermittelbar] Aarau, Aargauer Kantonsbibliothek , AKB Br 40/0",
       "url": "https://swisscollections.ch/Record/991171271701305501?sid=268735995",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-50a90972512f7bc2",
-      "locality": "chur",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Chur: Graubünden singt : = Cantica raetica : Volkslieder aus den drei Sprachkulturen Rätiens : Walserdeutsch, Quarta Lingua, Valli [1975] [Savognin] : Ediziuns Canzuns Popularas Zürich, ZB, Musikabteilung , Ton A 1248",
-      "url": "https://swisscollections.ch/Record/991136209039705501?sid=268735995",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-192edfdb577664af",
-      "locality": "chur",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Chur: Reisekarte Graubünden : = Carta turistica dei Grigioni = Carte de voyage des Grisons = Tourist map of the Grisons Red.: Eduard Imhof ; hrsg. von der Rhätischen Bahn 1990 1 Karte 1:250 000 Zürich, ZB, Kartensammlung , 16 Jh 48: 49",
-      "url": "https://swisscollections.ch/Record/991019635419705501?sid=268735995",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-dff31e49bfde27bc",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T21:14:04.319Z",
+      "finalUrl": "https://swisscollections.ch/Record/991171271701305501?sid=268735995",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T21:14:04.319Z"
     },
     {
       "recordId": "src-fd02a5de6485326d",
@@ -13764,8 +13705,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T21:10:46.021Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T21:14:04.319Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

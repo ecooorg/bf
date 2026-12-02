@@ -2495,6 +2495,18 @@
       "lastCheckedAt": "2026-12-02T18:27:03.565Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-dff31e49bfde27bc",
+      "localityId": "chur",
+      "name": "SwissCollections record for Chur: Conzession des Kantons Graubünden für den Bau einer Eisenbahn von Chur bis zur Kantonsgrenze auf dem Lukmanier [der Kleine Rath des Kantons Graubünden] 1857 Schweiz : [Verlag nicht ermittelbar] Aarau, Aargauer Kantonsbibliothek , AKB Br 40/0",
+      "canonicalUrl": "https://swisscollections.ch/Record/991171271701305501?sid=268735995",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T21:14:04.319Z",
+      "lastCheckedAt": "2026-12-02T21:14:04.319Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
