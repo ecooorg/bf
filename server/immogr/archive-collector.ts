@@ -222,16 +222,16 @@ async function buildArchiveQueueSummary(inventory:any,entries:any[],now:string,u
   const rows=records.filter((r:any)=>r.locality===locality);const counts:any={pending:0,captured:0,metadata_only:0,manual_review:0,error:0,other:0};const byFamily:any={};
   const bucket=(r:any)=>{const s=String(r.fullCaptureStatus||r.discoveryStatus||'pending');if(s==='pending'||!r.fullCaptureStatus)return 'pending';if(s==='metadata_only')return 'metadata_only';if(s==='manual_review')return 'manual_review';if(s.startsWith('captured'))return 'captured';if(s==='error'||s==='source_error')return 'error';return 'other';};
   for(const r of rows){const s=bucket(r);counts[s]++;const family=String(r.family||'unknown');byFamily[family]??={pending:0,captured:0,metadata_only:0,manual_review:0,error:0,other:0,total:0};byFamily[family][s]++;byFamily[family].total++;}
-  const base='data/immogr/archive/'+locality;const docsText=updates[base+'/documents.jsonl']??await readExistingBlobFromTree(entries,base+'/documents.jsonl');const propsText=updates[base+'/properties.jsonl']??await readExistingBlobFromTree(entries,base+'/properties.jsonl');
-  const docs=parseJsonl(String(docsText||''));const manualDocs=await readManualUploadDocuments(locality);const properties=parseJsonl(String(propsText||''));const yearCoverage:any={};
-  for(const year of years){const foundYears=String('').match(/x/);const periodCounts=rows.filter((r:any)=>{const matches=String(r.period||'').match(/\b(?:200[6-9]|201[0-9]|202[0-6])\b/g)||[];if(matches.length>=2){const nums=matches.map(Number);return year>=Math.min(...nums)&&year<=Math.max(...nums);}return matches.map(Number).includes(year);}).length;const publishedDocuments=[...docs,...manualDocs].filter((d:any)=>String(d.publishedAt||'').slice(0,4)===String(year)).length;const propertyCandidates=properties.filter((p:any)=>(p.rentalEpisodes||[]).some((e:any)=>String(e.from||'').slice(0,4)===String(year))).length;yearCoverage[year]={sourcePeriodClaims:periodCounts,publishedDocuments,propertyCandidates};}
-  summary.localities[locality]={queue:{total:rows.length,...counts},byFamily,documents:docs.length+manualDocs.length,manualDocuments:manualDocs.length,propertyCandidates:properties.length,yearCoverage};
+  const base='data/immogr/archive/'+locality;const manifestText=updates[base+'/manifest.json']??await readExistingBlobFromTree(entries,base+'/manifest.json');const manifest=JSON.parse(String(manifestText||'{}'));const yearCoverage:any={};
+  for(const year of years){const periodClaims=rows.filter((r:any)=>archivePeriodIncludesYear(String(r.period||''),year)).length;const stored=manifest.yearCoverage?.[year]||{};yearCoverage[year]={sourcePeriodClaims:periodClaims,publishedDocuments:Number(stored.publishedDocuments||0),propertyCandidates:Number(stored.propertyCandidates||0)};}
+  summary.localities[locality]={queue:{total:rows.length,...counts},byFamily,documents:Number(manifest.totals?.documents||0),manualDocuments:Number(manifest.processing?.manualDocuments||0),propertyCandidates:Number(manifest.totals?.propertyRecords||0),yearCoverage};
  }
  return JSON.stringify(summary,null,2)+'\n';
 }
 
 function emptyManifest(id:string,name:string,now:string):any{return {schemaVersion:1,archiveType:'immogr-locality-historical-archive',localityId:id,localityName:name,canton:'GR',researchPeriod:{from:id==='tschiertschen'?2006:2006,to:2026},createdAt:now,updatedAt:now,status:'collecting',sourceFamilies:[],totals:{sources:0,documents:0,pages:0,entries:0,propertyRecords:0},completeness:{assessedAt:null,complete:false,unresolvedFamilies:['source_discovery','historical_catalogues','municipal_archives','museum_and_photo_collections','newspapers_and_classifieds','wayback_snapshots','common_crawl'],notes:['Automated source-only collection is in progress; property extraction is disabled.']}};}
-async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>{
+async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Record<string,unknown>>{
+   let activeLead:Lead|undefined;
   try{
     if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
     const ref=await apiRequest('/git/ref/heads/main');
@@ -249,6 +249,7 @@ async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>
     const rejectedRecords=rawRecords.length-records.length;
     inventory.records=records;
     const lead=selectNextArchiveLead(records,String(inventory.collectionCursorLocality||''),skipUrls);
+    activeLead=lead||undefined;
     activeLead=lead||undefined;
     if(!lead){if(rejectedRecords){const cleaned=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now:new Date().toISOString(),leadUrl:'immogr-relevance-cleanup'});return {status:'queue_cleaned',rejectedRecords,commitSha:cleaned.commitSha};}return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};}
     const locality=String(lead.locality);
@@ -490,7 +491,16 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
       manifest.processing={lastProcessedAt:now,documentsScanned:allDocs.length,extractedCandidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,removedJunkDocuments:removedDocs.length,manualDocuments:manualDocs.length,reviewRequired:finalProperties.filter((item:any)=>item.status==='needs_review').length};
       manifest.updatedAt=now;updates[base+'/manifest.json']=JSON.stringify(manifest,null,2)+'\n';
     }
-    byLocality[locality.id]={documents:docs.length,existingCards:properties.length,candidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,totalCards:byId.size};
+    const manifestPath=base+'/manifest.json';
+    const coverageManifest=JSON.parse(String(updates[manifestPath]||await readExistingBlobFromTree(entries,manifestPath)||'{}'));
+    const yearCoverage=buildArchiveYearCoverage(allDocs,[...byId.values()]);
+    if(JSON.stringify(coverageManifest.yearCoverage||{})!==JSON.stringify(yearCoverage)||Number(coverageManifest.processing?.manualDocuments||0)!==manualDocs.length){
+      coverageManifest.yearCoverage=yearCoverage;
+      coverageManifest.totals={...(coverageManifest.totals||{}),documents:docs.length+manualDocs.length,propertyRecords:byId.size};
+      coverageManifest.processing={...(coverageManifest.processing||{}),manualDocuments:manualDocs.length,documentsScanned:allDocs.length};
+      coverageManifest.updatedAt=now;updates[manifestPath]=JSON.stringify(coverageManifest,null,2)+'\\n';
+    }
+    byLocality[locality.id]={documents:docs.length+manualDocs.length,existingCards:properties.length,candidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,totalCards:byId.size};
   }
   const changedPaths=Object.keys(updates);
   if(!changedPaths.length)return {status:'idle',reason:'no_new_property_evidence',byLocality};
