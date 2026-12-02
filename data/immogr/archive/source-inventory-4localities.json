@@ -14586,5 +14586,6 @@
     }
   ],
   "discoveryCursorLocality": "domat-ems",
-  "lastDiscoveryAt": "2026-12-02T18:35:37.994Z"
+  "lastDiscoveryAt": "2026-12-02T18:35:37.994Z",
+  "propertyProcessingCursorLocality": "tschiertschen"
 }

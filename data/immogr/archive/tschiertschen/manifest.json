@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-02T18:19:15.882Z",
+  "updatedAt": "2026-12-02T18:36:01.537Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -439,15 +439,47 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T16:42:56.605Z",
-    "documentsScanned": 85,
+    "lastProcessedAt": "2026-12-02T18:36:01.537Z",
+    "documentsScanned": 87,
     "extractedCandidates": 9,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
     "removedJunkDocuments": 0,
     "manualDocuments": 2,
-    "reviewRequired": 14
+    "reviewRequired": 14,
+    "documentExtraction": {
+      "doc-tsch-2015-directory": {
+        "parserVersion": 1,
+        "textSha256": "3a9beb57034c7737c475f0221d0702a2c39fef0968527054f1a0e9b978f740d2",
+        "candidateCount": 9,
+        "processedAt": "2026-12-02T18:36:01.537Z"
+      },
+      "doc-tsch-nzz-2012": {
+        "parserVersion": 1,
+        "textSha256": "5c6fc22fa2a300f4d6c575ea8f456f674ea05110bf0b048a128198c30224e54e",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T18:36:01.537Z"
+      },
+      "doc-tsch-current-directory-2026": {
+        "parserVersion": 1,
+        "textSha256": "47415a7e52669ce9e98310003754599f8c1d5920b00e289ed555fef5e8a7a65c",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T18:36:01.537Z"
+      },
+      "manual-a5f9f56e797ec205": {
+        "parserVersion": 1,
+        "textSha256": "75faafee1551419d3c75ea07d0926fa1f2d39511e6a73b9a1ab2a779fc089fc0",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T18:36:01.537Z"
+      },
+      "manual-3d852db0f303d0b6": {
+        "parserVersion": 1,
+        "textSha256": "b36f50f4ba89c510a2e3a04fae16db45d77594c69648e29f2acbf407550181ef",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T18:36:01.537Z"
+      }
+    }
   },
   "yearCoverage": {
     "2006": {
