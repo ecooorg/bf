@@ -45,9 +45,10 @@
     "says",
     "scharans",
     "sils-im-domleschg",
-    "st-peter"
+    "st-peter",
+    "summaprada"
   ],
-  "currentLocality": "summaprada",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -479,8 +480,19 @@
       "processedLocalities": [
         "st-peter"
       ]
+    },
+    {
+      "localityId": "summaprada",
+      "status": "idle",
+      "reason": "no_new_property_evidence",
+      "commitSha": "96f8e8e7ad62be3568fff4e20b339830ad9c46c2",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "summaprada"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:39:15.190Z"
+  "updatedAt": "2026-12-02T21:39:17.533Z"
 }
