@@ -71,6 +71,18 @@
       "lastCheckedAt": "2026-12-02T18:42:21.233Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f695f9b200e83941",
+      "localityId": "domat-ems",
+      "name": "Wayback snapshot candidate for Domat/Ems: /archiv/1132841",
+      "canonicalUrl": "https://web.archive.org/web/20250116184542id_/https://www.domat-ems.ch/archiv/1132841",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-02T18:45:18.839Z",
+      "lastCheckedAt": "2026-12-02T18:45:18.839Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

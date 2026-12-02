@@ -12766,11 +12766,17 @@
       "title": "Wayback snapshot candidate for Domat/Ems: /archiv/1132841",
       "url": "https://web.archive.org/web/20250116184542id_/https://www.domat-ems.ch/archiv/1132841",
       "period": "Wayback CDX capture 2025",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.domat-ems.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-f695f9b200e83941",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T18:45:18.839Z",
+      "finalUrl": "https://web.archive.org/web/20250116184542id_/https://www.domat-ems.ch/archiv/1132841",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T18:45:18.839Z"
     },
     {
       "recordId": "src-94fb2e604ac9d890",
@@ -12786,76 +12792,11 @@
       "sourceType": "public_catalogue_record"
     },
     {
-      "recordId": "src-441bec325eff077f",
-      "locality": "haldenstein",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Haldenstein: Johann Gaudenz von Salis-Seewis (1762-1834)",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1963/5/31",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Haldenstein%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-41d6ae4f9b6d632b",
-      "locality": "haldenstein",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Haldenstein: /view/bjb-002/1963/5/35",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1963/5/35",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Haldenstein%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-3eb2956ffe3d7677",
-      "locality": "haldenstein",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Haldenstein: /view/bjb-002/1963/5/36",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1963/5/36",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Haldenstein%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-e0b1fafc08ec2d03",
       "locality": "haldenstein",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Haldenstein: Haldenstein [anonym] ; [nach Bullinger] 1757 / 1790 1 Zeichnung Zürich, ZB, Graphische Sammlung , STF Bullinger, Johann Balthasar XVII, 136",
       "url": "https://swisscollections.ch/Record/991093657799705501?sid=268729999",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Haldenstein%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-b9b74f6b1ea95111",
-      "locality": "haldenstein",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Haldenstein: Gemeinde Haldenstein : Flurnamen durch Lorenz Gasser und Mithelfer in den Jahren 1986/87 zusammengetragen [1992] 1 Karte 1:10 000 ; E 9°27'-E 9°33'/N 46°54'-N 46°51' Zürich, ZB, Kartensammlung , 5 Jh 38: 1",
-      "url": "https://swisscollections.ch/Record/991010945149705501?sid=268729999",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Haldenstein%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-0b44b35fefc26b88",
-      "locality": "haldenstein",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Haldenstein: [Graubünden] Hrsg. BAW-Bündner Wanderwege ; Verkehrsvereine [1990]-[1992] 2 Karten 1:40 000 Zürich, ZB, Kartensammlung , 16 Jh 88: 2",
-      "url": "https://swisscollections.ch/Record/991026430609705501?sid=268729999",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
@@ -12889,8 +12830,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "churwalden",
-  "lastCollectionAt": "2026-12-02T18:42:29.533Z",
+  "collectionCursorLocality": "domat-ems",
+  "lastCollectionAt": "2026-12-02T18:45:18.839Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
