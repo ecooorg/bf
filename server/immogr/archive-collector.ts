@@ -552,10 +552,11 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
   for(const locality of PROPERTY_LOCALITIES){
     const base='data/immogr/archive/'+locality.id;
     const storedDocs=parseJsonl(await readExistingBlobFromTree(entries,base+'/documents.jsonl')||'');
-    const docs:any[]=[];const removedDocs:any[]=[];const extractedTextByDocumentId=new Map<string,string>();
+    const docs:any[]=[];const removedDocs:any[]=[];const manualReviewSourceIds=new Set<string>();const extractedTextByDocumentId=new Map<string,string>();
     for(const doc of storedDocs){
       let extractedText=String(doc.extractedText||'');
       const metadataEvidence=[doc.title,doc.publisherTitle,archiveUrlEvidence(doc.url||doc.sourceUrl),doc.period,doc.sourcePeriod,doc.publishedAt].filter(Boolean).join(' ');
+      if(String(doc.sourceFamily||'')==='e_periodica_discovery'&&isEPeriodicaBoilerplateText(extractedText)&&hasLocalitySignal(locality.id,[metadataEvidence,extractedText].join(' ')))manualReviewSourceIds.add(String(doc.sourceId||''));
       const metadataAlreadyRejects=isArchiveJunkTitle(String(doc.title||''))||isArchiveJunkTitle(String(doc.publisherTitle||''))||isArchiveSearchListingUrl(doc.url||doc.sourceUrl)||isOutsideArchivePeriod(locality.id,metadataEvidence);
       if(!metadataAlreadyRejects&&!hasLocalitySignal(locality.id,metadataEvidence)&&!extractedText&&doc.textPath){
         extractedText=await readExistingBlobFromTree(entries,String(doc.textPath)).catch(()=> '');
@@ -639,14 +640,15 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     const registryBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{"sources":[]}');
     const rowsBefore=Array.isArray(registryBefore)?registryBefore:(registryBefore.sources||[]);
     const retainedDocSourceIds=new Set(docs.map((doc:any)=>String(doc.sourceId||'')));
-    const sourceIsJunk=(row:any)=>isArchiveJunkTitle(String(row.name||''))||isArchiveSearchListingUrl(row.canonicalUrl||row.url)||isIrrelevantCurrentTourismSource(String(row.sourceFamily||''),String(row.name||''),String(row.canonicalUrl||row.url||''))||isOutsideArchivePeriod(locality.id,[row.name,row.period,archiveUrlEvidence(row.canonicalUrl||row.url)].join(' '))||(!hasLocalitySignal(locality.id,[row.name,archiveUrlEvidence(row.canonicalUrl||row.url),row.period].join(' '))&&!retainedDocSourceIds.has(String(row.sourceId||'')));
+    const sourceIsJunk=(row:any)=>!manualReviewSourceIds.has(String(row.sourceId||''))&&(isArchiveJunkTitle(String(row.name||''))||isArchiveSearchListingUrl(row.canonicalUrl||row.url)||isIrrelevantCurrentTourismSource(String(row.sourceFamily||''),String(row.name||''),String(row.canonicalUrl||row.url||''))||isOutsideArchivePeriod(locality.id,[row.name,row.period,archiveUrlEvidence(row.canonicalUrl||row.url)].join(' '))||(!hasLocalitySignal(locality.id,[row.name,archiveUrlEvidence(row.canonicalUrl||row.url),row.period,row.discoveredFrom].join(' '))&&!retainedDocSourceIds.has(String(row.sourceId||''))));
     const removedSearchSources=rowsBefore.filter(sourceIsJunk).length;
     const manifestBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/manifest.json')||'{}');
     const expectedOwnerSources=manualDocs.filter((doc:any)=>doc.sourceFamily==='owner_supplied_public_exports').length;
     const currentOwnerFamily=(manifestBefore.sourceFamilies||[]).find((family:any)=>family.id==='owner_supplied_public_exports');
     const needsManifestRefresh=Number(manifestBefore.totals?.sources??-1)!==rowsBefore.length-removedSearchSources+manualDocs.length||Number(manifestBefore.totals?.documents??-1)!==docs.length||Number(manifestBefore.totals?.propertyRecords??-1)!==byId.size||Number(manifestBefore.processing?.manualDocuments??-1)!==manualDocs.length||Number(currentOwnerFamily?.sourceCount||0)!==expectedOwnerSources;
     if(added||updated||deduplicated||removedDocs.length||removedSearchSources||needsManifestRefresh){
-      const rows=rowsBefore;
+      const rows=rowsBefore.map((row:any)=>manualReviewSourceIds.has(String(row.sourceId||''))?{...row,status:'manual_review',manualReviewReason:'EPERIODICA_FULLTEXT_OR_OCR_REQUIRED'}:row);
+      for(const row of inventory.records||[])if(manualReviewSourceIds.has(String(row.sourceId||''))){row.fullCaptureStatus='manual_review';row.manualReviewReason='EPERIODICA_FULLTEXT_OR_OCR_REQUIRED';}
       const removedIds=new Set(removedDocs.map((doc:any)=>String(doc.sourceId||'')));
       const retainedIds=new Set(docs.map((doc:any)=>String(doc.sourceId||'')));
       const nextRows=rows.filter((row:any)=>(!removedIds.has(String(row.sourceId||''))||retainedIds.has(String(row.sourceId||'')))&&!sourceIsJunk(row));
