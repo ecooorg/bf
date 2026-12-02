@@ -1631,6 +1631,18 @@
       "lastCheckedAt": "2026-12-02T00:02:48.972Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7eb8f968ff5d7b38",
+      "localityId": "chur",
+      "name": "Bürgergemeinde",
+      "canonicalUrl": "https://www.chur.ch/index.php/buergergemeinde",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:03:40.874Z",
+      "lastCheckedAt": "2026-12-02T00:03:40.874Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
