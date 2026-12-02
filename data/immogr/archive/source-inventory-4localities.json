@@ -14252,11 +14252,30 @@
       "title": "SwissCollections record for Pratval: Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] 2011 5 Pläne auf 1 Blatt 1:12 500 ; E 9°21'-E 9°28'/N 46°50'-N 46°40' Zürich, ZB, Kartensammlung , 16 Jh 09: 46",
       "url": "https://swisscollections.ch/Record/991037386339705501?sid=268741151",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Pratval%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-9f87ee02a6403a77",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T23:06:18.947Z",
+      "finalUrl": "https://swisscollections.ch/Record/991037386339705501?sid=268741151",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T23:06:18.947Z"
+    },
+    {
+      "recordId": "src-d079ed24947d60c1",
+      "sourceId": "src-d079ed24947d60c1",
+      "locality": "pratval",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Über swisscollections",
+      "url": "https://swisscollections.ch/About",
+      "period": "Discovered as a linked public archive/document from SwissCollections record for Pratval: Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] 2011 5 Pläne auf 1 Blatt 1:12 500 ; E 9°21'-E 9°28'/N 46°50'-N 46°40' Zürich, ZB, Kartensammlung , 16 Jh 09: 46",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Pratval%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "discoveredFrom": "https://swisscollections.ch/Record/991037386339705501?sid=268741151"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14285,7 +14304,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "pratval",
-  "lastCollectionAt": "2026-12-02T23:06:13.451Z",
+  "lastCollectionAt": "2026-12-02T23:06:18.947Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
