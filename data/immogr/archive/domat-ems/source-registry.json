@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-02T17:12:00.658Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ff818601567b7d03",
+      "localityId": "domat-ems",
+      "name": "Wayback snapshot candidate for Domat/Ems: /_docn/6378803/Gem-DomatEms_Budgetbroschuere_2025_web_%28nach_%C3%84nderungen_GR-S.pdf",
+      "canonicalUrl": "https://web.archive.org/web/20260610003405id_/https://www.domat-ems.ch/_docn/6378803/Gem-DomatEms_Budgetbroschuere_2025_web_%28nach_%C3%84nderungen_GR-S.pdf",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-02T17:43:01.148Z",
+      "lastCheckedAt": "2026-12-02T17:43:01.148Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
