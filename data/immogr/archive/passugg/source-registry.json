@@ -4475,6 +4475,18 @@
       "lastCheckedAt": "2026-12-02T02:47:40.879Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b0039a511f7fa918",
+      "localityId": "passugg",
+      "name": "Hotel- + Tourismus-Revue 51",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:editor=hotelleriesuisse&f:journal=htr-004",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:48:27.275Z",
+      "lastCheckedAt": "2026-12-02T02:48:27.275Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
