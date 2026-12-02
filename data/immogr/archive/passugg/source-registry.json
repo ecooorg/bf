@@ -6719,6 +6719,18 @@
       "lastCheckedAt": "2026-12-02T06:46:42.371Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8a9a19c62b37ceb2",
+      "localityId": "passugg",
+      "name": "Zeige 14 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&expand=type&page=7",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:47:44.770Z",
+      "lastCheckedAt": "2026-12-02T06:47:44.770Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
