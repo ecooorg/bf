@@ -1100,6 +1100,18 @@
       "lastCheckedAt": "2026-12-02T18:19:15.882Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c8d9c8a5e649e504",
+      "localityId": "tschiertschen",
+      "name": "SwissCollections record for Tschiertschen: Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:10 500 und 1:14 000 ; E 9°34'-E 9°43'/N 46°51'-N 46°45' Zürich, ZB, Kartensammlung , 16 Jh 09: 45",
+      "canonicalUrl": "https://swisscollections.ch/Record/991062654079705501?sid=268735680",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T21:03:33.919Z",
+      "lastCheckedAt": "2026-12-02T21:03:33.919Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
