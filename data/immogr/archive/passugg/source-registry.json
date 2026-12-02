@@ -3695,6 +3695,18 @@
       "lastCheckedAt": "2026-12-02T01:49:15.375Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e887d8504e0121dc",
+      "localityId": "passugg",
+      "name": "Naturforschende Gesellschaft Graubünden 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=Naturforschende%20Gesellschaft%20Graub%C3%BCnden",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:49:58.972Z",
+      "lastCheckedAt": "2026-12-02T01:49:58.972Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

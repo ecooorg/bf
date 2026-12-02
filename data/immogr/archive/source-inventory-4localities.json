@@ -18556,10 +18556,15 @@
       "title": "Naturforschende Gesellschaft Graubünden 1",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=Naturforschende%20Gesellschaft%20Graub%C3%BCnden",
       "period": "Discovered as a linked public archive/document from Coaz, C. 11",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C."
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:49:58.972Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=Naturforschende%20Gesellschaft%20Graub%C3%BCnden",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:49:58.972Z"
     },
     {
       "recordId": "src-07a8d9eb0dbadde1",
@@ -93926,6 +93931,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Schmid,%20C.&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-93d87f2842818d31",
+      "sourceId": "src-93d87f2842818d31",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz%2C+C.&f:editor=Naturforschende+Gesellschaft+Graub%C3%BCnden&lang=de",
+      "period": "Discovered as a linked public archive/document from Naturforschende Gesellschaft Graubünden 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=Naturforschende%20Gesellschaft%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-13d52ec91ff3e610",
+      "sourceId": "src-13d52ec91ff3e610",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz%2C+C.&f:editor=Naturforschende+Gesellschaft+Graub%C3%BCnden&lang=fr",
+      "period": "Discovered as a linked public archive/document from Naturforschende Gesellschaft Graubünden 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=Naturforschende%20Gesellschaft%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-4e63b03217523fbb",
+      "sourceId": "src-4e63b03217523fbb",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz%2C+C.&f:editor=Naturforschende+Gesellschaft+Graub%C3%BCnden&lang=en",
+      "period": "Discovered as a linked public archive/document from Naturforschende Gesellschaft Graubünden 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=Naturforschende%20Gesellschaft%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-ab5ff07a0badf7da",
+      "sourceId": "src-ab5ff07a0badf7da",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Autor Coaz, C.",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:editor=Naturforschende%20Gesellschaft%20Graub%C3%BCnden",
+      "period": "Discovered as a linked public archive/document from Naturforschende Gesellschaft Graubünden 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=Naturforschende%20Gesellschaft%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-a416676bd78e1430",
+      "sourceId": "src-a416676bd78e1430",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Naturwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:author=Coaz,%20C.&f:editor=Naturforschende%20Gesellschaft%20Graub%C3%BCnden",
+      "period": "Discovered as a linked public archive/document from Naturforschende Gesellschaft Graubünden 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=Naturforschende%20Gesellschaft%20Graub%C3%BCnden"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -93946,7 +94016,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T01:49:48.881Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T01:49:58.972Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
