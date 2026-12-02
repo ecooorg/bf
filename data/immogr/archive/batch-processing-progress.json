@@ -6,7 +6,7 @@
   "completedLocalities": [
     "tschiertschen"
   ],
-  "currentLocality": null,
+  "currentLocality": "praden",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -20,5 +20,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:23:16.764Z"
+  "updatedAt": "2026-12-02T21:23:18.314Z"
 }
