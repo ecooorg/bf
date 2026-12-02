@@ -625,7 +625,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
               const evidence=[...(unit.evidence||[])];let unitChanged=false;
               for(const item of candidate.evidence||[]){
                 const wholeEvidence={...item,entry:String(candidate.displayName)+' (whole house)',scope:'whole_property'};
-                if(!evidence.some((other:any)=>other.documentId===wholeEvidence.documentId&&other.entry===wholeEvidence.entry&&other.url===wholeEvidence.url&&other.quote===wholeEvidence.quote)){evidence.push(wholeEvidence);unitChanged=true;}
+                const sameEvidenceIndex=evidence.findIndex((other:any)=>other.documentId===wholeEvidence.documentId&&other.entry===wholeEvidence.entry&&other.url===wholeEvidence.url&&String(other.page||'')===String(wholeEvidence.page||''));if(sameEvidenceIndex<0){evidence.push(wholeEvidence);unitChanged=true;}else if(wholeEvidence.quote&&(!evidence[sameEvidenceIndex].quote||String(wholeEvidence.quote).length<String(evidence[sameEvidenceIndex].quote).length)){evidence[sameEvidenceIndex]={...evidence[sameEvidenceIndex],...wholeEvidence};unitChanged=true;}
               }
               const rentalEpisodes=[...(unit.rentalEpisodes||[])];
               for(const episode of candidate.rentalEpisodes||[]){
@@ -667,7 +667,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
         if(address!==match.address)changed=true;
         const contacts=[...(match.contacts||[])];
         for(const incoming of candidate.contacts||[])if(!contacts.some((item:any)=>item.type===incoming.type&&item.value===incoming.value)){contacts.push(incoming);changed=true;}
-        for(const item of candidate.evidence||[])if(!evidence.some((other:any)=>other.documentId===item.documentId&&other.entry===item.entry&&other.url===item.url&&other.quote===item.quote)){evidence.push(item);changed=true;}
+        for(const item of candidate.evidence||[]){const sameEvidenceIndex=evidence.findIndex((other:any)=>other.documentId===item.documentId&&other.entry===item.entry&&other.url===item.url&&String(other.page||'')===String(item.page||''));if(sameEvidenceIndex<0){evidence.push(item);changed=true;}else if(item.quote&&(!evidence[sameEvidenceIndex].quote||String(item.quote).length<String(evidence[sameEvidenceIndex].quote).length)){evidence[sameEvidenceIndex]={...evidence[sameEvidenceIndex],...item};changed=true;}}
         const rentalEpisodes=[...(match.rentalEpisodes||[])];
         for(const incoming of candidate.rentalEpisodes||[]){
           const current=rentalEpisodes.find((episode:any)=>String(episode.from||'')===String(incoming.from||''));
