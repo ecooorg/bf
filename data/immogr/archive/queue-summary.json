@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T11:12:23.196Z",
+  "generatedAt": "2026-12-02T11:15:37.595Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -12,43 +12,34 @@
   "localities": {
     "tschiertschen": {
       "queue": {
-        "total": 2857,
+        "total": 135,
         "pending": 0,
-        "captured": 125,
-        "metadata_only": 16,
-        "manual_review": 2716,
+        "captured": 118,
+        "metadata_only": 7,
+        "manual_review": 10,
         "error": 0,
         "other": 0
       },
       "byFamily": {
-        "historical_accommodation_catalogues": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 2,
-          "error": 0,
-          "other": 0,
-          "total": 2
-        },
-        "local_associations_and_directories": {
-          "pending": 0,
-          "captured": 1,
-          "metadata_only": 0,
-          "manual_review": 3,
-          "error": 0,
-          "other": 0,
-          "total": 4
-        },
         "municipal_and_tourism_archives": {
           "pending": 0,
           "captured": 14,
           "metadata_only": 1,
-          "manual_review": 4,
+          "manual_review": 3,
           "error": 0,
           "other": 0,
-          "total": 19
+          "total": 18
         },
         "public_documents_and_maps": {
+          "pending": 0,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 1,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "local_associations_and_directories": {
           "pending": 0,
           "captured": 0,
           "metadata_only": 0,
@@ -61,66 +52,12 @@
           "pending": 0,
           "captured": 28,
           "metadata_only": 0,
-          "manual_review": 71,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 99
-        },
-        "historical_newspapers_and_classifieds": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
+          "total": 28
         },
         "museum_and_photo_archives": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
-          "manual_review": 34,
-          "error": 0,
-          "other": 0,
-          "total": 35
-        },
-        "historical_geography_and_topography": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "historical_demography_and_social_history": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "archaeology_and_historical_findings": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "historical_municipal_documents": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "historical_municipal_archives": {
           "pending": 0,
           "captured": 0,
           "metadata_only": 1,
@@ -138,29 +75,11 @@
           "other": 0,
           "total": 1
         },
-        "education_and_school_archives": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
         "public_statistics": {
           "pending": 0,
           "captured": 0,
           "metadata_only": 1,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 2
-        },
-        "historical_cartography": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -174,7 +93,7 @@
           "other": 0,
           "total": 2
         },
-        "state_archive_catalogues": {
+        "historical_municipal_archives": {
           "pending": 0,
           "captured": 0,
           "metadata_only": 1,
@@ -182,15 +101,6 @@
           "error": 0,
           "other": 0,
           "total": 1
-        },
-        "built_heritage_history": {
-          "pending": 0,
-          "captured": 4,
-          "metadata_only": 0,
-          "manual_review": 3,
-          "error": 0,
-          "other": 0,
-          "total": 7
         },
         "newspaper_archives": {
           "pending": 0,
@@ -201,52 +111,16 @@
           "other": 0,
           "total": 1
         },
-        "periodical_archives": {
+        "built_heritage_history": {
           "pending": 0,
-          "captured": 29,
-          "metadata_only": 0,
-          "manual_review": 2289,
-          "error": 0,
-          "other": 0,
-          "total": 2318
-        },
-        "bibliographic_catalogues": {
-          "pending": 0,
-          "captured": 0,
+          "captured": 3,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 1
-        },
-        "commons_image_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
+          "total": 4
         },
         "wikipedia_discovery": {
-          "pending": 0,
-          "captured": 1,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 2
-        },
-        "wikidata_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "porta_cultura_discovery": {
           "pending": 0,
           "captured": 0,
           "metadata_only": 0,
@@ -257,93 +131,39 @@
         },
         "internet_archive_discovery": {
           "pending": 0,
-          "captured": 2,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 2
-        },
-        "google_books_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
           "error": 0,
           "other": 0,
           "total": 1
         },
         "openalex_discovery": {
           "pending": 0,
-          "captured": 4,
-          "metadata_only": 5,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 10
-        },
-        "wayback_discovery": {
-          "pending": 0,
-          "captured": 0,
+          "captured": 3,
           "metadata_only": 0,
-          "manual_review": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 1
-        },
-        "digitized_manuscripts": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "digitized_books": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "memobase_audiovisual_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
+          "total": 3
         },
         "swisscollections_bibliographic_discovery": {
           "pending": 0,
           "captured": 42,
           "metadata_only": 0,
-          "manual_review": 289,
-          "error": 0,
-          "other": 0,
-          "total": 331
-        },
-        "graubunden_open_data_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "audiovisual_archive": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 1
+          "total": 43
+        },
+        "periodical_archives": {
+          "pending": 0,
+          "captured": 27,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 27
         }
       },
       "documents": 96,
@@ -361,17 +181,17 @@
           "propertyCandidates": 0
         },
         "2008": {
-          "sourcePeriodClaims": 4,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2009": {
-          "sourcePeriodClaims": 4,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2010": {
-          "sourcePeriodClaims": 5,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 1,
           "propertyCandidates": 0
         },
@@ -391,7 +211,7 @@
           "propertyCandidates": 0
         },
         "2014": {
-          "sourcePeriodClaims": 3,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -401,12 +221,12 @@
           "propertyCandidates": 32
         },
         "2016": {
-          "sourcePeriodClaims": 33,
+          "sourcePeriodClaims": 24,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2017": {
-          "sourcePeriodClaims": 7,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 1,
           "propertyCandidates": 0
         },
@@ -416,7 +236,7 @@
           "propertyCandidates": 0
         },
         "2019": {
-          "sourcePeriodClaims": 3,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 2,
           "propertyCandidates": 0
         },
@@ -426,7 +246,7 @@
           "propertyCandidates": 0
         },
         "2021": {
-          "sourcePeriodClaims": 9,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -459,11 +279,11 @@
     },
     "praden": {
       "queue": {
-        "total": 2494,
+        "total": 107,
         "pending": 0,
-        "captured": 112,
-        "metadata_only": 7,
-        "manual_review": 2375,
+        "captured": 95,
+        "metadata_only": 3,
+        "manual_review": 9,
         "error": 0,
         "other": 0
       },
@@ -472,19 +292,19 @@
           "pending": 0,
           "captured": 1,
           "metadata_only": 0,
-          "manual_review": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 2
+          "total": 1
         },
         "public_documents_and_maps": {
           "pending": 0,
           "captured": 4,
           "metadata_only": 0,
-          "manual_review": 3,
+          "manual_review": 2,
           "error": 0,
           "other": 0,
-          "total": 7
+          "total": 6
         },
         "local_associations_and_directories": {
           "pending": 0,
@@ -504,137 +324,11 @@
           "other": 0,
           "total": 1
         },
-        "commons_image_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "wikipedia_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "wikidata_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "porta_cultura_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "e_periodica_discovery": {
-          "pending": 0,
-          "captured": 5,
-          "metadata_only": 0,
-          "manual_review": 2223,
-          "error": 0,
-          "other": 0,
-          "total": 2228
-        },
-        "internet_archive_discovery": {
-          "pending": 0,
-          "captured": 41,
-          "metadata_only": 0,
-          "manual_review": 5,
-          "error": 0,
-          "other": 0,
-          "total": 46
-        },
-        "google_books_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "openalex_discovery": {
-          "pending": 0,
-          "captured": 4,
-          "metadata_only": 2,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 6
-        },
-        "wayback_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "digitized_manuscripts": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "digitized_books": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "memobase_audiovisual_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "swisscollections_bibliographic_discovery": {
-          "pending": 0,
-          "captured": 13,
-          "metadata_only": 0,
-          "manual_review": 131,
-          "error": 0,
-          "other": 0,
-          "total": 144
-        },
-        "graubunden_open_data_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
-          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -656,6 +350,42 @@
           "error": 0,
           "other": 0,
           "total": 1
+        },
+        "internet_archive_discovery": {
+          "pending": 0,
+          "captured": 40,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 40
+        },
+        "openalex_discovery": {
+          "pending": 0,
+          "captured": 2,
+          "metadata_only": 2,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 4
+        },
+        "swisscollections_bibliographic_discovery": {
+          "pending": 0,
+          "captured": 2,
+          "metadata_only": 0,
+          "manual_review": 1,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        },
+        "e_periodica_discovery": {
+          "pending": 0,
+          "captured": 2,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 2
         }
       },
       "documents": 96,
@@ -673,7 +403,7 @@
           "propertyCandidates": 0
         },
         "2008": {
-          "sourcePeriodClaims": 3,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -683,7 +413,7 @@
           "propertyCandidates": 0
         },
         "2010": {
-          "sourcePeriodClaims": 7,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -703,7 +433,7 @@
           "propertyCandidates": 0
         },
         "2014": {
-          "sourcePeriodClaims": 4,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 1,
           "propertyCandidates": 0
         },
@@ -713,12 +443,12 @@
           "propertyCandidates": 0
         },
         "2016": {
-          "sourcePeriodClaims": 23,
+          "sourcePeriodClaims": 13,
           "publishedDocuments": 3,
           "propertyCandidates": 0
         },
         "2017": {
-          "sourcePeriodClaims": 11,
+          "sourcePeriodClaims": 5,
           "publishedDocuments": 9,
           "propertyCandidates": 0
         },
@@ -738,7 +468,7 @@
           "propertyCandidates": 0
         },
         "2021": {
-          "sourcePeriodClaims": 7,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 2,
           "propertyCandidates": 0
         },
@@ -771,11 +501,11 @@
     },
     "passugg": {
       "queue": {
-        "total": 3293,
-        "pending": 70,
-        "captured": 111,
-        "metadata_only": 9,
-        "manual_review": 3103,
+        "total": 121,
+        "pending": 69,
+        "captured": 37,
+        "metadata_only": 3,
+        "manual_review": 12,
         "error": 0,
         "other": 0
       },
@@ -793,48 +523,12 @@
           "pending": 0,
           "captured": 1,
           "metadata_only": 0,
-          "manual_review": 3,
+          "manual_review": 2,
           "error": 0,
           "other": 0,
-          "total": 4
+          "total": 3
         },
         "historical_accommodation_catalogues": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "commons_image_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "wikipedia_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "wikidata_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "porta_cultura_discovery": {
           "pending": 0,
           "captured": 0,
           "metadata_only": 0,
@@ -853,211 +547,148 @@
           "total": 1
         },
         "e_periodica_discovery": {
-          "pending": 70,
-          "captured": 84,
+          "pending": 69,
+          "captured": 28,
           "metadata_only": 0,
-          "manual_review": 2642,
-          "error": 0,
-          "other": 0,
-          "total": 2796
-        },
-        "internet_archive_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 1
-        },
-        "google_books_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
+          "total": 97
         },
         "openalex_discovery": {
           "pending": 0,
-          "captured": 6,
-          "metadata_only": 4,
-          "manual_review": 13,
+          "captured": 2,
+          "metadata_only": 3,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 23
-        },
-        "wayback_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "digitized_manuscripts": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "digitized_books": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
+          "total": 5
         },
         "memobase_audiovisual_discovery": {
           "pending": 0,
           "captured": 1,
           "metadata_only": 0,
-          "manual_review": 3,
+          "manual_review": 2,
           "error": 0,
           "other": 0,
-          "total": 4
+          "total": 3
         },
         "swisscollections_bibliographic_discovery": {
           "pending": 0,
-          "captured": 17,
+          "captured": 3,
           "metadata_only": 0,
-          "manual_review": 433,
+          "manual_review": 5,
           "error": 0,
           "other": 0,
-          "total": 450
-        },
-        "graubunden_open_data_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "historical_local_history": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
+          "total": 8
         }
       },
-      "documents": 42,
+      "documents": 43,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {
         "2006": {
-          "sourcePeriodClaims": 1,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 3,
           "propertyCandidates": 0
         },
         "2007": {
-          "sourcePeriodClaims": 1,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2008": {
-          "sourcePeriodClaims": 1,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2009": {
-          "sourcePeriodClaims": 1,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2010": {
-          "sourcePeriodClaims": 1,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2011": {
-          "sourcePeriodClaims": 1,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2012": {
-          "sourcePeriodClaims": 1,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2013": {
-          "sourcePeriodClaims": 9,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2014": {
-          "sourcePeriodClaims": 9,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 4,
           "propertyCandidates": 0
         },
         "2015": {
-          "sourcePeriodClaims": 11,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2016": {
-          "sourcePeriodClaims": 11,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2017": {
-          "sourcePeriodClaims": 11,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2018": {
-          "sourcePeriodClaims": 11,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2019": {
-          "sourcePeriodClaims": 11,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2020": {
-          "sourcePeriodClaims": 11,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2021": {
-          "sourcePeriodClaims": 11,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2022": {
-          "sourcePeriodClaims": 11,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2023": {
-          "sourcePeriodClaims": 11,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2024": {
-          "sourcePeriodClaims": 14,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2025": {
-          "sourcePeriodClaims": 20,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2026": {
-          "sourcePeriodClaims": 28,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         }
@@ -1065,11 +696,11 @@
     },
     "chur": {
       "queue": {
-        "total": 2743,
+        "total": 235,
         "pending": 6,
-        "captured": 210,
-        "metadata_only": 14,
-        "manual_review": 2513,
+        "captured": 185,
+        "metadata_only": 7,
+        "manual_review": 37,
         "error": 0,
         "other": 0
       },
@@ -1083,59 +714,23 @@
           "other": 0,
           "total": 131
         },
-        "public_documents_and_maps": {
-          "pending": 0,
-          "captured": 2,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 3
-        },
         "local_associations_and_directories": {
           "pending": 0,
-          "captured": 3,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 3,
           "error": 0,
           "other": 0,
-          "total": 6
+          "total": 4
         },
-        "commons_image_discovery": {
+        "public_documents_and_maps": {
           "pending": 0,
-          "captured": 6,
-          "metadata_only": 4,
-          "manual_review": 39,
-          "error": 0,
-          "other": 0,
-          "total": 49
-        },
-        "wikipedia_discovery": {
-          "pending": 0,
-          "captured": 3,
+          "captured": 2,
           "metadata_only": 0,
-          "manual_review": 34,
-          "error": 0,
-          "other": 0,
-          "total": 37
-        },
-        "wikidata_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 1
-        },
-        "porta_cultura_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
+          "total": 2
         },
         "swiss_newspapers_discovery": {
           "pending": 0,
@@ -1146,95 +741,14 @@
           "other": 0,
           "total": 1
         },
-        "e_periodica_discovery": {
-          "pending": 4,
-          "captured": 15,
-          "metadata_only": 0,
-          "manual_review": 1935,
-          "error": 0,
-          "other": 0,
-          "total": 1954
-        },
-        "internet_archive_discovery": {
-          "pending": 0,
-          "captured": 13,
-          "metadata_only": 0,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 13
-        },
-        "google_books_discovery": {
+        "wikipedia_discovery": {
           "pending": 0,
           "captured": 0,
           "metadata_only": 0,
-          "manual_review": 1,
+          "manual_review": 11,
           "error": 0,
           "other": 0,
-          "total": 1
-        },
-        "openalex_discovery": {
-          "pending": 0,
-          "captured": 15,
-          "metadata_only": 8,
-          "manual_review": 68,
-          "error": 0,
-          "other": 0,
-          "total": 91
-        },
-        "wayback_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "digitized_manuscripts": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "digitized_books": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "memobase_audiovisual_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "swisscollections_bibliographic_discovery": {
-          "pending": 0,
-          "captured": 9,
-          "metadata_only": 0,
-          "manual_review": 394,
-          "error": 0,
-          "other": 0,
-          "total": 403
-        },
-        "graubunden_open_data_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 1,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
+          "total": 11
         },
         "hls_local_history": {
           "pending": 0,
@@ -1256,21 +770,66 @@
         },
         "historical_photo_catalogue": {
           "pending": 2,
-          "captured": 19,
+          "captured": 11,
           "metadata_only": 0,
-          "manual_review": 13,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 34
+          "total": 13
+        },
+        "commons_image_discovery": {
+          "pending": 0,
+          "captured": 0,
+          "metadata_only": 3,
+          "manual_review": 4,
+          "error": 0,
+          "other": 0,
+          "total": 7
+        },
+        "internet_archive_discovery": {
+          "pending": 0,
+          "captured": 12,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 12
+        },
+        "openalex_discovery": {
+          "pending": 0,
+          "captured": 12,
+          "metadata_only": 4,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 16
+        },
+        "swisscollections_bibliographic_discovery": {
+          "pending": 0,
+          "captured": 9,
+          "metadata_only": 0,
+          "manual_review": 1,
+          "error": 0,
+          "other": 0,
+          "total": 10
         },
         "historical_local_history": {
           "pending": 0,
           "captured": 5,
           "metadata_only": 0,
-          "manual_review": 6,
+          "manual_review": 4,
           "error": 0,
           "other": 0,
-          "total": 11
+          "total": 9
+        },
+        "e_periodica_discovery": {
+          "pending": 4,
+          "captured": 13,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 17
         }
       },
       "documents": 173,
@@ -1283,7 +842,7 @@
           "propertyCandidates": 0
         },
         "2007": {
-          "sourcePeriodClaims": 45,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -1328,7 +887,7 @@
           "propertyCandidates": 0
         },
         "2016": {
-          "sourcePeriodClaims": 2,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 2,
           "propertyCandidates": 0
         },
