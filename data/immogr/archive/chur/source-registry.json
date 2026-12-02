@@ -1835,6 +1835,18 @@
       "lastCheckedAt": "2026-12-02T00:19:53.381Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f78e1fc565774088",
+      "localityId": "chur",
+      "name": "Partnerstädte",
+      "canonicalUrl": "https://www.chur.ch/index.php/partnerstadt",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:20:31.271Z",
+      "lastCheckedAt": "2026-12-02T00:20:31.271Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
