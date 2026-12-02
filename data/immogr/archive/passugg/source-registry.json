@@ -3707,6 +3707,18 @@
       "lastCheckedAt": "2026-12-02T01:49:58.972Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-07a8d9eb0dbadde1",
+      "localityId": "passugg",
+      "name": "Geschichte, Geografie 10",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=history,%20geography&f:author=Coaz,%20C.",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:50:43.578Z",
+      "lastCheckedAt": "2026-12-02T01:50:43.578Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
