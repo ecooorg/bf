@@ -24593,10 +24593,15 @@
       "title": "Français",
       "url": "https://www.e-periodica.ch/search?lang=fr&q=passugg&page=3",
       "period": "Discovered as a linked public archive/document from 3",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&page=3"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&page=3",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T05:45:20.607Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&page=3",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T05:45:20.607Z"
     },
     {
       "recordId": "src-72fe0ef523e7982d",
@@ -176878,7 +176883,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T05:45:06.503Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T05:45:20.607Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
