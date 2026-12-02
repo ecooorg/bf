@@ -6799,6 +6799,18 @@
       "lastCheckedAt": "2026-12-02T04:52:48.381Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3cdaa1331bff8085",
+      "localityId": "tschiertschen",
+      "name": "Register 23",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=social%20sciences&f:type=Index",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T04:53:43.972Z",
+      "lastCheckedAt": "2026-12-02T04:53:43.972Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
