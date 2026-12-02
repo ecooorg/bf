@@ -11075,10 +11075,93 @@
       "title": "Benefits with the guest card",
       "url": "https://www.chur.graubuenden.ch/en/angebot/gaestekarte-chur",
       "period": "Discovered as a linked public archive/document from EN",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.graubuenden.ch/en/newsletter-0",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T12:05:30.038Z",
+      "finalUrl": "https://www.chur.graubuenden.ch/en/angebot/gaestekarte-chur",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T12:05:30.038Z"
+    },
+    {
+      "recordId": "src-ef01d3c8150df486",
+      "sourceId": "src-ef01d3c8150df486",
+      "locality": "chur",
+      "family": "current_tourism_catalogues",
+      "title": "Mehr anzeigen",
+      "url": "https://www.chur.graubuenden.ch/sites/chur/files/2023-10/zonenplan-chur-Transreno.pdf",
+      "period": "Discovered as a linked public archive/document from Benefits with the guest card",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.graubuenden.ch/en/newsletter-0"
+      "discoveredFrom": "https://www.chur.graubuenden.ch/en/angebot/gaestekarte-chur"
+    },
+    {
+      "recordId": "src-ffe880f52ca9ae24",
+      "sourceId": "src-ffe880f52ca9ae24",
+      "locality": "chur",
+      "family": "current_tourism_catalogues",
+      "title": "Mehr anzeigen",
+      "url": "https://www.chur.graubuenden.ch/de/uebersicht-ausflugsziele/raetisches-museum",
+      "period": "Discovered as a linked public archive/document from Benefits with the guest card",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.graubuenden.ch/en/angebot/gaestekarte-chur"
+    },
+    {
+      "recordId": "src-cff57f5d813066ee",
+      "sourceId": "src-cff57f5d813066ee",
+      "locality": "chur",
+      "family": "current_tourism_catalogues",
+      "title": "Mehr anzeigen",
+      "url": "https://www.chur.graubuenden.ch/en/attractions/graubunden-art-museum",
+      "period": "Discovered as a linked public archive/document from Benefits with the guest card",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.graubuenden.ch/en/angebot/gaestekarte-chur"
+    },
+    {
+      "recordId": "src-8265cc5692bd560d",
+      "sourceId": "src-8265cc5692bd560d",
+      "locality": "chur",
+      "family": "current_tourism_catalogues",
+      "title": "Mehr anzeigen",
+      "url": "https://www.chur.graubuenden.ch/en/attractions/graubunden-natural-history-museum-0",
+      "period": "Discovered as a linked public archive/document from Benefits with the guest card",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.graubuenden.ch/en/angebot/gaestekarte-chur"
+    },
+    {
+      "recordId": "src-75604484e2e959c9",
+      "sourceId": "src-75604484e2e959c9",
+      "locality": "chur",
+      "family": "current_tourism_catalogues",
+      "title": "Mehr anzeigen",
+      "url": "https://www.chur.graubuenden.ch/de/uebersicht-ausflugsziele/domschatzmuseum",
+      "period": "Discovered as a linked public archive/document from Benefits with the guest card",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.graubuenden.ch/en/angebot/gaestekarte-chur"
+    },
+    {
+      "recordId": "src-15567671c3b4ddd3",
+      "sourceId": "src-15567671c3b4ddd3",
+      "locality": "chur",
+      "family": "current_tourism_catalogues",
+      "title": "Mehr anzeigen",
+      "url": "https://www.chur.graubuenden.ch/en/booking/offers/day-trips-excursions/urban-golf",
+      "period": "Discovered as a linked public archive/document from Benefits with the guest card",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.graubuenden.ch/en/angebot/gaestekarte-chur"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -11100,6 +11183,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T12:05:16.947Z",
+  "lastCollectionAt": "2026-12-02T12:05:30.038Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
