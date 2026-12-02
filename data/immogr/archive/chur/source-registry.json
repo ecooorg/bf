@@ -5171,6 +5171,18 @@
       "lastCheckedAt": "2026-12-02T06:40:20.263Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b2047981d31f8d6c",
+      "localityId": "chur",
+      "name": "Zeige 10 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:journal=jbl-002&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:41:26.563Z",
+      "lastCheckedAt": "2026-12-02T06:41:26.563Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
