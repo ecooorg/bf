@@ -3631,6 +3631,18 @@
       "lastCheckedAt": "2026-12-02T00:42:54.873Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d5db91488f24b84c",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1012, Ed. 1978 : Singen (1980)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991136716459705501/HierarchyTree?recordID=991136716459705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:43:35.272Z",
+      "lastCheckedAt": "2026-12-02T00:43:35.272Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
