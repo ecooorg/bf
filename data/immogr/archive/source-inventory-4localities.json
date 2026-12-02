@@ -33239,10 +33239,15 @@
       "title": "Verein für Bündner Kulturforschung 10",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Daum,%20Marlise&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
       "period": "Discovered as a linked public archive/document from Daum, Marlise 10",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Daum,%20Marlise"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Daum,%20Marlise",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:55:58.271Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Daum,%20Marlise&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:55:58.271Z"
     },
     {
       "recordId": "src-466682129477adf3",
@@ -122839,6 +122844,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-1e8e9fc4034f23b9",
+      "sourceId": "src-1e8e9fc4034f23b9",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Daum%2C+Marlise&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=de",
+      "period": "Discovered as a linked public archive/document from Verein für Bündner Kulturforschung 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Daum,%20Marlise&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+    },
+    {
+      "recordId": "src-e332329d59f2ba2c",
+      "sourceId": "src-e332329d59f2ba2c",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Daum%2C+Marlise&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=fr",
+      "period": "Discovered as a linked public archive/document from Verein für Bündner Kulturforschung 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Daum,%20Marlise&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+    },
+    {
+      "recordId": "src-488a7ad1c6d50ea4",
+      "sourceId": "src-488a7ad1c6d50ea4",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Daum%2C+Marlise&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=en",
+      "period": "Discovered as a linked public archive/document from Verein für Bündner Kulturforschung 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Daum,%20Marlise&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+    },
+    {
+      "recordId": "src-01e08d6815c7a2cb",
+      "sourceId": "src-01e08d6815c7a2cb",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Geschichte, Geografie 10",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:author=Daum,%20Marlise&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "period": "Discovered as a linked public archive/document from Verein für Bündner Kulturforschung 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Daum,%20Marlise&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -122859,7 +122916,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T02:55:46.085Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T02:55:58.271Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

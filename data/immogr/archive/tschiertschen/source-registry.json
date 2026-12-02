@@ -5527,6 +5527,18 @@
       "lastCheckedAt": "2026-12-02T02:54:39.182Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c8797eb30a203c82",
+      "localityId": "tschiertschen",
+      "name": "Verein für Bündner Kulturforschung 10",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Daum,%20Marlise&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T02:55:58.271Z",
+      "lastCheckedAt": "2026-12-02T02:55:58.271Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
