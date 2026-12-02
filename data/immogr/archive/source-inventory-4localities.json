@@ -24437,10 +24437,15 @@
       "title": "Français",
       "url": "https://www.e-periodica.ch/search?f:type=Issue&lang=fr&q=chur",
       "period": "Discovered as a linked public archive/document from Heft 49’012",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Issue"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Issue",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:04:25.571Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Issue",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:04:25.571Z"
     },
     {
       "recordId": "src-cdcc14f9dbaee51e",
@@ -101545,6 +101550,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=praden&f:author=%5Bs.n.%5D"
+    },
+    {
+      "recordId": "src-7548672e9d04a10f",
+      "sourceId": "src-7548672e9d04a10f",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "5",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&page=5",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=fr&q=chur"
+    },
+    {
+      "recordId": "src-6814f7cac69a0191",
+      "sourceId": "src-6814f7cac69a0191",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "6",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&page=6",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=fr&q=chur"
+    },
+    {
+      "recordId": "src-92a566cd70a963fc",
+      "sourceId": "src-92a566cd70a963fc",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "7",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&page=7",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=fr&q=chur"
+    },
+    {
+      "recordId": "src-d3b854b03a14d366",
+      "sourceId": "src-d3b854b03a14d366",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "8",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&page=8",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=fr&q=chur"
+    },
+    {
+      "recordId": "src-37f8da4f36eb00e5",
+      "sourceId": "src-37f8da4f36eb00e5",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "9",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&page=9",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=fr&q=chur"
+    },
+    {
+      "recordId": "src-148fe03a6e5b0dc0",
+      "sourceId": "src-148fe03a6e5b0dc0",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "10",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&page=10",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=fr&q=chur"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -101565,7 +101648,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T02:04:11.971Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T02:04:25.571Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
