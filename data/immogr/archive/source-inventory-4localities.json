@@ -15221,13 +15221,12 @@
       "url": "https://swisscollections.ch/data-export/download?search-id=268671766",
       "period": "Discovered as a linked public archive/document from Swisscollections national library/archive catalogue search: Chur",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur&type=AllFields&limit=50",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-02T00:44:52.572Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-02T00:55:23.378Z",
       "lastError": "SOURCE_HTTP_400",
-      "nextAttemptAt": "2026-12-02T00:54:52.972Z",
       "failureClass": "transient"
     },
     {
@@ -73188,7 +73187,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:55:12.472Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:55:23.378Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
