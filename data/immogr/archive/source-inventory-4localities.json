@@ -49853,10 +49853,15 @@
       "title": "4",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&f:journal=sha-001&page=4",
       "period": "Discovered as a linked public archive/document from Schweizerisches Handelsamtsblatt = Feuille officielle suisse du commerce = Foglio ufficiale svizzero di commercio 572",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&f:journal=sha-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&f:journal=sha-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:49:26.223Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&f:journal=sha-001&page=4",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:49:26.223Z"
     },
     {
       "recordId": "src-5f8d380bc8ec3a1a",
@@ -227690,6 +227695,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:editor=Verlags-AG%20der%20akademischen%20technischen%20Vereine&expand=type"
+    },
+    {
+      "recordId": "src-07c33b5fb7df197b",
+      "sourceId": "src-07c33b5fb7df197b",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=tschiertschen&page=4&lang=de&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&f:journal=sha-001&page=4"
+    },
+    {
+      "recordId": "src-2fddb5230c4b3742",
+      "sourceId": "src-2fddb5230c4b3742",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=tschiertschen&page=4&lang=fr&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&f:journal=sha-001&page=4"
+    },
+    {
+      "recordId": "src-365f60f362d62660",
+      "sourceId": "src-365f60f362d62660",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=tschiertschen&page=4&lang=en&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&f:journal=sha-001&page=4"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -227710,7 +227754,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T09:49:10.817Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T09:49:26.223Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
