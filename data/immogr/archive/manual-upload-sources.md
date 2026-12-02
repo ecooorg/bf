@@ -4,13 +4,15 @@ This is a retrieval list, not a claim that the linked brochures are complete for
 
 ## Tschiertschen
 
+- Current official accommodation directory with individual Ferienwohnungen: https://shop.churtourismus.ch/Tschiertschen/ukv (the current directory is evidence/discovery only; request archived yearly editions for 2006–2026).
 - Official brochures (current Winter 2025/26, Summer 2025, guest information; request archived editions 2006–2026 from Info Tschiertschen-Praden): https://www.tschiertschen.ch/de/service/information/broschueren
-- Direct Winter 2025/26 brochure covering Tschiertschen and Praden: https://www.chur.graubuenden.ch/sites/chur/files/2025-12/tschiertschen_winter_broschuere_2025-2026.pdf
+- Direct Winter 2025/26 brochure covering Tschiertschen and Praden: https://www.tschiertschen.ch/sites/tschiertschen/files/2025-09/tschiertschen_winter_broschuere_2025-2026.pdf
 - Winter Guide 2023/24 (regional accommodation index includes Tschiertschen): https://www.chur.graubuenden.ch/sites/chur/files/2023-10/Winter%20Guide%202324_final.pdf
 - Owner upload filename example: `tschiertschen_2023-24_winter_guide.pdf`
 
 ## Praden
 
+- Current regional accommodation directory includes at least a Praden Ferienwohnung entry; filter/inspect the Tschiertschen/Praden locality section: https://shop.churtourismus.ch/Tschiertschen/ukv (current listing is not a substitute for historical editions).
 - Kurhaus Praden official profile (26-person group accommodation; context only, not a residential-unit candidate): https://www.tschiertschen.ch/de/uebersicht-unterkuenfte/kurhaus-praden
 - Official Tschiertschen-Praden brochures page (request separate historic Praden accommodation/gastgeber lists for 2006–2026): https://www.tschiertschen.ch/de/service/information/broschueren
 - Tourism-office contact for historical editions: https://www.tschiertschen.ch/de/service/ueber-uns/kontakt
@@ -18,6 +20,7 @@ This is a retrieval list, not a claim that the linked brochures are complete for
 
 ## Passugg
 
+- No verified public 2006–2026 catalogue of independent residential Ferienwohnungen/Ferienhäuser in Passugg was found in this pass. Do not upload EHL school-hotel/student-room brochures as residential-property evidence. Ask Chur Tourismus whether any private accommodation directories existed for Passugg during 2006–2026.
 - EHL Passugg Campus Directives (2026; institutional school-hotel context only, not independent residential units): https://info.ehl.edu/hubfs/DL_Docs/EHL_SSTH_CampusDirectives_Passugg.pdf
 - EHL New Student Guide (2023; institutional campus/hotel context only): https://info.ehl.edu/hubfs/web/docs/EHL-New-Student-Guide-Passugg.pdf
 - EHL Passugg Professional Path brochure (2025; school-hotel context only): https://info.ehl.edu/hubfs/DL_Docs/EHL-HF-Brochure-EN.pdf.pdf
@@ -29,6 +32,7 @@ This is a retrieval list, not a claim that the linked brochures are complete for
 
 ## Chur
 
+- Chur Summer Guide 2023 is the strongest directly downloadable catalogue located in this pass: pages 48–50 include named accommodation and Ferienwohnungen in Chur; upload the complete PDF, then locality filtering must retain only Chur entries: https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf
 - Chur Tourismus accommodation directory (March 2024; hotels and room counts, context only—not residential apartment candidates): https://www.chur.graubuenden.ch/sites/chur/files/2024-03/uebernachten-in-chur_hotels.pdf
 - Chur Summer Guide 2023 (accommodation section pages 48–51; regional guide, only entries explicitly located in Chur/7000 are eligible): https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf
 - Chur begeistert 2024 (page 9 lists hotel partners plus Ferienwohnung Caluori, Guest House Chur and Solution-Grischun Apartments): https://www.chur.graubuenden.ch/sites/chur/files/2024-05/chur-begeistert-web.pdf
