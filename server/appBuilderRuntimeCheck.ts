@@ -5,6 +5,13 @@
  * The generated page is served from memory on a reserved origin that never resolves; only two script CDNs may be reached.
  */
 import type { RuntimeIssue, RuntimePort, RuntimeResult } from '../appBuilder/index.ts';
+import { access } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const execFileAsync = promisify(execFile);
 
 export const RUNTIME_ORIGIN = 'https://app.invalid';
 export const RUNTIME_ALLOWED_HOSTS = ['cdn.jsdelivr.net', 'cdnjs.cloudflare.com'] as const;
@@ -66,9 +73,23 @@ export interface RuntimeCheckOptions {
   /** Tests only: answer a request before the policy is consulted (for example a stand-in for a CDN script). */
   intercept?: (url: string) => { contentType: string; body: string } | null;
   noSandbox?: boolean;
+  /** Install the matching Chromium on first actual runtime check (production opt-in only). */
+  installBrowser?: boolean;
 }
 
 let queue: Promise<unknown> = Promise.resolve();
+let chromiumInstallPromise: Promise<void> | undefined;
+
+/** Ensure Playwright's exact Chromium build exists. Concurrent jobs share one install. */
+export async function ensureChromiumInstalled(executablePath: string, install: () => Promise<void>, allowInstall: boolean): Promise<boolean> {
+  try { await access(executablePath); return false; } catch { /* install below when explicitly enabled */ }
+  if (!allowInstall) throw new Error('chromium_not_installed');
+  if (!chromiumInstallPromise) {
+    chromiumInstallPromise = (async () => { await install(); await access(executablePath); })().finally(() => { chromiumInstallPromise = undefined; });
+  }
+  await chromiumInstallPromise;
+  return true;
+}
 
 export function createRuntimePort(options: RuntimeCheckOptions = {}): RuntimePort {
   return {
@@ -83,7 +104,7 @@ export function createRuntimePort(options: RuntimeCheckOptions = {}): RuntimePor
 /** The port, or undefined when the feature is not enabled for this deployment. */
 export function runtimePortFromEnv(env: NodeJS.ProcessEnv = process.env): RuntimePort | undefined {
   if (env.PROJECT_RUNTIME_CHECK !== 'true') return undefined;
-  return createRuntimePort({ noSandbox: env.RUNTIME_CHECK_NO_SANDBOX === 'true' });
+  return createRuntimePort({ noSandbox: env.RUNTIME_CHECK_NO_SANDBOX === 'true', installBrowser: true });
 }
 
 async function openOnce(files: Map<string, string>, options: RuntimeCheckOptions, signal?: AbortSignal): Promise<RuntimeResult> {
@@ -94,6 +115,11 @@ async function openOnce(files: Map<string, string>, options: RuntimeCheckOptions
     const pwName = 'playwright';
     const pw: any = await import(pwName).catch(() => null);
     if (!pw?.chromium) return { ran: false, issues: [], reason: 'playwright_unavailable' };
+    const executablePath = pw.chromium.executablePath();
+    await ensureChromiumInstalled(executablePath, async () => {
+      const cliPath = join(dirname(fileURLToPath(import.meta.resolve('playwright'))), 'cli.js');
+      await execFileAsync(process.execPath, [cliPath, 'install', 'chromium'], { timeout: 180_000, maxBuffer: 4 * 1024 * 1024 });
+    }, options.installBrowser === true);
     const launched = await pw.chromium.launch({ args: options.noSandbox ? ['--no-sandbox'] : [] }).catch((e: Error) => { throw Object.assign(new Error(`browser_unavailable: ${String(e.message).split('\n')[0].slice(0, 160)}`), { launch: true }); });
     browser = launched;
     const work = (async (): Promise<RuntimeResult> => {
