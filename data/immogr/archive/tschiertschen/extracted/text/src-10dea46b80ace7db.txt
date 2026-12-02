@@ -1,0 +1,131 @@
+Landeskarte der Schweiz 1:25 000 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Landeskarte der Schweiz 1:25 0... 
+
+ Landeskarte der Schweiz 1:25 000: = Carte nationale de la Suisse 1:25 000 = Carta nazionale della Svizzera 1:25 000
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Landeskarte der Schweiz 1:25 000 : = Carte nationale de la Suisse 1:25 000 = Carta nazionale della Svizzera 1:25 000 / Bundesamt für Landestopographie - Wabern , 1952- 
+
+ 249 Karten : mehrfarbig ; je 48 x 70 cm, gef. 19 x 13 cm 
+
+ Solothurn, Zentralbibliothek , ZBS Res GB 1 
+
+ Solothurn, Zentralbibliothek , ZBS FH G 29 ( Neueste Ausgaben )
+
+ Solothurn, Zentralbibliothek , ZBS GB 326 ( Ab Erwerbungsjahr 1982 )
+
+ Solothurn, Zentralbibliothek , ZBS GB 43 ( Bis Erwerbungsjahr 1982, hier nicht aufgenommene Blätter siehe Zeitschriftenkatalog )
+
+ Luzern, ZHB , Einzelsignaturen 
+
+ Bern, UB Geografie , GIUB TK ( Standort: siehe Einzelkarten )
+
+ Bern, UB Speichermagazin ( Standort: siehe Einzelkarten )
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 3 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45 
+
+ LEADER 
+ 00000nem a22000007ca4500 
+
+ 001 
+ 991158105289705501 
+
+ 005 
+ 20240314062601.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 201012m19529999sz | | ger|d 
+
+ 019 
+
+ |a  Ausg. grösser als 48 x 70 cm (Zusammensetzung) bei GT 536269 
+
+ 019 
+
+ |a  KEINE EXEMPLARE HIER ERFASSEN. Jede Karte wird individuell nachgewiesen. 
+
+ 019 
+
+ |a  Übergeordnete Aufnahme = Niveau supérieur = Livello superiore 
+ |5  SLSP/2020 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0055700 
+ |e  E0103000 
+ |f  N0474800 
+ |g  N0454800 
+
+ 035 
+
+ |a  (swissbib)238079988-41slsp_network 
+
+ 03

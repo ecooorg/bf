@@ -3415,6 +3415,18 @@
       "lastCheckedAt": "2026-12-02T00:27:29.872Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-10dea46b80ace7db",
+      "localityId": "tschiertschen",
+      "name": "Landeskarte der Schweiz 1:25 000 : = Carte nationale de la Suisse 1:25 000 = Carta nazionale della S...",
+      "canonicalUrl": "https://swisscollections.ch/Record/991158105289705501/HierarchyTree?recordID=991158105289705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:28:48.771Z",
+      "lastCheckedAt": "2026-12-02T00:28:48.771Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
