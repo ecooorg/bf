@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-82a64292e1d0589d",
+      "localityId": "malans",
+      "name": "Official municipality portal: Malans",
+      "canonicalUrl": "https://www.malans.ch/",
+      "canonicalDomain": "www.malans.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:46:03.009Z",
+      "lastCheckedAt": "2026-12-02T16:46:03.009Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
