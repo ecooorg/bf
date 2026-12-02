@@ -2243,6 +2243,18 @@
       "lastCheckedAt": "2026-12-02T11:06:02.622Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2009832deecafa00",
+      "localityId": "chur",
+      "name": "Anfänge der Churer Fotografie Chur, Rathaus [Ausstellung in den Schaufenstern]",
+      "canonicalUrl": "https://foto-ch.ch/exhibitions/detail/24870",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T11:17:21.473Z",
+      "lastCheckedAt": "2026-12-02T11:17:21.473Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
