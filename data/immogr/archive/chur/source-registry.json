@@ -5675,6 +5675,18 @@
       "lastCheckedAt": "2026-12-02T07:50:04.180Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a3125b64f2eaa2b2",
+      "localityId": "chur",
+      "name": "Zeitschrift für schweizerische Archäologie und Kunstgeschichte = Revue suisse d'art et d'archéologie = Rivista svizzera d'arte e d'archeologia = Journal of Swis",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=M%C3%BCller,%20Iso&f:journal=zak-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:54:39.851Z",
+      "lastCheckedAt": "2026-12-02T07:54:39.851Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
