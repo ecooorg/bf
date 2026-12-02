@@ -5711,6 +5711,18 @@
       "lastCheckedAt": "2026-12-02T04:31:09.180Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cd4a5bac02ccbbe5",
+      "localityId": "praden",
+      "name": "Artikel 113",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:type=Article",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:32:00.376Z",
+      "lastCheckedAt": "2026-12-02T04:32:00.376Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
