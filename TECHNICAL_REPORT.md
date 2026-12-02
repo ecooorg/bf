@@ -1,6 +1,7 @@
 ## P132.9 — Manual PDF intake indexing (2026-12-02)
 - **CHANGE:** Added locality-aware, cached PDF text extraction from `manual_uploads/`; document search and exact property-name/address/alias supporting evidence now include those uploads. Binary files remain unchanged; rights remain unassessed.
-- **NOT_RUN:** TypeScript, archive tests, CI, Render deployment and live card verification; no local execution environment was available.
+- **VERIFIED:** CI passed typecheck, core tests, registered-source smoke and production build (run 46818770285, commit `660ef22`). Render `immogr` is LIVE on that commit (deploy `dep-dc7qucbrjlhs73bq7o40`, 2026-12-02 05:41:22Z).
+- **NOT_RUN:** Authenticated live UI/API smoke and visual verification of which manual PDF passages attach to each card; scanned-page OCR remains unavailable.
 
 ## P132.8p — Expanded Tschiertschen item-level archive coverage (2026-12-01)
 
