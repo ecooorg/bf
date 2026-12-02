@@ -5047,6 +5047,18 @@
       "lastCheckedAt": "2026-12-02T02:18:29.871Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a171a73991e7aadc",
+      "localityId": "tschiertschen",
+      "name": "Die Schweiz = Suisse = Svizzera = Switzerland : offizielle Reisezeitschrift der Schweiz. Verkehrszentrale, der Schweizerischen Bundesbahnen, Privatbahnen ... [e",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=swz-003&expand=journal",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T02:20:08.278Z",
+      "lastCheckedAt": "2026-12-02T02:20:08.278Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
