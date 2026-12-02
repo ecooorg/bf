@@ -47647,10 +47647,15 @@
       "title": "Deutsch",
       "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=de&f:journal=sfb-001",
       "period": "Discovered as a linked public archive/document from Schweizer Frauenblatt : Organ für Fraueninteressen und Frauenkultur 11",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sfb-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sfb-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:46:03.517Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sfb-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:46:03.517Z"
     },
     {
       "recordId": "src-2764cddf1287f21f",
@@ -226862,7 +226867,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T09:45:45.319Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T09:46:03.517Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
