@@ -6431,6 +6431,18 @@
       "lastCheckedAt": "2026-12-02T09:21:54.924Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5be162cf867f007d",
+      "localityId": "chur",
+      "name": "Français",
+      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Federation+of+Swiss+Societies+in+the+United+Kingdom&lang=fr&q=chur",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:23:21.325Z",
+      "lastCheckedAt": "2026-12-02T09:23:21.325Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
