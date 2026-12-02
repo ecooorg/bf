@@ -6167,6 +6167,18 @@
       "lastCheckedAt": "2026-12-02T05:14:43.680Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1c785d82e049d50a",
+      "localityId": "praden",
+      "name": "Vereinsnachrichten 5",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=arts,%20architecture&f:type=AssociationNews",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:15:37.680Z",
+      "lastCheckedAt": "2026-12-02T05:15:37.680Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
