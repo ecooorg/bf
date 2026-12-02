@@ -3383,6 +3383,18 @@
       "lastCheckedAt": "2026-12-02T01:27:32.171Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e9ef2f015aceabd7",
+      "localityId": "passugg",
+      "name": "Buchbesprechung 4",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:author=%5Bs.n.%5D",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:28:52.881Z",
+      "lastCheckedAt": "2026-12-02T01:28:52.881Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
