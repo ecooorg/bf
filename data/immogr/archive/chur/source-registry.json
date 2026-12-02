@@ -2399,6 +2399,18 @@
       "lastCheckedAt": "2026-12-02T17:33:53.260Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-23fee44732f3a1b6",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Ich sing mein Lied heut' nur für dich - Jan Kiepura & Robert Stolz Original Tonfilm Orchester",
+      "canonicalUrl": "https://archive.org/details/ich-sing-mein-lied-heut-nur-fur-dich-jan-kiepura-robert-stolz-original-tonfilm-orchester",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T17:42:48.449Z",
+      "lastCheckedAt": "2026-12-02T17:42:48.449Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
