@@ -3239,6 +3239,18 @@
       "lastCheckedAt": "2026-12-02T02:30:30.778Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b2c848f9c0d247ac",
+      "localityId": "chur",
+      "name": "Schweizerische Bauzeitung 591",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&f:journal=sbz-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:31:20.086Z",
+      "lastCheckedAt": "2026-12-02T02:31:20.086Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
