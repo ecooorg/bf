@@ -5543,6 +5543,18 @@
       "lastCheckedAt": "2026-12-02T07:31:32.178Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a66c81ff9407160b",
+      "localityId": "chur",
+      "name": "Deutsch",
+      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur&f:author=M%C3%BCller%2C+Iso",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:32:34.668Z",
+      "lastCheckedAt": "2026-12-02T07:32:34.668Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
