@@ -5687,6 +5687,18 @@
       "lastCheckedAt": "2026-12-02T04:39:20.181Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-41f292b7a7a90318",
+      "localityId": "passugg",
+      "name": "Eclogae Geologicae Helvetiae 7",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:journal=egh-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:40:13.572Z",
+      "lastCheckedAt": "2026-12-02T04:40:13.572Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
