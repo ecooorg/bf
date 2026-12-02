@@ -34,6 +34,16 @@ const ARCHIVE_SOURCE_FAMILIES = [
   ['supporting_property_sources','Supporting property and intermediary sources',5],
   ['owner_supplied_public_exports','Owner-supplied permitted public-source exports',5],
   ['e_periodica_discovery','E-Periodica journal archive discovery',2],
+  ['swisscollections_bibliographic_discovery','SwissCollections bibliographic catalogue discovery',2],
+  ['openalex_discovery','OpenAlex scholarly catalogue discovery',3],
+  ['commons_image_discovery','Wikimedia Commons image catalogue discovery',4],
+  ['wikipedia_discovery','Wikipedia locality reference discovery',4],
+  ['wikidata_discovery','Wikidata locality entity discovery',4],
+  ['memobase_audiovisual_discovery','Memobase audiovisual catalogue discovery',3],
+  ['google_books_discovery','Google Books catalogue discovery',4],
+  ['historical_photo_catalogue','Historical photo catalogues',3],
+  ['e_manuscripta_discovery','e-manuscripta manuscript archive discovery',3],
+  ['e_rara_discovery','e-rara digital books archive discovery',3],
   ['swiss_newspapers_discovery','Swiss newspaper archive discovery',2],
   ['internet_archive_discovery','Internet Archive catalogue discovery',2],
   ['porta_cultura_discovery','Porta Cultura archive discovery',2],
@@ -173,9 +183,9 @@ const EXPANSION_ALLOWED_FAMILIES=new Set([
   'historical_newspapers_and_classifieds','historical_municipal_documents','historical_municipal_archives',
   'historical_geography_and_topography','historical_cartography','municipal_reorganization',
   'state_archive_catalogues','built_heritage_history','newspaper_archives','periodical_archives',
-  'wayback_discovery','internet_archive_discovery','e_periodica_discovery','swiss_newspapers_discovery',
+  'wayback_discovery','internet_archive_discovery','e_periodica_discovery','swisscollections_bibliographic_discovery','openalex_discovery','commons_image_discovery','wikipedia_discovery','wikidata_discovery','memobase_audiovisual_discovery','google_books_discovery','e_manuscripta_discovery','e_rara_discovery','swiss_newspapers_discovery',
   'digitized_manuscripts','digitized_books','graubunden_open_data_discovery','hls_local_history',
-  'canton_archive_catalogue','city_archive_catalogue','porta_cultura_discovery','owner_websites'
+  'canton_archive_catalogue','city_archive_catalogue','porta_cultura_discovery','common_crawl','historical_photo_catalogue','owner_websites'
 ]);
 export function canExpandArchiveSourceFamily(family:string):boolean {
   return EXPANSION_ALLOWED_FAMILIES.has(String(family||''));
