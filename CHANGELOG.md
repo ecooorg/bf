@@ -1,3 +1,7 @@
+## C132 — P132.19: distinguish repeated catalogue entries by unit characteristics (2026-12-02)
+- Include map reference, room count and floor area in deterministic candidate IDs so two apartments with the same building name remain separate cards. Evidence de-duplication now distinguishes different catalogue quotations for repeated names.
+- Synchronize package metadata to 132.19.
+
 ## C132 — P132.18: merge rental episodes by period (2026-12-02)
 - Merge evidence IDs into an existing rental episode with the same start year instead of creating duplicate episodes when a second catalogue confirms the same period. New periods remain separate.
 - Synchronize package metadata to 132.18.
