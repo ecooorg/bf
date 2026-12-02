@@ -7451,6 +7451,18 @@
       "lastCheckedAt": "2026-12-02T08:25:30.558Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-dab4e47280bf10b8",
+      "localityId": "passugg",
+      "name": "More about the Advanced Search",
+      "canonicalUrl": "https://www.e-periodica.ch/notice",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:27:23.458Z",
+      "lastCheckedAt": "2026-12-02T08:27:23.458Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

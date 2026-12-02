@@ -29849,10 +29849,15 @@
       "title": "More about the Advanced Search",
       "url": "https://www.e-periodica.ch/notice",
       "period": "Discovered as a linked public archive/document from English",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=en"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=en",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:27:23.458Z",
+      "finalUrl": "https://www.e-periodica.ch/notice",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:27:23.458Z"
     },
     {
       "recordId": "src-1dbff9f30ecd5da5",
@@ -210927,6 +210932,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=type&page=10"
+    },
+    {
+      "recordId": "src-d5cee0e29504d52f",
+      "sourceId": "src-d5cee0e29504d52f",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "https://www.e-periodica.ch/search?q=fraumünster&amp;f:type=Article&amp;f:journal=mag-001&amp;f:year=2001-2019",
+      "url": "https://www.e-periodica.ch/search?q=fraum%C3%BCnster&f:type=Article&f:journal=mag-001&f:year=2001-2019",
+      "period": "Discovered as a linked public archive/document from More about the Advanced Search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/notice"
+    },
+    {
+      "recordId": "src-77800925f2aa3c8f",
+      "sourceId": "src-77800925f2aa3c8f",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "https://www.e-periodica.ch/search?title=fraumünster&amp;author=stähli&amp;fulltext=purpurpsalter&amp;f:year=2011-2019",
+      "url": "https://www.e-periodica.ch/search?title=fraum%C3%BCnster&author=st%C3%A4hli&fulltext=purpurpsalter&f:year=2011-2019",
+      "period": "Discovered as a linked public archive/document from More about the Advanced Search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/notice"
+    },
+    {
+      "recordId": "src-6dcde38aeb1c3694",
+      "sourceId": "src-6dcde38aeb1c3694",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "https://www.e-periodica.ch/oai?verb=ListRecords&amp;metadataPrefix=oai_dc&amp;set=mag-001",
+      "url": "https://www.e-periodica.ch/oai?verb=ListRecords&metadataPrefix=oai_dc&set=mag-001",
+      "period": "Discovered as a linked public archive/document from More about the Advanced Search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/notice"
+    },
+    {
+      "recordId": "src-e206734bf78723e6",
+      "sourceId": "src-e206734bf78723e6",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "https://www.e-periodica.ch/oai?verb=ListRecords&amp;metadataPrefix=oai_dc&amp;from=2026-09-29&amp;until=2026-09-30",
+      "url": "https://www.e-periodica.ch/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-09-29&until=2026-09-30",
+      "period": "Discovered as a linked public archive/document from More about the Advanced Search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/notice"
+    },
+    {
+      "recordId": "src-76369c320b40af12",
+      "sourceId": "src-76369c320b40af12",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "https://www.e-periodica.ch/oai/dataprovider?verb=GetRecord&amp;metadataPrefix=oai_dc&amp;identifier=oai:agora.ch:mag-001:2013:80::254",
+      "url": "https://www.e-periodica.ch/oai/dataprovider?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:agora.ch:mag-001:2013:80::254",
+      "period": "Discovered as a linked public archive/document from More about the Advanced Search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/notice"
+    },
+    {
+      "recordId": "src-0f5d2d68dde272f8",
+      "sourceId": "src-0f5d2d68dde272f8",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "https://www.e-periodica.ch/oai?verb=ListRecords&amp;resumptionToken=SETmag-001ID6609218",
+      "url": "https://www.e-periodica.ch/oai?verb=ListRecords&resumptionToken=SETmag-001ID6609218",
+      "period": "Discovered as a linked public archive/document from More about the Advanced Search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/notice"
+    },
+    {
+      "recordId": "src-b4fd82e52ee6f265",
+      "sourceId": "src-b4fd82e52ee6f265",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "https://www.e-periodica.ch/iiif/mag-001:2013:80::254/manifest",
+      "url": "https://www.e-periodica.ch/iiif/mag-001:2013:80::254/manifest",
+      "period": "Discovered as a linked public archive/document from More about the Advanced Search",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/notice"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -210947,7 +211043,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:26:19.054Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:27:23.458Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
