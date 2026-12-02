@@ -5495,6 +5495,18 @@
       "lastCheckedAt": "2026-12-02T04:20:14.872Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-95ced0c70a880c8a",
+      "localityId": "passugg",
+      "name": "Nachruf 14",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=Obituary",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:21:07.184Z",
+      "lastCheckedAt": "2026-12-02T04:21:07.184Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
