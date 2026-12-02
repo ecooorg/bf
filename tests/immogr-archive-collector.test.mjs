@@ -373,5 +373,7 @@ test('regional accommodation listings join the locality line to the property ent
  assert.deepEqual(candidates.map(x=>x.displayName),['Ferienwohnung Tobelmatte',"Liliane's Walserhaus"]);
  assert.ok(candidates.every(x=>x.evidenceQuote.includes('Praden')));
  assert.ok(candidates[0].evidenceQuote.includes('Tobelmatte 175'));
- assert.equal(candidates[1].displayName,"Liliane's Walserhaus");
+ assert.equal(candidates[1].unitType,'house');
+ const noisy=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},'Unterkünfte\\nGuest House Chur\\ninfo@guesthouse-chur.ch\\nMögliche Belegung Zimmer/Wohnung 1\\nKOMFORT-WOHNUNG\\nCafé, Bar, Goldschmiede Atelier\\nFerienwohnung Tobelmatte\\nTschiertschen\\nAegerta 18','2026-12-02T00:00:00.000Z');
+ assert.equal(noisy.length,0);
 });

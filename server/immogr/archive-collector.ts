@@ -441,39 +441,27 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
   if(/owner_supplied_public_exports|current_tourism_catalogues|historical_accommodation_catalogues/.test(family)){
     const known=new Set(rows.map((match:any)=>String(match[2]||'').trim().toLowerCase()));
     const documentTitle=String(doc.title||'');
-    const regionalManual=family==='owner_supplied_public_exports'?/guide|sommer|winter|region|brosch|sales[_ -]?manual/i.test(documentTitle):/current_tourism_catalogues|historical_accommodation_catalogues/.test(family)&&/guide|sommer|winter|regional|directory|unterkunftsverzeichnis|gastgeberverzeichnis/i.test(documentTitle);
+    const regionalManual=family==='owner_supplied_public_exports'?/guide|sommer|winter|region|brosch|sales[_ -]?manual/i.test(documentTitle):/current_tourism_catalogues|historical_accommodation_catalogues/.test(family)&&(inferLocalityFromText([doc.title,doc.url,text.slice(0,18000)].filter(Boolean).join(' '))!==locality.id||/guide|sommer|winter|regional|directory|unterkunftsverzeichnis|gastgeberverzeichnis/i.test(documentTitle));
     const lines=text.split(/(?:\\n|\r?\n)/).map(value=>value.trim()).filter(Boolean);
-    let residentialSection=false;
     for(let lineIndex=0;lineIndex<lines.length;lineIndex++){
       const line=lines[lineIndex];
-      const isShortHeading=line.length<150&&!line.includes(',')&&!/\d/.test(line);
-      if(isShortHeading&&/ferienwohnungen|holiday apartments|holiday flats|ferienhauser|holiday homes|appartements/i.test(line)){
-        residentialSection=true;
-        continue;
-      }
-      if(isShortHeading&&/hotels?|pensionen?|gasthauser?|gasthofe?|bed\s*&\s*breakfast|camping|gruppenunterkuenfte|hostels?|berghuetten|mountain huts/i.test(line)){
-        residentialSection=false;
-        continue;
-      }
       const codedRow=line.match(/^\s*[A-Za-z]\s+(.{3,90}?)(?:,\s*|$)/);
-      const explicitResidential=/ferienwohnung|ferienhaus|apartment|appartement|wohnung|chalet|studio|walserhaus/i.test(line);
-      const hotelOrGroup=/\b(?:hotel|pension|gasthof|gasthaus|hostel|guest\s*house|bnb|camping|gruppenunterkunft|zimmer|room|bett|bed)\b/i.test(line);
-      if(line.length<12||line.length>600||/museum/i.test(line)||(!explicitResidential&&(!residentialSection||!codedRow))||(!explicitResidential&&hotelOrGroup))continue;
+      const explicitResidential=/ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|chalet|studio|walserhaus/i.test(line);
+      const nonProperty=/mögliche belegung|zimmer\/wohnung|zum erreichen|kategorien\s+1\s+bis\s+5|musskriterien|café|restaurant|bar|museum|info@|guest\s*house|guesthouse|hotel|pension|gasthof|gasthaus|hostel|camping|gruppenunterkunft|zimmer|room|bett|bed/i.test(line);
+      if(line.length<12||line.length>600||!explicitResidential||nonProperty)continue;
       const blockLines=[line];
       for(let nextIndex=lineIndex+1;nextIndex<Math.min(lines.length,lineIndex+9);nextIndex++){
         const next=lines[nextIndex];
         if(/^details\b/i.test(next))break;
-        const nextIsHeading=next.length<150&&!next.includes(',')&&!/\d/.test(next)&&/ferienwohnungen|holiday apartments|holiday flats|ferienhauser|holiday homes|appartements|hotels?|pensionen?|gasthauser?|gasthofe?|camping|hostels?/i.test(next);
-        if(nextIsHeading||/ferienwohnung|ferienhaus|apartment|appartement|wohnung|chalet|studio|walserhaus/i.test(next)||/^\s*[A-Za-z]\s+[A-Z][A-Za-z]/.test(next))break;
+        if(/ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|chalet|studio|walserhaus/i.test(next)||/^\s*[A-Za-z]\s+[A-Z][A-Za-z]/.test(next))break;
         blockLines.push(next);
       }
       const quote=blockLines.join(' — ');
       const blockHasLocality=hasLocalitySignal(locality.id,quote);
-      const contextualResidential=residentialSection&&Boolean(codedRow)&&blockHasLocality&&!hotelOrGroup;
-      if(!explicitResidential&&!contextualResidential)continue;
       if(regionalManual&&!blockHasLocality)continue;
-      const titleSource=codedRow?.[1]||line.split(/[—–:|,;]/)[0];
+      const titleSource=codedRow?.[1]||line.split(/[—–:|,]/)[0];
       const title=titleSource.replace(/&#0*39;/g,"'").replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/^[-•*\d.)\s]+/,'').trim().slice(0,90);
+      if(!title||/^(?:ferienwohnungen?|ferienhäuser?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus)$/i.test(title))continue;
       if(title.length>=3&&!known.has(title.toLowerCase())){rows.push([null,null,title,quote]);known.add(title.toLowerCase());}
     }
   }
