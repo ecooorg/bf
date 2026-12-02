@@ -3779,6 +3779,18 @@
       "lastCheckedAt": "2026-12-02T03:11:55.073Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bc0074de27bada01",
+      "localityId": "chur",
+      "name": "urban planning history,",
+      "canonicalUrl": "https://openalex.org/keywords/urban-planning-history",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-02T03:12:47.472Z",
+      "lastCheckedAt": "2026-12-02T03:12:47.472Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
