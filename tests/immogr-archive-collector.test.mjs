@@ -284,6 +284,7 @@ test('catalogue parser does not borrow a following hotel address or contact',()=
  assert.equal(candidates[0].contacts.length,0);
  assert.ok(!candidates[0].evidence[0].quote.includes('Hotels in Chur'));
  assert.ok(!candidates[0].evidence[0].quote.includes('Hotel ABC'));
+ assert.equal(candidates[0].evidence[0].quote,'Solution-Grischun Apartments — self-contained apartment');
 });
 
 test('catalogue parser does not treat a room count as a street address',()=>{
