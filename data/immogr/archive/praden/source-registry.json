@@ -2555,6 +2555,18 @@
       "lastCheckedAt": "2026-12-02T00:24:55.572Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cb44ce60b89b77c3",
+      "localityId": "praden",
+      "name": "78 RPMs and Cylinder Recordings",
+      "canonicalUrl": "https://archive.org/details/78rpm",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:26:17.382Z",
+      "lastCheckedAt": "2026-12-02T00:26:17.382Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
