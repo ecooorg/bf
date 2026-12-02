@@ -535,7 +535,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
       const nextRows=rows.filter((row:any)=>(!removedIds.has(String(row.sourceId||''))||retainedIds.has(String(row.sourceId||'')))&&!isArchiveSearchListingUrl(row.canonicalUrl||row.url));
       const removedSearchSources=rows.length-nextRows.length;
       if(removedDocs.length)updates[base+'/documents.jsonl']=jsonl(docs);
-      if(removedDocs.length||removedSearchSources)updates[base+'/source-registry.json']=JSON.stringify({sources:nextRows},null,2)+'\\n';
+      if(removedDocs.length||removedSearchSources)updates[base+'/source-registry.json']=JSON.stringify({sources:nextRows},null,2)+'\n';
       const retainedPaths=new Set(docs.map((doc:any)=>String(doc.textPath||'')).filter(Boolean));
       for(const doc of removedDocs){const path=String(doc.textPath||'');if(path&&!retainedPaths.has(path))updates[path]=null;}
       const finalProperties=[...byId.values()].sort((a:any,b:any)=>String(a.displayName).localeCompare(String(b.displayName),'de-CH'));
