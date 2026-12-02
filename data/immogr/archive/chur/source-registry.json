@@ -2735,6 +2735,18 @@
       "lastCheckedAt": "2026-12-02T01:52:22.871Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-47ece790d332a503",
+      "localityId": "chur",
+      "name": "Coaz, C. 122",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Article&f:author=Coaz,%20C.",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:53:13.880Z",
+      "lastCheckedAt": "2026-12-02T01:53:13.880Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
