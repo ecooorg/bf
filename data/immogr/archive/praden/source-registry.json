@@ -4079,6 +4079,18 @@
       "lastCheckedAt": "2026-12-02T02:07:08.674Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2212a90f5305f078",
+      "localityId": "praden",
+      "name": "Buchbesprechung 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=BookReview&f:author=%5Bs.n.%5D",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:07:55.971Z",
+      "lastCheckedAt": "2026-12-02T02:07:55.971Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
