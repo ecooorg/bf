@@ -4727,6 +4727,18 @@
       "lastCheckedAt": "2026-12-02T02:57:00.571Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-69dc221015fd5a9b",
+      "localityId": "praden",
+      "name": "Register 40",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Index&expand=author",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:57:46.877Z",
+      "lastCheckedAt": "2026-12-02T02:57:46.877Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
