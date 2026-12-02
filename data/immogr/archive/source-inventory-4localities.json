@@ -37850,10 +37850,15 @@
       "title": "Beiheft zum Bündner Monatsblatt 1",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001",
       "period": "Discovered as a linked public archive/document from Verein für Bündner Kulturforschung 107",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:32:43.578Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:32:43.578Z"
     },
     {
       "recordId": "src-9254498904805887",
@@ -156501,6 +156506,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:type=Article"
+    },
+    {
+      "recordId": "src-090f8750afe9bdb7",
+      "sourceId": "src-090f8750afe9bdb7",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=de&f:journal=bbm-001",
+      "period": "Discovered as a linked public archive/document from Beiheft zum Bündner Monatsblatt 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001"
+    },
+    {
+      "recordId": "src-5cb2a8955b96e61b",
+      "sourceId": "src-5cb2a8955b96e61b",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=fr&f:journal=bbm-001",
+      "period": "Discovered as a linked public archive/document from Beiheft zum Bündner Monatsblatt 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001"
+    },
+    {
+      "recordId": "src-b01d931011ba11e6",
+      "sourceId": "src-b01d931011ba11e6",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=en&f:journal=bbm-001",
+      "period": "Discovered as a linked public archive/document from Beiheft zum Bündner Monatsblatt 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001"
+    },
+    {
+      "recordId": "src-26ec5d49fa4db0b9",
+      "sourceId": "src-26ec5d49fa4db0b9",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Herausgeber Verein für Bündner Kulturforschung",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=bbm-001",
+      "period": "Discovered as a linked public archive/document from Beiheft zum Bündner Monatsblatt 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001"
+    },
+    {
+      "recordId": "src-c18ff07de4ce7940",
+      "sourceId": "src-c18ff07de4ce7940",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Kapitel 1",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Chapter&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001",
+      "period": "Discovered as a linked public archive/document from Beiheft zum Bündner Monatsblatt 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001"
+    },
+    {
+      "recordId": "src-0282b235c2f7e8ac",
+      "sourceId": "src-0282b235c2f7e8ac",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Hitz, Florian 1",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Hitz,%20Florian&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001",
+      "period": "Discovered as a linked public archive/document from Beiheft zum Bündner Monatsblatt 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001"
+    },
+    {
+      "recordId": "src-f2cc64601fe8a914",
+      "sourceId": "src-f2cc64601fe8a914",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Geschichte, Geografie 1",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001",
+      "period": "Discovered as a linked public archive/document from Beiheft zum Bündner Monatsblatt 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -156521,7 +156617,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T04:32:32.880Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T04:32:43.578Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
