@@ -3499,6 +3499,18 @@
       "lastCheckedAt": "2026-12-02T00:33:29.874Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9b5a41fb0c4adfe2",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1011, Ed. 1988 : Beggingen (1990)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991138265329705501/HierarchyTree?recordID=991138265329705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:34:40.278Z",
+      "lastCheckedAt": "2026-12-02T00:34:40.278Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
