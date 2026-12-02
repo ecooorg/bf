@@ -17880,10 +17880,15 @@
       "title": "Français",
       "url": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&f:journal=sha-002",
       "period": "Discovered as a linked public archive/document from Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 593",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=sha-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=sha-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:06:51.875Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=sha-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:06:51.875Z"
     },
     {
       "recordId": "src-16878a1660e8407e",
@@ -62260,7 +62265,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T00:06:40.490Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T00:06:51.875Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
