@@ -23,7 +23,7 @@ This is a retrieval list, not a claim that public brochures cover every year fro
 
 - No verified public 2006–2026 catalogue of independent residential Ferienwohnungen/Ferienhäuser in Passugg was found in this research pass.
 - Do not upload EHL school-hotel, student-room, dormitory or campus-accommodation brochures as residential-property evidence; those rooms are outside the archive scope.
-- Ask Chur Tourismus whether any private Passugg Ferienwohnung/Ferienhaus directories or rental lists existed during 2006–2026: https://www.chur.graubuenden.ch/
+- Ask Chur Tourismus whether any private Passugg/Araschgen Ferienwohnung/Ferienhaus directories or rental lists existed during 2006–2026, and whether historical editions survive: https://www.chur.graubuenden.ch/de/service/ueber-uns/kontakt
 - Optional historical context only: the 2011 `Auf Reisen` guide lists Pension/Seminare Fontana Passugg, which is a pension/group-accommodation reference, not an independent dwelling catalogue: https://www.aufreisen.ch/documents/magazine/pdf/auf_reisen_2011.pdf
 - Example filename, only if a private residential directory is supplied: `Passugg_Unterkunftsverzeichnis_2015.pdf`
 
