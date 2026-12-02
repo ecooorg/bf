@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-02T09:49:26.223Z",
+  "updatedAt": "2026-12-02T10:00:12.099Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -354,7 +354,8 @@
       "Added Tschiertschen municipal archive register (72 charters, 1438–1799), church registers 1820–1876, protected schoolhouse file, federal census and PX-Web statistics, swisstopo historical maps, 2008 and 2024 municipal merger records, and State Archive external holdings index. Structured HLS population series 1803–2008 added; 152.2 MB federal census CSV not bulk-downloaded.",
       "Captured metadata for Rätisches Museum postcard H1993.799 (Pension Brüesch, 1915–1925; reproduction rights pending) and clarified Nossaistorgia 1944 aerial photo licence CC BY-NC-ND; image not copied due no-derivatives restriction.",
       "Added 11 direct Porta Cultura/State Archive item-level records: municipal dossier A I/20b 122; Skihaus Furklis photo; Zeznas aerial photograph; six Schmidli FN XXII hotel/interior photos; two Hurler N10 Café Weisshorn photos. Original images not copied; internal/copyright restrictions retained.",
-      "Added local history, architectural history of Hotel Alpina, Swiss National Library e-newspaperarchives and geographical catalogue, and ETH Library e-periodica search leads. Newspaper/journal copyrights vary; metadata and citations only pending item-level rights review."
+      "Added local history, architectural history of Hotel Alpina, Swiss National Library e-newspaperarchives and geographical catalogue, and ETH Library e-periodica search leads. Newspaper/journal copyrights vary; metadata and citations only pending item-level rights review.",
+      "Dated residential accommodation entries are extracted into needs_review candidates; hotel/group accommodation and pre-period records are not residential property cards."
     ]
   },
   "processing": {
