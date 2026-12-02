@@ -85,7 +85,9 @@ export async function readLocalityArchive(localityId: string) {
  const manifest = await readJson(archivePath(localityId, 'manifest.json'), emptyManifest(localityId));
  const sourceRegistry = await readJson<any>(archivePath(localityId, 'source-registry.json'), { sources: [] });
  const sources = Array.isArray(sourceRegistry) ? sourceRegistry : Array.isArray(sourceRegistry?.sources) ? sourceRegistry.sources : [];
- const documents = await readJsonl<ArchiveDocument>(archivePath(localityId, 'documents.jsonl'));
+ const storedDocuments = await readJsonl<ArchiveDocument>(archivePath(localityId, 'documents.jsonl'));
+ const manualDocuments = await readManualUploadDocuments(localityId);
+ const documents = [...storedDocuments, ...manualDocuments];
  const properties = await readJsonl<ArchiveProperty>(archivePath(localityId, 'properties.jsonl'));
  return {
   manifest, sources: [...sources.filter(item => item && item.localityId === localityId && typeof item.sourceId === 'string'),
