@@ -52,7 +52,7 @@ function archiveUrlEvidence(value:any):string {
   try { const url=new URL(raw); return url.hostname+' '+url.pathname; } catch { return raw; }
 }
 export function isArchiveSearchListingUrl(value:any):boolean {
-  try {
+  try { const url=new URL(String(value||'')); const pathname=url.pathname.toLowerCase(); const queryKeys=[...url.searchParams.keys()].map(key=>key.toLowerCase()); return pathname.split('/').includes('search')||(pathname.endsWith('/results')&&queryKeys.some(key=>['lookfor','q','query'].includes(key)))||pathname.includes('/cdx/search/cdx'); } catch { return false; }
     const pathname=new URL(String(value||'')).pathname.toLowerCase();
     return pathname.endsWith('/search')||pathname.endsWith('/search/');
   } catch { return false; }
@@ -527,18 +527,17 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
         if(changed){byId.set(String(match.propertyId),{...match,evidence,rentalEpisodes,status:['verified','cross_checked_historical_current'].includes(match.status)?match.status:'needs_review',updatedAt:now});updated++;}
       }
     }
-    if(added||updated||deduplicated||removedDocs.length){
-      if(removedDocs.length){
-        updates[base+'/documents.jsonl']=jsonl(docs);
-        const registry=JSON.parse(await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{"sources":[]}');
-        const rows=Array.isArray(registry)?registry:(registry.sources||[]);
-        const removedIds=new Set(removedDocs.map((doc:any)=>String(doc.sourceId||'')));
-        const retainedIds=new Set(docs.map((doc:any)=>String(doc.sourceId||'')));
-        const nextRows=rows.filter((row:any)=>!removedIds.has(String(row.sourceId||''))||retainedIds.has(String(row.sourceId||'')));
-        updates[base+'/source-registry.json']=JSON.stringify({sources:nextRows},null,2)+'\n';
-        const retainedPaths=new Set(docs.map((doc:any)=>String(doc.textPath||'')).filter(Boolean));
-        for(const doc of removedDocs){const path=String(doc.textPath||'');if(path&&!retainedPaths.has(path))updates[path]=null;}
-      }
+    if(added||updated||deduplicated||removedDocs.length||removedSearchSources){
+      const registry=JSON.parse(await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{"sources":[]}');
+      const rows=Array.isArray(registry)?registry:(registry.sources||[]);
+      const removedIds=new Set(removedDocs.map((doc:any)=>String(doc.sourceId||'')));
+      const retainedIds=new Set(docs.map((doc:any)=>String(doc.sourceId||'')));
+      const nextRows=rows.filter((row:any)=>(!removedIds.has(String(row.sourceId||''))||retainedIds.has(String(row.sourceId||'')))&&!isArchiveSearchListingUrl(row.canonicalUrl||row.url));
+      const removedSearchSources=rows.length-nextRows.length;
+      if(removedDocs.length)updates[base+'/documents.jsonl']=jsonl(docs);
+      if(removedDocs.length||removedSearchSources)updates[base+'/source-registry.json']=JSON.stringify({sources:nextRows},null,2)+'\\n';
+      const retainedPaths=new Set(docs.map((doc:any)=>String(doc.textPath||'')).filter(Boolean));
+      for(const doc of removedDocs){const path=String(doc.textPath||'');if(path&&!retainedPaths.has(path))updates[path]=null;}
       const finalProperties=[...byId.values()].sort((a:any,b:any)=>String(a.displayName).localeCompare(String(b.displayName),'de-CH'));
       updates[base+'/properties.jsonl']=jsonl(finalProperties);
       const manifest=JSON.parse(await readExistingBlobFromTree(entries,base+'/manifest.json')||'{}');
