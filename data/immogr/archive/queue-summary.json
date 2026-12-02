@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T21:29:11.401Z",
+  "generatedAt": "2026-12-02T21:29:18.098Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1695,8 +1695,8 @@
     },
     "haldenstein": {
       "queue": {
-        "total": 6,
-        "pending": 2,
+        "total": 5,
+        "pending": 1,
         "captured": 3,
         "metadata_only": 0,
         "manual_review": 1,
@@ -1721,15 +1721,6 @@
           "error": 0,
           "other": 0,
           "total": 4
-        },
-        "e_periodica_discovery": {
-          "pending": 1,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
         }
       },
       "documents": 3,

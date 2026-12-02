@@ -13792,19 +13792,6 @@
       "capturedAt": "2026-12-02T21:22:10.059Z"
     },
     {
-      "recordId": "src-b972f98d9a5eb797",
-      "locality": "haldenstein",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Haldenstein: /view/smb-001/2022/72/34",
-      "url": "https://www.e-periodica.ch/view/smb-001/2022/72/34",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Haldenstein%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-fd2b9e243c1ed8ba",
       "locality": "haldenstein",
       "family": "swisscollections_bibliographic_discovery",
@@ -13844,7 +13831,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "haldenstein",
-  "lastCollectionAt": "2026-12-02T21:29:11.401Z",
+  "lastCollectionAt": "2026-12-02T21:29:18.098Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
