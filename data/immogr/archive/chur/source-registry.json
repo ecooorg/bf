@@ -4595,6 +4595,18 @@
       "lastCheckedAt": "2026-12-02T04:44:48.180Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f0b8fba8bc1532e7",
+      "localityId": "chur",
+      "name": "Mach Platz! Der Kornplatz einst und jetzt Chur, Stadtgalerie, Stadtarchiv",
+      "canonicalUrl": "https://foto-ch.ch/exhibitions/detail/19819",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T04:45:47.571Z",
+      "lastCheckedAt": "2026-12-02T04:45:47.571Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
