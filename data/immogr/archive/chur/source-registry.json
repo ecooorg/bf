@@ -3791,6 +3791,18 @@
       "lastCheckedAt": "2026-12-02T03:12:47.472Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-16b2a1867ddd3074",
+      "localityId": "chur",
+      "name": "Chronos Verlag eBooks",
+      "canonicalUrl": "https://openalex.org/sources/S4306463029",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-02T03:14:06.371Z",
+      "lastCheckedAt": "2026-12-02T03:14:06.371Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

@@ -33416,10 +33416,15 @@
       "title": "Chronos Verlag eBooks",
       "url": "https://openalex.org/sources/S4306463029",
       "period": "Discovered as a linked public archive/document from Research catalogue: Diplomatie als Familiengeschäft. Die Casati als spanisch-mailändische Gesandte in Luzern und Chur (1660–1700)",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://openalex.org/W2363244118"
+      "discoveredFrom": "https://openalex.org/W2363244118",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:14:06.371Z",
+      "finalUrl": "https://openalex.org/sources/S4306463029",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:14:06.371Z"
     },
     {
       "recordId": "src-5e887169a0e89402",
@@ -130169,6 +130174,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=8"
+    },
+    {
+      "recordId": "src-79fd6c734b4d5043",
+      "sourceId": "src-79fd6c734b4d5043",
+      "locality": "chur",
+      "family": "openalex_discovery",
+      "title": "Atomenergie und gespaltene Gesellschaft. Die Geschichte des gescheiterten Projektes Kernkraftwerk Kaiseraugst",
+      "url": "https://openalex.org/works/W4387552238",
+      "period": "Discovered as a linked public archive/document from Chronos Verlag eBooks",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/sources/S4306463029"
+    },
+    {
+      "recordId": "src-61c7585b334b7510",
+      "sourceId": "src-61c7585b334b7510",
+      "locality": "chur",
+      "family": "openalex_discovery",
+      "title": "Ganz normale Bilder",
+      "url": "https://openalex.org/works/W4387552184",
+      "period": "Discovered as a linked public archive/document from Chronos Verlag eBooks",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/sources/S4306463029"
+    },
+    {
+      "recordId": "src-4aafc2d1ad84afaf",
+      "sourceId": "src-4aafc2d1ad84afaf",
+      "locality": "chur",
+      "family": "openalex_discovery",
+      "title": "Postmigrantische Balkanbilder",
+      "url": "https://openalex.org/works/W4247908682",
+      "period": "Discovered as a linked public archive/document from Chronos Verlag eBooks",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/sources/S4306463029"
+    },
+    {
+      "recordId": "src-0161fcfbf16e300a",
+      "sourceId": "src-0161fcfbf16e300a",
+      "locality": "chur",
+      "family": "openalex_discovery",
+      "title": "Lehrerbildungspolitik in der Schweiz seit 1990. Kantonale Reformprozesse und nationale Diplomanerkennung",
+      "url": "https://openalex.org/works/W2896604960",
+      "period": "Discovered as a linked public archive/document from Chronos Verlag eBooks",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/sources/S4306463029"
+    },
+    {
+      "recordId": "src-34648a92ce9965c9",
+      "sourceId": "src-34648a92ce9965c9",
+      "locality": "chur",
+      "family": "openalex_discovery",
+      "title": "Lichtduschen Geschichte einer Gesundheitstechnik, 1890–1975",
+      "url": "https://openalex.org/works/W2613039768",
+      "period": "Discovered as a linked public archive/document from Chronos Verlag eBooks",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/sources/S4306463029"
+    },
+    {
+      "recordId": "src-2233e6b1180be6cf",
+      "sourceId": "src-2233e6b1180be6cf",
+      "locality": "chur",
+      "family": "openalex_discovery",
+      "title": "Den Süden erzählen. Berichte aus dem kolonialen Archiv der OECD (1948–1975)",
+      "url": "https://openalex.org/works/W2972129478",
+      "period": "Discovered as a linked public archive/document from Chronos Verlag eBooks",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://openalex.org/sources/S4306463029"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -130189,7 +130272,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T03:13:53.373Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T03:14:06.371Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
