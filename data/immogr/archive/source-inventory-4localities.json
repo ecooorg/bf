@@ -12249,11 +12249,17 @@
       "title": "Internet Archive record for Says: USAWATCHDOG. COM Martin Armstrong Iran Bombs UAE To Trigger Financial Meltdown ( 2026 05 09)",
       "url": "https://archive.org/details/usawatchdog.-com-martin-armstrong-iran-bombs-uae-to-trigger-financial-meltdown-2026-05-09",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-c3c0141b441676d3",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T18:11:36.383Z",
+      "finalUrl": "https://archive.org/details/usawatchdog.-com-martin-armstrong-iran-bombs-uae-to-trigger-financial-meltdown-2026-05-09",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T18:11:36.383Z"
     },
     {
       "recordId": "src-7d2c73e801c21fb9",
@@ -12333,8 +12339,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rothenbrunnen",
-  "lastCollectionAt": "2026-12-02T18:11:29.878Z",
+  "collectionCursorLocality": "says",
+  "lastCollectionAt": "2026-12-02T18:11:36.383Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
