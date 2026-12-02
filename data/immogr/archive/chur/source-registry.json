@@ -4163,6 +4163,18 @@
       "lastCheckedAt": "2026-12-02T03:42:48.671Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b319493ff345e6cd",
+      "localityId": "chur",
+      "name": "2 : Baden (1900-1970)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432931505501/HierarchyTree?recordID=991170432931505501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:43:41.280Z",
+      "lastCheckedAt": "2026-12-02T03:43:41.280Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
