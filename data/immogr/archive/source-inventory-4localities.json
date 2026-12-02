@@ -11762,11 +11762,17 @@
       "title": "Internet Archive record for Chur: St.Gall Rhine Valley in Snow",
       "url": "https://archive.org/details/Flickr-8280477587",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-fec3d82519e032d9",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:47:08.953Z",
+      "finalUrl": "https://archive.org/details/Flickr-8280477587",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:47:08.953Z"
     },
     {
       "recordId": "src-dce6a9035f0374c7",
@@ -12024,8 +12030,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "thusis",
-  "lastCollectionAt": "2026-12-02T17:47:03.647Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T17:47:08.953Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

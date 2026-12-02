@@ -2411,6 +2411,18 @@
       "lastCheckedAt": "2026-12-02T17:42:48.449Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fec3d82519e032d9",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: St.Gall Rhine Valley in Snow",
+      "canonicalUrl": "https://archive.org/details/Flickr-8280477587",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T17:47:08.953Z",
+      "lastCheckedAt": "2026-12-02T17:47:08.953Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
