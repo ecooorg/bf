@@ -1,0 +1,195 @@
+Ueber die Bündnerischen Portensrechte 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Ueber die Bündnerischen Porten... 
+
+ Ueber die Bündnerischen Portensrechte: (Memorial)
+
+ Sprecher, Johann Andreas von 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Ueber die Bündnerischen Portensrechte : (Memorial) - [Erscheinungsort nicht ermittelbar] , [1898] 
+
+ 1 Bd. 
+
+ LEADER 
+ 00000naa a22000002c 4500 
+
+ 001 
+ 991109376469705501 
+
+ 005 
+ 20201223015926.0 
+
+ 008 
+ 100604s1898 sz 00| | ger 
+
+ 035 
+
+ |a  (swissbib)005748763-41slsp_network 
+
+ 035 
+
+ |a  005748763 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSLU)000891244ILU01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991109376469705501 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914316263105505 
+ |9  (41SLSP_RZS)9914316263105505 
+
+ 040 
+
+ |a  SzZuIDS LU LUZHB 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Sprecher, Johann Andreas von 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Ueber die Bündnerischen Portensrechte 
+ |b  (Memorial) 
+
+ 264 
+
+ 1 
+
+ |a  [Erscheinungsort nicht ermittelbar] 
+ |b  [Verlag nicht ermittelbar] 
+ |c  [1898] 
+
+ 300 
+
+ |a  1 Bd. 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 773 
+ 0 
+
+ |t  Bündnerisches Monatsblatt 
+ |g  1898 
+ |g  yr:1896/98 
+ |g  no:1896/98 
+ |q  1898 
+ |w  (IDSLU)000247891ILU01 
+
+ 986 
+
+ |a  (41SLSP_RZS)9914316263105505 
+ |9  (41SLSP_RZS)9914316263105505 
+
+ 990 
+
+ |f  medea 513630 
+ |9  LOCAL 
+ |9  (41SLSP_RZS)9914316263105505 
+
+ 998 
+
+ |a  no_inventory_analytical 
+ |9  local 
+ |9  (41SLSP_RZS)9914316263105505 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Hierarchie / Kontext (aufklappbar) 
+
+ Anmerkungen 
+
+ Identifika

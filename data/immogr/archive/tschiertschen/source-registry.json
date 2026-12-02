@@ -4027,6 +4027,18 @@
       "lastCheckedAt": "2026-12-02T01:08:02.083Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b73986e2860d28c5",
+      "localityId": "tschiertschen",
+      "name": "1898 : Ueber die Bündnerischen Portensrechte (1898)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991109376469705501/HierarchyTree?recordID=991109376469705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:09:02.074Z",
+      "lastCheckedAt": "2026-12-02T01:09:02.074Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
