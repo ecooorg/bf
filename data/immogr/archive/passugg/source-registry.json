@@ -5675,6 +5675,18 @@
       "lastCheckedAt": "2026-12-02T04:37:53.577Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-06f56bb18ae7f76f",
+      "localityId": "passugg",
+      "name": "Verhandlungen der Schweizerischen Naturforschenden Gesellschaft = Actes de la Société Helvétique des Sciences Naturelles = Atti della Società Elvetica di Scienz",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:journal=sng-005",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:39:20.181Z",
+      "lastCheckedAt": "2026-12-02T04:39:20.181Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
