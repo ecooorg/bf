@@ -16,7 +16,7 @@
     "haldenstein",
     "igis"
   ],
-  "currentLocality": null,
+  "currentLocality": "landquart",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -134,5 +134,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:25.364Z"
+  "updatedAt": "2026-12-02T21:24:27.001Z"
 }
