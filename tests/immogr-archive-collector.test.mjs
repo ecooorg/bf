@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES } from '../server/immogr/archive-locality-config.ts';
 
 test('archive collector skips retry cooldown records without starving configured localities',()=>{
@@ -285,4 +285,13 @@ test('e-periodica search result pages are discovery-only and never archived as d
  assert.equal(isArchiveSearchListingUrl('https://example.org/files/unterkunftsverzeichnis.pdf'),false);
  assert.equal(isArchiveJunkDocument({title:'E–Periodica - Ein Service der ETH-Bibliothek.',publisherTitle:'Sozialwissenschaften 11',url:searchUrl}),true);
  assert.equal(isRelevantArchiveLead({locality:'praden',title:'Unterkunftsverzeichnis',url:'https://example.org/praden/unterkunftsverzeichnis.pdf',fullCaptureStatus:'pending'}),true);
+});
+
+test('archive admission and cleanup enforce each locality profile date window',()=>{
+ assert.equal(isOutsideArchivePeriod('praden','Praden 1949'),true);
+ assert.equal(isOutsideArchivePeriod('praden','Praden Unterkunftsverzeichnis 2015'),false);
+ const outOfPeriod={locality:'praden',title:'Praden 1949',url:'https://example.org/praden/1949.pdf',period:'1949',fullCaptureStatus:'pending'};
+ assert.equal(isRelevantArchiveLead(outOfPeriod),false);
+ assert.equal(prepareArchiveQueue([outOfPeriod]).records[0].fullCaptureStatus,'manual_review');
+ assert.equal(isArchiveJunkDocument({title:'Praden 1949',url:'https://example.org/praden/1949.pdf'},'praden'),true);
 });
