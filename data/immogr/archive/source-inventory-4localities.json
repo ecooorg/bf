@@ -14612,6 +14612,123 @@
       "finalUrl": "https://swisscollections.ch/Record/991114874039705501?sid=268743053",
       "captureReason": null,
       "capturedAt": "2026-12-02T23:50:59.950Z"
+    },
+    {
+      "recordId": "src-19e6bb081b025356",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Chur: Das Sprachenmodell der Kindergärtnerinnenausbildung im Kt. Graubünden (Bündner Frauenschule Chur )",
+      "url": "https://www.e-periodica.ch/view/fhe-001/1990/3/56",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Chur%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-57fc487803b28517",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Chur: /view/fhe-001/1990/3/57",
+      "url": "https://www.e-periodica.ch/view/fhe-001/1990/3/57",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Chur%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d2605f6beb1276db",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Chur: Rückschau auf die Jahre 1925-1950 der Naturforschenden Gesellschaft Graubündens in Chur",
+      "url": "https://www.e-periodica.ch/view/ngg-002/1948/82/76",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Chur%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-8ed26ae230f71778",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Chur: Chur, Graubünden : Schweiz = Suisse = Switzerland = Svizzera = Coire, Grisons : Suisse = Switzerland = Schweiz = Svizzera O.M. Müller [nach 1957] 1 Vogelschaukarte [Ca. 1:6 500] ; E 9°31'20\"-E 9°32'18\"/N 46°51'32\"-N 46°50'43\" Zürich, ZB, Kartensammlung , 16 Jh 08: 46",
+      "url": "https://swisscollections.ch/Record/991073624119705501?sid=268743194",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-88e33c20489219fe",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Chur: Chur Graubünden Ca. 1950 Dokument=Item=Pièce Basel, Schweiz. Wirtschaftsarchiv , SWA PA 618 HAS 056.1.7000.1-1",
+      "url": "https://swisscollections.ch/Record/991170496927505501?sid=268743194",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3a7633769fb1a135",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Chur: Predigten zu Chur in Graubünden gehalten von Wilhelm Heinrich Winning 1767 Zürich und Chur : bei Orell, Gessner, Walser und Comp. Zürich, ZB, Alte Drucke und Rara , TT 559",
+      "url": "https://swisscollections.ch/Record/991073942089705501?sid=268743194",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-48977ed4f56604ca",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Rick Steves' Switzerland",
+      "url": "https://archive.org/details/rickstevesswitze0000stev_r6i2",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-59f373dbd724d582",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Sect. 181. Theil von Baiern = Partie de la Baviere. Weimar, im Verlage des Geographischen Institut. (to accompany) Topographisch-militairische Charte von Teutschland : in 204 Sectionen ... 1807. = Carte topographique et militaire de L'Allemagne ... 1807-1813.",
+      "url": "https://archive.org/details/dr_sect-181-theil-von-baiern--partie-de-la-baviere-weimar-im-verlage-des-11803194",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-795782bb3dccc392",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: BUG > Live at “Soundhund” Concerts For Experimental Music, Chur Schwitzerland",
+      "url": "https://archive.org/details/bug-live-at-soundhund-concerts-for-experimental-music-chur-schwitzerland",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14655,11 +14772,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T21:13:59.098Z",
-      "leadsAdded": 25,
+      "lastProbedAt": "2026-12-02T23:54:14.576Z",
+      "leadsAdded": 34,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "leads_added",
@@ -14668,17 +14785,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T21:13:59.098Z"
@@ -16268,7 +16381,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "passugg",
-  "lastDiscoveryAt": "2026-12-02T23:50:49.442Z",
+  "discoveryCursorLocality": "chur",
+  "lastDiscoveryAt": "2026-12-02T23:54:14.576Z",
   "propertyProcessingCursorLocality": "flims"
 }
