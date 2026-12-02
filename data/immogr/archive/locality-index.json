@@ -59,7 +59,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 5
     },
     {
       "id": "bonaduz",
@@ -84,7 +85,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 6
     },
     {
       "id": "churwalden",
@@ -109,7 +111,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 7
     },
     {
       "id": "domat-ems",
@@ -134,7 +137,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 8
     },
     {
       "id": "felsberg",
@@ -159,7 +163,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 9
     },
     {
       "id": "haldenstein",
@@ -184,7 +189,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 10
     },
     {
       "id": "igis",
@@ -209,7 +215,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 11
     },
     {
       "id": "landquart",
@@ -234,7 +241,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 12
     },
     {
       "id": "maladers",
@@ -259,7 +267,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 13
     },
     {
       "id": "malix",
@@ -284,7 +293,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 14
     },
     {
       "id": "passugg",
@@ -365,7 +375,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 15
     },
     {
       "id": "rhazuns",
@@ -390,7 +401,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 16
     },
     {
       "id": "tamins",
@@ -415,7 +427,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 17
     },
     {
       "id": "trimmis",
@@ -440,7 +453,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 18
     },
     {
       "id": "trin",
@@ -465,7 +479,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 19
     },
     {
       "id": "trin-digg",
@@ -490,7 +505,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 20
     },
     {
       "id": "trin-mulin",
@@ -515,7 +531,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 21
     },
     {
       "id": "tschiertschen",
@@ -569,7 +586,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 22
     },
     {
       "id": "zizers",
@@ -594,7 +612,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 23
     },
     {
       "id": "cazis",
@@ -619,7 +638,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 24
     },
     {
       "id": "domleschg",
@@ -644,7 +664,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 25
     },
     {
       "id": "flasch",
@@ -669,7 +690,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 26
     },
     {
       "id": "flims",
@@ -694,7 +716,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 27
     },
     {
       "id": "grusch",
@@ -719,7 +742,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 28
     },
     {
       "id": "jenins",
@@ -744,7 +768,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 29
     },
     {
       "id": "laax",
@@ -769,7 +794,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 30
     },
     {
       "id": "lenzerheide",
@@ -794,7 +820,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 31
     },
     {
       "id": "maienfeld",
@@ -819,7 +846,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 32
     },
     {
       "id": "malans",
@@ -844,7 +872,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 33
     },
     {
       "id": "mastrils",
@@ -869,7 +898,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 34
     },
     {
       "id": "parpan",
@@ -894,7 +924,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 35
     },
     {
       "id": "pratval",
@@ -919,7 +950,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 36
     },
     {
       "id": "rodels",
@@ -944,7 +976,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 37
     },
     {
       "id": "rothenbrunnen",
@@ -969,7 +1002,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 38
     },
     {
       "id": "says",
@@ -994,7 +1028,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 39
     },
     {
       "id": "scharans",
@@ -1019,7 +1054,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 40
     },
     {
       "id": "sils-im-domleschg",
@@ -1044,7 +1080,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 41
     },
     {
       "id": "st-peter",
@@ -1069,7 +1106,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 42
     },
     {
       "id": "summaprada",
@@ -1094,7 +1132,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 43
     },
     {
       "id": "thusis",
@@ -1119,7 +1158,8 @@
           "verification": "official_canton_directory",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 44
     },
     {
       "id": "valbella",
@@ -1144,7 +1184,8 @@
           "verification": "parent_domain_candidate_pending",
           "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
         }
-      ]
+      ],
+      "archivePriority": 45
     }
   ],
   "note": "All 45 locality targets are enabled for archive collection. For the 41 newly enabled targets, only canonical names are confirmed; postcodes and exact boundaries remain unverified. Do not infer or fabricate them.",
