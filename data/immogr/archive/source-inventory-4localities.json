@@ -32006,10 +32006,15 @@
       "title": "F. Pieth 10",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Coaz,%20C.&f:editor=F.%20Pieth",
       "period": "Discovered as a linked public archive/document from Coaz, C. 12",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Coaz,%20C."
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Coaz,%20C.",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:36:04.972Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Coaz,%20C.&f:editor=F.%20Pieth",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:36:04.972Z"
     },
     {
       "recordId": "src-46cc262f43a8468d",
@@ -115548,6 +115553,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&f:author=Kreis,%20Alfred"
+    },
+    {
+      "recordId": "src-ada36da77de9a068",
+      "sourceId": "src-ada36da77de9a068",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Coaz%2C+C.&f:editor=F.+Pieth&lang=de",
+      "period": "Discovered as a linked public archive/document from F. Pieth 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Coaz,%20C.&f:editor=F.%20Pieth"
+    },
+    {
+      "recordId": "src-653a81b823b229b2",
+      "sourceId": "src-653a81b823b229b2",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Coaz%2C+C.&f:editor=F.+Pieth&lang=fr",
+      "period": "Discovered as a linked public archive/document from F. Pieth 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Coaz,%20C.&f:editor=F.%20Pieth"
+    },
+    {
+      "recordId": "src-29a836ea63b89e94",
+      "sourceId": "src-29a836ea63b89e94",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Coaz%2C+C.&f:editor=F.+Pieth&lang=en",
+      "period": "Discovered as a linked public archive/document from F. Pieth 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Coaz,%20C.&f:editor=F.%20Pieth"
+    },
+    {
+      "recordId": "src-cf6553e687952b2c",
+      "sourceId": "src-cf6553e687952b2c",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Geschichte, Geografie 10",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:author=Coaz,%20C.&f:editor=F.%20Pieth",
+      "period": "Discovered as a linked public archive/document from F. Pieth 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Coaz,%20C.&f:editor=F.%20Pieth"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -115568,7 +115625,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T02:35:52.482Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T02:36:04.972Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
