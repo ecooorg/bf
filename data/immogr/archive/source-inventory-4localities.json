@@ -81434,13 +81434,12 @@
       "url": "https://commons.wikimedia.org/wiki/File:Key_to_the_classed_catalogue_for_the_languages_and_literatures_(IA_keytoclassedcata00rowerich).pdf",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Public domain",
       "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-02T05:22:19.876Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-02T05:33:21.057Z",
       "lastError": "Invalid PDF structure.",
-      "nextAttemptAt": "2026-12-02T05:32:20.081Z",
       "failureClass": "transient"
     },
     {
@@ -174778,7 +174777,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T05:33:04.155Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T05:33:21.057Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
