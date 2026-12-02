@@ -3527,6 +3527,18 @@
       "lastCheckedAt": "2026-12-02T02:52:01.771Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9171dfae3ccca25e",
+      "localityId": "chur",
+      "name": "Band 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Volume&f:journal=sha-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:52:50.673Z",
+      "lastCheckedAt": "2026-12-02T02:52:50.673Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
