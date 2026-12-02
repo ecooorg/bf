@@ -20179,10 +20179,15 @@
       "title": "File:The New-York Evangelist 1887-07-21- Vol 58 Iss 29 (IA sim evangelist-and-religious-review 1887-07-21 58 29).pdf | Public domain | The New-York Evangelist 1887-07-21:  Volume 58 , Issue 29. Digitized from  IA1532522-06 . Previous issue:  sim_evangelist-and-religious-review_1887-07-14_58_28 . Next issue:  sim_evangelist-and-religious-review_1887-07-28_58_30 .\n \n Subjects: Historical Periodical; Historical Journals; microfilm",
       "url": "https://commons.wikimedia.org/wiki/File:The_New-York_Evangelist_1887-07-21-_Vol_58_Iss_29_(IA_sim_evangelist-and-religious-review_1887-07-21_58_29).pdf",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "Public domain",
-      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=20&continue=gsroffset%7C%7C"
+      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=20&continue=gsroffset%7C%7C",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T01:11:15.273Z",
+      "lastError": "Invalid PDF structure.",
+      "nextAttemptAt": "2026-12-02T01:16:16.172Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-ceb49b34543602a8",
@@ -76941,7 +76946,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T01:11:03.775Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T01:11:15.273Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
