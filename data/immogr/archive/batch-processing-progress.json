@@ -37,9 +37,10 @@
     "lenzerheide",
     "maienfeld",
     "malans",
-    "mastrils"
+    "mastrils",
+    "parpan"
   ],
-  "currentLocality": "parpan",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -390,8 +391,19 @@
       "processedLocalities": [
         "mastrils"
       ]
+    },
+    {
+      "localityId": "parpan",
+      "status": "idle",
+      "reason": "no_new_property_evidence",
+      "commitSha": "5647064ca5b51796c8a5189c5f5ad60625ea7672",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "parpan"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:37:29.467Z"
+  "updatedAt": "2026-12-02T21:38:17.046Z"
 }
