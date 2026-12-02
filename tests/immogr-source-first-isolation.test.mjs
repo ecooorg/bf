@@ -41,6 +41,10 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
   assert.ok(ui.includes("'Новый поиск'"));
   assert.ok(ui.includes('card.address'));
   assert.ok(ui.includes('card.unitType'));
+  assert.ok(ui.includes('card.rooms'));
+  assert.ok(ui.includes('card.areaSqm'));
+  assert.ok(archive.includes('rooms: property.rooms ?? null'));
+  assert.ok(archive.includes('areaSqm: property.areaSqm ?? null'));
   assert.ok(ui.indexOf('immogr-candidate-cards') < ui.indexOf('immogr-archive-documents'));
   assert.ok(ui.includes('История сдачи'));
   assert.ok(archive.includes('address: property.address || null'));
