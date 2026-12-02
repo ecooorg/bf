@@ -2735,6 +2735,18 @@
       "lastCheckedAt": "2026-12-02T11:07:12.530Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-76a7a6b6821fe035",
+      "localityId": "chur",
+      "name": "Ordnungen und Bräuche eines Eh...",
+      "canonicalUrl": "https://swisscollections.ch/Record/991053454039705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T11:10:02.731Z",
+      "lastCheckedAt": "2026-12-02T11:10:02.731Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-02T11:07:12.530Z",
+  "updatedAt": "2026-12-02T11:10:02.731Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -129,8 +129,8 @@
       "label": "historical_local_history",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 4,
-      "documentCount": 4
+      "sourceCount": 5,
+      "documentCount": 5
     },
     {
       "id": "owner_supplied_public_exports",
@@ -142,8 +142,8 @@
     }
   ],
   "totals": {
-    "sources": 228,
-    "documents": 214,
+    "sources": 229,
+    "documents": 215,
     "pages": 256,
     "entries": 0,
     "propertyRecords": 0
