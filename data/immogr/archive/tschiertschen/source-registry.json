@@ -8983,6 +8983,18 @@
       "lastCheckedAt": "2026-12-02T09:36:07.525Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b51d6ee99f56f265",
+      "localityId": "tschiertschen",
+      "name": "7",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&f:journal=sha-002&page=7",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T09:37:17.826Z",
+      "lastCheckedAt": "2026-12-02T09:37:17.826Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
