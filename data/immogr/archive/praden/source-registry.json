@@ -5891,6 +5891,18 @@
       "lastCheckedAt": "2026-12-02T04:46:14.774Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a31d111bf9b8a954",
+      "localityId": "praden",
+      "name": "Bibliographie 7",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:type=ReferenceList",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:47:09.172Z",
+      "lastCheckedAt": "2026-12-02T04:47:09.172Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
