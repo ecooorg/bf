@@ -10807,19 +10807,6 @@
       "capturedAt": "2026-12-02T16:57:07.465Z"
     },
     {
-      "recordId": "src-fef1c18ed5ef8cee",
-      "locality": "rhazuns",
-      "family": "wayback_discovery",
-      "title": "Wayback snapshot candidate for Rhäzüns: /forst/index.php",
-      "url": "https://web.archive.org/web/20070212174032id_/http://www.rhaezuens.ch:80/forst/index.php?option=com_content&task=archivecategory&id=1&Itemid=75",
-      "period": "Wayback CDX capture 2007",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "Official municipal domain www.rhaezuens.ch",
-      "sourceType": "public_archive_snapshot"
-    },
-    {
       "recordId": "src-65d99a10dec54e0e",
       "locality": "rhazuns",
       "family": "swisscollections_bibliographic_discovery",
@@ -11370,8 +11357,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "maladers",
-  "lastCollectionAt": "2026-12-02T17:12:21.362Z",
+  "collectionCursorLocality": "rhazuns",
+  "lastCollectionAt": "2026-12-02T17:12:25.759Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
