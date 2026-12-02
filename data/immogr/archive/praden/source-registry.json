@@ -5723,6 +5723,18 @@
       "lastCheckedAt": "2026-12-02T04:32:00.376Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-31a026e12d3a2b07",
+      "localityId": "praden",
+      "name": "Rubrik 52",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:type=Group",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:32:57.176Z",
+      "lastCheckedAt": "2026-12-02T04:32:57.176Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
