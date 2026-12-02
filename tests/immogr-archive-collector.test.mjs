@@ -163,6 +163,6 @@ test('P132.27 owner-supplied PDFs enter property extraction and use the full arc
  const {readFile}=await import('node:fs/promises');
  const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
  assert.match(collector,/MAX_UNLICENSED_EXTRACT_CHARS = MAX_TEXT_CHARS/);
- assert.match(collector,/readManualUploadDocuments\\(locality\\.id\\)/);
+ assert.match(collector,/readManualUploadDocuments\(locality\.id\)/);
  assert.match(collector,/owner_supplied_public_exports/);
 });
