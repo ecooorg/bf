@@ -1,5 +1,5 @@
 import { readLocalityArchiveStatus, searchLocalityArchive } from './locality-archive.ts';
-import { runArchiveCollectionCycle } from './archive-collector.ts';
+import { runArchiveCollectionCycle, runArchivePropertyProcessingCycle } from './archive-collector.ts';
 import type { Express } from 'express';
 import { randomUUID } from 'node:crypto';
 import { getPool } from '../database.ts';
@@ -23,6 +23,28 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     return true;
   };
   console.info('[ImmoGR] locality archive routes ready', { localityCount: IMMOGR_LOCALITIES.length, externalSearchProviders: false });
+
+  // Keep the local property-card processor independent from the 3–4 minute source collector.
+  if (process.env.NODE_ENV === 'production' && process.env.IMMOGR_GITHUB_TOKEN) {
+    let propertyProcessorInFlight = false;
+    const processArchivedProperties = async () => {
+      if (propertyProcessorInFlight) return;
+      propertyProcessorInFlight = true;
+      try {
+        const result = await runArchivePropertyProcessingCycle();
+        console.info('[ImmoGRArchive] scheduled property processing', result);
+      } catch (error) {
+        console.error('[ImmoGRArchive] scheduled property processing failed', String((error as Error)?.message || error).slice(0, 220));
+      } finally {
+        propertyProcessorInFlight = false;
+      }
+    };
+    const initialProcessing = setTimeout(() => { void processArchivedProperties(); }, 20_000);
+    initialProcessing.unref?.();
+    const processingInterval = setInterval(() => { void processArchivedProperties(); }, 10 * 60_000);
+    processingInterval.unref?.();
+    console.info('[ImmoGRArchive] property-card processing scheduled every 10 minutes');
+  }
 
   const retiredForegroundPaths = [
     /^\/api\/immogr\/localities$/,
