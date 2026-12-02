@@ -20188,13 +20188,12 @@
       "url": "https://commons.wikimedia.org/wiki/File:Report_and_accompanying_papers_of_the_Commission_appointed_by_the_President_of_the_United_States_%22to_investigate_and_report_upon_the_true_divisional_line_between_the_republic_of_(IA_gri_33125000606984).pdf",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Public domain",
       "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=20&continue=gsroffset%7C%7C",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-02T01:12:33.882Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-02T01:23:12.682Z",
       "lastError": "Invalid PDF structure.",
-      "nextAttemptAt": "2026-12-02T01:22:34.177Z",
       "failureClass": "transient"
     },
     {
@@ -81945,7 +81944,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T01:23:00.678Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T01:23:12.682Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
