@@ -5351,6 +5351,18 @@
       "lastCheckedAt": "2026-12-02T03:48:20.975Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f5f93d0c926e6dc4",
+      "localityId": "praden",
+      "name": "[s.n.] 12",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:49:12.781Z",
+      "lastCheckedAt": "2026-12-02T03:49:12.781Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
