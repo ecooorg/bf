@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T19:29:06.674Z",
+  "generatedAt": "2026-12-02T19:30:18.756Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3159,8 +3159,8 @@
     },
     "trin-digg": {
       "queue": {
-        "total": 2,
-        "pending": 0,
+        "total": 6,
+        "pending": 4,
         "captured": 1,
         "metadata_only": 0,
         "manual_review": 1,
@@ -3178,13 +3178,22 @@
           "total": 1
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 0,
+          "pending": 1,
           "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 1
+          "total": 2
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 1,
