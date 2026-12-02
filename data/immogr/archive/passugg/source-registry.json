@@ -4499,6 +4499,18 @@
       "lastCheckedAt": "2026-12-02T02:49:16.076Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-57ca1356dedbbcfd",
+      "localityId": "passugg",
+      "name": "Sozialwissenschaften 208",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:editor=hotelleriesuisse",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:50:04.374Z",
+      "lastCheckedAt": "2026-12-02T02:50:04.374Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
