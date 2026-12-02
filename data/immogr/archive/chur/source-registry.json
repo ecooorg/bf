@@ -6191,6 +6191,18 @@
       "lastCheckedAt": "2026-12-02T08:55:44.128Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0a489fbf068b64fb",
+      "localityId": "chur",
+      "name": "Heft 49’012",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&expand=author",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:56:48.718Z",
+      "lastCheckedAt": "2026-12-02T08:56:48.718Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
