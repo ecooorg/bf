@@ -4271,6 +4271,18 @@
       "lastCheckedAt": "2026-12-02T03:53:41.077Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7b8641555da0f562",
+      "localityId": "chur",
+      "name": "A 1 : Gründung, Rechtsform, Beteiligungen (1907-1973)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432019505501/HierarchyTree?recordID=991170432019505501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:54:32.479Z",
+      "lastCheckedAt": "2026-12-02T03:54:32.479Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
