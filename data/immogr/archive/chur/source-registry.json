@@ -2663,6 +2663,18 @@
       "lastCheckedAt": "2026-12-02T10:55:28.013Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4e3c074996eabfa6",
+      "localityId": "chur",
+      "name": "Kantons Graubünden Regierungsplatz 30, 7002 Chur Tel. 081 258 33 33 &#x2F; Fax 081 258 33 34 Jura: Journal",
+      "canonicalUrl": "https://www.e-periodica.ch/view/sha-002/2006/124/7656",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:56:19.520Z",
+      "lastCheckedAt": "2026-12-02T10:56:19.520Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
