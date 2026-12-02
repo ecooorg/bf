@@ -4343,6 +4343,18 @@
       "lastCheckedAt": "2026-12-02T04:03:04.679Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-641c4f43cfa2731e",
+      "localityId": "chur",
+      "name": "2 : Deggo AG, Olten (1968-1970)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522724105501/HierarchyTree?recordID=991170522724105501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T04:03:58.077Z",
+      "lastCheckedAt": "2026-12-02T04:03:58.077Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
