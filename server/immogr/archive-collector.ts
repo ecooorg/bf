@@ -294,22 +294,22 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
 
 const PROPERTY_LOCALITIES = [{id:'tschiertschen',name:'Tschiertschen'},{id:'praden',name:'Praden'},{id:'passugg',name:'Passugg'},{id:'chur',name:'Chur'}];
 function normalizePropertyIdentity(value:string):string {
-  return String(value||'').normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/ß/g,'ss').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 }
 function extractArchivedRentalCandidates(doc:any,locality:{id:string;name:string},text:string,now:string):any[] {
   const family=String(doc.sourceFamily||'');
   if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds/.test(family))return [];
   if(String(doc.localityId||'')!==locality.id&&!normalizePropertyIdentity(text.slice(0,18000)).includes(normalizePropertyIdentity(locality.name)))return [];
-  const rows=[...text.matchAll(/(?:^|\\n)\\s*(\\d{1,3})[.)]\\s*([^\\n—–-]{2,90}?)\\s*[—–-]\\s*([^\\n]{8,600})/g)];
+  const rows=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
   return rows.flatMap((match:any)=>{
     const title=String(match[2]||'').trim().replace(/[,:;]+$/,'');
-    const quote=(title+' — '+String(match[3]||'').trim()).replace(/\\s+/g,' ');
+    const quote=(title+' — '+String(match[3]||'').trim()).replace(/\s+/g,' ');
     if(title.length<2||(!/ferien|unterkunft|vermiet|miet|apartment|wohnung|chalet|holiday|rental|zimmer|haus/i.test(quote)&&!/historical_accommodation_catalogues|current_tourism_catalogues/.test(family)))return [];
-    const years=[...String(doc.publishedAt||doc.sourcePeriod||doc.title||text.slice(0,500)).matchAll(/\\b(?:19|20)\\d{2}\\b/g)].map((item:any)=>Number(item[0])).filter((year:number)=>year>=2006&&year<=2026);
+    const years=[...String(doc.publishedAt||doc.sourcePeriod||doc.title||text.slice(0,500)).matchAll(/\b(?:19|20)\d{2}\b/g)].map((item:any)=>Number(item[0])).filter((year:number)=>year>=2006&&year<=2026);
     const year=years[0]||null;
-    const rooms=quote.match(/\\b(\\d+(?:[.,]\\d+)?)\\s*(?:zimmer|rooms?|pièces?|pieces?|camere)\\b/i);
-    const area=quote.match(/\\b(\\d{1,4})\\s*(?:m²|m2|qm)\\b/i);
-    const map=quote.match(/\\bmap\\s*([A-Z]\\d{1,2})\\b/i);
+    const rooms=quote.match(/\b(\d+(?:[.,]\d+)?)\s*(?:zimmer|rooms?|pièces?|pieces?|camere)\b/i);
+    const area=quote.match(/\b(\d{1,4})\s*(?:m²|m2|qm)\b/i);
+    const map=quote.match(/\bmap\s*([A-Z]\d{1,2})\b/i);
     const unitType=/wohnung|apartment|appartement/i.test(quote)?'apartment':/chalet/i.test(quote)?'chalet':/haus|house/i.test(quote)?'house':/zimmer|room/i.test(quote)?'room':'unknown';
     const propertyId='rental-'+createHash('sha256').update([locality.id,doc.documentId||doc.url,normalizePropertyIdentity(title)].join('|')).digest('hex').slice(0,18);
     return [{propertyId,localityId:locality.id,displayName:title,unitType,address:null,aliases:[],
