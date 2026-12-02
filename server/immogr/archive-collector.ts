@@ -373,7 +373,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
   const rows:any[]=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
   if(family==='owner_supplied_public_exports'){
     const known=new Set(rows.map((match:any)=>String(match[2]||'').trim().toLowerCase()));
-    for(const line of text.split(/\r?\n/).map(value=>value.trim())){
+    for(const line of text.split(/(?:\\n|\r?\n)/).map(value=>value.trim())){
       // Owner uploads may be bullet lists rather than numbered catalogue entries.
       // Only admit self-contained residential units; generic "Unterkunft",
       // host names and hotel rooms are not independent dwelling candidates.
