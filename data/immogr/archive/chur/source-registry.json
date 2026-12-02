@@ -2387,6 +2387,18 @@
       "lastCheckedAt": "2026-12-02T11:58:16.466Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-05a2375a306801cc",
+      "localityId": "chur",
+      "name": "Churer Stadtplan entdecken",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/sites/chur/files/2023-06/stadtplan-de-chur.pdf",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T11:58:39.763Z",
+      "lastCheckedAt": "2026-12-02T11:58:39.763Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

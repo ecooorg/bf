@@ -10787,10 +10787,15 @@
       "title": "Churer Stadtplan entdecken",
       "url": "https://www.chur.graubuenden.ch/sites/chur/files/2023-06/stadtplan-de-chur.pdf",
       "period": "Discovered as a linked public archive/document from Chur regional accommodation directory — Chur/7000 entries only",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte"
+      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:58:39.763Z",
+      "finalUrl": "https://www.chur.graubuenden.ch/sites/chur/files/2023-06/stadtplan-de-chur.pdf",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:58:39.763Z"
     },
     {
       "recordId": "src-2dd8a4046ccf47b5",
@@ -10864,6 +10869,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T11:58:16.466Z",
+  "lastCollectionAt": "2026-12-02T11:58:39.763Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
