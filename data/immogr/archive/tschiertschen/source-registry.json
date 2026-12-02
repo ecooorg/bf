@@ -7651,6 +7651,18 @@
       "lastCheckedAt": "2026-12-02T06:45:13.171Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4fb415303f06c769",
+      "localityId": "tschiertschen",
+      "name": "IIIF",
+      "canonicalUrl": "https://www.e-periodica.ch/iiif/bmb-001:1899:4::346/manifest",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T06:46:13.066Z",
+      "lastCheckedAt": "2026-12-02T06:46:13.066Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
