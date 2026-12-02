@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-02T16:06:28.303Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d6066558f04bbf61",
+      "localityId": "domat-ems",
+      "name": "Wayback snapshot candidate for Domat/Ems: /_docn/3669382/Flyer_ferienpass_domatems_2022.pdf",
+      "canonicalUrl": "https://web.archive.org/web/20220425224646id_/https://www.domat-ems.ch/_docn/3669382/Flyer_ferienpass_domatems_2022.pdf",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-02T17:12:00.658Z",
+      "lastCheckedAt": "2026-12-02T17:12:00.658Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
