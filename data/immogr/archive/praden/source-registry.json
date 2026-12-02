@@ -7631,6 +7631,18 @@
       "lastCheckedAt": "2026-12-02T08:35:05.250Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9b84d0ba22842aa3",
+      "localityId": "praden",
+      "name": "Chronik für den Monat Juni [Schluss]",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bmb-001/1941/0/390",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:36:11.151Z",
+      "lastCheckedAt": "2026-12-02T08:36:11.151Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

@@ -44540,10 +44540,15 @@
       "title": "Chronik für den Monat Juni [Schluss]",
       "url": "https://www.e-periodica.ch/view/bmb-001/1941/0/390",
       "period": "Discovered as a linked public archive/document from 10",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=10"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=10",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:36:11.151Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-001/1941/0/390",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:36:11.151Z"
     },
     {
       "recordId": "src-5ba8a1c569ea8fe4",
@@ -212062,6 +212067,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&expand=editor&page=8"
+    },
+    {
+      "recordId": "src-ff7150487ed5d153",
+      "sourceId": "src-ff7150487ed5d153",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1941:0/manifest",
+      "period": "Discovered as a linked public archive/document from Chronik für den Monat Juni [Schluss]",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1941/0/390"
+    },
+    {
+      "recordId": "src-25aa99b6e7801758",
+      "sourceId": "src-25aa99b6e7801758",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1941:0::4/manifest",
+      "period": "Discovered as a linked public archive/document from Chronik für den Monat Juni [Schluss]",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1941/0/390"
+    },
+    {
+      "recordId": "src-07a3c955dea9cae8",
+      "sourceId": "src-07a3c955dea9cae8",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1941:0::5/manifest",
+      "period": "Discovered as a linked public archive/document from Chronik für den Monat Juni [Schluss]",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1941/0/390"
+    },
+    {
+      "recordId": "src-617daa251e8924ea",
+      "sourceId": "src-617daa251e8924ea",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1941:0::7/manifest",
+      "period": "Discovered as a linked public archive/document from Chronik für den Monat Juni [Schluss]",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1941/0/390"
+    },
+    {
+      "recordId": "src-7053853a414e9531",
+      "sourceId": "src-7053853a414e9531",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1941:0::17/manifest",
+      "period": "Discovered as a linked public archive/document from Chronik für den Monat Juni [Schluss]",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1941/0/390"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -212082,7 +212152,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T08:35:55.953Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T08:36:11.151Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
