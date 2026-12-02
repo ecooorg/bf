@@ -458,7 +458,7 @@ export function parseWaybackCdxResponse(payload:string):Array<{original:string;t
   return rows.slice(1).filter(Array.isArray).map((row:any[])=>Object.fromEntries(headers.map((key,index)=>[key,String(row[index]??'')])) as any)
     .filter((row:any)=>row.original&&/^https?:\/\//i.test(row.original)&&row.statuscode==='200');
 }
-function decodeArchiveHtml(value:string):string{return String(value||'').replace(/&amp;/gi,'&').replace(/&quot;/gi,'\"').replace(/&#39;|&apos;/gi,\"'\").replace(/&nbsp;/gi,' ').replace(/&#(\\d+);/g,(_m,n)=>String.fromCodePoint(Number(n))).replace(/&#x([0-9a-f]+);/gi,(_m,n)=>String.fromCodePoint(parseInt(n,16)));}
+function decodeArchiveHtml(value:string):string{return String(value||'').replace(/&amp;/gi,'&').replace(/&quot;/gi,String.fromCharCode(34)).replace(/&#39;|&apos;/gi,String.fromCharCode(39)).replace(/&nbsp;/gi,' ').replace(/&#(\d+);/g,(_m,n)=>String.fromCodePoint(Number(n))).replace(/&#x([0-9a-f]+);/gi,(_m,n)=>String.fromCodePoint(parseInt(n,16)));}
 export function extractArchiveCatalogueLinks(html:string,baseUrl:string,pathMarker:string):Array<{url:string;title:string}>{
   const output:Array<{url:string;title:string}>=[];const seen=new Set<string>();
   const anchor=/<a\\b[^>]*href\\s*=\\s*(['\"])(.*?)\\1[^>]*>([\\s\\S]*?)<\\/a>/gi;let match:RegExpExecArray|null;
