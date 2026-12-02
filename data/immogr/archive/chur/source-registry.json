@@ -2975,6 +2975,18 @@
       "lastCheckedAt": "2026-12-02T02:09:04.673Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1dcc39a42733efab",
+      "localityId": "chur",
+      "name": "Schweizer Hotel-Revue = Revue suisse des hotels 1’324",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&f:journal=htr-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:10:24.880Z",
+      "lastCheckedAt": "2026-12-02T02:10:24.880Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
