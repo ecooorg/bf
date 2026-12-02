@@ -26910,10 +26910,15 @@
       "title": "Pieth, Friedrich 4",
       "url": "https://www.e-periodica.ch/search?q=praden&f:author=Pieth,%20Friedrich&f:journal=bmb-001",
       "period": "Discovered as a linked public archive/document from Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde 83",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=bmb-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=bmb-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:30:06.073Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Pieth,%20Friedrich&f:journal=bmb-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:30:06.073Z"
     },
     {
       "recordId": "src-915d308a04ab1740",
@@ -84795,6 +84800,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991018642569705501/HierarchyTree?recordID=991018642569705501"
+    },
+    {
+      "recordId": "src-5b36f68deceab13e",
+      "sourceId": "src-5b36f68deceab13e",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Pieth%2C+Friedrich&lang=de&f:journal=bmb-001",
+      "period": "Discovered as a linked public archive/document from Pieth, Friedrich 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Pieth,%20Friedrich&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-bfee652af416db23",
+      "sourceId": "src-bfee652af416db23",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Pieth%2C+Friedrich&lang=fr&f:journal=bmb-001",
+      "period": "Discovered as a linked public archive/document from Pieth, Friedrich 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Pieth,%20Friedrich&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-5c56465771d23e9a",
+      "sourceId": "src-5c56465771d23e9a",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Pieth%2C+Friedrich&lang=en&f:journal=bmb-001",
+      "period": "Discovered as a linked public archive/document from Pieth, Friedrich 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Pieth,%20Friedrich&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-91bc66fa0e7dd47b",
+      "sourceId": "src-91bc66fa0e7dd47b",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Pieth,%20Friedrich",
+      "period": "Discovered as a linked public archive/document from Pieth, Friedrich 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Pieth,%20Friedrich&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-c1c845a969029d25",
+      "sourceId": "src-c1c845a969029d25",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "F. Pieth 4",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Pieth,%20Friedrich&f:editor=F.%20Pieth&f:journal=bmb-001",
+      "period": "Discovered as a linked public archive/document from Pieth, Friedrich 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Pieth,%20Friedrich&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-610275651a0e8f11",
+      "sourceId": "src-610275651a0e8f11",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Geschichte, Geografie 4",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:author=Pieth,%20Friedrich&f:journal=bmb-001",
+      "period": "Discovered as a linked public archive/document from Pieth, Friedrich 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Pieth,%20Friedrich&f:journal=bmb-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -84815,7 +84898,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T01:29:55.376Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T01:30:06.073Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
