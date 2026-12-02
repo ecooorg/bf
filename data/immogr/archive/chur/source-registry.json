@@ -1895,6 +1895,18 @@
       "lastCheckedAt": "2026-12-02T00:23:52.272Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9feea65d3db03a7a",
+      "localityId": "chur",
+      "name": "4 Polizei, Feuerwehr",
+      "canonicalUrl": "https://www.chur.ch/index.php/polizeifeuerwehr",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:24:35.571Z",
+      "lastCheckedAt": "2026-12-02T00:24:35.571Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
