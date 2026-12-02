@@ -76148,10 +76148,15 @@
       "title": "5 : Jahresberichte (JB) (1913-1971)",
       "url": "https://swisscollections.ch/Record/991170432019305501/HierarchyTree?recordID=991170432019305501",
       "period": "Discovered as a linked public archive/document from Chur Ca. 1980 Dossier=File Basel, Schweiz. Wirtschaftsarchiv , SWA PA 526 F 2.1.3",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991170522693905501?sid=268671766"
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522693905501?sid=268671766",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:06:09.577Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170432019305501/HierarchyTree?recordID=991170432019305501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:06:09.577Z"
     },
     {
       "recordId": "src-0e84fa8a7ed62aac",
@@ -148380,6 +148385,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=history,%20geography&f:journal=bmb-002"
+    },
+    {
+      "recordId": "src-d91a3e2131976c8e",
+      "sourceId": "src-d91a3e2131976c8e",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Jahresberichte (JB)",
+      "url": "https://swisscollections.ch/Record/991170432019305501",
+      "period": "Discovered as a linked public archive/document from 5 : Jahresberichte (JB) (1913-1971)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170432019305501/HierarchyTree?recordID=991170432019305501"
+    },
+    {
+      "recordId": "src-b065336392d8df0a",
+      "sourceId": "src-b065336392d8df0a",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991170432019305501/https&",
+      "period": "Discovered as a linked public archive/document from 5 : Jahresberichte (JB) (1913-1971)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170432019305501/HierarchyTree?recordID=991170432019305501"
+    },
+    {
+      "recordId": "src-5a576b1648c00fe4",
+      "sourceId": "src-5a576b1648c00fe4",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991170432019305501/&",
+      "period": "Discovered as a linked public archive/document from 5 : Jahresberichte (JB) (1913-1971)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170432019305501/HierarchyTree?recordID=991170432019305501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -148400,7 +148444,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T04:05:55.971Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T04:06:09.577Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

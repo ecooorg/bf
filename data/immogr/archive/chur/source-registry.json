@@ -4367,6 +4367,18 @@
       "lastCheckedAt": "2026-12-02T04:05:17.172Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-21f46a85c3b2748f",
+      "localityId": "chur",
+      "name": "5 : Jahresberichte (JB) (1913-1971)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432019305501/HierarchyTree?recordID=991170432019305501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T04:06:09.577Z",
+      "lastCheckedAt": "2026-12-02T04:06:09.577Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
