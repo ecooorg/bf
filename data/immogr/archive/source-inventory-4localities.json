@@ -30200,10 +30200,15 @@
       "title": "Français",
       "url": "https://www.e-periodica.ch/search?lang=fr&q=praden&f:author=Collenberg%2C+Adolf",
       "period": "Discovered as a linked public archive/document from Collenberg, Adolf 6",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:23:34.871Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:23:34.871Z"
     },
     {
       "recordId": "src-e3d3f1a071b5c49f",
@@ -110808,7 +110813,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T02:23:22.075Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T02:23:34.871Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
