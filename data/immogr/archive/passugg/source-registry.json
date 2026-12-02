@@ -2291,6 +2291,18 @@
       "lastCheckedAt": "2026-12-02T00:15:46.181Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7628f1ca69c6930a",
+      "localityId": "passugg",
+      "name": "Karte (101&#039;735)",
+      "canonicalUrl": "https://swisscollections.ch/Search/Results?type=AllFields&filter[]=format_hierarchy_str_mv%3A0%2FMP%2F",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:16:28.973Z",
+      "lastCheckedAt": "2026-12-02T00:16:28.973Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
