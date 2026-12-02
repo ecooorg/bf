@@ -3871,6 +3871,18 @@
       "lastCheckedAt": "2026-12-02T00:58:18.272Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-43b5e439e9aafd95",
+      "localityId": "tschiertschen",
+      "name": "18 : Ascona: Casa Tamaro (1944)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522955105501/HierarchyTree?recordID=991170522955105501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:58:54.971Z",
+      "lastCheckedAt": "2026-12-02T00:58:54.971Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

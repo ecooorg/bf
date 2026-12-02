@@ -24263,10 +24263,15 @@
       "title": "18 : Ascona: Casa Tamaro (1944)",
       "url": "https://swisscollections.ch/Record/991170522955105501/HierarchyTree?recordID=991170522955105501",
       "period": "Discovered as a linked public archive/document from Tschiertschen: Hotel Pension Jäger 1945-1946 Dossier=File Basel, Schweiz. Wirtschaftsarchiv , SWA PA 554 B 560 ( Band-Nr. 95 (Aktenzeichen 468/1) )",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991170522882405501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522882405501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:58:54.971Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170522955105501/HierarchyTree?recordID=991170522955105501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:58:54.971Z"
     },
     {
       "recordId": "src-43a0c99457828e53",
@@ -73755,6 +73760,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991173165020805501/HierarchyTree?recordID=991173165020805501"
+    },
+    {
+      "recordId": "src-296da69518d1f4ca",
+      "sourceId": "src-296da69518d1f4ca",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Ascona: Casa Tamaro",
+      "url": "https://swisscollections.ch/Record/991170522955105501",
+      "period": "Discovered as a linked public archive/document from 18 : Ascona: Casa Tamaro (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522955105501/HierarchyTree?recordID=991170522955105501"
+    },
+    {
+      "recordId": "src-8a5ad7b7339d2380",
+      "sourceId": "src-8a5ad7b7339d2380",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991170522955105501/https&",
+      "period": "Discovered as a linked public archive/document from 18 : Ascona: Casa Tamaro (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522955105501/HierarchyTree?recordID=991170522955105501"
+    },
+    {
+      "recordId": "src-9d38ed8ceb58025e",
+      "sourceId": "src-9d38ed8ceb58025e",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991170522955105501/&",
+      "period": "Discovered as a linked public archive/document from 18 : Ascona: Casa Tamaro (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522955105501/HierarchyTree?recordID=991170522955105501"
+    },
+    {
+      "recordId": "src-b9a70e6f29cf8587",
+      "sourceId": "src-b9a70e6f29cf8587",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Digitalisat in e-manuscripta",
+      "url": "https://swisscollections.ch/Record/991170522955105501/http&",
+      "period": "Discovered as a linked public archive/document from 18 : Ascona: Casa Tamaro (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522955105501/HierarchyTree?recordID=991170522955105501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -73775,7 +73832,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T00:58:48.482Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T00:58:54.971Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
