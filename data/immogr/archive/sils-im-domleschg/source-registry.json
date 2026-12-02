@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-4d482a6796e2c3be",
+      "localityId": "sils-im-domleschg",
+      "name": "Official municipality portal: Sils im Domleschg",
+      "canonicalUrl": "https://www.sils-id.ch/",
+      "canonicalDomain": "www.sils-id.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:51:54.345Z",
+      "lastCheckedAt": "2026-12-02T16:51:54.345Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
