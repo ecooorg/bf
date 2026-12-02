@@ -31,25 +31,16 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
   const allDocuments = archives.flatMap(row => row.documents);
 
   assert.ok(ui.includes("fetch('/api/immogr/search'"));
-  assert.ok(ui.includes("'Новый поиск'"));
-  assert.ok(ui.includes('Каталог жилых объектов'));
-  assert.ok(ui.includes("card.status==='verified'?'Подтверждено'"));
-  assert.ok(ui.includes("phone:'Телефон'"));
-  assert.ok(ui.includes('immogr-archive-coverage'));
-  assert.ok(ui.includes('immogr-archive-documents'));
-  assert.match(ui, /<details data-testid="immogr-archive-documents"/);
-  assert.ok(ui.includes("'Новый поиск'"));
+  assert.ok(ui.includes('Выбрать населённый пункт'));
+  assert.ok(ui.includes('Запустить поиск'));
+  assert.ok(ui.includes('immogr-candidate-cards'));
+  for (const label of ['Адрес:', 'Владелец:', 'Контакты:', 'Характеристики:', 'Цена / тариф:', 'Источники:']) assert.ok(ui.includes(label));
+  assert.ok(ui.includes('#0b5394'));
+  assert.ok(ui.includes('#cc0000'));
   assert.ok(ui.includes('card.address'));
-  assert.ok(ui.includes('card.unitType'));
-  assert.ok(ui.includes('card.rooms'));
-  assert.ok(ui.includes('card.areaSqm'));
-  assert.ok(archive.includes('rooms: property.rooms ?? null'));
-  assert.ok(archive.includes('areaSqm: property.areaSqm ?? null'));
-  assert.ok(ui.indexOf('immogr-candidate-cards') < ui.indexOf('immogr-archive-documents'));
-  assert.ok(ui.includes('История сдачи'));
-  assert.ok(archive.includes('address: property.address || null'));
-  assert.ok(archive.includes('unitType: property.unitType || \'unknown\''));
-  assert.ok(ui.includes('immogr-archive-query'));
+  assert.ok(ui.includes('card.contacts'));
+  assert.ok(ui.includes('card.supportingDocuments?.length'));
+  assert.ok(!ui.includes('immogr-archive-status') && !ui.includes('immogr-archive-coverage') && !ui.includes('immogr-archive-documents'));
   assert.ok(!ui.includes('source-first-benchmark') && !ui.includes('saved-cards') && !ui.includes('source-first-diagnostics'));
   assert.ok(routes.includes('searchLocalityArchive(localityId, query)'));
   assert.ok(routes.includes('externalSearchProvidersInvoked: false'));
@@ -69,9 +60,6 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
     manifest.totals.propertyRecords === properties.length &&
     manifest.totals.documents === documents.length
   ));
-  assert.ok(ui.includes('Исторический кандидат · проверка не завершена'));
-  assert.ok(ui.includes('Есть историческое и более позднее подтверждение'));
-  assert.ok(ui.includes('Актуальная доступность не гарантируется'));
   assert.ok(archives.some(row => row.manifest.sourceFamilies.some(f => f.status === 'partially_collected' || f.status === 'sources_discovered')));
   assert.ok(allProperties.length > 0);
   assert.ok(allProperties.some(p => p.status === 'cross_checked_historical_current'));
