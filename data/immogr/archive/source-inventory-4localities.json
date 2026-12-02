@@ -28769,10 +28769,15 @@
       "title": "Uniterre : le journal paysan indépendant Neu Zuletzt ergänzt 28.09.2026 2002-ff.",
       "url": "https://www.e-periodica.ch/journals/uni-003",
       "period": "Discovered as a linked public archive/document from Deutsch",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=de"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=de",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T07:55:29.251Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/uni-003",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T07:55:29.251Z"
     },
     {
       "recordId": "src-bea289a85133c003",
@@ -204519,6 +204524,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&expand=editor&page=5"
+    },
+    {
+      "recordId": "src-159d5da1bd868893",
+      "sourceId": "src-159d5da1bd868893",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/uni-003?lang=de",
+      "period": "Discovered as a linked public archive/document from Uniterre : le journal paysan indépendant Neu Zuletzt ergänzt 28.09.2026 2002-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/uni-003"
+    },
+    {
+      "recordId": "src-e5c345f3a9ebe1cb",
+      "sourceId": "src-e5c345f3a9ebe1cb",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/uni-003?lang=fr",
+      "period": "Discovered as a linked public archive/document from Uniterre : le journal paysan indépendant Neu Zuletzt ergänzt 28.09.2026 2002-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/uni-003"
+    },
+    {
+      "recordId": "src-a787b6bcc675d2a8",
+      "sourceId": "src-a787b6bcc675d2a8",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/uni-003?lang=en",
+      "period": "Discovered as a linked public archive/document from Uniterre : le journal paysan indépendant Neu Zuletzt ergänzt 28.09.2026 2002-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/uni-003"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -204539,7 +204583,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T07:55:13.459Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T07:55:29.251Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
