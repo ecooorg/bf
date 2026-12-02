@@ -32105,10 +32105,15 @@
       "title": "Geschichte, Geografie 10",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:author=Coaz,%20C.",
       "period": "Discovered as a linked public archive/document from Coaz, C. 12",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Coaz,%20C."
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Coaz,%20C.",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:38:54.475Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:author=Coaz,%20C.",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:38:54.475Z"
     },
     {
       "recordId": "src-471d13ff524f3af8",
@@ -116609,6 +116614,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=chur&expand=type"
+    },
+    {
+      "recordId": "src-e57bad09c48d5f8b",
+      "sourceId": "src-e57bad09c48d5f8b",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&q=tschiertschen&f:author=Coaz%2C+C.&lang=de",
+      "period": "Discovered as a linked public archive/document from Geschichte, Geografie 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:author=Coaz,%20C."
+    },
+    {
+      "recordId": "src-b8720274bd02d3de",
+      "sourceId": "src-b8720274bd02d3de",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&q=tschiertschen&f:author=Coaz%2C+C.&lang=fr",
+      "period": "Discovered as a linked public archive/document from Geschichte, Geografie 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:author=Coaz,%20C."
+    },
+    {
+      "recordId": "src-caf4dc6c47fe8137",
+      "sourceId": "src-caf4dc6c47fe8137",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&q=tschiertschen&f:author=Coaz%2C+C.&lang=en",
+      "period": "Discovered as a linked public archive/document from Geschichte, Geografie 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:author=Coaz,%20C."
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -116629,7 +116673,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T02:38:41.980Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T02:38:54.475Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
