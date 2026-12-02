@@ -2123,6 +2123,18 @@
       "lastCheckedAt": "2026-12-02T00:42:45.273Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9d02721c422faaa0",
+      "localityId": "chur",
+      "name": "Chur [ca. 1875] 1 Karte 1:100 000 ; E 9°20&#039;-E 9°54&#039;/N 47°04&#039;-N 46°39&#039; Zürich, ZB, Kartensammlung , 4 Jh 06: 16",
+      "canonicalUrl": "https://swisscollections.ch/Record/991008650009705501?sid=268671766",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:43:25.378Z",
+      "lastCheckedAt": "2026-12-02T00:43:25.378Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

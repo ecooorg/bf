@@ -1,0 +1,189 @@
+Chur 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Chur 
+
+ Chur
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Chur / [Genf] , [ca. 1875] 
+
+ 1 Karte : schwarzweiss ; 47 x 43 cm 
+
+ Zürich, ZB, Kartensammlung , 4 Jh 06: 16 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991008650009705501 
+
+ 005 
+ 20240927195123.0 
+
+ 008 
+ 071128s1875 sz | | ger 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  100000 
+ |d  E0092000 
+ |e  E0095400 
+ |f  N0470400 
+ |g  N0463900 
+
+ 035 
+
+ |a  (swissbib)166152730-41slsp_network 
+
+ 035 
+
+ |a  166152730 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)005481976EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991008650009705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990054819760205508 
+ |9  (41SLSP_UZB)990054819760205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Chur 
+
+ 255 
+
+ |a  1:100 000 
+ |c  E 9°20'-E 9°54'/N 47°04'-N 46°39' 
+
+ 264 
+
+ 1 
+
+ |a  [Genf] 
+ |b  Eidgenössisches Topographisches Bureau 
+ |c  [ca. 1875] 
+
+ 300 
+
+ |a  1 Karte 
+ |b  schwarzweiss 
+ |c  47 x 43 cm 
+
+ 500 
+
+ |a  Topographische Grundlage: Topographische Karte der Schweiz 1:100 000, vermessen und herausgegeben auf Befehl der eidgenössischen Behörden ; aufgenommen unter Aufsicht des Generals G.H. Dufour 
+
+ 590 
+
+ |a  Unten, rechts, Prägestempel: "Eidgenössisches Militair Archiv" 
+
+ 651 
+
+ 7 
+
+ |a  Chur (Stadt, Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 852 
+ 4 
+
+ |b  Z04 
+ |c  KM05 
+ |j  4 Jh 06: 16 
+ |9  (41SLSP_UZB)990054819760205508 
+
+ 900 
+
+ |a  IDSZ2zbzkar200711e 
+ |c  IDSZ2gern 
+ |d  IDSZ2zbzswk200711c 
+
+ 900 
+
+ |a  IDSIxunikat 
+
+ 949 
+
+ |c  KM05 
+ |p  68 
+ |j  4 Jh 06: 16 
+ |b  Z04 
+ 
