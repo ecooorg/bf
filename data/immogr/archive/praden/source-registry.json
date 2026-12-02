@@ -3287,6 +3287,18 @@
       "lastCheckedAt": "2026-12-02T01:13:47.573Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3e935a9798758c30",
+      "localityId": "praden",
+      "name": "Bl. 1032, Ed. 1999 : Diessenhofen (1999)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991094360109705501/HierarchyTree?recordID=991094360109705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:14:26.978Z",
+      "lastCheckedAt": "2026-12-02T01:14:26.978Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
