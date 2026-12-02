@@ -202,3 +202,11 @@ test('P132.27 museum report issue numbers do not assign locality and hotel/group
  assert.ok(!manualIndex.includes("name.includes('jb24')"));
  assert.ok(!collector.includes('hotel|pension|gasthof|kurhaus'));
 });
+
+test('P132.27 source and GitHub request timeouts retry with bounded backoff',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
+ assert.ok(collector.includes('timeouts=[9000,18000,30000]'));
+ assert.ok(collector.includes('fetchPublicWithRetries(start,requestHeaders)'));
+ assert.ok(collector.includes('if(!isTimeoutError(error)||attempt===2)'));
+});
