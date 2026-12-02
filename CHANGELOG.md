@@ -2,16 +2,6 @@
 
 This is the single canonical project history and evidence record. It combines every record formerly held in `CHANGELOG.md` and `TECHNICAL_REPORT.md`, preserving both change descriptions and technical implementation/verification notes. Matching patch records are grouped together; records without a matching patch remain present as separate entries. Entries are ordered newest first. Historical source files under `docs/LOG/` are retained as archives, not current instructions.
 
-## 2026-12-02 — P132.25 — preserve processing timestamps across archive writes
-
-### Change record
-
-**Summary:** During concurrent archive-collector manifest merges, retain the processing summary with the newest lastProcessedAt timestamp so a source-download commit… Synchronize package metadata to 132.25.
-
-### Technical record
-
-**Summary:** During concurrent archive-collector manifest merges, retain the processing summary with the newest lastProcessedAt timestamp so a source-download commit… Synchronize package metadata to 132.25.
-
 ## 2026-12-02 — P132.25A — align archive snapshot regression counts
 
 ### Change record
@@ -21,6 +11,16 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** Core CI run 46825423198 failed only because the archive test expected 20 provisional records; current checked-in data has… Align the category test with the committed archive snapshot; no property statuses or records changed.
+
+## 2026-12-02 — P132.25 — preserve processing timestamps across archive writes
+
+### Change record
+
+**Summary:** During concurrent archive-collector manifest merges, retain the processing summary with the newest lastProcessedAt timestamp so a source-download commit… Synchronize package metadata to 132.25.
+
+### Technical record
+
+**Summary:** During concurrent archive-collector manifest merges, retain the processing summary with the newest lastProcessedAt timestamp so a source-download commit… Synchronize package metadata to 132.25.
 
 ## 2026-12-02 — P132.24 — first production archive-processing baseline
 
@@ -358,16 +358,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** OBSERVATION: The first live KeepAlive collection tick reached Tschiertschen's e-manuscripta Hotel Pension Jäger record but the app's direct… The record is publicly viewable through the archive's IIIF manifest and its item page identifies Public Domain Mark…
 
-## 2026-12-02 — P132.7 — cumulative cards and durable crawl continuation
-
-### Change record
-
-**Summary:** Preserve prior locality cards, resume pending URLs and skip recently visited seeds; store state on non-deploying immogr-data and… Preserve prior locality cards, resume pending URLs and skip recently visited seeds; store state on non-deploying immogr-data and…
-
-### Technical record
-
-**Summary:** Run 08ba47e2 fetched 108/120 pages, created 13 cards, matched 11/28 benchmark labels and left 3,144 URLs pending; resumedUrls=0. Persist cumulative cards/visited/pending state on immogr-data; preserve prior UI cards, skip recent seeds and raise the bounded page…
-
 ## 2026-12-02 — P132.7Z — collector typecheck corrections
 
 ### Change record
@@ -608,15 +598,15 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Replace direct DuckDuckGo HTML fetching with locality-scoped historical queries routed through the existing Serper/Gemini carousel, retaining provider attempts… Search-engine result pages are discovery-only; only distinct public HTTPS result URLs enter the existing source fetcher and its…
 
-## 2026-12-02 — P132.6 — preserve and resume source-first crawl queue
+## 2026-12-02 — P132.7 — cumulative cards and durable crawl continuation
 
 ### Change record
 
-**Summary:** Follow verified same-route pagination after property details; checkpoint up to 5,000 pending URLs and resume them on the… Keep card admission and existing source/card extraction rules unchanged.
+**Summary:** Preserve prior locality cards, resume pending URLs and skip recently visited seeds; store state on non-deploying immogr-data and… Preserve prior locality cards, resume pending URLs and skip recently visited seeds; store state on non-deploying immogr-data and…
 
 ### Technical record
 
-**Summary:** Added detail-first pagination and bounded same-locality pending-URL continuation; card admission unchanged. TEST: Added pagination, variant-rejection and checkpoint/resume regressions; hosted CI and live yield NOT_RUN at commit creation.
+**Summary:** Run 08ba47e2 fetched 108/120 pages, created 13 cards, matched 11/28 benchmark labels and left 3,144 URLs pending; resumedUrls=0. Persist cumulative cards/visited/pending state on immogr-data; preserve prior UI cards, skip recent seeds and raise the bounded page…
 
 ## 2026-12-02 — P132.6A — correct pagination regressions and lock metadata
 
@@ -628,6 +618,16 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** P132.6 CI typecheck passed; three Core tests failed (two duplicate-title fixtures, one lockfile patch field). Corrected fixtures and synchronized root/package lock metadata; runtime code unchanged.
 
+## 2026-12-02 — P132.6 — preserve and resume source-first crawl queue
+
+### Change record
+
+**Summary:** Follow verified same-route pagination after property details; checkpoint up to 5,000 pending URLs and resume them on the… Keep card admission and existing source/card extraction rules unchanged.
+
+### Technical record
+
+**Summary:** Added detail-first pagination and bounded same-locality pending-URL continuation; card admission unchanged. TEST: Added pagination, variant-rejection and checkpoint/resume regressions; hosted CI and live yield NOT_RUN at commit creation.
+
 ## 2026-12-02 — P132.5 — repair source-first isolation test syntax
 
 ### Change record
@@ -637,16 +637,6 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** Core CI run #670 failed at TypeScript parsing in tests/immogr-source-first-isolation.test.mjs:26; the assertion separator contained literal \n text. Replaced the escaped text with a real line break; runtime behavior unchanged.
-
-## 2026-12-02 — P132.4 — fail-closed rental result gate
-
-### Change record
-
-**Summary:** Search cards now require all five Owner criteria; unverified leads stay internal and non-matching saved rows are excluded. Added migration 054 and boundary regression coverage.
-
-### Technical record
-
-**Summary:** Enforced five-condition rental admission, removed unverified leads from result cards, and marked historical non-matches rejected; version 132.4. Production listing table contained 64 rows; inspected rows had no normalized room/rent pair, so none could be confirmed…
 
 ## 2026-12-02 — P132.4Z — migrate legacy GitHub archives into retained folders
 
@@ -898,15 +888,15 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Aligned regression evidence quotes with minimum evidence validation; patch 132.4a. The archived record contains no further verified detail for this entry.
 
-## 2026-12-02 — P132.3 — minimal listing cards
+## 2026-12-02 — P132.4 — fail-closed rental result gate
 
 ### Change record
 
-**Summary:** Result cards now contain exactly locality, price, room count and the original listing link; removed title, snippets, property… Persist and return the already-extracted room count through PostgreSQL and the listings API.
+**Summary:** Search cards now require all five Owner criteria; unverified leads stay internal and non-matching saved rows are excluded. Added migration 054 and boundary regression coverage.
 
 ### Technical record
 
-**Summary:** Reduced ImmoGR result cards to the four requested fields; added additive rooms persistence/API field. Product patch 132.3.
+**Summary:** Enforced five-condition rental admission, removed unverified leads from result cards, and marked historical non-matches rejected; version 132.4. Production listing table contained 64 rows; inspected rows had no normalized room/rent pair, so none could be confirmed…
 
 ## 2026-12-02 — P132.3C — snapshot and regression alignment
 
@@ -938,15 +928,15 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Corrected price expression precedence so cards show e.g. The archived record contains no further verified detail for this entry.
 
-## 2026-12-02 — P132.2 — truthful continuation diagnostics
+## 2026-12-02 — P132.3 — minimal listing cards
 
 ### Change record
 
-**Summary:** Report foreground retry budget as zero and identify provider-free background queue resumption explicitly. Report foreground retry budget as zero and identify provider-free background queue resumption explicitly.
+**Summary:** Result cards now contain exactly locality, price, room count and the original listing link; removed title, snippets, property… Persist and return the already-extracted room count through PostgreSQL and the listings API.
 
 ### Technical record
 
-**Summary:** Diagnostics now distinguish deferred provider-free continuation from foreground retries; patch 132.2. NOT_RUN: New live UI search; P132.1 CI and deployment were successful.
+**Summary:** Reduced ImmoGR result cards to the four requested fields; added additive rooms persistence/API field. Product patch 132.3.
 
 ## 2026-12-02 — P132.2A — lock metadata correction
 
@@ -957,6 +947,16 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** Corrected malformed lockfile patch strings after CI install failure; non-product correction. NOT_RUN: CI/deploy verification for this correction.
+
+## 2026-12-02 — P132.2 — truthful continuation diagnostics
+
+### Change record
+
+**Summary:** Report foreground retry budget as zero and identify provider-free background queue resumption explicitly. Report foreground retry budget as zero and identify provider-free background queue resumption explicitly.
+
+### Technical record
+
+**Summary:** Diagnostics now distinguish deferred provider-free continuation from foreground retries; patch 132.2. NOT_RUN: New live UI search; P132.1 CI and deployment were successful.
 
 ## 2026-12-02 — P132.1 — Live testing reliability
 
@@ -1166,6 +1166,16 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** В исходном журнале нет подробного описания. The archived record contains no further verified detail for this entry.
 
+## 2026-11-27 — P131.9A — locality pre-filter + 410 demotion + G6 push integrity
+
+### Change record
+
+**Summary:** last live run 0 kept (82 locality prefilter, 19 outside_target, UrbanHome 410s); connector truncation took live.ts offline. liveFilters.ts (titleHint locality gate, tourist skip, 410 weight/block); entity-safe plainText; G6 in OPERATIONS.
+
+### Technical record
+
+**Summary:** last live run 0 kept (82 locality prefilter, 19 outside_target, UrbanHome 410s); connector truncation took live.ts offline. liveFilters.ts (titleHint locality gate, tourist skip, 410 weight/block); entity-safe plainText; G6 in OPERATIONS.
+
 ## 2026-11-27 — P131.9 — follow-up — CI contract migration
 
 ### Change record
@@ -1247,16 +1257,6 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** Core CI #45865962339 on d5abb14 SUCCESS. The archived record contains no further verified detail for this entry.
-
-## 2026-11-27 — P131.9A — locality pre-filter + 410 demotion + G6 push integrity
-
-### Change record
-
-**Summary:** last live run 0 kept (82 locality prefilter, 19 outside_target, UrbanHome 410s); connector truncation took live.ts offline. liveFilters.ts (titleHint locality gate, tourist skip, 410 weight/block); entity-safe plainText; G6 in OPERATIONS.
-
-### Technical record
-
-**Summary:** last live run 0 kept (82 locality prefilter, 19 outside_target, UrbanHome 410s); connector truncation took live.ts offline. liveFilters.ts (titleHint locality gate, tourist skip, 410 weight/block); entity-safe plainText; G6 in OPERATIONS.
 
 ## 2026-11-27 — P131.8W — ImmoFinder audit and CI reconciliation
 
@@ -1402,30 +1402,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** qualityAudit on every run report; R7 codes closed. The archived record contains no further verified detail for this entry.
 
-## 2026-11-22 — P130 — .x — Automatic portal expansion toward ten verified listings (PR #32)
-
-### Technical record
-
-**Summary:** preserve the full configured Swiss portal query pool separately from the user's selected portal subset. In carousel mode, if the selected subset produces fewer than ten kept/verified listings, and page/time budget remains, run…
-
-### Technical record
-
-**Summary:** the diagnostics poll workflow could successfully fetch a report and build its archive, then lose publication when another… before each publication attempt, fetch and hard-reset to the latest origin/main, rebuild the diagnostics archive from the saved…
-
-### Technical record
-
-**Summary:** platform-log collection retries Render HTTP 429 and 5xx responses with bounded backoff and server-provided retry timing. Render and GitHub are treated as independent evidence providers: one provider's failure no longer discards a usable bundle…
-
-## 2026-11-22 — P130.10 — Homegate list→detail expansion, price main-rent preference, challenge Jina
-
-### Change record
-
-**Summary:** Chur run 852a2499 kept 0: Homegate trefferliste tagged expandableIndex but never expanded (flag dropped before processItems); Flatfox Adlerweg… expand Homegate/ImmoScout index pages into up to 6 detail URLs; priceVerdict only suspects when pick cannot choose (prefer…
-
-### Technical record
-
-**Summary:** Chur run 852a2499 kept 0: Homegate trefferliste tagged expandableIndex but never expanded (flag dropped before processItems); Flatfox Adlerweg… expand Homegate/ImmoScout index pages into up to 6 detail URLs; priceVerdict only suspects when pick cannot choose (prefer…
-
 ## 2026-11-22 — P130.10D — Homegate list expansion + SERP rooms + unavailable title
 
 ### Change record
@@ -1465,6 +1441,16 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** Core CI typecheck/build failed after P130.10: text not in scope in post-extraction loop; pipeline was left as placeholder… restore pipeline from 638c071, use pages[i].text for geo prefilter; remove forbidden apply-p130* scripts.
+
+## 2026-11-22 — P130.10 — Homegate list→detail expansion, price main-rent preference, challenge Jina
+
+### Change record
+
+**Summary:** Chur run 852a2499 kept 0: Homegate trefferliste tagged expandableIndex but never expanded (flag dropped before processItems); Flatfox Adlerweg… expand Homegate/ImmoScout index pages into up to 6 detail URLs; priceVerdict only suspects when pick cannot choose (prefer…
+
+### Technical record
+
+**Summary:** Chur run 852a2499 kept 0: Homegate trefferliste tagged expandableIndex but never expanded (flag dropped before processItems); Flatfox Adlerweg… expand Homegate/ImmoScout index pages into up to 6 detail URLs; priceVerdict only suspects when pick cannot choose (prefer…
 
 ## 2026-11-22 — P130.9 — Homegate list expansion, geo canton reject, municipality from URL
 
@@ -1506,16 +1492,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Landquart run kept an immobilier index page ("Aucun appartement…") as a card with rooms 0 / price n/a… reject empty-result titles; require rooms>0 before minRooms; parse pièces; tighten unavailable phrases; reject shallow portal index URLs without…
 
-## 2026-11-22 — P130.5 — Live GitHub App diagnosis and self-reporting health
-
-### Change record
-
-**Summary:** after the App permissions were changed the health run stayed red, because it judged the GitHub App from… secret-protected GET /api/immofinder/github/probe states the App's and installation's permissions, repository access and whether a write token can be…
-
-### Technical record
-
-**Summary:** production logs: github_app_contents_write_token_http_422 … not granted to this installation ×20 at 130.4a; the code requests exactly contents: write. The poller had not completed a scheduled run for about five hours, and every poll run collected Render…
-
 ## 2026-11-22 — P130.5A — Core CI repair after workflow cleanup
 
 ### Change record
@@ -1526,15 +1502,15 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** run 44992823490 at 7cc8716: 8 failing tests in test:app-builder, test:project, test:project-diagnostics; all explained by the two causes above. The ImmoFinder health run was red only because it reads CI on main; its live GitHub App probe…
 
-## 2026-11-22 — P130.4 — ImmoFinder daily GitHub + Render health check
+## 2026-11-22 — P130.5 — Live GitHub App diagnosis and self-reporting health
 
 ### Change record
 
-**Summary:** CI, deploy state, Render runtime errors and GitHub publisher failures (HTTP 403/422) had to be inspected by hand. daily and manual workflow immofinder-health.yml runs scripts/immofinder-health-check.mjs: main CI, poller, /health + /ready, deployed commit vs main, archive…
+**Summary:** after the App permissions were changed the health run stayed red, because it judged the GitHub App from… secret-protected GET /api/immofinder/github/probe states the App's and installation's permissions, repository access and whether a write token can be…
 
 ### Technical record
 
-**Summary:** Added a read-only daily GitHub + Render health check that names the failing GitHub publisher and status from… NOT_RUN: live execution against production, hosted CI, and the 403/422 fix itself (needs the GitHub App Contents: write…
+**Summary:** production logs: github_app_contents_write_token_http_422 … not granted to this installation ×20 at 130.4a; the code requests exactly contents: write. The poller had not completed a scheduled run for about five hours, and every poll run collected Render…
 
 ## 2026-11-22 — P130.4A — Health check fixes from the first production run
 
@@ -1545,6 +1521,16 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** first run (Actions run 44948368394) hit Render HTTP 429 and pagination limit at a 1440-minute window; /health returned… short-commit comparison, truthful collector failure, 180-minute window.
+
+## 2026-11-22 — P130.4 — ImmoFinder daily GitHub + Render health check
+
+### Change record
+
+**Summary:** CI, deploy state, Render runtime errors and GitHub publisher failures (HTTP 403/422) had to be inspected by hand. daily and manual workflow immofinder-health.yml runs scripts/immofinder-health-check.mjs: main CI, poller, /health + /ready, deployed commit vs main, archive…
+
+### Technical record
+
+**Summary:** Added a read-only daily GitHub + Render health check that names the failing GitHub publisher and status from… NOT_RUN: live execution against production, hosted CI, and the 403/422 fix itself (needs the GitHub App Contents: write…
 
 ## 2026-11-22 — P130.3 — ImmoFinder GitHub 403 publisher repair
 
@@ -1582,15 +1568,19 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** ROOT CAUSES: server trace capture was not installed at startup; scheduled runs did not publish diagnostics; the direct… install structured log capture at server startup; persist completed manual and scheduled run reports in PostgreSQL; expose a…
 
-## 2026-11-20 — P129.53 — CI metadata and complete seen-cache purge
-
-### Change record
-
-**Summary:** BUGFIX: sync nested package-lock patch metadata; add migration 027 to truncate every legacy immofinder_seen row; bump search-rule cache… Listing deletion behavior unchanged.
+## 2026-11-22 — P130 — .x — Automatic portal expansion toward ten verified listings (PR #32)
 
 ### Technical record
 
-**Summary:** P129.52 package-lock root package patch is 129.51 while package.json/top-level lock patch are 129.52; the project-mode contract asserts equality. Production seen-cache purge requested by owner.
+**Summary:** preserve the full configured Swiss portal query pool separately from the user's selected portal subset. In carousel mode, if the selected subset produces fewer than ten kept/verified listings, and page/time budget remains, run…
+
+### Technical record
+
+**Summary:** the diagnostics poll workflow could successfully fetch a report and build its archive, then lose publication when another… before each publication attempt, fetch and hard-reset to the latest origin/main, rebuild the diagnostics archive from the saved…
+
+### Technical record
+
+**Summary:** platform-log collection retries Render HTTP 429 and 5xx responses with bounded backoff and server-provided retry timing. Render and GitHub are treated as independent evidence providers: one provider's failure no longer discards a usable bundle…
 
 ## 2026-11-20 — P129.53.10 — Bound migration startup and improve discovery coverage
 
@@ -1672,6 +1662,16 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** fix the empty URL-regex alternative that classified every URL as a search/list page. Share one allowlist-aware detail-URL rule across discovery, write-time validation and stored-row rechecks; allow previously auto-hidden cards to recover…
 
+## 2026-11-20 — P129.53 — CI metadata and complete seen-cache purge
+
+### Change record
+
+**Summary:** BUGFIX: sync nested package-lock patch metadata; add migration 027 to truncate every legacy immofinder_seen row; bump search-rule cache… Listing deletion behavior unchanged.
+
+### Technical record
+
+**Summary:** P129.52 package-lock root package patch is 129.51 while package.json/top-level lock patch are 129.52; the project-mode contract asserts equality. Production seen-cache purge requested by owner.
+
 ## 2026-11-20 — P129.52 — ImmoFinder candidate loss and fetch recovery
 
 ### Change record
@@ -1742,16 +1742,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** export cards mixed Homegate/FB URLs with text/prices/contacts from other objects; moving24/rentumo/umzug pages kept. CHANGE: upsert by URL; host in canonical_key; service host reject; collage gate.
 
-## 2026-11-20 — P129.45 — ImmoFinder cards: verified fields only, no source dumps
-
-### Change record
-
-**Summary:** Cards on screen, email, Telegram and Drive showed duplicated search snippets under “Source text” and garbage about lines… User-facing card is now headline + optional clean about + link + published only; raw evidence stays in…
-
-### Technical record
-
-**Summary:** Drive export and UI still showed “Source text (search snippet)” blocks and duplicated/garbage about lines. CHANGE: immoEvidenceBlock empty for exports; UI no longer renders evidence; about cleaned/dropped when unreliable.
-
 ## 2026-11-20 — P129.45A — CI: sync package-lock patch with package.json
 
 ### Change record
@@ -1761,6 +1751,16 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** FAIL: run #44848885031 test:core P127.11 expected lock.patch 129.45, had 129.44. CHANGE: package-lock patch fields + version:sync writes patch.
+
+## 2026-11-20 — P129.45 — ImmoFinder cards: verified fields only, no source dumps
+
+### Change record
+
+**Summary:** Cards on screen, email, Telegram and Drive showed duplicated search snippets under “Source text” and garbage about lines… User-facing card is now headline + optional clean about + link + published only; raw evidence stays in…
+
+### Technical record
+
+**Summary:** Drive export and UI still showed “Source text (search snippet)” blocks and duplicated/garbage about lines. CHANGE: immoEvidenceBlock empty for exports; UI no longer renders evidence; about cleaned/dropped when unreliable.
 
 ## 2026-11-20 — P129.44 — ImmoFinder spend control and lean defaults
 
@@ -1772,16 +1772,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** supplied logs show ~30 queries + up to 35 contact searches per hourly run, 21 new listings in… CHANGE: lean saved-and-reset defaults, real Serper call counters, no-rooms snippet skips the model, recheck contact search off.
 
-## 2026-11-20 — P129.43 — ImmoFinder reset defaults, CI and discovery precision
-
-### Change record
-
-**Summary:** Added persisted Reset to defaults (4 communes; search/Tutti/Flatfox/Homegate); tightened long-term rental queries and no-fresh-link fallback; fixed evidence excerpt/footer… Added persisted Reset to defaults (4 communes; search/Tutti/Flatfox/Homegate); tightened long-term rental queries and no-fresh-link fallback; fixed evidence excerpt/footer…
-
-### Technical record
-
-**Summary:** Added persisted Reset to defaults (4 communes; search/Tutti/Flatfox/Homegate); tightened long-term rental queries and no-fresh-link fallback; fixed evidence excerpt/footer… The archived record contains no further verified detail for this entry.
-
 ## 2026-11-20 — P129.43A — CI TypeScript fix and install reliability
 
 ### Change record
@@ -1792,17 +1782,27 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** run #44729762057 failed with 11 TypeScript annotations; two discovery geo checks passed 2 args to a 3-arg helper. CHANGE: fix both calls and false-positive truthiness; add regression test, npm retries/cache, 15m install timeout and stage timings.
 
-## P129.41 — CI waveMode types; product modes carousel|full only
+## 2026-11-20 — P129.43 — ImmoFinder reset defaults, CI and discovery precision
 
 ### Change record
 
-**Summary:** Fix TS2367 carousel comparison inside extended/full-only branch. Settings/routes: defaultWave is carousel | full (legacy priority→carousel, extended→full).
+**Summary:** Added persisted Reset to defaults (4 communes; search/Tutti/Flatfox/Homegate); tightened long-term rental queries and no-fresh-link fallback; fixed evidence excerpt/footer… Added persisted Reset to defaults (4 communes; search/Tutti/Flatfox/Homegate); tightened long-term rental queries and no-fresh-link fallback; fixed evidence excerpt/footer…
+
+### Technical record
+
+**Summary:** Added persisted Reset to defaults (4 communes; search/Tutti/Flatfox/Homegate); tightened long-term rental queries and no-fresh-link fallback; fixed evidence excerpt/footer… The archived record contains no further verified detail for this entry.
 
 ## P129.41A — CI/Render green: legacy priority wave types
 
 ### Change record
 
 **Summary:** Fix TS2367/TS2345/TS2322 in server/immofinderRoutes.ts: legacy priority only via string cast, normalized to carousel; deliverWave accepts the pipeline wave… BUGFIX; no behaviour change.
+
+## P129.41 — CI waveMode types; product modes carousel|full only
+
+### Change record
+
+**Summary:** Fix TS2367 carousel comparison inside extended/full-only branch. Settings/routes: defaultWave is carousel | full (legacy priority→carousel, extended→full).
 
 ## P129.40 — User-facing waves: Carousel vs Full only
 
@@ -1894,6 +1894,12 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Docs-only section on evidence-first, consistency gate, metrics (credible_kept), anti-collage fields, non-priorities. Russian draft not applied (project English-only docs).
 
+## P129.28A — CI: English Delete label; no Status in email text contract
+
+### Change record
+
+**Summary:** lint:copy forbids Cyrillic in src — button/confirm use English "Delete". Contract no longer expects Status: CONTACTED in formatListingsText (status UI removed).
+
 ## 2026-11-20 — P129.28 — / 129.28a — Card Delete + CI Latin UI
 
 ### Technical record
@@ -1905,12 +1911,6 @@ This is the single canonical project history and evidence record. It combines ev
 ### Change record
 
 **Summary:** Red Удалить on each card (right, opposite Open post/listing) hard-deletes the row from immofinder_listings. Removed Copy German letter and Status control from the card footer.
-
-## P129.28A — CI: English Delete label; no Status in email text contract
-
-### Change record
-
-**Summary:** lint:copy forbids Cyrillic in src — button/confirm use English "Delete". Contract no longer expects Status: CONTACTED in formatListingsText (status UI removed).
 
 ## 2026-11-20 — P129.27 — / 129.27a — Serper dates into listed_at
 
@@ -1954,18 +1954,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Cards, Sheet/Doc, email/Telegram show only the source publication date (published dd.mm.yyyy); search/discovery time is no longer rendered. Stronger pageMeta / parseListedAt: more meta/JSON-LD keys, Facebook utime, labelled DE/FR/IT/EN dates, relative phrases; date text window 12k…
 
-## 2026-11-20 — P129.23 — Show menu + publication date
-
-### Technical record
-
-**Summary:** Show menu had 6 items incl. status filters; cards carried only the search ("found") date although raw.listed_at was… menu = current/hidden/all (default current); published added to the shared card model, email text and Sheet/Doc; page-declared date…
-
-## P129.23 — Show menu current/hidden/all; publication date on cards
-
-### Change record
-
-**Summary:** Show menu on the ImmoFinder screen has three items: current (default, hidden rows excluded), hidden, all (GET /api/immofinder/listings?scope=all)… Cards (screen, Drive Sheet/Doc, email/Telegram) show "published dd.mm.yyyy" before "found" when the page states it; pageMeta reads meta/JSON-LD…
-
 ## 2026-11-20 — P129.23A — Recheck CI repair and rule-compliant patch
 
 ### Technical record
@@ -1977,6 +1965,18 @@ This is the single canonical project history and evidence record. It combines ev
 ### Change record
 
 **Summary:** Export detailed publication-date parsing and privacy-filtered date snippets; add recheck contracts to the existing agents category suite. Integrate recheck list, completeness diagnostics, graph and experiment/history records.
+
+## 2026-11-20 — P129.23 — Show menu + publication date
+
+### Technical record
+
+**Summary:** Show menu had 6 items incl. status filters; cards carried only the search ("found") date although raw.listed_at was… menu = current/hidden/all (default current); published added to the shared card model, email text and Sheet/Doc; page-declared date…
+
+## P129.23 — Show menu current/hidden/all; publication date on cards
+
+### Change record
+
+**Summary:** Show menu on the ImmoFinder screen has three items: current (default, hidden rows excluded), hidden, all (GET /api/immofinder/listings?scope=all)… Cards (screen, Drive Sheet/Doc, email/Telegram) show "published dd.mm.yyyy" before "found" when the page states it; pageMeta reads meta/JSON-LD…
 
 ## P129.22 — Recheck 500 fix (price in raw); lint:copy
 
@@ -2090,18 +2090,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Phase shift: searcher construction closed; quality programme opens (carousel profile, 2 communes/tick, Serper+LLM extract, catalogues skipped on carousel). Settings profile carousel|burst, carouselCommunesPerRun; UI + main-screen Carousel tick; docs/C129_QUALITY_SEARCH.md + EXP-IMMO-3.
 
-## 2026-11-17 — P128.21 — Priority stages, early geo, contact quality (EXP-IMMO-2)
-
-### Technical record
-
-**Summary:** Same class of waste as P128.20 logs: geo rejects after LLM, search starved, fake contacts in PDF. wave = priority|extended|full; Stage-1 UI/API; early placeFromTitleOrSnippet + post-fetch geo before LLM; consecutive-bad source stop; sourceStats; isPlausibleSwissPhone/Email; priority…
-
-## P128.21 — ImmoFinder priority stages, early geo, contact quality (EXP-IMMO-2)
-
-### Change record
-
-**Summary:** Wave modes: priority | extended | full (API wave, UI Stage 1 / Stage 2 / Full). Priority (~10 min) runs phase-1 catalogues then a capped web-search slice so valuable private hits arrive early; extended…
-
 ## 2026-11-17 — P128.21.4 — lint:copy + listing card layout
 
 ### Technical record
@@ -2137,6 +2125,18 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** CI red: P128.2 index_pages 1≠2 (city-first), P128.3 search_queries 2≠1 (full mode re-ran same queries), P128.4 progress label. discoveryQueryOffset; progress Searching:; priority order = search then phase-1; test expects 1 index page.
+
+## 2026-11-17 — P128.21 — Priority stages, early geo, contact quality (EXP-IMMO-2)
+
+### Technical record
+
+**Summary:** Same class of waste as P128.20 logs: geo rejects after LLM, search starved, fake contacts in PDF. wave = priority|extended|full; Stage-1 UI/API; early placeFromTitleOrSnippet + post-fetch geo before LLM; consecutive-bad source stop; sourceStats; isPlausibleSwissPhone/Email; priority…
+
+## P128.21 — ImmoFinder priority stages, early geo, contact quality (EXP-IMMO-2)
+
+### Change record
+
+**Summary:** Wave modes: priority | extended | full (API wave, UI Stage 1 / Stage 2 / Full). Priority (~10 min) runs phase-1 catalogues then a capped web-search slice so valuable private hits arrive early; extended…
 
 ## 2026-11-17 — P128.20 — Dual-wave ImmoFinder search (priority 10 min + extended) (EXPERIMENT)
 
@@ -2382,16 +2382,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** HappyHoliday: one index page per whitelist commune, only Graubünden object URLs, footer and "other listings" text cut, "von… An LLM "agency" flag now counts only when its quote names a business form; platform address text no…
 
-## 2026-11-17 — P128.1 — CI: package-lock patch + P128.1 empty-source contract
-
-### Change record
-
-**Summary:** package-lock.json patch 128.20→128.21 (P127.11). P128.1 disables discovery in the empty-catalogue fixture so source_no_candidates is asserted without discovery_skipped ordering noise.
-
-### Technical record
-
-**Summary:** Core CI on 128.1a failed only because P127.11 asserted major 127; local run of the CI DAG reproduced… Pipeline, API, UI, Drive/Telegram, cron added; contacts accepted only from fetched text, model facts only with verbatim quote.
-
 ## 2026-11-17 — P128.1A — ImmoFinder GR documentation and preparation (MAINTENANCE)
 
 ### Technical record
@@ -2403,6 +2393,16 @@ This is the single canonical project history and evidence record. It combines ev
 ### Change record
 
 **Summary:** Owner-approved ImmoFinder GR (private short-term-rental owners in Graubünden → long-term lease drafts) is specified; cycle C128 starts. Add spec/roadmap/architecture/API/data/security/decision/experiment entries and config/immofinder.json (whitelist, stop-list, sources); no runtime code.
+
+## 2026-11-17 — P128.1 — CI: package-lock patch + P128.1 empty-source contract
+
+### Change record
+
+**Summary:** package-lock.json patch 128.20→128.21 (P127.11). P128.1 disables discovery in the empty-catalogue fixture so source_no_candidates is asserted without discovery_skipped ordering noise.
+
+### Technical record
+
+**Summary:** Core CI on 128.1a failed only because P127.11 asserted major 127; local run of the CI DAG reproduced… Pipeline, API, UI, Drive/Telegram, cron added; contacts accepted only from fetched text, model facts only with verbatim quote.
 
 ## 2026-11-06 — P127.44 — Pin CodeQL workflow actions (BUGFIX)
 
@@ -2568,6 +2568,12 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** appBuilder/core-plan.ts: new repairPlanReferences (pure). dependsOn and order entries are resolved by unit id, file path or file stem… Units, paths and contracts are never added, removed or renamed, so plans with no units, unsafe or duplicate…
 
+## P127.30A — Test fixture moved to one flat file
+
+### Change record
+
+**Summary:** tests/fixture-standalone-chess.json replaces the nested tests/fixtures/standalone-chess/ folder (nested folders are not allowed); project-standalone.test.mjs reads it. Delete the old folder.
+
 ## 2026-11-06 — P127.30 — Standalone index.html (FEATURE + BUGFIX)
 
 ### Technical record
@@ -2579,12 +2585,6 @@ This is the single canonical project history and evidence record. It combines ev
 ### Change record
 
 **Summary:** appBuilder/standalone.ts (new): the delivered index.html is one self-contained file: local stylesheets inlined, local classic scripts inlined, all local… Bare/URL imports (three.js via import map) stay real ES imports of one inline module script, which file:// allows.
-
-## P127.30A — Test fixture moved to one flat file
-
-### Change record
-
-**Summary:** tests/fixture-standalone-chess.json replaces the nested tests/fixtures/standalone-chess/ folder (nested folders are not allowed); project-standalone.test.mjs reads it. Delete the old folder.
 
 ## 2026-11-06 — P127.29 — Empty first screen and duplicate setup (BUGFIX)
 
@@ -2622,17 +2622,17 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** core-plan.ts: repairPackagePath turns module ids used as paths (audio_js) into file names (audio.js). Applied to model plans (core-engine.ts), intent-brief module paths and spec features (intent-brief.ts) and expandedPlanFromBrief (stack-static-site.ts).
 
-## 2026-11-06 — P127.26 — DOM-first generation (EXPERIMENT)
-
-### Technical record
-
-**Summary:** live run bfc8eb6: dom-wiring failed in 3/20 builds (memory-r1, calc-r1, memory-r2) and in 3/6 of the Navigator's own… HTML first; scripts and styles receive its real ids.
-
 ## P127.26A — MAINTENANCE: Project Mode user-value workflow is manual-only
 
 ### Change record
 
 **Summary:** project-user-value.yml: removed the workflow_run, pull_request and push triggers; only workflow_dispatch remains (Navigator request). Test updated.
+
+## 2026-11-06 — P127.26 — DOM-first generation (EXPERIMENT)
+
+### Technical record
+
+**Summary:** live run bfc8eb6: dom-wiring failed in 3/20 builds (memory-r1, calc-r1, memory-r2) and in 3/6 of the Navigator's own… HTML first; scripts and styles receive its real ids.
 
 ## 2026-11-06 — P127.25 — EXPERIMENT: entry HTML first, scripts and styles written against its real ids
 
@@ -2720,18 +2720,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** scripts/project-user-value-live.mjs: login → create project → real staged build → poll → download ZIP → open in headless… Reports PRODUCT outcomes and INFRA failures separately; records deployed commit vs GITHUB_SHA; flags SUCCESS-but-failed-human-check mismatches. config/project-user-value-prompts.json: neutral prompt…
 
-## 2026-11-06 — P127.18 — Project user-value human-simulator workflow
-
-### Technical record
-
-**Summary:** Offline rubric over fixed fixtures; workflow upload of report. Live model path deferred (exit 2 if --live).
-
-## P127.18 — Project Mode user-value workflow (human simulator)
-
-### Change record
-
-**Summary:** New offline human-simulator evaluator: scripts/project-user-value-eval.mjs. Fixtures: stub-racer (SUCCESS on tiny package — must fail human rubric) and rich-forest (recognizable animals/forest — must pass).
-
 ## 2026-11-06 — P127.18E — Resume keeps intent complexity (BUGFIX)
 
 ### Technical record
@@ -2744,17 +2732,17 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** core-engine.ts: state.spec now stores the spec after applyBriefToSpec (was saved before it, so resumed jobs lost complexity:/targetModules: and… Package patch 127.18e.
 
-## 2026-11-06 — P127.17 — Intent brief + small-file tree + goal adequacy
+## 2026-11-06 — P127.18 — Project user-value human-simulator workflow
 
 ### Technical record
 
-**Summary:** 1. Intent stage elaborates user taskText into mustHave / notSuccessIf / module hints before plan/code.
+**Summary:** Offline rubric over fixed fixtures; workflow upload of report. Live model path deferred (exit 2 if --live).
 
-## P127.17 — Intent elaboration + multi-module plan + honest goal adequacy
+## P127.18 — Project Mode user-value workflow (human simulator)
 
 ### Change record
 
-**Summary:** New intent stage before spec: model elaborates plain-language requests into expanded goal, mustHave / notSuccessIf, complexity, suggested small… Fallback brief when the intent call fails still expands ambition (games/3D/city → ambitious). expandedPlanFromBrief: tree of many small…
+**Summary:** New offline human-simulator evaluator: scripts/project-user-value-eval.mjs. Fixtures: stub-racer (SUCCESS on tiny package — must fail human rubric) and rich-forest (recognizable animals/forest — must pass).
 
 ## 2026-11-06 — P127.17B — Flat package paths
 
@@ -2780,17 +2768,17 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Removed Cyrillic tokens from intent-brief.ts complexity regex (lint:copy). appBuilder/index.ts: drop duplicate templatePlan re-export (esbuild/tsc). Package patch 127.17a.
 
-## 2026-11-06 — P127.16 — Multi-file plan + MAX_TOKENS/missing_end
+## 2026-11-06 — P127.17 — Intent brief + small-file tree + goal adequacy
 
 ### Technical record
 
-**Summary:** Job aa2464d9… FAILED: planner emitted one index.html unit; coder hit finishReason: MAX_TOKENS twice; missing_end_for:index.html; no ZIP. CI on 127.15: only lint:copy failed (ProjectChat welcome >24 words).
+**Summary:** 1. Intent stage elaborates user taskText into mustHave / notSuccessIf / module hints before plan/code.
 
-## P127.16 — Multi-file plan + MAX_TOKENS / missing_end recovery
+## P127.17 — Intent elaboration + multi-module plan + honest goal adequacy
 
 ### Change record
 
-**Summary:** Planner prompt v5: interactive apps must plan multiple files (index.html + app.js [+ style.css]); forbid mega-single HTML. ensureMultiFileStaticPlan… Coder: stronger compact-unit + required <<<END>>> instructions.
+**Summary:** New intent stage before spec: model elaborates plain-language requests into expanded goal, mustHave / notSuccessIf, complexity, suggested small… Fallback brief when the intent call fails still expands ambition (games/3D/city → ambitious). expandedPlanFromBrief: tree of many small…
 
 ## 2026-11-06 — P127.16A — lint:copy Cyrillic in stack-static-site
 
@@ -2803,6 +2791,18 @@ This is the single canonical project history and evidence record. It combines ev
 ### Change record
 
 **Summary:** Removed Cyrillic tokens from ensureMultiFileStaticPlan interactive regex (lint:copy language rule). Interactive detection remains Latin keyword-based; single-HTML / no-JS branches still force multi-file.
+
+## 2026-11-06 — P127.16 — Multi-file plan + MAX_TOKENS/missing_end
+
+### Technical record
+
+**Summary:** Job aa2464d9… FAILED: planner emitted one index.html unit; coder hit finishReason: MAX_TOKENS twice; missing_end_for:index.html; no ZIP. CI on 127.15: only lint:copy failed (ProjectChat welcome >24 words).
+
+## P127.16 — Multi-file plan + MAX_TOKENS / missing_end recovery
+
+### Change record
+
+**Summary:** Planner prompt v5: interactive apps must plan multiple files (index.html + app.js [+ style.css]); forbid mega-single HTML. ensureMultiFileStaticPlan… Coder: stronger compact-unit + required <<<END>>> instructions.
 
 ## 2026-11-06 — P127.15 — Project Mode chat-first surface
 
@@ -2894,18 +2894,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Added required static validators reachability and completeness for the static_site stack so SUCCESS cannot be claimed when generated… Planner/coder prompts tightened: simplest static architecture by default, no unrequested frameworks, entry HTML must link every deliverable asset…
 
-## 2026-11-06 — P127.8 — Project Mode recovery and acceptance
-
-### Technical record
-
-**Summary:** TESTED: / BLOCKED / NOT_RUN. IMPLEMENTED: server/appBuilderAdapter.ts: added claimResumable, which uses a single PostgreSQL CTE/update with FOR UPDATE SKIP LOCKED to atomically lease…
-
-## P127.8 — Project Mode recovery and acceptance
-
-### Change record
-
-**Summary:** Stale build recovery now atomically leases eligible jobs with PostgreSQL row locks (FOR UPDATE SKIP LOCKED) and refreshes… This prevents multiple BiForge replicas from concurrently resuming the same stale job.
-
 ## 2026-11-06 — P127.8A — Docs layout CI fix
 
 ### Technical record
@@ -2917,6 +2905,18 @@ This is the single canonical project history and evidence record. It combines ev
 ### Change record
 
 **Summary:** Removed three non-allowlisted prose files from docs/ (PROJECT_CONTINUATION.md, PROJECT_MODE_P127_8_ACCEPTANCE.md, PROJECT_MODE_RELIABILITY_PLAN.md) and redirected references to canonical documents. Fixes docs-integrity and test:core failures.
+
+## 2026-11-06 — P127.8 — Project Mode recovery and acceptance
+
+### Technical record
+
+**Summary:** TESTED: / BLOCKED / NOT_RUN. IMPLEMENTED: server/appBuilderAdapter.ts: added claimResumable, which uses a single PostgreSQL CTE/update with FOR UPDATE SKIP LOCKED to atomically lease…
+
+## P127.8 — Project Mode recovery and acceptance
+
+### Change record
+
+**Summary:** Stale build recovery now atomically leases eligible jobs with PostgreSQL row locks (FOR UPDATE SKIP LOCKED) and refreshes… This prevents multiple BiForge replicas from concurrently resuming the same stale job.
 
 ## 2026-11-06 — P127.7 — Project workspace artifact inventory
 
@@ -2958,6 +2958,16 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** E01/A wrong number with search used. The archived record contains no further verified detail for this entry.
 
+## 2026-11-06 — P127.3A — Fact-path contract tests (instrument)
+
+### Change record
+
+**Summary:** tests/fact-path-contracts.test.mjs: pure contracts for quantitative detection, ungrounded gate, envelope data.reply. server/conversationPayload.ts: pure extractAgentDataPayload (shared contract surface).
+
+### Technical record
+
+**Summary:** 14/14 fact-path contracts pass. The archived record contains no further verified detail for this entry.
+
 ## 2026-11-06 — P127.3 — Experiment 0 Stage B + live harness (EXPERIMENT, user_value: NOT_RUN)
 
 ### Change record
@@ -2971,30 +2981,6 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** eval smoke A/B infra 4%; machine W ~50% on 12; empty/wrong figures when search not grounded. honesty gate + broader quantitative trigger; enable with UNGROUNDED_FACT_GATE=true on Render.
-
-## 2026-11-06 — P127.3A — Fact-path contract tests (instrument)
-
-### Change record
-
-**Summary:** tests/fact-path-contracts.test.mjs: pure contracts for quantitative detection, ungrounded gate, envelope data.reply. server/conversationPayload.ts: pure extractAgentDataPayload (shared contract surface).
-
-### Technical record
-
-**Summary:** 14/14 fact-path contracts pass. The archived record contains no further verified detail for this entry.
-
-## 2026-11-06 — P127.2 — CI green for instrument (EXPERIMENT, user_value: NOT_RUN)
-
-### Change record
-
-**Summary:** governance-repo: version assert 127; docs allowlist includes EXPERIMENTS.md and BIFORGE Perestroika.md. Corrective for P127.1 instrument only; no product change.
-
-### Change record
-
-**Summary:** Pre-register EXP-0 with production runtime-config snapshot (directGeminiMode=true, search on, verifier off). Live harness --smoke for A/B (EVAL_BASE_URL) and C/D (GEMINI_API_KEY).
-
-### Technical record
-
-**Summary:** runtime-config ingested; EXPERIMENTS thresholds locked; letter-suffix patch rule in AGENTS + check-version; package patch 127.2. NOT_RUN: .
 
 ## 2026-11-06 — P127.2E — eval smoke reliability (instrument)
 
@@ -3045,6 +3031,20 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** lint:copy OK after language allowlist; version 127.2a accepted by gates. The archived record contains no further verified detail for this entry.
+
+## 2026-11-06 — P127.2 — CI green for instrument (EXPERIMENT, user_value: NOT_RUN)
+
+### Change record
+
+**Summary:** governance-repo: version assert 127; docs allowlist includes EXPERIMENTS.md and BIFORGE Perestroika.md. Corrective for P127.1 instrument only; no product change.
+
+### Change record
+
+**Summary:** Pre-register EXP-0 with production runtime-config snapshot (directGeminiMode=true, search on, verifier off). Live harness --smoke for A/B (EVAL_BASE_URL) and C/D (GEMINI_API_KEY).
+
+### Technical record
+
+**Summary:** runtime-config ingested; EXPERIMENTS thresholds locked; letter-suffix patch rule in AGENTS + check-version; package patch 127.2. NOT_RUN: .
 
 ## 2026-11-06 — P127.1 — Measurement instrument (EXPERIMENT, user_value: NOT_RUN)
 
@@ -4792,16 +4792,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Introduced three protected primary documents at repository root:. - TECHNICAL_SPECIFICATION.md — complete engineering specification (architecture, data model, API, three agents, REQ-IDs, acceptance).
 
-## 2026-10-30 — P118.3 — Spec bounded repair + assistant diagnostics
-
-### Change record
-
-**Summary:** Live #3: planner returned parseable JSON that failed Spec validation; recovery did not run (only on unparseable). Spec stage: explicit schemaVersion:1, parseJsonLenient, validateSpec with issue list, one recovery call that includes previous issues, concrete failureReason…
-
-### Technical record
-
-**Summary:** Live #3: planner returned parseable JSON that failed Spec validation; recovery did not run (only on unparseable). Spec stage: explicit schemaVersion:1, parseJsonLenient, validateSpec with issue list, one recovery call that includes previous issues, concrete failureReason…
-
 ## 2026-10-30 — P118.3.3 — Code-stage file marker repair (live run on 9ff44ac)
 
 ### Change record
@@ -4832,15 +4822,15 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** CI run on 1a98a6a was red (4 DAG nodes): version-consistency, typecheck, build, test:compact-ci-artifacts. Root causes: (1) P118.3 bumped APP_VERSION/package.json to 119 while the release label is P118.3 — check-version requires the…
 
-## 2026-10-29 — P117 — Expert problem-solving contract and multi-provider model cascade
+## 2026-10-30 — P118.3 — Spec bounded repair + assistant diagnostics
 
 ### Change record
 
-**Summary:** Strengthened Expert-mode instructions to maintain a structured investigation across turns: problem framing, fact/assumption separation, competing hypotheses, decisive unknowns… Standardized the primary Gemini order in Simple, Expert, and Project cascades: gemini-3.5-flash-lite → gemini-3.1-flash-lite.
+**Summary:** Live #3: planner returned parseable JSON that failed Spec validation; recovery did not run (only on unparseable). Spec stage: explicit schemaVersion:1, parseJsonLenient, validateSpec with issue list, one recovery call that includes previous issues, concrete failureReason…
 
 ### Technical record
 
-**Summary:** Strengthened Expert-mode instructions to maintain a structured investigation across turns: problem framing, fact/assumption separation, competing hypotheses, decisive unknowns… Standardized the primary Gemini order in Simple, Expert, and Project cascades: gemini-3.5-flash-lite → gemini-3.1-flash-lite.
+**Summary:** Live #3: planner returned parseable JSON that failed Spec validation; recovery did not run (only on unparseable). Spec stage: explicit schemaVersion:1, parseJsonLenient, validateSpec with issue list, one recovery call that includes previous issues, concrete failureReason…
 
 ## 2026-10-29 — P117.1 — Universal Model Resilience Layer planning contract
 
@@ -4851,6 +4841,16 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** Documentation-only planning patch. Added a bounded future specification for a provider/model registry, health monitor, task-aware router, response validator, and recovery engine…
+
+## 2026-10-29 — P117 — Expert problem-solving contract and multi-provider model cascade
+
+### Change record
+
+**Summary:** Strengthened Expert-mode instructions to maintain a structured investigation across turns: problem framing, fact/assumption separation, competing hypotheses, decisive unknowns… Standardized the primary Gemini order in Simple, Expert, and Project cascades: gemini-3.5-flash-lite → gemini-3.1-flash-lite.
+
+### Technical record
+
+**Summary:** Strengthened Expert-mode instructions to maintain a structured investigation across turns: problem framing, fact/assumption separation, competing hypotheses, decisive unknowns… Standardized the primary Gemini order in Simple, Expert, and Project cascades: gemini-3.5-flash-lite → gemini-3.1-flash-lite.
 
 ## 2026-10-27 — P115 — Canonical documentation consolidation and roadmap correction
 
@@ -4990,16 +4990,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Deleted (history stays in git and the owner's backups): docs/TASK-CONTEXT-P85.md, CHANGE-IMPACT-P86.md, VERIFICATION-PLANNER-P87.md, REAL-TASK-BENCHMARK-P88.md, INTENT-CONTRACT-P89.md, CONTEXT-REFRESH-P90.md, CONTEXT-COMPLETENESS-P91.md, PROJECT-MODE-DIAGNOSTICS-P92.md, TEST-HARNESS-P93.7.md… Live requirements moved first: test harness and Project Mode diagnostics (including the unfinished P92 production verification) into docs/OPERATIONS.md…
 
-## 2026-10-25 — P103 — test audit: remove obsolete tests, fix check chain
-
-### Change record
-
-**Summary:** Removed 150 tests that guarded wording, file presence, history or the test setup itself (list and rules: docs/test-audit-p103.md)… package.json: removed the ten scripts of the deleted tests from scripts and from check; test:project-diagnostics no longer runs…
-
-### Technical record
-
-**Summary:** Apply on top of P102. The archived record contains no further verified detail for this entry.
-
 ## 2026-10-25 — P103.3 — drop redundant meta-only tests
 
 ### Change record
@@ -5029,6 +5019,16 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** scripts/ci-summary.mjs: emits no console output and writes nothing to the GitHub Actions step summary; it only creates NEXT_PATCH.md… scripts/patch-quality-report.mjs: adds the exact repository check chain, best-effort failing-stage rerun commands, and wider redacted source context around reported…
+
+## 2026-10-25 — P103 — test audit: remove obsolete tests, fix check chain
+
+### Change record
+
+**Summary:** Removed 150 tests that guarded wording, file presence, history or the test setup itself (list and rules: docs/test-audit-p103.md)… package.json: removed the ten scripts of the deleted tests from scripts and from check; test:project-diagnostics no longer runs…
+
+### Technical record
+
+**Summary:** Apply on top of P102. The archived record contains no further verified detail for this entry.
 
 ## 2026-10-24 — P102 — align CI summary unit test with P96 handoff publisher
 
@@ -5210,16 +5210,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** * Downloads with non-ASCII (e.g. Cyrillic) names no longer fail with HTTP 500 (Invalid character in header content ["Content-Disposition"]): header is now ASCII…
 
-## 2026-10-24 — P92 — Project Mode Diagnostics
-
-### Change record
-
-**Summary:** The archived entry records this project change. The archived record contains no further verified detail for this entry.
-
-### Technical record
-
-**Summary:** ### Added. * Added a System Diagnostics entry point for checking Project Mode configuration, database connectivity, diagnostic event schema, and…
-
 ## 2026-10-24 — P92.7 — Model-step failure reason is reported
 
 ### Change record
@@ -5289,6 +5279,16 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** ### Added. The archived record contains no further verified detail for this entry.
+
+## 2026-10-24 — P92 — Project Mode Diagnostics
+
+### Change record
+
+**Summary:** The archived entry records this project change. The archived record contains no further verified detail for this entry.
+
+### Technical record
+
+**Summary:** ### Added. * Added a System Diagnostics entry point for checking Project Mode configuration, database connectivity, diagnostic event schema, and…
 
 ## 2026-10-24 — P91 — Context completeness and material-uncertainty guard
 
@@ -5360,20 +5360,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Added read-only context:task CLI and deterministic task-to-file suggestions layered on P81 static context planning. Added provenance labels, explicit partial/unknown evidence, Project Mode artifact observability gaps and focused tests integrated into npm run…
 
-## 2026-10-23 — P84 — AI-Native Context Benchmark
-
-### Change record
-
-**Summary:** Added a read-only deterministic benchmark harness (scripts/contextBenchmark.mjs, scripts/contextBenchmarkLib.mjs) and a six-scenario curated gold-set file covering Expert conversation UI… The harness compares the same scenario intent against a pinned v80 + p80.1 tree and the current tree…
-
-### Change record
-
-**Summary:** Routed test:context-benchmark through npm run check by invoking the named npm script instead of calling its test file… This satisfies the P56 invariant that every test:* script is explicitly part of the check chain or declared…
-
-### Technical record
-
-**Summary:** Added a read-only deterministic benchmark harness (scripts/contextBenchmark.mjs, scripts/contextBenchmarkLib.mjs) and a six-scenario curated gold-set file covering Expert conversation UI… The harness compares the same scenario intent against a pinned v80 + p80.1 tree and the current tree…
-
 ## 2026-10-23 — P84.3 — Project Mode diagnostics roadmap
 
 ### Change record
@@ -5403,6 +5389,20 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** Added docs/AI-NATIVE-ROADMAP-P85-P91.md, a detailed implementation plan for task-aware context planning, change-impact and generator lineage, verification planning, real-task AI… Documented patch dependencies, scope boundaries, implementation steps, acceptance gates, stop conditions, measurement rules, cross-patch verification checklist, and a…
+
+## 2026-10-23 — P84 — AI-Native Context Benchmark
+
+### Change record
+
+**Summary:** Added a read-only deterministic benchmark harness (scripts/contextBenchmark.mjs, scripts/contextBenchmarkLib.mjs) and a six-scenario curated gold-set file covering Expert conversation UI… The harness compares the same scenario intent against a pinned v80 + p80.1 tree and the current tree…
+
+### Change record
+
+**Summary:** Routed test:context-benchmark through npm run check by invoking the named npm script instead of calling its test file… This satisfies the P56 invariant that every test:* script is explicitly part of the check chain or declared…
+
+### Technical record
+
+**Summary:** Added a read-only deterministic benchmark harness (scripts/contextBenchmark.mjs, scripts/contextBenchmarkLib.mjs) and a six-scenario curated gold-set file covering Expert conversation UI… The harness compares the same scenario intent against a pinned v80 + p80.1 tree and the current tree…
 
 ## 2026-10-23 — P83 — Contract & Verification Integrity
 
@@ -5434,16 +5434,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Added read-only context:plan with one-hop static imports/importers, explicit env/SQL/manifest evidence, test hints and uncertainties. No claim of exhaustive cross-layer dependencies.
 
-## 2026-10-23 — P80 — Flatten docs/scripts; archive phase history
-
-### Change record
-
-**Summary:** Removed nested docs/phase0…phase5 and scripts/architecture|docs/. The archived record contains no further verified detail for this entry.
-
-### Technical record
-
-**Summary:** Removed nested docs/phase0…phase5 and scripts/architecture|docs/. The archived record contains no further verified detail for this entry.
-
 ## 2026-10-23 — P80.1 — Fix CI preflight for flat historical archive
 
 ### Change record
@@ -5453,6 +5443,16 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** scripts/patch-tools.mjs: include the existing lowercase archive/ in allowed top-level folders. Keeps nested-folder, unsafe-path, secret and protected-acceptance checks unchanged.
+
+## 2026-10-23 — P80 — Flatten docs/scripts; archive phase history
+
+### Change record
+
+**Summary:** Removed nested docs/phase0…phase5 and scripts/architecture|docs/. The archived record contains no further verified detail for this entry.
+
+### Technical record
+
+**Summary:** Removed nested docs/phase0…phase5 and scripts/architecture|docs/. The archived record contains no further verified detail for this entry.
 
 ## 2026-10-23 — P79 — CI ui-check: stop 20+ min Playwright apt install
 
@@ -5464,16 +5464,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Root cause of “UI runs 20–25 minutes”: GitHub Actions job ui stuck on npx playwright install --with-deps chromium… .github/workflows/ui-check.yml: cache ~/.cache/ms-playwright; run --with-deps only on cache miss; on hit only playwright install chromium; job timeout-minutes: 20.
 
-## 2026-10-23 — P78 — Phase 5 acceptance package
-
-### Change record
-
-**Summary:** docs/phase5/ACCEPTANCE.md — evidence checklist, structural vs behavioural equivalence, residual risks, rollback, Navigator decision block. scripts/acceptance-report.mjs + npm run acceptance:report → docs/phase5/generated/acceptance-summary.json (static gates only).
-
-### Technical record
-
-**Summary:** docs/phase5/ACCEPTANCE.md — evidence checklist, structural vs behavioural equivalence, residual risks, rollback, Navigator decision block. scripts/acceptance-report.mjs + npm run acceptance:report → docs/phase5/generated/acceptance-summary.json (static gates only).
-
 ## 2026-10-23 — P78.1 — Navigator Accept (Tier 3) recorded
 
 ### Change record
@@ -5483,6 +5473,16 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** docs/phase5/ACCEPTANCE.md: Decision ACCEPT, date 2026-10-23, commit 2232cb9 (green CI). AGENTS / AI-TRANSFORCE-SPEC status: transformation track accepted; next focus product issues (UI long busy state), not new phases…
+
+## 2026-10-23 — P78 — Phase 5 acceptance package
+
+### Change record
+
+**Summary:** docs/phase5/ACCEPTANCE.md — evidence checklist, structural vs behavioural equivalence, residual risks, rollback, Navigator decision block. scripts/acceptance-report.mjs + npm run acceptance:report → docs/phase5/generated/acceptance-summary.json (static gates only).
+
+### Technical record
+
+**Summary:** docs/phase5/ACCEPTANCE.md — evidence checklist, structural vs behavioural equivalence, residual risks, rollback, Navigator decision block. scripts/acceptance-report.mjs + npm run acceptance:report → docs/phase5/generated/acceptance-summary.json (static gates only).
 
 ## 2026-10-23 — P77 — Phase 4 documentation generators
 
@@ -5494,16 +5494,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Generators: scripts/docs/generate-inventories.mjs → docs/phase1/generated/{route,env,migration}-inventory.json (75 routes, 54 env names, 14 migrations in this tree). Check: scripts/docs/check-inventories.mjs; npm scripts docs:generate, docs:check.
 
-## 2026-10-23 — P76 — Phase 3 closed + Phase 4/5 roadmap
-
-### Change record
-
-**Summary:** Phase 3 completion: docs/phase3/PHASE3-COMPLETE.md (what shipped, what is deferred). Roadmap for next session: docs/phase4-5-ROADMAP.md (p77 doc generators, p78 acceptance package) with copy-paste bootstrap prompts.
-
-### Technical record
-
-**Summary:** Phase 3 completion: docs/phase3/PHASE3-COMPLETE.md (what shipped, what is deferred). Roadmap for next session: docs/phase4-5-ROADMAP.md (p77 doc generators, p78 acceptance package) with copy-paste bootstrap prompts.
-
 ## 2026-10-23 — P76.1 — restore P43 AGENTS product facts
 
 ### Change record
@@ -5514,15 +5504,15 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** AGENTS.md: re-added model_patch executor note and deferred GitHub write (ADR-06) required by tests/security.test.mjs P43; transformation status (p76 /… No code changes.
 
-## 2026-10-23 — P75 — Phase 3 start: typing infrastructure and naming conventions
+## 2026-10-23 — P76 — Phase 3 closed + Phase 4/5 roadmap
 
 ### Change record
 
-**Summary:** Added server/domainIds.ts: branded ProjectId, TaskId, CodeTaskId, RunId (Zod parse helpers) and DbRow. taskService: shared idSchema from contracts.ts; Db rows and mappers use DbRow instead of any.
+**Summary:** Phase 3 completion: docs/phase3/PHASE3-COMPLETE.md (what shipped, what is deferred). Roadmap for next session: docs/phase4-5-ROADMAP.md (p77 doc generators, p78 acceptance package) with copy-paste bootstrap prompts.
 
 ### Technical record
 
-**Summary:** Added server/domainIds.ts: branded ProjectId, TaskId, CodeTaskId, RunId (Zod parse helpers) and DbRow. taskService: shared idSchema from contracts.ts; Db rows and mappers use DbRow instead of any.
+**Summary:** Phase 3 completion: docs/phase3/PHASE3-COMPLETE.md (what shipped, what is deferred). Roadmap for next session: docs/phase4-5-ROADMAP.md (p77 doc generators, p78 acceptance package) with copy-paste bootstrap prompts.
 
 ## 2026-10-23 — P75.7 — fix lease-loss test timing constraint
 
@@ -5594,6 +5584,16 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** src/AppHeader.tsx: import ModeMenu and PICK_FOLDER_EVENT (were missing after p74 extract — broke Mode menu at runtime and P51… src/App.tsx: import StepTitle and isBriefWorthShowing from ExpertStepScreens (typecheck errors).
 
+## 2026-10-23 — P75 — Phase 3 start: typing infrastructure and naming conventions
+
+### Change record
+
+**Summary:** Added server/domainIds.ts: branded ProjectId, TaskId, CodeTaskId, RunId (Zod parse helpers) and DbRow. taskService: shared idSchema from contracts.ts; Db rows and mappers use DbRow instead of any.
+
+### Technical record
+
+**Summary:** Added server/domainIds.ts: branded ProjectId, TaskId, CodeTaskId, RunId (Zod parse helpers) and DbRow. taskService: shared idSchema from contracts.ts; Db rows and mappers use DbRow instead of any.
+
 ## 2026-10-23 — P74 — Phase 2b: App.tsx modularization + cycle break
 
 ### Change record
@@ -5644,16 +5644,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** New src/uiStates.tsx: one StateNotice for empty / loading / unavailable / error / done in Simple, Expert and… Docs: docs/06 §6.8.
 
-## 2026-10-22 — P69 — Plan and Results hierarchy
-
-### Change record
-
-**Summary:** Results: Run analysis is the primary action; Create a small program moved under optional details; last-run token/model stats… Plan: Create a simple plan, Approve, Start task, and Mark as passed use primary styling; Open in Code…
-
-### Technical record
-
-**Summary:** Results: Run analysis is the primary action; Create a small program moved under optional details; last-run token/model stats… Plan: Create a simple plan, Approve, Start task, and Mark as passed use primary styling; Open in Code…
-
 ## 2026-10-22 — P69.1 — Fix CI lint:copy failure
 
 ### Change record
@@ -5663,6 +5653,16 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** CI check-and-build failed at lint:copy: src/projectAppBuilder.ts had 3 × internal term «scaffold» and 6 × text over 24… Reworded the stack build hints, success criteria, goal line and manual deploy steps (step 5 split in two…
+
+## 2026-10-22 — P69 — Plan and Results hierarchy
+
+### Change record
+
+**Summary:** Results: Run analysis is the primary action; Create a small program moved under optional details; last-run token/model stats… Plan: Create a simple plan, Approve, Start task, and Mark as passed use primary styling; Open in Code…
+
+### Technical record
+
+**Summary:** Results: Run analysis is the primary action; Create a small program moved under optional details; last-run token/model stats… Plan: Create a simple plan, Approve, Start task, and Mark as passed use primary styling; Open in Code…
 
 ## 2026-10-22 — P68 — Code package copy and primary actions
 
@@ -5964,16 +5964,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Next agent patch pointer in docs/CURRENT_STATE.md (current: P27). docs/P27-SPEC.md: Simple Mode workspace attach UI (~½ session scope).
 
-## 2026-10-14 — P26 — Docs — agent queue snapshot
-
-### Change record
-
-**Summary:** docs/CURRENT_STATE.md rewritten: done / partial / open gates for the next AI Assistant. docs/NEXT.md: Unified queue table (G4 + P26 in one order).
-
-### Technical record
-
-**Summary:** docs/CURRENT_STATE.md rewritten: done / partial / open gates for the next AI Assistant. docs/NEXT.md: Unified queue table (G4 + P26 in one order).
-
 ## 2026-10-14 — P26B — Workspace ChangeSet and export
 
 ### Change record
@@ -5984,12 +5974,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** changeset.ts / exportZip.ts / diff.ts; test:p26b; docs P26b-SPEC/REPORT. The archived record contains no further verified detail for this entry.
 
-## 2026-10-14 — P26A — Workspace zip ingest
-
-### Change record
-
-**Summary:** ADR-12: controlled server-side archive unpack in Project Mode only. New src/workspace/ core: paths, classify, hash, zip ingest, memory store.
-
 ## 2026-10-14 — P26A.2 — P26A — .2 — tar/folder ingest and workspace storage/context
 
 ### Change record
@@ -5999,6 +5983,22 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** Added POSIX tar + gzip-tar reader (PAX/GNU long names), folder-ingest helper, IndexedDB store, privacy-gated WORKSPACE context, safe file… Added test:p26a2 to npm run check.
+
+## 2026-10-14 — P26A — Workspace zip ingest
+
+### Change record
+
+**Summary:** ADR-12: controlled server-side archive unpack in Project Mode only. New src/workspace/ core: paths, classify, hash, zip ingest, memory store.
+
+## 2026-10-14 — P26 — Docs — agent queue snapshot
+
+### Change record
+
+**Summary:** docs/CURRENT_STATE.md rewritten: done / partial / open gates for the next AI Assistant. docs/NEXT.md: Unified queue table (G4 + P26 in one order).
+
+### Technical record
+
+**Summary:** docs/CURRENT_STATE.md rewritten: done / partial / open gates for the next AI Assistant. docs/NEXT.md: Unified queue table (G4 + P26 in one order).
 
 ## 2026-10-12 — P24
 
@@ -6032,17 +6032,17 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** P21: BX-22.b pilot — structured reviewer findings on DELIVERED code tasks; human decision accept/repair/reject; review gate evidence; product… Format: newest first.
 
-## P20 — brief_writer package drafts
-
-### Change record
-
-**Summary:** P20: brief_writer package drafts; human package approval; Test Integrity package baseline; optional commit of approved package to biforge/<task_id>… Product version 20.
-
 ## P20b — Task PASS blocked unless gates Release Candidate is PASS/WAIVED when…
 
 ### Change record
 
 **Summary:** P20b: Task PASS blocked unless gates Release Candidate is PASS/WAIVED when a code head exists; POST .../gates/:gate/approve for… P20b: Task PASS blocked unless gates Release Candidate is PASS/WAIVED when a code head exists; POST .../gates/:gate/approve for…
+
+## P20 — brief_writer package drafts
+
+### Change record
+
+**Summary:** P20: brief_writer package drafts; human package approval; Test Integrity package baseline; optional commit of approved package to biforge/<task_id>… Product version 20.
 
 ## P19 — BX-21
 
@@ -6104,16 +6104,6 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** P14: BX-17.b. Full Artifact Registry: any file as an artifact (unknown format = binary), type from content, manifest per version…
 
-## P13 — BX-16 (domain part)
-
-### Change record
-
-**Summary:** P13: BX-16 (domain part). Budgets on project/task/run (calls, tokens, units, wall clock, attempts, code tasks) checked before every model call, over budget…
-
-### Technical record
-
-**Summary:** P13: BX-16 (domain part). Budgets on project/task/run (calls, tokens, units, wall clock, attempts, code tasks) checked before every model call, over budget…
-
 ## 2026-10-11 — P13B — 1.6.0 — cumulative P13b + P15 patch
 
 ### Change record
@@ -6143,6 +6133,16 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** P13a: BX-28. Process automation (TZ 16.3.2): npm run patch:pack builds the cumulative archive (changed and new files, no manifest) and…
+
+## P13 — BX-16 (domain part)
+
+### Change record
+
+**Summary:** P13: BX-16 (domain part). Budgets on project/task/run (calls, tokens, units, wall clock, attempts, code tasks) checked before every model call, over budget…
+
+### Technical record
+
+**Summary:** P13: BX-16 (domain part). Budgets on project/task/run (calls, tokens, units, wall clock, attempts, code tasks) checked before every model call, over budget…
 
 ## P12 — BX-15
 
@@ -6260,6 +6260,16 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** PI-02 (TZ-INSTRUCTIONS-01 P2): server-side intent flags (userForbadeQuestions, userAskedApproximate, userAskedSearch, userCriticizedEvasion) adjust Simple Mode post-processing — askAllowed, soft quality-audit… No new model JSON fields.
 
+## P00b — deleted historical step specs, reports and audits (BX-01…BX-05, BF-01, QA…
+
+### Change record
+
+**Summary:** P00b: deleted historical step specs, reports and audits (BX-01…BX-05, BF-01, QA diagnostic of 9 October 2026, AUDIT_REPORT_RU.md); references… P00b: deleted historical step specs, reports and audits (BX-01…BX-05, BF-01, QA diagnostic of 9 October 2026, AUDIT_REPORT_RU.md); references…
+
+### Technical record
+
+**Summary:** P00b: deleted historical step specs, reports and audits (BX-01…BX-05, BF-01, QA diagnostic of 9 October 2026, AUDIT_REPORT_RU.md); references… P00b: deleted historical step specs, reports and audits (BX-01…BX-05, BF-01, QA diagnostic of 9 October 2026, AUDIT_REPORT_RU.md); references…
+
 ## P0 — ImmoFinder P0 discovery + diagnostics
 
 ### Change record
@@ -6275,16 +6285,6 @@ This is the single canonical project history and evidence record. It combines ev
 ### Technical record
 
 **Summary:** P00: documentation only. Added docs/START_HERE.md, docs/REPO_MAP.md, docs/CURRENT_STATE.md, docs/PATCH_TEMPLATE.md, docs/BX-07-REPORT.md; one specification name docs/BiForge_TZ_v3.md; TZ status approved, section "How to read" and…
-
-## P00b — deleted historical step specs, reports and audits (BX-01…BX-05, BF-01, QA…
-
-### Change record
-
-**Summary:** P00b: deleted historical step specs, reports and audits (BX-01…BX-05, BF-01, QA diagnostic of 9 October 2026, AUDIT_REPORT_RU.md); references… P00b: deleted historical step specs, reports and audits (BX-01…BX-05, BF-01, QA diagnostic of 9 October 2026, AUDIT_REPORT_RU.md); references…
-
-### Technical record
-
-**Summary:** P00b: deleted historical step specs, reports and audits (BX-01…BX-05, BF-01, QA diagnostic of 9 October 2026, AUDIT_REPORT_RU.md); references… P00b: deleted historical step specs, reports and audits (BX-01…BX-05, BF-01, QA diagnostic of 9 October 2026, AUDIT_REPORT_RU.md); references…
 
 ## BX-07.c — `/project` UI (src/ProjectMode
 
