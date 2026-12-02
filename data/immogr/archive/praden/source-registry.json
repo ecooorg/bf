@@ -4595,6 +4595,18 @@
       "lastCheckedAt": "2026-12-02T02:47:29.771Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2baca309bae65aa6",
+      "localityId": "praden",
+      "name": "Schweizerische Gesellschaft für Volkskunde 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:editor=Schweizerische%20Gesellschaft%20f%C3%BCr%20Volkskunde",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:48:14.674Z",
+      "lastCheckedAt": "2026-12-02T02:48:14.674Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

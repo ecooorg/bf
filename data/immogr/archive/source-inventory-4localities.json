@@ -31479,10 +31479,15 @@
       "title": "Schweizerische Gesellschaft für Volkskunde 1",
       "url": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:editor=Schweizerische%20Gesellschaft%20f%C3%BCr%20Volkskunde",
       "period": "Discovered as a linked public archive/document from Sprecher, F. 5",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F."
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:48:14.674Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:editor=Schweizerische%20Gesellschaft%20f%C3%BCr%20Volkskunde",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:48:14.674Z"
     },
     {
       "recordId": "src-f46f8f98dcc8a215",
@@ -119752,6 +119757,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:author=Berther,%20Norbert"
+    },
+    {
+      "recordId": "src-c1f079ced5425463",
+      "sourceId": "src-c1f079ced5425463",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher%2C+F.&f:editor=Schweizerische+Gesellschaft+f%C3%BCr+Volkskunde&lang=de",
+      "period": "Discovered as a linked public archive/document from Schweizerische Gesellschaft für Volkskunde 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:editor=Schweizerische%20Gesellschaft%20f%C3%BCr%20Volkskunde"
+    },
+    {
+      "recordId": "src-dd65e224757acaef",
+      "sourceId": "src-dd65e224757acaef",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher%2C+F.&f:editor=Schweizerische+Gesellschaft+f%C3%BCr+Volkskunde&lang=fr",
+      "period": "Discovered as a linked public archive/document from Schweizerische Gesellschaft für Volkskunde 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:editor=Schweizerische%20Gesellschaft%20f%C3%BCr%20Volkskunde"
+    },
+    {
+      "recordId": "src-a790799a0d2dbd41",
+      "sourceId": "src-a790799a0d2dbd41",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher%2C+F.&f:editor=Schweizerische+Gesellschaft+f%C3%BCr+Volkskunde&lang=en",
+      "period": "Discovered as a linked public archive/document from Schweizerische Gesellschaft für Volkskunde 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:editor=Schweizerische%20Gesellschaft%20f%C3%BCr%20Volkskunde"
+    },
+    {
+      "recordId": "src-474a9eb26bc83149",
+      "sourceId": "src-474a9eb26bc83149",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Autor Sprecher, F.",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:editor=Schweizerische%20Gesellschaft%20f%C3%BCr%20Volkskunde",
+      "period": "Discovered as a linked public archive/document from Schweizerische Gesellschaft für Volkskunde 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:editor=Schweizerische%20Gesellschaft%20f%C3%BCr%20Volkskunde"
+    },
+    {
+      "recordId": "src-d774807d862cab01",
+      "sourceId": "src-d774807d862cab01",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:author=Sprecher,%20F.&f:editor=Schweizerische%20Gesellschaft%20f%C3%BCr%20Volkskunde",
+      "period": "Discovered as a linked public archive/document from Schweizerische Gesellschaft für Volkskunde 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:editor=Schweizerische%20Gesellschaft%20f%C3%BCr%20Volkskunde"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -119772,7 +119842,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T02:48:03.780Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T02:48:14.674Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
