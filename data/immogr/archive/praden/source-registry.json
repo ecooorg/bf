@@ -3539,6 +3539,18 @@
       "lastCheckedAt": "2026-12-02T01:30:06.073Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-915d308a04ab1740",
+      "localityId": "praden",
+      "name": "Sprecher, F. 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:journal=bmb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:30:49.774Z",
+      "lastCheckedAt": "2026-12-02T01:30:49.774Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
