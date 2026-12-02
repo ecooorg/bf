@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:11:52.408Z",
-  "updatedAt": "2026-12-02T21:17:38.314Z",
+  "updatedAt": "2026-12-02T21:23:19.662Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -105,8 +105,8 @@
       "label": "Owner-supplied permitted public-source exports",
       "priority": 5,
       "status": "partially_collected",
-      "sourceCount": 0,
-      "documentCount": 0
+      "sourceCount": 1,
+      "documentCount": 1
     },
     {
       "id": "e_periodica_discovery",
@@ -230,7 +230,7 @@
     }
   ],
   "totals": {
-    "sources": 103,
+    "sources": 104,
     "documents": 103,
     "pages": 332,
     "entries": 0,
@@ -385,10 +385,10 @@
     }
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T20:33:47.323Z",
-    "documentsScanned": 102,
-    "extractedCandidates": 5,
-    "newCards": 2,
+    "lastProcessedAt": "2026-12-02T21:23:19.662Z",
+    "documentsScanned": 104,
+    "extractedCandidates": 0,
+    "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
     "removedJunkDocuments": 0,
@@ -988,6 +988,18 @@
         "textSha256": "9cd9ff4441c93f7ae71c5f732993cc21852679f6b38a305e34a28e79685ee4c3",
         "candidateCount": 0,
         "processedAt": "2026-12-02T20:33:47.323Z"
+      },
+      "doc-d58355641fbb90f0": {
+        "parserVersion": 6,
+        "textSha256": "f3531c3d4c8f0b9403e8a354fbf89bd3ab40ca60434c7eb35d35acfb45c8ed04",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T21:23:19.662Z"
+      },
+      "doc-c7a4a4aaf8aa8994": {
+        "parserVersion": 6,
+        "textSha256": "9cd9ff4441c93f7ae71c5f732993cc21852679f6b38a305e34a28e79685ee4c3",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T21:23:19.662Z"
       }
     }
   }
