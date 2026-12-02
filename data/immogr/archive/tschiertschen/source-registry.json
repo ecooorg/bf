@@ -4903,6 +4903,18 @@
       "lastCheckedAt": "2026-12-02T02:06:54.974Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-220243e6b34de4ed",
+      "localityId": "tschiertschen",
+      "name": "Meyer-Marthaler, Elisabeth 4",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Meyer-Marthaler,%20Elisabeth&f:journal=bmb-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T02:07:44.071Z",
+      "lastCheckedAt": "2026-12-02T02:07:44.071Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
