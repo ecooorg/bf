@@ -4871,6 +4871,18 @@
       "lastCheckedAt": "2026-12-02T05:47:38.800Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6a1605060af2f835",
+      "localityId": "chur",
+      "name": "Illustration 1’424",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Illustration&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:48:37.106Z",
+      "lastCheckedAt": "2026-12-02T05:48:37.106Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
