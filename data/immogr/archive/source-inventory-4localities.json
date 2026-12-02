@@ -27032,10 +27032,15 @@
       "title": "[s.n.] 30",
       "url": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=sha-001",
       "period": "Discovered as a linked public archive/document from Schweizerisches Handelsamtsblatt = Feuille officielle suisse du commerce = Foglio ufficiale svizzero di commercio 23’417",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:54:27.279Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=sha-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:54:27.279Z"
     },
     {
       "recordId": "src-0e97e5d6a9d62397",
@@ -122346,6 +122351,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?f:editor=Lehrpersonen+Graub%C3%BCnden&lang=fr&q=passugg"
+    },
+    {
+      "recordId": "src-c32de17a498de0a0",
+      "sourceId": "src-c32de17a498de0a0",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&lang=de&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from [s.n.] 30",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-53bf68003a673809",
+      "sourceId": "src-53bf68003a673809",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&lang=fr&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from [s.n.] 30",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-62ed6163fa56868b",
+      "sourceId": "src-62ed6163fa56868b",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&lang=en&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from [s.n.] 30",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-0c272c730e266519",
+      "sourceId": "src-0c272c730e266519",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Staatssekretariat für Wirtschaft 30",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from [s.n.] 30",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-be2966deb0b54501",
+      "sourceId": "src-be2966deb0b54501",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 30",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:topic=social%20sciences&f:author=%5Bs.n.%5D&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from [s.n.] 30",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-0417695dec229580",
+      "sourceId": "src-0417695dec229580",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "2",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=sha-001&page=2",
+      "period": "Discovered as a linked public archive/document from [s.n.] 30",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-866a138c38acf428",
+      "sourceId": "src-866a138c38acf428",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "3",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=sha-001&page=3",
+      "period": "Discovered as a linked public archive/document from [s.n.] 30",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=sha-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -122366,7 +122462,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T02:54:15.477Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T02:54:27.279Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
