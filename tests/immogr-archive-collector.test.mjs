@@ -265,10 +265,10 @@ test('manual upload parser turns unnumbered residential brochure lines into unit
 test('manual brochure section headings classify coded holiday-apartment entries but not hotel rows',()=>{
  const locality=ARCHIVE_LOCALITIES[0];
  const doc={documentId:'manual-guide-2023',sourceId:'manual-guide-2023',localityId:locality.id,sourceFamily:'owner_supplied_public_exports',title:'Example_Sommer_Guide_2023',url:'https://example.org/guide.pdf',publishedAt:'2023-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};
- const text='Ferienwohnungen | Holiday apartments\\nA Guest House '+locality.canonicalName+', Main Street 1, '+locality.canonicalName+'\\nHotels\\nB Hotel Example, Main Street 2, '+locality.canonicalName;
+ const text='Ferienwohnungen | Holiday apartments\\nA Ferienwohnung Lindenhof, Main Street 1, '+locality.canonicalName+'\\nHotels\\nB Hotel Example, Main Street 2, '+locality.canonicalName;
  const candidates=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},text,'2026-12-02T00:00:00.000Z');
  assert.equal(candidates.length,1);
- assert.equal(candidates[0].displayName,'Guest House '+locality.canonicalName);
+ assert.equal(candidates[0].displayName,'Ferienwohnung Lindenhof');
  assert.equal(candidates[0].unitType,'apartment');
 });
 
@@ -371,8 +371,8 @@ test('regional accommodation listings join the locality line to the property ent
  const candidates=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},'Unterkünfte\nFerienwohnung Tobelmatte\nPraden\nTobelmatte 175\nTel. 081 000 00 00\nDetails\nLiliane&#039;s Walserhaus\nPraden\nInner Praden 30\nTel. 081 000 00 00\nDetails\nFerienhaus Aegerta\nTschiertschen\nAegerta 18\nDetails','2026-12-02T00:00:00.000Z');
  assert.equal(candidates.length,2);
  assert.deepEqual(candidates.map(x=>x.displayName),['Ferienwohnung Tobelmatte',"Liliane's Walserhaus"]);
- assert.ok(candidates.every(x=>x.evidenceQuote.includes('Praden')));
- assert.ok(candidates[0].evidenceQuote.includes('Tobelmatte 175'));
+ assert.ok(candidates.every(x=>x.evidence?.[0]?.quote?.includes('Praden')));
+ assert.ok(candidates[0].evidence?.[0]?.quote?.includes('Tobelmatte 175'));
  assert.equal(candidates[1].unitType,'house');
  const noisy=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},'Unterkünfte\\nGuest House Chur\\ninfo@guesthouse-chur.ch\\nMögliche Belegung Zimmer/Wohnung 1\\nKOMFORT-WOHNUNG\\nCafé, Bar, Goldschmiede Atelier\\nFerienwohnung Tobelmatte\\nTschiertschen\\nAegerta 18','2026-12-02T00:00:00.000Z');
  assert.equal(noisy.length,0);
