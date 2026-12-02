@@ -1,0 +1,211 @@
+Chur 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Chur 
+
+ Chur
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Bestellen via eBooks on Demand (EOD). Bern, Universitätsbibliothek 
+
+ Kurzformat 
+
+ Chur / [Bern] , 1888 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm 
+
+ Bern, UB Münstergasse , MUE Kart 1417 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991079825669705501 
+
+ 005 
+ 20201225103501.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 130404s1888 sz | | ger 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  50000 
+ |d  E0091821 
+ |e  E0094624 
+ |f  N0465928 
+ |g  N0464600 
+
+ 035 
+
+ |a  (swissbib)063917912-41slsp_network 
+
+ 035 
+
+ |a  063917912 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)006100709DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991079825669705501 
+
+ 035 
+
+ |a  (41SLSP_UBE)99116832617105511 
+ |9  (41SLSP_UBE)99116832617105511 
+
+ 040 
+
+ |a  SzZuIDS BS/BE B400 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Chur 
+
+ 250 
+
+ |a  Ueberdruck 1888 
+
+ 255 
+
+ |a  1:50 000 
+ |c  E 9°18'21"-E 9°46'24"/N 46°59'28"-N 46°46'00" 
+
+ 264 
+
+ 1 
+
+ |a  [Bern] 
+ |b  Eidg. topopgraphisches Büreau 
+ |c  1888 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  48 x 70 cm 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 500 
+
+ |a  Zusammensetzung aus Blättern des Topographischen Atlasses der Schweiz 
+
+ 595 
+
+ |d  742 500 
+ |e  777 500 
+ |f  206 000 
+ |g  182 000 
+
+ 655 
+
+ 7 
+
+ |a  Karte 
+ |2  gnd-content 
+
+ 710 
+ 2 
+
+ |a  Eidgenössisches Topographisches Bureau 
+ |0  (DE-588)1238338-7 
+
+ 852 
+ 4 
+
+ |b  B404 
+ |c  404U3 
+ |j  MUE Kart 1417 
+ |9  (41SLSP_UBE)99116832617105511 
+
+ 949 
+
+ |i  ZB GG K IV 24 
+ |c  404U3 
+ |p  12 
+ |j  MUE Kart 1417 
+ |b  B404 
+ |9  (41SLSP_UBE)99116832617105511 
+
+ 98

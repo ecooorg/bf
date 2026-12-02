@@ -2147,6 +2147,18 @@
       "lastCheckedAt": "2026-12-02T00:44:08.279Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8edc6d16abaecbcd",
+      "localityId": "chur",
+      "name": "Chur 1888 1 Karte 1:50 000 ; E 9°18&#039;21&quot;-E 9°46&#039;24&quot;/N 46°59&#039;28&quot;-N 46°46&#039;00&quot; Bern, UB Münstergasse , MUE Kart 1417",
+      "canonicalUrl": "https://swisscollections.ch/Record/991079825669705501?sid=268671766",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:45:34.072Z",
+      "lastCheckedAt": "2026-12-02T00:45:34.072Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

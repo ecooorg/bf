@@ -15329,10 +15329,15 @@
       "title": "Chur 1888 1 Karte 1:50 000 ; E 9°18&#039;21&quot;-E 9°46&#039;24&quot;/N 46°59&#039;28&quot;-N 46°46&#039;00&quot; Bern, UB Münstergasse , MUE Kart 1417",
       "url": "https://swisscollections.ch/Record/991079825669705501?sid=268671766",
       "period": "Discovered as a linked public archive/document from Swisscollections national library/archive catalogue search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur&type=AllFields&limit=50"
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur&type=AllFields&limit=50",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:45:34.072Z",
+      "finalUrl": "https://swisscollections.ch/Record/991079825669705501?sid=268671766",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:45:34.072Z"
     },
     {
       "recordId": "src-715eebefd32f6f9c",
@@ -70982,7 +70987,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:45:23.972Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:45:34.072Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
