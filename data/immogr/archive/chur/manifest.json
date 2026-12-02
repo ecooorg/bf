@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-02T10:47:40.106Z",
+  "updatedAt": "2026-12-02T10:49:13.218Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -166,7 +166,7 @@
   },
   "processing": {
     "lastProcessedAt": "2026-12-02T10:34:03.462Z",
-    "documentsScanned": 201,
+    "documentsScanned": 204,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
@@ -228,7 +228,7 @@
     },
     "2016": {
       "sourcePeriodClaims": 0,
-      "publishedDocuments": 0,
+      "publishedDocuments": 1,
       "propertyCandidates": 0
     },
     "2017": {
@@ -243,12 +243,12 @@
     },
     "2019": {
       "sourcePeriodClaims": 0,
-      "publishedDocuments": 1,
+      "publishedDocuments": 2,
       "propertyCandidates": 0
     },
     "2020": {
       "sourcePeriodClaims": 0,
-      "publishedDocuments": 0,
+      "publishedDocuments": 1,
       "propertyCandidates": 0
     },
     "2021": {
