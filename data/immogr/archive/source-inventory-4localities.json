@@ -14094,56 +14094,23 @@
       "capturedAt": "2026-12-02T22:25:33.342Z"
     },
     {
-      "recordId": "src-a33de8a76c927472",
-      "locality": "flims",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Flims: Eigenständig und lebensfähig : Ausstellung \"Werdende Wahrzeichen. Architektur- und Landschaftsprojekte für Graubünden \" in Flims",
-      "url": "https://www.e-periodica.ch/view/wbw-004/2006/93/166",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-91b6ea91552981f6",
-      "locality": "flims",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Flims: /view/wbw-004/2006/93/167",
-      "url": "https://www.e-periodica.ch/view/wbw-004/2006/93/167",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-8943a8d24e74b8c0",
-      "locality": "flims",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Flims: Sportanlagen und Gemeinde : Aufwendung für Bau, Betrieb und Unterhalt im gesamtschweizerischen Vergleich 1970 bis 1974",
-      "url": "https://www.e-periodica.ch/view/mgd-002/1979/36/231",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-fb3f2cff8b95c950",
       "locality": "flims",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Flims: Exkursionskarte für Flims und Umgebung [192-?] 1 Karte 1:25 000 Zürich, ZB, Kartensammlung , 16 Jh 47: 20",
       "url": "https://swisscollections.ch/Record/991041605229705501?sid=268739387",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Flims%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-fb3f2cff8b95c950",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T22:29:14.649Z",
+      "finalUrl": "https://swisscollections.ch/Record/991041605229705501?sid=268739387",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T22:29:14.649Z"
     },
     {
       "recordId": "src-30629e957295139a",
@@ -14197,8 +14164,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "flasch",
-  "lastCollectionAt": "2026-12-02T22:25:39.251Z",
+  "collectionCursorLocality": "flims",
+  "lastCollectionAt": "2026-12-02T22:29:14.649Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
