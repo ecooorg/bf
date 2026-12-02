@@ -353,21 +353,22 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
           const componentArea=componentUnits.reduce((sum:number,item:any)=>sum+Number(item.areaSqm),0);
           if(componentUnits.length>=2&&Math.abs(componentRooms-Number(candidate.rooms))<=0.5&&Math.abs(componentArea-Number(candidate.areaSqm))<=5){
             for(const unit of componentUnits){
-              const evidence=[...(unit.evidence||[])];
+              const evidence=[...(unit.evidence||[])];let unitChanged=false;
               for(const item of candidate.evidence||[]){
                 const wholeEvidence={...item,entry:String(candidate.displayName)+' (whole house)',scope:'whole_property'};
-                if(!evidence.some((other:any)=>other.documentId===wholeEvidence.documentId&&other.entry===wholeEvidence.entry&&other.url===wholeEvidence.url&&other.quote===wholeEvidence.quote))evidence.push(wholeEvidence);
+                if(!evidence.some((other:any)=>other.documentId===wholeEvidence.documentId&&other.entry===wholeEvidence.entry&&other.url===wholeEvidence.url&&other.quote===wholeEvidence.quote)){evidence.push(wholeEvidence);unitChanged=true;}
               }
               const rentalEpisodes=[...(unit.rentalEpisodes||[])];
               for(const episode of candidate.rentalEpisodes||[]){
                 const incoming={...episode,scope:'whole_property',format:'whole-house holiday rental listing; unit-specific rental not established'};
                 const current=rentalEpisodes.find((item:any)=>String(item.from||'')===String(incoming.from||''));
-                if(!current)rentalEpisodes.push(incoming);
-                else current.evidenceIds=[...new Set([...(current.evidenceIds||[]),...(incoming.evidenceIds||[])])];
+                if(!current){rentalEpisodes.push(incoming);unitChanged=true;}
+                else {
+                  const ids=[...new Set([...(current.evidenceIds||[]),...(incoming.evidenceIds||[])])];
+                  if(ids.length!==(current.evidenceIds||[]).length){current.evidenceIds=ids;unitChanged=true;}
+                }
               }
-              if(evidence.length!==(unit.evidence||[]).length||rentalEpisodes.length!==(unit.rentalEpisodes||[]).length){
-                byId.set(String(unit.propertyId),{...unit,evidence,rentalEpisodes,updatedAt:now});updated++;
-              }
+              if(unitChanged){byId.set(String(unit.propertyId),{...unit,evidence,rentalEpisodes,updatedAt:now});updated++;}
             }
             const wholeHouseDuplicate=values.find((item:any)=>item.extraction?.method==='scheduled_archive_catalogue_parser'&&normalizePropertyIdentity(item.displayName)===normalizePropertyIdentity(candidate.displayName)&&item.mapReference===candidate.mapReference&&item.rooms===candidate.rooms&&item.areaSqm===candidate.areaSqm);
             if(wholeHouseDuplicate){byId.delete(String(wholeHouseDuplicate.propertyId));deduplicated++;}
