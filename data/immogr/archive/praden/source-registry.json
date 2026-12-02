@@ -2867,6 +2867,18 @@
       "lastCheckedAt": "2026-12-02T00:46:32.274Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2d999bbd405744eb",
+      "localityId": "praden",
+      "name": "Pro",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2019/02/181215_ptp_mitteilungen_15.pdf",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-02T00:47:16.880Z",
+      "lastCheckedAt": "2026-12-02T00:47:16.880Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
