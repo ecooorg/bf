@@ -1,0 +1,190 @@
+Chur 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Chur 
+
+ Chur: [Ansicht von Süden]
+
+ Schmid, David Alois 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: graphik@zb.uzh.ch 
+
+ Kurzformat 
+
+ Chur : [Ansicht von Süden] / F. A. Schmid del.; J. Meyer Sculp. - [Zurich] , [zwischen 1810 und 1817?] 
+
+ 1 Druckgrafik : kolorierte Aquatinta ; 9,8 x 16 cm - Papier 
+
+ Zürich, ZB, Graphische Sammlung , GR, Chur I, 32 
+
+ LEADER 
+ 00000nkm a2200000 c 4500 
+
+ 001 
+ 991171136954905501 
+
+ 005 
+ 20230207153143.0 
+
+ 007 
+ ki#coo 
+
+ 007 
+ cr#||||||||||| 
+
+ 008 
+ 230131q18101817sz nnn | || i|zxx|d 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  UZB/Z01/robi Jan. 2023 
+
+ 024 
+ 7 
+
+ |a  10.3931/e-rara-104182 
+ |2  doi 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991171136954905501 
+
+ 035 
+
+ |a  (41SLSP_UZB)99117328964305508 
+ |9  (41SLSP_UZB)99117328964305508 
+
+ 040 
+
+ |a  CH-ZuSLS UZB ZB 
+ |b  ger 
+ |e  rda 
+
+ 082 
+ 7 
+ 4 
+
+ |a  760 
+ |b  23sdnb 
+
+ 100 
+ 1 
+
+ |a  Schmid, David Alois 
+ |d  1791-1861 
+ |4  art 
+ |0  (DE-588)127964932 
+ |4  art 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Chur 
+ |b  [Ansicht von Süden] 
+ |c  F. A. Schmid del.; J. Meyer Sculp. 
+
+ 264 
+
+ 0 
+
+ |a  [Zurich] 
+ |b  [Orell Füssli & Cie] 
+ |c  [zwischen 1810 und 1817?] 
+
+ 300 
+
+ |a  1 Druckgrafik 
+ |b  kolorierte Aquatinta 
+ |c  9,8 x 16 cm 
+
+ 336 
+
+ |b  sti 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 340 
+
+ |a  Papier 
+ |b  15,6 x 21,4 cm 
+
+ 340 
+
+ |a  Plattenrand 
+ |b  12,8 x 18,4 cm 
+
+ 500 
+
+ |a  Die Darstellung ist von einem grauen Tuscherand umfasst 
+
+ 500 
+
+ |a  Auf dem Blatt unten rechts in Bleistift von unbekannter Hand vermerkt: "Schw. V" sowie "Cal. n" 
+
+ 500 
+
+ |a  Erschienen in 

@@ -2075,6 +2075,18 @@
       "lastCheckedAt": "2026-12-02T00:37:22.573Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7704e57b0e6abb27",
+      "localityId": "chur",
+      "name": "Chur : [Ansicht von Süden] F. A. Schmid del.; J. Meyer Sculp. Schmid, David Alois 1810 / 1817 1 Druckgrafik Zürich, ZB, Graphische Sammlung , GR, Chur I, 32",
+      "canonicalUrl": "https://swisscollections.ch/Record/991171136954905501?sid=268671766",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:39:55.771Z",
+      "lastCheckedAt": "2026-12-02T00:39:55.771Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
