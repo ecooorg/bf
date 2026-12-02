@@ -2411,6 +2411,18 @@
       "lastCheckedAt": "2026-12-02T11:59:08.162Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0cb50e7be14cfb7d",
+      "localityId": "chur",
+      "name": "Zusammenarbeit Chur Tourismus",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/de/partner",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T12:00:07.849Z",
+      "lastCheckedAt": "2026-12-02T12:00:07.849Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
