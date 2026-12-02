@@ -37034,10 +37034,15 @@
       "title": "Rubrik 5",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Schweizer%20Hotelier-Verein",
       "period": "Discovered as a linked public archive/document from Schweizer Hotelier-Verein 111",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Schweizer%20Hotelier-Verein"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Schweizer%20Hotelier-Verein",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:06:22.273Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Schweizer%20Hotelier-Verein",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:06:22.273Z"
     },
     {
       "recordId": "src-ca1c6e6e475bf71e",
@@ -148424,6 +148429,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991170432019305501/HierarchyTree?recordID=991170432019305501"
+    },
+    {
+      "recordId": "src-868da95821a3853d",
+      "sourceId": "src-868da95821a3853d",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=tschiertschen&f:editor=Schweizer+Hotelier-Verein&lang=de",
+      "period": "Discovered as a linked public archive/document from Rubrik 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Schweizer%20Hotelier-Verein"
+    },
+    {
+      "recordId": "src-84d946bf4986bc01",
+      "sourceId": "src-84d946bf4986bc01",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=tschiertschen&f:editor=Schweizer+Hotelier-Verein&lang=fr",
+      "period": "Discovered as a linked public archive/document from Rubrik 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Schweizer%20Hotelier-Verein"
+    },
+    {
+      "recordId": "src-23f0e0dcacfbbaf0",
+      "sourceId": "src-23f0e0dcacfbbaf0",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Group&q=tschiertschen&f:editor=Schweizer+Hotelier-Verein&lang=en",
+      "period": "Discovered as a linked public archive/document from Rubrik 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Schweizer%20Hotelier-Verein"
+    },
+    {
+      "recordId": "src-aa01bd4c2c463118",
+      "sourceId": "src-aa01bd4c2c463118",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Schweizer Hotel-Revue = Revue suisse des hotels 5",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Schweizer%20Hotelier-Verein&f:journal=htr-001",
+      "period": "Discovered as a linked public archive/document from Rubrik 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Schweizer%20Hotelier-Verein"
+    },
+    {
+      "recordId": "src-96c2e7aedb97ef91",
+      "sourceId": "src-96c2e7aedb97ef91",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Sozialwissenschaften 5",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=social%20sciences&f:type=Group&f:editor=Schweizer%20Hotelier-Verein",
+      "period": "Discovered as a linked public archive/document from Rubrik 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Schweizer%20Hotelier-Verein"
+    },
+    {
+      "recordId": "src-201415ca358787a7",
+      "sourceId": "src-201415ca358787a7",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Kleine Chronik",
+      "url": "https://www.e-periodica.ch/view/htr-001/1899/8/923",
+      "period": "Discovered as a linked public archive/document from Rubrik 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&f:editor=Schweizer%20Hotelier-Verein"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -148444,7 +148527,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T04:06:09.577Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T04:06:22.273Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
