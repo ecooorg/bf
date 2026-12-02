@@ -673,7 +673,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
   const directoryLike=family==='historical_accommodation_catalogues'||/unterkunft|ferienwohnung|ferienhaus|accommodation|gastgeber|holiday[- ]?(?:home|apartment)/i.test(documentTitle);
   if(directoryLike){
     const seenLines=new Set(rows.map((match:any)=>String(match[2]||'').trim().toLowerCase()));
-    const lines=text.split(/\r?\n/).map(value=>value.trim()).filter(Boolean);
+    const lines=text.split(/(?:\\n|\r?\n)/).map(value=>value.trim()).filter(Boolean);
     for(let index=0;index<lines.length;index++){
       const numbered=lines[index].match(/^\s*(\d{1,3})[.)]\s+(.{3,120}?)\s*$/);
       if(!numbered)continue;
