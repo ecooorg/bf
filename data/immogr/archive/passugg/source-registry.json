@@ -6335,6 +6335,18 @@
       "lastCheckedAt": "2026-12-02T05:55:25.210Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d7b68c85973d4cc9",
+      "localityId": "passugg",
+      "name": "Passugg : Bildungsstätte Fontana eingeweiht",
+      "canonicalUrl": "https://www.e-periodica.ch/view/son-005/1997/91/100",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:56:21.606Z",
+      "lastCheckedAt": "2026-12-02T05:56:21.606Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
