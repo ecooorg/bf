@@ -71,6 +71,18 @@
       "lastCheckedAt": "2026-12-02T18:19:08.389Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-866a75b68233952a",
+      "localityId": "thusis",
+      "name": "SwissCollections record for Thusis: Die eisenhaltige Gypstherme von Pignieu-Andeer oberhalb Thusis an der Splügenstrasse [Fr. Goll] 1882 Zuerich : Buchdr. Orell Fuessli Zürich, ZB, Weitere Sammlungen , DE 1052",
+      "canonicalUrl": "https://swisscollections.ch/Record/991134016429705501?sid=268728592",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T18:19:37.180Z",
+      "lastCheckedAt": "2026-12-02T18:19:37.180Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

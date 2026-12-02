@@ -12406,11 +12406,17 @@
       "title": "SwissCollections record for Thusis: Die eisenhaltige Gypstherme von Pignieu-Andeer oberhalb Thusis an der Splügenstrasse [Fr. Goll] 1882 Zuerich : Buchdr. Orell Fuessli Zürich, ZB, Weitere Sammlungen , DE 1052",
       "url": "https://swisscollections.ch/Record/991134016429705501?sid=268728592",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Thusis%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-866a75b68233952a",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T18:19:37.180Z",
+      "finalUrl": "https://swisscollections.ch/Record/991134016429705501?sid=268728592",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T18:19:37.180Z"
     },
     {
       "recordId": "src-f72ac1a09afc970c",
@@ -12470,8 +12476,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "sils-im-domleschg",
-  "lastCollectionAt": "2026-12-02T18:19:29.786Z",
+  "collectionCursorLocality": "thusis",
+  "lastCollectionAt": "2026-12-02T18:19:37.180Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
