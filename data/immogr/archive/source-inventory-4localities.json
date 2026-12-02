@@ -14151,19 +14151,6 @@
       "capturedAt": "2026-12-02T22:32:37.849Z"
     },
     {
-      "recordId": "src-40ed004de1ab2883",
-      "locality": "laax",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Laax: Band 10 (2008)",
-      "url": "https://www.e-periodica.ch/view/mgf-005/2008/10/281",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Laax%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-ef7c7968e83e187f",
       "locality": "laax",
       "family": "swisscollections_bibliographic_discovery",
@@ -14234,8 +14221,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "lenzerheide",
-  "lastCollectionAt": "2026-12-02T22:45:11.348Z",
+  "collectionCursorLocality": "laax",
+  "lastCollectionAt": "2026-12-02T22:45:17.549Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
