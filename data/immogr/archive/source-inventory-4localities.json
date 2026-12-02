@@ -79555,10 +79555,15 @@
       "title": "Eidgenössische Postverwaltung (Hg.): Poststrassen im Appenzellerland , Bern: Geographischer Kartenverlag 1934.",
       "url": "https://foto-ch.ch/literature/detail/18385",
       "period": "Discovered as a linked public archive/document from Foto Gross",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203"
+      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:53:29.673Z",
+      "finalUrl": "https://foto-ch.ch/literature/detail/18385",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:53:29.673Z"
     },
     {
       "recordId": "src-6a99add0351972b8",
@@ -165626,7 +165631,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T04:53:16.178Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T04:53:29.673Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
