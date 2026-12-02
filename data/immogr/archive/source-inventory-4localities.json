@@ -91356,10 +91356,15 @@
       "title": "Inhaltsverzeichnis 14",
       "url": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:author=Moynier,%20Gustave",
       "period": "Discovered as a linked public archive/document from Moynier, Gustave 129",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:35:39.853Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:author=Moynier,%20Gustave",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:35:39.853Z"
     },
     {
       "recordId": "src-3283e6edb115d38c",
@@ -211909,6 +211914,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/journals/roc-001"
+    },
+    {
+      "recordId": "src-3a90604c83a594e9",
+      "sourceId": "src-3a90604c83a594e9",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=TableOfContent&q=chur&f:author=Moynier%2C+Gustave&lang=de",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 14",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:author=Moynier,%20Gustave"
+    },
+    {
+      "recordId": "src-e7717711bf4b4cd5",
+      "sourceId": "src-e7717711bf4b4cd5",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=TableOfContent&q=chur&f:author=Moynier%2C+Gustave&lang=fr",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 14",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:author=Moynier,%20Gustave"
+    },
+    {
+      "recordId": "src-5abc2515af711cce",
+      "sourceId": "src-5abc2515af711cce",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=TableOfContent&q=chur&f:author=Moynier%2C+Gustave&lang=en",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 14",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:author=Moynier,%20Gustave"
+    },
+    {
+      "recordId": "src-882b2c2d7b374b36",
+      "sourceId": "src-882b2c2d7b374b36",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "L'Afrique explorée et civilisée 14",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:author=Moynier,%20Gustave&f:journal=aec-001",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 14",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:author=Moynier,%20Gustave"
+    },
+    {
+      "recordId": "src-fc21f1ccd1a11837",
+      "sourceId": "src-fc21f1ccd1a11837",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 14",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:topic=social%20sciences&f:type=TableOfContent&f:author=Moynier,%20Gustave",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 14",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:author=Moynier,%20Gustave"
+    },
+    {
+      "recordId": "src-b6868fd82f49de51",
+      "sourceId": "src-b6868fd82f49de51",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Geschichte, Geografie 14",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:topic=history,%20geography&f:type=TableOfContent&f:author=Moynier,%20Gustave",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 14",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:author=Moynier,%20Gustave"
+    },
+    {
+      "recordId": "src-76b26a14857d0e6e",
+      "sourceId": "src-76b26a14857d0e6e",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "2",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:author=Moynier,%20Gustave&page=2",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 14",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:author=Moynier,%20Gustave"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -211929,7 +212025,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T08:35:23.448Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T08:35:39.853Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
