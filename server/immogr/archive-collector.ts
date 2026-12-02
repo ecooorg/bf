@@ -775,7 +775,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     const manifestBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/manifest.json')||'{}');
     const expectedOwnerSources=manualDocs.filter((doc:any)=>doc.sourceFamily==='owner_supplied_public_exports').length;
     const currentOwnerFamily=(manifestBefore.sourceFamilies||[]).find((family:any)=>family.id==='owner_supplied_public_exports');
-    const needsManifestRefresh=Number(manifestBefore.totals?.sources??-1)!==rowsBefore.length-removedSearchSources+manualDocs.length||Number(manifestBefore.totals?.documents??-1)!==docs.length||Number(manifestBefore.totals?.propertyRecords??-1)!==byId.size||Number(manifestBefore.processing?.manualDocuments??-1)!==manualDocs.length||Number(currentOwnerFamily?.sourceCount||0)!==expectedOwnerSources;
+    const existingFamilyIds=new Set((manifestBefore.sourceFamilies||[]).map((family:any)=>String(family.id)));const needsManifestRefresh=manifestBefore.localityId!==locality.id||manifestBefore.localityName!==locality.name||!manifestBefore.researchPeriod||!Array.isArray(manifestBefore.sourceFamilies)||ARCHIVE_SOURCE_FAMILIES.some(([family])=>!existingFamilyIds.has(family))||Number(manifestBefore.totals?.sources??-1)!==rowsBefore.length-removedSearchSources+manualDocs.length||Number(manifestBefore.totals?.documents??-1)!==docs.length||Number(manifestBefore.totals?.propertyRecords??-1)!==byId.size||Number(manifestBefore.processing?.manualDocuments??-1)!==manualDocs.length||Number(currentOwnerFamily?.sourceCount||0)!==expectedOwnerSources;
     if(added||updated||deduplicated||removedDocs.length||removedSearchSources||needsManifestRefresh){
       const rows=rowsBefore.map((row:any)=>manualReviewSourceIds.has(String(row.sourceId||''))?{...row,status:'manual_review',manualReviewReason:'EPERIODICA_FULLTEXT_OR_OCR_REQUIRED'}:row);
       for(const row of inventory.records||[])if(manualReviewSourceIds.has(String(row.sourceId||''))){row.fullCaptureStatus='manual_review';row.manualReviewReason='EPERIODICA_FULLTEXT_OR_OCR_REQUIRED';}
@@ -783,13 +783,16 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
       const retainedIds=new Set(docs.map((doc:any)=>String(doc.sourceId||'')));
       const nextRows=rows.filter((row:any)=>(!removedIds.has(String(row.sourceId||''))||retainedIds.has(String(row.sourceId||'')))&&!sourceIsJunk(row));
       const removedSearchSourcesAfter=rows.length-nextRows.length;
-      if(removedDocs.length)updates[base+'/documents.jsonl']=jsonl(docs);
-      if(removedDocs.length||removedSearchSourcesAfter)updates[base+'/source-registry.json']=JSON.stringify({sources:nextRows},null,2)+'\n';
+      if(removedDocs.length||!entries.some((item:any)=>item.path===base+'/documents.jsonl'))updates[base+'/documents.jsonl']=jsonl(docs);
+      if(removedDocs.length||removedSearchSourcesAfter||!entries.some((item:any)=>item.path===base+'/source-registry.json'))updates[base+'/source-registry.json']=JSON.stringify({sources:nextRows},null,2)+'\n';
       const retainedPaths=new Set(docs.map((doc:any)=>String(doc.textPath||'')).filter(Boolean));
       for(const doc of removedDocs){const path=String(doc.textPath||'');if(path&&!retainedPaths.has(path))updates[path]=null;}
       const finalProperties=[...byId.values()].sort((a:any,b:any)=>String(a.displayName).localeCompare(String(b.displayName),'de-CH'));
       updates[base+'/properties.jsonl']=jsonl(finalProperties);
-      const manifest=manifestBefore;
+      const defaults=emptyManifest(locality.id,locality.name,now);const manifest={...defaults,...manifestBefore};
+      manifest.schemaVersion=1;manifest.archiveType='immogr-locality-historical-archive';manifest.localityId=locality.id;manifest.localityName=locality.name;manifest.canton='GR';manifest.researchPeriod=archivePeriodForLocality(locality.id);manifest.status='collecting';manifest.createdAt=manifestBefore.createdAt||now;
+      const familyMap=new Map<string,any>(defaults.sourceFamilies.map((family:any)=>[family.id,family]));for(const family of manifestBefore.sourceFamilies||[])familyMap.set(String(family.id),{...(familyMap.get(String(family.id))||{}),...family});manifest.sourceFamilies=[...familyMap.values()];
+      manifest.totals={...defaults.totals,...(manifestBefore.totals||{})};manifest.completeness={...defaults.completeness,...(manifestBefore.completeness||{}),complete:false,unresolvedFamilies:[...new Set([...defaults.completeness.unresolvedFamilies,...(manifestBefore.completeness?.unresolvedFamilies||[])])]};
       const registryForManifest=JSON.parse(String(updates[base+'/source-registry.json']||await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{\"sources\":[]}'));
       const sourceRowsForManifest=Array.isArray(registryForManifest)?registryForManifest:(registryForManifest.sources||[]);
       manifest.totals={...(manifest.totals||{}),sources:sourceRowsForManifest.length+manualDocs.length,documents:docs.length,pages:docs.reduce((n:number,d:any)=>n+Number(d.pageCount||0),0),propertyRecords:finalProperties.length};
