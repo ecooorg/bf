@@ -9454,10 +9454,15 @@
       "title": "Bildungsstätte Fontana in Passugg : ausruhen, auftanken und dazulernen",
       "url": "https://www.e-periodica.ch/view/viz-002/2007/0/43",
       "period": "Discovered as a linked public archive/document from Français",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?f:topic=technology&lang=fr&q=passugg"
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:topic=technology&lang=fr&q=passugg",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:29:17.699Z",
+      "finalUrl": "https://www.e-periodica.ch/view/viz-002/2007/0/43",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:29:17.699Z"
     },
     {
       "recordId": "src-5b8cb02e221196dd",
@@ -10448,6 +10453,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:28:07.329Z",
+  "lastCollectionAt": "2026-12-02T11:29:17.699Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
