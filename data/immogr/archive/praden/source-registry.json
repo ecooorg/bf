@@ -2567,6 +2567,18 @@
       "lastCheckedAt": "2026-12-02T00:26:17.382Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-04d38e556b5240a2",
+      "localityId": "praden",
+      "name": "Audio Books &amp; Poetry",
+      "canonicalUrl": "https://archive.org/details/audio_bookspoetry",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:26:59.471Z",
+      "lastCheckedAt": "2026-12-02T00:26:59.471Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

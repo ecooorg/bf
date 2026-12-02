@@ -13911,10 +13911,15 @@
       "title": "Audio Books &amp; Poetry",
       "url": "https://archive.org/details/audio_bookspoetry",
       "period": "Discovered as a linked public archive/document from Internet Archive: Thairath Cho Praden 7 Dec 2016",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://archive.org/details/ThairathChoPraden7Dec2016"
+      "discoveredFrom": "https://archive.org/details/ThairathChoPraden7Dec2016",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:26:59.471Z",
+      "finalUrl": "https://archive.org/details/audio_bookspoetry",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:26:59.471Z"
     },
     {
       "recordId": "src-fe68c01a46bce6dd",
@@ -67213,7 +67218,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:26:48.080Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:26:59.471Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
