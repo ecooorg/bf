@@ -35,7 +35,7 @@ test('self-test parses the committed Tschiertschen historical directory into ind
  const locality=ARCHIVE_LOCALITIES.find(item=>item.id==='tschiertschen');
  const candidates=extractArchivedRentalCandidates(doc,{id:'tschiertschen',name:locality.canonicalName},doc.extractedText,'2026-12-02T00:00:00.000Z');
  assert.ok(candidates.length>=25,'historical directory should yield at least 25 individual property candidates');
- assert.ok(candidates.some(item=>item.displayName==='Aegerta'));
+ assert.ok(candidates.some(item=>item.displayName==='Aegerta'),'candidate names: '+candidates.slice(0,40).map(item=>item.displayName).join(' | '));
  assert.ok(candidates.some(item=>item.displayName==='Bächli'));
 });
 
