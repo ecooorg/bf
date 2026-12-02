@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-21010a8dee3a7d8d",
+      "localityId": "maienfeld",
+      "name": "Official municipality portal: Maienfeld",
+      "canonicalUrl": "https://www.maienfeld.ch/",
+      "canonicalDomain": "www.maienfeld.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:45:56.700Z",
+      "lastCheckedAt": "2026-12-02T16:45:56.700Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }

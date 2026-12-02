@@ -9740,11 +9740,17 @@
       "title": "Official municipality portal: Maienfeld",
       "url": "https://www.maienfeld.ch/",
       "period": "Official municipal entrypoint verified in Canton Graubünden municipality directory; gateway for local archive, publications, tourism and public records.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx",
-      "sourceType": "official_municipal_entrypoint"
+      "sourceType": "official_municipal_entrypoint",
+      "sourceId": "src-21010a8dee3a7d8d",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T16:45:56.700Z",
+      "finalUrl": "https://www.maienfeld.ch/",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T16:45:56.700Z"
     },
     {
       "recordId": "municipal-malans",
@@ -10627,8 +10633,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "lenzerheide",
-  "lastCollectionAt": "2026-12-02T16:45:52.301Z",
+  "collectionCursorLocality": "maienfeld",
+  "lastCollectionAt": "2026-12-02T16:45:56.700Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
