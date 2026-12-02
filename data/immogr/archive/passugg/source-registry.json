@@ -3659,6 +3659,18 @@
       "lastCheckedAt": "2026-12-02T01:46:21.673Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2883a78c6e8ec7a0",
+      "localityId": "passugg",
+      "name": "Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde 10",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:journal=bmb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:47:04.871Z",
+      "lastCheckedAt": "2026-12-02T01:47:04.871Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
