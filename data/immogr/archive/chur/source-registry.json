@@ -1859,6 +1859,18 @@
       "lastCheckedAt": "2026-12-02T00:21:13.176Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7f4dccf53343cd5f",
+      "localityId": "chur",
+      "name": "1 Grundlagen, Behörden",
+      "canonicalUrl": "https://www.chur.ch/index.php/grundlagen",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:22:16.871Z",
+      "lastCheckedAt": "2026-12-02T00:22:16.871Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
