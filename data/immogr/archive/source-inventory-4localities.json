@@ -46750,10 +46750,15 @@
       "title": "12",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&page=12",
       "period": "Discovered as a linked public archive/document from 8",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&page=8"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&page=8",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:43:06.352Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&page=12",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:43:06.352Z"
     },
     {
       "recordId": "src-b5e134a6515e9ce2",
@@ -213118,6 +213123,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:topic=history,%20geography&f:author=Moynier,%20Gustave"
+    },
+    {
+      "recordId": "src-22e421ddc3bc97f9",
+      "sourceId": "src-22e421ddc3bc97f9",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&page=12",
+      "period": "Discovered as a linked public archive/document from 12",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&page=12"
+    },
+    {
+      "recordId": "src-4b2d154f9b0af2df",
+      "sourceId": "src-4b2d154f9b0af2df",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?lang=fr&q=tschiertschen&page=12",
+      "period": "Discovered as a linked public archive/document from 12",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&page=12"
+    },
+    {
+      "recordId": "src-eef1c18f2b792104",
+      "sourceId": "src-eef1c18f2b792104",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?lang=en&q=tschiertschen&page=12",
+      "period": "Discovered as a linked public archive/document from 12",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&page=12"
+    },
+    {
+      "recordId": "src-71e77bc1cb20c466",
+      "sourceId": "src-71e77bc1cb20c466",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Zeige 45 mehr",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&expand=journal&page=12",
+      "period": "Discovered as a linked public archive/document from 12",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&page=12"
+    },
+    {
+      "recordId": "src-acada29e9edfb0e2",
+      "sourceId": "src-acada29e9edfb0e2",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Zeige 45 mehr",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author&page=12",
+      "period": "Discovered as a linked public archive/document from 12",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&page=12"
+    },
+    {
+      "recordId": "src-06a7b56ff0fd1539",
+      "sourceId": "src-06a7b56ff0fd1539",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Zeige 45 mehr",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&expand=editor&page=12",
+      "period": "Discovered as a linked public archive/document from 12",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&page=12"
+    },
+    {
+      "recordId": "src-1677437d6652f8b4",
+      "sourceId": "src-1677437d6652f8b4",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "16",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&page=16",
+      "period": "Discovered as a linked public archive/document from 12",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&page=12"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -213138,7 +213234,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T08:42:49.454Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T08:43:06.352Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
