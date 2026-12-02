@@ -44,9 +44,10 @@
     "rothenbrunnen",
     "says",
     "scharans",
-    "sils-im-domleschg"
+    "sils-im-domleschg",
+    "st-peter"
   ],
-  "currentLocality": "st-peter",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -468,8 +469,18 @@
       "processedLocalities": [
         "sils-im-domleschg"
       ]
+    },
+    {
+      "localityId": "st-peter",
+      "status": "completed",
+      "commitSha": "03d312277ace7ca76142b74f3c405a4d8c43b9be",
+      "newCards": 1,
+      "totalCards": 1,
+      "processedLocalities": [
+        "st-peter"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:39:08.190Z"
+  "updatedAt": "2026-12-02T21:39:13.862Z"
 }
