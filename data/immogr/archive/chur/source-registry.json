@@ -2471,6 +2471,18 @@
       "lastCheckedAt": "2026-12-02T12:01:24.051Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-71051a6f738ce79e",
+      "localityId": "chur",
+      "name": "Overview Cultural Sights",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/en/attractions?ttree%5B0%5D=CivicStructure_Gallery&ttree%5B1%5D=CivicStructure_Museum&ttree%5B2%5D=CivicStructure_PlaceOfWorship&ttree%5B3%5D=CivicStructure_Theatre&ttree%5B4%5D=CivicStructure_TouristAttraction&crawl=no",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T12:01:38.447Z",
+      "lastCheckedAt": "2026-12-02T12:01:38.447Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
