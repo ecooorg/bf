@@ -5303,6 +5303,18 @@
       "lastCheckedAt": "2026-12-02T03:55:33.377Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a0b7dedcbeb74a58",
+      "localityId": "passugg",
+      "name": "Artikel 158",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=history,%20geography&f:type=Article",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:56:24.979Z",
+      "lastCheckedAt": "2026-12-02T03:56:24.979Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
