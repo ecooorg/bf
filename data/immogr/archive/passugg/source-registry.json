@@ -7811,6 +7811,18 @@
       "lastCheckedAt": "2026-12-02T09:11:22.023Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d262261631cc8644",
+      "localityId": "passugg",
+      "name": "Jahresbericht / Swiss TPH",
+      "canonicalUrl": "https://www.e-periodica.ch/digbib/volumes?UID=sti-004",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:13:10.421Z",
+      "lastCheckedAt": "2026-12-02T09:13:10.421Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
