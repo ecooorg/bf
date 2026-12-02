@@ -9438,11 +9438,17 @@
       "title": "Official municipality portal: Domat/Ems",
       "url": "https://www.domat-ems.ch/",
       "period": "Official municipal entrypoint verified in Canton Graubünden municipality directory; gateway for local archive, publications, tourism and public records.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx",
-      "sourceType": "official_municipal_entrypoint"
+      "sourceType": "official_municipal_entrypoint",
+      "sourceId": "src-4c16b9a0af419506",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T16:06:28.303Z",
+      "finalUrl": "https://www.domat-ems.ch/",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T16:06:28.303Z"
     },
     {
       "recordId": "municipal-felsberg",
@@ -10279,8 +10285,8 @@
     "note": "Official municipality homepages are navigation entrypoints only. They are not treated as property evidence; captured pages must independently mention the assigned locality, and linked pages are filtered by locality-specific evidence. Exact locality query leads are registered for the Swiss newspaper archive; results are admitted only when fetched page content independently confirms the locality.",
     "swissNewspaperQuerySeeds": 41
   },
-  "collectionCursorLocality": "churwalden",
-  "lastCollectionAt": "2026-12-02T16:06:06.707Z",
+  "collectionCursorLocality": "domat-ems",
+  "lastCollectionAt": "2026-12-02T16:06:28.303Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

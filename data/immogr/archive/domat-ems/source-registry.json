@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-4c16b9a0af419506",
+      "localityId": "domat-ems",
+      "name": "Official municipality portal: Domat/Ems",
+      "canonicalUrl": "https://www.domat-ems.ch/",
+      "canonicalDomain": "www.domat-ems.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:06:28.303Z",
+      "lastCheckedAt": "2026-12-02T16:06:28.303Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
