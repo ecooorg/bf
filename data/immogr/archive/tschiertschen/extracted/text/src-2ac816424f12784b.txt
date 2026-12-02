@@ -1,0 +1,150 @@
+Carte géologique de la partie sud des Alpes Vaudoises et des portions limitrophes du Valais comprenant les massifs des Diablerets, Muveran, Dent de Morcles etc 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Carte géologique de la partie... 
+
+ Carte géologique de la partie sud des Alpes Vaudoises et des portions limitrophes du Valais comprenant les massifs des Diablerets, Muveran, Dent de Morcles etc
+
+ Renevier, Eugène 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Carte géologique de la partie sud des Alpes Vaudoises et des portions limitrophes du Valais comprenant les massifs des Diablerets, Muveran, Dent de Morcles etc / par E. Renevier ; publié par la Commission géologique fédérale - Winterthur , 1875 
+
+ 1 Karte : mehrfarbig ; 48 x 45 cm 
+
+ Zürich, ZB, Kartensammlung , 4 Jt 16: 1 
+
+ LEADER 
+ 00000nem a2200000uc 4500 
+
+ 001 
+ 991119178009705501 
+
+ 005 
+ 20240423143443.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 880219s1875 sz || | | ||fre|d 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.3931/e-rara-34592 
+ |2  doi 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  50000 
+ |d  E0065800 
+ |e  E0071600 
+ |f  N0461900 
+ |g  N0460600 
+
+ 035 
+
+ |a  (swissbib)130879665-41slsp_network 
+
+ 035 
+
+ |a  130879665 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)000451100EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991119178009705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990004511000205508 
+ |9  (41SLSP_UZB)990004511000205508 
+
+ 040 
+
+ |a  ETH-BIB 
+ |b  ger 
+ |e  ETHICS-ISBD 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Renevier, Eugène 
+ |d  1831-1906 
+ |0  (DE-588)117723177 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Carte géologique de la partie sud des Alpes Vaudoises et des po

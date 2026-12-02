@@ -4255,6 +4255,18 @@
       "lastCheckedAt": "2026-12-02T01:22:34.977Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2ac816424f12784b",
+      "localityId": "tschiertschen",
+      "name": "[No. 7] : Carte géologique de la partie sud des Alpes Vaudoises et des portions limitrophes du Valai...",
+      "canonicalUrl": "https://swisscollections.ch/Record/991119178009705501/HierarchyTree?recordID=991119178009705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:23:20.275Z",
+      "lastCheckedAt": "2026-12-02T01:23:20.275Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
