@@ -3287,6 +3287,18 @@
       "lastCheckedAt": "2026-12-02T02:34:16.671Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2f370ff25c1be07b",
+      "localityId": "chur",
+      "name": "[s.n.] 1’435",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&f:author=%5Bs.n.%5D",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:35:04.373Z",
+      "lastCheckedAt": "2026-12-02T02:35:04.373Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
