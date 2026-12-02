@@ -2819,6 +2819,18 @@
       "lastCheckedAt": "2026-12-02T00:52:10.779Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d327fcb0fe5ffecc",
+      "localityId": "passugg",
+      "name": "und Foto an Palace Hotel, 7500 St. Moritz. 4155 Hotel und Kurhaus 7062 Bad Passugg bei Chur sucht",
+      "canonicalUrl": "https://www.e-periodica.ch/view/htr-002/1974/83/1008",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T00:52:53.078Z",
+      "lastCheckedAt": "2026-12-02T00:52:53.078Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
