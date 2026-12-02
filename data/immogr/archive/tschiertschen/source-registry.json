@@ -5119,6 +5119,18 @@
       "lastCheckedAt": "2026-12-02T02:24:41.282Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6075c6443fe40b0b",
+      "localityId": "tschiertschen",
+      "name": "Illustration 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Illustration&f:author=%5Bs.n.%5D",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T02:25:28.378Z",
+      "lastCheckedAt": "2026-12-02T02:25:28.378Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
