@@ -3155,6 +3155,18 @@
       "lastCheckedAt": "2026-12-02T02:24:29.371Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-da77db385e80d89e",
+      "localityId": "chur",
+      "name": "Verein für Schweizerisches Heimwesen 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:author=Verein%20f%C3%BCr%20Schweizerisches%20Heimwesen",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:25:16.976Z",
+      "lastCheckedAt": "2026-12-02T02:25:16.976Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
