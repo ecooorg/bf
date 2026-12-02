@@ -2315,6 +2315,18 @@
       "lastCheckedAt": "2026-12-02T01:10:17.572Z",
       "rightsStatus": "Public domain",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-82d917536b877a89",
+      "localityId": "chur",
+      "name": "Nebelspalter : das Humor- und Satire-Magazin 12’086",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:16:06.174Z",
+      "lastCheckedAt": "2026-12-02T01:16:06.174Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
