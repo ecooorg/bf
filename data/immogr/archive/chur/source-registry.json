@@ -1823,6 +1823,18 @@
       "lastCheckedAt": "2026-12-02T00:19:16.772Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a455564673be02f1",
+      "localityId": "chur",
+      "name": "ChurCard – Ihre Vorteile",
+      "canonicalUrl": "https://www.chur.ch/index.php/churcard",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:19:53.381Z",
+      "lastCheckedAt": "2026-12-02T00:19:53.381Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -7669,10 +7669,15 @@
       "title": "ChurCard – Ihre Vorteile",
       "url": "https://www.chur.ch/index.php/churcard",
       "period": "Discovered as a linked public archive/document from Polizei Einsatzberichte Archiv",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/polizeinewsarchiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/polizeinewsarchiv",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:19:53.381Z",
+      "finalUrl": "https://www.chur.ch/index.php/churcard",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:19:53.381Z"
     },
     {
       "recordId": "src-f4059f3e2db9cd6f",
@@ -65263,7 +65268,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:19:47.473Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:19:53.381Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
