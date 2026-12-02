@@ -29255,10 +29255,15 @@
       "title": "Archithese : Zeitschrift und Schriftenreihe für Architektur und Kunst = revue thématique d'architecture et d'art Nouveau Dernier ajout 18.08.2026 1980-2014",
       "url": "https://www.e-periodica.ch/journals/ath-003",
       "period": "Discovered as a linked public archive/document from Français",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=fr"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=fr",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:16:06.493Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/ath-003",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:16:06.493Z"
     },
     {
       "recordId": "src-51cbe216572337d8",
@@ -208277,6 +208282,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=journal&page=9"
+    },
+    {
+      "recordId": "src-db1cfcd8d5dc67f3",
+      "sourceId": "src-db1cfcd8d5dc67f3",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/ath-003?lang=de",
+      "period": "Discovered as a linked public archive/document from Archithese : Zeitschrift und Schriftenreihe für Architektur und Kunst = revue thématique d'architecture et d'art Nouveau Dernier ajout 18.08.2026 1980-2014",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/ath-003"
+    },
+    {
+      "recordId": "src-614909b566e6d2ac",
+      "sourceId": "src-614909b566e6d2ac",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/ath-003?lang=fr",
+      "period": "Discovered as a linked public archive/document from Archithese : Zeitschrift und Schriftenreihe für Architektur und Kunst = revue thématique d'architecture et d'art Nouveau Dernier ajout 18.08.2026 1980-2014",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/ath-003"
+    },
+    {
+      "recordId": "src-829d11daf3f1796d",
+      "sourceId": "src-829d11daf3f1796d",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/ath-003?lang=en",
+      "period": "Discovered as a linked public archive/document from Archithese : Zeitschrift und Schriftenreihe für Architektur und Kunst = revue thématique d'architecture et d'art Nouveau Dernier ajout 18.08.2026 1980-2014",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/ath-003"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -208297,7 +208341,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:15:50.384Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:16:06.493Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
