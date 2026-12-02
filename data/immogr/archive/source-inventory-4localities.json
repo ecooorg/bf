@@ -14341,19 +14341,6 @@
       "capturedAt": "2026-12-02T23:23:53.946Z"
     },
     {
-      "recordId": "src-9ba0e7931208799c",
-      "locality": "says",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Says: VOA [Voice of America] Africa : August 16, 2018 07:00AM-08:00AM EDT",
-      "url": "https://archive.org/details/VOA_Africa_20180816_110000",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
-    },
-    {
       "recordId": "src-456163d10ae3d301",
       "locality": "scharans",
       "family": "swisscollections_bibliographic_discovery",
@@ -14431,84 +14418,6 @@
       "sourceType": "public_catalogue_record"
     },
     {
-      "recordId": "src-ed96f26c2ee62ff3",
-      "locality": "st-peter",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for St. Peter: Mitteilungen",
-      "url": "https://www.e-periodica.ch/view/mgd-002/1979/36/40",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=St.%20Peter%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-e577b2c009215bdb",
-      "locality": "st-peter",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for St. Peter: /view/mgd-002/1979/36/41",
-      "url": "https://www.e-periodica.ch/view/mgd-002/1979/36/41",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=St.%20Peter%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-f03b0170e85143a2",
-      "locality": "st-peter",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for St. Peter: /view/mgd-002/1979/36/42",
-      "url": "https://www.e-periodica.ch/view/mgd-002/1979/36/42",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=St.%20Peter%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-778a74b8a5566cf0",
-      "locality": "st-peter",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for St. Peter: St. Moritz : 125 Jahre Erholung und Sport, Heilbad seit 3000 Jahren : 125 years of sporting activities, gracious living and health resort [Kaspar Peter] [1989] © 1989 Zürich : Orell Füssli Zürich, ZB, Weitere Sammlungen , GU 1195 Zürich, ZB, Verlagsbucharchiv , VAR 130: 1989:26 | G",
-      "url": "https://swisscollections.ch/Record/991096489249705501?sid=268742138",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=St.%20Peter%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-cecca38adee066a9",
-      "locality": "st-peter",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for St. Peter: Holiday in St. Moritz : = Ferien in St. Moritz [1977] ℗1977 [Schweiz] : Pick International Zürich, ZB, Musikabteilung , Ton A 5920",
-      "url": "https://swisscollections.ch/Record/991012355769705501?sid=268742138",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=St.%20Peter%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-f786c061c806e6e1",
-      "locality": "st-peter",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for St. Peter: St. Moritz : die Geschichte des mondänsten Dorfs der Welt Curt Riess [1968] ©1968 Zürich [etc.] : Classen Zürich, ZB, Verlagsbucharchiv , VAR 109: 1968:6 Zürich, ZB, Weitere Sammlungen , A III 8800",
-      "url": "https://swisscollections.ch/Record/991090294499705501?sid=268742138",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=St.%20Peter%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-e3d6b92907bde01c",
       "locality": "st-peter",
       "family": "internet_archive_discovery",
@@ -14573,8 +14482,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rothenbrunnen",
-  "lastCollectionAt": "2026-12-02T23:23:53.946Z",
+  "collectionCursorLocality": "says",
+  "lastCollectionAt": "2026-12-02T23:26:50.647Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
