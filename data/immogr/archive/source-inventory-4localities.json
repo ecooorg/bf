@@ -18971,10 +18971,15 @@
       "title": "Pro Tschiertschen-Praden Mitteilungen 17/2019",
       "url": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2019/12/ProTsch_17_WInter_klein.pdf",
       "period": "Discovered as a linked public archive/document from Mitteilungen",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/aktivitaeten-tschiertschen-praden/publikationen"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/aktivitaeten-tschiertschen-praden/publikationen",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:46:32.274Z",
+      "finalUrl": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2019/12/ProTsch_17_WInter_klein.pdf",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:46:32.274Z"
     },
     {
       "recordId": "src-2d999bbd405744eb",
@@ -71031,7 +71036,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:45:44.277Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:46:32.274Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
