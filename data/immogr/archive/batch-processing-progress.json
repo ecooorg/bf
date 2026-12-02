@@ -32,9 +32,10 @@
     "flasch",
     "flims",
     "grusch",
-    "jenins"
+    "jenins",
+    "laax"
   ],
-  "currentLocality": "laax",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -334,8 +335,18 @@
       "processedLocalities": [
         "jenins"
       ]
+    },
+    {
+      "localityId": "laax",
+      "status": "completed",
+      "commitSha": "9ac57c229adcb940420fed0c41b52a3d0a78fa71",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "laax"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:36:55.567Z"
+  "updatedAt": "2026-12-02T21:37:01.501Z"
 }
