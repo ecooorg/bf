@@ -1,0 +1,167 @@
+Was könnte zur Förderung hygienischer Volksbildung in Graubünden gethan werden? 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Was könnte zur Förderung hygie... 
+
+ Was könnte zur Förderung hygienischer Volksbildung in Graubünden gethan werden?: Vortrag, gehalten in der Gemeinnützigen Gesellschaft des Kantons Graubünden
+
+ Merz, Friedrich 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Was könnte zur Förderung hygienischer Volksbildung in Graubünden gethan werden? : Vortrag, gehalten in der Gemeinnützigen Gesellschaft des Kantons Graubünden - [Erscheinungsort nicht ermittelbar] , [1898] 
+
+ 1 Bd. 
+
+ LEADER 
+ 00000naa a22000002c 4500 
+
+ 001 
+ 991053454019705501 
+
+ 005 
+ 20201223015018.0 
+
+ 008 
+ 940929s1898 sz 00| | ger|d 
+
+ 035 
+
+ |a  (swissbib)005748755-41slsp_network 
+
+ 035 
+
+ |a  005748755 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSLU)000881301ILU01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991053454019705501 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914316147905505 
+ |9  (41SLSP_RZS)9914316147905505 
+
+ 040 
+
+ |a  Sz 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Merz, Friedrich 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Was könnte zur Förderung hygienischer Volksbildung in Graubünden gethan werden? 
+ |b  Vortrag, gehalten in der Gemeinnützigen Gesellschaft des Kantons Graubünden 
+
+ 264 
+
+ 1 
+
+ |a  [Erscheinungsort nicht ermittelbar] 
+ |c  [1898] 
+
+ 300 
+
+ |a  1 Bd. 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 773 
+ 0 
+
+ |t  Bündnerisches Monatsblatt 
+ |g  1898 
+ |g  yr:1896/98 
+ |g  no:1896/98 
+ |q  1898 
+ |w  (IDSLU)000247891ILU01 
+
+ 911 
+
+ |a  Merz, Friedrich 
+ |c  Arzt 
+
+ 986 
+
+ |a  (41SLSP_RZS)9914316147905505 
+ |9  (41SLSP_RZS)9914316147905

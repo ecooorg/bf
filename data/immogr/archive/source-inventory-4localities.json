@@ -24881,10 +24881,15 @@
       "title": "1898 : Was könnte zur Förderung hygienischer Volksbildung in Graubünden gethan werden? (1898)",
       "url": "https://swisscollections.ch/Record/991053454019705501/HierarchyTree?recordID=991053454019705501",
       "period": "Discovered as a linked public archive/document from Stiftungsurkunde der &quot;ewigen Mess&quot; zu Tschiertschen vom Jahre 1488 1899 [Erscheinungsort nicht ermittelbar]",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991103690689705501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991103690689705501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:08:02.083Z",
+      "finalUrl": "https://swisscollections.ch/Record/991053454019705501/HierarchyTree?recordID=991053454019705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:08:02.083Z"
     },
     {
       "recordId": "src-b73986e2860d28c5",
@@ -76045,6 +76050,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991107035149705501/HierarchyTree?recordID=991107035149705501"
+    },
+    {
+      "recordId": "src-db9c62e91de84a10",
+      "sourceId": "src-db9c62e91de84a10",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Was könnte zur Förderung hygie...",
+      "url": "https://swisscollections.ch/Record/991053454019705501",
+      "period": "Discovered as a linked public archive/document from 1898 : Was könnte zur Förderung hygienischer Volksbildung in Graubünden gethan werden? (1898)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991053454019705501/HierarchyTree?recordID=991053454019705501"
+    },
+    {
+      "recordId": "src-1081841178456890",
+      "sourceId": "src-1081841178456890",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991053454019705501/https&",
+      "period": "Discovered as a linked public archive/document from 1898 : Was könnte zur Förderung hygienischer Volksbildung in Graubünden gethan werden? (1898)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991053454019705501/HierarchyTree?recordID=991053454019705501"
+    },
+    {
+      "recordId": "src-657ac3b654a0d844",
+      "sourceId": "src-657ac3b654a0d844",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991053454019705501/&",
+      "period": "Discovered as a linked public archive/document from 1898 : Was könnte zur Förderung hygienischer Volksbildung in Graubünden gethan werden? (1898)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991053454019705501/HierarchyTree?recordID=991053454019705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -76065,7 +76109,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:07:54.771Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:08:02.083Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

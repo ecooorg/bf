@@ -4015,6 +4015,18 @@
       "lastCheckedAt": "2026-12-02T01:07:22.471Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bc501d998eb216ec",
+      "localityId": "tschiertschen",
+      "name": "1898 : Was könnte zur Förderung hygienischer Volksbildung in Graubünden gethan werden? (1898)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991053454019705501/HierarchyTree?recordID=991053454019705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:08:02.083Z",
+      "lastCheckedAt": "2026-12-02T01:08:02.083Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
