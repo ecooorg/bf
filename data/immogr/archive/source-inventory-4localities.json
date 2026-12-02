@@ -14475,56 +14475,23 @@
       "sourceType": "public_archive_catalogue_record"
     },
     {
-      "recordId": "src-04dee6ff2a7199fb",
-      "locality": "thusis",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Thusis: Für die Jugendburg Ehrenfels bei Thusis ( Graubünden )",
-      "url": "https://www.e-periodica.ch/view/mit-001/1939/12/8",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Thusis%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-d93b1c4e5b829077",
-      "locality": "thusis",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Thusis: /view/mit-001/1939/12/10",
-      "url": "https://www.e-periodica.ch/view/mit-001/1939/12/10",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Thusis%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-3c26f26e1d41944a",
-      "locality": "thusis",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Thusis: Protokoll der Delegiertenversammlung des Verbandes Lehrerinnen und Lehrer Graubünden : vom 23. September 2005, 13.45 Uhr in der Mehrzweckhalle in Thusis",
-      "url": "https://www.e-periodica.ch/view/jbl-002/2005/67/166",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Thusis%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-08675bd86634d6b2",
       "locality": "thusis",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Thusis: Thusis, Cant. Graubünden [..]ttker dess. ; C. Huber sc. 1860 1 Druckgraphik Zürich, ZB, Graphische Sammlung , Thusis I, 7",
       "url": "https://swisscollections.ch/Record/991050121969705501?sid=268742535",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Thusis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-08675bd86634d6b2",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T23:37:17.346Z",
+      "finalUrl": "https://swisscollections.ch/Record/991050121969705501?sid=268742535",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T23:37:17.346Z"
     },
     {
       "recordId": "src-44284a52e7da9f4e",
@@ -14532,19 +14499,6 @@
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Thusis: Thusis par A. Rumpf [1881?] Zurich : Orell Füssli Zürich, ZB, Verlagsbucharchiv , VAR 130: 1881:32",
       "url": "https://swisscollections.ch/Record/991146253719705501?sid=268742535",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Thusis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-51c899db4bb7dc54",
-      "locality": "thusis",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Thusis: Thusis 2005 1 Karte 1:25 000 ; E 9°18'03\"-E 9°32'01\"/N 46°46'26\"-N 46°39'43\" ; winkeltreue schiefachsige Zylinderprojektion Bern, UB Speichermagazin , BeM ZB AL 549 f : 1215:2005 Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1215 Ed 2005 Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1215:2005 ( Plano )",
-      "url": "https://swisscollections.ch/Record/991041166799705501?sid=268742535",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
@@ -14578,8 +14532,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-02T23:30:25.653Z",
+  "collectionCursorLocality": "thusis",
+  "lastCollectionAt": "2026-12-02T23:37:17.346Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

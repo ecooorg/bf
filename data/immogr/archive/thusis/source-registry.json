@@ -107,6 +107,18 @@
       "lastCheckedAt": "2026-12-02T21:06:53.423Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-08675bd86634d6b2",
+      "localityId": "thusis",
+      "name": "SwissCollections record for Thusis: Thusis, Cant. Graubünden [..]ttker dess. ; C. Huber sc. 1860 1 Druckgraphik Zürich, ZB, Graphische Sammlung , Thusis I, 7",
+      "canonicalUrl": "https://swisscollections.ch/Record/991050121969705501?sid=268742535",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T23:37:17.346Z",
+      "lastCheckedAt": "2026-12-02T23:37:17.346Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
