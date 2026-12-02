@@ -4391,6 +4391,18 @@
       "lastCheckedAt": "2026-12-02T04:07:21.283Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0fc0c619e3fe1f21",
+      "localityId": "chur",
+      "name": "Verbandsarchiv Schweizerischer Werklehrerinnen- und Werklehrerverein (SWV) (1978-)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170431070905501/HierarchyTree?recordID=991170431070905501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T04:10:31.383Z",
+      "lastCheckedAt": "2026-12-02T04:10:31.383Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
