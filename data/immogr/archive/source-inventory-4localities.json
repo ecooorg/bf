@@ -22008,10 +22008,15 @@
       "title": "Simona Boscani Leoni",
       "url": "https://openalex.org/authors/A5021597549",
       "period": "Discovered as a linked public archive/document from Research catalogue: Queries and Questionnaires. Collecting Local and Popular Knowledge in 17th and 18th Century Europe",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://openalex.org/W2294676497"
+      "discoveredFrom": "https://openalex.org/W2294676497",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:50:00.579Z",
+      "finalUrl": "https://openalex.org/authors/A5021597549",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-02T00:50:00.579Z"
     },
     {
       "recordId": "src-a1fb8b2d4d8dd6a6",
@@ -71952,7 +71957,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T00:49:50.672Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T00:50:00.579Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
