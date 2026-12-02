@@ -4199,6 +4199,18 @@
       "lastCheckedAt": "2026-12-02T02:26:39.473Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c70c19ef031bc3a2",
+      "localityId": "passugg",
+      "name": "Hotel- + Touristik-Revue 22",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizer%20Hotelier-Verein&f:journal=htr-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:27:30.772Z",
+      "lastCheckedAt": "2026-12-02T02:27:30.772Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
