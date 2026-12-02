@@ -3371,6 +3371,18 @@
       "lastCheckedAt": "2026-12-02T01:19:02.779Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-018a4b8d772bd5bf",
+      "localityId": "praden",
+      "name": "Bl. 1033, Ed. 1972 : Steckborn (1975)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991061967209705501/HierarchyTree?recordID=991061967209705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:19:47.081Z",
+      "lastCheckedAt": "2026-12-02T01:19:47.081Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
