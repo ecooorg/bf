@@ -5759,6 +5759,18 @@
       "lastCheckedAt": "2026-12-02T08:02:36.785Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-955601aeea779be9",
+      "localityId": "chur",
+      "name": "Nachruf 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Obituary&f:author=Gantenbein,%20K%C3%B6bi",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:03:37.281Z",
+      "lastCheckedAt": "2026-12-02T08:03:37.281Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
