@@ -12014,10 +12014,15 @@
       "title": "Privatbrief 1. Jahrhundert Ägypten Basel, Universitätsbibliothek , UBH P.Bas. 18",
       "url": "https://swisscollections.ch/Record/991170522842305501?sid=268671537",
       "period": "Discovered as a linked public archive/document from Stichwortsuche",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results"
+      "discoveredFrom": "https://swisscollections.ch/Search/Results",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:01:19.380Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170522842305501?sid=268671537",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:01:19.380Z"
     },
     {
       "recordId": "src-f54d85f862751a66",
@@ -60566,6 +60571,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Group&expand=type"
+    },
+    {
+      "recordId": "src-b18fc0810bd6bae5",
+      "sourceId": "src-b18fc0810bd6bae5",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "copt. 3 : Deklaration (0100-0199)",
+      "url": "https://swisscollections.ch/Record/991170523156105501/HierarchyTree?recordID=991170523156105501",
+      "period": "Discovered as a linked public archive/document from Privatbrief 1. Jahrhundert Ägypten Basel, Universitätsbibliothek , UBH P.Bas. 18",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522842305501?sid=268671537"
+    },
+    {
+      "recordId": "src-34dbee6ef6f118a8",
+      "sourceId": "src-34dbee6ef6f118a8",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "copt. 4 : Brief von Kolothai an Apa Taurine",
+      "url": "https://swisscollections.ch/Record/991170523155605501/HierarchyTree?recordID=991170523155605501",
+      "period": "Discovered as a linked public archive/document from Privatbrief 1. Jahrhundert Ägypten Basel, Universitätsbibliothek , UBH P.Bas. 18",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522842305501?sid=268671537"
+    },
+    {
+      "recordId": "src-d449dbc68c08b7fd",
+      "sourceId": "src-d449dbc68c08b7fd",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "copt. 5 : Liturgischer Text (1000-1299)",
+      "url": "https://swisscollections.ch/Record/991170523156005501/HierarchyTree?recordID=991170523156005501",
+      "period": "Discovered as a linked public archive/document from Privatbrief 1. Jahrhundert Ägypten Basel, Universitätsbibliothek , UBH P.Bas. 18",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522842305501?sid=268671537"
+    },
+    {
+      "recordId": "src-31130d543fb7964f",
+      "sourceId": "src-31130d543fb7964f",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "copt. 6 : Liturgischer Text (1000-1299)",
+      "url": "https://swisscollections.ch/Record/991170523155905501/HierarchyTree?recordID=991170523155905501",
+      "period": "Discovered as a linked public archive/document from Privatbrief 1. Jahrhundert Ägypten Basel, Universitätsbibliothek , UBH P.Bas. 18",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522842305501?sid=268671537"
+    },
+    {
+      "recordId": "src-93e6ea55a0d26361",
+      "sourceId": "src-93e6ea55a0d26361",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "copt. 7 : Canones Concilii Nicaeni (0800-1099)",
+      "url": "https://swisscollections.ch/Record/991170523252505501/HierarchyTree?recordID=991170523252505501",
+      "period": "Discovered as a linked public archive/document from Privatbrief 1. Jahrhundert Ägypten Basel, Universitätsbibliothek , UBH P.Bas. 18",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522842305501?sid=268671537"
+    },
+    {
+      "recordId": "src-bfe3032d7a2cf20c",
+      "sourceId": "src-bfe3032d7a2cf20c",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "hierat. 1 : Ritueller Text (0299)",
+      "url": "https://swisscollections.ch/Record/991170523155805501/HierarchyTree?recordID=991170523155805501",
+      "period": "Discovered as a linked public archive/document from Privatbrief 1. Jahrhundert Ägypten Basel, Universitätsbibliothek , UBH P.Bas. 18",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522842305501?sid=268671537"
+    },
+    {
+      "recordId": "src-64df56eced5faabc",
+      "sourceId": "src-64df56eced5faabc",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "hierat. 2 : Ritueller Text (0699)",
+      "url": "https://swisscollections.ch/Record/991170523155705501/HierarchyTree?recordID=991170523155705501",
+      "period": "Discovered as a linked public archive/document from Privatbrief 1. Jahrhundert Ägypten Basel, Universitätsbibliothek , UBH P.Bas. 18",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522842305501?sid=268671537"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -60586,7 +60682,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T00:01:08.975Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T00:01:19.380Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

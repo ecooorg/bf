@@ -2135,6 +2135,18 @@
       "lastCheckedAt": "2026-12-02T00:00:32.878Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-59a52a99bb6bdd86",
+      "localityId": "passugg",
+      "name": "Privatbrief 1. Jahrhundert Ägypten Basel, Universitätsbibliothek , UBH P.Bas. 18",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522842305501?sid=268671537",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:01:19.380Z",
+      "lastCheckedAt": "2026-12-02T00:01:19.380Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
