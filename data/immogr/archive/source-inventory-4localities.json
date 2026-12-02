@@ -26782,10 +26782,15 @@
       "title": "Français",
       "url": "https://www.e-periodica.ch/search?lang=fr&q=praden&f:journal=bmb-001",
       "period": "Discovered as a linked public archive/document from Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde 83",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=bmb-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=bmb-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:25:49.681Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:journal=bmb-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:25:49.681Z"
     },
     {
       "recordId": "src-7623c253842882e0",
@@ -83180,7 +83185,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T01:25:38.077Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T01:25:49.681Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
