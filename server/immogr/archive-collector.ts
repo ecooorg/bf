@@ -362,8 +362,8 @@ function extractArchivedRentalCandidates(doc:any,locality:{id:string;name:string
   return rows.flatMap((match:any)=>{
     const title=String(match[2]||'').trim().replace(/[,:;]+$/,'');
     const quote=(title+' — '+String(match[3]||'').trim()).replace(/\s+/g,' ');
-    if(family==='owner_supplied_public_exports'&&!/ferienwohnung|ferienhaus|unterkunft|gastgeber|apartment|appartement|wohnung|chalet|hotel|pension|gasthof|kurhaus/i.test(quote))return [];
-    if(title.length<2||(!/ferien|unterkunft|vermiet|miet|apartment|wohnung|chalet|holiday|rental|zimmer|haus|hotel|pension|gasthof|kurhaus/i.test(quote)&&!/historical_accommodation_catalogues|current_tourism_catalogues/.test(family)))return [];
+    if(family==='owner_supplied_public_exports'&&!/ferienwohnung|ferienhaus|unterkunft|gastgeber|apartment|appartement|wohnung|chalet/i.test(quote))return [];
+    if(title.length<2||(!/ferien|unterkunft|vermiet|miet|apartment|wohnung|chalet|holiday|rental|zimmer|haus/i.test(quote)&&!/historical_accommodation_catalogues|current_tourism_catalogues/.test(family)))return [];
     const dateText=[doc.publishedAt,doc.sourcePeriod,doc.title,quote,text.slice(0,2500)].filter(Boolean).join(' ');
     const years=[...dateText.matchAll(/\b(?:19|20)\d{2}\b/g)].map((item:any)=>Number(item[0])).filter((year:number)=>year>=2006&&year<=2026);
     if(family==='owner_supplied_public_exports'&&!years.length)return [];
