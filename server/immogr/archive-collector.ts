@@ -47,9 +47,17 @@ export function isArchiveJunkTitle(value:string):boolean {
   const text=String(value||'').toLowerCase().replaceAll('é','e').replaceAll('è','e').replaceAll('ê','e').replaceAll('ë','e').replaceAll('ô','o').replaceAll('ö','o').replaceAll('à','a').replaceAll('ä','a').replaceAll('ù','u').replaceAll('û','u').replaceAll('ü','u').replaceAll('ç','c').replace(/[^a-z0-9]+/g,' ').trim();
   return text==='deutsch'||text==='francais'||text==='english'||text==='italiano'||text==='rumantsch'||text==='romansh'||text.includes('zeige 5 mehr')||text.includes('les cahiers des musees de motiers')||text.includes('vayson de pradenne');
 }
+function archiveUrlEvidence(value:any):string {
+  const raw=String(value||'').trim();
+  try { const url=new URL(raw); return url.hostname+' '+url.pathname; } catch { return raw; }
+}
+export function isArchiveSearchListingUrl(value:any):boolean {
+  try { const url=new URL(String(value||'')); return /\\/search\\/?$/i.test(url.pathname); } catch { return false; }
+}
 export function isRelevantArchiveLead(lead:Lead):boolean {
   const locality=String(lead.locality||'');
-  return LOCALITIES.includes(locality)&&!isArchiveJunkTitle(String(lead.title||''))&&hasLocalitySignal(locality,[lead.title,lead.url,lead.period,lead.discoveredFrom].join(' '));
+  if(!LOCALITIES.includes(locality)||isArchiveJunkTitle(String(lead.title||''))||isArchiveSearchListingUrl(lead.url))return false;
+  return hasLocalitySignal(locality,[lead.title,archiveUrlEvidence(lead.url),lead.period,archiveUrlEvidence(lead.discoveredFrom)].join(' '));
 }
 export function prepareArchiveQueue(records:Lead[]):{records:Lead[];rejectedJunk:number;manualReviewCount:number}{
  const retained:Lead[]=[];let rejectedJunk=0;let manualReviewCount=0;
@@ -65,10 +73,10 @@ export function prepareArchiveQueue(records:Lead[]):{records:Lead[];rejectedJunk
 export function mayExpandArchiveQueue(records:Lead[],currentLead:Lead):boolean {
   return !records.some(row=>row!==currentLead&&(row.fullCaptureStatus==='pending'||!row.fullCaptureStatus)&&isRelevantArchiveLead(row));
 }
-function isArchiveJunkDocument(doc:any):boolean {
+export function isArchiveJunkDocument(doc:any):boolean {
   const title=String(doc.title||'');
   const publisherTitle=String(doc.publisherTitle||'');
-  if(isArchiveJunkTitle(title)||isArchiveJunkTitle(publisherTitle))return true;
+  if(isArchiveJunkTitle(title)||isArchiveJunkTitle(publisherTitle)||isArchiveSearchListingUrl(doc.url||doc.sourceUrl))return true;
   if(title.toLowerCase().includes('e-periodica')&&isArchiveJunkTitle(publisherTitle))return true;
   if(title.toLowerCase().includes('vayson de pradenne')||title.toLowerCase().includes('les cahiers des musees de motiers'))return true;
   return false;
