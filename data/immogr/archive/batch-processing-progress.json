@@ -15,7 +15,7 @@
     "felsberg",
     "haldenstein"
   ],
-  "currentLocality": null,
+  "currentLocality": "igis",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -122,5 +122,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:20.974Z"
+  "updatedAt": "2026-12-02T21:24:22.440Z"
 }
