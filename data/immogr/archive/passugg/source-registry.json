@@ -7547,6 +7547,18 @@
       "lastCheckedAt": "2026-12-02T08:42:34.848Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3cdbfa619cd3ce48",
+      "localityId": "passugg",
+      "name": "Palliative.ch : Zeitschrift der schweizerischen Gesellschaft für palliative Medizin, Pflege und Begleitung = revue de la Société suisse de médecine et de soins ",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/pav-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:43:39.951Z",
+      "lastCheckedAt": "2026-12-02T08:43:39.951Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
