@@ -6503,6 +6503,18 @@
       "lastCheckedAt": "2026-12-02T09:30:10.333Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-508895c5079b31b0",
+      "localityId": "chur",
+      "name": "Buchbesprechung 26",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:31:17.923Z",
+      "lastCheckedAt": "2026-12-02T09:31:17.923Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

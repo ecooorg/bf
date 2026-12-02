@@ -93976,10 +93976,15 @@
       "title": "Buchbesprechung 26",
       "url": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom",
       "period": "Discovered as a linked public archive/document from Federation of Swiss Societies in the United Kingdom 12’444",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:31:17.923Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:31:17.923Z"
     },
     {
       "recordId": "src-eb24833ff1242fb1",
@@ -223668,6 +223673,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001&page=5"
+    },
+    {
+      "recordId": "src-23878f8984cd2924",
+      "sourceId": "src-23878f8984cd2924",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=BookReview&q=chur&f:editor=Federation+of+Swiss+Societies+in+the+United+Kingdom&lang=de",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
+    },
+    {
+      "recordId": "src-7277e565829cba27",
+      "sourceId": "src-7277e565829cba27",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=BookReview&q=chur&f:editor=Federation+of+Swiss+Societies+in+the+United+Kingdom&lang=fr",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
+    },
+    {
+      "recordId": "src-204d6d436931cf27",
+      "sourceId": "src-204d6d436931cf27",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=BookReview&q=chur&f:editor=Federation+of+Swiss+Societies+in+the+United+Kingdom&lang=en",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
+    },
+    {
+      "recordId": "src-072913c8a585def7",
+      "sourceId": "src-072913c8a585def7",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "C.H. 1",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:author=C.H.&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
+    },
+    {
+      "recordId": "src-8a720afae514cd5e",
+      "sourceId": "src-8a720afae514cd5e",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 26",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:topic=social%20sciences&f:type=BookReview&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
+    },
+    {
+      "recordId": "src-b2ddf900a7fd3e48",
+      "sourceId": "src-b2ddf900a7fd3e48",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "2",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom&page=2",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
+    },
+    {
+      "recordId": "src-f7ae49fb29529483",
+      "sourceId": "src-f7ae49fb29529483",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "3",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom&page=3",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -223688,7 +223784,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T09:31:01.824Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T09:31:17.923Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
