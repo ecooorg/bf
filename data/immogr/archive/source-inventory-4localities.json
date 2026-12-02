@@ -90314,10 +90314,15 @@
       "title": "4",
       "url": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=4",
       "period": "Discovered as a linked public archive/document from Faure, Charles 129",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:27:40.452Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=4",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:27:40.452Z"
     },
     {
       "recordId": "src-820f59ac4f15a81c",
@@ -211023,6 +211028,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/notice"
+    },
+    {
+      "recordId": "src-31ae05f2454240f9",
+      "sourceId": "src-31ae05f2454240f9",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Faure%2C+Charles&page=4&lang=de",
+      "period": "Discovered as a linked public archive/document from 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=4"
+    },
+    {
+      "recordId": "src-8ff1ca97fff6bbc5",
+      "sourceId": "src-8ff1ca97fff6bbc5",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Faure%2C+Charles&page=4&lang=fr",
+      "period": "Discovered as a linked public archive/document from 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=4"
+    },
+    {
+      "recordId": "src-3e2535b2b834e6b7",
+      "sourceId": "src-3e2535b2b834e6b7",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Faure%2C+Charles&page=4&lang=en",
+      "period": "Discovered as a linked public archive/document from 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=4"
+    },
+    {
+      "recordId": "src-1d8930e88ba3163e",
+      "sourceId": "src-1d8930e88ba3163e",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Nigrizia (Vérone). North-Africa (Londres). Baptist missionary Herald (Londres). Church missionary Intelligencer and Record (Londres). Missionary Herald (Boston)",
+      "url": "https://www.e-periodica.ch/view/aec-001/1889/10/521",
+      "period": "Discovered as a linked public archive/document from 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=4"
+    },
+    {
+      "recordId": "src-4e7756cafb3bebdb",
+      "sourceId": "src-4e7756cafb3bebdb",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "). Church missionary Intelligencer and Record (Londres). Missionary Herald (Boston). Baptist Missionary...). Church of Scotland home and foreign Missionary Reco",
+      "url": "https://www.e-periodica.ch/view/aec-001/1888/9/113",
+      "period": "Discovered as a linked public archive/document from 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=4"
+    },
+    {
+      "recordId": "src-fe37d7cc5bb3676f",
+      "sourceId": "src-fe37d7cc5bb3676f",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "(Londres). Baptist missionary Herald (Londres). Church missionary Intelligencer and Record (Londres...). Chronicle of the London Missionary Society (Londres). C",
+      "url": "https://www.e-periodica.ch/view/aec-001/1888/9/220",
+      "period": "Discovered as a linked public archive/document from 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=4"
+    },
+    {
+      "recordId": "src-50b3ce39b53e15d1",
+      "sourceId": "src-50b3ce39b53e15d1",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "(Londres). Baptist missionary Herald (Londres). Church missionary Intelligencer and Record (Londres... Missionary (New-York). Chronicle of the London Missionary",
+      "url": "https://www.e-periodica.ch/view/aec-001/1888/9/257",
+      "period": "Discovered as a linked public archive/document from 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=4"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -211043,7 +211139,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T08:27:23.458Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T08:27:40.452Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
