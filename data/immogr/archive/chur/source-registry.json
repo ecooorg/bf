@@ -4283,6 +4283,18 @@
       "lastCheckedAt": "2026-12-02T03:54:32.479Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6117dc9af486c5c6",
+      "localityId": "chur",
+      "name": "1 : Protokollbuch (inkl. Gründungsprotokoll) vom 8.4.1907-4.2.1915 (1907-1915)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522724505501/HierarchyTree?recordID=991170522724505501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:55:46.480Z",
+      "lastCheckedAt": "2026-12-02T03:55:46.480Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
