@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-02T18:15:12.084Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-da2f5e5adb2f32c0",
+      "localityId": "scharans",
+      "name": "SwissCollections record for Scharans: [World Ethic Forum (Gemeinnütziger Verein) - Scharans] [Dokumentensammlung] 2021- Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 1196",
+      "canonicalUrl": "https://swisscollections.ch/Record/991172586540905501?sid=268734802",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T20:42:59.716Z",
+      "lastCheckedAt": "2026-12-02T20:42:59.716Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

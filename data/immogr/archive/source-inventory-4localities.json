@@ -13427,69 +13427,23 @@
       "sourceType": "public_archive_catalogue_record"
     },
     {
-      "recordId": "src-1f49474539619e02",
-      "locality": "scharans",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Scharans: Bau-Chronik",
-      "url": "https://www.e-periodica.ch/view/ihz-001/1924/40/610",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Scharans%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-4d66b7772547480e",
-      "locality": "scharans",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Scharans: /view/ihz-001/1924/40/611",
-      "url": "https://www.e-periodica.ch/view/ihz-001/1924/40/611",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Scharans%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-475d92161eb0ecca",
-      "locality": "scharans",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Scharans: Band 104 (1986)",
-      "url": "https://www.e-periodica.ch/view/sbz-003/1986/104/2988",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Scharans%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-da2f5e5adb2f32c0",
       "locality": "scharans",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Scharans: [World Ethic Forum (Gemeinnütziger Verein) - Scharans] [Dokumentensammlung] 2021- Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 1196",
       "url": "https://swisscollections.ch/Record/991172586540905501?sid=268734802",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Scharans%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-7d1b26f88d95f0c4",
-      "locality": "scharans",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Scharans: 4 Briefe an Heinrich Ott von Kessler Kessler 1952-1953 Teildossier=Sub-file=Sous-dossier Basel, Universitätsbibliothek , UBH NL 359 : E:221 ( Benutzung eingeschränkt )",
-      "url": "https://swisscollections.ch/Record/991170508210405501?sid=268734802",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Scharans%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-da2f5e5adb2f32c0",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T20:42:59.716Z",
+      "finalUrl": "https://swisscollections.ch/Record/991172586540905501?sid=268734802",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T20:42:59.716Z"
     },
     {
       "recordId": "src-41d30a5477f563f7",
@@ -13530,8 +13484,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-02T20:39:15.822Z",
+  "collectionCursorLocality": "scharans",
+  "lastCollectionAt": "2026-12-02T20:42:59.716Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
