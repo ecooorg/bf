@@ -45768,10 +45768,15 @@
       "title": "Zeige 45 mehr",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author&page=6",
       "period": "Discovered as a linked public archive/document from 6",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&page=6"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&page=6",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:07:26.280Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author&page=6",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:07:26.280Z"
     },
     {
       "recordId": "src-83c2a94cd453f418",
@@ -206821,6 +206826,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=bmb-002"
+    },
+    {
+      "recordId": "src-289928afb58e0cc4",
+      "sourceId": "src-289928afb58e0cc4",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author&page=6&lang=de",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author&page=6"
+    },
+    {
+      "recordId": "src-16569c5eb89183fb",
+      "sourceId": "src-16569c5eb89183fb",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author&page=6&lang=fr",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author&page=6"
+    },
+    {
+      "recordId": "src-b66ca9a591b1a746",
+      "sourceId": "src-b66ca9a591b1a746",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author&page=6&lang=en",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author&page=6"
+    },
+    {
+      "recordId": "src-3fd2b70c39f611fe",
+      "sourceId": "src-3fd2b70c39f611fe",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Zeige 45 mehr",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author,editor&page=6",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author&page=6"
+    },
+    {
+      "recordId": "src-36c15a1ab959ac5a",
+      "sourceId": "src-36c15a1ab959ac5a",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Zeige 4 mehr",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&expand=topic,author&page=6",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author&page=6"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -206841,7 +206911,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T08:07:09.782Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T08:07:26.280Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
