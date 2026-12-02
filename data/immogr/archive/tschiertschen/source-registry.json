@@ -3835,6 +3835,18 @@
       "lastCheckedAt": "2026-12-02T00:56:12.378Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-abe2abba03a5d8d9",
+      "localityId": "tschiertschen",
+      "name": "15 : Ascona: Albergo Ascona (1944)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522955505501/HierarchyTree?recordID=991170522955505501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:56:47.473Z",
+      "lastCheckedAt": "2026-12-02T00:56:47.473Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

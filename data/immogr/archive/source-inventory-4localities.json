@@ -24177,10 +24177,15 @@
       "title": "15 : Ascona: Albergo Ascona (1944)",
       "url": "https://swisscollections.ch/Record/991170522955505501/HierarchyTree?recordID=991170522955505501",
       "period": "Discovered as a linked public archive/document from Tschiertschen: Hotel Pension Jäger 1945-1946 Dossier=File Basel, Schweiz. Wirtschaftsarchiv , SWA PA 554 B 560 ( Band-Nr. 95 (Aktenzeichen 468/1) )",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991170522882405501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522882405501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:56:47.473Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170522955505501/HierarchyTree?recordID=991170522955505501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:56:47.473Z"
     },
     {
       "recordId": "src-296697dfb4e5eb4e",
@@ -73386,6 +73391,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-002&page=6"
+    },
+    {
+      "recordId": "src-907f1a61e70b97b2",
+      "sourceId": "src-907f1a61e70b97b2",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Ascona: Albergo Ascona",
+      "url": "https://swisscollections.ch/Record/991170522955505501",
+      "period": "Discovered as a linked public archive/document from 15 : Ascona: Albergo Ascona (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522955505501/HierarchyTree?recordID=991170522955505501"
+    },
+    {
+      "recordId": "src-07d8065f9a816ebf",
+      "sourceId": "src-07d8065f9a816ebf",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991170522955505501/https&",
+      "period": "Discovered as a linked public archive/document from 15 : Ascona: Albergo Ascona (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522955505501/HierarchyTree?recordID=991170522955505501"
+    },
+    {
+      "recordId": "src-14de2f509f3e82cd",
+      "sourceId": "src-14de2f509f3e82cd",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991170522955505501/&",
+      "period": "Discovered as a linked public archive/document from 15 : Ascona: Albergo Ascona (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522955505501/HierarchyTree?recordID=991170522955505501"
+    },
+    {
+      "recordId": "src-7199b91e77a1eaae",
+      "sourceId": "src-7199b91e77a1eaae",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Digitalisat in e-manuscripta",
+      "url": "https://swisscollections.ch/Record/991170522955505501/http&",
+      "period": "Discovered as a linked public archive/document from 15 : Ascona: Albergo Ascona (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522955505501/HierarchyTree?recordID=991170522955505501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -73406,7 +73463,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T00:56:40.973Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T00:56:47.473Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
