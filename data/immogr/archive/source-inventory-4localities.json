@@ -34940,10 +34940,15 @@
       "title": "G. S. 1",
       "url": "https://www.e-periodica.ch/search?q=praden&f:author=G.%20S.&f:editor=B%C3%BCndnerischer%20Lehrerverein",
       "period": "Discovered as a linked public archive/document from Bündnerischer Lehrerverein 44",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:56:12.272Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=G.%20S.&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:56:12.272Z"
     },
     {
       "recordId": "src-eb602f9218a8535f",
@@ -145559,6 +145564,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Schweizerischer%20Lehrerverein&page=3"
+    },
+    {
+      "recordId": "src-6141b34bfe032853",
+      "sourceId": "src-6141b34bfe032853",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=G.+S.&f:editor=B%C3%BCndnerischer+Lehrerverein&lang=de",
+      "period": "Discovered as a linked public archive/document from G. S. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=G.%20S.&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+    },
+    {
+      "recordId": "src-dadd2f8826fa416e",
+      "sourceId": "src-dadd2f8826fa416e",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=G.+S.&f:editor=B%C3%BCndnerischer+Lehrerverein&lang=fr",
+      "period": "Discovered as a linked public archive/document from G. S. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=G.%20S.&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+    },
+    {
+      "recordId": "src-6b72802983472cf0",
+      "sourceId": "src-6b72802983472cf0",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=G.+S.&f:editor=B%C3%BCndnerischer+Lehrerverein&lang=en",
+      "period": "Discovered as a linked public archive/document from G. S. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=G.%20S.&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+    },
+    {
+      "recordId": "src-52b8e334392263cb",
+      "sourceId": "src-52b8e334392263cb",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:author=G.%20S.&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "period": "Discovered as a linked public archive/document from G. S. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=G.%20S.&f:editor=B%C3%BCndnerischer%20Lehrerverein"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -145579,7 +145636,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T03:55:58.472Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T03:56:12.272Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

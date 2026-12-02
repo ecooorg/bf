@@ -5423,6 +5423,18 @@
       "lastCheckedAt": "2026-12-02T03:54:58.375Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-893d36d0380a5b18",
+      "localityId": "praden",
+      "name": "G. S. 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=G.%20S.&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:56:12.272Z",
+      "lastCheckedAt": "2026-12-02T03:56:12.272Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
