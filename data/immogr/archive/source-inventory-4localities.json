@@ -22166,10 +22166,14 @@
       "title": "Older Posts &rarr;",
       "url": "https://pro-tschiertschen-praden.ch/category/fotografie/page/3",
       "period": "Discovered as a linked public archive/document from Older Posts &rarr;",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/category/fotografie/page/2"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/category/fotografie/page/2",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T00:56:23.174Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-faa0ebc350c18ecf",
@@ -73354,7 +73358,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:56:12.378Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:56:23.174Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
