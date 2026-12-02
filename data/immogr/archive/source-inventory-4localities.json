@@ -11214,11 +11214,16 @@
       "title": "SwissCollections record for Laax: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
       "url": "https://swisscollections.ch/Record/991060264509705501?sid=268725122",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Laax%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T17:54:08.556Z",
+      "lastError": "fetch failed",
+      "nextAttemptAt": "2026-12-02T17:59:08.755Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-bef52eda924c12b5",
@@ -12027,8 +12032,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-02T17:54:03.351Z",
+  "collectionCursorLocality": "laax",
+  "lastCollectionAt": "2026-12-02T17:54:08.556Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
