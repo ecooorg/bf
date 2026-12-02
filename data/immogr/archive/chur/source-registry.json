@@ -2543,6 +2543,18 @@
       "lastCheckedAt": "2026-12-02T01:39:10.775Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5a8df371c158e287",
+      "localityId": "chur",
+      "name": "Geschichte, Geografie 34’787",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:topic=history,%20geography",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:39:53.071Z",
+      "lastCheckedAt": "2026-12-02T01:39:53.071Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
