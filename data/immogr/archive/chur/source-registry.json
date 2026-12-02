@@ -4727,6 +4727,18 @@
       "lastCheckedAt": "2026-12-02T04:55:18.871Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7c9008f3463e4c84",
+      "localityId": "chur",
+      "name": "Historischer Verein des Kantons St. Gallen: Rietmann, Gossauer, Maeder &amp; Co.. Neues zur St. Galler Fotografiegeschichte , in: Neujahrsblatt 159, St. Gallen:",
+      "canonicalUrl": "https://foto-ch.ch/literature/detail/22648",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T04:56:14.573Z",
+      "lastCheckedAt": "2026-12-02T04:56:14.573Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
