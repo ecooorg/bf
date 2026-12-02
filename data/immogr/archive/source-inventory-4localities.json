@@ -11170,10 +11170,10 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://www.chur.graubuenden.ch/en/angebot/gaestekarte-chur",
       "attempts": 0,
-      "lastAttemptAt": "2026-12-02T12:06:36.345Z",
+      "lastAttemptAt": "2026-12-02T12:07:10.343Z",
       "finalUrl": "https://www.chur.graubuenden.ch/de/uebersicht-museen-galerien/domschatzmuseum",
       "captureReason": null,
-      "capturedAt": "2026-12-02T12:06:36.345Z"
+      "capturedAt": "2026-12-02T12:07:10.343Z"
     },
     {
       "recordId": "src-15567671c3b4ddd3",
@@ -11208,6 +11208,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T12:06:36.345Z",
+  "lastCollectionAt": "2026-12-02T12:07:10.343Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
