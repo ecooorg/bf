@@ -221,8 +221,7 @@ BiForge succeeds when a real user completes a meaningful task and receives a cor
 | Assistant rules, hard gates, session protocol, obligation map | `AGENTS.md` | Does not replace product requirements or claim implementation status. |
 | Normative product outcomes, agent behavior, requirements, acceptance | `TECHNICAL_SPECIFICATION.md` | Changes to mandatory user outcomes need explicit owner approval. |
 | Ordered programme plan, phases | `ROADMAP.md` | Preserve history. Re-evaluate each session; do not blindly execute a stale next task. |
-| Factual implementation state and evidence | `TECHNICAL_REPORT.md` | Report only what evidence supports; **append at the top**. **MUST NOT** rewrite prior sections. Each new section **MUST** be maximally concise (see §5 History density). |
-| Patch history | `CHANGELOG.md` | **Append only** at the top. **MUST NOT** rewrite, compress, or delete prior entries. Each **new** entry **MUST** be maximally concise (see §5 History density). |
+| Project history, implementation facts, and verification evidence | `CHANGELOG.md` | The single canonical history. Preserve all existing records; add each new patch record at the top, with concise change and technical/evidence subsections. Do not create a separate report. |
 | Architecture | `docs/ARCHITECTURE.md` | Must agree with spec and source. |
 | API behavior | `docs/API_CONTRACTS.md` | Verify against routes and tests. |
 | Test strategy and acceptance | `docs/TESTING_AND_ACCEPTANCE.md` | Tests are evidence, not the product outcome. |
@@ -291,7 +290,7 @@ This section is the session-start protocol (Phases A–D). Hard gates in §0 sti
 1. Read **§0–§1** of this file, then the rest as needed.  
 2. Read current normative top of `TECHNICAL_SPECIFICATION.md`.  
 3. Read control section of `ROADMAP.md` and relevant phases (keep history).  
-4. Read top of `TECHNICAL_REPORT.md`, latest `CHANGELOG.md`, relevant user-value notes.  
+4. Read the latest entries at the top of `CHANGELOG.md`, relevant user-value notes.  
 5. Inspect code/tests/workflows for the area of work.  
 6. Note real limits (no git remote, no CI access, reconstructed tree, etc.).
 
@@ -329,7 +328,7 @@ Mandatory tests and gates for **this** change always apply; P4 is extra standalo
 15. Stay in scope; re-scope openly if evidence changes priorities.  
 16. Run available checks; record commands/results; never invent PASS.  
 17. Evaluate user-visible result; mark live `NOT_RUN` when unavailable.  
-18. Additive updates to `ROADMAP.md`, top of `TECHNICAL_REPORT.md`, `CHANGELOG.md`.  
+18. Additive updates to `ROADMAP.md` and the top of `CHANGELOG.md`.  
 19. Change normative specs only when approved.  
 20. **MUST NOT** prescribe the next session’s task. Leave factual status and gaps only.
 
@@ -344,16 +343,16 @@ Mandatory tests and gates for **this** change always apply; P4 is extra standalo
 - English-only maintained repo artifacts; do not narrow product language support without approval.
 - **Language-policy exception — `data/`:** every file under the repository-level `data/` directory is exempt from the English-only repository-artifact rule. Data files may contain any language or a mixture of languages, including Russian, German, French, Italian, Romansh, Ukrainian, and others. This exception applies only to `data/`; code, tests, configuration, scripts, and maintained documentation remain subject to their existing language rules.
 
-### History density (binding — changelog and technical report)
+### History density (binding — canonical changelog)
 
-**MUST NOT** rewrite, edit, merge, or delete existing entries/sections in `CHANGELOG.md` or `TECHNICAL_REPORT.md`. History is append-only.
+`CHANGELOG.md` is the only current project-history file. It contains both product/change records and technical implementation/verification evidence; use one patch heading with clearly labelled `Change record` and `Technical record` subsections where both kinds of information exist. Do not create, restore, or reference a separate `CHANGELOG.md`.
 
-**MUST** keep every **new** entry maximally concise. Long narrative, log dumps, and repeated context are forbidden in these two files.
+**MUST NOT** rewrite or delete existing historical records during ordinary patch updates. The Owner may explicitly authorize a full-history consolidation or correction. New records are added at the top and remain concise, factual, and evidence-bounded. Record implementation scope, tests, observed outcomes, and `NOT_RUN` limits without inventing results.
 
-| File | Hard limit for each **new** entry |
+| Record | Standard |
 |---|---|
-| `CHANGELOG.md` | **1–5 sentences** (bullets), including the header as a separate line. Cover problem → change → scope/patch id. No log dumps, no multi-paragraph prose. Target roughly the same length for every patch. |
-| `TECHNICAL_REPORT.md` | **1–5 sentences** total. Prefer **OBSERVED** / **CHANGE** / **NOT_RUN** / **KNOWN** one-liners (omit empty labels). No full log paste; cite commit/job id in a short phrase. Same density for every patch section. |
+| Change record | **1–5 concise sentences** covering problem, user/product change, and patch scope. |
+| Technical record | **1–5 concise sentences** covering implementation, affected components, verification, and known limits; prefer **OBSERVED** / **CHANGE** / **NOT_RUN** / **KNOWN** labels where useful. |
 
 **MUST NOT** omit a required top entry for a delivered patch (empty history is a violation).  
 **MUST NOT** “make up for” density by rewriting older entries — fix only the new entry you add.  
@@ -384,7 +383,7 @@ Bulk compression of past history requires **explicit Navigator approval** in tha
 
 - **Canonical prose under docs/ (allowlist):** IMMOGR_MISSION_AND_METHOD.md, IMMOGR_PRODUCT_SPECIFICATION.md, IMMOGR_ARCHITECTURE.md, IMMOGR_SOURCE_REGISTRY.md, IMMOGR_DATA_MODEL.md, IMMOGR_QUALITY_STANDARD.md, IMMOGR_ACCEPTANCE_CRITERIA.md, IMMOGR_DECISIONS.md, IMMOGR_KNOWLEDGE_EXTRACTION.md, IMMOGR_ROADMAP.md, and the Owner-supplied `audit.md` input document, `ARCHITECTURE.md`, `API_CONTRACTS.md`, `TESTING_AND_ACCEPTANCE.md`, `USER_VALUE_EVALUATION.md`, `SECURITY_AND_PRIVACY.md`, `OPERATIONS_AND_RELEASES.md`, `DATA_AND_ARTIFACTS.md`, `DECISIONS.md`, `TEST_MAP.md`, `MODEL_REGISTRY.md`, `VIX-CONCEPT.md` (open VIX only on explicit Navigator request).  
 - **Machine artifacts under `docs/`:** `generated-*.json`, `schema-*.json`, `architecture-*.json`, `verification-manifest.json`, `p120-acceptance-record.json` (and future generated inventories).  
-- **MUST NOT** add new cycle/audit/report markdown (`C12x_*`, diagnostic/audit reports, one-off remediation analyses) under `docs/`; the Owner-supplied `docs/audit.md` and `docs/audit301126.md` are permitted input artifacts and is not a generated report. New facts go into the canonical files, `TECHNICAL_REPORT.md`, `CHANGELOG.md`, or `docs/DECISIONS.md`.  
+- **MUST NOT** add new cycle/audit/report markdown (`C12x_*`, diagnostic/audit reports, one-off remediation analyses) under `docs/`; the Owner-supplied `docs/audit.md` and `docs/audit301126.md` are permitted input artifacts and is not a generated report. New facts go into the canonical files, `CHANGELOG.md` or `docs/DECISIONS.md`.  
 - **MUST NOT** create nested folders under `docs/`.  
 - `scripts/docs-integrity.mjs` enforces required markers and absence of retired competing documents.
 
@@ -411,7 +410,7 @@ Complete before sending a ZIP (`FOR_ASSISTANT`):
 6. [ ] UI/entry changes: G4 addressed in same delivery.  
 7. [ ] Automable checks: tests and/or workflows updated (G3).  
 8. [ ] Chat states what ran vs `NOT_RUN` (G5).  
-9. [ ] `CHANGELOG.md` + top evidence note in `TECHNICAL_REPORT.md` for this patch.
+9. [ ] One combined change/evidence record in `CHANGELOG.md` for this patch.
 
 `FOR_NAVIGATOR` apply pattern (template): open GitHub → replace listed paths from ZIP → commit → open Actions → read result. No local install steps.
 
