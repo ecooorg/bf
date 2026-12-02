@@ -2663,6 +2663,18 @@
       "lastCheckedAt": "2026-12-02T01:47:14.973Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-836f17a76708c701",
+      "localityId": "chur",
+      "name": "Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde 2’312",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Article&f:journal=bmb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:47:59.383Z",
+      "lastCheckedAt": "2026-12-02T01:47:59.383Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
