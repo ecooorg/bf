@@ -4,7 +4,7 @@
 >
 > **ImmoGR binding owner directive — current (2026-12-02):** ImmoGR is a 45-locality historical-archive system. The button processes only already captured documents in the selected locality archive checked into `data/immogr/archive/<locality-id>/` on GitHub `main`; it does not discover new external sources. The 4 pilot localities remain calibration archives; 41 additional target localities are enabled in `locality-index.json`. External general search engines and provider-grounding calls remain disabled for ImmoGR; the separate collector uses registered official locality portals, the Swiss newspaper archive, E-Periodica, SwissCollections, Internet Archive, OpenAlex and direct public archival indexes such as Wayback CDX. An empty archive means there are no documents to process yet, not that no properties exist. Results are evidence-backed independent residential units, not URLs or pages. See `docs/IMMOGR_MISSION_AND_METHOD.md`.
 >
-> ImmoFinder was permanently retired on 2026-11-27. It is historical archive only and is not a source of current requirements.
+> **ImmoGR verification workflow (2026-12-02):** `.github/workflows/immogr-self-test.yml` runs focused archive parser/processor regression tests and a production build on relevant changes, daily, or manual dispatch. It is read-only against production archives and does not call external search providers. Parser changes must bump `PROPERTY_EXTRACTION_PARSER_VERSION` so prior zero-candidate checkpoints are reconsidered once.\n>\n> ImmoFinder was permanently retired on 2026-11-27. It is historical archive only and is not a source of current requirements.
 
 # AGENTS.md — Hard Gates, Delivery Rules, and Session Protocol
 
