@@ -461,14 +461,14 @@ export function parseWaybackCdxResponse(payload:string):Array<{original:string;t
 function decodeArchiveHtml(value:string):string{return String(value||'').replace(/&amp;/gi,'&').replace(/&quot;/gi,String.fromCharCode(34)).replace(/&#39;|&apos;/gi,String.fromCharCode(39)).replace(/&nbsp;/gi,' ').replace(/&#(\d+);/g,(_m,n)=>String.fromCodePoint(Number(n))).replace(/&#x([0-9a-f]+);/gi,(_m,n)=>String.fromCodePoint(parseInt(n,16)));}
 export function extractArchiveCatalogueLinks(html:string,baseUrl:string,pathMarker:string):Array<{url:string;title:string}>{
   const output:Array<{url:string;title:string}>=[];const seen=new Set<string>();
-  const anchor=/<a\\b[^>]*href\\s*=\\s*(['\"])(.*?)\\1[^>]*>([\\s\\S]*?)<\\/a>/gi;let match:RegExpExecArray|null;
+  const anchor=/<a\b[^>]*href\s*=\s*(['\"])(.*?)\1[^>]*>([\s\S]*?)<\/a>/gi;let match:RegExpExecArray|null;
   while((match=anchor.exec(String(html||'')))!==null){
     const href=decodeArchiveHtml(match[2]);if(!href.toLowerCase().includes(pathMarker.toLowerCase()))continue;
     let url:URL;try{url=new URL(href,baseUrl);}catch{continue;}
     if(url.protocol!=='https:'||seen.has(url.toString())||isArchiveSearchListingUrl(url.toString()))continue;
     if(pathMarker==='/view/'&&url.hostname!=='www.e-periodica.ch')continue;
     if(pathMarker==='/Record/'&&url.hostname!=='swisscollections.ch'&&!url.hostname.endsWith('.swisscollections.ch'))continue;
-    const title=decodeArchiveHtml(match[3].replace(/<script[\\s\\S]*?<\\/script>/gi,' ').replace(/<style[\\s\\S]*?<\\/style>/gi,' ').replace(/<[^>]+>/g,' ')).replace(/\\s+/g,' ').trim();
+    const title=decodeArchiveHtml(match[3].replace(/<script[\s\S]*?<\/script>/gi,' ').replace(/<style[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ')).replace(/\s+/g,' ').trim();
     seen.add(url.toString());output.push({url:url.toString(),title:title.slice(0,400)||url.pathname});
   }
   return output;
