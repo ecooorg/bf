@@ -12774,6 +12774,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2ab379929fea1d18",
+      "locality": "felsberg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Felsberg: Naturreservate in Graubünden",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1966/8/68",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d75c6d122f4b0986",
+      "locality": "felsberg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Felsberg: /view/bjb-002/1966/8/73",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1966/8/73",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a4c0beff6d8a8515",
+      "locality": "felsberg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Felsberg: /view/bjb-002/1966/8/74",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1966/8/74",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-76f100719e6262b6",
+      "locality": "felsberg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Felsberg: Felsberg [Johann Rudolf Rahn] 1904 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 57",
+      "url": "https://swisscollections.ch/Record/991050885559705501?sid=268729827",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Felsberg%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-9e90896d8016a268",
+      "locality": "felsberg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Felsberg: Felsberg [Johann Rudolf Rahn] 1904 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 56",
+      "url": "https://swisscollections.ch/Record/991041113849705501?sid=268729827",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Felsberg%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-fabc0ff33b2054e0",
+      "locality": "felsberg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Felsberg: Volkstümliches Graubünden : = Grischun popular = Grigione popolare [1983] ©1983 Aesch BL : Electromusic Zürich, ZB, Musikabteilung , Ton A 5834: 18",
+      "url": "https://swisscollections.ch/Record/991012015939705501?sid=268729827",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Felsberg%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13012,8 +13090,8 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:37:39.359Z",
-      "leadsAdded": 12,
+      "lastProbedAt": "2026-12-02T18:42:14.534Z",
+      "leadsAdded": 18,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
@@ -13021,19 +13099,24 @@
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_local_matches"
+        "openalex": "http_429"
       },
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T18:42:14.534Z"
     },
     {
       "locality": "haldenstein",
@@ -14585,7 +14668,7 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "domat-ems",
-  "lastDiscoveryAt": "2026-12-02T18:35:37.994Z",
+  "discoveryCursorLocality": "felsberg",
+  "lastDiscoveryAt": "2026-12-02T18:42:14.534Z",
   "propertyProcessingCursorLocality": "praden"
 }
