@@ -5023,6 +5023,18 @@
       "lastCheckedAt": "2026-12-02T02:16:47.077Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-93c423c3a349aa9b",
+      "localityId": "tschiertschen",
+      "name": "Nebelspalter : das Humor- und Satire-Magazin 95",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=neb-001&expand=journal",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T02:17:38.972Z",
+      "lastCheckedAt": "2026-12-02T02:17:38.972Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
