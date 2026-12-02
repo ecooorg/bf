@@ -10,7 +10,7 @@
     "chur",
     "araschgen"
   ],
-  "currentLocality": null,
+  "currentLocality": "bonaduz",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -65,5 +65,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:23:50.117Z"
+  "updatedAt": "2026-12-02T21:23:51.399Z"
 }
