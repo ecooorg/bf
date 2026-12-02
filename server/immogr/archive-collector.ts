@@ -355,12 +355,15 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Rec
     if(sourceIndex>=0)sourceRows[sourceIndex]=sourceRecord;else sourceRows.push(sourceRecord);
     const name=locality==='tschiertschen'?'Tschiertschen':locality==='praden'?'Praden':locality==='passugg'?'Passugg':'Chur';
     const manifest=JSON.parse(await readText(manifestPath,JSON.stringify(emptyManifest(locality,name,now))));
-    manifest.updatedAt=now;manifest.status='collecting';manifest.totals={...manifest.totals,sources:sourceRows.length,documents:docs.length,pages:docs.reduce((n:number,d:any)=>n+Number(d.pageCount||0),0),propertyRecords:Number(manifest.totals?.propertyRecords||0)};
+    const manualDocs=await readManualUploadDocuments(locality);
+    manifest.updatedAt=now;manifest.status='collecting';manifest.totals={...manifest.totals,sources:sourceRows.length+manualDocs.length,documents:docs.length,pages:docs.reduce((n:number,d:any)=>n+Number(d.pageCount||0),0),propertyRecords:Number(manifest.totals?.propertyRecords||0)};
     const fam=manifest.sourceFamilies||[];
+    for(const family of fam){const manualFamily=manualDocs.filter((doc:any)=>doc.sourceFamily===family.id).length;family.sourceCount=sourceRows.filter((row:any)=>row.sourceFamily===family.id).length+manualFamily;family.documentCount=docs.filter((doc:any)=>doc.sourceFamily===family.id).length+manualFamily;if(family.id==='owner_supplied_public_exports')family.status=manualFamily?'partially_collected':'not_started';}
     const family=fam.find((f:any)=>f.id===lead.family);
-    if(family){family.sourceCount=sourceRows.filter((s:any)=>s.sourceFamily===lead.family).length;family.documentCount=docs.filter((d:any)=>d.sourceFamily===lead.family).length;family.status='partially_collected';}
-    else fam.push({id:lead.family,label:lead.family,priority:1,status:'partially_collected',sourceCount:1,documentCount:1});
+    if(!family)fam.push({id:lead.family,label:lead.family,priority:1,status:'partially_collected',sourceCount:sourceRows.filter((row:any)=>row.sourceFamily===lead.family).length,documentCount:docs.filter((doc:any)=>doc.sourceFamily===lead.family).length});
+    if(!fam.some((f:any)=>f.id==='owner_supplied_public_exports')&&manualDocs.length)fam.push({id:'owner_supplied_public_exports',label:'Owner-supplied permitted public-source exports',priority:5,status:'partially_collected',sourceCount:manualDocs.length,documentCount:manualDocs.length});
     manifest.sourceFamilies=fam;
+    manifest.processing={...(manifest.processing||{}),manualDocuments:manualDocs.length};
     lead.sourceId=sourceId;lead.attempts=0;delete lead.nextAttemptAt;delete lead.lastError;delete lead.failureClass;lead.lastAttemptAt=now;lead.finalUrl=capture.finalUrl;lead.fullCaptureStatus=capture.status;lead.captureReason=capture.reason||null;lead.capturedAt=now;lead.discoveryStatus='captured';inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
     const stripSlash=(value:string)=>value.endsWith('/')?value.slice(0,-1):value;
     const canonicalLink=(value:string)=>{try{const u=new URL(decodeArchiveHtmlAttribute(value));u.hash='';return stripSlash(u.toString());}catch{return value;}};
