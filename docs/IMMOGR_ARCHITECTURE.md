@@ -1,61 +1,73 @@
 # ImmoGR — Architecture and Implementation Boundary
 
-**Product authority:** `docs/IMMOGR_MISSION_AND_METHOD.md`. This document separates the required target architecture from what is actually implemented.
+**Product authority:** `docs/IMMOGR_MISSION_AND_METHOD.md`. This document distinguishes the required target architecture from capabilities verified in the current implementation.
 
 ## 1. Product workflow
-`locality profile → independent source discovery → source inventory → historical catalogue extraction → property resolution → rental-episode extraction → owner/contact intelligence → deduplication → prospect prioritisation → evidence-backed register`.
 
-This is historical-first and owner-centric. It is not a current-listing crawler with owner enrichment added at the end.
+`locality profile → approved source families → relevance-gated source queue → document/page capture → catalogue-entry extraction → independent residential-unit candidates → property/owner resolution → evidence-backed register`.
+
+ImmoGR is a historical-first, direct-to-owner prospect research system. The user-facing button searches only the selected locality archive in GitHub `main`; source collection is a separate scheduled workflow.
 
 ## 2. Target components
-1. **Locality profile:** canonical locality, boundary, postal code, aliases, historical names, language variants, exclusions, address history, research period.
-2. **Source discovery:** independently discover historical brochures, tourist-office archives, municipal documents, local newspapers/classifieds, owner sites, Wayback snapshots, direct sources, and supporting portals.
-3. **Source inventory/coverage ledger:** publisher, source family, dates, issue/version, page count, pagination, attachments, locality coverage, retrieval outcome, extraction status.
-4. **Catalogue/document extractor:** process every entry/page in historical brochures and directories; preserve page-level provenance; report OCR/unsupported gaps.
-5. **Property resolver:** map each individual source record to an independent residential unit; verify locality and unit type; reconcile addresses.
-6. **Rental-episode resolver:** attach every distinct dated offer to a property; preserve nightly, weekly, seasonal, monthly, and other formats.
-7. **Owner/contact research:** resolve owner, landlord, host, manager, agency, platform; capture public contact with role and confidence.
-8. **Deduplication:** separate property, offer, person, contact, and source-record identities.
-9. **Prospect assessment:** bounded current marketing status, evidence strength, direct-contact availability, and outreach-priority hypothesis.
-10. **Audit/report:** source/page coverage, extracted records, exclusions, conflicts, unresolved work, property/contact metrics.
+
+1. **Locality profile:** canonical locality, boundary, postal code, aliases, historical names, language variants, exclusions and research period.
+2. **Independent source discovery:** historical accommodation brochures, tourist-office archives, municipal documents, local newspapers/classifieds, individual owner sites and permitted archive infrastructure.
+3. **Source inventory/coverage ledger:** publisher, source family, dates, issue/version, page count, pagination, attachments, locality evidence and retrieval/extraction status.
+4. **Document/catalogue extractor:** enumerate pages and individual accommodation entries; preserve page-level provenance and report unsupported/OCR gaps.
+5. **Property resolver:** resolve each catalogue entry to one independent residential unit and confirm exact locality/unit type.
+6. **Rental-episode resolver:** attach dated rental offers to a property without confusing publication date with rental date.
+7. **Owner/contact research:** distinguish legal owner, landlord, host, manager, agency, platform and tourism-office contact.
+8. **Deduplication:** keep property, rental offer, person, contact and source-record identities separate.
+9. **Prospect assessment:** bounded current-marketing status, evidence strength, direct-contact availability and outreach-priority hypothesis.
+10. **Audit/report:** source/page/entry coverage, candidates, exclusions, conflicts and unresolved work.
 
 ## 3. Evidence boundaries
-- Every fact has exact source URL/document ID, page/section, quote or structured-data path, publication date if known, retrieval date, and confidence.
-- A source record is never a property count.
-- A catalogue with multiple entries must produce multiple candidate properties.
-- Search snippets are leads, not property or owner evidence.
+
+- Every fact must retain its source URL/document ID, exact page/section or entry, quotation/field, publication date when known, retrieval date and confidence.
+- A source record, URL, page or catalogue is never a property count.
+- A catalogue with multiple eligible entries must yield multiple candidate units, subject to unit-level deduplication.
+- A search-result snippet is a lead, not property or owner evidence.
 - A host/contact is not automatically the legal owner.
-- A property remains a candidate when owner/contact or current status is unknown.
-- Separate units in one building remain separate absent evidence to merge.
+- Missing owner/contact/current listing does not exclude a supported historical rental candidate.
+- Separate self-contained apartments in one building remain separate properties.
+- Hotel rooms, beds, hostels and group dormitories are not independent residential units. A self-contained apartment remains eligible even when marketed by a hotel/operator.
 
 ## 4. Public retrieval and privacy
-Use lawful public retrieval only. Respect robots.txt, authentication, paywalls, CAPTCHA, rate limits, SSRF protections, timeouts, and response-size limits. Never bypass technical restrictions. Do not collect sensitive personal information or use private databases without lawful authority. No automated messages, calls, booking requests, or outreach.
 
-## 5. Current implementation status must be verified
-Earlier source-first crawler experiments and their configuration were built around bounded current source/benchmark retrieval. That is **not equivalent** to the required historical direct-to-owner research workflow. Unless code inspection and live evidence prove otherwise, mark these capabilities **NOT_IMPLEMENTED / NOT_VERIFIED**:
-- systematic independent discovery of historical source families;
-- full enumeration of every brochure/catalogue issue and entry;
-- property-vs-offer-vs-owner/contact entity model end-to-end;
-- owner identity resolution and public direct-contact attribution;
-- historical address reconciliation;
-- direct-to-owner prospect prioritisation;
-- completeness reporting for source/page coverage.
+Use lawful public retrieval only. Respect robots, authentication, paywalls, CAPTCHA, rate limits, SSRF protections, timeouts and response-size limits. Never bypass technical restrictions. Do not collect sensitive personal information. No automated messages, calls, enquiries, bookings or outreach.
 
-Do not claim that a crawler, benchmark endpoint, portal seed registry, saved-card archive, or CI test satisfies the mission merely because it exists. A documentation change does not implement missing code.
+## 5. Verified implementation status (2026-12-02)
+
+| Capability | Status | Evidence / boundary |
+|---|---|---|
+| Locality-only archive search | IMPLEMENTED | The ImmoGR search endpoint reads the selected checked-in locality archive; no external-search fallback. |
+| Four locality profiles | IMPLEMENTED | Chur, Passugg, Praden and Tschiertschen are configured in the locality profile index. |
+| Scheduled source collection | IMPLEMENTED / PARTIAL | Render service `immogr` runs the resumable collector and persists state to `main`. Coverage and source-family completeness are not yet achieved. |
+| Admission/relevance filtering | IMPLEMENTED | Whole-phrase locality signal, date-window checks, junk-title and search-index rejection run before queue admission; captured content is checked before archiving. |
+| Queue ordering | IMPLEMENTED | New child links are not admitted while any relevant old pending source remains. Collection and property processing have in-process locks. |
+| Concurrent GitHub persistence | IMPLEMENTED / PARTIAL | Non-force `main` updates, bounded fast-forward conflict retry and batch continuation after source errors are covered by regression tests. A transient GitHub 403 has been observed and must remain monitored. |
+| Automated text/PDF extraction | IMPLEMENTED / PARTIAL | Public text and text-layer PDFs are extracted. Automated archive text ceiling is 100,000 characters. Image-only PDFs have no OCR path and require manual review. |
+| Owner-supplied PDF intake | IMPLEMENTED | Files in `data/immogr/archive/manual_uploads/` are routed by locality filename aliases, checksummed and text-extracted up to 1,500,000 characters. The original-binary rights gate remains separate. |
+| Catalogue entry parser | IMPLEMENTED / PARTIAL | Numbered and unnumbered residential entries from historical/current tourism catalogues and owner-supplied PDFs can become evidence-linked `needs_review` candidates. Hotel/group rooms are excluded; locality-specific entries in regional guides must carry locality/postcode evidence. |
+| Candidate property records | IMPLEMENTED / PARTIAL | Candidates are stored in `properties.jsonl` with source entry/quote evidence. A candidate is not a verified property or owner record. |
+| Owner/landlord resolution and direct-contact attribution | NOT_IMPLEMENTED end-to-end | Roles and contacts are part of the target model; systematic resolution/verification remains unfinished. |
+| Historical address reconciliation and complete rental episodes | NOT_IMPLEMENTED end-to-end | No complete locality-wide reconciliation/episode verification has been demonstrated. |
+| Full 2006–2026 source/page/entry coverage | NOT_IMPLEMENTED | The year ledger is generated, but empty years and unprocessed issues remain explicit gaps. |
+
+The live per-locality counts, pending/captured/manual-review source counts, family breakdown and 2006–2026 year coverage are in `data/immogr/archive/queue-summary.json` and the four locality manifests. Those files are the source of truth for changing counts; do not hard-code a previous snapshot into this document.
 
 ## 6. Retired product concepts
-The former Surface A / Surface B split, five-fact monthly-rent gate, 3.5–5.5 room gate, agency/aggregator-first source registry, benchmark-driven retrieval, and old foreground discovery decisions are retired as product instructions. Historical records may remain for audit only; they are not current requirements or discovery inputs.
 
+The former Surface A / Surface B split, five-fact monthly-rent gate, 3.5–5.5 room gate, agency/aggregator-first source registry, benchmark-driven retrieval and old foreground discovery decisions are retired. Historical records may remain for audit only; they are not current requirements or discovery inputs.
 
 ## 7. Owner-approved archive-first architecture
 
-The ImmoGR button reads the repository archive at `data/immogr/archive/<locality-id>/` through `server/immogr/locality-archive.ts`. It must never invoke the shared BiForge search carousel or any external search engine. The local search returns only property records already present in `properties.jsonl`; source/document counts are coverage metrics, not property results.
+The ImmoGR button reads `data/immogr/archive/<locality-id>/` through the locality archive service. It never invokes the shared BiForge search carousel or an external search engine. Local search returns property records already present in `properties.jsonl`; source/document counts are coverage metrics, not property results.
 
-Archive collection is a separate workflow. Durable locality files are `manifest.json`, `source-registry.json`, `documents.jsonl`, and `properties.jsonl`. Missing files represent an empty archive, not a negative research result. Coverage is complete only when every defined source family has a recorded, reviewed outcome. Large original documents are represented by source/archive URLs and SHA-256 checksums when committing binaries would be impractical or redistribution is not permitted.
+Archive collection is separate and resumable. Durable locality files include `manifest.json`, `source-registry.json`, `documents.jsonl` and `properties.jsonl`. The global source inventory and queue/year-coverage summary live under `data/immogr/archive/`. Missing files or empty catalogues mean “not yet archived”, not “no property exists”.
 
-Current implementation status: local read/search and coverage contract are implemented. Tschiertschen archive now has 18 sources/documents and 32 unit candidates from 31 historic listings; 12 are corroborated by current tourism listings and 20 remain historical-only. A 2 GB archive-byte/schema gate is implemented and included in Core CI; committed archive currently measures 109,395 bytes. Automated source collection, resumable worker, PDF/OCR extraction, and source-family coverage for the remaining 44 localities are NOT_IMPLEMENTED.
+## 8. Owner-supplied manual PDF processing
 
+`data/immogr/archive/manual_uploads/` is a shared intake folder. The indexer identifies PDFs by explicit locality filename aliases, extracts text, computes SHA-256 and presents the documents to the scheduled property processor. Manual PDFs are not merely attached as search evidence: the catalogue parser also examines their numbered and unnumbered residential entries and can create evidence-linked `needs_review` candidates. It does not fabricate a property when the document contains no eligible rental entry.
 
-## 8. Owner-supplied manual PDF indexing
-
-`data/immogr/archive/manual_uploads/` is a shared intake folder. At locality-archive read time, the server identifies PDFs by explicit locality filename aliases, extracts selectable text with `unpdf`, computes SHA-256, and exposes them as in-memory `ArchiveDocument` and source records. PDFs are not copied into extracted-text files or re-committed by the indexer. Unsupported, encrypted, corrupt, oversized and non-PDF files are skipped without breaking locality search. Manual documents appear in document search and are attached to property cards only when the property's published name, address or alias is explicitly found in the extracted text. This is supporting evidence, not automatic property admission; rights status remains unassessed until reviewed.
+For regional/multi-locality catalogues, an entry must identify the target locality or postal code; neighbouring-locality entries remain unassigned. Image-only, encrypted, corrupt, oversized or inaccessible PDFs are not silently treated as processed; they remain skipped or manual-review gaps. Original binary retention remains subject to the repository rights gate.

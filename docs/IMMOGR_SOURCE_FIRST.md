@@ -1,101 +1,38 @@
-{
-  "name": "biforge",
-  "description": "BiForge",
-  "private": true,
-  "version": "132",
-  "patch": "132.11",
-  "type": "module",
-  "scripts": {
-    "dev": "tsx server.ts",
-    "build": "node scripts/write-build-stamp.mjs && vite build && npm run build:server",
-    "start": "node scripts/start.mjs",
-    "clean": "rm -rf dist",
-    "lint": "node --stack-size=4000 node_modules/typescript/bin/tsc --noEmit",
-    "lint:copy": "node scripts/lint-copy.mjs",
-    "typecheck": "node --stack-size=4000 node_modules/typescript/bin/tsc --noEmit",
-    "architecture:map": "node scripts/architectureGenerateModuleMap.mjs",
-    "architecture:check": "node scripts/architectureCheckBoundaries.mjs",
-    "architecture:impact": "node scripts/architectureChangeImpact.mjs",
-    "verify:change": "node scripts/architectureVerifyChange.mjs",
-    "verify:connections": "tsx scripts/verify-connections.mjs",
-    "db:migrate": "node --import dotenv/config scripts/migrate.mjs",
-    "patch:pack": "node scripts/pack-simple.mjs",
-    "eval:golden": "tsx scripts/golden-eval.mjs --fake",
-    "build:server": "node --stack-size=4000 node_modules/typescript/bin/tsc -p tsconfig.server.json && node scripts/copy-server-config.mjs",
-    "monitor:connections": "tsx scripts/monitor-connections.mjs",
-    "evidence:collect": "node scripts/evidence-collect.mjs",
-    "gate:eval": "node scripts/gate-eval.mjs",
-    "ops:backup-check": "tsx scripts/backup-restore-check.mjs",
-    "smoke:immogr:source-first": "node --import tsx scripts/immogr-public-smoke.mjs",
-    "test:core": "MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/immogr-acquisition-contract.test.mjs tests/immogr-page-fetcher.test.mjs tests/immogr-source-first.test.mjs tests/immogr-source-first-isolation.test.mjs tests/immogr-archive-budget.test.mjs tests/immogr-archive-collector.test.mjs tests/immogr-run-diagnostics.test.mjs tests/governance-repo.test.mjs tests/agents-contract.test.mjs tests/diagnostics-ops.test.mjs tests/project-mode-contract.test.mjs tests/search-retrieval.test.mjs tests/security-headers.test.mjs tests/security-redact.test.mjs tests/governance-workflow-pins.test.mjs tests/providers-router-policy.test.mjs tests/providers-fallback.test.mjs && MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/conversation-simple-direct.test.mjs && MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/search-decoupling.test.mjs && MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/fact-path-contracts.test.mjs && MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/project-resume-lease.test.mjs && MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/project-builder-recovery.test.mjs && MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/project-user-value-live.test.mjs && MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/project-standalone.test.mjs",
-    "test:app-builder": "MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/project-builder-recovery.test.mjs tests/project-user-value-live.test.mjs",
-    "test:security": "node --import tsx --test --test-timeout=60000 tests/security-headers.test.mjs tests/security-redact.test.mjs",
-    "test:answer-quality": "node --import tsx --test --test-timeout=60000 tests/search-retrieval.test.mjs tests/conversation-simple-direct.test.mjs tests/fact-path-contracts.test.mjs",
-    "test:agents": "node --import tsx --test tests/agents-contract.test.mjs",
-    "test:governance": "node --import tsx --test tests/governance-repo.test.mjs tests/governance-workflow-pins.test.mjs",
-    "test:diagnostics": "node --import tsx --test tests/diagnostics-ops.test.mjs",
-    "test:project": "MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/project-mode-contract.test.mjs tests/project-resume-lease.test.mjs tests/project-builder-recovery.test.mjs tests/project-user-value-live.test.mjs tests/project-standalone.test.mjs",
-    "test:project-diagnostics": "node --import tsx --test tests/diagnostics-ops.test.mjs",
-    "immogr:probe-batch": "node --import tsx scripts/immogr-local-probe-batch.mjs",
-    "scripts:integrity": "node scripts/scripts-integrity.mjs",
-    "eval:baseline": "node scripts/baseline-eval.mjs",
-    "test:project-user-value": "node scripts/project-user-value-eval.mjs",
-    "test:project-user-value-live": "node scripts/project-user-value-live.mjs",
-    "check": "node scripts/run-dag.mjs --profile check",
-    "test": "npm run test:core",
-    "version:sync": "node scripts/version-metadata.mjs --write",
-    "version:check": "node scripts/version-metadata.mjs",
-    "docs:integrity": "node scripts/docs-integrity.mjs && node scripts/docs-reference-integrity.mjs && node scripts/docs-env-example-check.mjs && node scripts/scripts-integrity.mjs",
-    "test:models": "MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/providers-models.test.mjs",
-    "docs:check": "node scripts/docsCheckInventories.mjs",
-    "docs:generate": "node scripts/docsGenerateInventories.mjs",
-    "carousel:ops": "node scripts/carousel-ops-probe.mjs",
-    "carousel:search": "node --import tsx scripts/carousel-search-smoke.mjs",
-    "carousel:render": "node scripts/carousel-render-probe.mjs",
-    "test:carousel": "node --import tsx --test tests/providers-models.test.mjs --test-name-pattern=carousel|Carousel|allowlist || node --test tests/governance-repo.test.mjs",
-    "carousel:live": "node --import tsx scripts/carousel-live-smoke.mjs",
-    "test:search-heuristics": "node --import tsx --test --test-timeout=60000 tests/search-retrieval.test.mjs tests/search-decoupling.test.mjs",
-    "workflow:preflight": "node scripts/workflow-preflight.mjs",
-    "test:immogr-source-first": "node --import tsx --test --test-timeout=60000 tests/immogr-page-fetcher.test.mjs tests/immogr-source-first.test.mjs tests/immogr-source-first-isolation.test.mjs",
-    "immogr:independent-benchmark": "node --import tsx scripts/immogr-independent-benchmark.mjs",
-    "immogr:archive-budget": "node scripts/immogr-archive-budget.mjs",
-    "immogr:process-archive": "node scripts/immogr-process-archive.mjs"
-  },
-  "dependencies": {
-    "@google/genai": "^2.4.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "@vitejs/plugin-react": "^6.1.1",
-    "dejavu-fonts-ttf": "^2.37.3",
-    "docx": "^9.9.0",
-    "dotenv": "^17.2.3",
-    "express": "^4.21.2",
-    "jszip": "^3.10.2",
-    "lucide-react": "^0.546.0",
-    "pdfkit": "^0.20.2",
-    "react": "^19.0.1",
-    "react-dom": "^19.0.1",
-    "unpdf": "^1.8.1",
-    "vite": "^8.3.0",
-    "zod": "^4.6.6",
-    "pg": "^8.16.3"
-  },
-  "devDependencies": {
-    "@types/express": "^4.17.21",
-    "@types/node": "^22.14.0",
-    "@types/pdfkit": "^0.17.6",
-    "@types/react": "^19.3.0",
-    "@types/react-dom": "^19.3.0",
-    "playwright": "^1.63.0",
-    "tailwindcss": "^4.3.3",
-    "typescript": "^5.8.2",
-    "tsx": "^4.21.0"
-  },
-  "engines": {
-    "node": ">=22.12 <25"
-  }
-}
+# ImmoGR — Source-first archive workflow
 
+**Authority:** `docs/IMMOGR_MISSION_AND_METHOD.md` and `AGENTS.md`. This file is an implementation summary, not a replacement for the mission.
 
-## Scheduled archive property processing
+## Product boundary
 
-The production ImmoGR runtime performs an initial local-archive property-processing pass after startup and then repeats it every 10 minutes. It reads the latest GitHub main archive using the existing server credential. Source acquisition remains independent on the existing 3–4 minute KeepAlive cycle. Only numbered entries in explicit accommodation-catalogue source families become candidate cards; generated cards retain source URL and quotation and remain marked for review. Existing verified cards are preserved, and concurrent archive writes are merged by property ID.
+ImmoGR builds a locality-specific register of independent residential units with rental history, especially holiday and seasonal homes that may no longer be openly advertised. A property is the unit of work—not a URL, page, hotel room, agency or catalogue. The ImmoGR button searches only the selected locality archive in GitHub `main`; external search engines and provider fallback are disabled.
+
+## Collection pipeline
+
+1. **Locality profile.** Use the configured canonical name, aliases, postal codes, boundary and research period for Chur, Passugg, Praden and Tschiertschen.
+2. **Approved source families.** Prioritise historical accommodation catalogues, tourist-office/municipal archives, local public documents and direct owner sources. Portals and aggregators are supporting sources only.
+3. **Admission before queue.** Reject junk titles, search-result/index pages, off-locality leads and sources outside the locality period. Require a whole-phrase locality signal in title, URL, period or parent source context. Re-check captured title/text before committing a document.
+4. **Drain before expansion.** Do not expand a new child-link batch while any relevant source in the existing queue is still pending. The collector and property processor use separate in-process locks.
+5. **Capture and preserve evidence.** Store source/document metadata, retrieval outcome, text/page references, checksum and family in the locality archive. Respect access controls and original-binary rights.
+6. **Process catalogue entries.** Numbered and unnumbered entries in historical/current accommodation catalogues and owner-supplied PDFs can yield one `needs_review` candidate per supported residential unit. A regional guide entry must identify the selected locality or postcode.
+7. **Separate candidate from verified property.** Candidate cards retain the exact document, entry and quotation. Hotel rooms, beds, hostels and group dormitories are excluded; a self-contained apartment is not excluded merely because a hotel/operator markets it.
+8. **Report coverage.** Generate per-locality/per-family pending, captured, metadata-only and manual-review counts plus 2006–2026 year coverage. A zero in a year or family is a gap, not proof that no rental property existed.
+
+## Implemented safeguards and limits
+
+- The global source inventory, locality manifests, documents, property candidates and queue summary persist on GitHub `main` using non-force updates.
+- Fast-forward conflicts are retried with bounded attempts; source failures do not abort the remainder of a batch.
+- Search indexes and known junk titles are rejected before capture. Existing junk documents and source-registry rows are removed by the scheduled cleanup pass.
+- Automated text extraction is capped at 100,000 characters per source. Owner-supplied PDFs use a separate 1,500,000-character text ceiling; the former 2,000-character ceiling is not used. Original binary retention is still rights-gated.
+- PDF text layers are supported. OCR for image-only/scanned PDFs is not implemented; those require manual review or a text-layer copy.
+- Manual uploads are parsed for rental entries, not merely indexed as supporting evidence. The five currently stored PDFs are historical/background material rather than four-locality accommodation catalogues, so they do not by themselves populate the three empty catalogues.
+- `data/immogr/archive/manual-upload-sources.md` contains owner-facing download/request links and filename rules. For regional guides, only entries explicitly tied to the target locality/postcode may be assigned.
+
+## Current completeness boundary
+
+The four locality archives exist, but that does not establish complete 2006–2026 coverage. Tschiertschen has the only populated property register at the last verified snapshot; Praden, Passugg and Chur still require suitable residential accommodation evidence and entry-level processing. Current counts must be read from `data/immogr/archive/queue-summary.json` and each locality's `manifest.json`; do not reuse stale counts from older reports.
+
+Owner/landlord resolution, direct-contact attribution, historical address reconciliation, complete rental-episode verification and OCR remain incomplete. Candidate counts must never be presented as verified homes or confirmed owners.
+
+## Tests and deployment
+
+The targeted regression workflow is `.github/workflows/immogr-archive.yml`. It runs the ImmoGR archive tests and production-server TypeScript build. Core CI remains authoritative for repository-wide checks. A green test run is not proof of complete source coverage or owner/contact resolution.
