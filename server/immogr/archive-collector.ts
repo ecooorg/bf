@@ -184,7 +184,7 @@ const EXPANSION_ALLOWED_FAMILIES=new Set([
   'historical_newspapers_and_classifieds','historical_municipal_documents','historical_municipal_archives',
   'historical_geography_and_topography','historical_cartography','municipal_reorganization',
   'state_archive_catalogues','built_heritage_history','newspaper_archives','periodical_archives',
-  'wayback_discovery','internet_archive_discovery','e_periodica_discovery','swisscollections_bibliographic_discovery','openalex_discovery','commons_image_discovery','wikipedia_discovery','wikidata_discovery','memobase_audiovisual_discovery','google_books_discovery','e_manuscripta_discovery','e_rara_discovery','swiss_newspapers_discovery',
+  'wayback_discovery','internet_archive_discovery','e_periodica_discovery','swisscollections_bibliographic_discovery','openalex_discovery','commons_image_discovery','wikidata_discovery','memobase_audiovisual_discovery','google_books_discovery','e_manuscripta_discovery','e_rara_discovery','swiss_newspapers_discovery',
   'digitized_manuscripts','digitized_books','graubunden_open_data_discovery','hls_local_history',
   'canton_archive_catalogue','city_archive_catalogue','porta_cultura_discovery','common_crawl','historical_photo_catalogue','owner_websites'
 ]);
