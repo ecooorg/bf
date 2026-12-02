@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-02T17:41:11.868Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a8d1152bec5b2354",
+      "localityId": "thusis",
+      "name": "Internet Archive record for Thusis: Thusis Switzerland Tourist Information Booklet",
+      "canonicalUrl": "https://archive.org/details/thusis-switzerland-tourist-information-booklet",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T17:47:03.647Z",
+      "lastCheckedAt": "2026-12-02T17:47:03.647Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
