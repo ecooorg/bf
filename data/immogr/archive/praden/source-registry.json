@@ -6623,6 +6623,18 @@
       "lastCheckedAt": "2026-12-02T10:17:46.323Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-02e81e62d7120b40",
+      "localityId": "praden",
+      "name": "Silvaplana der Urkunde von 1300 dürfen anderseits mit guten Gründen zu Pradén gesucht werden. Ersteres... anderseits, als Teil von Praden , wenn nicht (Inner)- ",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bmb-002/1977/0/404",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:19:06.943Z",
+      "lastCheckedAt": "2026-12-02T10:19:06.943Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

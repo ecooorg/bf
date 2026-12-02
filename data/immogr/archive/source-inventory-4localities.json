@@ -7057,10 +7057,15 @@
       "title": "Silvaplana der Urkunde von 1300 dürfen anderseits mit guten Gründen zu Pradén gesucht werden. Ersteres... anderseits, als Teil von Praden , wenn nicht (Inner)- ",
       "url": "https://www.e-periodica.ch/view/bmb-002/1977/0/404",
       "period": "Discovered as a linked public archive/document from Meyer-Marthaler, Elisabeth 4",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Meyer-Marthaler,%20Elisabeth&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Meyer-Marthaler,%20Elisabeth&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:19:06.943Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-002/1977/0/404",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:19:06.943Z"
     },
     {
       "recordId": "src-04231d9c14437e1d",
@@ -7679,7 +7684,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T10:17:58.915Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T10:19:06.943Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
