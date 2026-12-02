@@ -3659,6 +3659,18 @@
       "lastCheckedAt": "2026-12-02T01:38:05.976Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-89f67fbfb1a0ae41",
+      "localityId": "praden",
+      "name": "Anhang 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Appendix&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:38:47.777Z",
+      "lastCheckedAt": "2026-12-02T01:38:47.777Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
