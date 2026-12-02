@@ -27,12 +27,21 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   // Keep the local property-card processor independent from the 3–4 minute source collector.
   if (process.env.NODE_ENV === 'production' && process.env.IMMOGR_GITHUB_TOKEN) {
     let propertyProcessorInFlight = false;
+    let propertyRetryTimer: ReturnType<typeof setTimeout> | null = null;
     const processArchivedProperties = async () => {
       if (propertyProcessorInFlight) return;
       propertyProcessorInFlight = true;
       try {
         const result = await runArchivePropertyProcessingCycle();
         console.info('[ImmoGRArchive] scheduled property processing', result);
+        if (result.status === 'skipped' && result.reason === 'archive_collection_in_flight' && !propertyRetryTimer) {
+          propertyRetryTimer = setTimeout(() => {
+            propertyRetryTimer = null;
+            void processArchivedProperties();
+          }, 45_000);
+          propertyRetryTimer.unref?.();
+          console.info('[ImmoGRArchive] property processing deferred while archive batch is running; retry in 45s');
+        }
       } catch (error) {
         console.error('[ImmoGRArchive] scheduled property processing failed', String((error as Error)?.message || error).slice(0, 220));
       } finally {
