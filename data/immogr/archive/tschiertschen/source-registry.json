@@ -3547,6 +3547,18 @@
       "lastCheckedAt": "2026-12-02T00:36:53.475Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7607892b178dac41",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1011, Ed. 2014 : Beggingen (2014)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991128060219705501/HierarchyTree?recordID=991128060219705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:37:31.472Z",
+      "lastCheckedAt": "2026-12-02T00:37:31.472Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
