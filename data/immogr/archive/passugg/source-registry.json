@@ -4043,6 +4043,18 @@
       "lastCheckedAt": "2026-12-02T02:13:42.472Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-15d41231e2d0261c",
+      "localityId": "passugg",
+      "name": "Werbung 457",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Advertising&expand=author",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:15:29.481Z",
+      "lastCheckedAt": "2026-12-02T02:15:29.481Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
