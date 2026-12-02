@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-02T06:06:51.411Z",
+  "updatedAt": "2026-12-02T06:08:35.705Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -237,8 +237,8 @@
       "label": "periodical archives",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 390,
-      "documentCount": 388
+      "sourceCount": 391,
+      "documentCount": 389
     },
     {
       "id": "bibliographic_catalogues",
@@ -314,8 +314,8 @@
     }
   ],
   "totals": {
-    "sources": 609,
-    "documents": 594,
+    "sources": 610,
+    "documents": 595,
     "pages": 58,
     "entries": 237,
     "propertyRecords": 32

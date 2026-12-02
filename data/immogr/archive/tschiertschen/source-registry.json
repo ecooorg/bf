@@ -7423,6 +7423,18 @@
       "lastCheckedAt": "2026-12-02T06:06:51.411Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0f7cde9ea235bd78",
+      "localityId": "tschiertschen",
+      "name": "Schweizerische Zeitschrift für Forstwesen = Swiss foresty journal = Journal forestier suisse 13",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=sciences&f:journal=szf-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T06:08:35.705Z",
+      "lastCheckedAt": "2026-12-02T06:08:35.705Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
