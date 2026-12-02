@@ -18466,10 +18466,15 @@
       "title": "Français",
       "url": "https://www.e-periodica.ch/search?lang=fr&q=passugg&f:author=Coaz%2C+C.",
       "period": "Discovered as a linked public archive/document from Coaz, C. 11",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C."
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:45:36.871Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:45:36.871Z"
     },
     {
       "recordId": "src-7b46c88ed629c9cb",
@@ -92221,7 +92226,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T01:45:25.176Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T01:45:36.871Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
