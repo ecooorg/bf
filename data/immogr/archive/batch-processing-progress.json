@@ -14,9 +14,10 @@
     "domat-ems",
     "felsberg",
     "haldenstein",
-    "igis"
+    "igis",
+    "landquart"
   ],
-  "currentLocality": "landquart",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -131,8 +132,19 @@
       "processedLocalities": [
         "igis"
       ]
+    },
+    {
+      "localityId": "landquart",
+      "status": "idle",
+      "reason": "no_new_property_evidence",
+      "commitSha": "acc51506fbcb0cfe5982741f9d12ebfc0d94c1fb",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "landquart"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:27.001Z"
+  "updatedAt": "2026-12-02T21:24:29.589Z"
 }
