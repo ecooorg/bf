@@ -4459,6 +4459,18 @@
       "lastCheckedAt": "2026-12-02T01:36:21.176Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-83b7b9ea8cf46228",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1047 : Basel (1955-2019)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991173001574305501/HierarchyTree?recordID=991173001574305501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:37:07.982Z",
+      "lastCheckedAt": "2026-12-02T01:37:07.982Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

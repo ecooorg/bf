@@ -28404,10 +28404,15 @@
       "title": "Bl. 1047 : Basel (1955-2019)",
       "url": "https://swisscollections.ch/Record/991173001574305501/HierarchyTree?recordID=991173001574305501",
       "period": "Discovered as a linked public archive/document from Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz [2016] © 2016 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991124172699705501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991124172699705501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:37:07.982Z",
+      "finalUrl": "https://swisscollections.ch/Record/991173001574305501/HierarchyTree?recordID=991173001574305501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:37:07.982Z"
     },
     {
       "recordId": "src-69dc75a637ae86c4",
@@ -87818,6 +87823,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&expand=editor"
+    },
+    {
+      "recordId": "src-6a0d1ec688614623",
+      "sourceId": "src-6a0d1ec688614623",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Basel",
+      "url": "https://swisscollections.ch/Record/991173001574305501",
+      "period": "Discovered as a linked public archive/document from Bl. 1047 : Basel (1955-2019)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991173001574305501/HierarchyTree?recordID=991173001574305501"
+    },
+    {
+      "recordId": "src-386ae02b68d2664b",
+      "sourceId": "src-386ae02b68d2664b",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991173001574305501/https&",
+      "period": "Discovered as a linked public archive/document from Bl. 1047 : Basel (1955-2019)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991173001574305501/HierarchyTree?recordID=991173001574305501"
+    },
+    {
+      "recordId": "src-939f1cfbf53960ba",
+      "sourceId": "src-939f1cfbf53960ba",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991173001574305501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1047 : Basel (1955-2019)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991173001574305501/HierarchyTree?recordID=991173001574305501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -87838,7 +87882,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:36:57.172Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:37:07.982Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
