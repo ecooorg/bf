@@ -36554,10 +36554,15 @@
       "title": "4",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Schweizerischer%20Lehrerverein&page=4",
       "period": "Discovered as a linked public archive/document from Schweizerischer Lehrerverein 184",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Schweizerischer%20Lehrerverein"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Schweizerischer%20Lehrerverein",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:56:49.679Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Schweizerischer%20Lehrerverein&page=4",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:56:49.679Z"
     },
     {
       "recordId": "src-38b3df95c802beab",
@@ -145938,6 +145943,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991170522724405501/HierarchyTree?recordID=991170522724405501"
+    },
+    {
+      "recordId": "src-417a8aa26f544054",
+      "sourceId": "src-417a8aa26f544054",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&page=4&f:editor=Schweizerischer+Lehrerverein&lang=de",
+      "period": "Discovered as a linked public archive/document from 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Schweizerischer%20Lehrerverein&page=4"
+    },
+    {
+      "recordId": "src-273d67ad78b87bbb",
+      "sourceId": "src-273d67ad78b87bbb",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&page=4&f:editor=Schweizerischer+Lehrerverein&lang=fr",
+      "period": "Discovered as a linked public archive/document from 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Schweizerischer%20Lehrerverein&page=4"
+    },
+    {
+      "recordId": "src-48a8e4dacbc2d26f",
+      "sourceId": "src-48a8e4dacbc2d26f",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&page=4&f:editor=Schweizerischer+Lehrerverein&lang=en",
+      "period": "Discovered as a linked public archive/document from 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Schweizerischer%20Lehrerverein&page=4"
+    },
+    {
+      "recordId": "src-125b4ac91ad8c341",
+      "sourceId": "src-125b4ac91ad8c341",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": ". Buhe, Erholung, neue Kraft. Pension ab Fr. 7.—. Prospekte durch Fam. Dernngs. Tschiertschen ob Chur",
+      "url": "https://www.e-periodica.ch/view/slz-002/1933/78/761",
+      "period": "Discovered as a linked public archive/document from 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Schweizerischer%20Lehrerverein&page=4"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -145958,7 +146015,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T03:56:37.473Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T03:56:49.679Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
