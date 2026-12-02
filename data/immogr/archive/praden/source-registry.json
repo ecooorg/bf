@@ -3203,6 +3203,18 @@
       "lastCheckedAt": "2026-12-02T01:08:12.275Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-eb76958dc491dfbb",
+      "localityId": "praden",
+      "name": "Bl. 1032 : Diessenhofen (1957-2016)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991173040462505501/HierarchyTree?recordID=991173040462505501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:09:11.971Z",
+      "lastCheckedAt": "2026-12-02T01:09:11.971Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

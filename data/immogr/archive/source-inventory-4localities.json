@@ -25509,10 +25509,15 @@
       "title": "Bl. 1032 : Diessenhofen (1957-2016)",
       "url": "https://swisscollections.ch/Record/991173040462505501/HierarchyTree?recordID=991173040462505501",
       "period": "Discovered as a linked public archive/document from Arosa [1975?] 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&#039;56&quot; ; winkeltreue schiefachsige Zylinderproje",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991006041939705501?sid=268671152"
+      "discoveredFrom": "https://swisscollections.ch/Record/991006041939705501?sid=268671152",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:09:11.971Z",
+      "finalUrl": "https://swisscollections.ch/Record/991173040462505501/HierarchyTree?recordID=991173040462505501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:09:11.971Z"
     },
     {
       "recordId": "src-e6ef43cede7c1379",
@@ -76187,6 +76192,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991109376469705501/HierarchyTree?recordID=991109376469705501"
+    },
+    {
+      "recordId": "src-fa1fa5f5a4694f37",
+      "sourceId": "src-fa1fa5f5a4694f37",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Diessenhofen",
+      "url": "https://swisscollections.ch/Record/991173040462505501",
+      "period": "Discovered as a linked public archive/document from Bl. 1032 : Diessenhofen (1957-2016)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991173040462505501/HierarchyTree?recordID=991173040462505501"
+    },
+    {
+      "recordId": "src-ed1397c8386b2baa",
+      "sourceId": "src-ed1397c8386b2baa",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991173040462505501/https&",
+      "period": "Discovered as a linked public archive/document from Bl. 1032 : Diessenhofen (1957-2016)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991173040462505501/HierarchyTree?recordID=991173040462505501"
+    },
+    {
+      "recordId": "src-931da6ad10514008",
+      "sourceId": "src-931da6ad10514008",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991173040462505501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1032 : Diessenhofen (1957-2016)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991173040462505501/HierarchyTree?recordID=991173040462505501"
+    },
+    {
+      "recordId": "src-d7412af447a44b1d",
+      "sourceId": "src-d7412af447a44b1d",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bl. 1047, Ed. 1964 : Basel (1966)",
+      "url": "https://swisscollections.ch/Record/991135094199705501/HierarchyTree?recordID=991135094199705501",
+      "period": "Discovered as a linked public archive/document from Bl. 1032 : Diessenhofen (1957-2016)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991173040462505501/HierarchyTree?recordID=991173040462505501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -76207,7 +76264,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T01:09:02.074Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T01:09:11.971Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
