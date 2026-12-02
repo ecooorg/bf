@@ -3539,6 +3539,18 @@
       "lastCheckedAt": "2026-12-02T01:38:16.283Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c64bad4b2157d61a",
+      "localityId": "passugg",
+      "name": "Sozialwissenschaften 22",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:author=hotelleriesuisse",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:38:59.177Z",
+      "lastCheckedAt": "2026-12-02T01:38:59.177Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
