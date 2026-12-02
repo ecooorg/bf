@@ -2819,6 +2819,18 @@
       "lastCheckedAt": "2026-12-02T00:43:06.077Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-26ed1661fcbd683d",
+      "localityId": "praden",
+      "name": "Wayback Machine (Android)",
+      "canonicalUrl": "https://play.google.com/store/apps/details?id=com.internetarchive.waybackmachine",
+      "canonicalDomain": "play.google.com",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:43:47.071Z",
+      "lastCheckedAt": "2026-12-02T00:43:47.071Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
