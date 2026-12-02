@@ -5915,6 +5915,18 @@
       "lastCheckedAt": "2026-12-02T08:19:46.086Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-794626a2c7f42558",
+      "localityId": "chur",
+      "name": "Geschichte, Geografie 129",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:topic=history,%20geography&f:author=Faure,%20Charles",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:20:51.588Z",
+      "lastCheckedAt": "2026-12-02T08:20:51.588Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
