@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-02T10:35:03.459Z",
+  "updatedAt": "2026-12-02T10:38:45.000Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -106,9 +106,9 @@
       "id": "owner_supplied_public_exports",
       "label": "Owner-supplied permitted public-source exports",
       "priority": 5,
-      "status": "not_started",
-      "sourceCount": 0,
-      "documentCount": 0,
+      "status": "partially_collected",
+      "sourceCount": 2,
+      "documentCount": 2,
       "note": "None supplied."
     },
     {
@@ -314,7 +314,7 @@
     }
   ],
   "totals": {
-    "sources": 134,
+    "sources": 136,
     "documents": 120,
     "pages": 48,
     "entries": 237,
