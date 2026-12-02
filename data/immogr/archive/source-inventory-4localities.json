@@ -14219,6 +14219,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991060264509705501?sid=268739992"
+    },
+    {
+      "recordId": "src-bd602270213bb503",
+      "locality": "malans",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Malans: Unsere Missionsstationen",
+      "url": "https://www.e-periodica.ch/view/ims-004/1946/83/38",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Malans%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-39590c815ae349da",
+      "locality": "malans",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Malans: /view/ims-004/1946/83/83",
+      "url": "https://www.e-periodica.ch/view/ims-004/1946/83/83",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Malans%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2c0c1db15d3a6bd1",
+      "locality": "malans",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Malans: /view/ims-004/1946/83/84",
+      "url": "https://www.e-periodica.ch/view/ims-004/1946/83/84",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Malans%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-95b4907acf3d82c9",
+      "locality": "malans",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Malans: Wanderkarte Aelplibahn Malans U. Wülser ; Schweizerische Bankgesellschaft 1984 1 Karte 1:25 000 ; E 9°31'-E 9°46'/N 47°05'-N 46°58' Zürich, ZB, Kartensammlung , 16 Jh 48: 31",
+      "url": "https://swisscollections.ch/Record/991009568909705501?sid=268740802",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Malans%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c3e75c8ef93f11b7",
+      "locality": "malans",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Malans: [Teppichfabrik Malans AG] [Dokumentensammlung] 1972- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bd 271",
+      "url": "https://swisscollections.ch/Record/991011211649705501?sid=268740802",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Malans%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-efdfb7ba8890aaeb",
+      "locality": "malans",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Malans: [Älplibahn Malans Genossenschaft] [Dokumentensammlung] 1992-2007 Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 729",
+      "url": "https://swisscollections.ch/Record/991037196629705501?sid=268740802",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Malans%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15430,11 +15508,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T20:16:18.068Z",
-      "leadsAdded": 18,
+      "lastProbedAt": "2026-12-02T22:55:58.742Z",
+      "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
@@ -15443,17 +15521,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:16:18.068Z"
@@ -15939,7 +16013,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "maienfeld",
-  "lastDiscoveryAt": "2026-12-02T22:52:39.134Z",
+  "discoveryCursorLocality": "malans",
+  "lastDiscoveryAt": "2026-12-02T22:55:58.742Z",
   "propertyProcessingCursorLocality": "trin-mulin"
 }
