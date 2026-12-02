@@ -27887,10 +27887,15 @@
       "title": "Zeige 45 mehr",
       "url": "https://www.e-periodica.ch/search?q=passugg&expand=editor&page=9",
       "period": "Discovered as a linked public archive/document from 9",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&page=9"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&page=9",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T07:29:17.265Z",
+      "lastError": "SOURCE_HTTP_503",
+      "nextAttemptAt": "2026-12-02T07:34:17.670Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-358d59931aae9fc6",
@@ -200314,7 +200319,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T07:28:55.766Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T07:29:17.265Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
