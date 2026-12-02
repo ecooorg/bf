@@ -10669,11 +10669,17 @@
       "title": "SwissCollections record for Domat/Ems: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:12 500] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 26",
       "url": "https://swisscollections.ch/Record/991057426449705501?sid=268723518",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-c08bdb86aa3f1bf1",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:51:14.450Z",
+      "finalUrl": "https://swisscollections.ch/Record/991057426449705501?sid=268723518",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:51:14.450Z"
     },
     {
       "recordId": "src-fa5d466fbc7d2760",
@@ -12097,8 +12103,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T17:51:06.849Z",
+  "collectionCursorLocality": "domat-ems",
+  "lastCollectionAt": "2026-12-02T17:51:14.450Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

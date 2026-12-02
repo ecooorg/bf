@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-02T17:43:01.148Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c08bdb86aa3f1bf1",
+      "localityId": "domat-ems",
+      "name": "SwissCollections record for Domat/Ems: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:12 500] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 26",
+      "canonicalUrl": "https://swisscollections.ch/Record/991057426449705501?sid=268723518",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T17:51:14.450Z",
+      "lastCheckedAt": "2026-12-02T17:51:14.450Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
