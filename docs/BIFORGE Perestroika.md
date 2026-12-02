@@ -272,7 +272,7 @@ Also in Phase 0: open `<deployed URL>/health/runtime-config` in the tablet brows
 | `package.json`, lockfile root | `version` 127, `patch` 127.1 | Use `npm run version:sync` / `version:check` |
 | `CHANGELOG.md` | One combined change and technical/evidence record | Patch type, `user_value: NOT_RUN`; no per-step micro entries |
 
-**Explicitly not touched:** `server/`, `server.ts`, `src/`, `appBuilder/`, `migrations/`, prompts, model cascade, existing search tests, other workflows, dependencies, `docs/` structure other than the two files above.
+**Explicitly not touched:** `server/`, `server.ts`, `src/`, `appBuilder/`, `migrations/`, prompts, model cascade, existing search tests, other workflows, dependencies, `docs/` structure other than the single history file above.
 
 **Harness behaviour.**
 
