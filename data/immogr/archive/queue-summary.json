@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T18:08:49.174Z",
+  "generatedAt": "2026-12-02T18:09:00.268Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4941,9 +4941,9 @@
     },
     "maienfeld": {
       "queue": {
-        "total": 8,
-        "pending": 6,
-        "captured": 1,
+        "total": 4,
+        "pending": 1,
+        "captured": 2,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -4968,26 +4968,17 @@
           "other": 0,
           "total": 1
         },
-        "e_periodica_discovery": {
-          "pending": 3,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 3
-        },
         "swisscollections_bibliographic_discovery": {
-          "pending": 3,
-          "captured": 0,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 3
+          "total": 2
         }
       },
-      "documents": 1,
+      "documents": 2,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {
@@ -5100,8 +5091,8 @@
     },
     "malans": {
       "queue": {
-        "total": 9,
-        "pending": 6,
+        "total": 4,
+        "pending": 1,
         "captured": 2,
         "metadata_only": 0,
         "manual_review": 1,
@@ -5128,22 +5119,13 @@
           "total": 1
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 3,
+          "pending": 1,
           "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 4
-        },
-        "e_periodica_discovery": {
-          "pending": 3,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 3
+          "total": 2
         }
       },
       "documents": 2,
@@ -5259,8 +5241,8 @@
     },
     "mastrils": {
       "queue": {
-        "total": 6,
-        "pending": 5,
+        "total": 1,
+        "pending": 0,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 1,
@@ -5276,24 +5258,6 @@
           "error": 0,
           "other": 0,
           "total": 1
-        },
-        "e_periodica_discovery": {
-          "pending": 3,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 3
-        },
-        "swisscollections_bibliographic_discovery": {
-          "pending": 2,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 2
         }
       },
       "documents": 0,
