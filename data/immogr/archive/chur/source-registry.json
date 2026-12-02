@@ -4091,6 +4091,18 @@
       "lastCheckedAt": "2026-12-02T03:36:49.374Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-94fd591330dbf280",
+      "localityId": "chur",
+      "name": "20/1949 : Bern (1949)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991124800499705501/HierarchyTree?recordID=991124800499705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:37:40.776Z",
+      "lastCheckedAt": "2026-12-02T03:37:40.776Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
