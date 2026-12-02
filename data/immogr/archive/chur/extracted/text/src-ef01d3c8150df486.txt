@@ -1,0 +1,363 @@
+Rhein
+Plessur
+3
+6
+N33 N1 32
+5 4
+4
+2
+2
+13
+9
+9 3
+41
+41
+42
+182
+81
+N1
+41 42
+81 182
+25
+13
+23
+23
+25
+24
+23
+21
+22
+201 201
+N33
+N13 N32
+N30N30
+3
+3
+N32N30N3 N33N13
+N32
+N3
+18
+11
+11
+10
+12
+10 11 12
+511
+512
+Florentini
+Erlöserkirche
+Fortunastr. Scawoba
+Albula
+Hof
+Post-
+platz
+Fontana-
+platz
+Chur Altstadt
+Bodmer
+Post 1
+Schulhaus
+Quader
+Reichsgasse
+Quader-Center
+Tulpenweg
+Lacuna Wiesental
+Daleustr.
+Lachen
+Austrasse
+Kaserne/
+Kornquader
+Strassen-
+verkehrsamt
+Kalchbühl
+Plankis
+Sommerau
+Brambrüeschbahn/Stadthalle
+Obere Au P+R
+Obere
+Au
+Kreuzgasse
+Weinberg-
+str.
+Heilig-
+kreuz
+Weisstorkel
+Hof Masans
+Reichenau Adler
+Tamins, Oberdorf
+Tuma Platta
+Unterdorf
+Plaz
+Domat /Ems, Padrusa
+Bonaduz, Crusch
+Plarenga
+La Val
+Ardisla
+Crusch
+Calundis
+Rhäzüns, Dorfplatz
+Rhäzüns, Luftseilbahn LRF
+Oldtimer
+Zizers, Schule Feld
+Stutz
+Rathaus
+Zizers, Bild
+Castaletweg
+Schulhaus
+Igis,
+Rebhaldenweg
+Dorfplatz
+Kreuzwiese
+Igis, Gruobhof
+Landquart, Im Lux
+Landquart, Fabriken
+Landquart, Neuhof
+Forum im Ried
+Schulhaus Ried
+Ringstrasse
+Primarschule
+Post
+Landquart, Marktplatz
+Mastrils,Tardisbrücke
+Rösliplatz
+Höf
+Isla
+Tobel
+Birke
+Piz Alun
+Feld
+Mastrils, Tretsch
+Landquart,
+Bahnhof
+Landquart,
+Sonnmatt
+Landquart, Outlet Nord
+Heckenweg
+Lochertstr.
+Calunastr.
+Kreuzspital
+Fontanaspital
+Ruchenbergstr.
+Prasserieweg
+Arlibonstr.
+Fondeiweg
+Fürstenwald
+Fürstenwaldstr.
+Tellostr.
+Sonnen-
+bergstr.
+Splügenstr.
+Berggasse Meierweg
+Plantaweg
+Kantonsspital
+Waldhaus
+Seniorenzentrum
+Cadonau
+Cadonaustr.
+Platz
+Lätsch
+Büel
+Says,
+Obersays
+Says,
+Valtanna
+Bürgerheim
+Rabiosabrücke
+Sassal
+Meiersboden
+Plessurfall
+Krematorium
+Maladers,
+alte Post
+Chis-
+gruob
+Tumma
+Maladers,
+Brandacker
+Maladers, Dorf
+Schule
+Sax
+St. Antönier-
+rank
+Araschger-
+rank
+Chur,
+Vorder Araschgen
+Chur,
+Hinter Araschgen
+Passugg, Brugg
+Chur,
+Städeli
+Sandstr.
+Alexanderplatz
+Turnhalle Sand
+Altes
+Gaswerk
+Calanda
+Felsberg
+Chur
+West
+Chur
+Schöneggstr.
+Brugg
+Underchrüzli
+Post
+Kirchenstutz
+Ringelweg
+Felsberg,
+Rjterstutz /Aeuli
+Bahnhofstr.
+Malteser
+Rätusstr.
+Eulengut
+Böschenstr.
+Bondastr.
+Alte Post
+Oberdorf
+Schönmattweg
+Rigahaus
+Kleinwaldegg
+Sardona
+Güterstr.
+Ringstr. FHGR
+Sägenstr.
+Grischunaweg FHGR
+Salvatoren-
+str.
+Boletta
+Gross-
+bruggerweg
+Amsel-
+weg
+Gewerbliche
+Berufsschule
+Chur
+Wiesental
+Giacomettistr.
+Haldenstein,
+Usserdorfstr.
+Stelleweg
+Hanfländer
+Untervaz, Dorf
+Giesacker
+Zizers,Tennishalle
+Untervaz,
+Holcim
+Gaidla
+Kirchgasse
+Untervaz-Trimmis
+Zizers
+Igis
+Landquart
+Ried
+Landquart
+Haldenstein
+Gargällis
+Untervaz,Bahnhof
+Saliet
+Trimmis, Churweg
+Chur, Halbmil
+Dorf
+Schulhaus
+Haldenstein,
+Rheinbrücke
+Chur,
+Geissweid
+Felsberg,
+Abzw.
+Domat /Ems,
+Abzw.
+Felsberg
+Post
+Domat/Ems
+Domat/Ems Werk
+Reichenau-Tamins
+Rhäzüns
+Bonaduz
+Industriestr.
+Planaterrastr.
+City
+West
+Rossboden
+Medienhaus/Rossboden
+Benerpark
+Postautostation
+Quaderwiese
+Bonaduz, Isla
+Bongert
+Rhäzüns, Bahnhof
+Crusch West
+Neubruchstr.
+Turner-
+wiese
+Bahnhofplatz
+Rheinfels
+Kleinbruggen
+Bad Ragaz
+Sargans/Gams
+Bad Ragaz
+Davos
+Maienfeld
+Peist
+Tschiertschen Arosa
+Lenzerheide
+Thusis
+Sommeraustr.
+Rossboden
+Medien-
+haus
+Trimmis, Alt Strass
+Cholplatz-
+weg
+Tamins,
+Unterdorf
+Chemie
+Domat/Ems, Parc industrial
+Reichenau-Tamins, Bahnhof
+Flims/
+Laax
+Sargans/Zürich
+Brambrüeschbahn
+Luftseilbahn Rhäzüns – Feldis
+170
+170
+160
+120
+130
+140
+150
+150
+150
+Zonenplan Transreno
+TransReno
+www.transreno.ch
+info@transreno.ch
+Gültig ab 10.12.2023 bis auf Weiteres
+Austrasse–Stelleweg–Haldenstein3
+Austrasse –Trimmis–Untervaz3
+Bahnhofplatz–Trimmis, Cholplatzweg3
+Obere Au–Kleinwaldegg2
+Obere Au–Fürstenwald2
+Austrasse–Seniorenzentrum Cadonau4
+Bahnhofplatz–Lachen5
+Bahnhofplatz–City West6
+Bahnhofplatz–Meiersboden9
+Bahnlinien ( RhB und SBB)
+Bahn ausserhalb Geltungsbereich
+Chur Bus
+Fussweg gemäss Fahrplan
+Busse ausserhalb Geltungsbereich
+Zonennummern120–170
+Nachtbusse ausserhalb Geltungsbereich
+Nacht- und Bahnersatzbusse N 32
+PostAuto-Linien 41 81 182 201
+511 512
+4213 23 2421 25
+9 Stadtgebiet Chur
+Geltungsbereich City-Ticket /Gästekarte Chur150
+Domat /Ems, Chemie – Parc industrial–
+Tamins, Oberdorf –Rhäzüns, Luftseilbahn LRF
+18
+Bahnhofplatz–Domat/Ems, Chemie –Tamins, Unterdorf10
+Bahnhofplatz–Plankis–Felsberg11
+Bahnhofplatz–Domat/Ems, Crusch12
