@@ -76766,10 +76766,14 @@
       "title": "Wikipedia: Liste der RISM-Bibliothekssigel",
       "url": "https://de.wikipedia.org/wiki/Liste_der_RISM-Bibliothekssigel",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Chur+Graub%C3%BCnden+history&srnamespace=0&srlimit=20&format=json&sroffset=40&continue=-%7C%7C"
+      "discoveredFrom": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Chur+Graub%C3%BCnden+history&srnamespace=0&srlimit=20&format=json&sroffset=40&continue=-%7C%7C",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T04:27:45.680Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-53e2b6035c25b630",
@@ -155206,7 +155210,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T04:27:32.974Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T04:27:45.680Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
