@@ -1931,6 +1931,18 @@
       "lastCheckedAt": "2026-12-02T00:26:38.072Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-25ba3fb2e4698266",
+      "localityId": "chur",
+      "name": "7 Erziehung, Kultur",
+      "canonicalUrl": "https://www.chur.ch/index.php/erziehung",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:27:18.972Z",
+      "lastCheckedAt": "2026-12-02T00:27:18.972Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
