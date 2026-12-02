@@ -5623,6 +5623,18 @@
       "lastCheckedAt": "2026-12-02T03:02:38.584Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-255881246933a0e9",
+      "localityId": "tschiertschen",
+      "name": "Quellen und Forschungen zur Bündner Geschichte 9",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:journal=qbg-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T03:03:34.481Z",
+      "lastCheckedAt": "2026-12-02T03:03:34.481Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
