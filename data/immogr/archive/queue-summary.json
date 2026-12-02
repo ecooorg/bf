@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T11:00:05.022Z",
+  "generatedAt": "2026-12-02T11:00:39.133Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -968,7 +968,7 @@
         },
         "2008": {
           "sourcePeriodClaims": 1,
-          "publishedDocuments": 1,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2009": {
@@ -978,7 +978,7 @@
         },
         "2010": {
           "sourcePeriodClaims": 1,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2011": {
@@ -988,12 +988,12 @@
         },
         "2012": {
           "sourcePeriodClaims": 1,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2013": {
           "sourcePeriodClaims": 9,
-          "publishedDocuments": 2,
+          "publishedDocuments": 3,
           "propertyCandidates": 0
         },
         "2014": {
@@ -1279,7 +1279,7 @@
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 3,
           "propertyCandidates": 0
         },
         "2007": {
@@ -1329,7 +1329,7 @@
         },
         "2016": {
           "sourcePeriodClaims": 2,
-          "publishedDocuments": 1,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2017": {
@@ -1339,17 +1339,17 @@
         },
         "2018": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 1,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2019": {
           "sourcePeriodClaims": 2,
-          "publishedDocuments": 2,
+          "publishedDocuments": 3,
           "propertyCandidates": 0
         },
         "2020": {
           "sourcePeriodClaims": 2,
-          "publishedDocuments": 1,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2021": {
