@@ -41115,10 +41115,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/search?f:topic=sciences&lang=en&q=tschiertschen",
       "period": "Discovered as a linked public archive/document from Naturwissenschaften 144",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=sciences"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=sciences",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T05:58:51.105Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=sciences",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T05:58:51.105Z"
     },
     {
       "recordId": "src-790e1e2f9f2604aa",
@@ -181277,7 +181282,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T05:58:37.103Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T05:58:51.105Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
