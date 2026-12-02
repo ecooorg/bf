@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T16:45:08.708Z",
+  "generatedAt": "2026-12-02T16:45:18.706Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1845,8 +1845,8 @@
     },
     "igis": {
       "queue": {
-        "total": 8,
-        "pending": 7,
+        "total": 2,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 1,
@@ -1862,24 +1862,6 @@
           "error": 0,
           "other": 0,
           "total": 1
-        },
-        "e_periodica_discovery": {
-          "pending": 3,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 3
-        },
-        "swisscollections_bibliographic_discovery": {
-          "pending": 3,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 3
         },
         "internet_archive_discovery": {
           "pending": 1,
@@ -2004,8 +1986,8 @@
     },
     "landquart": {
       "queue": {
-        "total": 9,
-        "pending": 8,
+        "total": 5,
+        "pending": 4,
         "captured": 1,
         "metadata_only": 0,
         "manual_review": 0,
@@ -2032,22 +2014,22 @@
           "total": 1
         },
         "e_periodica_discovery": {
-          "pending": 3,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 3
+          "total": 1
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 3,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 3
+          "total": 1
         },
         "internet_archive_discovery": {
           "pending": 1,
@@ -2172,8 +2154,8 @@
     },
     "maladers": {
       "queue": {
-        "total": 7,
-        "pending": 6,
+        "total": 3,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 1,
@@ -2190,23 +2172,14 @@
           "other": 0,
           "total": 1
         },
-        "e_periodica_discovery": {
-          "pending": 3,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 3
-        },
         "swisscollections_bibliographic_discovery": {
-          "pending": 3,
+          "pending": 2,
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 3
+          "total": 2
         }
       },
       "documents": 0,
@@ -3979,8 +3952,8 @@
     "flasch": {
       "queue": {
         "total": 2,
-        "pending": 2,
-        "captured": 0,
+        "pending": 1,
+        "captured": 1,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
@@ -3988,8 +3961,8 @@
       },
       "byFamily": {
         "municipal_and_tourism_archives": {
-          "pending": 1,
-          "captured": 0,
+          "pending": 0,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -4006,7 +3979,7 @@
           "total": 1
         }
       },
-      "documents": 0,
+      "documents": 1,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {

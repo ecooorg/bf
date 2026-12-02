@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-f1ef499b4574f8bc",
+      "localityId": "flasch",
+      "name": "Official municipality portal: Fläsch",
+      "canonicalUrl": "https://www.flaesch.ch/",
+      "canonicalDomain": "www.flaesch.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:45:18.706Z",
+      "lastCheckedAt": "2026-12-02T16:45:18.706Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
