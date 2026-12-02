@@ -18,7 +18,7 @@ export function auditArchive(repoRoot=root){
  const summary=[];
  const manualUploadCounts={};
  const manualDir=path.join(archive,'manual_uploads');
- const manualFiles=fs.existsSync(manualDir)?fs.readdirSync(manualDir).filter(name=>/\.pdf$/i.test(name)):[];
+ const manualFiles=fs.existsSync(manualDir)?fs.readdirSync(manualDir).filter(name=>name.toLowerCase().endsWith('.pdf')):[];
  const normalizeTokenText=value=>' '+String(value||'').toLowerCase().replaceAll('ä','a').replaceAll('ö','o').replaceAll('ü','u').replaceAll('é','e').replaceAll('è','e').replaceAll('ê','e').replaceAll('ô','o').replaceAll('à','a').replaceAll('ç','c').replace(/[^a-z0-9]+/g,' ').trim()+' ';
  for(const loc of targets){
   const aliases=[loc.id,loc.canonicalName,...(loc.aliases||[])].filter(Boolean).map(normalizeTokenText);
