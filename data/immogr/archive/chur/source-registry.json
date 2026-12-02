@@ -6587,6 +6587,18 @@
       "lastCheckedAt": "2026-12-02T09:40:01.128Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0635f0a5b78c9e8e",
+      "localityId": "chur",
+      "name": "English",
+      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Verlags-AG+der+akademischen+technischen+Vereine&lang=en&q=chur",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:41:24.026Z",
+      "lastCheckedAt": "2026-12-02T09:41:24.026Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

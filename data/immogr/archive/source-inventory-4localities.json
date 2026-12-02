@@ -94493,10 +94493,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/search?f:editor=Verlags-AG+der+akademischen+technischen+Vereine&lang=en&q=chur",
       "period": "Discovered as a linked public archive/document from Verlags-AG der akademischen technischen Vereine 12’427",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:editor=Verlags-AG%20der%20akademischen%20technischen%20Vereine"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:editor=Verlags-AG%20der%20akademischen%20technischen%20Vereine",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:41:24.026Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:editor=Verlags-AG%20der%20akademischen%20technischen%20Vereine",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:41:24.026Z"
     },
     {
       "recordId": "src-f5a0257a16cf191c",
@@ -225635,7 +225640,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T09:40:53.824Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T09:41:24.026Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
