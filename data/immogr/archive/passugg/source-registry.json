@@ -5531,6 +5531,18 @@
       "lastCheckedAt": "2026-12-02T04:23:13.776Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7a35f6d6d3b6d376",
+      "localityId": "passugg",
+      "name": "Schweizerische Bauzeitung 26",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:journal=sbz-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:26:35.177Z",
+      "lastCheckedAt": "2026-12-02T04:26:35.177Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
