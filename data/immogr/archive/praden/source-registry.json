@@ -6587,6 +6587,18 @@
       "lastCheckedAt": "2026-12-02T10:11:18.287Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-638ca3d710c5886f",
+      "localityId": "praden",
+      "name": "Zeitschrift Annalas da la Societad Retorumantscha",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/ann-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:13:51.363Z",
+      "lastCheckedAt": "2026-12-02T10:13:51.363Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

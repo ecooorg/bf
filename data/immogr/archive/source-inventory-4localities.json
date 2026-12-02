@@ -6598,10 +6598,15 @@
       "title": "Zeitschrift Annalas da la Societad Retorumantscha",
       "url": "https://www.e-periodica.ch/journals/ann-001",
       "period": "Discovered as a linked public archive/document from Imboden Scanvetg Schanfigg Plür Plurs&#x2F;Piuro Scharons Scharans Prada Praden Sched Scheid Pralung Langwies",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/view/ann-001/2000/113/331"
+      "discoveredFrom": "https://www.e-periodica.ch/view/ann-001/2000/113/331",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:13:51.363Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/ann-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:13:51.363Z"
     },
     {
       "recordId": "src-f154e99944fc852b",
@@ -7649,7 +7654,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T10:12:45.424Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T10:13:51.363Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
