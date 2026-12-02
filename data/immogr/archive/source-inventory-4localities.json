@@ -13106,6 +13106,97 @@
       "finalUrl": "https://swisscollections.ch/Record/991112841319705501?sid=268732633",
       "captureReason": null,
       "capturedAt": "2026-12-02T19:59:29.263Z"
+    },
+    {
+      "recordId": "src-787e8ac022add974",
+      "locality": "laax",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Laax: Die Sammlung in den Pfarreien",
+      "url": "https://www.e-periodica.ch/view/ims-005/1951/88/84",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Laax%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d82cb5633befbf9b",
+      "locality": "laax",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Laax: /view/ims-005/1951/88/85",
+      "url": "https://www.e-periodica.ch/view/ims-005/1951/88/85",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Laax%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c8343e412f866c67",
+      "locality": "laax",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Laax: /view/ims-005/1951/88/104",
+      "url": "https://www.e-periodica.ch/view/ims-005/1951/88/104",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Laax%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-87a11fa459f1f45a",
+      "locality": "laax",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Laax: Laax : Gemeindeplan 1:5000 = plan communal Kartogr. Bearbeitung und Druck: Orell Füssli Graphische Betriebe AG Zürich [1987] 1 Plan 1:5 000 ; E 9°14'-E 9°16'/N 46°49'-N 46°47' Zürich, ZB, Kartensammlung , 16 Jh 08: 42",
+      "url": "https://swisscollections.ch/Record/991135109759705501?sid=268732936",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Laax%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-36b9fe7ad4f057bf",
+      "locality": "laax",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Laax: Flims, Laax, Falera Graubünden Ferien 2026 1 Vogelschaukarte nicht massstabsgetreu ; E 9°08'-E 9°27'/N 46°54'-N 46°44' Zürich, ZB, Kartensammlung , 16 Jh 49: 94",
+      "url": "https://swisscollections.ch/Record/991173081939905501?sid=268732936",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Laax%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-7fcac4b0a9c56cb6",
+      "locality": "laax",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Laax: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
+      "url": "https://swisscollections.ch/Record/991060264509705501?sid=268732936",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Laax%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d5a4199f7cea48d3",
+      "locality": "laax",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Laax: Reuters - WATCH: Olympic champion Chloe Kim soared to the halfpipe win at the World Cup event in Laax, Switzerland after a two-year absence",
+      "url": "https://archive.org/details/twitter-1355897375471136772",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Laax%22%20OR%20description%3A%22Laax%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14297,14 +14388,14 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T18:04:44.855Z",
-      "leadsAdded": 13,
+      "lastProbedAt": "2026-12-02T20:02:11.409Z",
+      "leadsAdded": 20,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
-        "swisscollections": "error:fetch failed",
-        "internet_archive": "no_local_matches",
+        "swisscollections": "leads_added",
+        "internet_archive": "leads_added",
         "openalex": "http_429"
       },
       "lastStatus": "leads_added",
@@ -14314,19 +14405,16 @@
           "error:The operation was aborted due to timeout"
         ],
         [
-          "swisscollections",
-          "error:fetch failed"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T20:02:11.409Z"
     },
     {
       "locality": "lenzerheide",
@@ -14918,7 +15006,7 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "jenins",
-  "lastDiscoveryAt": "2026-12-02T19:59:15.081Z",
+  "discoveryCursorLocality": "laax",
+  "lastDiscoveryAt": "2026-12-02T20:02:11.409Z",
   "propertyProcessingCursorLocality": "churwalden"
 }

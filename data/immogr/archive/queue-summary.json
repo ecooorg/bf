@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T19:59:35.465Z",
+  "generatedAt": "2026-12-02T20:02:11.409Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4641,8 +4641,8 @@
     },
     "laax": {
       "queue": {
-        "total": 8,
-        "pending": 0,
+        "total": 15,
+        "pending": 7,
         "captured": 7,
         "metadata_only": 0,
         "manual_review": 1,
@@ -4669,22 +4669,22 @@
           "total": 1
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 2,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 2
+          "total": 5
         },
         "internet_archive_discovery": {
-          "pending": 0,
+          "pending": 1,
           "captured": 3,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 3
+          "total": 4
         },
         "openalex_discovery": {
           "pending": 0,
@@ -4694,6 +4694,15 @@
           "error": 0,
           "other": 0,
           "total": 1
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 7,
