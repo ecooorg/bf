@@ -1,0 +1,193 @@
+Diessenhofen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Diessenhofen 
+
+ Diessenhofen
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Diessenhofen / Wabern , [1975] 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1032 Ed 1972 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991101316699705501 
+
+ 005 
+ 20260706172144.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 030929s1975 sz | | ger 
+
+ 019 
+
+ |a  Erscheinungsjahr nach Schweizer Buch (1975) Nr. 5647 
+ |5  NEBIS/ZBZ 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0083811 
+ |e  E0085220 
+ |f  N0474516 
+ |g  N0473838 
+
+ 035 
+
+ |a  (swissbib)161419976-41slsp_network 
+
+ 035 
+
+ |a  161419976 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)004950873EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991101316699705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990049508730205508 
+ |9  (41SLSP_UZB)990049508730205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Diessenhofen 
+
+ 250 
+
+ |a  Gesamtnachführung 1972 
+
+ 255 
+
+ |a  1:25 000 
+ |b  winkeltreue schiefachsige Zylinderprojektion 
+ |c  E 8°38'11"-E 8°52'20"/N 47°45'16"-N 47°38'38" 
+
+ 264 
+
+ 1 
+
+ |a  Wabern 
+ |b  Eidg. Landestopographie 
+ |c  [1975] 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  48 x 70 cm, gef. 19 x 13 cm 
+
+ 490 
+ 1 
+
+ |a  Landeskarte der Schweiz 1:25 000 
+ |v  Bl. 1032, Ed. 1972 
+
+ 595 
+
+ |d  690 000 
+ |e  707 500 
+ |f  290 000 
+ |g  278 000 
+
+ 650 
+
+ 7 
+
+ |a  BASADINGEN-SCHLATTINGEN (KANTON THURGAU) 
+ |9  ger 
+ |0  (ETHUDK)000037655 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  DIESSENHOFEN (KANTON THURGAU) 
+ |9  ger 
+ |0  (ETHUDK)000005420 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  FEUERTHALEN (KANTON ZÜRICH) 
