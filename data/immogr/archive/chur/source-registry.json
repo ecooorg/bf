@@ -1571,6 +1571,18 @@
       "lastCheckedAt": "2026-12-01T23:58:48.980Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3e1d2310c143e977",
+      "localityId": "chur",
+      "name": "Behörden und Kommissionen",
+      "canonicalUrl": "https://www.chur.ch/index.php/verwaltungskommissionen",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:00:01.880Z",
+      "lastCheckedAt": "2026-12-02T00:00:01.880Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -7221,10 +7221,15 @@
       "title": "Behörden und Kommissionen",
       "url": "https://www.chur.ch/index.php/verwaltungskommissionen",
       "period": "Discovered as a linked public archive/document from Archiv News",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/neuigkeitenarchiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/neuigkeitenarchiv",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:00:01.880Z",
+      "finalUrl": "https://www.chur.ch/index.php/verwaltungskommissionen",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:00:01.880Z"
     },
     {
       "recordId": "src-d3cfbf0c711ca18f",
@@ -60057,7 +60062,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-01T23:59:53.072Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:00:01.880Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
