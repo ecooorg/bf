@@ -507,7 +507,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
     // Restrict contact/address extraction to this listing, stopping before the next accommodation entry.
     const titleOffset=quote.toLowerCase().indexOf(title.toLowerCase());
     const afterTitle=titleOffset>=0?quote.slice(titleOffset+title.length):quote;
-    const boundaryPattern=/(?:^|[—–;|]\s*)(?:hotels?|pension|gasthof|gasthaus|hostel|restaurant|café|bar|ferienwohnung|ferienhaus|chalet|studio|apartment|appartement|walserhaus)\s+[A-ZÄÖÜ]/gi;
+    const boundaryPattern=/(?:^|[—–;|]\s*)(?:hotels?\\s+in|hotel|pension|gasthof|gasthaus|hostel|restaurant|café|bar|ferienwohnung|ferienhaus|chalet|studio|apartment|appartement|walserhaus)\s+[A-ZÄÖÜ]/gi;
     let nextListing:RegExpExecArray|null=null;
     let boundaryMatch:RegExpExecArray|null;
     while((boundaryMatch=boundaryPattern.exec(afterTitle))!==null){
