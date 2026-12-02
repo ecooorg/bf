@@ -81514,13 +81514,12 @@
       "url": "https://commons.wikimedia.org/wiki/File:The_neume_(IA_neume1924newe).pdf",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Public domain",
       "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-02T05:31:57.672Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-02T05:42:48.101Z",
       "lastError": "Invalid PDF structure.",
-      "nextAttemptAt": "2026-12-02T05:41:58.474Z",
       "failureClass": "transient"
     },
     {
@@ -175984,7 +175983,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T05:42:33.410Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T05:42:48.101Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
