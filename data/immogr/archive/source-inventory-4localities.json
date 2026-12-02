@@ -10669,17 +10669,11 @@
       "title": "SwissCollections record for Domat/Ems: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:12 500] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 26",
       "url": "https://swisscollections.ch/Record/991057426449705501?sid=268723518",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record",
-      "sourceId": "src-c08bdb86aa3f1bf1",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-02T17:51:14.450Z",
-      "finalUrl": "https://swisscollections.ch/Record/991057426449705501?sid=268723518",
-      "captureReason": null,
-      "capturedAt": "2026-12-02T17:51:14.450Z"
+      "sourceType": "public_catalogue_record"
     },
     {
       "recordId": "src-fa5d466fbc7d2760",
@@ -10889,6 +10883,19 @@
       "finalUrl": "https://swisscollections.ch/Record/991147805959705501?sid=268724192",
       "captureReason": null,
       "capturedAt": "2026-12-02T17:46:42.747Z"
+    },
+    {
+      "recordId": "src-121715e6db44d0e4",
+      "locality": "trin",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Trin: VOA [Voice of America] Africa : August 19, 2019 03:00PM-04:00PM EDT",
+      "url": "https://archive.org/details/VOA_Africa_20190819_190000",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Trin%22%20OR%20description%3A%22Trin%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
     },
     {
       "recordId": "src-1d233f13c03feb1b",
@@ -11220,17 +11227,11 @@
       "title": "SwissCollections record for Laax: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
       "url": "https://swisscollections.ch/Record/991060264509705501?sid=268725122",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Laax%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record",
-      "sourceId": "src-86a14d3f022cb4a6",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-02T17:50:56.354Z",
-      "finalUrl": "https://swisscollections.ch/Record/991060264509705501?sid=268725122",
-      "captureReason": null,
-      "capturedAt": "2026-12-02T17:50:56.354Z"
+      "sourceType": "public_catalogue_record"
     },
     {
       "recordId": "src-bef52eda924c12b5",
@@ -11633,17 +11634,11 @@
       "title": "Internet Archive record for Thusis: Thusis Switzerland Tourist Information",
       "url": "https://archive.org/details/thusis-switzerland-tourist-information",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Thusis%22%20OR%20description%3A%22Thusis%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record",
-      "sourceId": "src-a4c6696bc4bb0d3d",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-02T17:51:00.850Z",
-      "finalUrl": "https://archive.org/details/thusis-switzerland-tourist-information",
-      "captureReason": null,
-      "capturedAt": "2026-12-02T17:51:00.850Z"
+      "sourceType": "public_archive_catalogue_record"
     },
     {
       "recordId": "src-60509ccc106e84e9",
@@ -11785,17 +11780,11 @@
       "title": "Internet Archive record for Chur: H.R. Giger Biomechanical Repository of Shadows",
       "url": "https://archive.org/details/HansRuediGiger-Biomechanical-Repository",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record",
-      "sourceId": "src-dce6a9035f0374c7",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-02T17:51:06.849Z",
-      "finalUrl": "https://archive.org/details/HansRuediGiger-Biomechanical-Repository",
-      "captureReason": null,
-      "capturedAt": "2026-12-02T17:51:06.849Z"
+      "sourceType": "public_archive_catalogue_record"
     },
     {
       "recordId": "src-fa1d1cdff5f67c88",
@@ -11982,17 +11971,11 @@
       "title": "SwissCollections record for Reichenau: Prospekt, nach welchem die Herrschaft von Reichenau und Damins schon seit dem 2ten Aprill des Jahrs 1793 eine Erziehungs- und Schul-Anstalt in ihrem Schlosse Reichenau, in der Republik Graubünden eröfnet ... hat [1795?] [Erscheinungsort nicht ermittelbar] : [Verlag nicht ermittelbar] Basel, Universitätsbibliothek , UBH Falk 2949:10",
       "url": "https://swisscollections.ch/Record/991095237759705501?sid=268727248",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Reichenau%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record",
-      "sourceId": "src-38ff0516817bddba",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-02T17:50:35.347Z",
-      "finalUrl": "https://swisscollections.ch/Record/991095237759705501?sid=268727248",
-      "captureReason": null,
-      "capturedAt": "2026-12-02T17:50:35.347Z"
+      "sourceType": "public_catalogue_record"
     },
     {
       "recordId": "src-3818a2fae03cf73d",
@@ -12025,57 +12008,6 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
       "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-2d869eca67c516b7",
-      "locality": "trin-digg",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Trin Digg: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
-      "url": "https://swisscollections.ch/Record/991060264509705501?sid=268727770",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Digg%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record",
-      "sourceId": "src-2d869eca67c516b7",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-02T17:50:46.452Z",
-      "finalUrl": "https://swisscollections.ch/Record/991060264509705501?sid=268727770",
-      "captureReason": null,
-      "capturedAt": "2026-12-02T17:50:46.452Z"
-    },
-    {
-      "recordId": "src-a1104be222275022",
-      "locality": "trin-mulin",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Trin Mulin: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
-      "url": "https://swisscollections.ch/Record/991060264509705501?sid=268727771",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Mulin%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record",
-      "sourceId": "src-a1104be222275022",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-02T17:50:50.950Z",
-      "finalUrl": "https://swisscollections.ch/Record/991060264509705501?sid=268727771",
-      "captureReason": null,
-      "capturedAt": "2026-12-02T17:50:50.950Z"
-    },
-    {
-      "recordId": "src-dc4427b197e6a489",
-      "locality": "trin-mulin",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Trin Mulin: Position de Trins entre Reichnau & Ilans dans la vallée du Rhin antérieur dans le canton des Grisons 1832 1 Manuskriptplan Kein Massstab angegeben ; E 9°17'-E 9°21'44\"/N 46°50'53\"-N 46°48'06\" Basel, Universitätsbibliothek , UBH Kartenslg Schw D 35b",
-      "url": "https://swisscollections.ch/Record/991098050309705501?sid=268727771",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Mulin%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12103,8 +12035,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "domat-ems",
-  "lastCollectionAt": "2026-12-02T17:51:14.450Z",
+  "collectionCursorLocality": "maladers",
+  "lastCollectionAt": "2026-12-02T17:47:23.356Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
@@ -12781,29 +12713,25 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:50:30.949Z",
-      "leadsAdded": 8,
+      "lastProbedAt": "2026-12-02T16:53:33.168Z",
+      "leadsAdded": 4,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_results"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
-        ],
-        [
-          "openalex",
-          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -12820,29 +12748,25 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:50:30.949Z",
-      "leadsAdded": 10,
+      "lastProbedAt": "2026-12-02T16:53:33.168Z",
+      "leadsAdded": 5,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_results"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
-        ],
-        [
-          "openalex",
-          "http_429"
+          "error:The operation was aborted due to timeout"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -12894,29 +12818,25 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:50:30.949Z",
-      "leadsAdded": 12,
+      "lastProbedAt": "2026-12-02T16:53:33.168Z",
+      "leadsAdded": 6,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_local_matches"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
-        ],
-        [
-          "openalex",
-          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -13712,6 +13632,6 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "untervaz",
-  "lastDiscoveryAt": "2026-12-02T17:50:30.949Z"
+  "discoveryCursorLocality": "trin",
+  "lastDiscoveryAt": "2026-12-02T17:46:32.849Z"
 }
