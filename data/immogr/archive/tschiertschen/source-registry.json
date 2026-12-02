@@ -4423,6 +4423,18 @@
       "lastCheckedAt": "2026-12-02T01:33:45.872Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-46d43b1cd7d461ae",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1035, Ed. 1979 : Friedrichshafen (1979)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991082341669705501/HierarchyTree?recordID=991082341669705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:34:30.871Z",
+      "lastCheckedAt": "2026-12-02T01:34:30.871Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
