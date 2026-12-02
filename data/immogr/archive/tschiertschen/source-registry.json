@@ -3823,6 +3823,18 @@
       "lastCheckedAt": "2026-12-02T00:55:29.872Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4f72222798bfab32",
+      "localityId": "tschiertschen",
+      "name": "14 : Ascona: Kurhaus Collinetta (1944)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522955605501/HierarchyTree?recordID=991170522955605501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:56:12.378Z",
+      "lastCheckedAt": "2026-12-02T00:56:12.378Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
