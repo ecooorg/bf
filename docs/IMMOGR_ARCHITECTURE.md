@@ -6,7 +6,7 @@
 
 `locality profile → approved source families → relevance-gated source queue → document/page capture → catalogue-entry extraction → independent residential-unit candidates → property/owner resolution → evidence-backed register`.
 
-ImmoGR is a historical-first, direct-to-owner prospect research system. The user-facing button searches only the selected locality archive in GitHub `main`; source collection is a separate scheduled workflow.
+ImmoGR is a historical-first, direct-to-owner prospect research system. The user-facing view loads saved cards immediately when a locality is selected, merging the selected locality's durable saved-run register with its canonical GitHub archive property records. The **New search** action re-reads that locality archive; it does not launch external discovery. Source collection and property extraction remain separate scheduled workflows.
 
 ## 2. Target components
 
@@ -40,7 +40,7 @@ Use lawful public retrieval only. Respect robots, authentication, paywalls, CAPT
 
 | Capability | Status | Evidence / boundary |
 |---|---|---|
-| Locality-only archive search | IMPLEMENTED | The ImmoGR search endpoint reads the selected checked-in locality archive; no external-search fallback. |
+| Saved-card-first locality view | IMPLEMENTED | Selecting a locality immediately loads and displays its cached saved cards; the API merges legacy durable saved-run cards with canonical `properties.jsonl` records without duplicating matching source URLs. No external-search fallback. |
 | 45 locality profiles | IMPLEMENTED | The locality index contains the four calibration localities plus 41 additional targets; every target has a dedicated archive workspace. |
 | Scheduled source collection | IMPLEMENTED / PARTIAL | Render service `immogr` runs the resumable collector and persists state to `main`. Coverage and source-family completeness are not yet achieved. |
 | Admission/relevance filtering | IMPLEMENTED | Whole-phrase locality signal, date-window checks, junk-title and search-index rejection run before queue admission; current-tourism links are restricted to accommodation-related sources; non-accommodation tourism pages and IIIF stubs are excluded; captured content is checked before archiving. |
@@ -48,7 +48,7 @@ Use lawful public retrieval only. Respect robots, authentication, paywalls, CAPT
 | Concurrent GitHub persistence | IMPLEMENTED / PARTIAL | Non-force `main` updates, bounded fast-forward conflict retry and batch continuation after source errors are covered by regression tests. A transient GitHub 403 has been observed and must remain monitored. |
 | Automated text/PDF extraction | IMPLEMENTED / PARTIAL | Public text and text-layer PDFs are extracted up to 100,000 characters (owner PDFs: 1,500,000). The former 2,000-character local cap is absent. E-Periodica navigation-only shells are not treated as full text; IIIF canvases are image references, not OCR. Image-only PDFs still require manual review or OCR. |
 | Owner-supplied PDF intake | IMPLEMENTED | Files in `data/immogr/archive/manual_uploads/` are routed by locality filename aliases, checksummed and text-extracted up to 1,500,000 characters. The original-binary rights gate remains separate. |
-| Catalogue entry parser | IMPLEMENTED / PARTIAL | Numbered and unnumbered residential entries from historical/current tourism catalogues and owner-supplied PDFs can become evidence-linked `needs_review` candidates. Hotel/group rooms are excluded; locality-specific entries in regional guides must carry locality/postcode evidence. |
+| Catalogue and historic-archive entry parser | IMPLEMENTED / PARTIAL | Numbered and unnumbered residential entries from historical/current tourism catalogues, newspapers/classifieds, Wayback, E-Periodica, SwissCollections and owner-supplied PDFs can become evidence-linked `needs_review` candidates. Hotel/group rooms are excluded; locality-specific entries in regional guides must carry locality/postcode evidence. |
 | Candidate property records | IMPLEMENTED / PARTIAL | 40 evidence-linked records in the latest snapshot: Tschiertschen 32, Praden 3, Chur 5, Passugg 0. The eight Praden/Chur additions are `needs_review`; a candidate is not a verified property or owner record. |
 | Owner/landlord resolution and direct-contact attribution | NOT_IMPLEMENTED end-to-end | Roles and contacts are part of the target model; systematic resolution/verification remains unfinished. |
 | Historical address reconciliation and complete rental episodes | NOT_IMPLEMENTED end-to-end | No complete locality-wide reconciliation/episode verification has been demonstrated. |
