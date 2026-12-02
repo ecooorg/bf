@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T20:39:05.094Z",
+  "generatedAt": "2026-12-02T20:39:10.114Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -5805,8 +5805,8 @@
     },
     "rothenbrunnen": {
       "queue": {
-        "total": 14,
-        "pending": 6,
+        "total": 13,
+        "pending": 5,
         "captured": 7,
         "metadata_only": 0,
         "manual_review": 1,
@@ -5842,13 +5842,13 @@
           "total": 9
         },
         "e_periodica_discovery": {
-          "pending": 3,
+          "pending": 2,
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 3
+          "total": 2
         }
       },
       "documents": 5,
@@ -5964,8 +5964,8 @@
     },
     "says": {
       "queue": {
-        "total": 11,
-        "pending": 7,
+        "total": 7,
+        "pending": 3,
         "captured": 3,
         "metadata_only": 0,
         "manual_review": 1,
@@ -5990,24 +5990,6 @@
           "error": 0,
           "other": 0,
           "total": 6
-        },
-        "e_periodica_discovery": {
-          "pending": 3,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 3
-        },
-        "swisscollections_bibliographic_discovery": {
-          "pending": 1,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
         }
       },
       "documents": 3,

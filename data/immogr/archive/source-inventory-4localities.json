@@ -13336,19 +13336,6 @@
       "capturedAt": "2026-12-02T20:29:06.921Z"
     },
     {
-      "recordId": "src-f1d611e8e156e21a",
-      "locality": "rothenbrunnen",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Rothenbrunnen: Der Augsburger Bär Pericallia matronula (Linnaeus, 1758) im Berner Oberland (Lepidoptera: Arctiidae)",
-      "url": "https://www.e-periodica.ch/view/enh-006/2011/4/179",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rothenbrunnen%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-ef33db82801992df",
       "locality": "rothenbrunnen",
       "family": "e_periodica_discovery",
@@ -13411,58 +13398,6 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rothenbrunnen%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-8180df8c87d3b315",
-      "locality": "says",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Says: 90. Jahrebericht",
-      "url": "https://www.e-periodica.ch/view/jgr-001/1960/90/6",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Says%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-c62b33d5b9fb4f81",
-      "locality": "says",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Says: /view/jgr-001/1960/90/12",
-      "url": "https://www.e-periodica.ch/view/jgr-001/1960/90/12",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Says%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-6884bf1ef8162ca8",
-      "locality": "says",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Says: /view/jgr-001/1960/90/13",
-      "url": "https://www.e-periodica.ch/view/jgr-001/1960/90/13",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Says%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-2a1dfa447a4316a2",
-      "locality": "says",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Says: Landquart, Igis, Mastrils, Trimmis, Zizers, Says, Untervaz : Ortsplan [1998] 2 Pläne auf 1 Blatt [Ca. 1:11 500] ; E 9°31'-E 9°35'/N 46°58'-N 46°53' Zürich, ZB, Kartensammlung , 16 Jh 08: 20",
-      "url": "https://swisscollections.ch/Record/991083435699705501?sid=268734621",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Says%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
       "sourceType": "public_catalogue_record"
     },
     {
@@ -13530,8 +13465,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rodels",
-  "lastCollectionAt": "2026-12-02T20:36:06.620Z",
+  "collectionCursorLocality": "rothenbrunnen",
+  "lastCollectionAt": "2026-12-02T20:39:10.114Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
