@@ -6911,6 +6911,18 @@
       "lastCheckedAt": "2026-12-02T07:10:38.221Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5d58284e3ead0ad2",
+      "localityId": "passugg",
+      "name": "Bau-Chronik",
+      "canonicalUrl": "https://www.e-periodica.ch/view/ihz-001/1923/39/494",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:11:41.127Z",
+      "lastCheckedAt": "2026-12-02T07:11:41.127Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
