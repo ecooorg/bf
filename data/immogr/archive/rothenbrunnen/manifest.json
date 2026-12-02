@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-02T17:19:10.266Z",
+  "updatedAt": "2026-12-02T17:23:24.469Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -121,8 +121,8 @@
       "label": "SwissCollections bibliographic catalogue discovery",
       "priority": 2,
       "status": "not_started",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "openalex_discovery",
@@ -230,8 +230,8 @@
     }
   ],
   "totals": {
-    "sources": 2,
-    "documents": 2,
+    "sources": 1,
+    "documents": 1,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0
@@ -274,13 +274,13 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T16:42:56.605Z",
-    "documentsScanned": 0,
+    "lastProcessedAt": "2026-12-02T17:23:24.469Z",
+    "documentsScanned": 1,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
-    "removedJunkDocuments": 0,
+    "removedJunkDocuments": 1,
     "manualDocuments": 0,
     "reviewRequired": 0
   },

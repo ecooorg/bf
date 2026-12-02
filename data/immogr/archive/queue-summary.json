@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:22:55.364Z",
+  "generatedAt": "2026-12-02T17:23:24.469Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4155,7 +4155,7 @@
         },
         "2013": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2014": {
@@ -5851,7 +5851,7 @@
           "total": 3
         }
       },
-      "documents": 2,
+      "documents": 1,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {
