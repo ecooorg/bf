@@ -231,7 +231,7 @@ test('P132.27 locality filter retains uncertain leads as manual_review instead o
 
 test('manual upload parser turns unnumbered residential brochure lines into unit candidates and rejects hotel rooms',()=>{
  const doc={documentId:'manual-praden-2015',sourceId:'manual-praden-2015',localityId:'praden',sourceFamily:'owner_supplied_public_exports',title:'Praden_Unterkunftsverzeichnis_2015',url:'https://example.org/praden.pdf',publishedAt:'2015-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};
- const candidates=extractArchivedRentalCandidates(doc,{id:'praden',name:'Praden'},'Ferienwohnung Bergblick, 3 Zimmer, 72 m2\\nHotel Alpenrose, 12 Zimmer, Frühstück', '2026-12-02T00:00:00.000Z');
+ const candidates=extractArchivedRentalCandidates(doc,{id:'praden',name:'Praden'},'Ferienwohnung Bergblick, 3 Zimmer, 72 m2\nHotel Alpenrose, 12 Zimmer, Frühstück', '2026-12-02T00:00:00.000Z');
  assert.equal(candidates.length,1);
  assert.equal(candidates[0].displayName,'Ferienwohnung Bergblick');
  assert.equal(candidates[0].unitType,'apartment');
