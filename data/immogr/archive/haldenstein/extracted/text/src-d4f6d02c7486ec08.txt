@@ -1,0 +1,552 @@
+Haldenstein 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Haldenstein 
+
+ Haldenstein
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: graphik@zb.uzh.ch 
+
+ Kurzformat 
+
+ Haldenstein / [anonym] ; [nach Bullinger] - [Schweiz] , [zwischen 1757 und 1790?] 
+
+ 1 Zeichnung : Feder in Schwarz und Grau, grau laviert ; Bild 17,8 x 27,4 cm, Blatt 19,5 x 28,5 cm 
+
+ Zürich, ZB, Graphische Sammlung , STF Bullinger, Johann Balthasar XVII, 136 
+
+ LEADER 
+ 00000nkm a2200000 c 4500 
+
+ 001 
+ 991093657799705501 
+
+ 005 
+ 20240319215348.0 
+
+ 007 
+ cr ||||||||||| 
+
+ 007 
+ ki ||| 
+
+ 008 
+ 060421q17571790sz ||| i|zxx 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.7891/e-manuscripta-32449 
+ |2  doi 
+
+ 035 
+
+ |a  (swissbib)198996071-41slsp_network 
+
+ 035 
+
+ |a  198996071 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)010236761EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991093657799705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990102367610205508 
+ |9  (41SLSP_UZB)990102367610205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Haldenstein 
+ |c  [anonym] ; [nach Bullinger] 
+
+ 264 
+
+ 1 
+
+ |a  [Schweiz] 
+ |c  [zwischen 1757 und 1790?] 
+
+ 300 
+
+ |a  1 Zeichnung 
+ |b  Feder in Schwarz und Grau, grau laviert 
+ |c  Bild 17,8 x 27,4 cm, Blatt 19,5 x 28,5 cm 
+
+ 336 
+
+ |b  sti 
+ |2  rdacontent 
+
+ 337 
+
+ |b  c 
+ |2  rdamedia 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 338 
+
+ |b  cr 
+ |2  rdacarrier 
+
+ 500 
+
+ |a  Titel des Werkes unten Mitte in brauner Tinte 
+
+ 500 
+
+ |a  Laut Weber Schülerkopie einer Zeichnung von Johann Balthasar Bullinger (1713-1793) 
+
+ 510 
+ 0 
+
+ |a  Bruno Weber: Graubünden in alten Ansichten, Chur 1984, S. 100 
+
+ 590 
+
+ |a  Aus der Sammlung Steinfels (Eingang 1925) 
+
+ 590 
+
+ |a  Umriss in schwarzer Tinte 
+
+ 650 
+
+ 7 
+
+ |a  Ruine 
+ |0  (DE-588)4050934-5 
+ |2  gnd 
+
+ 650 
+
+ 4 
+
+ |a  Burgruine Haldenstein 
+
+ 651 
+
+ 7 
+
+ |a  Haldenstein 
+ |0  (DE-588)4205360-2 
+ |2  gnd 
+
+ 655 
+
+ 7 
+
+ |a  Zeichnung 
+ |2  gnd-content 
+
+ 700 
+ 1 
+
+ |a  Steinfels, Friedrich 
+ |d  1808-1872 
+ |0  (DE-588)129453560 
+ |e  früherer Eigentümer 
+ |4  fmo 
+
+ 852 
+ 4 
+
+ |b  Z02 
+ |c  GSB 
+ |j  STF Bullinger, Johann Balthasar XVII, 136 
+ |9  (41SLSP_UZB)990102367610205508 
+
+ 856 
+ 4 
+
+ |u  http://dx.doi.org/10.7891/e-manuscripta-32449 
+ |z  Digitalisat in e-manuscripta 
+
+ 900 
+
+ |a  IDSZ1ZH 
+
+ 900 
+
+ |a  IDSZ2zbzmix201409e 
+ |c  IDSZ2robi 
+ |d  IDSZ2zbzswk201409p 
+ |e  IDSZ2robi 
+
+ 900 
+
+ |a  IDSZ5stf 
+
+ 900 
+
+ |f  IDSZ1Z01emanuscripta 
+
+ 900 
+
+ |a  IDSZ5GPM 
+
+ 900 
+
+ |a  IDSZ5BSO 
+
+ 900 
+
+ |a  IDSIxunikat 
+
+ 949 
+
+ |c  GSB 
+ |p  70 
+ |j  STF Bullinger, Johann Balthasar XVII, 136 
+ |b  Z02 
+ |9  (41SLSP_UZB)990102367610205508 
+
+ 965 
+
+ |a  Ansicht [Formschlagwort Sondersammlungen] 
+ |2  uzb-ZG 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990102367610205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990102367610205508 
+ |9  (41SLSP_UZB)990102367610205508 
+
+ AVD 
+ 0 
+
+ |b  12463837180005508 
+ |u  https://slsp-uzb.alma.exlibrisgroup.com/view/delivery/41SLSP_UZB/12463837180005508/13463831850005508 
+ |e  Vorschaubild 
+ |s  1 file/s (jpg) 
+ |m  2020-11-09 13:55:55 
+ |g  Z02 
+ |i  VIEW 
+ |d  https://slsp-uzb.alma.exlibrisgroup.com/view/delivery/thumbnail/41SLSP_UZB/12463837180005508 
+ |n  2020-11-09 13:56:15 
+ |k  System 
+ |l  System 
+ |c  https://slsp-uzb.alma.exlibrisgroup.com/discovery/delivery/41SLSP_UZB:UZB/12463837180005508 
+ |9  (41SLSP_UZB)990102367610205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Angaben zum Objekt 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Graphische Sammlung , STF Bullinger, Johann Balthasar XVII, 136 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Zeichnung 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Digitalisat: 
+
+ Digitalisat in e-manuscripta 
+
+ Vorschaubild , 1 file/s (jpg) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Haldenstein / [anonym] ; [nach Bullinger] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ [Schweiz] , [zwischen 1757 und 1790?] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Zeichnung : Feder in Schwarz und Grau, grau laviert ; Bild 17,8 x 27,4 cm, Blatt 19,5 x 28,5 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Person: 
+
+ VorbesitzerIn 
+
+ Steinfels, Friedrich (1808-1872) GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ [Schweiz] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Sachbegriff: 
+
+ Ruine GND 
+
+ Burgruine Haldenstein 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Haldenstein GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Zeichnung 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Ansicht [Formschlagwort Sondersammlungen] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Allgemeine Anmerkung: 
+
+ Titel des Werkes unten Mitte in brauner Tinte 
+
+ Laut Weber Schülerkopie einer Zeichnung von Johann Balthasar Bullinger (1713-1793) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sprache, Schrift: 
+
+ Kein sprachlicher Inhalt 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Bibliographischer Nachweis: 
+
+ Bruno Weber: Graubünden in alten Ansichten, Chur 1984, S. 100 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Angaben zum Objekt
+
+ Anmerkungen zum Exemplar: 
+
+ Aus der Sammlung Steinfels (Eingang 1925) 
+
+ Umriss in schwarzer Tinte 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991093657799705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)198996071-41slsp_network 
+
+ 198996071 
+
+ (NEBIS)010236761EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991093657799705501 
+
+ (41SLSP_UZB)990102367610205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Digital Object Identifier: 
+
+ 10.7891/e-manuscripta-32449 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Angaben zum Objekt 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen
