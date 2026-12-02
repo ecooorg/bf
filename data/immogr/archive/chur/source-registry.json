@@ -2675,6 +2675,18 @@
       "lastCheckedAt": "2026-12-02T10:56:37.222Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2aa12f4f53a0ca24",
+      "localityId": "chur",
+      "name": "Chur Tel. 081 258 33 33 &#x2F; Fax 081 258 33 34 Jura: Journal officiel de la République et Canton du",
+      "canonicalUrl": "https://www.e-periodica.ch/view/sha-002/2006/124/7820",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:58:12.720Z",
+      "lastCheckedAt": "2026-12-02T10:58:12.720Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
