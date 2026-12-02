@@ -3703,6 +3703,18 @@
       "lastCheckedAt": "2026-12-02T00:47:51.871Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-27c0d0ad512d9afd",
+      "localityId": "tschiertschen",
+      "name": "V&amp;R unipress eBooks",
+      "canonicalUrl": "https://openalex.org/sources/S4306464261",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-02T00:48:37.872Z",
+      "lastCheckedAt": "2026-12-02T00:48:37.872Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }

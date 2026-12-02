@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-02T00:47:51.871Z",
+  "updatedAt": "2026-12-02T00:48:37.872Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -285,8 +285,8 @@
       "label": "openalex_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 5,
-      "documentCount": 5
+      "sourceCount": 6,
+      "documentCount": 6
     },
     {
       "id": "memobase_audiovisual_discovery",
@@ -314,8 +314,8 @@
     }
   ],
   "totals": {
-    "sources": 299,
-    "documents": 290,
+    "sources": 300,
+    "documents": 291,
     "pages": 57,
     "entries": 237,
     "propertyRecords": 32
