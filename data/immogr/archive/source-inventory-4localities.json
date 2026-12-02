@@ -13803,6 +13803,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Haldenstein%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-50a1816e5a3732d1",
+      "locality": "landquart",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Landquart: Unsere Rechnungen : 1. Januar bis 31. Dezember 1947",
+      "url": "https://www.e-periodica.ch/view/ims-004/1947/84/189",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Landquart%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c526e031eb143a30",
+      "locality": "landquart",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Landquart: /view/ims-004/1947/84/191",
+      "url": "https://www.e-periodica.ch/view/ims-004/1947/84/191",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Landquart%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2ea0047f8defdd6b",
+      "locality": "landquart",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Landquart: /view/ims-004/1947/84/215",
+      "url": "https://www.e-periodica.ch/view/ims-004/1947/84/215",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Landquart%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d9171ecca0a2dd88",
+      "locality": "landquart",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Landquart: [LANDI Graubünden AG - Landquart] [Dokumentensammlung] 1993- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I C 709",
+      "url": "https://swisscollections.ch/Record/991092706399705501?sid=268736848",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Landquart%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-7c68846ba5d41bd1",
+      "locality": "landquart",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Landquart: [Bündner Weinbauverein - Graubünden Wein - Landquart] [Dokumentensammlung] 2009- Basel, Schweiz. Wirtschaftsarchiv , SWA Bv Aa 548",
+      "url": "https://swisscollections.ch/Record/991119521719705501?sid=268736848",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Landquart%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-88dd2af0321bf03d",
+      "locality": "landquart",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Landquart: [Stiftung ÖKK/ÖKK Holding (Versicherungsunternehmen) - Landquart] [Dokumentensammlung] 1967- Basel, Schweiz. Wirtschaftsarchiv , SWA Bv K 35",
+      "url": "https://swisscollections.ch/Record/991125330669705501?sid=268736848",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Landquart%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14138,11 +14216,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T18:52:06.860Z",
-      "leadsAdded": 19,
+      "lastProbedAt": "2026-12-02T21:30:38.252Z",
+      "leadsAdded": 25,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_local_matches",
@@ -14151,17 +14229,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:52:06.860Z"
@@ -15603,7 +15677,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "igis",
-  "lastDiscoveryAt": "2026-12-02T21:28:58.099Z",
+  "discoveryCursorLocality": "landquart",
+  "lastDiscoveryAt": "2026-12-02T21:30:38.252Z",
   "propertyProcessingCursorLocality": "maladers"
 }
