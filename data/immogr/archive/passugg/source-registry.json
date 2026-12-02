@@ -5015,6 +5015,18 @@
       "lastCheckedAt": "2026-12-02T03:29:29.576Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-49dc299d1daa9caf",
+      "localityId": "passugg",
+      "name": "Heft 1’240",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:type=Issue",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:30:21.077Z",
+      "lastCheckedAt": "2026-12-02T03:30:21.077Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
