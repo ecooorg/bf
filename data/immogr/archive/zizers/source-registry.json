@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-02T19:45:11.500Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-72f9f2883bbd73f9",
+      "localityId": "zizers",
+      "name": "SwissCollections record for Zizers: [Stiftung Gott hilft - Zizers] [Dokumentensammlung] 2016- Basel, Schweiz. Wirtschaftsarchiv , SWA Soz. Inst. 569",
+      "canonicalUrl": "https://swisscollections.ch/Record/991131082519705501?sid=268732294",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T19:45:17.005Z",
+      "lastCheckedAt": "2026-12-02T19:45:17.005Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
