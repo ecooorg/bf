@@ -2771,6 +2771,18 @@
       "lastCheckedAt": "2026-12-02T00:39:36.071Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a9a1ff908343387b",
+      "localityId": "praden",
+      "name": "Folkscanomy",
+      "canonicalUrl": "https://archive.org/details/folkscanomy",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:40:15.871Z",
+      "lastCheckedAt": "2026-12-02T00:40:15.871Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

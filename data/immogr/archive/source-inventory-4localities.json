@@ -14503,10 +14503,15 @@
       "title": "Folkscanomy",
       "url": "https://archive.org/details/folkscanomy",
       "period": "Discovered as a linked public archive/document from Internet Archive: Cho Praden Khao Den 14 Mar 2018",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://archive.org/details/ChoPradenKhaoDen14Mar2018"
+      "discoveredFrom": "https://archive.org/details/ChoPradenKhaoDen14Mar2018",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:40:15.871Z",
+      "finalUrl": "https://archive.org/details/folkscanomy",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:40:15.871Z"
     },
     {
       "recordId": "src-fef4d1b1b379238a",
@@ -69978,7 +69983,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:40:04.976Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:40:15.871Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
