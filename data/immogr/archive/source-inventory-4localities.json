@@ -13885,19 +13885,6 @@
       "capturedAt": "2026-12-02T21:44:54.544Z"
     },
     {
-      "recordId": "src-67f281c528c10b8e",
-      "locality": "reichenau",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Reichenau: /view/smb-001/2022/72/33",
-      "url": "https://www.e-periodica.ch/view/smb-001/2022/72/33",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Reichenau%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-b972f98d9a5eb797",
       "locality": "reichenau",
       "family": "e_periodica_discovery",
@@ -13911,76 +13898,11 @@
       "sourceType": "public_catalogue_record"
     },
     {
-      "recordId": "src-0bac3f06f0257d8a",
-      "locality": "rhazuns",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Rhäzüns: Die Kirche des hl. Georg zu Rhäzüns in Graubünden = L'église de Saint-Georges de Rhäzüns , dans le canton des Grisons",
-      "url": "https://www.e-periodica.ch/view/swz-003/1939/0/808",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-755c58a01148351a",
-      "locality": "rhazuns",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Rhäzüns: /view/swz-003/1939/0/809",
-      "url": "https://www.e-periodica.ch/view/swz-003/1939/0/809",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-50a1816e5a3732d1",
-      "locality": "rhazuns",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Rhäzüns: Unsere Rechnungen : 1. Januar bis 31. Dezember 1947",
-      "url": "https://www.e-periodica.ch/view/ims-004/1947/84/189",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-a37a4e35e41bd151",
       "locality": "rhazuns",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Rhäzüns: Rhaezuens. Canton Graubünden Gez. v. L. Rohbock.; Stahlst. v. Joh. Poppel Rohbock, Ludwig 1852 1 Druckgrafik Zürich, ZB, Graphische Sammlung , Feh D 387",
       "url": "https://swisscollections.ch/Record/991171637257505501?sid=268737930",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-721aed12a62cc121",
-      "locality": "rhazuns",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Rhäzüns: [Auslandschweizer-Ferienheim - Rhäzüns] [Dokumentensammlung] 1926-1927 Basel, Schweiz. Wirtschaftsarchiv , SWA H + I E 327",
-      "url": "https://swisscollections.ch/Record/991110921679705501?sid=268737930",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-68e86078c27d6409",
-      "locality": "rhazuns",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Rhäzüns: [Luftseilbahn Rhäzüns-Feldis AG (LRF) - Rhäzüns] [Dokumentensammlung] 1955- Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 611",
-      "url": "https://swisscollections.ch/Record/991040054299705501?sid=268737930",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
@@ -14014,8 +13936,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "haldenstein",
-  "lastCollectionAt": "2026-12-02T21:48:53.055Z",
+  "collectionCursorLocality": "reichenau",
+  "lastCollectionAt": "2026-12-02T21:52:36.141Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
