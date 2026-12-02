@@ -4763,6 +4763,18 @@
       "lastCheckedAt": "2026-12-02T03:09:57.281Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-025664348ef6f011",
+      "localityId": "passugg",
+      "name": "Sozialwissenschaften 160",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:editor=Schweizerischer%20Geh%C3%B6rlosenbund",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:10:50.781Z",
+      "lastCheckedAt": "2026-12-02T03:10:50.781Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
