@@ -23,9 +23,10 @@
     "tamins",
     "trimmis",
     "trin",
-    "trin-digg"
+    "trin-digg",
+    "trin-mulin"
   ],
-  "currentLocality": "trin-mulin",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -235,8 +236,18 @@
       "processedLocalities": [
         "trin-digg"
       ]
+    },
+    {
+      "localityId": "trin-mulin",
+      "status": "completed",
+      "commitSha": "a43928d0401d0aa55798104196263c55e33884a7",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "trin-mulin"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:35:49.295Z"
+  "updatedAt": "2026-12-02T21:35:55.556Z"
 }
