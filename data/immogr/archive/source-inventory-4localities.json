@@ -10390,10 +10390,10 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.chur.ch/fotoalbum",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-02T00:32:36.572Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-02T00:38:41.472Z",
       "lastError": "TOO_MANY_REDIRECTS",
-      "nextAttemptAt": "2026-12-02T00:37:38.854Z",
+      "nextAttemptAt": "2026-12-02T00:48:42.511Z",
       "failureClass": "transient"
     },
     {
@@ -69686,7 +69686,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:38:31.273Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:38:41.472Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
