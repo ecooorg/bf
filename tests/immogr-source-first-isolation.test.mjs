@@ -5,7 +5,8 @@ import { readFile } from 'node:fs/promises';
 async function readJsonl(url) {
  try {
   const text=await readFile(url,'utf8');
-  return text.trim()?text.trim().split('\n').map(line=>JSON.parse(line.replace(/\r$/,''))):[];
+  if(!text.trim())return [];
+  return text.trim().split(String.fromCharCode(10)).map(line=>JSON.parse(line.endsWith(String.fromCharCode(13))?line.slice(0,-1):line));
  } catch(error) {
   if(error?.code==='ENOENT')return [];
   throw error;
@@ -38,7 +39,10 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
  assert.ok(routes.includes('searchLocalityArchive(localityId, query)'));
  assert.ok(routes.includes('externalSearchProvidersInvoked: false'));
  assert.ok(routes.includes('RETIRED_EXTERNAL_DISCOVERY'));
- assert.doesNotMatch(routes,/buildProviderDiscoveryQueries|collectProviderDiscoverySources|dependencies\.search|crawlRegisteredSources/);
+ assert.ok(!routes.includes('buildProviderDiscoveryQueries'));
+ assert.ok(!routes.includes('collectProviderDiscoverySources'));
+ assert.ok(!routes.includes('dependencies.search'));
+ assert.ok(!routes.includes('crawlRegisteredSources'));
  assert.ok(archive.includes('data/immogr/archive'));
  assert.ok(archive.includes('properties.jsonl'));
  assert.ok(archive.includes('sourceFamiliesUnresolved'));
@@ -46,9 +50,7 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
  assert.ok(archive.includes('documentText(localityId, document)'));
  assert.ok(server.includes('registerImmoGRRoutes(app, { appAuthEnabled: APP_AUTH_ENABLED, authenticated })'));
  assert.doesNotMatch(server,/runImmoGRProviderSearch/);
- assert.ok(archives.every(({target,manifest,properties,documents})=>{
-  return manifest.localityId===target.id&&manifest.completeness.complete===false&&manifest.totals.propertyRecords===properties.length&&manifest.totals.documents===documents.length;
- }));
+ assert.ok(archives.every(({target,manifest,properties,documents})=>manifest.localityId===target.id&&manifest.completeness.complete===false&&manifest.totals.propertyRecords===properties.length&&manifest.totals.documents===documents.length));
  assert.ok(ui.includes('Исторический кандидат · не проверен'));
  assert.ok(ui.includes('Историческая и текущая запись · владелец не подтверждён'));
  assert.ok(archives.some(row=>row.manifest.sourceFamilies.some(f=>f.status==='partially_collected'||f.status==='sources_discovered')));
