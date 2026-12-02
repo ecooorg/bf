@@ -5015,6 +5015,18 @@
       "lastCheckedAt": "2026-12-02T06:09:19.109Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6ebea54575709773",
+      "localityId": "chur",
+      "name": "Sonstiges 1’571",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Miscellaneous&f:journal=sbz-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:10:20.610Z",
+      "lastCheckedAt": "2026-12-02T06:10:20.610Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
