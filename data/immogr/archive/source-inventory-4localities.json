@@ -21373,10 +21373,15 @@
       "title": "Gehörlose, Schwerhörige und Spätertaubte in Passugg Festprogramm Ab 12.30 Uhr: Festwirtschaft... Rundbänken ein. Auskünfte: Bildungsstätte für Gehörlose, Schwer",
       "url": "https://www.e-periodica.ch/view/vpl-002/2002/2/141",
       "period": "Discovered as a linked public archive/document from Schweizerischer Gehörlosenbund 160",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizerischer%20Geh%C3%B6rlosenbund"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizerischer%20Geh%C3%B6rlosenbund",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:13:53.373Z",
+      "finalUrl": "https://www.e-periodica.ch/view/vpl-002/2002/2/141",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:13:53.373Z"
     },
     {
       "recordId": "src-a8318a0c51f50944",
@@ -130184,7 +130189,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T03:13:13.671Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T03:13:53.373Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
