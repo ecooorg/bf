@@ -4583,6 +4583,18 @@
       "lastCheckedAt": "2026-12-02T02:55:33.483Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6c360e76e71ecbab",
+      "localityId": "passugg",
+      "name": "Rubrik 74",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:56:23.084Z",
+      "lastCheckedAt": "2026-12-02T02:56:23.084Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
