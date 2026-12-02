@@ -21175,10 +21175,15 @@
       "title": "[s.n.] 26",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen%20Graub%C3%BCnden",
       "period": "Discovered as a linked public archive/document from Lehrpersonen Graubünden 190",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Lehrpersonen%20Graub%C3%BCnden"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:03:08.875Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:03:08.875Z"
     },
     {
       "recordId": "src-023ea6eeee5e36d7",
@@ -125810,6 +125815,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-002&expand=author"
+    },
+    {
+      "recordId": "src-0af8087f371decbd",
+      "sourceId": "src-0af8087f371decbd",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen+Graub%C3%BCnden&lang=de",
+      "period": "Discovered as a linked public archive/document from [s.n.] 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-af237153da95cebe",
+      "sourceId": "src-af237153da95cebe",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen+Graub%C3%BCnden&lang=fr",
+      "period": "Discovered as a linked public archive/document from [s.n.] 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-2dc460d482220360",
+      "sourceId": "src-2dc460d482220360",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen+Graub%C3%BCnden&lang=en",
+      "period": "Discovered as a linked public archive/document from [s.n.] 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-53244da81e0c1030",
+      "sourceId": "src-53244da81e0c1030",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 26",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "period": "Discovered as a linked public archive/document from [s.n.] 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-68f4a3936ddd1950",
+      "sourceId": "src-68f4a3936ddd1950",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen%20Graub%C3%BCnden&page=2",
+      "period": "Discovered as a linked public archive/document from [s.n.] 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-8a0e8111cce56cf4",
+      "sourceId": "src-8a0e8111cce56cf4",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "3",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen%20Graub%C3%BCnden&page=3",
+      "period": "Discovered as a linked public archive/document from [s.n.] 26",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=Lehrpersonen%20Graub%C3%BCnden"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -125830,7 +125913,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T03:02:51.281Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T03:03:08.875Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
