@@ -17,9 +17,10 @@
     "igis",
     "landquart",
     "maladers",
-    "malix"
+    "malix",
+    "reichenau"
   ],
-  "currentLocality": "reichenau",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -167,8 +168,19 @@
       "processedLocalities": [
         "malix"
       ]
+    },
+    {
+      "localityId": "reichenau",
+      "status": "idle",
+      "reason": "no_new_property_evidence",
+      "commitSha": "fea1edb817be6ea3a09ffc60efbfafbd07ed461e",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "reichenau"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:40.335Z"
+  "updatedAt": "2026-12-02T21:24:43.548Z"
 }
