@@ -75713,10 +75713,15 @@
       "title": "2 : Glückwünschkarte zum Jahreswechsel (1970)",
       "url": "https://swisscollections.ch/Record/991170496964505501/HierarchyTree?recordID=991170496964505501",
       "period": "Discovered as a linked public archive/document from Chur Ca. 1950-1975 Teilserie=Sub-series=Sous-série Basel, Schweiz. Wirtschaftsarchiv , SWA PA 618 5",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991170432915405501?sid=268671766"
+      "discoveredFrom": "https://swisscollections.ch/Record/991170432915405501?sid=268671766",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:51:03.878Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170496964505501/HierarchyTree?recordID=991170496964505501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:51:03.878Z"
     },
     {
       "recordId": "src-65f921718c50d172",
@@ -143434,6 +143439,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=arts,%20architecture&f:journal=neb-001"
+    },
+    {
+      "recordId": "src-3810366d8baa4152",
+      "sourceId": "src-3810366d8baa4152",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Glückwünschkarte zum Jahreswec...",
+      "url": "https://swisscollections.ch/Record/991170496964505501",
+      "period": "Discovered as a linked public archive/document from 2 : Glückwünschkarte zum Jahreswechsel (1970)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170496964505501/HierarchyTree?recordID=991170496964505501"
+    },
+    {
+      "recordId": "src-50887e30fde56ed6",
+      "sourceId": "src-50887e30fde56ed6",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991170496964505501/https&",
+      "period": "Discovered as a linked public archive/document from 2 : Glückwünschkarte zum Jahreswechsel (1970)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170496964505501/HierarchyTree?recordID=991170496964505501"
+    },
+    {
+      "recordId": "src-f28762d4cd84fa2a",
+      "sourceId": "src-f28762d4cd84fa2a",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991170496964505501/&",
+      "period": "Discovered as a linked public archive/document from 2 : Glückwünschkarte zum Jahreswechsel (1970)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170496964505501/HierarchyTree?recordID=991170496964505501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -143454,7 +143498,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T03:49:25.083Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T03:51:03.878Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

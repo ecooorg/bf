@@ -4223,6 +4223,18 @@
       "lastCheckedAt": "2026-12-02T03:48:45.980Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-16c48f967dbcf7d7",
+      "localityId": "chur",
+      "name": "2 : Glückwünschkarte zum Jahreswechsel (1970)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170496964505501/HierarchyTree?recordID=991170496964505501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:51:03.878Z",
+      "lastCheckedAt": "2026-12-02T03:51:03.878Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
