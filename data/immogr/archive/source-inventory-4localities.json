@@ -152638,10 +152638,15 @@
       "title": "Artikel Foto Homberger AG Arosa Conzett, Silvia",
       "url": "https://www.e-periodica.ch/view/bjb-002/2013/55/26",
       "period": "Discovered as a linked public archive/document from an Peter Zinsli (1934 -2011) Peter Zinsli mit seinem Schwyzerörgeli in Tschiertschen ca. im Jahr 2000. (Foto in Pb.) &lt; 141",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/view/bjb-002/2013/55/144"
+      "discoveredFrom": "https://www.e-periodica.ch/view/bjb-002/2013/55/144",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:06:21.924Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bjb-002/2013/55/26",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:06:21.924Z"
     },
     {
       "recordId": "src-00b7e4b78fed12b7",
@@ -168901,7 +168906,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T11:06:02.622Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T11:06:21.924Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
