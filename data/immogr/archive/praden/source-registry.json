@@ -5555,6 +5555,18 @@
       "lastCheckedAt": "2026-12-02T04:11:53.780Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-56cbe1c118fd14b7",
+      "localityId": "praden",
+      "name": "Heft 867",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&expand=editor",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:12:45.880Z",
+      "lastCheckedAt": "2026-12-02T04:12:45.880Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
