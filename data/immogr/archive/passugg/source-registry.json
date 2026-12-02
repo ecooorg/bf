@@ -7583,6 +7583,18 @@
       "lastCheckedAt": "2026-12-02T08:46:50.428Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-dfe240c114824777",
+      "localityId": "passugg",
+      "name": "Mitteilungen der Naturwissenschaftlichen Gesellschaft Winterthur New Last added 29.06.2026 1897-1992",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/nwg-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:47:53.321Z",
+      "lastCheckedAt": "2026-12-02T08:47:53.321Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

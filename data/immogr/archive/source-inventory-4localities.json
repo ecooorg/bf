@@ -30047,10 +30047,15 @@
       "title": "Mitteilungen der Naturwissenschaftlichen Gesellschaft Winterthur New Last added 29.06.2026 1897-1992",
       "url": "https://www.e-periodica.ch/journals/nwg-001",
       "period": "Discovered as a linked public archive/document from English",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=en"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=en",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:47:53.321Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/nwg-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:47:53.321Z"
     },
     {
       "recordId": "src-cfd59d20625565a6",
@@ -213786,6 +213791,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse"
+    },
+    {
+      "recordId": "src-18e39d34d7df1935",
+      "sourceId": "src-18e39d34d7df1935",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/nwg-001?lang=de",
+      "period": "Discovered as a linked public archive/document from Mitteilungen der Naturwissenschaftlichen Gesellschaft Winterthur New Last added 29.06.2026 1897-1992",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/nwg-001"
+    },
+    {
+      "recordId": "src-8b039bec834b00b1",
+      "sourceId": "src-8b039bec834b00b1",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/nwg-001?lang=fr",
+      "period": "Discovered as a linked public archive/document from Mitteilungen der Naturwissenschaftlichen Gesellschaft Winterthur New Last added 29.06.2026 1897-1992",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/nwg-001"
+    },
+    {
+      "recordId": "src-77e0160aaa576a1a",
+      "sourceId": "src-77e0160aaa576a1a",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/nwg-001?lang=en",
+      "period": "Discovered as a linked public archive/document from Mitteilungen der Naturwissenschaftlichen Gesellschaft Winterthur New Last added 29.06.2026 1897-1992",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/nwg-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -213806,7 +213850,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:47:38.124Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:47:53.321Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
