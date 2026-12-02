@@ -1,6 +1,6 @@
 # BiForge — Technical Report
 
-Technical entries are ordered newest first. Every work item is recorded as a compact two-sentence card; verification claims are limited to archived evidence.
+Technical entries are ordered newest first by patch sequence. Every work item uses the same compact two-sentence card format; verification claims are limited to archived evidence.
 
 ## P130.10d — Homegate list expansion + SERP rooms + unavailable title
 
@@ -330,13 +330,13 @@ server/immofinderDiscovery.ts, discovery stage in the pipeline, config discovery
 
 see CHANGELOG 128.2. OBSERVED (owner run 2026-11-15): 89 pages fetched, 1 listing matched; 60 rejected as not a single listing, 18-19…
 
-## P128.1 — ImmoFinder GR Phase 1 (EXPERIMENT)
-
-Pipeline, API, UI, Drive/Telegram, cron added; contacts accepted only from fetched text, model facts only with verbatim quote. Core CI on 128.1a failed only because P127.11 asserted major 127; local run of the CI DAG reproduced…
-
 ## P128.1a — ImmoFinder GR documentation and preparation (MAINTENANCE)
 
 Module design, schema, API, safeguards and EXP-IMMO-1 recorded; whitelist/stop-list config added. Base 127.44 archive has no ImmoFinder code, route, table or UI; Drive client is browser-side only, no Telegram…
+
+## P128.1 — ImmoFinder GR Phase 1 (EXPERIMENT)
+
+Pipeline, API, UI, Drive/Telegram, cron added; contacts accepted only from fetched text, model facts only with verbatim quote. Core CI on 128.1a failed only because P127.11 asserted major 127; local run of the CI DAG reproduced…
 
 ## P127.44 — Pin CodeQL workflow actions (BUGFIX)
 
@@ -442,6 +442,10 @@ the P127.18 workflow scored two hand-made fixtures and could not detect regressi
 
 persist spec after brief application. project-builder-recovery tests 1–2 failed (partial vs complete). Cause: resumed job inferred complexity from an unmodified saved spec → stub_size/stub_modules adequacy failure.
 
+## P127.18 — Project user-value human-simulator workflow (2026-11-06)
+
+Offline rubric over fixed fixtures; workflow upload of report. Live model path deferred (exit 2 if --live).
+
 ## P127.17b — Flat package paths (2026-11-06)
 
 Flat filenames only; isSafePath length === 1; patch 127.17b. Project policy forbids nested folders in packages; P127.17 used js/*.js paths.
@@ -449,10 +453,6 @@ Flat filenames only; isSafePath length === 1; patch 127.17b. Project policy forb
 ## P127.17a — CI fix for 127.17 (lint:copy + duplicate export) (2026-11-06)
 
 Latin-only complexity regex; single templatePlan export; patch 127.17a. CI failed lint:copy (Cyrillic in intent-brief), critical-* / build:server on duplicate templatePlan export in appBuilder/index.ts.
-
-## P127.18 — Project user-value human-simulator workflow (2026-11-06)
-
-Offline rubric over fixed fixtures; workflow upload of report. Live model path deferred (exit 2 if --live).
 
 ## P127.17 — Intent brief + small-file tree + goal adequacy (2026-11-06)
 
@@ -498,9 +498,17 @@ Short workspace string; tab label Project data; Uint8Array.from(bytes) for uploa
 
 Retired the three files; references in TECHNICAL_SPECIFICATION.md, ROADMAP.md and this report now point to canonical files. Their content was merged: requirements, isolation rules and continuation… CI run 42254676945 (commit 81ae5a9) failed docs-integrity and test:core…
 
+## P127.8 — Project Mode recovery and acceptance
+
+server/appBuilderAdapter.ts: added claimResumable, which uses a single PostgreSQL CTE/update with FOR UPDATE SKIP LOCKED to atomically lease stale… The lease refreshes heartbeat/update… / BLOCKED / NOT_RUN.
+
 ## P127.7 — Project workspace artifact inventory (2026-11-06)
 
 Added GET /api/projects/:projectId/artifact-versions for every immutable artifact version; added project-scoped per-artifact version listing and inspection endpoints; downloads now… Project…
+
+## P127.6 — Existing project continuation
+
+P127.6 introduces a safe initial continuation workflow. The API validates ownership and integrity of a source ZIP, checks CRC and archive paths, caps context at…
 
 ## P127.5 — Project Mode build reliability (2026-11-06)
 
@@ -941,11 +949,3 @@ NOT_RUN: because node_modules is absent. Full hosted CI, deployed UI, and actual
 ## P121.0.13 — Browser black-screen diagnostics (2026-10-30)
 
 NOT_RUN: . The patch does not claim the black screen is fixed.
-
-## P127.6 — Existing project continuation
-
-P127.6 introduces a safe initial continuation workflow. The API validates ownership and integrity of a source ZIP, checks CRC and archive paths, caps context at…
-
-## P127.8 — Project Mode recovery and acceptance
-
-server/appBuilderAdapter.ts: added claimResumable, which uses a single PostgreSQL CTE/update with FOR UPDATE SKIP LOCKED to atomically lease stale… The lease refreshes heartbeat/update… / BLOCKED / NOT_RUN.
