@@ -4307,6 +4307,18 @@
       "lastCheckedAt": "2026-12-02T03:56:37.473Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c929fd4c94243972",
+      "localityId": "chur",
+      "name": "3 : Diverse Reglemente (Anstellungsbedingungen, Pensions- und Sparkasse) (1947-1964)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522724305501/HierarchyTree?recordID=991170522724305501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:57:28.981Z",
+      "lastCheckedAt": "2026-12-02T03:57:28.981Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -1,0 +1,172 @@
+Diverse Reglemente (Anstellungsbedingungen, Pensions- und Sparkasse) 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Diverse Reglemente (Anstellung... 
+
+ Diverse Reglemente (Anstellungsbedingungen, Pensions- und Sparkasse)
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Diverse Reglemente (Anstellungsbedingungen, Pensions- und Sparkasse) / 1947-1964 
+
+ Mappe(n) 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA PA 526 A 1.3 
+
+ LEADER 
+ 00000npmaa2200000 c 4500 
+
+ 001 
+ 991170522724305501 
+
+ 005 
+ 20240904191914.0 
+
+ 008 
+ 170119m19471964sz und d 
+
+ 019 
+
+ |a  Exemplarspezifische Aufnahme, gesperrt für Veränderungen und das Anhängen von Signaturen. 
+ |5  HAN/11.11.2020/bmt 
+
+ 035 
+
+ |a  (HAN)000301261DSV05 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170522724305501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972437949105504 
+ |9  (41SLSP_UBS)9972437949105504 
+
+ 040 
+
+ |a  CH-001880-7 
+ |b  ger 
+ |e  HAN-Katalogisierungsregeln 
+
+ 046 
+
+ |a  m 
+ |c  1947 
+ |e  1964 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Diverse Reglemente (Anstellungsbedingungen, Pensions- und Sparkasse) 
+
+ 264 
+
+ 0 
+
+ |c  1947-1964 
+
+ 300 
+
+ |a  Mappe(n) 
+
+ 336 
+
+ |b  xxx 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nz 
+ |2  rdacarrier 
+
+ 351 
+
+ |c  Dossier=File 
+
+ 355 
+ 0 
+
+ |a  Sachunterlagen 
+
+ 490 
+ 1 
+
+ |a  Firmenarchiv Usego. A, Usego (1907-1985). A 1, Gründung, Rechtsform, Beteiligungen 
+ |v  3 
+
+ 506 
+
+ |a  Die Benutzungsbestimmungen richten sich nach dem Archivgesetz des Kantons Basel-Stadt. Für diese Unterlagen bestehen keine Schutzfristen mehr 
+
+ 520 
+
+ |a  Enthält: 1947, 1954, 1958, 1961, 1964 
+
+ 583 
+ 0 
+
+ |b  Verzeichnung=Description=Inventaire 
+ |c  19.01.2017 
+ |i  Automatisiert nach HAN-Import 
