@@ -46,7 +46,7 @@
     "scharans",
     "sils-im-domleschg"
   ],
-  "currentLocality": null,
+  "currentLocality": "st-peter",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -471,5 +471,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:39:06.696Z"
+  "updatedAt": "2026-12-02T21:39:08.190Z"
 }
