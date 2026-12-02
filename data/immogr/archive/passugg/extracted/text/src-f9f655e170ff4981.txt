@@ -1,0 +1,93 @@
+Hilfe 
+
+ Hilfe zu den Suchoperatoren
+
+ Suche mit Platzhaltern 
+
+ Unscharfe Suche 
+
+ Suche nach ähnlichen Wörtern 
+
+ Bereichssuche 
+
+ Wort gewichten 
+
+ Boolesche Operatoren 
+
+ AND 
+
+ + 
+
+ OR 
+
+ NOT 
+
+ - 
+
+ Suche mit Platzhaltern 
+
+ Als Platzhalter für ein beliebiges Zeichen verwenden Sie das Fragezeichen (?) .
+
+ Beispiel: Wenn Sie nach "Text" oder "Test" suchen wollen geben Sie 
+
+ Te?t 
+ ein.
+
+ Als Platzhalter für 0 oder mehrere beliebige Zeichen verwenden Sie ein Sternchen
+ (*) .
+
+ Beispiel: Sie wollen nach "Test", "Tests" oder "Tester" suchen, dann geben
+ Sie:
+
+ Test* 
+ ein.
+
+ Sie können Platzhalter irgendwo platzieren:
+
+ Te*t 
+
+ Unscharfe Suche 
+
+ Verwenden Sie für die unscharfe Suche die Tilde (~) am
+ Ende eines Wortes.
+ Beispiel: Sie wollen ähnlich geschriebene Wörter zu "Raum" erhalten:
+
+ Raum~ 
+ In diese Suche werden Wörter, wie "Baum" oder "Rahm" aufgenommen.
+
+ Sie können die Anzahl der Wörter erhöhen oder verringern, indem Sie
+ einen Wert zwischen 0 und 1 hinter der Tilde setzen.
+ Je kleiner der Wert, desto unschärfer ist die Suche. Wird der Wert auf 1
+ gesetzt, wird nur nach identisch geschriebenen Wörtern gesucht.
+ Beispiel:
+
+ Raum~0.8 
+ Wenn Sie nichts angeben, wird der Wert automatisch auf 0.5 gesetzt.
+
+ Bereichssuche 
+
+ Für die Bereichssuche verwenden Sie die Tilde (~) , die
+ Sie hinter eine Gruppe von Wörter setzen.
+ Beispiel: Um nach Ökonomie und Keynes, welche maximal 10 Wörter voneinander entfernt sind, zu
+ suchen, geben Sie Folgendes ein:
+
+ "Ökonomie Keynes"~10 
+
+ Bereichssuche 
+
+ Für die Bereichssuche verwenden Sie geschweifte Klammern ({ }) .
+ Beispiel: Sie wollen ein Wort, welches mit A, B oder C anfängt suchen:
+
+ {A TO C} 
+
+ Das gleiche können Sie mit Zahlen, wie z.B. Jahreszahlen machen:
+
+ [2002 TO 2003] 
+
+ Worte unterschiedlich gewichten 
+
+ Sie können Wörtern mehr Bedeutung zuweisen, indem Sie diese mit einer
+ Zahl gewichten. Verwenden Sie hierzu ein Dächchen (^) . Beispiel:
+
+ Ökonomie Keynes^5 
+ Dadurch wird das Wort "Keynes" stärker gewicht
