@@ -2279,6 +2279,18 @@
       "lastCheckedAt": "2026-12-02T01:03:06.071Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-27ef11d46fab3021",
+      "localityId": "chur",
+      "name": "Original image: File:Sevelen - Old Station SBB (Intro).jpg",
+      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Sevelen_-_Old_Station_SBB_%28Intro%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "canonicalDomain": "upload.wikimedia.org",
+      "sourceFamily": "commons_image_discovery",
+      "firstSeenAt": "2026-12-02T01:06:29.772Z",
+      "lastCheckedAt": "2026-12-02T01:06:29.772Z",
+      "rightsStatus": "CC BY 2.0",
+      "status": "metadata_only"
     }
   ]
 }

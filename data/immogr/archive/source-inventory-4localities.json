@@ -20059,10 +20059,15 @@
       "title": "Original image: File:Sevelen - Old Station SBB (Intro).jpg",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Sevelen_-_Old_Station_SBB_%28Intro%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "CC BY 2.0",
-      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=20&continue=gsroffset%7C%7C"
+      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=20&continue=gsroffset%7C%7C",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:06:29.772Z",
+      "finalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Sevelen_-_Old_Station_SBB_%28Intro%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "captureReason": "NON_TEXT_SOURCE",
+      "capturedAt": "2026-12-02T01:06:29.772Z"
     },
     {
       "recordId": "src-37e8174e08722f1c",
@@ -75747,7 +75752,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T01:06:10.972Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T01:06:29.772Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
