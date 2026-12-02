@@ -1,5 +1,5 @@
 name: ImmoGR archive self-test
-# Dedicated read-only regression and build gate for ImmoGR.
+# Dedicated read-only regression and build gate for ImmoGR.\n# Re-runs on every processor or fixture change.
 on:
   workflow_dispatch:
   push:
