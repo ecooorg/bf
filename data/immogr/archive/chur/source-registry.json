@@ -4919,6 +4919,18 @@
       "lastCheckedAt": "2026-12-02T05:58:37.103Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4bed62825b0dce3a",
+      "localityId": "chur",
+      "name": "Stauber, Jules 67",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Stauber,%20Jules&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:59:36.511Z",
+      "lastCheckedAt": "2026-12-02T05:59:36.511Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
