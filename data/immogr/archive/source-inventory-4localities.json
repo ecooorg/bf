@@ -90281,10 +90281,15 @@
       "title": "3",
       "url": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=3",
       "period": "Discovered as a linked public archive/document from Faure, Charles 129",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:25:45.854Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=3",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:25:45.854Z"
     },
     {
       "recordId": "src-c78c1aa6f351ef25",
@@ -210743,6 +210748,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/journals/zbi-001"
+    },
+    {
+      "recordId": "src-34139ac0c604b582",
+      "sourceId": "src-34139ac0c604b582",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Faure%2C+Charles&page=3&lang=de",
+      "period": "Discovered as a linked public archive/document from 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=3"
+    },
+    {
+      "recordId": "src-744a7db51724669b",
+      "sourceId": "src-744a7db51724669b",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Faure%2C+Charles&page=3&lang=fr",
+      "period": "Discovered as a linked public archive/document from 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=3"
+    },
+    {
+      "recordId": "src-b897301efd711d19",
+      "sourceId": "src-b897301efd711d19",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Faure%2C+Charles&page=3&lang=en",
+      "period": "Discovered as a linked public archive/document from 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=3"
+    },
+    {
+      "recordId": "src-31d41a1f6a67e1e3",
+      "sourceId": "src-31d41a1f6a67e1e3",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "). Glaubensbote (Bâle). Africa (Londres). Church missionary Intelligencer and Record (Londres... (Londres). Chronicle of the London Missionary Society (Londres)",
+      "url": "https://www.e-periodica.ch/view/aec-001/1883/4/342",
+      "period": "Discovered as a linked public archive/document from 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=3"
+    },
+    {
+      "recordId": "src-d7a40d70599b5bf9",
+      "sourceId": "src-d7a40d70599b5bf9",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "(Gütersloh). Glanbensbote (Bâle). Africa (Londres). Church missionary Intelligencer and Record... Free Church of Scotland (Edimbourg). Missions Field (Londres).",
+      "url": "https://www.e-periodica.ch/view/aec-001/1883/4/479",
+      "period": "Discovered as a linked public archive/document from 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=3"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -210763,7 +210833,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T08:25:30.558Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T08:25:45.854Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
