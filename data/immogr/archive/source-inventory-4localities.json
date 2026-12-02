@@ -22848,10 +22848,15 @@
       "title": "Titelseiten 18",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=FrontMatter",
       "period": "Discovered as a linked public archive/document from Technik 218",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:20:14.872Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=FrontMatter",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:20:14.872Z"
     },
     {
       "recordId": "src-95ced0c70a880c8a",
@@ -152884,6 +152889,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Chapter&expand=editor"
+    },
+    {
+      "recordId": "src-cb27f0e39d771ac8",
+      "sourceId": "src-cb27f0e39d771ac8",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:topic=technology&f:type=FrontMatter&q=passugg&lang=de",
+      "period": "Discovered as a linked public archive/document from Titelseiten 18",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=FrontMatter"
+    },
+    {
+      "recordId": "src-d17b45e2ce8d8e94",
+      "sourceId": "src-d17b45e2ce8d8e94",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:topic=technology&f:type=FrontMatter&q=passugg&lang=fr",
+      "period": "Discovered as a linked public archive/document from Titelseiten 18",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=FrontMatter"
+    },
+    {
+      "recordId": "src-db197c77dfa6dcc0",
+      "sourceId": "src-db197c77dfa6dcc0",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:topic=technology&f:type=FrontMatter&q=passugg&lang=en",
+      "period": "Discovered as a linked public archive/document from Titelseiten 18",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=FrontMatter"
+    },
+    {
+      "recordId": "src-1461611982166d37",
+      "sourceId": "src-1461611982166d37",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Thema Technik",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=FrontMatter",
+      "period": "Discovered as a linked public archive/document from Titelseiten 18",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=FrontMatter"
+    },
+    {
+      "recordId": "src-9b24daa861bcc876",
+      "sourceId": "src-9b24daa861bcc876",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Gesundheitsnachrichten / A. Vogel 18",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=FrontMatter&f:journal=vgn-002",
+      "period": "Discovered as a linked public archive/document from Titelseiten 18",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=FrontMatter"
+    },
+    {
+      "recordId": "src-08be4c5bc802e380",
+      "sourceId": "src-08be4c5bc802e380",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "A. Vogel 18",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=FrontMatter&f:editor=A.%20Vogel",
+      "period": "Discovered as a linked public archive/document from Titelseiten 18",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=FrontMatter"
+    },
+    {
+      "recordId": "src-5a398f92c43c53ae",
+      "sourceId": "src-5a398f92c43c53ae",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=FrontMatter&page=2",
+      "period": "Discovered as a linked public archive/document from Titelseiten 18",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=FrontMatter"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -152904,7 +153000,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T04:20:01.574Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T04:20:14.872Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

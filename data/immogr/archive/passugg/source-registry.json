@@ -5483,6 +5483,18 @@
       "lastCheckedAt": "2026-12-02T04:19:23.174Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ee1cec4cace885e5",
+      "localityId": "passugg",
+      "name": "Titelseiten 18",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=FrontMatter",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:20:14.872Z",
+      "lastCheckedAt": "2026-12-02T04:20:14.872Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
