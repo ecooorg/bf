@@ -6071,6 +6071,18 @@
       "lastCheckedAt": "2026-12-02T05:04:36.081Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-09db5709d2f78cb6",
+      "localityId": "praden",
+      "name": "Schweizerische Bauzeitung 13",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:journal=sbz-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:06:17.682Z",
+      "lastCheckedAt": "2026-12-02T05:06:17.682Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
