@@ -3803,6 +3803,18 @@
       "lastCheckedAt": "2026-12-02T03:14:06.371Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ee5081daaafcc475",
+      "localityId": "chur",
+      "name": "Digital and Traditional Archives Management",
+      "canonicalUrl": "https://openalex.org/topics/T11657",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-02T03:14:56.983Z",
+      "lastCheckedAt": "2026-12-02T03:14:56.983Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
