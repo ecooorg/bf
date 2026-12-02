@@ -5863,6 +5863,18 @@
       "lastCheckedAt": "2026-12-02T03:21:17.076Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-39e6a25b31801a81",
+      "localityId": "tschiertschen",
+      "name": "Français",
+      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=fr&q=tschiertschen",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T03:22:39.172Z",
+      "lastCheckedAt": "2026-12-02T03:22:39.172Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
