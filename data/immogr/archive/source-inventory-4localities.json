@@ -79687,10 +79687,15 @@
       "title": "Hugger, Paul (Hg.): Welten aus Fels und Eis. Alpine Fotografie in der Schweiz, Geschichte und Gegenwart , Zürich: NZZ libro 2009.",
       "url": "https://foto-ch.ch/literature/detail/4983",
       "period": "Discovered as a linked public archive/document from Foto Gross",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203"
+      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T05:01:19.776Z",
+      "finalUrl": "https://foto-ch.ch/literature/detail/4983",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T05:01:19.776Z"
     },
     {
       "recordId": "src-47b983db2bdfbdcb",
@@ -166980,7 +166985,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T05:01:06.279Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T05:01:19.776Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
