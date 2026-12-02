@@ -549,7 +549,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
   batchInFlight=true;const started=Date.now();const results:Record<string,unknown>[]=[];const skipUrls:string[]=[];
   try{
     let discovery:Record<string,unknown>={status:'not_run'};
-    try{discovery=await discoverNextWaybackLeads();}catch(error){discovery={status:'error',reason:String((error as Error)?.message||error).slice(0,180)};console.warn('[ImmoGRArchive] archive source discovery failed',discovery.reason);}
+    try{discovery=await discoverNextArchiveSources();}catch(error){discovery={status:'error',reason:String((error as Error)?.message||error).slice(0,180)};console.warn('[ImmoGRArchive] archive source discovery failed',discovery.reason);}
     for(let i=0;i<ARCHIVE_BATCH_SIZE&&Date.now()-started<ARCHIVE_BATCH_BUDGET_MS;i++){
       const result=await runArchiveCollectionSingleCycle(skipUrls);results.push(result);
       const status=String(result.status||'');
