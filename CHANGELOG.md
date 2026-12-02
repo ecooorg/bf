@@ -1,3 +1,7 @@
+## C132 — P132.13: bound scheduled extraction reads (2026-12-02)
+- Filter archive documents by rental-relevant source family before fetching separate text blobs, avoiding unnecessary GitHub API reads across the historical and museum corpus.
+- Synchronize package metadata to 132.13.
+
 ## C132 — P132.12: Render-resident ten-minute archive processing (2026-12-02)
 - Move periodic property extraction into the existing Render ImmoGR runtime, using its configured GitHub credential to read the latest GitHub main archive and persist evidence-backed candidate cards. This avoids a second GitHub writer and preserves the repository's manual-only workflow policy.
 - Keep archive source acquisition on its existing 3–4 minute KeepAlive cycle; run property extraction independently every 10 minutes, with one initial processing pass after startup. Add conflict-safe property-file merging.
