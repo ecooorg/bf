@@ -10744,24 +10744,6 @@
       "discoveredFrom": "Official Chur Tourismus accommodation directory; owner manual-upload source list; Praden/7063 entry-level verification required"
     },
     {
-      "recordId": "src-2dd8a4046ccf47b5",
-      "sourceId": "src-2dd8a4046ccf47b5",
-      "locality": "chur",
-      "family": "current_tourism_catalogues",
-      "title": "Broschüren",
-      "url": "https://www.chur.graubuenden.ch/de/service/broschueren",
-      "period": "Discovered as a linked public archive/document from Chur regional accommodation directory — Chur/7000 entries only",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-02T11:59:08.162Z",
-      "finalUrl": "https://www.chur.graubuenden.ch/de/service/broschueren",
-      "captureReason": null,
-      "capturedAt": "2026-12-02T11:59:08.162Z"
-    },
-    {
       "recordId": "src-362d2745aa7c7fdf",
       "sourceId": "src-362d2745aa7c7fdf",
       "locality": "chur",
