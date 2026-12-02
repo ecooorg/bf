@@ -4583,6 +4583,18 @@
       "lastCheckedAt": "2026-12-02T02:46:17.272Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a8a596e57a63d037",
+      "localityId": "praden",
+      "name": "F. Pieth 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:editor=F.%20Pieth",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:47:29.771Z",
+      "lastCheckedAt": "2026-12-02T02:47:29.771Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
