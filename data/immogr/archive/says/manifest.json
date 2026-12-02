@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-02T20:53:07.617Z",
+  "updatedAt": "2026-12-02T21:38:44.166Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -274,15 +274,41 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T16:42:56.605Z",
-    "documentsScanned": 0,
+    "lastProcessedAt": "2026-12-02T21:38:44.166Z",
+    "documentsScanned": 4,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
     "removedJunkDocuments": 0,
     "manualDocuments": 0,
-    "reviewRequired": 0
+    "reviewRequired": 0,
+    "documentExtraction": {
+      "doc-c3c0141b441676d3": {
+        "parserVersion": 6,
+        "textSha256": "ecb839a4cb79fea3b39a2b2c99f1b5740cb0e3efcabc9634599877f122905391",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T21:38:44.166Z"
+      },
+      "doc-7d2c73e801c21fb9": {
+        "parserVersion": 6,
+        "textSha256": "41354f926bacbf67206a92833b73cc1c14234f0249d344d02b2c1624f79f50e4",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T21:38:44.166Z"
+      },
+      "doc-e2c4238e525d92e7": {
+        "parserVersion": 6,
+        "textSha256": "d755844fdb727a84208ab858a23bcc65f55c879e133dd340c11536974f9d1dfa",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T21:38:44.166Z"
+      },
+      "doc-c605c888df1f835b": {
+        "parserVersion": 6,
+        "textSha256": "dac2896db80bfed27ef60a5c597ac14fc09ec40e4dd051cbc33c6a1225f759cf",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T21:38:44.166Z"
+      }
+    }
   },
   "yearCoverage": {
     "2006": {
@@ -332,7 +358,7 @@
     },
     "2015": {
       "sourcePeriodClaims": 0,
-      "publishedDocuments": 0,
+      "publishedDocuments": 1,
       "propertyCandidates": 0
     },
     "2016": {
@@ -387,7 +413,7 @@
     },
     "2026": {
       "sourcePeriodClaims": 0,
-      "publishedDocuments": 0,
+      "publishedDocuments": 1,
       "propertyCandidates": 0
     }
   }
