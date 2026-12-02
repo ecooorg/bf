@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-02T16:54:14.274Z",
+  "updatedAt": "2026-12-02T20:32:50.967Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -274,15 +274,23 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T16:42:56.605Z",
-    "documentsScanned": 0,
+    "lastProcessedAt": "2026-12-02T20:32:50.967Z",
+    "documentsScanned": 1,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
     "removedJunkDocuments": 0,
     "manualDocuments": 0,
-    "reviewRequired": 0
+    "reviewRequired": 0,
+    "documentExtraction": {
+      "doc-71107a482eb636b0": {
+        "parserVersion": 6,
+        "textSha256": "1e28b794f74a0c0bdfdf6555e77667db55a33091e8eaf0b2f9b4e6f0f6bc5561",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T20:32:50.967Z"
+      }
+    }
   },
   "yearCoverage": {
     "2006": {
