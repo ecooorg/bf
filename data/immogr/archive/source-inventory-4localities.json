@@ -29354,10 +29354,15 @@
       "title": "Bibliographia scientiae naturalis Helvetica : das Schrifttum zur schweizerischen Landeskunde aus den Bereichen der Naturwissenschaften, der Geographie, der Tech",
       "url": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=bib-003",
       "period": "Discovered as a linked public archive/document from [s.n.] 141",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:11:44.671Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=bib-003",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:11:44.671Z"
     },
     {
       "recordId": "src-34fc61863ec5b372",
@@ -105088,6 +105093,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&expand=type,journal"
+    },
+    {
+      "recordId": "src-b14a556afd1a03d4",
+      "sourceId": "src-b14a556afd1a03d4",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&lang=de&f:journal=bib-003",
+      "period": "Discovered as a linked public archive/document from Bibliographia scientiae naturalis Helvetica : das Schrifttum zur schweizerischen Landeskunde aus den Bereichen der Naturwissenschaften, der Geographie, der Tech",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=bib-003"
+    },
+    {
+      "recordId": "src-bb8a23591742f920",
+      "sourceId": "src-bb8a23591742f920",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&lang=fr&f:journal=bib-003",
+      "period": "Discovered as a linked public archive/document from Bibliographia scientiae naturalis Helvetica : das Schrifttum zur schweizerischen Landeskunde aus den Bereichen der Naturwissenschaften, der Geographie, der Tech",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=bib-003"
+    },
+    {
+      "recordId": "src-120acc1089735699",
+      "sourceId": "src-120acc1089735699",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&lang=en&f:journal=bib-003",
+      "period": "Discovered as a linked public archive/document from Bibliographia scientiae naturalis Helvetica : das Schrifttum zur schweizerischen Landeskunde aus den Bereichen der Naturwissenschaften, der Geographie, der Tech",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=bib-003"
+    },
+    {
+      "recordId": "src-512c2440fed486bc",
+      "sourceId": "src-512c2440fed486bc",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Schweizerische Landesbibliothek 9",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:editor=Schweizerische%20Landesbibliothek&f:journal=bib-003",
+      "period": "Discovered as a linked public archive/document from Bibliographia scientiae naturalis Helvetica : das Schrifttum zur schweizerischen Landeskunde aus den Bereichen der Naturwissenschaften, der Geographie, der Tech",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=bib-003"
+    },
+    {
+      "recordId": "src-35463496d9f7a9bf",
+      "sourceId": "src-35463496d9f7a9bf",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Naturwissenschaften 9",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=sciences&f:author=%5Bs.n.%5D&f:journal=bib-003",
+      "period": "Discovered as a linked public archive/document from Bibliographia scientiae naturalis Helvetica : das Schrifttum zur schweizerischen Landeskunde aus den Bereichen der Naturwissenschaften, der Geographie, der Tech",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=bib-003"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -105108,7 +105178,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T02:11:32.080Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T02:11:44.671Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
