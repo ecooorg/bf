@@ -3887,6 +3887,18 @@
       "lastCheckedAt": "2026-12-02T03:20:12.875Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-292f284a267c9f2e",
+      "localityId": "chur",
+      "name": "Libraries, Manuscripts, and Books",
+      "canonicalUrl": "https://openalex.org/topics/T14386",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-02T03:21:03.879Z",
+      "lastCheckedAt": "2026-12-02T03:21:03.879Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
