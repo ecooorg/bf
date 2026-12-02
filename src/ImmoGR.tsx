@@ -42,19 +42,13 @@ export default function ImmoGR() {
    <label htmlFor="immogr-locality" style={{display:'block',fontSize:12,color:'#9aadc5',marginBottom:5}}>Выберите один из 45 населённых пунктов</label>
    <select id="immogr-locality" data-testid="immogr-locality-dropdown" value={selected} onChange={e=>{setSelected(e.target.value);setSelectorOpen(false);setReport(null);setError('');}} style={{width:'100%',minHeight:42,borderRadius:7,padding:8,color:'#eef4ff',background:'#14283e',border:'1px solid #52708e'}}>{LOCALITIES.map(([id,name])=><option key={id} value={id}>{name}</option>)}</select>
   </div>}
-  {status&&<section data-testid="immogr-archive-status" style={{...cardStyle,marginBottom:12}}>
-   <strong>Архив: {status.propertyRecords} объектов · {status.documents} документов · {status.sources} источников</strong>
-   <div style={{color:'#a9bdd1',fontSize:12,marginTop:5}}>Покрытие категорий: {status.sourceFamiliesCovered}/{status.sourceFamiliesTotal}; не закрыто: {status.sourceFamiliesUnresolved}. Карточки в архиве: {status.searchReady?'да':'пока нет'}.</div>
-  </section>}
+  {status&&<details data-testid="immogr-archive-status" style={{...cardStyle,marginBottom:12}}>
+   <summary style={{cursor:'pointer',fontSize:12,color:'#9aadc5'}}>Состояние архива: {status.propertyRecords} кандидатов · {status.documents} документов · {status.sources} источников</summary>
+   <div style={{color:'#a9bdd1',fontSize:12,marginTop:5}}>Покрытие категорий: {status.sourceFamiliesCovered}/{status.sourceFamiliesTotal}; не закрыто: {status.sourceFamiliesUnresolved}. Эти показатели описывают полноту исследования, а не количество объявлений.</div>
+  </details>}
   {error&&<div role="alert" style={{padding:10,marginBottom:12,borderRadius:8,background:'#38271f',border:'1px solid #79523c',color:'#ffd0bd'}}>{error}</div>}
-  {report&&<div aria-live="polite" style={{marginBottom:12}}><strong>{localityName}: {report.documentMatches.length} документов и {cards.length} карточек объектов</strong></div>}
-  {report&&report.documentMatches.length>0&&<details data-testid="immogr-archive-documents" style={{...cardStyle,marginBottom:12}}><summary style={{cursor:'pointer',fontWeight:700}}>Архив источников: {report.documentMatches.length} документов (вспомогательные материалы)</summary><div style={{marginTop:8}}>{report.documentMatches.map(doc=><article key={doc.id} style={{padding:'7px 0',borderBottom:'1px solid #29435f'}}><a href={doc.url} target="_blank" rel="noopener noreferrer" style={{color:'#b8d9f5',fontSize:13,fontWeight:700}}>{doc.title}</a><div style={{fontSize:11,color:'#91a9c0',marginTop:3}}>{doc.publisher||doc.sourceFamily} · {doc.publishedAt||'дата не указана'} · {doc.retrievedAt}</div>{doc.excerpt&&<p style={{fontSize:12,color:'#c1cfde',margin:'4px 0 0'}}>{doc.excerpt}</p>}</article>)}</div></details>}
-  {report&&<section data-testid="immogr-archive-coverage" style={{...cardStyle,marginBottom:12}}>
-   <h2 style={{fontSize:16,margin:'0 0 7px'}}>Покрытие источников</h2>
-   <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,250px),1fr))',gap:5}}>{report.coverage.map(f=><div key={f.id} style={{fontSize:12,color:'#c1cfde',padding:5,borderBottom:'1px solid #29435f'}}><strong>{f.label}</strong><br/>{statusLabel[f.status]||f.status} · {f.sourceCount} источников · {f.documentCount} документов</div>)}</div>
-   {!report.completeness.complete&&<p style={{color:'#d8c18c',fontSize:12,marginBottom:0}}>Полнота архива пока не подтверждена. Неисследованные категории не считаются пустыми.</p>}
-  </section>}
-  {report&&cards.length===0&&<div style={{...cardStyle,color:'#c1cfde'}}>{report.documentMatches.length>0?'Документы найдены, но в них ещё не выделены подтверждённые независимые жилые единицы.':'В локальном архиве пока нет документов и карточек объектов. Это означает, что архив ещё не наполнен, а не отсутствие сдававшихся домов.'}</div>}
+  {report&&<div aria-live="polite" style={{marginBottom:12}}><strong>{localityName}: {cards.length} карточек жилых объектов</strong><span style={{display:'block',fontSize:12,color:'#9aadc5',marginTop:3}}>Кандидаты с неподтверждёнными фактами помечены «Требует проверки».</span></div>}
+
   {cards.length>0&&<div data-testid="immogr-candidate-cards" style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,330px),1fr))',gap:8,alignItems:'start'}}>
    {cards.map(card=><article key={card.id} style={cardStyle}><h3 style={{fontSize:15,lineHeight:1.25,margin:'0 0 5px',overflowWrap:'anywhere'}}>{card.url?<a href={card.url} target="_blank" rel="noopener noreferrer" style={{color:'#f1f6ff',textDecoration:'none'}}>{card.title}</a>:card.title}</h3>
     <div style={{marginBottom:4}}><span style={chipStyle}>{card.locality}</span><span style={chipStyle}>{({apartment:'Квартира',house:'Дом',chalet:'Шале',room:'Комната',other:'Жилой объект',unknown:'Тип не установлен'} as Record<string,string>)[card.unitType||'unknown']}</span><span style={chipStyle}>{card.status==='cross_checked_historical_current'?'Историческое и текущее подтверждение':card.status==='provisional_historical_candidate'?'Исторический кандидат · проверка не завершена':card.status==='needs_review'?'Требует проверки':card.status||'Статус неизвестен'}</span></div>
@@ -63,10 +57,18 @@ export default function ImmoGR() {
     <div style={{fontSize:11,color:'#9eb8cf',marginTop:6}}>{card.rentalEpisodes.length} периодов аренды · {card.evidence.length} подтверждающих записей</div>
     {card.roles.length>0&&<div style={{fontSize:12,marginTop:5}}><strong>Роли:</strong> {card.roles.map(x=>x.name+' — '+x.role).join('; ')}</div>}
     {card.contacts.length>0&&<div style={{fontSize:12,marginTop:5}}><strong>Публичные контакты:</strong> {card.contacts.map(x=>x.type+': '+x.value+' ('+x.role+')').join('; ')}</div>}
-    {card.evidence.map((e,i)=><div key={e.documentId||e.url+':'+i} style={{fontSize:11,color:'#8fa9c1',marginTop:5}}><a href={e.url} target="_blank" rel="noopener noreferrer" style={{color:'#a9c9e6'}}>{e.title||e.url}</a>{e.page?' · стр. '+e.page:''}{e.entry?' · запись '+e.entry:''}{e.quote?<div>«{e.quote}»</div>:null}</div>)}
+    {card.evidence.length>0&&<details style={{marginTop:7,fontSize:11,color:'#9eb8cf'}}><summary style={{cursor:'pointer'}}>Источники и доказательства ({card.evidence.length})</summary>{card.evidence.map((e,i)=><div key={e.documentId||e.url+':'+i} style={{marginTop:5}}><a href={e.url} target="_blank" rel="noopener noreferrer" style={{color:'#a9c9e6'}}>{e.title||e.url}</a>{e.page?' · стр. '+e.page:''}{e.entry?' · запись '+e.entry:''}{e.quote?<div>«{e.quote}»</div>:null}</div>)}</details>}
     {card.supportingDocuments?.length? <div data-testid="immogr-manual-supporting-documents" style={{fontSize:11,color:'#9eb8cf',marginTop:7}}><strong>Подтверждающие материалы из manual_uploads:</strong>{card.supportingDocuments.map(doc=><div key={doc.id} style={{marginTop:4}}><a href={doc.url} target="_blank" rel="noopener noreferrer" style={{color:'#b8d9f5'}}>{doc.title}</a>{doc.pageCount?' · '+doc.pageCount+' стр.':''}{doc.excerpt?<div>{doc.excerpt}</div>:null}</div>)}</div>:null}
    </article>)}
   </div>}
+  {report&&report.documentMatches.length>0&&<details data-testid="immogr-archive-documents" style={{...cardStyle,marginBottom:12}}><summary style={{cursor:'pointer',fontWeight:700}}>Архив источников: {report.documentMatches.length} документов (вспомогательные материалы)</summary><div style={{marginTop:8}}>{report.documentMatches.map(doc=><article key={doc.id} style={{padding:'7px 0',borderBottom:'1px solid #29435f'}}><a href={doc.url} target="_blank" rel="noopener noreferrer" style={{color:'#b8d9f5',fontSize:13,fontWeight:700}}>{doc.title}</a><div style={{fontSize:11,color:'#91a9c0',marginTop:3}}>{doc.publisher||doc.sourceFamily} · {doc.publishedAt||'дата не указана'} · {doc.retrievedAt}</div>{doc.excerpt&&<p style={{fontSize:12,color:'#c1cfde',margin:'4px 0 0'}}>{doc.excerpt}</p>}</article>)}</div></details>}
+  {report&&<section data-testid="immogr-archive-coverage" style={{...cardStyle,marginBottom:12}}>
+   <h2 style={{fontSize:16,margin:'0 0 7px'}}>Покрытие источников</h2>
+   <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,250px),1fr))',gap:5}}>{report.coverage.map(f=><div key={f.id} style={{fontSize:12,color:'#c1cfde',padding:5,borderBottom:'1px solid #29435f'}}><strong>{f.label}</strong><br/>{statusLabel[f.status]||f.status} · {f.sourceCount} источников · {f.documentCount} документов</div>)}</div>
+   {!report.completeness.complete&&<p style={{color:'#d8c18c',fontSize:12,marginBottom:0}}>Полнота архива пока не подтверждена. Неисследованные категории не считаются пустыми.</p>}
+  </section>}
+  {report&&cards.length===0&&<div style={{...cardStyle,color:'#c1cfde'}}>{report.documentMatches.length>0?'Документы найдены, но в них ещё не выделены подтверждённые независимые жилые единицы.':'В локальном архиве пока нет документов и карточек объектов. Это означает, что архив ещё не наполнен, а не отсутствие сдававшихся домов.'}</div>}
+
   {report&&<p style={{color:'#829bb3',fontSize:11,marginTop:12}}>{report.disclaimer}</p>}
  </main>;
 }
