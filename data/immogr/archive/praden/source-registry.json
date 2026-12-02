@@ -1163,6 +1163,18 @@
       "lastCheckedAt": "2026-12-02T11:45:35.217Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-943c71817cd3c31f",
+      "localityId": "praden",
+      "name": "SwissCollections record for Praden: Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:10 500 und 1:14 000 ; E 9°34'-E 9°43'/N 46°51'-N 46°45' Zürich, ZB, Kartensammlung , 16 Jh 09: 45",
+      "canonicalUrl": "https://swisscollections.ch/Record/991062654079705501?sid=268726460",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T17:30:31.268Z",
+      "lastCheckedAt": "2026-12-02T17:30:31.268Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
