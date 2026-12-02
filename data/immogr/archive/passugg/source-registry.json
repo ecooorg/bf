@@ -4007,6 +4007,18 @@
       "lastCheckedAt": "2026-12-02T02:11:06.978Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ff8a16a63174b9cf",
+      "localityId": "passugg",
+      "name": "Heft 1’248",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&expand=author",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:11:58.375Z",
+      "lastCheckedAt": "2026-12-02T02:11:58.375Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
