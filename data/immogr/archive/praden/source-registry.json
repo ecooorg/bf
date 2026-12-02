@@ -3695,6 +3695,18 @@
       "lastCheckedAt": "2026-12-02T01:40:31.173Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-65d0130967221a3b",
+      "localityId": "praden",
+      "name": "Schmid, M. 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Schmid,%20M.&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:41:15.079Z",
+      "lastCheckedAt": "2026-12-02T01:41:15.079Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
