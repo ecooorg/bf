@@ -3323,6 +3323,18 @@
       "lastCheckedAt": "2026-12-02T01:23:42.680Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bcdfb9dab214790e",
+      "localityId": "passugg",
+      "name": "Visuell plus : Zeitschrift des Schweizerischen Gehörlosenbundes & Schweizerischen Gehörlosen Sportverbandes 113",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:journal=vpl-002&expand=journal",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:24:32.073Z",
+      "lastCheckedAt": "2026-12-02T01:24:32.073Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
