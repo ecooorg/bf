@@ -2531,6 +2531,18 @@
       "lastCheckedAt": "2026-12-02T01:38:27.371Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-04670daafe644cca",
+      "localityId": "chur",
+      "name": "Technik 40’524",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:topic=technology",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:39:10.775Z",
+      "lastCheckedAt": "2026-12-02T01:39:10.775Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
