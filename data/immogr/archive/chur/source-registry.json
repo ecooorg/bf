@@ -4487,6 +4487,18 @@
       "lastCheckedAt": "2026-12-02T04:20:27.975Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-69b6279dd001e9a1",
+      "localityId": "chur",
+      "name": "4 : Zentralstelle (1979-1998)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432117305501/HierarchyTree?recordID=991170432117305501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T04:21:19.679Z",
+      "lastCheckedAt": "2026-12-02T04:21:19.679Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
