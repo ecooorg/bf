@@ -3143,6 +3143,18 @@
       "lastCheckedAt": "2026-12-02T02:23:09.971Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-42419858d9fc59b6",
+      "localityId": "chur",
+      "name": "[s.n.] 130",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:author=%5Bs.n.%5D",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:24:29.371Z",
+      "lastCheckedAt": "2026-12-02T02:24:29.371Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
