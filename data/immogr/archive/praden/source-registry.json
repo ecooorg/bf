@@ -8051,6 +8051,18 @@
       "lastCheckedAt": "2026-12-02T09:24:32.220Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bdcb8ba367c27a58",
+      "localityId": "praden",
+      "name": "Sozialwissenschaften 284",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:type=Issue&f:journal=sha-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:26:01.529Z",
+      "lastCheckedAt": "2026-12-02T09:26:01.529Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
