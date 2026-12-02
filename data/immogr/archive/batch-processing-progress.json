@@ -27,9 +27,10 @@
     "trin-mulin",
     "untervaz",
     "zizers",
-    "cazis"
+    "cazis",
+    "domleschg"
   ],
-  "currentLocality": "domleschg",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -279,8 +280,18 @@
       "processedLocalities": [
         "cazis"
       ]
+    },
+    {
+      "localityId": "domleschg",
+      "status": "completed",
+      "commitSha": "f69741ecbfeb520f9e35f7dc9090d9f78bb7ff87",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "domleschg"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:36:19.425Z"
+  "updatedAt": "2026-12-02T21:36:25.791Z"
 }
