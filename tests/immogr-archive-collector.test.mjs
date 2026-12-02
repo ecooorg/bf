@@ -248,3 +248,10 @@ test('manual upload filename routing uses whole locality tokens and never guesse
  assert.equal(localityForFilename('Raetisches-museum-JB23_digital.pdf'),null);
  assert.equal(localityForFilename('Churchill_history_2023.pdf'),null);
 });
+
+test('P132.27 manual PDFs are counted separately from committed documents',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
+ assert.ok(collector.includes('documents:docs.length,propertyRecords:byId.size'));
+ assert.ok(collector.includes('manualDocuments:manualDocs.length'));
+});
