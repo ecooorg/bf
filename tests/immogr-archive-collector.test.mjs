@@ -289,7 +289,7 @@ test('catalogue parser does not borrow a following hotel address or contact',()=
 test('catalogue parser does not treat a room count as a street address',()=>{
  const locality=ARCHIVE_LOCALITIES.find(item=>item.id==='tschiertschen');
  const doc={documentId:'tsch-room-2015',sourceId:'tsch-room-2015',localityId:'tschiertschen',sourceFamily:'historical_accommodation_catalogues',title:'Tschiertschen_Accommodation_2015',url:'https://example.org/tsch.pdf',publishedAt:'2015-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};
- const text='Bächlistall — rooms 3 — 7064 Tschiertschen — Tel +41 81 373 11 06';
+ const text='Ferienwohnung Bergblick — 3 rooms — 7064 Tschiertschen — Tel +41 81 373 11 06';
  const candidates=extractArchivedRentalCandidates(doc,{id:'tschiertschen',name:locality.canonicalName},text,'2026-12-02T00:00:00.000Z');
  assert.equal(candidates.length,1);
  assert.equal(candidates[0].address,null);
