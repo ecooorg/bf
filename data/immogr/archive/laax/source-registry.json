@@ -107,6 +107,18 @@
       "lastCheckedAt": "2026-12-02T20:02:29.915Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d5a4199f7cea48d3",
+      "localityId": "laax",
+      "name": "Internet Archive record for Laax: Reuters - WATCH: Olympic champion Chloe Kim soared to the halfpipe win at the World Cup event in Laax, Switzerland after a two-year absence",
+      "canonicalUrl": "https://archive.org/details/twitter-1355897375471136772",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T20:05:57.712Z",
+      "lastCheckedAt": "2026-12-02T20:05:57.712Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
