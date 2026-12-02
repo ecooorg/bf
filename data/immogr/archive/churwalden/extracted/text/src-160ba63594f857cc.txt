@@ -1,0 +1,310 @@
+Churwalden 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Churwalden 
+
+ Churwalden: klimatischer Höhenkurort, Ct. Graubünden, Schweiz
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Churwalden : klimatischer Höhenkurort, Ct. Graubünden, Schweiz - Aarau , [189-] 
+
+ 63 S. : Ill. 
+
+ Zürich, ZB, Weitere Sammlungen , A Bro 4940 
+
+ LEADER 
+ 00000nam a22000002c 4500 
+
+ 001 
+ 991081534819705501 
+
+ 005 
+ 20241219141315.0 
+
+ 008 
+ 071011s189u sz 00| | ger 
+
+ 035 
+
+ |a  (swissbib)171173376-41slsp_network 
+
+ 035 
+
+ |a  171173376 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)006103422EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991081534819705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990061034220205508 
+ |9  (41SLSP_UZB)990061034220205508 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A200 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Churwalden 
+ |b  klimatischer Höhenkurort, Ct. Graubünden, Schweiz 
+
+ 264 
+
+ 1 
+
+ |a  Aarau 
+ |b  Atelier artistique Müller & Co 
+ |c  [189-] 
+
+ 300 
+
+ |a  63 S. 
+ |b  Ill. 
+
+ 852 
+ 4 
+
+ |b  Z01 
+ |c  05 
+ |j  A Bro 4940 
+ |9  (41SLSP_UZB)990061034220205508 
+
+ 900 
+
+ |a  IDSZRMedeaZBZ 
+ |b  IDSZRSWK 
+
+ 900 
+
+ |a  IDSZRMedeaZBZ 
+ |b  IDSZRJahr 
+
+ 949 
+
+ |c  05 
+ |p  11 
+ |j  A Bro 4940 
+ |b  Z01 
+ |9  (41SLSP_UZB)990061034220205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990061034220205508 
+ |9  (41SLSP_UZB)990061034220205508 
+
+ 990 
+
+ |a  Z01_SAC 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990061034220205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Weitere Sammlungen , A Bro 4940 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Alte Drucke und Rara 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Churwalden : klimatischer Höhenkurort, Ct. Graubünden, Schweiz 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Aarau , Atelier artistique Müller & Co , [189-] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 63 S. : Ill. 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Ort: 
+
+ Aarau 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991081534819705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)171173376-41slsp_network 
+
+ 171173376 
+
+ (NEBIS)006103422EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991081534819705501 
+
+ (41SLSP_UZB)990061034220205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen
