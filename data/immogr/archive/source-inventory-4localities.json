@@ -12637,6 +12637,84 @@
       "finalUrl": "https://swisscollections.ch/Record/991037386339705501?sid=268729208",
       "captureReason": null,
       "capturedAt": "2026-12-02T18:30:35.679Z"
+    },
+    {
+      "recordId": "src-a4f25ce97e0ceed8",
+      "locality": "churwalden",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Churwalden: Gedenkblatt für die Baumeisterfamilie Kuoni",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1988/30/98",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Churwalden%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-ca6fa8f1688de482",
+      "locality": "churwalden",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Churwalden: /view/bjb-002/1988/30/103",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1988/30/103",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Churwalden%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a05dc8712e18652d",
+      "locality": "churwalden",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Churwalden: /view/bjb-002/1988/30/111",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1988/30/111",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Churwalden%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b1e321e9f3ead620",
+      "locality": "churwalden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Churwalden: Hôtel und Pension Krone Churwalden Graubünden Schweiz [Erscheinungsdatum nicht ermittelbar] s. l. Basel, Universitätsbibliothek , UBH hw IV 31:23",
+      "url": "https://swisscollections.ch/Record/991091868509705501?sid=268729296",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Churwalden%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-1c847d41c8e17298",
+      "locality": "churwalden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Churwalden: Churwalden Ca. 1930 Teilserie=Sub-series=Sous-série Basel, Schweiz. Wirtschaftsarchiv , SWA PA 618 6",
+      "url": "https://swisscollections.ch/Record/991170432914805501?sid=268729296",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Churwalden%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5a90c84d5df7737d",
+      "locality": "churwalden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Churwalden: Churwalden : klimatischer Höhenkurort, Ct. Graubünden, Schweiz [189-] Aarau : Atelier artistique Müller & Co Zürich, ZB, Weitere Sammlungen , A Bro 4940",
+      "url": "https://swisscollections.ch/Record/991081534819705501?sid=268729296",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Churwalden%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12799,28 +12877,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:33:42.763Z",
-      "leadsAdded": 12,
+      "lastProbedAt": "2026-12-02T18:32:10.386Z",
+      "leadsAdded": 18,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "http_429"
       },
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
+          "error:The operation was aborted due to timeout"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T18:32:10.386Z"
     },
     {
       "locality": "domat-ems",
@@ -14442,6 +14525,6 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "bonaduz",
-  "lastDiscoveryAt": "2026-12-02T18:30:19.098Z"
+  "discoveryCursorLocality": "churwalden",
+  "lastDiscoveryAt": "2026-12-02T18:32:10.386Z"
 }
