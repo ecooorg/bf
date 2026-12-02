@@ -3299,6 +3299,18 @@
       "lastCheckedAt": "2026-12-02T02:35:04.373Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f7112c5f01a4110b",
+      "localityId": "chur",
+      "name": "Kreis, Alfred 18",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&f:author=Kreis,%20Alfred",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:35:52.482Z",
+      "lastCheckedAt": "2026-12-02T02:35:52.482Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
