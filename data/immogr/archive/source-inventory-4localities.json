@@ -15512,10 +15512,15 @@
       "title": "1 : Deutschland, Bremen: Norddeutscher Lloyd - Menu (1971)",
       "url": "https://swisscollections.ch/Record/991170493593705501/HierarchyTree?recordID=991170493593705501",
       "period": "Discovered as a linked public archive/document from Passugg: Fontes Helvetia Ca. 1940-ca. 1960 Teilserie=Sub-series=Sous-série Basel, Schweiz. Wirtschaftsarchiv , SWA PA 601 HAS 001.1.397",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991170432940005501?sid=268670759"
+      "discoveredFrom": "https://swisscollections.ch/Record/991170432940005501?sid=268670759",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:37:12.771Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170493593705501/HierarchyTree?recordID=991170493593705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:37:12.771Z"
     },
     {
       "recordId": "src-17d5862d60ae4163",
@@ -69511,6 +69516,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991106719769705501/HierarchyTree?recordID=991106719769705501"
+    },
+    {
+      "recordId": "src-4aa3095c64d36608",
+      "sourceId": "src-4aa3095c64d36608",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Deutschland, Bremen: Norddeuts...",
+      "url": "https://swisscollections.ch/Record/991170493593705501",
+      "period": "Discovered as a linked public archive/document from 1 : Deutschland, Bremen: Norddeutscher Lloyd - Menu (1971)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170493593705501/HierarchyTree?recordID=991170493593705501"
+    },
+    {
+      "recordId": "src-6c1158b3fce39322",
+      "sourceId": "src-6c1158b3fce39322",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991170493593705501/https&",
+      "period": "Discovered as a linked public archive/document from 1 : Deutschland, Bremen: Norddeutscher Lloyd - Menu (1971)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170493593705501/HierarchyTree?recordID=991170493593705501"
+    },
+    {
+      "recordId": "src-78e1851af862d124",
+      "sourceId": "src-78e1851af862d124",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991170493593705501/&",
+      "period": "Discovered as a linked public archive/document from 1 : Deutschland, Bremen: Norddeutscher Lloyd - Menu (1971)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170493593705501/HierarchyTree?recordID=991170493593705501"
+    },
+    {
+      "recordId": "src-a20985b3e930e107",
+      "sourceId": "src-a20985b3e930e107",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Online via e-manuscripta",
+      "url": "https://swisscollections.ch/Record/991170493593705501/http&",
+      "period": "Discovered as a linked public archive/document from 1 : Deutschland, Bremen: Norddeutscher Lloyd - Menu (1971)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170493593705501/HierarchyTree?recordID=991170493593705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -69531,7 +69588,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T00:37:03.478Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T00:37:12.771Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

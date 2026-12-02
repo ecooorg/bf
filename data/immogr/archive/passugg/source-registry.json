@@ -2591,6 +2591,18 @@
       "lastCheckedAt": "2026-12-02T00:36:34.371Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e75b4d61fb4b9a3a",
+      "localityId": "passugg",
+      "name": "1 : Deutschland, Bremen: Norddeutscher Lloyd - Menu (1971)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170493593705501/HierarchyTree?recordID=991170493593705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:37:12.771Z",
+      "lastCheckedAt": "2026-12-02T00:37:12.771Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
