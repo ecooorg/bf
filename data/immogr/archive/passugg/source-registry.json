@@ -4775,6 +4775,18 @@
       "lastCheckedAt": "2026-12-02T03:10:50.781Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fbeef957705e6fc3",
+      "localityId": "passugg",
+      "name": "Künste, Architektur 160",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=arts,%20architecture&f:editor=Schweizerischer%20Geh%C3%B6rlosenbund",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:11:41.373Z",
+      "lastCheckedAt": "2026-12-02T03:11:41.373Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
