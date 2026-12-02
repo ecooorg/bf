@@ -2555,6 +2555,18 @@
       "lastCheckedAt": "2026-12-02T12:04:51.840Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1128f6fac9944284",
+      "localityId": "chur",
+      "name": "Culinary offers",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/en/booking/offers/culinary-offers",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T12:05:04.037Z",
+      "lastCheckedAt": "2026-12-02T12:05:04.037Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
