@@ -4163,6 +4163,18 @@
       "lastCheckedAt": "2026-12-02T02:24:17.185Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6374ce3854e226f4",
+      "localityId": "passugg",
+      "name": "Artikel 24",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:editor=Schweizer%20Hotelier-Verein",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:25:05.474Z",
+      "lastCheckedAt": "2026-12-02T02:25:05.474Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
