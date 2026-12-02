@@ -15767,10 +15767,15 @@
       "title": "Lektor, Johannes 2",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Lektor,%20Johannes&f:journal=neb-001",
       "period": "Discovered as a linked public archive/document from Nebelspalter : das Humor- und Satire-Magazin 368",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=neb-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=neb-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:45:23.972Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Lektor,%20Johannes&f:journal=neb-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:45:23.972Z"
     },
     {
       "recordId": "src-7ab5a500e050ddd3",
@@ -70892,6 +70897,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991011808899705501/HierarchyTree?recordID=991011808899705501"
+    },
+    {
+      "recordId": "src-5fa4b66b0c570492",
+      "sourceId": "src-5fa4b66b0c570492",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Lektor%2C+Johannes&lang=de&f:journal=neb-001",
+      "period": "Discovered as a linked public archive/document from Lektor, Johannes 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Lektor,%20Johannes&f:journal=neb-001"
+    },
+    {
+      "recordId": "src-9a9802f613180a89",
+      "sourceId": "src-9a9802f613180a89",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Lektor%2C+Johannes&lang=fr&f:journal=neb-001",
+      "period": "Discovered as a linked public archive/document from Lektor, Johannes 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Lektor,%20Johannes&f:journal=neb-001"
+    },
+    {
+      "recordId": "src-29752ac7a3c329a1",
+      "sourceId": "src-29752ac7a3c329a1",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Lektor%2C+Johannes&lang=en&f:journal=neb-001",
+      "period": "Discovered as a linked public archive/document from Lektor, Johannes 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Lektor,%20Johannes&f:journal=neb-001"
+    },
+    {
+      "recordId": "src-7f21e7d5643ace2e",
+      "sourceId": "src-7f21e7d5643ace2e",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Nebelspalter : das Humor- und Satire-Magazin",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Lektor,%20Johannes",
+      "period": "Discovered as a linked public archive/document from Lektor, Johannes 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Lektor,%20Johannes&f:journal=neb-001"
+    },
+    {
+      "recordId": "src-96d3b6e1cd413447",
+      "sourceId": "src-96d3b6e1cd413447",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Künste, Architektur 2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=arts,%20architecture&f:author=Lektor,%20Johannes&f:journal=neb-001",
+      "period": "Discovered as a linked public archive/document from Lektor, Johannes 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Lektor,%20Johannes&f:journal=neb-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -70912,7 +70982,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T00:45:10.472Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T00:45:23.972Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
