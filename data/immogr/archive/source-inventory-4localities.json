@@ -12115,19 +12115,6 @@
       "capturedAt": "2026-12-02T18:09:48.559Z"
     },
     {
-      "recordId": "src-dd503db477152602",
-      "locality": "parpan",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Parpan: Autorenspiegel",
-      "url": "https://www.e-periodica.ch/view/bjb-002/2013/55/167",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Parpan%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-f32cf0a631988f38",
       "locality": "parpan",
       "family": "e_periodica_discovery",
@@ -12218,8 +12205,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "malans",
-  "lastCollectionAt": "2026-12-02T18:09:48.559Z",
+  "collectionCursorLocality": "parpan",
+  "lastCollectionAt": "2026-12-02T18:09:55.052Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
