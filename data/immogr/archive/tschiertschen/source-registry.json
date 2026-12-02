@@ -4303,6 +4303,18 @@
       "lastCheckedAt": "2026-12-02T01:25:38.077Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b380502e0765c701",
+      "localityId": "tschiertschen",
+      "name": "[No. 18] : Geologische Karte des Calanda / aufgenommen 1893 1894 von Chr. Piperoff ; westlich der Ta...",
+      "canonicalUrl": "https://swisscollections.ch/Record/991028434129705501/HierarchyTree?recordID=991028434129705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:26:25.273Z",
+      "lastCheckedAt": "2026-12-02T01:26:25.273Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

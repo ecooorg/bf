@@ -27804,10 +27804,15 @@
       "title": "[No. 18] : Geologische Karte des Calanda / aufgenommen 1893 1894 von Chr. Piperoff ; westlich der Ta...",
       "url": "https://swisscollections.ch/Record/991028434129705501/HierarchyTree?recordID=991028434129705501",
       "period": "Discovered as a linked public archive/document from Arosa von Joos Cadisch 1919-1921 ; herausgegeben von der Schweiz. Geol. Kommission unter Leitung von Alb. Heim 1922 1 Karte 1:25 000 ; E 9°31&#039;-E 9°43&#039;",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991008841159705501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991008841159705501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:26:25.273Z",
+      "finalUrl": "https://swisscollections.ch/Record/991028434129705501/HierarchyTree?recordID=991028434129705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:26:25.273Z"
     },
     {
       "recordId": "src-f0afc0bc05f03e42",
@@ -83422,6 +83427,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi"
+    },
+    {
+      "recordId": "src-bb70586c1452b1e4",
+      "sourceId": "src-bb70586c1452b1e4",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Geologische Karte des Calanda",
+      "url": "https://swisscollections.ch/Record/991028434129705501",
+      "period": "Discovered as a linked public archive/document from [No. 18] : Geologische Karte des Calanda / aufgenommen 1893 1894 von Chr. Piperoff ; westlich der Ta...",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991028434129705501/HierarchyTree?recordID=991028434129705501"
+    },
+    {
+      "recordId": "src-9d2f96b825a9e143",
+      "sourceId": "src-9d2f96b825a9e143",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991028434129705501/&",
+      "period": "Discovered as a linked public archive/document from [No. 18] : Geologische Karte des Calanda / aufgenommen 1893 1894 von Chr. Piperoff ; westlich der Ta...",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991028434129705501/HierarchyTree?recordID=991028434129705501"
+    },
+    {
+      "recordId": "src-2abd8c1c6316db88",
+      "sourceId": "src-2abd8c1c6316db88",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Online via e-rara.ch ; Volltext",
+      "url": "https://swisscollections.ch/Record/991028434129705501/http&",
+      "period": "Discovered as a linked public archive/document from [No. 18] : Geologische Karte des Calanda / aufgenommen 1893 1894 von Chr. Piperoff ; westlich der Ta...",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991028434129705501/HierarchyTree?recordID=991028434129705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -83442,7 +83486,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:26:14.372Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:26:25.273Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

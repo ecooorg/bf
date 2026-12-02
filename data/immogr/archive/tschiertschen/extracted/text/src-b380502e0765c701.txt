@@ -1,0 +1,189 @@
+Geologische Karte des Calanda 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Geologische Karte des Calanda 
+
+ Geologische Karte des Calanda
+
+ Piperoff, Christo 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Geologische Karte des Calanda / aufgenommen 1893 1894 von Chr. Piperoff ; westlich der Tamina ergänzt von Alb. Heim - Winterthur , [1897] 
+
+ 1 Karte : mehrfarbig ; 50 x 37 cm 
+
+ Zürich, ZB, Kartensammlung , 3 Jh 16: 4 
+
+ LEADER 
+ 00000nea a2200000 c 4500 
+
+ 001 
+ 991028434129705501 
+
+ 005 
+ 20260701171941.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 880219s1897 sz | | ger|d 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.3931/e-rara-30739 
+ |2  doi 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  50000 
+ |d  E0092300 
+ |e  E0093500 
+ |f  N0470100 
+ |g  N0464700 
+
+ 035 
+
+ |a  (swissbib)130838063-41slsp_network 
+
+ 035 
+
+ |a  130838063 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)000451141EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991028434129705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990004511410205508 
+ |9  (41SLSP_UZB)990004511410205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |d  CH-ZuSLS 
+ |b  ger 
+ |e  rda 
+
+ 100 
+ 1 
+
+ |a  Piperoff, Christo 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Geologische Karte des Calanda 
+ |c  aufgenommen 1893 1894 von Chr. Piperoff ; westlich der Tamina ergänzt von Alb. Heim 
+
+ 255 
+
+ |a  1:50 000 
+ |c  E 9°23'-E 9°35'/N 47°01'-N 46°47' 
+
+ 264 
+
+ 1 
+
+ |a  Winterthur 
+ |b  Schlumpf 
+ |c  [1897] 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  50 x 37 cm 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 490 
+ 1 
+
+ |a  [Geologische Karte der Schweiz. Spezialkarten] 
+ |v  [N
