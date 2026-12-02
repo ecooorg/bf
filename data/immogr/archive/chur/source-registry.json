@@ -2231,6 +2231,18 @@
       "lastCheckedAt": "2026-12-02T00:51:35.376Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-27f271ab93700b39",
+      "localityId": "chur",
+      "name": "Fotos",
+      "canonicalUrl": "https://foto-ch.ch/photos",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T01:00:46.871Z",
+      "lastCheckedAt": "2026-12-02T01:00:46.871Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

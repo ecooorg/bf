@@ -19744,10 +19744,15 @@
       "title": "Fotos",
       "url": "https://foto-ch.ch/photos",
       "period": "Discovered as a linked public archive/document from fotoCH: Chur old town and outskirts collection",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/fonds/detail/4276"
+      "discoveredFrom": "https://foto-ch.ch/fonds/detail/4276",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:00:46.871Z",
+      "finalUrl": "https://foto-ch.ch/photos",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:00:46.871Z"
     },
     {
       "recordId": "src-8eb91256121de597",
@@ -74374,7 +74379,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T01:00:35.477Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T01:00:46.871Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
