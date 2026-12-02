@@ -4499,6 +4499,18 @@
       "lastCheckedAt": "2026-12-02T02:39:54.581Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ba861db211a9d7c3",
+      "localityId": "praden",
+      "name": "Geschichte, Geografie 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:author=Maissen,%20Felici",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:40:44.774Z",
+      "lastCheckedAt": "2026-12-02T02:40:44.774Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
