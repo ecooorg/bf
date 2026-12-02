@@ -13195,6 +13195,123 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Lenzerheide%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e4e37befa2d8244e",
+      "locality": "maienfeld",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Maienfeld: Aus dem Erinnerungsalbum eines Bähnlers",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1993/35/122",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maienfeld%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e66d4723af3ec1e2",
+      "locality": "maienfeld",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Maienfeld: /view/bjb-002/1993/35/123",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1993/35/123",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maienfeld%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c6f8425ae3eae65b",
+      "locality": "maienfeld",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Maienfeld: /view/bjb-002/1993/35/124",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1993/35/124",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maienfeld%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-333da171dbfbe795",
+      "locality": "maienfeld",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Maienfeld: Die Täler am Hinterrhein, Albulatal, Oberhalbstein, Münstertal, Engadin, Italienisch Bünden Büchli, Arnold 1990",
+      "url": "https://swisscollections.ch/Record/991140405419705501?sid=268733443",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maienfeld%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-ad1bc430d29634b7",
+      "locality": "maienfeld",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Maienfeld: Disentis/Mustér : Oberalp - Greina - Sumvitg Redaktion: Vital Eggenberger, Maienfeld (Skirouten); Martin Maier, Bern (Schneeschuhrouten) : mit Schneeschuh-, Ski- und Snowboardrouten Schweiz 2016 © 2015 1 Karte 1:50 000 ; E 8°36'45\"-E 9°04'32\"/N 46°46'59\"-N 46°33'42\" ; winkeltreue schiefachsige Zylinderprojektion Solothurn, Zentralbibliothek , ZBS FH G 32/01/256 Zürich, ZB, Kartensammlung , 4 Hb 88",
+      "url": "https://swisscollections.ch/Record/991019668699705501?sid=268733443",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maienfeld%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-26bcf80f38eceab3",
+      "locality": "maienfeld",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Maienfeld: FremdeFrau : Beiträge zur Frauen- und Gechlechtergeschichte Graubündens im 19. und 20. Jahrhundert herausgegeben von Silke Redolfi, Silvia Hofmann, Ursula Jecklin ; wissenschaftliche Begleitung: Regina Wecker [2008] © 2008 Zürich : Verlag Neue Zürcher Zeitung Zürich, ZB, Verlagsbucharchiv , VAR 120: 2008:53 Zürich, ZB, Weitere Sammlungen , GC 22371: 4",
+      "url": "https://swisscollections.ch/Record/991120173699705501?sid=268733443",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maienfeld%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-0c664c4e2c442ac3",
+      "locality": "maienfeld",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Maienfeld: Alpine flora 7",
+      "url": "https://archive.org/details/Alpine_flora_7",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Maienfeld%22%20OR%20description%3A%22Maienfeld%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-2eb464093b8ed5c0",
+      "locality": "maienfeld",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Maienfeld: Alpine flora 8",
+      "url": "https://archive.org/details/Alpine_flora_8",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Maienfeld%22%20OR%20description%3A%22Maienfeld%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-bd2ef1aaadbc74d9",
+      "locality": "maienfeld",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Maienfeld: Heidis Lehr- und Wanderjahre",
+      "url": "https://archive.org/details/heidis_lehrjahre_0710",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Maienfeld%22%20OR%20description%3A%22Maienfeld%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14466,14 +14583,14 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T18:08:49.174Z",
-      "leadsAdded": 15,
+      "lastProbedAt": "2026-12-02T20:12:42.817Z",
+      "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
-        "internet_archive": "no_local_matches",
+        "internet_archive": "leads_added",
         "openalex": "http_429"
       },
       "lastStatus": "leads_added",
@@ -14487,11 +14604,12 @@
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T20:12:42.817Z"
     },
     {
       "locality": "malans",
@@ -15001,7 +15119,7 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "lenzerheide",
-  "lastDiscoveryAt": "2026-12-02T20:05:41.327Z",
+  "discoveryCursorLocality": "maienfeld",
+  "lastDiscoveryAt": "2026-12-02T20:12:42.817Z",
   "propertyProcessingCursorLocality": "domat-ems"
 }
