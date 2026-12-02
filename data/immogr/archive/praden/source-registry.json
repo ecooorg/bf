@@ -2603,6 +2603,18 @@
       "lastCheckedAt": "2026-12-02T00:28:18.173Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3dc9f7f20d9af8a1",
+      "localityId": "praden",
+      "name": "Cleveland Museum of Art",
+      "canonicalUrl": "https://archive.org/details/clevelandart",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:28:58.674Z",
+      "lastCheckedAt": "2026-12-02T00:28:58.674Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
