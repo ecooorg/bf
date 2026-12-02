@@ -1,0 +1,717 @@
+Arosa 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Arosa 
+
+ Arosa: Churwalden - Tschiertschen - Schanfigg
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Arosa : Churwalden - Tschiertschen - Schanfigg - [Wabern] , 2024 
+
+ 1 Karte : farbig ; 48 x 70 cm, gefaltet 19 x 11 cm 
+
+ Luzern, ZHB , RK 30226 2024 
+
+ Bern, UB Geografie , GIUB TK 1196 
+
+ Solothurn, Zentralbibliothek , ZBS FH G 29/1196 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1196 Ed 2024 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1196:2024 ( Plano )
+
+ LEADER 
+ 00000nem 2200000 cb4500 
+
+ 001 
+ 991171889617505501 
+
+ 005 
+ 20261030145449.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 931104s2024 sz abg|bo a f| 0 ||ger|d 
+
+ 020 
+
+ |a  9783302011967 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0093201 
+ |e  E0094602 
+ |f  N0465240 
+ |g  N0464556 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991171889617505501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972837266305504 
+ |9  (41SLSP_UBS)9972837266305504 
+
+ 035 
+
+ |a  (41SLSP_UZB)99117573774805508 
+ |9  (41SLSP_UZB)99117573774805508 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9972462306305528 
+ |9  (41SLSP_ZBS)9972462306305528 
+
+ 035 
+
+ |a  (41SLSP_UBE)99117599402705511 
+ |9  (41SLSP_UBE)99117599402705511 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914660012305505 
+ |9  (41SLSP_RZS)9914660012305505 
+
+ 040 
+
+ |a  CH-ZuSLS UZB ZB 
+ |b  ger 
+ |e  rda 
+
+ 072 
+
+ 7 
+
+ |a  622 
+ |2  IDS LU 
+
+ 082 
+ 7 
+ 4 
+
+ |a  912 
+ |2  23sdnb 
+
+ 082 
+ 7 
+ 4 
+
+ |a  914.94 
+ |2  23sdnb 
+
+ 084 
+
+ |a  RK 30226 
+ |2  rvk 
+
+ 110 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |0  (DE-588)1084574-4 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Arosa 
+ |b  Churwalden - Tschiertschen - Schanfigg 
+
+ 250 
+
+ |a  Stand des Karteninhaltes: 2022 (GR), [Ausgabe] 2024 
+
+ 255 
+
+ |a  1:25 000 
+ |c  E 9°32'01"-E 9°46'02"/N 46°52'40"-N 46°45'56" 
+
+ 264 
+
+ 1 
+
+ |a  [Wabern] 
+ |b  Bundesamt für Landestopografie swisstopo 
+ |c  2024 
+
+ 300 
+
+ |a  1 Karte 
+ |b  farbig 
+ |c  48 x 70 cm, gefaltet 19 x 11 cm 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 490 
+ 1 
+
+ |a  Landeskarte der Schweiz 
+ |v  1196 
+
+ 595 
+
+ |d  2 760 000 
+ |e  2 777 500 
+ |f  1 194 000 
+ |g  1 182 000 
+
+ 650 
+
+ 7 
+
+ |a  AROSA (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000005126 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  CHURWALDEN, ORT UND EHEMALIGER KREIS (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000052990 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  SCHANFIGG, TAL UND EHEMALIGER KREIS (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000041949 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  TOPOGRAPHISCHE KARTEN 
+ |9  ger 
+ |0  (ETHUDK)000036772 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  TSCHIERTSCHEN-PRADEN (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000065306 
+ |2  ethudk 
+
+ 651 
+
+ 7 
+
+ |a  Arosa 
+ |z  Region 
+ |2  gnd 
+ |0  (DE-588)4403900-1 
+
+ 655 
+
+ 7 
+
+ |a  Karte 
+ |2  gnd-content 
+
+ 810 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |t  Landeskarte der Schweiz 1:25 000 
+ |v  1196,2024 
+ |w  991158105289705501 
+
+ 810 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |t  Landeskarte der Schweiz 1:25 000 
+ |v  1196,2024 
+ |w  (ALEX)bv80027300 
+
+ 810 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |t  Landeskarte der Schweiz 1:25 000 
+ |v  1196,2024 
+ |w  991170886657905501 
+
+ 852 
+ 4 
+
+ |b  LUZHB 
+ |c  ZBFRE 
+ |j  RK 30226 2024 
+ |9  (41SLSP_RZS)9914660012305505 
+
+ 852 
+ 4 
+
+ |b  B467 
+ |c  467FH 
+ |j  GIUB TK 1196 
+ |9  (41SLSP_UBE)99117599402705511 
+
+ 852 
+ 4 
+
+ |b  A150 
+ |c  150FH 
+ |j  ZBS FH G 29/1196 
+ |9  (41SLSP_ZBS)9972462306305528 
+
+ 852 
+ 4 
+
+ |b  Z04 
+ |c  KL 
+ |j  4 Hb 98: 1: 1196 Ed 2024 
+ |9  (41SLSP_UZB)99117573774805508 
+
+ 852 
+ 4 
+
+ |b  A100 
+ |c  100KS 
+ |j  UBH Kartenslg Schw A 45:1196:2024 
+ |9  (41SLSP_UBS)9972837266305504 
+
+ 900 
+
+ |a  Stoppsignal FRED 
+ |x  UZB/Z01/202406 
+
+ 900 
+
+ |a  OK_GND 
+ |x  UZB/Z01/202406/prin 
+
+ 949 
+
+ |c  ZBFRE 
+ |p  01 
+ |j  RK 30226 2024 
+ |b  LUZHB 
+ |9  (41SLSP_RZS)9914660012305505 
+
+ 949 
+
+ |c  467FH 
+ |p  04 
+ |j  GIUB TK 1196 
+ |b  B467 
+ |9  (41SLSP_UBE)99117599402705511 
+
+ 949 
+
+ |c  150FH 
+ |p  14 
+ |j  ZBS FH G 29/1196 
+ |b  A150 
+ |9  (41SLSP_ZBS)9972462306305528 
+
+ 949 
+
+ |c  KL 
+ |p  68 
+ |j  4 Hb 98: 1: 1196 Ed 2024 
+ |b  Z04 
+ |9  (41SLSP_UZB)99117573774805508 
+
+ 949 
+
+ |c  100KS 
+ |z  Plano 
+ |p  12 
+ |j  UBH Kartenslg Schw A 45:1196:2024 
+ |b  A100 
+ |9  (41SLSP_UBS)9972837266305504 
+
+ 986 
+
+ |a  (41SLSP_RZS)9914660012305505 
+ |9  (41SLSP_RZS)9914660012305505 
+
+ 986 
+
+ |a  (41SLSP_UBE)99117599402705511 
+ |9  (41SLSP_UBE)99117599402705511 
+
+ 986 
+
+ |a  (41SLSP_ZBS)9972462306305528 
+ |9  (41SLSP_ZBS)9972462306305528 
+
+ 986 
+
+ |a  (41SLSP_UZB)99117573774805508 
+ |9  (41SLSP_UZB)99117573774805508 
+
+ 986 
+
+ |a  (41SLSP_UBS)9972837266305504 
+ |9  (41SLSP_UBS)9972837266305504 
+
+ 990 
+
+ |a  NL202502 
+ |9  local 
+ |9  (41SLSP_RZS)9914660012305505 
+
+ 990 
+
+ |n  NELA1502407 
+ |9  local 
+ |9  (41SLSP_ZBS)9972462306305528 
+
+ 990 
+
+ |a  Z01FE202406eprin 
+ |9  local 
+ |9  (41SLSP_UZB)99117573774805508 
+
+ 990 
+
+ |d  Z01SE202406bprin 
+ |9  local 
+ |9  (41SLSP_UZB)99117573774805508 
+
+ 990 
+
+ |n  NELA1002406 
+ |9  local 
+ |9  (41SLSP_UBS)9972837266305504 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Hierarchie / Kontext (aufklappbar) 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Luzern, ZHB , RK 30226 2024 
+
+ Bern, UB Geografie , GIUB TK 1196 
+
+ Solothurn, Zentralbibliothek , ZBS FH G 29/1196 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1196 Ed 2024 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1196:2024 ( Plano )
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Karte ; Gedruckte Karte 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Arosa : Churwalden - Tschiertschen - Schanfigg 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ [Wabern] , Bundesamt für Landestopografie swisstopo , 2024 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Auflage / Ausgabenvermerk /Entstehungsstufe: 
+
+ Stand des Karteninhaltes: 2022 (GR), [Ausgabe] 2024 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Kartendaten und Karteninformationen: 
+
+ 1:25 000 ; E 9°32&#039;01"-E 9°46&#039;02"/N 46°52&#039;40"-N 46°45&#039;56" 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Karte : farbig ; 48 x 70 cm, gefaltet 19 x 11 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Serie: 
+
+ Landeskarte der Schweiz ; 1196 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Körperschaft: 
+
+ KartografIn 
+
+ Schweiz , Bundesamt für Landestopografie GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ [Wabern] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Sachbegriff: 
+
+ AROSA (KANTON GRAUBÜNDEN) 
+
+ CHURWALDEN, ORT UND EHEMALIGER KREIS (KANTON GRAUBÜNDEN) 
+
+ SCHANFIGG, TAL UND EHEMALIGER KREIS (KANTON GRAUBÜNDEN) 
+
+ TOPOGRAPHISCHE KARTEN 
+
+ TSCHIERTSCHEN-PRADEN (KANTON GRAUBÜNDEN) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Arosa , Region GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Karte 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Hierarchie / Kontext (aufklappbar)
+
+ Alle Felder 
+ Titel 
+
+ Ihre Suche erzielte keine Treffer.
+
+ Ihr Suche ergab zu viele Treffer, um die gesamte Hierarchie anzeigen zu können. Es werden nur the ersten 100 Treffer angezeigt.
+
+ Wird geladen …
+
+ Wird geladen...
+
+ Gesamte Hierarchie anzeigen 
+
+ Hierarchie zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ ISBN: 
+
+ 9783302011967 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991171889617505501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (EXLNZ-41SLSP_NETWORK)991171889617505501 
+
+ (41SLSP_UBS)9972837266305504 
+
+ (41SLSP_UZB)99117573774805508 
+
+ (41SLSP_ZBS)9972462306305528 
+
+ (41SLSP_UBE)99117599402705511 
+
+ (41SLSP_RZS)9914660012305505 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Hierarchie / Kontext (aufklappbar) 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

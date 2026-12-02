@@ -12506,11 +12506,17 @@
       "title": "SwissCollections record for Praden: Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz 2024 1 Karte 1:25 000 ; E 9°32'01\"-E 9°46'02\"/N 46°52'40\"-N 46°45'56\" Luzern, ZHB , RK 30226 2024 Bern, UB Geografie , GIUB TK 1196 Solothurn, Zentralbibliothek , ZBS FH G 29/1196 Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1196 Ed 2024 Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1196:2024 ( Plano )",
       "url": "https://swisscollections.ch/Record/991171889617505501?sid=268728789",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Praden%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-f6bb016bdf330d02",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T18:23:15.284Z",
+      "finalUrl": "https://swisscollections.ch/Record/991171889617505501?sid=268728789",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T18:23:15.284Z"
     },
     {
       "recordId": "src-7b12dc84217f31cd",
@@ -12615,8 +12621,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "sils-im-domleschg",
-  "lastCollectionAt": "2026-12-02T18:23:08.195Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T18:23:15.284Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
