@@ -13703,11 +13703,17 @@
       "title": "Internet Archive record for Chur: Kleine deutsch-italienisch-romanische Wörtersammlung: zum Gebrauch in den romanischen Landschulen des Kantons Graubünden",
       "url": "https://archive.org/details/11280165bsb",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-9e9e0795c7d53995",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T21:25:27.604Z",
+      "finalUrl": "https://archive.org/details/11280165bsb",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T21:25:27.604Z"
     },
     {
       "recordId": "src-1ff3d5a953bfd1d7",
@@ -13784,6 +13790,19 @@
       "finalUrl": "https://swisscollections.ch/Record/991057426449705501?sid=268736371",
       "captureReason": null,
       "capturedAt": "2026-12-02T21:22:10.059Z"
+    },
+    {
+      "recordId": "src-0cd6ca9963ef07de",
+      "sourceId": "src-0cd6ca9963ef07de",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Graphic Violence",
+      "url": "https://archive.org/login?referer=https%3A%2F%2Farchive.org%2Fdetails%2F11280165bsb",
+      "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Kleine deutsch-italienisch-romanische Wörtersammlung: zum Gebrauch in den romanischen Landschulen des Kantons Graubünden",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/details/11280165bsb"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13811,8 +13830,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "churwalden",
-  "lastCollectionAt": "2026-12-02T21:25:21.408Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T21:25:27.604Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

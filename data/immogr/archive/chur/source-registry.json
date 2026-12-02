@@ -2531,6 +2531,18 @@
       "lastCheckedAt": "2026-12-02T21:22:16.462Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9e9e0795c7d53995",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Kleine deutsch-italienisch-romanische Wörtersammlung: zum Gebrauch in den romanischen Landschulen des Kantons Graubünden",
+      "canonicalUrl": "https://archive.org/details/11280165bsb",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T21:25:27.604Z",
+      "lastCheckedAt": "2026-12-02T21:25:27.604Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
