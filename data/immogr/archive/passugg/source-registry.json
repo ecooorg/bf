@@ -5459,6 +5459,18 @@
       "lastCheckedAt": "2026-12-02T04:13:52.384Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5428a8c1bc4e531c",
+      "localityId": "passugg",
+      "name": "Artikel 52",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=Article",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:15:08.279Z",
+      "lastCheckedAt": "2026-12-02T04:15:08.279Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
