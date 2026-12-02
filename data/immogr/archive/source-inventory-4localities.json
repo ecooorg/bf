@@ -12714,6 +12714,123 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991081534819705501?sid=268729296"
+    },
+    {
+      "recordId": "src-f0badfef3d69d74f",
+      "locality": "domat-ems",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Domat/Ems: /aktuelles/aktuelles-archiv.html",
+      "url": "https://web.archive.org/web/20190818201459id_/https://www.domat-ems.ch/aktuelles/aktuelles-archiv.html",
+      "period": "Wayback CDX capture 2019",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.domat-ems.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-04daea2d625618d1",
+      "locality": "domat-ems",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Domat/Ems: /archiv",
+      "url": "https://web.archive.org/web/20210119143318id_/https://www.domat-ems.ch/archiv",
+      "period": "Wayback CDX capture 2021",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.domat-ems.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-f695f9b200e83941",
+      "locality": "domat-ems",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Domat/Ems: /archiv/1132841",
+      "url": "https://web.archive.org/web/20250116184542id_/https://www.domat-ems.ch/archiv/1132841",
+      "period": "Wayback CDX capture 2025",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.domat-ems.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-f6208fc7c081b689",
+      "locality": "domat-ems",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domat/Ems: Band 25 (1983)",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/5",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domat%2FEms%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-485a4f3d26c945a6",
+      "locality": "domat-ems",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domat/Ems: /view/bjb-002/1983/25/6",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/6",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domat%2FEms%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2571efccec9a2aaf",
+      "locality": "domat-ems",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domat/Ems: /view/bjb-002/1983/25/8",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/8",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domat%2FEms%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-85ffaeb5a5025007",
+      "locality": "domat-ems",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domat/Ems: Domat / Ems, Felsberg, Tamins : Ortsplan mit Strassenverzeichnis [2006] 1 Plan 1:11 000 ; E 9°24'-E 9°29'/N 46°51'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 22",
+      "url": "https://swisscollections.ch/Record/991009221999705501?sid=268729468",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-4ef42770912b9f1f",
+      "locality": "domat-ems",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domat/Ems: [Ems-Chemie Holding - Domat-Ems] [Dokumentensammlung] 1962- Basel, Schweiz. Wirtschaftsarchiv , SWA Banken 1763",
+      "url": "https://swisscollections.ch/Record/991056234889705501?sid=268729468",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-94fb2e604ac9d890",
+      "locality": "domat-ems",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domat/Ems: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:12 500] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 26",
+      "url": "https://swisscollections.ch/Record/991057426449705501?sid=268729468",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12916,28 +13033,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:37:39.359Z",
-      "leadsAdded": 15,
+      "lastProbedAt": "2026-12-02T18:35:37.994Z",
+      "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "leads_added",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_local_matches"
+        "openalex": "http_429"
       },
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T18:35:37.994Z"
     },
     {
       "locality": "felsberg",
@@ -14524,6 +14642,6 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "churwalden",
-  "lastDiscoveryAt": "2026-12-02T18:32:10.386Z"
+  "discoveryCursorLocality": "domat-ems",
+  "lastDiscoveryAt": "2026-12-02T18:35:37.994Z"
 }
