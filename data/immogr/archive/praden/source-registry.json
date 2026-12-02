@@ -4319,6 +4319,18 @@
       "lastCheckedAt": "2026-12-02T02:26:27.578Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8e58f59e5899708f",
+      "localityId": "praden",
+      "name": "Bündner Monatsblatt : Zeitschrift für Bündner Geschichte, Landeskunde und Baukultur 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf&f:journal=bmb-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:27:16.175Z",
+      "lastCheckedAt": "2026-12-02T02:27:16.175Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
