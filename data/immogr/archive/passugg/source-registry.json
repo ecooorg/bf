@@ -1295,6 +1295,18 @@
       "lastCheckedAt": "2026-12-02T10:47:24.310Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-563481627afe6a2a",
+      "localityId": "passugg",
+      "name": "Hospitality Für unsere Berufsbildungsabteilung und für unsere Höhere Fachschule in Passugg suchen wir auf",
+      "canonicalUrl": "https://www.e-periodica.ch/view/htr-005/2009/0/341",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:48:13.615Z",
+      "lastCheckedAt": "2026-12-02T10:48:13.615Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
