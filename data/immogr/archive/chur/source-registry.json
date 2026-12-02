@@ -5795,6 +5795,18 @@
       "lastCheckedAt": "2026-12-02T08:07:09.782Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d2bcfdb3998e5e34",
+      "localityId": "chur",
+      "name": "Anthos : Zeitschrift für Landschaftsarchitektur = Une revue pour le paysage 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=ant-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:08:14.681Z",
+      "lastCheckedAt": "2026-12-02T08:08:14.681Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
