@@ -372,7 +372,8 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Rec
       const hint=(link.label+' '+u.pathname+' '+u.search).toLowerCase();
       const archiveHint=/(archiv|geschichte|chronik|brosch|katalog|catalogue|catalog|karte|map|foto|bild|image|iiif|canvas|scan|museum|dokument|document|prospekt|tourismus|ortsnamen|publikation|newspaper|periodical|collection|snapshot|book|file|research|heritage|cultura|record|object|article|digital|manuscript|handschrift|letter|brief|journal|issue|volume|postcard|plan|report|index|item|unterkunft|ferienwohnung|ferienhaus|gastgeber)/i.test(hint)||hint.includes('.pdf');
       const localHint=hasLocalitySignal(locality,link.label+' '+u.toString()+' '+lead.title+' '+lead.url);
-      const blockedHost=/(^|\\.)(booking\\.com|airbnb\\.com|vrbo\\.com|homegate\\.ch|immoscout24\\.ch|comparis\\.ch|flatfox\\.ch|realadvisor\\.ch|tripadvisor\\.com|expedia\\.com|agoda\\.com|facebook\\.com|instagram\\.com|google\\.com|bing\\.com|yahoo\\.com)$/i.test(u.hostname);
+      const blockedHosts=['booking.com','airbnb.com','vrbo.com','homegate.ch','immoscout24.ch','comparis.ch','flatfox.ch','realadvisor.ch','tripadvisor.com','expedia.com','agoda.com','facebook.com','instagram.com','google.com','bing.com','yahoo.com'];
+      const blockedHost=blockedHosts.some(host=>u.hostname===host||u.hostname.endsWith('.'+host));
       const excluded=blockedHost||isArchiveSearchListingUrl(u.toString())||/[?&](utm_[^=]*|gclid|fbclid)=/i.test(u.search);
       const key=stripSlash(u.toString());
       return sameSite&&!excluded&&!isArchiveJunkTitle(link.label)&&archiveHint&&localHint&&!knownUrls.has(key);
