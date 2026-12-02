@@ -338,7 +338,7 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
     const docs=parseJsonl(await readExistingBlobFromTree(entries,base+'/documents.jsonl')||'');
     const properties=parseJsonl(await readExistingBlobFromTree(entries,base+'/properties.jsonl')||'');
     const byId=new Map<string,any>(properties.map((item:any)=>[String(item.propertyId),item]));
-    let extracted=0,added=0,updated=0;
+    let extracted=0,added=0,updated=0,deduplicated=0;
     for(const doc of docs){
       if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds/.test(String(doc.sourceFamily||'')))continue;
       let text=String(doc.extractedText||'');
@@ -360,8 +360,8 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
         const identityMatch=values.find((item:any)=>String(item.propertyId)!==candidate.propertyId&&item.extraction?.method!=='scheduled_archive_catalogue_parser'&&matchesIdentity(item,true));
         const legacyGeneratedMatch=values.find((item:any)=>String(item.propertyId)!==candidate.propertyId&&item.extraction?.method==='scheduled_archive_catalogue_parser'&&matchesIdentity(item,false));
         const match=identityMatch||legacyGeneratedMatch||byIdMatch;
-        if(identityMatch&&legacyGeneratedMatch)byId.delete(String(legacyGeneratedMatch.propertyId));
-        if(identityMatch&&byIdMatch)byId.delete(candidate.propertyId);
+        if(identityMatch&&legacyGeneratedMatch){byId.delete(String(legacyGeneratedMatch.propertyId));deduplicated++;}
+        if(identityMatch&&byIdMatch){byId.delete(candidate.propertyId);deduplicated++;}
         if(!match){byId.set(candidate.propertyId,candidate);added++;continue;}
         const evidence=[...(match.evidence||[])];let changed=false;
         for(const item of candidate.evidence||[])if(!evidence.some((other:any)=>other.documentId===item.documentId&&other.entry===item.entry&&other.url===item.url&&other.quote===item.quote)){evidence.push(item);changed=true;}
@@ -376,15 +376,15 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
         if(changed){byId.set(String(match.propertyId),{...match,evidence,rentalEpisodes,status:['verified','cross_checked_historical_current'].includes(match.status)?match.status:'needs_review',updatedAt:now});updated++;}
       }
     }
-    if(added||updated){
+    if(added||updated||deduplicated){
       const finalProperties=[...byId.values()].sort((a:any,b:any)=>String(a.displayName).localeCompare(String(b.displayName),'de-CH'));
       updates[base+'/properties.jsonl']=jsonl(finalProperties);
       const manifest=JSON.parse(await readExistingBlobFromTree(entries,base+'/manifest.json')||'{}');
       manifest.totals={...(manifest.totals||{}),propertyRecords:finalProperties.length};
-      manifest.processing={lastProcessedAt:now,documentsScanned:docs.length,extractedCandidates:extracted,newCards:added,updatedCards:updated,reviewRequired:finalProperties.filter((item:any)=>item.status==='needs_review').length};
+      manifest.processing={lastProcessedAt:now,documentsScanned:docs.length,extractedCandidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,reviewRequired:finalProperties.filter((item:any)=>item.status==='needs_review').length};
       manifest.updatedAt=now;updates[base+'/manifest.json']=JSON.stringify(manifest,null,2)+'\n';
     }
-    byLocality[locality.id]={documents:docs.length,existingCards:properties.length,candidates:extracted,newCards:added,updatedCards:updated,totalCards:byId.size};
+    byLocality[locality.id]={documents:docs.length,existingCards:properties.length,candidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,totalCards:byId.size};
   }
   const changedPaths=Object.keys(updates);
   if(!changedPaths.length)return {status:'idle',reason:'no_new_property_evidence',byLocality};
