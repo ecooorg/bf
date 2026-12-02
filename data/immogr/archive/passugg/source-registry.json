@@ -7307,6 +7307,18 @@
       "lastCheckedAt": "2026-12-02T08:11:17.783Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-194f8d87308cd64e",
+      "localityId": "passugg",
+      "name": "Zeitschrift für schweizerische Statistik und Volkswirtschaft = Journal de statistique et revue économique suisse Nouveau Dernier ajout 09.09.2026 1916-1939",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/sje-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:12:20.382Z",
+      "lastCheckedAt": "2026-12-02T08:12:20.382Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
