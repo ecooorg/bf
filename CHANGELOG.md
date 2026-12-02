@@ -1,5 +1,15 @@
 # BiForge — Changelog
 
+## 2026-12-02 — P132.29 — retry property processing after archive overlap
+
+### Change record
+
+**Summary:** Do not let a property-processing tick disappear when it collides with an active archive collection batch. Retry after the collector releases its lock so newly captured locality documents are processed promptly.
+
+### Technical record
+
+**Implementation:** When `runArchivePropertyProcessingCycle()` returns `skipped` with `archive_collection_in_flight`, schedule a single unref'ed retry after 45 seconds. Repeated overlap reschedules the retry; normal ten-minute cadence remains unchanged. Add a regression assertion to the existing archive collector suite. Hosted CI and Render verification are recorded after this commit.
+
 ## 2026-12-02 — P132.28 — reject numbered archive UI controls
 
 ### Change record
