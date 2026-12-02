@@ -7751,6 +7751,18 @@
       "lastCheckedAt": "2026-12-02T09:05:18.623Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3099b8138271b9b8",
+      "localityId": "passugg",
+      "name": "Français",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/fem-003?lang=fr",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:06:25.622Z",
+      "lastCheckedAt": "2026-12-02T09:06:25.622Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
