@@ -2423,6 +2423,18 @@
       "lastCheckedAt": "2026-12-02T00:25:05.171Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-111a19d1bea4e211",
+      "localityId": "passugg",
+      "name": "5 : Einheitsschema für die Raumbezeichnung der Inventarisierungspläne: Zusätzliche Positionen für Sa...",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522956905501/HierarchyTree?recordID=991170522956905501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:26:27.670Z",
+      "lastCheckedAt": "2026-12-02T00:26:27.670Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
