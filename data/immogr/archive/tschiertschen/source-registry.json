@@ -8011,6 +8011,18 @@
       "lastCheckedAt": "2026-12-02T07:35:24.169Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-82c98062a212c8a6",
+      "localityId": "tschiertschen",
+      "name": "Bau-Chronik",
+      "canonicalUrl": "https://www.e-periodica.ch/view/ihz-001/1922/38/35",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T07:39:02.841Z",
+      "lastCheckedAt": "2026-12-02T07:39:02.841Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
