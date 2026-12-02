@@ -5543,6 +5543,18 @@
       "lastCheckedAt": "2026-12-02T04:26:35.177Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-aef5ea527e632c0f",
+      "localityId": "passugg",
+      "name": "Mitteilungen aus dem Gebiete der Lebensmitteluntersuchung und Hygiene = Travaux de chimie alimentaire et d'hygiène 25",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:journal=mlh-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:27:32.974Z",
+      "lastCheckedAt": "2026-12-02T04:27:32.974Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
