@@ -47,7 +47,7 @@
     "sils-im-domleschg",
     "st-peter"
   ],
-  "currentLocality": null,
+  "currentLocality": "summaprada",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -482,5 +482,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:39:13.862Z"
+  "updatedAt": "2026-12-02T21:39:15.190Z"
 }
