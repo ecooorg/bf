@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-02T18:15:26.283Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e3d6b92907bde01c",
+      "localityId": "st-peter",
+      "name": "Internet Archive record for St. Peter: The life of Pope Pius IX and the great events in the history of the Church during his pontificate",
+      "canonicalUrl": "https://archive.org/details/lifeofpopepiusix0000shea",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T23:30:25.653Z",
+      "lastCheckedAt": "2026-12-02T23:30:25.653Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
