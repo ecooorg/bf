@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T20:42:59.716Z",
+  "generatedAt": "2026-12-02T20:43:05.223Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -5805,8 +5805,8 @@
     },
     "rothenbrunnen": {
       "queue": {
-        "total": 13,
-        "pending": 5,
+        "total": 12,
+        "pending": 4,
         "captured": 7,
         "metadata_only": 0,
         "manual_review": 1,
@@ -5842,13 +5842,13 @@
           "total": 9
         },
         "e_periodica_discovery": {
-          "pending": 2,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 2
+          "total": 1
         }
       },
       "documents": 5,

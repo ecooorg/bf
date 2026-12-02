@@ -13336,19 +13336,6 @@
       "capturedAt": "2026-12-02T20:29:06.921Z"
     },
     {
-      "recordId": "src-ef33db82801992df",
-      "locality": "rothenbrunnen",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Rothenbrunnen: /view/enh-006/2011/4/187",
-      "url": "https://www.e-periodica.ch/view/enh-006/2011/4/187",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rothenbrunnen%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-056e08b7f2798017",
       "locality": "rothenbrunnen",
       "family": "e_periodica_discovery",
@@ -13484,8 +13471,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "scharans",
-  "lastCollectionAt": "2026-12-02T20:42:59.716Z",
+  "collectionCursorLocality": "rothenbrunnen",
+  "lastCollectionAt": "2026-12-02T20:43:05.223Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
