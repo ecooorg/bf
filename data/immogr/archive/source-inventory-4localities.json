@@ -20156,10 +20156,15 @@
       "title": "Original image: File:California Digital Library (IA missionarchitect00duelrich).pdf",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/California_Digital_Library_%28IA_missionarchitect00duelrich%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Public domain",
-      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=20&continue=gsroffset%7C%7C"
+      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=20&continue=gsroffset%7C%7C",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:10:17.572Z",
+      "finalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/California_Digital_Library_%28IA_missionarchitect00duelrich%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:10:17.572Z"
     },
     {
       "recordId": "src-67d0437bccc4cac5",
@@ -76713,7 +76718,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T01:10:07.174Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T01:10:17.572Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
