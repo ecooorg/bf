@@ -7411,6 +7411,18 @@
       "lastCheckedAt": "2026-12-02T06:05:53.403Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ad4deb4860bd05e3",
+      "localityId": "tschiertschen",
+      "name": "Bibliographia scientiae naturalis Helvetica : das Schrifttum zur schweizerischen Landeskunde aus den Bereichen der Naturwissenschaften, der Geographie, der Tech",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=sciences&f:journal=bib-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T06:06:51.411Z",
+      "lastCheckedAt": "2026-12-02T06:06:51.411Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
