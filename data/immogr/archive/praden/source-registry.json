@@ -6875,6 +6875,18 @@
       "lastCheckedAt": "2026-12-02T06:53:27.266Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-08d6de1a012726ff",
+      "localityId": "praden",
+      "name": "Zur rätischen Verfassungsgeschichte",
+      "canonicalUrl": "https://www.e-periodica.ch/view/szg-005/1928/8/395",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:54:31.073Z",
+      "lastCheckedAt": "2026-12-02T06:54:31.073Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
