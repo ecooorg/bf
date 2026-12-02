@@ -6169,10 +6169,15 @@
       "title": "vorbildliches Reiseandenken. ubu. Ferienwochen für Hausangestellte 1949 Praden &#x2F;Graubllnden (Postautolinie Chur-Passugg- Tschiertschen), Kurhaus Praden , v",
       "url": "https://www.e-periodica.ch/view/sfb-001/1949/31/97",
       "period": "Discovered as a linked public archive/document from Schweizer Frauenblatt : Organ für Fraueninteressen und Frauenkultur 11",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sfb-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sfb-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:05:16.038Z",
+      "finalUrl": "https://www.e-periodica.ch/view/sfb-001/1949/31/97",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:05:16.038Z"
     },
     {
       "recordId": "src-3af3f51a54cdd296",
@@ -7589,7 +7594,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T10:04:51.743Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T10:05:16.038Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
