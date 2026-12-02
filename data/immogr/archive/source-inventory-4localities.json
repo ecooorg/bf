@@ -11392,6 +11392,253 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rodels%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-fb2d3f659e3efa95",
+      "locality": "rothenbrunnen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Rothenbrunnen: /view/bjb-002/1985/27/190",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/190",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rothenbrunnen%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b6fb478354d95e44",
+      "locality": "rothenbrunnen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Rothenbrunnen: /view/bjb-002/1985/27/191",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/191",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rothenbrunnen%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b2a25c63f0de731d",
+      "locality": "rothenbrunnen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Rothenbrunnen: /view/bjb-002/1985/27/192",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/192",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rothenbrunnen%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e4d85e69db635c73",
+      "locality": "rothenbrunnen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Rothenbrunnen: Bad Rothenbrunnen in Graubünden Christian Tarnuzzer 1897 Zürich : Orell Füssli Zürich, ZB, Weitere Sammlungen , DU 1690",
+      "url": "https://swisscollections.ch/Record/991053461359705501?sid=268725776",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rothenbrunnen%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-59cbc04c1f01c8ca",
+      "locality": "rothenbrunnen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Rothenbrunnen: Bad Rothenbrunnen in Graubünden von Christian Tarnuzzer 1897 Zürich : Orell Füssli Luzern, ZHB , Bro.28179.8",
+      "url": "https://swisscollections.ch/Record/991069672379705501?sid=268725776",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rothenbrunnen%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3b626a070363b870",
+      "locality": "rothenbrunnen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Rothenbrunnen: Hotel und Kurhaus Rothenbrunnen, Kanton Graubünden - Station der Rhätischen Bahn : Altberühmtes Mineralbad, 620 Meter über dem Meeresspiegel [18--?] Chur Basel, Universitätsbibliothek , UBH hw V 68:1 Basel, Universitätsbibliothek , UBH MHB B 179:6 ( In Sammelmappe \"Schweizer Heilbäder\" )",
+      "url": "https://swisscollections.ch/Record/991142724969705501?sid=268725776",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rothenbrunnen%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b705f0ea31c5b59e",
+      "locality": "says",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Says: Unsere Rechnungen : 1. Januar bis 31. Dezember 1940",
+      "url": "https://www.e-periodica.ch/view/ims-004/1940/77/182",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Says%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-8d776050c1f11365",
+      "locality": "says",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Says: /view/ims-004/1940/77/184",
+      "url": "https://www.e-periodica.ch/view/ims-004/1940/77/184",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Says%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a5b14371f59d34cf",
+      "locality": "says",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Says: /view/ims-004/1940/77/211",
+      "url": "https://www.e-periodica.ch/view/ims-004/1940/77/211",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Says%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3dedda6a16c24348",
+      "locality": "says",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Says: Landquart, Igis, Mastrils, Trimmis, Zizers, Says, Untervaz : Ortsplan [1998] 2 Pläne auf 1 Blatt [Ca. 1:11 500] ; E 9°31'-E 9°35'/N 46°58'-N 46°53' Zürich, ZB, Kartensammlung , 16 Jh 08: 20",
+      "url": "https://swisscollections.ch/Record/991083435699705501?sid=268725775",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Says%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-012a78e6199c4425",
+      "locality": "says",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Says: VOA [Voice of America] Africa : January 23, 2019 09:00AM-10:00AM EST",
+      "url": "https://archive.org/details/VOA_Africa_20190123_140000",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-1fef02c8329c4b71",
+      "locality": "says",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Says: VOA [Voice of America] Africa : January 26, 2018 09:00AM-10:00AM EST",
+      "url": "https://archive.org/details/VOA_Africa_20180126_140000",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-9ba0e7931208799c",
+      "locality": "says",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Says: VOA [Voice of America] Africa : August 16, 2018 07:00AM-08:00AM EDT",
+      "url": "https://archive.org/details/VOA_Africa_20180816_110000",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-0bf805cfea153aab",
+      "locality": "scharans",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Scharans: Totentafel",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/186",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Scharans%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-501ce73c6ddd5ae9",
+      "locality": "scharans",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Scharans: /view/bjb-002/1985/27/187",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/187",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Scharans%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2e93f002f6037e3e",
+      "locality": "scharans",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Scharans: /view/bjb-002/1985/27/188",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/188",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Scharans%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-33ff71f821c04cd4",
+      "locality": "scharans",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Scharans: [World Ethic Forum (Gemeinnütziger Verein) - Scharans] [Dokumentensammlung] 2021- Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 1196",
+      "url": "https://swisscollections.ch/Record/991172586540905501?sid=268725777",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Scharans%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c9c5e9daf852c381",
+      "locality": "scharans",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Scharans: 4 Briefe an Heinrich Ott von Kessler Kessler 1952-1953 Teildossier=Sub-file=Sous-dossier Basel, Universitätsbibliothek , UBH NL 359 : E:221 ( Benutzung eingeschränkt )",
+      "url": "https://swisscollections.ch/Record/991170508210405501?sid=268725777",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Scharans%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5ef345b3e6b5d679",
+      "locality": "scharans",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Scharans: Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] 2011 5 Pläne auf 1 Blatt 1:12 500 ; E 9°21'-E 9°28'/N 46°50'-N 46°40' Zürich, ZB, Kartensammlung , 16 Jh 09: 46",
+      "url": "https://swisscollections.ch/Record/991037386339705501?sid=268725777",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Scharans%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12630,8 +12877,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T17:18:44.685Z",
+      "leadsAdded": 6,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "no_results",
+        "openalex": "no_local_matches"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "says",
@@ -12645,8 +12912,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T17:18:44.685Z",
+      "leadsAdded": 7,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "leads_added",
+        "openalex": "no_local_matches"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
+      "openAlexCursor": "IlsxMy4yNjgyOCwgMTY3NTY0MTYwMDAwMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c0MzIxNDUzMzI0J10i",
+      "openAlexPages": 1
     },
     {
       "locality": "scharans",
@@ -12660,8 +12947,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T17:18:44.685Z",
+      "leadsAdded": 6,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "no_results",
+        "openalex": "no_results"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "sils-im-domleschg",
@@ -12739,6 +13046,6 @@
       "leadsAdded": 0
     }
   ],
-  "discoveryCursorLocality": "rodels",
-  "lastDiscoveryAt": "2026-12-02T17:15:11.564Z"
+  "discoveryCursorLocality": "scharans",
+  "lastDiscoveryAt": "2026-12-02T17:18:44.685Z"
 }
