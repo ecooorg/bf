@@ -2831,6 +2831,18 @@
       "lastCheckedAt": "2026-12-02T00:43:47.071Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-172a4c736d4b1fac",
+      "localityId": "praden",
+      "name": "Swiss Federal Institute for Forest, Snow and Landscape Research,",
+      "canonicalUrl": "https://openalex.org/funders/F4320329132",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-02T00:44:29.474Z",
+      "lastCheckedAt": "2026-12-02T00:44:29.474Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
