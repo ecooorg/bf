@@ -35,9 +35,10 @@
     "jenins",
     "laax",
     "lenzerheide",
-    "maienfeld"
+    "maienfeld",
+    "malans"
   ],
-  "currentLocality": "malans",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -367,8 +368,18 @@
       "processedLocalities": [
         "maienfeld"
       ]
+    },
+    {
+      "localityId": "malans",
+      "status": "completed",
+      "commitSha": "56e8007848834127120c89ea3799af8d95d29267",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "malans"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:37:17.864Z"
+  "updatedAt": "2026-12-02T21:37:23.910Z"
 }
