@@ -7367,6 +7367,18 @@
       "lastCheckedAt": "2026-12-02T08:17:13.989Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9007acacf96e277c",
+      "localityId": "passugg",
+      "name": "Q : das vierteljährliche Magazin des Schweizer Monat Nouveau Dernier ajout 11.08.2026 2024-ff",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/smh-004",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:18:17.183Z",
+      "lastCheckedAt": "2026-12-02T08:18:17.183Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

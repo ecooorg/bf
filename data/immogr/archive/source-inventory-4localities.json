@@ -29291,10 +29291,15 @@
       "title": "Q : das vierteljährliche Magazin des Schweizer Monat Nouveau Dernier ajout 11.08.2026 2024-ff",
       "url": "https://www.e-periodica.ch/journals/smh-004",
       "period": "Discovered as a linked public archive/document from Français",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=fr"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=fr",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:18:17.183Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/smh-004",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:18:17.183Z"
     },
     {
       "recordId": "src-d6b98f9f7441384c",
@@ -208733,6 +208738,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=editor&page=9"
+    },
+    {
+      "recordId": "src-ab42829844cd8455",
+      "sourceId": "src-ab42829844cd8455",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/smh-004?lang=de",
+      "period": "Discovered as a linked public archive/document from Q : das vierteljährliche Magazin des Schweizer Monat Nouveau Dernier ajout 11.08.2026 2024-ff",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/smh-004"
+    },
+    {
+      "recordId": "src-35b57e0fd40dc62e",
+      "sourceId": "src-35b57e0fd40dc62e",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/smh-004?lang=fr",
+      "period": "Discovered as a linked public archive/document from Q : das vierteljährliche Magazin des Schweizer Monat Nouveau Dernier ajout 11.08.2026 2024-ff",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/smh-004"
+    },
+    {
+      "recordId": "src-a78032994d596833",
+      "sourceId": "src-a78032994d596833",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/smh-004?lang=en",
+      "period": "Discovered as a linked public archive/document from Q : das vierteljährliche Magazin des Schweizer Monat Nouveau Dernier ajout 11.08.2026 2024-ff",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/smh-004"
+    },
+    {
+      "recordId": "src-33381d8c7dff5254",
+      "sourceId": "src-33381d8c7dff5254",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "1921 &ndash; 1931",
+      "url": "https://www.e-periodica.ch/journals/smh-001",
+      "period": "Discovered as a linked public archive/document from Q : das vierteljährliche Magazin des Schweizer Monat Nouveau Dernier ajout 11.08.2026 2024-ff",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/smh-004"
+    },
+    {
+      "recordId": "src-3c4e86b893da47e2",
+      "sourceId": "src-3c4e86b893da47e2",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "1931 &ndash; 2010",
+      "url": "https://www.e-periodica.ch/journals/smh-002",
+      "period": "Discovered as a linked public archive/document from Q : das vierteljährliche Magazin des Schweizer Monat Nouveau Dernier ajout 11.08.2026 2024-ff",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/smh-004"
+    },
+    {
+      "recordId": "src-1e99a8f472a729ed",
+      "sourceId": "src-1e99a8f472a729ed",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "2011 &ndash; 2023",
+      "url": "https://www.e-periodica.ch/journals/smh-003",
+      "period": "Discovered as a linked public archive/document from Q : das vierteljährliche Magazin des Schweizer Monat Nouveau Dernier ajout 11.08.2026 2024-ff",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/smh-004"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -208753,7 +208836,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:18:01.689Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:18:17.183Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
