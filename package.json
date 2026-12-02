@@ -3,7 +3,7 @@
   "description": "BiForge",
   "private": true,
   "version": "132",
-  "patch": "132.11",
+  "patch": "132.12",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
@@ -58,8 +58,7 @@
     "workflow:preflight": "node scripts/workflow-preflight.mjs",
     "test:immogr-source-first": "node --import tsx --test --test-timeout=60000 tests/immogr-page-fetcher.test.mjs tests/immogr-source-first.test.mjs tests/immogr-source-first-isolation.test.mjs",
     "immogr:independent-benchmark": "node --import tsx scripts/immogr-independent-benchmark.mjs",
-    "immogr:archive-budget": "node scripts/immogr-archive-budget.mjs",
-    "immogr:process-archive": "node scripts/immogr-process-archive.mjs"
+    "immogr:archive-budget": "node scripts/immogr-archive-budget.mjs"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",
