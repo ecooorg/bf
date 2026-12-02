@@ -1,0 +1,448 @@
+Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Arosa, Langwies, Peist, St. Pe... 
+
+ Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden: [Ortsplan]
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden : [Ortsplan] - Teufen , 2011 
+
+ 2 Pläne auf 1 Blatt : beidseitig bedruckt, mehrfarbig ; 44 x 57 cm, 44 x 86 cm, auf Blatt 44 x 96 cm, gef. 22 x 10 cm 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 09: 45 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991062654079705501 
+
+ 005 
+ 20201229014429.0 
+
+ 008 
+ 120810s2011 sz | | ger 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  10500 
+ |b  14000 
+ |d  E0093400 
+ |e  E0094300 
+ |f  N0465100 
+ |g  N0464500 
+
+ 035 
+
+ |a  (swissbib)182928233-41slsp_network 
+
+ 035 
+
+ |a  182928233 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)007340216EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991062654079705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990073402160205508 
+ |9  (41SLSP_UZB)990073402160205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden 
+ |b  [Ortsplan] 
+
+ 255 
+
+ |a  1:10 500 und 1:14 000 
+ |c  E 9°34'-E 9°43'/N 46°51'-N 46°45' 
+
+ 264 
+
+ 1 
+
+ |a  Teufen 
+ |b  Gate24 AG 
+ |c  2011 
+
+ 300 
+
+ |a  2 Pläne auf 1 Blatt 
+ |b  beidseitig bedruckt, mehrfarbig 
+ |c  44 x 57 cm, 44 x 86 cm, auf Blatt 44 x 96 cm, gef. 22 x 10 cm 
+
+ 490 
+ 0 
+
+ |a  Map Gate 24 
+
+ 500 
+
+ |a  "Quelle: Amtliche Vermessung (AV), Kanton Graubünden" 
+
+ 500 
+
+ |a  Massstäbe: Arosa 1:10 500; Tschiertschen-Praden - Castiel - Peist- Langwies 1:14 000 
+
+ 500 
+
+ |a  1 Nebenkarte (Lagekarte), Orts- und Strassenverzeichnis, Sehenswürdigkeiten 
+
+ 651 
+
+ 7 
+
+ |a  Arosa 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Schanfigg (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Arosa 
+ |0  (DE-588)4079837-9 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Praden 
+ |0  (DE-588)4046966-9 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Schanfigg 
+ |0  (DE-588)4118472-5 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Tschiertschen 
+ |0  (DE-588)4580791-7 
+ |2  gnd 
+
+ 655 
+
+ 7 
+
+ |a  Stadtplan 
+ |2  gnd-content 
+
+ 852 
+ 4 
+
+ |b  Z04 
+ |c  KM05 
+ |j  16 Jh 09: 45 
+ |9  (41SLSP_UZB)990073402160205508 
+
+ 900 
+
+ |a  IDSZ2zbzkar201208e 
+ |c  IDSZ2gern 
+ |d  IDSZ2zbzswk201208c 
+
+ 949 
+
+ |c  KM05 
+ |p  68 
+ |j  16 Jh 09: 45 
+ |b  Z04 
+ |9  (41SLSP_UZB)990073402160205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990073402160205508 
+ |9  (41SLSP_UZB)990073402160205508 
+
+ 990 
+
+ |a  ZB912 
+ |2  Z01 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990073402160205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 09: 45 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Stadtplan 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden : [Ortsplan] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Teufen , Gate24 AG , 2011 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Kartendaten und Karteninformationen: 
+
+ 1:10 500 und 1:14 000 ; E 9°34&#039;-E 9°43&#039;/N 46°51&#039;-N 46°45&#039; 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 2 Pläne auf 1 Blatt : beidseitig bedruckt, mehrfarbig ; 44 x 57 cm, 44 x 86 cm, auf Blatt 44 x 96 cm, gef. 22 x 10 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Serie: 
+
+ Map Gate 24 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Ort: 
+
+ Teufen 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Arosa 
+
+ Schanfigg (Graubünden, Schweiz) 
+
+ Arosa GND 
+
+ Praden GND 
+
+ Schanfigg GND 
+
+ Tschiertschen GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Stadtplan 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Allgemeine Anmerkung: 
+
+ "Quelle: Amtliche Vermessung (AV), Kanton Graubünden" 
+
+ Massstäbe: Arosa 1:10 500; Tschiertschen-Praden - Castiel - Peist- Langwies 1:14 000 
+
+ 1 Nebenkarte (Lagekarte), Orts- und Strassenverzeichnis, Sehenswürdigkeiten 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991062654079705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)182928233-41slsp_network 
+
+ 182928233 
+
+ (NEBIS)007340216EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991062654079705501 
+
+ (41SLSP_UZB)990073402160205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen
