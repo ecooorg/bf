@@ -4051,6 +4051,18 @@
       "lastCheckedAt": "2026-12-02T01:09:45.779Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d7c88d34d803f3de",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1033, Ed. 2021 : Steckborn (2021)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170710523705501/HierarchyTree?recordID=991170710523705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:10:39.179Z",
+      "lastCheckedAt": "2026-12-02T01:10:39.179Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

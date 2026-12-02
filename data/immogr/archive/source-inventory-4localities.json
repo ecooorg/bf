@@ -26852,10 +26852,15 @@
       "title": "Bl. 1033, Ed. 2021 : Steckborn (2021)",
       "url": "https://swisscollections.ch/Record/991170710523705501/HierarchyTree?recordID=991170710523705501",
       "period": "Discovered as a linked public archive/document from Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz 2024 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&#039;56&q",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991171889617505501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991171889617505501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:10:39.179Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170710523705501/HierarchyTree?recordID=991170710523705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:10:39.179Z"
     },
     {
       "recordId": "src-184ff3ff955ce888",
@@ -76698,6 +76703,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Index&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-4e8168b53a1a9370",
+      "sourceId": "src-4e8168b53a1a9370",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Steckborn",
+      "url": "https://swisscollections.ch/Record/991170710523705501",
+      "period": "Discovered as a linked public archive/document from Bl. 1033, Ed. 2021 : Steckborn (2021)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170710523705501/HierarchyTree?recordID=991170710523705501"
+    },
+    {
+      "recordId": "src-74e97c93c1a86b43",
+      "sourceId": "src-74e97c93c1a86b43",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991170710523705501/https&",
+      "period": "Discovered as a linked public archive/document from Bl. 1033, Ed. 2021 : Steckborn (2021)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170710523705501/HierarchyTree?recordID=991170710523705501"
+    },
+    {
+      "recordId": "src-b78f61209af2df48",
+      "sourceId": "src-b78f61209af2df48",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991170710523705501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1033, Ed. 2021 : Steckborn (2021)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170710523705501/HierarchyTree?recordID=991170710523705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -76718,7 +76762,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:10:17.572Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:10:39.179Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

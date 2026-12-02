@@ -1,0 +1,178 @@
+Steckborn 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Steckborn 
+
+ Steckborn: Radolfzell a. B. - Reichenau - Ermatingen
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Steckborn : Radolfzell a. B. - Reichenau - Ermatingen - [Wabern] , 2021 
+
+ 1 Karte : farbig ; 48 x 70 cm, auf Blatt 57 x 88 cm, gefaltet 19 x 12 cm 
+
+ Solothurn, Zentralbibliothek , ZBS FH G 29/1033 
+
+ Luzern, ZHB , RK 30226 2021 
+
+ Bern, UB Speichermagazin , BeM KAF 536 
+
+ Bern, UB Geografie , GIUB TK 1033 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1033 Ed 2021 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1033:2021 ( Plano )
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991170710523705501 
+
+ 005 
+ 20230808114242.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 931104t20212021sz ||||| c f| | ||ger|| 
+
+ 020 
+
+ |a  9783302010335 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0085210 
+ |e  E0090620 
+ |f  N0474506 
+ |g  N0473827 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170710523705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972553596805504 
+ |9  (41SLSP_UBS)9972553596805504 
+
+ 035 
+
+ |a  (41SLSP_UZB)99117027318505508 
+ |9  (41SLSP_UZB)99117027318505508 
+
+ 035 
+
+ |a  (41SLSP_UBE)99117258029005511 
+ |9  (41SLSP_UBE)99117258029005511 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914321785805505 
+ |9  (41SLSP_RZS)9914321785805505 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9972356707805528 
+ |9  (41SLSP_ZBS)9972356707805528 
+
+ 040 
+
+ |a  CH-ZuSLS UZB ZB 
+ |b  ger 
+ |e  rda 
+
+ 072 
+
+ 7 
+
+ |a  622 
+ |2  IDS LU 
+
+ 082 
+ 7 
+ 4 
+
+ |a  912 
+ |2  23sdnb 
+
+ 084 
+
+ |a  RK 30226 
+ |2  rvk 
+
+ 110 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |0  (DE-588)1084574-4 
+ |e  Kartograf 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Steckborn 
+ |b  Radolfzell a. B. - Reic
