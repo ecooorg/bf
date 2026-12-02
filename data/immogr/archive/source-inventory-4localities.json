@@ -90218,10 +90218,15 @@
       "title": ", 10.10.2019-14.03.2020. Torculum (Weinbaumuseum). Dauerausstellung, Chur , Weinbaumuseum, dès octobre",
       "url": "https://www.e-periodica.ch/view/rab-005/2019/106/44",
       "period": "Discovered as a linked public archive/document from Bibliothèque nationale suisse 6",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Group&f:author=Biblioth%C3%A8que%20nationale%20suisse"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Group&f:author=Biblioth%C3%A8que%20nationale%20suisse",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:55:28.013Z",
+      "finalUrl": "https://www.e-periodica.ch/view/rab-005/2019/106/44",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:55:28.013Z"
     },
     {
       "recordId": "src-3f5e6de57096c165",
@@ -182792,7 +182797,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T10:55:10.417Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T10:55:28.013Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

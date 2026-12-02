@@ -2651,6 +2651,18 @@
       "lastCheckedAt": "2026-12-02T10:54:36.715Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-faeb5836b24c2bdd",
+      "localityId": "chur",
+      "name": ", 10.10.2019-14.03.2020. Torculum (Weinbaumuseum). Dauerausstellung, Chur , Weinbaumuseum, dès octobre",
+      "canonicalUrl": "https://www.e-periodica.ch/view/rab-005/2019/106/44",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:55:28.013Z",
+      "lastCheckedAt": "2026-12-02T10:55:28.013Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
