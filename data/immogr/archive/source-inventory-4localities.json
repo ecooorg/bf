@@ -12821,6 +12821,84 @@
       "finalUrl": "https://swisscollections.ch/Record/991093818379705501?sid=268730302",
       "captureReason": null,
       "capturedAt": "2026-12-02T18:52:12.261Z"
+    },
+    {
+      "recordId": "src-6a97ada83ab47552",
+      "locality": "maladers",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Maladers: Archiv für historische Kunstdenkmäler",
+      "url": "https://www.e-periodica.ch/view/jsn-001/1938/47/276",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maladers%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-96f141845d0ea940",
+      "locality": "maladers",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Maladers: /view/jsn-001/1938/47/297",
+      "url": "https://www.e-periodica.ch/view/jsn-001/1938/47/297",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maladers%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-8b068f024c1e2f40",
+      "locality": "maladers",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Maladers: /view/jsn-001/1938/47/300",
+      "url": "https://www.e-periodica.ch/view/jsn-001/1938/47/300",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maladers%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5e4d5a26cde7cddf",
+      "locality": "maladers",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Maladers: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:12 500] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 26",
+      "url": "https://swisscollections.ch/Record/991057426449705501?sid=268730463",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-1376b8f021ac6175",
+      "locality": "maladers",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Maladers: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan [2002] 2 Pläne auf 1 Blatt [Ca. 1:12 200] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 4",
+      "url": "https://swisscollections.ch/Record/991088883309705501?sid=268730463",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f85f1db45cd6d4e9",
+      "locality": "maladers",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Maladers: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:12 500 ; E 9°24'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 44",
+      "url": "https://swisscollections.ch/Record/991116601799705501?sid=268730463",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13219,28 +13297,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:40:56.163Z",
-      "leadsAdded": 12,
+      "lastProbedAt": "2026-12-02T18:55:37.559Z",
+      "leadsAdded": 18,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T18:55:37.559Z"
     },
     {
       "locality": "malix",
@@ -14652,7 +14735,7 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "landquart",
-  "lastDiscoveryAt": "2026-12-02T18:52:06.860Z",
+  "discoveryCursorLocality": "maladers",
+  "lastDiscoveryAt": "2026-12-02T18:55:37.559Z",
   "propertyProcessingCursorLocality": "passugg"
 }
