@@ -3799,6 +3799,18 @@
       "lastCheckedAt": "2026-12-02T00:53:51.278Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1b25fc9905627e6b",
+      "localityId": "tschiertschen",
+      "name": "12 : Ascona: Albergo Schweizerhof (1944)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522955805501/HierarchyTree?recordID=991170522955805501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:54:50.681Z",
+      "lastCheckedAt": "2026-12-02T00:54:50.681Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
