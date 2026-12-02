@@ -46,7 +46,7 @@ export function hasLocalitySignal(locality:string,value:string):boolean {
   return (aliases[locality]||[locality]).some(token=>words.includes(token));
 }
 export function isArchiveJunkTitle(value:string):boolean {
-  const text=String(value||'').normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  const text=String(value||'').toLowerCase().replaceAll('é','e').replaceAll('è','e').replaceAll('ê','e').replaceAll('ë','e').replaceAll('ô','o').replaceAll('ö','o').replaceAll('à','a').replaceAll('ä','a').replaceAll('ù','u').replaceAll('û','u').replaceAll('ü','u').replaceAll('ç','c').replace(/[^a-z0-9]+/g,' ').trim();
   return text==='deutsch'||text==='francais'||text==='english'||text==='italiano'||text==='rumantsch'||text==='romansh'||text.includes('zeige 5 mehr')||text.includes('les cahiers des musees de motiers')||text.includes('vayson de pradenne');
 }
 export function isRelevantArchiveLead(lead:Lead):boolean {
