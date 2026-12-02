@@ -543,7 +543,7 @@ Serper = live URLs; LLM via model router = extract only. Prefer quality metrics 
 | **Hypothesis** | `wave=carousel` + `profile=carousel` + `carouselCommunesPerRun=2` + `cycle=realRunCount` covers all whitelist communes in ~22 hourly ticks; Serper+LLM extract without catalogues per tick raises kept/private density vs one noisy full run. Model router carousel remains the LLM failover. |
 | **Baseline** | P128 full run: ~7 objects, many price n/a, discovery limited historically to 5 communes. |
 | **Metric / acceptance** | (a) One carousel tick touches ≤ carouselCommunesPerRun communes in search queries; (b) over 22+ scheduled ticks all enabled communes appear in progress/search lines; (c) tick finishes without multi-minute AI waits; (d) new listings still pass geo/agency gates; (e) price_quote path fills rent when page text has CHF. |
-| **Files in scope** | server/immofinder{Pipeline,Routes,Settings}.ts, src/ImmoFinder{,Settings}.tsx, config/immofinder.json, docs/C129_QUALITY_SEARCH.md, docs/EXPERIMENTS.md, CHANGELOG.md, TECHNICAL_REPORT.md, package.json. |
+| **Files in scope** | server/immofinder{Pipeline,Routes,Settings}.ts, src/ImmoFinder{,Settings}.tsx, config/immofinder.json, docs/C129_QUALITY_SEARCH.md, docs/EXPERIMENTS.md, CHANGELOG.md, CHANGELOG.md, package.json. |
 | **Rollback criterion** | Carousel produces zero discovery queries or skips all communes for >3 ticks: revert profile default to burst / wave full. |
 | **Result** | `NOT_RUN` (needs hourly schedule + Navigator). |
 
@@ -556,7 +556,7 @@ Serper = live URLs; LLM via model router = extract only. Prefer quality metrics 
 | **Hypothesis** | (1) Early geo prefilter on URL + title/snippet + post-fetch text before LLM, (2) consecutive-bad early-stop per source, (3) web-search slice inside priority wave, (4) plausible contact filters, (5) explicit wave modes priority|extended|full with UI controls — raise kept/private density in first 10 min and cut wasted LLM on out-of-zone pages. |
 | **Baseline** | Run 93df10a9 / ff9355c7: kept≈1 over ~30 min; many geo rejects after LLM; search incomplete. |
 | **Metric / acceptance** | (a) Stage-1-only run finishes ≤12 min and produces ≥ previous full-run kept count on same commune set when re-run within a day; (b) skipped_geo before LLM increases vs post-LLM municipality rejects; (c) zero stored contacts matching isPlausibleSwissPhone/Email false cases; (d) sourceStats present on every run; (e) Navigator can start Stage 1 only from UI. |
-| **Files in scope** | server/immofinder{Core,Pipeline,Routes}.ts, src/ImmoFinder.tsx, tests/immofinder-quality.test.mjs, docs/EXPERIMENTS.md, CHANGELOG.md, TECHNICAL_REPORT.md. |
+| **Files in scope** | server/immofinder{Core,Pipeline,Routes}.ts, src/ImmoFinder.tsx, tests/immofinder-quality.test.mjs, docs/EXPERIMENTS.md, CHANGELOG.md, CHANGELOG.md. |
 | **Rollback criterion** | Fabricated contact stored, or Stage-1 kept collapses vs baseline without geo improvement: revert P128.21. |
 | **Result** | `NOT_RUN` (needs live deploy + Navigator verification). |
 
