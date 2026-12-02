@@ -5531,6 +5531,18 @@
       "lastCheckedAt": "2026-12-02T07:29:28.571Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-12ee03a25db24316",
+      "localityId": "chur",
+      "name": "Schweizerische Landesbibliothek (Bern) 1’114",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:editor=Schweizerische%20Landesbibliothek%20%28Bern%29",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:31:32.178Z",
+      "lastCheckedAt": "2026-12-02T07:31:32.178Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
