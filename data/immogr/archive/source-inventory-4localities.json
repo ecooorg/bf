@@ -12664,11 +12664,56 @@
       "title": "SwissCollections record for Churwalden: Churwalden : klimatischer Höhenkurort, Ct. Graubünden, Schweiz [189-] Aarau : Atelier artistique Müller & Co Zürich, ZB, Weitere Sammlungen , A Bro 4940",
       "url": "https://swisscollections.ch/Record/991081534819705501?sid=268729296",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Churwalden%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-5a90c84d5df7737d",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T18:32:32.838Z",
+      "finalUrl": "https://swisscollections.ch/Record/991081534819705501?sid=268729296",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T18:32:32.838Z"
+    },
+    {
+      "recordId": "src-9829e0cb41a0456c",
+      "sourceId": "src-9829e0cb41a0456c",
+      "locality": "churwalden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/https&",
+      "period": "Discovered as a linked public archive/document from SwissCollections record for Churwalden: Churwalden : klimatischer Höhenkurort, Ct. Graubünden, Schweiz [189-] Aarau : Atelier artistique Müller & Co Zürich, ZB, Weitere Sammlungen , A Bro 4940",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Churwalden%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
+      "discoveredFrom": "https://swisscollections.ch/Record/991081534819705501?sid=268729296"
+    },
+    {
+      "recordId": "src-f6d7c548bd93753a",
+      "sourceId": "src-f6d7c548bd93753a",
+      "locality": "churwalden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/&",
+      "period": "Discovered as a linked public archive/document from SwissCollections record for Churwalden: Churwalden : klimatischer Höhenkurort, Ct. Graubünden, Schweiz [189-] Aarau : Atelier artistique Müller & Co Zürich, ZB, Weitere Sammlungen , A Bro 4940",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991081534819705501?sid=268729296"
+    },
+    {
+      "recordId": "src-d079ed24947d60c1",
+      "sourceId": "src-d079ed24947d60c1",
+      "locality": "churwalden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Über swisscollections",
+      "url": "https://swisscollections.ch/About",
+      "period": "Discovered as a linked public archive/document from SwissCollections record for Churwalden: Churwalden : klimatischer Höhenkurort, Ct. Graubünden, Schweiz [189-] Aarau : Atelier artistique Müller & Co Zürich, ZB, Weitere Sammlungen , A Bro 4940",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991081534819705501?sid=268729296"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12697,7 +12742,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "churwalden",
-  "lastCollectionAt": "2026-12-02T18:32:26.830Z",
+  "lastCollectionAt": "2026-12-02T18:32:32.838Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
