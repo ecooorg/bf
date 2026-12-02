@@ -21,9 +21,10 @@
     "reichenau",
     "rhazuns",
     "tamins",
-    "trimmis"
+    "trimmis",
+    "trin"
   ],
-  "currentLocality": "trin",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -213,8 +214,18 @@
       "processedLocalities": [
         "trimmis"
       ]
+    },
+    {
+      "localityId": "trin",
+      "status": "completed",
+      "commitSha": "5dc67ad9fd88630ebf6fde3410e482c4c932be4b",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "trin"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:32:04.053Z"
+  "updatedAt": "2026-12-02T21:32:09.732Z"
 }
