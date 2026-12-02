@@ -81581,10 +81581,15 @@
       "title": "Original image: File:Mediæval art, from the peace of the church to the eve of the renaissance, 312-1350 (IA cu31924020694562).pdf",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Medi%C3%A6val_art%2C_from_the_peace_of_the_church_to_the_eve_of_the_renaissance%2C_312-1350_%28IA_cu31924020694562%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "Public domain",
-      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C"
+      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T05:43:44.505Z",
+      "lastError": "PDF_PAGE_LIMIT",
+      "nextAttemptAt": "2026-12-02T05:48:45.704Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-207e70d5ac94c5a0",
@@ -176310,7 +176315,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T05:43:29.601Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T05:43:44.505Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
