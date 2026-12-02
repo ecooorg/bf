@@ -90149,10 +90149,15 @@
       "title": "Pflanzen in Graubünden. Sonderausstellung, Chur , Rätisches Museum, 23.03.2018-09.09.2018. 1er Salon du",
       "url": "https://www.e-periodica.ch/view/rab-005/2018/105/44",
       "period": "Discovered as a linked public archive/document from Bibliothèque nationale suisse 6",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Group&f:author=Biblioth%C3%A8que%20nationale%20suisse"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Group&f:author=Biblioth%C3%A8que%20nationale%20suisse",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:52:50.720Z",
+      "finalUrl": "https://www.e-periodica.ch/view/rab-005/2018/105/44",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:52:50.720Z"
     },
     {
       "recordId": "src-e15bec822c23867d",
@@ -182747,7 +182752,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T10:48:13.615Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T10:52:50.720Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

@@ -2615,6 +2615,18 @@
       "lastCheckedAt": "2026-12-02T10:47:40.106Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2246458606345219",
+      "localityId": "chur",
+      "name": "Pflanzen in Graubünden. Sonderausstellung, Chur , Rätisches Museum, 23.03.2018-09.09.2018. 1er Salon du",
+      "canonicalUrl": "https://www.e-periodica.ch/view/rab-005/2018/105/44",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:52:50.720Z",
+      "lastCheckedAt": "2026-12-02T10:52:50.720Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
