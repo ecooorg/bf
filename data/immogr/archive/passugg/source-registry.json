@@ -5075,6 +5075,18 @@
       "lastCheckedAt": "2026-12-02T03:34:10.273Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f53ca718c48bd4f7",
+      "localityId": "passugg",
+      "name": "Zeige 9 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:35:05.377Z",
+      "lastCheckedAt": "2026-12-02T03:35:05.377Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
