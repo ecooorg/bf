@@ -27124,10 +27124,15 @@
       "title": "2",
       "url": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-001&page=2",
       "period": "Discovered as a linked public archive/document from Schweizerisches Handelsamtsblatt = Feuille officielle suisse du commerce = Foglio ufficiale svizzero di commercio 23’417",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:58:11.083Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-001&page=2",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:58:11.083Z"
     },
     {
       "recordId": "src-14d97aa7d93474dd",
@@ -124064,6 +124069,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=AssociationNews&f:editor=Lehrpersonen%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-7cbc6c80d958a3c6",
+      "sourceId": "src-7cbc6c80d958a3c6",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=chur&page=2&lang=de&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-001&page=2"
+    },
+    {
+      "recordId": "src-9a7a759934077eef",
+      "sourceId": "src-9a7a759934077eef",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=chur&page=2&lang=fr&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-001&page=2"
+    },
+    {
+      "recordId": "src-2cd6a2c920f9d1bd",
+      "sourceId": "src-2cd6a2c920f9d1bd",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=chur&page=2&lang=en&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-001&page=2"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -124084,7 +124128,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T02:57:58.671Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T02:58:11.083Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
