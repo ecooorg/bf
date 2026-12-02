@@ -2387,6 +2387,18 @@
       "lastCheckedAt": "2026-12-02T01:25:26.472Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8247a235b962e28c",
+      "localityId": "chur",
+      "name": "Gantenbein, Köbi 148",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:26:14.372Z",
+      "lastCheckedAt": "2026-12-02T01:26:14.372Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
