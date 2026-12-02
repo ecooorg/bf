@@ -6,9 +6,10 @@
   "completedLocalities": [
     "tschiertschen",
     "praden",
-    "passugg"
+    "passugg",
+    "chur"
   ],
-  "currentLocality": "chur",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -39,8 +40,18 @@
       "processedLocalities": [
         "passugg"
       ]
+    },
+    {
+      "localityId": "chur",
+      "status": "completed",
+      "commitSha": "dd19242f55970a9c93ee1fb6370a111d1fa683e0",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "chur"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:23:37.688Z"
+  "updatedAt": "2026-12-02T21:23:46.334Z"
 }
