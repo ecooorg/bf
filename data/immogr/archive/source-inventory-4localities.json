@@ -11129,10 +11129,15 @@
       "title": "Mehr anzeigen",
       "url": "https://www.chur.graubuenden.ch/en/attractions/graubunden-art-museum",
       "period": "Discovered as a linked public archive/document from Benefits with the guest card",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.graubuenden.ch/en/angebot/gaestekarte-chur"
+      "discoveredFrom": "https://www.chur.graubuenden.ch/en/angebot/gaestekarte-chur",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T12:06:10.637Z",
+      "finalUrl": "https://www.chur.graubuenden.ch/en/attractions/graubunden-art-museum",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T12:06:10.637Z"
     },
     {
       "recordId": "src-8265cc5692bd560d",
@@ -11193,6 +11198,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T12:05:56.150Z",
+  "lastCollectionAt": "2026-12-02T12:06:10.637Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
