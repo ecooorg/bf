@@ -41452,10 +41452,15 @@
       "title": ", Cl-Träger und Hörende 7062 Passugg -Araschgen Tel. 081 250 50 55, bildung@fontana-passugg.ch www.fontana- passugg.ch 9... Menschen sind. [rr] FONTANA PASSUGG ",
       "url": "https://www.e-periodica.ch/view/son-006/2008/102/39",
       "period": "Discovered as a linked public archive/document from Sonos / Schweizerischer Verband für Gehörlosen- und Hörgeschädigten-Organisationen 46",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:journal=son-006"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:journal=son-006",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:46:33.010Z",
+      "finalUrl": "https://www.e-periodica.ch/view/son-006/2008/102/39",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:46:33.010Z"
     },
     {
       "recordId": "src-e30528e50cd5cd4a",
@@ -182712,7 +182717,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T10:46:17.413Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T10:46:33.010Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
