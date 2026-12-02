@@ -2435,6 +2435,18 @@
       "lastCheckedAt": "2026-12-02T12:00:20.051Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4fdfbdbd19e9ba70",
+      "localityId": "chur",
+      "name": "Anmelden",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/de/chur-newsletter",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T12:00:58.646Z",
+      "lastCheckedAt": "2026-12-02T12:00:58.646Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

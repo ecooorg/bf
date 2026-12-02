@@ -10859,10 +10859,28 @@
       "title": "Anmelden",
       "url": "https://www.chur.graubuenden.ch/de/chur-newsletter",
       "period": "Discovered as a linked public archive/document from Chur regional accommodation directory — Chur/7000 entries only",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T12:00:58.646Z",
+      "finalUrl": "https://www.chur.graubuenden.ch/de/chur-newsletter",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T12:00:58.646Z"
+    },
+    {
+      "recordId": "src-1e00c7ba70e41a41",
+      "sourceId": "src-1e00c7ba70e41a41",
+      "locality": "chur",
+      "family": "current_tourism_catalogues",
+      "title": "EN",
+      "url": "https://www.chur.graubuenden.ch/en/newsletter-0",
+      "period": "Discovered as a linked public archive/document from Anmelden",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte"
+      "discoveredFrom": "https://www.chur.graubuenden.ch/de/chur-newsletter"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -10884,6 +10902,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T12:00:20.051Z",
+  "lastCollectionAt": "2026-12-02T12:00:58.646Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
