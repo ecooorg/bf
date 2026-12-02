@@ -1661,6 +1661,18 @@
       "lastCheckedAt": "2026-12-02T10:47:56.918Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1282a48908b2033c",
+      "localityId": "tschiertschen",
+      "name": "Versam. 2mal Missbildung der Füsse (ohne nähere Angabe), 1 Schreiner von Tschiertschen und 1 ohne Beruf",
+      "canonicalUrl": "https://www.e-periodica.ch/view/ngg-002/1894/38/279",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T10:53:09.910Z",
+      "lastCheckedAt": "2026-12-02T10:53:09.910Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
