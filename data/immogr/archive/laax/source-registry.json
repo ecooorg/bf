@@ -95,6 +95,18 @@
       "lastCheckedAt": "2026-12-02T20:02:24.117Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7fcac4b0a9c56cb6",
+      "localityId": "laax",
+      "name": "SwissCollections record for Laax: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
+      "canonicalUrl": "https://swisscollections.ch/Record/991060264509705501?sid=268732936",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T20:02:29.915Z",
+      "lastCheckedAt": "2026-12-02T20:02:29.915Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
