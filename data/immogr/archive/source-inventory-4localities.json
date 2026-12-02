@@ -10993,11 +10993,17 @@
       "title": "SwissCollections record for Zizers: [Höhere Fachschule für Sozialpädagogik - Zizers] [Dokumentensammlung] 2015- Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 1167",
       "url": "https://swisscollections.ch/Record/991012109039705501?sid=268724540",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Zizers%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-569206365d2dfbb5",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:15:30.862Z",
+      "finalUrl": "https://swisscollections.ch/Record/991012109039705501?sid=268724540",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:15:30.862Z"
     },
     {
       "recordId": "src-6ee05c2cf02de3f1",
@@ -11408,8 +11414,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "untervaz",
-  "lastCollectionAt": "2026-12-02T17:15:25.473Z",
+  "collectionCursorLocality": "zizers",
+  "lastCollectionAt": "2026-12-02T17:15:30.862Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
