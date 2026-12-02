@@ -12178,19 +12178,6 @@
       "capturedAt": "2026-12-02T18:10:08.456Z"
     },
     {
-      "recordId": "src-6de7e8e0308eb351",
-      "locality": "rothenbrunnen",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Rothenbrunnen: Erste gesicherte Nachweise der Flussuferwolfsspinne Arctosa cinerea (Fabricius, 1777) in Graubünden (Araneae: Lycosidae)",
-      "url": "https://www.e-periodica.ch/view/enh-006/2022/15/163",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rothenbrunnen%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-a23c6a9ecc64cead",
       "locality": "rothenbrunnen",
       "family": "e_periodica_discovery",
@@ -12256,58 +12243,6 @@
       "sourceType": "public_catalogue_record"
     },
     {
-      "recordId": "src-360c9fc18ed7c73a",
-      "locality": "says",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Says: Submissions- und Stellen-Anzeiger",
-      "url": "https://www.e-periodica.ch/view/ihz-001/1920/36/1088",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Says%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-2b91d7587a48a2a6",
-      "locality": "says",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Says: News at random",
-      "url": "https://www.e-periodica.ch/view/swo-001/1950/0/218",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Says%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-897eece19919dfcb",
-      "locality": "says",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Says: /view/swo-001/1950/0/221",
-      "url": "https://www.e-periodica.ch/view/swo-001/1950/0/221",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Says%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-03ad4b6cfa84d132",
-      "locality": "says",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Says: Landquart, Igis, Mastrils, Trimmis, Zizers, Says, Untervaz : Ortsplan [1998] 2 Pläne auf 1 Blatt [Ca. 1:11 500] ; E 9°31'-E 9°35'/N 46°58'-N 46°53' Zürich, ZB, Kartensammlung , 16 Jh 08: 20",
-      "url": "https://swisscollections.ch/Record/991083435699705501?sid=268728068",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Says%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-c3c0141b441676d3",
       "locality": "says",
       "family": "internet_archive_discovery",
@@ -12347,63 +12282,11 @@
       "sourceType": "public_archive_catalogue_record"
     },
     {
-      "recordId": "src-f134317c9939ebae",
-      "locality": "scharans",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Scharans: Beitrag zur Kenntnis der Schmetterlingsfauna des Domleschgs und Heinzenbergs, Kanton Graubünden, Schweiz (Lepidoptera)",
-      "url": "https://www.e-periodica.ch/view/enh-003/2006/56/9",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Scharans%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-5c2e94659b8df1c0",
-      "locality": "scharans",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Scharans: /view/enh-003/2006/56/10",
-      "url": "https://www.e-periodica.ch/view/enh-003/2006/56/10",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Scharans%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-5dc2b336306e6724",
-      "locality": "scharans",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Scharans: /view/enh-003/2006/56/432",
-      "url": "https://www.e-periodica.ch/view/enh-003/2006/56/432",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Scharans%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-a4486a6330cb1807",
       "locality": "scharans",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Scharans: [World Ethic Forum (Gemeinnütziger Verein) - Scharans] [Dokumentensammlung] 2021- Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 1196",
       "url": "https://swisscollections.ch/Record/991172586540905501?sid=268728069",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Scharans%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-df0458075d0dad23",
-      "locality": "scharans",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Scharans: 4 Briefe an Heinrich Ott von Kessler Kessler 1952-1953 Teildossier=Sub-file=Sous-dossier Basel, Universitätsbibliothek , UBH NL 359 : E:221 ( Benutzung eingeschränkt )",
-      "url": "https://swisscollections.ch/Record/991170508210405501?sid=268728069",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
@@ -12450,8 +12333,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rodels",
-  "lastCollectionAt": "2026-12-02T18:10:34.059Z",
+  "collectionCursorLocality": "rothenbrunnen",
+  "lastCollectionAt": "2026-12-02T18:11:29.878Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
