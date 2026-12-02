@@ -44,9 +44,9 @@ export function selectNextArchiveLead(records:Lead[],cursorLocality?:string,skip
 export function stableArchiveId(url:string):string { return 'src-'+createHash('sha256').update(url).digest('hex').slice(0,16); }
 
 export function isArchiveJunkTitle(value:string):boolean {
-  const text=String(value||'').toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+  const text=String(value||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
   return ['deutsch','francais','english','italiano','rumantsch','romansh','request rejected','access denied','403 forbidden','404 not found','page not found','skip to content','weiter zur navigation','zur navigation','navigation uberspringen'].includes(text)||
-    /^error(?:\\s+\\d+)?$/.test(text)||/^zeige\\s+\\d+\\s+mehr$/.test(text)||
+    /^error(?:\s+\d+)?$/.test(text)||/^zeige\s+\d+\s+mehr$/.test(text)||
     text.includes('les cahiers des musees de motiers')||text.includes('vayson de pradenne');
 }
 function archiveUrlEvidence(value:any):string {
@@ -61,7 +61,7 @@ export function isOutsideArchivePeriod(localityId:string,value:any):boolean {
 export function isArchiveSearchListingUrl(value:any):boolean {
   try {
     const url=new URL(String(value||''));
-    const pathname=url.pathname.toLowerCase().replace(/\\/$/,'');
+    const pathname=url.pathname.toLowerCase().replace(/\/$/,'');
     const params=url.searchParams;
     const apiSearch=pathname.endsWith('/api.php')&&(params.has('list')||params.has('generator')||params.get('action')==='wbsearchentities'||params.has('gsrsearch')||params.has('srsearch'));
     const catalogueSearch=pathname.endsWith('/advancedsearch.php')||(pathname.endsWith('/volumes')&&params.has('q'))||(pathname.endsWith('/works')&&params.has('search'));

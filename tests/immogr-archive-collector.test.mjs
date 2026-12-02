@@ -321,8 +321,8 @@ test('owner-supplied PDF extraction retains the full private archive text allowa
  const {readFile}=await import('node:fs/promises');
  const manualIndex=await readFile(new URL('../server/immogr/manual-upload-index.ts',import.meta.url),'utf8');
  assert.match(manualIndex,/MAX_EXTRACTED_CHARS = 1_500_000/);
- assert.match(manualIndex,/slice\\(0, MAX_EXTRACTED_CHARS\\)/);
- assert.doesNotMatch(manualIndex,/slice\\(0,\\s*2000\\)/);
+ assert.match(manualIndex,/slice\(0, MAX_EXTRACTED_CHARS\)/);
+ assert.doesNotMatch(manualIndex,/slice\(0,\s*2000\)/);
 });
 
 test('captured archive documents must carry a whole-phrase locality signal and are purged otherwise',()=>{
