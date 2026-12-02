@@ -419,6 +419,18 @@
       "lastCheckedAt": "2026-12-02T11:41:59.114Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3718d742dc39cd77",
+      "localityId": "passugg",
+      "name": "SwissCollections record for Passugg: Die Heilquellen von Passugg bei Chur von Dr. Ad. v. Planta-Reichenau 1867 Chur : Druck der Offizin von J.A. Pradella Zürich, ZB, Alte Drucke und Rara , Md L 493 Zürich, ZB, Alte Drucke und Rara , Md U 218: a , _",
+      "canonicalUrl": "https://swisscollections.ch/Record/991114874039705501?sid=268726461",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T17:33:46.967Z",
+      "lastCheckedAt": "2026-12-02T17:33:46.967Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
