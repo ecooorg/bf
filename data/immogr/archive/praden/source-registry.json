@@ -5747,6 +5747,18 @@
       "lastCheckedAt": "2026-12-02T04:33:49.383Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1e60aa5e308413fb",
+      "localityId": "praden",
+      "name": "Kapitel 5",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:type=Chapter",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:35:01.778Z",
+      "lastCheckedAt": "2026-12-02T04:35:01.778Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
