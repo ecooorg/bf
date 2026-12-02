@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-02T17:15:34.958Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-63eb4a3a1d27005e",
+      "localityId": "cazis",
+      "name": "Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/",
+      "canonicalUrl": "https://web.archive.org/web/20220523090423id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-02T17:26:04.568Z",
+      "lastCheckedAt": "2026-12-02T17:26:04.568Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

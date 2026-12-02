@@ -11066,11 +11066,17 @@
       "title": "Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/",
       "url": "https://web.archive.org/web/20220523090423id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/",
       "period": "Wayback CDX capture 2022",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.cazis.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-63eb4a3a1d27005e",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:26:04.568Z",
+      "finalUrl": "https://web.archive.org/web/20220523090423id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:26:04.568Z"
     },
     {
       "recordId": "src-ecdb7aef148ecb7b",
@@ -11684,8 +11690,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "zizers",
-  "lastCollectionAt": "2026-12-02T17:26:00.160Z",
+  "collectionCursorLocality": "cazis",
+  "lastCollectionAt": "2026-12-02T17:26:04.568Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
