@@ -4247,6 +4247,18 @@
       "lastCheckedAt": "2026-12-02T02:21:06.792Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fc86c66a7bf80f92",
+      "localityId": "praden",
+      "name": "Geschichte, Geografie 8",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:author=Saulle%20Hippenmeyer,%20Immacolata",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:21:54.979Z",
+      "lastCheckedAt": "2026-12-02T02:21:54.979Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
