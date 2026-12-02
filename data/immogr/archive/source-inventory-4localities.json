@@ -26954,10 +26954,15 @@
       "title": "Coaz, C. 2",
       "url": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz,%20C.&f:journal=bmb-001",
       "period": "Discovered as a linked public archive/document from Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde 83",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=bmb-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=bmb-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:31:31.379Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz,%20C.&f:journal=bmb-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:31:31.379Z"
     },
     {
       "recordId": "src-acc5d169b8e2b241",
@@ -85265,6 +85270,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991016425729705501/HierarchyTree?recordID=991016425729705501"
+    },
+    {
+      "recordId": "src-2e62d66dc4d3b665",
+      "sourceId": "src-2e62d66dc4d3b665",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz%2C+C.&lang=de&f:journal=bmb-001",
+      "period": "Discovered as a linked public archive/document from Coaz, C. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz,%20C.&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-89a98cc2a3a61242",
+      "sourceId": "src-89a98cc2a3a61242",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz%2C+C.&lang=fr&f:journal=bmb-001",
+      "period": "Discovered as a linked public archive/document from Coaz, C. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz,%20C.&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-363cd6d6a98ae0a2",
+      "sourceId": "src-363cd6d6a98ae0a2",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz%2C+C.&lang=en&f:journal=bmb-001",
+      "period": "Discovered as a linked public archive/document from Coaz, C. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz,%20C.&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-11346b3ded38753b",
+      "sourceId": "src-11346b3ded38753b",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz,%20C.",
+      "period": "Discovered as a linked public archive/document from Coaz, C. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz,%20C.&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-0ff6548cde708c23",
+      "sourceId": "src-0ff6548cde708c23",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "F. Pieth 2",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz,%20C.&f:editor=F.%20Pieth&f:journal=bmb-001",
+      "period": "Discovered as a linked public archive/document from Coaz, C. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz,%20C.&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-f4c96a185da0674d",
+      "sourceId": "src-f4c96a185da0674d",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Geschichte, Geografie 2",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:author=Coaz,%20C.&f:journal=bmb-001",
+      "period": "Discovered as a linked public archive/document from Coaz, C. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz,%20C.&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-40c163c97a232a46",
+      "sourceId": "src-40c163c97a232a46",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Chronik für den Monat September 1915",
+      "url": "https://www.e-periodica.ch/view/bmb-001/1915/0/481",
+      "period": "Discovered as a linked public archive/document from Coaz, C. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Coaz,%20C.&f:journal=bmb-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -85285,7 +85381,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T01:31:19.880Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T01:31:31.379Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
