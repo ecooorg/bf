@@ -2123,6 +2123,18 @@
       "lastCheckedAt": "2026-12-01T23:59:53.072Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f29c43adb9312aff",
+      "localityId": "passugg",
+      "name": "Fragment unbestimmbaren Inhalts 1. Jahrhundert? Ägypten Basel, Universitätsbibliothek , UBH P.Bas. 51",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522837105501?sid=268671537",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:00:32.878Z",
+      "lastCheckedAt": "2026-12-02T00:00:32.878Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

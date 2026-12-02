@@ -1,0 +1,189 @@
+Fragment unbestimmbaren Inhalts 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Fragment unbestimmbaren Inhalt... 
+
+ Fragment unbestimmbaren Inhalts
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Bestellen via eBooks on Demand (EOD). Basel, Universitätsbibliothek 
+
+ Kurzformat 
+
+ Fragment unbestimmbaren Inhalts / Ägypten , 1. Jahrhundert? 
+
+ 1 Blatt (Fragment) : 5,5 x 5,5 cm - Papyrus 
+
+ Basel, Universitätsbibliothek , UBH P.Bas. 51 
+
+ LEADER 
+ 00000ntmaa22000007c 4500 
+
+ 001 
+ 991170522837105501 
+
+ 005 
+ 20251208101205.0 
+
+ 007 
+ cr#||||||||||| 
+
+ 008 
+ 131018q00000099ua 00| | grc d 
+
+ 019 
+
+ |a  Rekatalogisierungsgrad teil 
+ |5  HAN 
+
+ 019 
+
+ |a  Exemplarspezifische Aufnahme, gesperrt für Veränderungen und das Anhängen von Signaturen. 
+ |5  HAN/11.11.2020/bmt 
+
+ 024 
+ 7 
+
+ |a  10.7891/e-manuscripta-188272 
+ |2  doi 
+
+ 035 
+
+ |a  (HAN)000225721DSV05 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170522837105501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972437829905504 
+ |9  (41SLSP_UBS)9972437829905504 
+
+ 040 
+
+ |a  CH-001880-7 
+ |b  ger 
+ |e  HAN-Katalogisierungsregeln 
+
+ 046 
+
+ |a  q 
+ |c  0000 
+ |e  0099 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Fragment unbestimmbaren Inhalts 
+
+ 264 
+
+ 0 
+
+ |a  Ägypten 
+ |c  1. Jahrhundert? 
+
+ 300 
+
+ |a  1 Blatt (Fragment) 
+ |c  5,5 x 5,5 cm 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 337 
+
+ |b  c 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 338 
+
+ |b  cr 
+ |2  rdacarrier 
+
+ 340 
+
+ |a  Papyrus 
+
+ 490 
+ 1 
+
+ |a  Abteilung P.Bas.: Papyri 
+ |v  51 
+
+ 506 
+
+ |a  Es gelten die Benutzungsbestimmungen für den Sonderlesesaal. 
+
+ 510 
+ 4 
+
+ |a  Papyri of the University Library of Basel (P.Bas. II), edited by Sabine R. Huebner, W. Graham Cla
