@@ -2147,6 +2147,18 @@
       "lastCheckedAt": "2026-12-02T00:01:19.380Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f54d85f862751a66",
+      "localityId": "passugg",
+      "name": "Schreiben an den Archidikastes ca. 117/118 Ägypten Basel, Universitätsbibliothek , UBH P.Bas. 20",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522841805501?sid=268671537",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:02:39.373Z",
+      "lastCheckedAt": "2026-12-02T00:02:39.373Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
