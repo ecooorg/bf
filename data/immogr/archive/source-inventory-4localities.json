@@ -28146,10 +28146,15 @@
       "title": "Deutsch",
       "url": "https://www.e-periodica.ch/search?lang=de&q=praden&f:journal=jbl-001",
       "period": "Discovered as a linked public archive/document from Jahresbericht des Bündnerischen Lehrervereins 44",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:44:41.575Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:44:41.575Z"
     },
     {
       "recordId": "src-7717d81f1ac02589",
@@ -91994,6 +91999,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Coaz,%20C.&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-2a29ab10ad798f82",
+      "sourceId": "src-2a29ab10ad798f82",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "3",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-001&page=3",
+      "period": "Discovered as a linked public archive/document from Deutsch",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=praden&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-f5859c34d85af536",
+      "sourceId": "src-f5859c34d85af536",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "4",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-001&page=4",
+      "period": "Discovered as a linked public archive/document from Deutsch",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=praden&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-8b7b813900b664f4",
+      "sourceId": "src-8b7b813900b664f4",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "5",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-001&page=5",
+      "period": "Discovered as a linked public archive/document from Deutsch",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=praden&f:journal=jbl-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -92014,7 +92058,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T01:44:29.675Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T01:44:41.575Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
