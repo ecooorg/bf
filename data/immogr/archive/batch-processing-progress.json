@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "runId": "37663fa4-ad95-4844-b27c-91044785efbf",
-  "status": "running",
+  "status": "completed",
   "totalLocalities": 45,
   "completedLocalities": [
     "tschiertschen",
@@ -517,5 +517,6 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:39:28.848Z"
+  "updatedAt": "2026-12-02T21:39:30.393Z",
+  "finishedAt": "2026-12-02T21:39:30.393Z"
 }
