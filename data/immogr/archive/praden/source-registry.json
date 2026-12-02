@@ -2747,6 +2747,18 @@
       "lastCheckedAt": "2026-12-02T00:38:22.273Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4117c1cf8fb37126",
+      "localityId": "praden",
+      "name": "Biodiversity Heritage Library",
+      "canonicalUrl": "https://archive.org/details/biodiversity",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:38:58.772Z",
+      "lastCheckedAt": "2026-12-02T00:38:58.772Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
