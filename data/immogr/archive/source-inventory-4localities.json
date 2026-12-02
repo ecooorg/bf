@@ -30497,10 +30497,15 @@
       "title": "Deutsch",
       "url": "https://www.e-periodica.ch/journals/oag-001?lang=de",
       "period": "Discovered as a linked public archive/document from Jahrbuch Oberaargau : Menschen, Orte, Geschichten im Berner Mittelland Neu Zuletzt ergänzt 30.11.2026 1958-ff.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals/oag-001"
+      "discoveredFrom": "https://www.e-periodica.ch/journals/oag-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:48:55.424Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/oag-001?lang=de",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:48:55.424Z"
     },
     {
       "recordId": "src-4a1a02629b66a9f6",
@@ -214086,7 +214091,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:48:39.621Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:48:55.424Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
