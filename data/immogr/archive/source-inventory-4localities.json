@@ -14429,6 +14429,123 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Sils%20im%20Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-ed96f26c2ee62ff3",
+      "locality": "st-peter",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for St. Peter: Mitteilungen",
+      "url": "https://www.e-periodica.ch/view/mgd-002/1979/36/40",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=St.%20Peter%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e577b2c009215bdb",
+      "locality": "st-peter",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for St. Peter: /view/mgd-002/1979/36/41",
+      "url": "https://www.e-periodica.ch/view/mgd-002/1979/36/41",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=St.%20Peter%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f03b0170e85143a2",
+      "locality": "st-peter",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for St. Peter: /view/mgd-002/1979/36/42",
+      "url": "https://www.e-periodica.ch/view/mgd-002/1979/36/42",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=St.%20Peter%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-778a74b8a5566cf0",
+      "locality": "st-peter",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for St. Peter: St. Moritz : 125 Jahre Erholung und Sport, Heilbad seit 3000 Jahren : 125 years of sporting activities, gracious living and health resort [Kaspar Peter] [1989] © 1989 Zürich : Orell Füssli Zürich, ZB, Weitere Sammlungen , GU 1195 Zürich, ZB, Verlagsbucharchiv , VAR 130: 1989:26 | G",
+      "url": "https://swisscollections.ch/Record/991096489249705501?sid=268742138",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=St.%20Peter%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-cecca38adee066a9",
+      "locality": "st-peter",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for St. Peter: Holiday in St. Moritz : = Ferien in St. Moritz [1977] ℗1977 [Schweiz] : Pick International Zürich, ZB, Musikabteilung , Ton A 5920",
+      "url": "https://swisscollections.ch/Record/991012355769705501?sid=268742138",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=St.%20Peter%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f786c061c806e6e1",
+      "locality": "st-peter",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for St. Peter: St. Moritz : die Geschichte des mondänsten Dorfs der Welt Curt Riess [1968] ©1968 Zürich [etc.] : Classen Zürich, ZB, Verlagsbucharchiv , VAR 109: 1968:6 Zürich, ZB, Weitere Sammlungen , A III 8800",
+      "url": "https://swisscollections.ch/Record/991090294499705501?sid=268742138",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=St.%20Peter%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e3d6b92907bde01c",
+      "locality": "st-peter",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for St. Peter: The life of Pope Pius IX and the great events in the history of the Church during his pontificate",
+      "url": "https://archive.org/details/lifeofpopepiusix0000shea",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-afa07b94b537ee67",
+      "locality": "st-peter",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for St. Peter: DE LA RUE 1852 Classic Poker Size, THE QUEEN' S FINEST Lord Henfield 2022 USA, Demo Averse",
+      "url": "https://archive.org/details/de-la-rue-1852-classic-poker-size-the-queen-s-finest-lord-henfield-2022-usa-demo-averse",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-e7a27004bbc219fd",
+      "locality": "st-peter",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for St. Peter: Muzio Clementi, CONCERTO PER PIANOFORTE E ORCHESTRA - Els Biesemans, Andrea Marcon",
+      "url": "https://archive.org/details/clementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15964,30 +16081,26 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T20:49:43.105Z",
-      "leadsAdded": 24,
+      "lastProbedAt": "2026-12-02T23:26:46.058Z",
+      "leadsAdded": 33,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
-        "internet_archive": "no_local_matches",
+        "internet_archive": "leads_added",
         "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "http_503"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:49:43.105Z"
@@ -16113,7 +16226,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "sils-im-domleschg",
-  "lastDiscoveryAt": "2026-12-02T23:23:44.741Z",
+  "discoveryCursorLocality": "st-peter",
+  "lastDiscoveryAt": "2026-12-02T23:26:46.058Z",
   "propertyProcessingCursorLocality": "cazis"
 }
