@@ -1,0 +1,499 @@
+Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Bad Ragaz, Pfäfers, Maienfeld,... 
+
+ Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins: Ortsplan
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins : Ortsplan - Teufen , 2008 
+
+ 3 Pläne auf 1 Blatt : beidseitig bedruckt, mehrfarbig ; 63 x 76 cm, 19 x 57 cm, 47 x 19 cm, auf Blatt 66 x 96 cm, gef. 22 x 10 cm 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 09: 31 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991112841319705501 
+
+ 005 
+ 20201228193352.0 
+
+ 008 
+ 080930s2008 sz | | ger 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  12048 
+ |b  14285 
+ |d  E0092000 
+ |e  E0093500 
+ |f  N0470200 
+ |g  N0465300 
+
+ 035 
+
+ |a  (swissbib)167541498-41slsp_network 
+
+ 035 
+
+ |a  167541498 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)005668597EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991112841319705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990056685970205508 
+ |9  (41SLSP_UZB)990056685970205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins 
+ |b  Ortsplan 
+
+ 250 
+
+ |a  [aktualisierte Neuausg.] 
+
+ 255 
+
+ |a  Versch. Massstäbe 
+ |c  E 9°20'-E 9°35'/N 47°02'-N 46°53' 
+
+ 264 
+
+ 1 
+
+ |a  Teufen 
+ |b  Media Swiss AG 
+ |c  2008 
+
+ 300 
+
+ |a  3 Pläne auf 1 Blatt 
+ |b  beidseitig bedruckt, mehrfarbig 
+ |c  63 x 76 cm, 19 x 57 cm, 47 x 19 cm, auf Blatt 66 x 96 cm, gef. 22 x 10 cm 
+
+ 500 
+
+ |a  Bewilligung: Swisstopo (VM072745) 
+
+ 500 
+
+ |a  Massstäbe: Fläsch-Bad Ragaz-Malans ca. 1:12 048; St. Martin-Gigerwald-Vättis ca. 1:14 084; Vasön-Vadura-Valens ca. 1:14 285 
+
+ 500 
+
+ |a  3 Nebenkarten (Lagekarte; Zentrumsausschnitte Maienfeld und Bad Ragaz ca. 1:6 024) 
+
+ 500 
+
+ |a  Strassenverzeichnis, Verzeichnis öffentlicher Gebäude und Anlagen; ortskundliche Informationen; Abb. 
+
+ 651 
+
+ 7 
+
+ |a  Bad Ragaz 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Fläsch 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Jenins (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Maienfeld (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Malans 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Pfäfers 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Bad Ragaz 
+ |0  (DE-588)4103547-1 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Fläsch 
+ |0  (DE-588)4609695-4 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Maienfeld 
+ |0  (DE-588)4037087-2 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Malans 
+ |0  (DE-588)4197348-3 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Pfäfers 
+ |0  (DE-588)4219379-5 
+ |2  gnd 
+
+ 655 
+
+ 7 
+
+ |a  Stadtplan 
+ |2  gnd-content 
+
+ 852 
+ 4 
+
+ |b  Z04 
+ |c  KM05 
+ |j  16 Jh 09: 31 
+ |9  (41SLSP_UZB)990056685970205508 
+
+ 900 
+
+ |a  IDSZ2zbzkar200809e 
+ |c  IDSZ2gern 
+ |d  IDSZ2zbzswk200809c 
+
+ 949 
+
+ |c  KM05 
+ |p  68 
+ |j  16 Jh 09: 31 
+ |b  Z04 
+ |9  (41SLSP_UZB)990056685970205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990056685970205508 
+ |9  (41SLSP_UZB)990056685970205508 
+
+ 990 
+
+ |a  ZB912 
+ |2  Z01 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990056685970205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 09: 31 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Stadtplan 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins : Ortsplan 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Teufen , Media Swiss AG , 2008 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Auflage / Ausgabenvermerk /Entstehungsstufe: 
+
+ [aktualisierte Neuausg.] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Kartendaten und Karteninformationen: 
+
+ Versch. Massstäbe ; E 9°20&#039;-E 9°35&#039;/N 47°02&#039;-N 46°53&#039; 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 3 Pläne auf 1 Blatt : beidseitig bedruckt, mehrfarbig ; 63 x 76 cm, 19 x 57 cm, 47 x 19 cm, auf Blatt 66 x 96 cm, gef. 22 x 10 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Ort: 
+
+ Teufen 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Bad Ragaz 
+
+ Fläsch 
+
+ Jenins (Graubünden, Schweiz) 
+
+ Maienfeld (Graubünden, Schweiz) 
+
+ Malans 
+
+ Pfäfers 
+
+ Bad Ragaz GND 
+
+ Fläsch GND 
+
+ Maienfeld GND 
+
+ Malans GND 
+
+ Pfäfers GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Stadtplan 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Allgemeine Anmerkung: 
+
+ Bewilligung: Swisstopo (VM072745) 
+
+ Massstäbe: Fläsch-Bad Ragaz-Malans ca. 1:12 048; St. Martin-Gigerwald-Vättis ca. 1:14 084; Vasön-Vadura-Valens ca. 1:14 285 
+
+ 3 Nebenkarten (Lagekarte; Zentrumsausschnitte Maienfeld und Bad Ragaz ca. 1:6 024) 
+
+ Strassenverzeichnis, Verzeichnis öffentlicher Gebäude und Anlagen; ortskundliche Informationen; Abb. 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991112841319705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)167541498-41slsp_network 
+
+ 167541498 
+
+ (NEBIS)005668597EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991112841319705501 
+
+ (41SLSP_UZB)990056685970205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

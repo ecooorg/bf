@@ -83,6 +83,18 @@
       "lastCheckedAt": "2026-12-02T19:58:36.800Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0db1279ccbd85147",
+      "localityId": "flasch",
+      "name": "SwissCollections record for Fläsch: Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins : Ortsplan 2008 3 Pläne auf 1 Blatt Versch. Massstäbe ; E 9°20'-E 9°35'/N 47°02'-N 46°53' Zürich, ZB, Kartensammlung , 16 Jh 09: 31",
+      "canonicalUrl": "https://swisscollections.ch/Record/991112841319705501?sid=268732633",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T19:59:29.263Z",
+      "lastCheckedAt": "2026-12-02T19:59:29.263Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
