@@ -1,10 +1,51 @@
 {
   "version": 1,
   "localities": [
-    "tschiertschen",
-    "praden",
+    "chur",
+    "araschgen",
+    "bonaduz",
+    "churwalden",
+    "domat-ems",
+    "felsberg",
+    "haldenstein",
+    "igis",
+    "landquart",
+    "maladers",
+    "malix",
     "passugg",
-    "chur"
+    "praden",
+    "reichenau",
+    "rhazuns",
+    "tamins",
+    "trimmis",
+    "trin",
+    "trin-digg",
+    "trin-mulin",
+    "tschiertschen",
+    "untervaz",
+    "zizers",
+    "cazis",
+    "domleschg",
+    "flasch",
+    "flims",
+    "grusch",
+    "jenins",
+    "laax",
+    "lenzerheide",
+    "maienfeld",
+    "malans",
+    "mastrils",
+    "parpan",
+    "pratval",
+    "rodels",
+    "rothenbrunnen",
+    "says",
+    "scharans",
+    "sils-im-domleschg",
+    "st-peter",
+    "summaprada",
+    "thusis",
+    "valbella"
   ],
   "maxTotalBytes": 500000000,
   "capMB": 500,
@@ -18,16 +59,17 @@
   },
   "enforcement": "automated aggregate byte cap enforced before each archive commit; Git history excluded from working-tree measurement",
   "measurement": {
-    "measured": true,
-    "bytes": 48553595,
-    "measuredAt": "2026-12-02T15:08:11.301Z"
+    "measured": false,
+    "note": "Aggregate working-tree size will be measured by the collector before a subsequent archive commit."
   },
   "policies": [
-    "This cap applies to the four archive folders and their source metadata/text/originals combined.",
+    "This cap applies to all 45 locality archive folders and their source metadata/text/originals combined.",
     "Do not download bulk corpora or unbounded collections.",
     "Stop intake and prioritize metadata/extracts when approaching cap.",
     "Deduplicate with SHA256 only after checksum calculation.",
     "Respect copyright, access restrictions, robots/rate limits; no auth/CAPTCHA bypass.",
-    "Owner-authorized extraction of dated residential entries from locality-routed manual PDFs is enabled; candidates remain needs_review until locality and independent-unit evidence is verified."
-  ]
+    "Owner-authorized extraction of dated residential entries from locality-routed manual PDFs is enabled; candidates remain needs_review until locality and independent-unit evidence is verified.",
+    "New locality folders are empty workspaces until independent source discovery and collection occur; emptiness is not evidence that no rental properties exist."
+  ],
+  "measured": false
 }
