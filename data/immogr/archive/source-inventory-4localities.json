@@ -10289,7 +10289,8 @@
     "policy": "Bounded public catalogue research only. Each locality must be independently validated; no property facts are copied between localities. Respect access restrictions, robots and rate limits.",
     "officialMunicipalityPortalSeeds": 25,
     "note": "Official municipality homepages are navigation entrypoints only. They are not treated as property evidence; captured pages must independently mention the assigned locality, and linked pages are filtered by locality-specific evidence. Exact locality query leads are registered for the Swiss newspaper archive; results are admitted only when fetched page content independently confirms the locality.",
-    "swissNewspaperQuerySeeds": 41
+    "swissNewspaperQuerySeeds": 41,
+    "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "felsberg",
   "lastCollectionAt": "2026-12-02T16:06:49.111Z",
@@ -10981,6 +10982,6 @@
       "leadsAdded": 0
     }
   ],
-  "discoveryCursorLocality": "felsberg",
+  "discoveryCursorLocality": "chur",
   "lastDiscoveryAt": "2026-12-02T16:04:56.408Z"
 }
