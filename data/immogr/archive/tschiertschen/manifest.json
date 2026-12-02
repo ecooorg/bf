@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-02T11:12:23.196Z",
+  "updatedAt": "2026-12-02T12:21:55.633Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -107,8 +107,8 @@
       "label": "Owner-supplied permitted public-source exports",
       "priority": 5,
       "status": "partially_collected",
-      "sourceCount": 2,
-      "documentCount": 2,
+      "sourceCount": 0,
+      "documentCount": 0,
       "note": "None supplied."
     },
     {
@@ -237,8 +237,8 @@
       "label": "periodical archives",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 26,
-      "documentCount": 26
+      "sourceCount": 13,
+      "documentCount": 13
     },
     {
       "id": "bibliographic_catalogues",
@@ -314,8 +314,8 @@
     }
   ],
   "totals": {
-    "sources": 103,
-    "documents": 96,
+    "sources": 88,
+    "documents": 83,
     "pages": 47,
     "entries": 237,
     "propertyRecords": 32
@@ -359,13 +359,13 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T11:12:23.196Z",
-    "documentsScanned": 98,
-    "extractedCandidates": 28,
+    "lastProcessedAt": "2026-12-02T12:21:55.633Z",
+    "documentsScanned": 85,
+    "extractedCandidates": 9,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
-    "removedJunkDocuments": 36,
+    "removedJunkDocuments": 13,
     "manualDocuments": 2,
     "reviewRequired": 10
   },
@@ -396,7 +396,7 @@
       "propertyCandidates": 0
     },
     "2011": {
-      "sourcePeriodClaims": 8,
+      "sourcePeriodClaims": 1,
       "publishedDocuments": 0,
       "propertyCandidates": 0
     },

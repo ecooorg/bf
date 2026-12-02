@@ -1,5 +1,0 @@
-IIIF
-https://www.e-periodica.ch/iiif/bjb-002:2013:55::4/canvas |  |  | 
-https://www.e-periodica.ch/iiif/bjb-002:2013:55::5/canvas |  |  | 
-https://www.e-periodica.ch/iiif/bjb-002:2013:55::6/canvas |  |  | 
-https://www.e-periodica.ch/iiif/bjb-002:2013:55::7/canvas |  |  | 

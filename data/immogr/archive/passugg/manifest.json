@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:24:22.104Z",
-  "updatedAt": "2026-12-02T11:46:36.911Z",
+  "updatedAt": "2026-12-02T12:21:55.633Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -49,8 +49,8 @@
       "label": "e_periodica_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 98,
-      "documentCount": 98
+      "sourceCount": 21,
+      "documentCount": 21
     },
     {
       "id": "wikidata_discovery",
@@ -118,8 +118,8 @@
     }
   ],
   "totals": {
-    "sources": 112,
-    "documents": 112,
+    "sources": 35,
+    "documents": 35,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0
@@ -143,20 +143,20 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T11:12:23.196Z",
-    "documentsScanned": 112,
+    "lastProcessedAt": "2026-12-02T12:21:55.633Z",
+    "documentsScanned": 35,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
-    "removedJunkDocuments": 81,
+    "removedJunkDocuments": 77,
     "manualDocuments": 0,
     "reviewRequired": 0
   },
   "yearCoverage": {
     "2006": {
       "sourcePeriodClaims": 0,
-      "publishedDocuments": 4,
+      "publishedDocuments": 1,
       "propertyCandidates": 0
     },
     "2007": {
@@ -196,7 +196,7 @@
     },
     "2014": {
       "sourcePeriodClaims": 0,
-      "publishedDocuments": 11,
+      "publishedDocuments": 7,
       "propertyCandidates": 0
     },
     "2015": {
@@ -216,7 +216,7 @@
     },
     "2018": {
       "sourcePeriodClaims": 0,
-      "publishedDocuments": 1,
+      "publishedDocuments": 0,
       "propertyCandidates": 0
     },
     "2019": {
