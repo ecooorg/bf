@@ -3,7 +3,7 @@ import { lookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
-import { ARCHIVE_LOCALITIES, ARCHIVE_LOCALITY_IDS, hasLocalitySignal, inferLocalityFromText } from './archive-locality-config.ts';
+import { ARCHIVE_LOCALITIES, ARCHIVE_LOCALITY_IDS, archivePeriodForLocality, hasLocalitySignal, inferLocalityFromText } from './archive-locality-config.ts';
 export { hasLocalitySignal } from './archive-locality-config.ts';
 
 const API = 'https://api.github.com/repos';
@@ -51,6 +51,11 @@ function archiveUrlEvidence(value:any):string {
   const raw=String(value||'').trim();
   try { const url=new URL(raw); return url.hostname+' '+url.pathname; } catch { return raw; }
 }
+export function isOutsideArchivePeriod(localityId:string,value:any):boolean {
+  const period=archivePeriodForLocality(localityId);
+  const years=String(value||'').split(/[^0-9]+/).filter(part=>part.length===4).map(Number).filter(year=>year>=1900&&year<=2099);
+  return years.length>0&&!years.some(year=>year>=period.from&&year<=period.to);
+}
 export function isArchiveSearchListingUrl(value:any):boolean {
   try {
     const url=new URL(String(value||''));
@@ -64,13 +69,16 @@ export function isArchiveSearchListingUrl(value:any):boolean {
 export function isRelevantArchiveLead(lead:Lead):boolean {
   const locality=String(lead.locality||'');
   if(!LOCALITIES.includes(locality)||isArchiveJunkTitle(String(lead.title||''))||isArchiveSearchListingUrl(lead.url))return false;
-  return hasLocalitySignal(locality,[lead.title,archiveUrlEvidence(lead.url),lead.period,archiveUrlEvidence(lead.discoveredFrom)].join(' '));
+  const evidence=[lead.title,archiveUrlEvidence(lead.url),lead.period,archiveUrlEvidence(lead.discoveredFrom)].join(' ');
+  return !isOutsideArchivePeriod(locality,evidence)&&hasLocalitySignal(locality,evidence);
 }
 export function prepareArchiveQueue(records:Lead[]):{records:Lead[];rejectedJunk:number;manualReviewCount:number}{
  const retained:Lead[]=[];let rejectedJunk=0;let manualReviewCount=0;
  for(const row of records){
   if(isArchiveJunkTitle(String(row.title||''))){rejectedJunk++;continue;}
   if(isArchiveSearchListingUrl(row.url)){retained.push({...row,fullCaptureStatus:'manual_review',manualReviewReason:'Search listing pages are discovery-only and are not archived as locality documents'});manualReviewCount++;continue;}
+  const locality=String(row.locality||'');
+  if(locality&&isOutsideArchivePeriod(locality,[row.title,archiveUrlEvidence(row.url),row.period].join(' '))){retained.push({...row,fullCaptureStatus:'manual_review',manualReviewReason:'Source date is outside the locality archive period'});manualReviewCount++;continue;}
   const pending=row.fullCaptureStatus==='pending'||!row.fullCaptureStatus;
   if(pending&&!isRelevantArchiveLead(row)){retained.push({...row,fullCaptureStatus:'manual_review',manualReviewReason:'Missing whole-word locality signal in title, URL path, period or parent source context'});manualReviewCount++;continue;}
   retained.push(row);
@@ -81,10 +89,12 @@ export function prepareArchiveQueue(records:Lead[]):{records:Lead[];rejectedJunk
 export function mayExpandArchiveQueue(records:Lead[],currentLead:Lead):boolean {
   return !records.some(row=>row!==currentLead&&(row.fullCaptureStatus==='pending'||!row.fullCaptureStatus)&&isRelevantArchiveLead(row));
 }
-export function isArchiveJunkDocument(doc:any):boolean {
+export function isArchiveJunkDocument(doc:any,localityId=''):boolean {
   const title=String(doc.title||'');
   const publisherTitle=String(doc.publisherTitle||'');
+  const locality=String(localityId||doc.localityId||doc.locality||'');
   if(isArchiveJunkTitle(title)||isArchiveJunkTitle(publisherTitle)||isArchiveSearchListingUrl(doc.url||doc.sourceUrl))return true;
+  if(locality&&isOutsideArchivePeriod(locality,[title,publisherTitle,archiveUrlEvidence(doc.url||doc.sourceUrl),doc.period,doc.publishedAt].join(' ')))return true;
   if(title.toLowerCase().includes('e-periodica')&&isArchiveJunkTitle(publisherTitle))return true;
   if(title.toLowerCase().includes('vayson de pradenne')||title.toLowerCase().includes('les cahiers des musees de motiers'))return true;
   return false;
@@ -459,8 +469,8 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
   for(const locality of PROPERTY_LOCALITIES){
     const base='data/immogr/archive/'+locality.id;
     const storedDocs=parseJsonl(await readExistingBlobFromTree(entries,base+'/documents.jsonl')||'');
-    const docs=storedDocs.filter((doc:any)=>!isArchiveJunkDocument(doc));
-    const removedDocs=storedDocs.filter((doc:any)=>isArchiveJunkDocument(doc));
+    const docs=storedDocs.filter((doc:any)=>!isArchiveJunkDocument(doc,locality.id));
+    const removedDocs=storedDocs.filter((doc:any)=>isArchiveJunkDocument(doc,locality.id));
     const manualDocs=await readManualUploadDocuments(locality.id);
     const allDocs=[...docs,...manualDocs];
     const properties=parseJsonl(await readExistingBlobFromTree(entries,base+'/properties.jsonl')||'');
@@ -538,7 +548,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
       const rows=rowsBefore;
       const removedIds=new Set(removedDocs.map((doc:any)=>String(doc.sourceId||'')));
       const retainedIds=new Set(docs.map((doc:any)=>String(doc.sourceId||'')));
-      const nextRows=rows.filter((row:any)=>(!removedIds.has(String(row.sourceId||''))||retainedIds.has(String(row.sourceId||'')))&&!isArchiveSearchListingUrl(row.canonicalUrl||row.url));
+      const nextRows=rows.filter((row:any)=>(!removedIds.has(String(row.sourceId||''))||retainedIds.has(String(row.sourceId||'')))&&!isArchiveSearchListingUrl(row.canonicalUrl||row.url)&&!isOutsideArchivePeriod(locality.id,[row.title,row.period,archiveUrlEvidence(row.canonicalUrl||row.url)].join(' ')));
       const removedSearchSourcesAfter=rows.length-nextRows.length;
       if(removedDocs.length)updates[base+'/documents.jsonl']=jsonl(docs);
       if(removedDocs.length||removedSearchSourcesAfter)updates[base+'/source-registry.json']=JSON.stringify({sources:nextRows},null,2)+'\n';
