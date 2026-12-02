@@ -6059,6 +6059,18 @@
       "lastCheckedAt": "2026-12-02T05:03:39.075Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cc6db9b1d7d5bebe",
+      "localityId": "praden",
+      "name": "Schweizerische Zeitschrift für Forstwesen = Swiss foresty journal = Journal forestier suisse 16",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:journal=szf-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:04:36.081Z",
+      "lastCheckedAt": "2026-12-02T05:04:36.081Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
