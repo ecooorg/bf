@@ -6743,6 +6743,18 @@
       "lastCheckedAt": "2026-12-02T06:35:37.046Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8dd207f67a73ee4e",
+      "localityId": "praden",
+      "name": "Register der schweizerischen Ortsnamen = Index géographique de la Suisse",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bib-003/1983/59/381",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:37:07.271Z",
+      "lastCheckedAt": "2026-12-02T06:37:07.271Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
