@@ -12323,19 +12323,6 @@
       "capturedAt": "2026-12-02T18:15:12.084Z"
     },
     {
-      "recordId": "src-5783ac8c7660daf5",
-      "locality": "sils-im-domleschg",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Sils im Domleschg: /view/jgr-003/2015/145/83",
-      "url": "https://www.e-periodica.ch/view/jgr-003/2015/145/83",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Sils%20im%20Domleschg%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-57dd6e923a2780cf",
       "locality": "sils-im-domleschg",
       "family": "swisscollections_bibliographic_discovery",
@@ -12483,8 +12470,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rothenbrunnen",
-  "lastCollectionAt": "2026-12-02T18:19:23.284Z",
+  "collectionCursorLocality": "sils-im-domleschg",
+  "lastCollectionAt": "2026-12-02T18:19:29.786Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
