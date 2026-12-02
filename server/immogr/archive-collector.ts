@@ -506,6 +506,38 @@ async function fetchCatalogueLeadBatch(locality:any,provider:'e_periodica'|'swis
     return {leads,status:leads.length?'leads_added':'no_results',nextPage:leads.length?(page>=3?1:page+1):1,queryUrl};
   }catch(error){return {leads:[],status:'error:'+String((error as Error)?.message||error).slice(0,100),nextPage:1,queryUrl};}
 }
+
+async function fetchInternetArchiveLeadBatch(locality:any,page:number,known:Set<string>):Promise<{leads:any[];status:string;nextPage:number;queryUrl:string}>{
+  const name=locality.canonicalName;const q='(title:"'+name+'" OR description:"'+name+'") AND (title:"Graubünden" OR description:"Graubünden" OR title:"Switzerland" OR description:"Switzerland")';
+  const queryUrl='https://archive.org/advancedsearch.php?q='+encodeURIComponent(q)+'&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page='+page+'&output=json';
+  try{
+    const response=await fetch(queryUrl,{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public archive catalogue research)','Accept':'application/json'},signal:AbortSignal.timeout(10000)});
+    if(!response.ok)return {leads:[],status:'http_'+response.status,nextPage:1,queryUrl};
+    const raw=await response.text();if(Buffer.byteLength(raw,'utf8')>5_000_000)return {leads:[],status:'response_too_large',nextPage:1,queryUrl};
+    const period=archivePeriodForLocality(locality.id);const docs=parseInternetArchiveSearchResponse(raw);const leads:any[]=[];
+    for(const doc of docs){if(leads.length>=3)break;const evidence=doc.title+' '+doc.description;if(!hasLocalitySignal(locality.id,evidence)||!/(graubünden|graubunden|grisons|switzerland|schweiz)/i.test(evidence))continue;const year=Number(doc.date.match(/(?:19|20)\\d{2}/)?.[0]||0);if(year&&(year<period.from||year>period.to))continue;const url='https://archive.org/details/'+encodeURIComponent(doc.identifier);if(known.has(url))continue;leads.push({recordId:stableArchiveId(url),locality:locality.id,family:'internet_archive_discovery',title:'Internet Archive record for '+name+': '+(doc.title||doc.identifier),url,period:'Public digital archive record; locality and regional context require capture validation.',discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:queryUrl,sourceType:'public_archive_catalogue_record'});known.add(url);}
+    const total=Number(JSON.parse(raw)?.response?.numFound||0);
+    return {leads,status:leads.length?'leads_added':total?'no_local_matches':'no_results',nextPage:leads.length&&page<3? page+1:1,queryUrl};
+  }catch(error){return {leads:[],status:'error:'+String((error as Error)?.message||error).slice(0,100),nextPage:1,queryUrl};}
+}
+async function fetchOpenAlexLeadBatch(locality:any,cursor:string,pages:number,known:Set<string>):Promise<{leads:any[];status:string;nextCursor:string;nextPages:number;queryUrl:string}>{
+  const term=locality.canonicalName+' Graubünden Switzerland accommodation history';
+  const queryUrl='https://api.openalex.org/works?search='+encodeURIComponent(term)+'&per-page=20&cursor='+encodeURIComponent(cursor||'*');
+  try{
+    const response=await fetch(queryUrl,{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public scholarly catalogue research)','Accept':'application/json'},signal:AbortSignal.timeout(10000)});
+    if(!response.ok)return {leads:[],status:'http_'+response.status,nextCursor:'*',nextPages:0,queryUrl};
+    const raw=await response.text();if(Buffer.byteLength(raw,'utf8')>5_000_000)return {leads:[],status:'response_too_large',nextCursor:'*',nextPages:0,queryUrl};
+    const data=JSON.parse(raw);const period=archivePeriodForLocality(locality.id);const leads:any[]=[];
+    for(const item of Array.isArray(data.results)?data.results:[]){if(leads.length>=3)break;const abstract=Object.keys(item.abstract_inverted_index||{}).join(' ');const evidence=String(item.title||'')+' '+abstract;if(!hasLocalitySignal(locality.id,evidence)||!/(graubünden|graubunden|grisons|switzerland|schweiz)/i.test(evidence))continue;const year=Number(item.publication_year||0);if(year&&(year<period.from||year>period.to))continue;const url=String(item.id||'');if(!/^https:\\/\\/openalex\\.org\\/W/i.test(url)||known.has(url))continue;leads.push({recordId:stableArchiveId(url),locality:locality.id,family:'openalex_discovery',title:'OpenAlex scholarly record for '+locality.canonicalName+': '+String(item.title||url),url,period:'Scholarly catalogue record; locality and regional context require capture validation.',discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:queryUrl,sourceType:'public_scholarly_catalogue_record'});known.add(url);}
+    const next=String(data.meta?.next_cursor||'*');const nextPages=pages+1;
+    return {leads,status:leads.length?'leads_added':data.results?.length?'no_local_matches':'no_results',nextCursor:nextPages<3&&next!=='*'?next:'*',nextPages:nextPages<3&&next!=='*'?nextPages:0,queryUrl};
+  }catch(error){return {leads:[],status:'error:'+String((error as Error)?.message||error).slice(0,100),nextCursor:'*',nextPages:0,queryUrl};}
+}
+export function parseInternetArchiveSearchResponse(payload:string):Array<{identifier:string;title:string;date:string;mediatype:string;description:string}>{
+  let data:any;try{data=JSON.parse(payload);}catch{return [];}
+  const docs=Array.isArray(data?.response?.docs)?data.response.docs:[];
+  return docs.map((item:any)=>({identifier:String(item.identifier||''),title:String(item.title||''),date:String(item.date||''),mediatype:String(item.mediatype||''),description:(Array.isArray(item.description)?item.description.join(' '):String(item.description||''))})).filter((item:any)=>item.identifier);
+}
 function waybackSlug(value:string):string{return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 function escapeArchiveRegex(value:string):string{return [...value].map(char=>'.*+?^${}()|[]\\'.includes(char)?'\\'+char:char).join('');}
 async function discoverNextArchiveSources():Promise<Record<string,unknown>>{
@@ -523,34 +555,30 @@ async function discoverNextArchiveSources():Promise<Record<string,unknown>>{
   const batch=Array.from({length:Math.min(3,targets.length)},(_,offset)=>targets[(startIndex+1+offset+targets.length)%targets.length]);
   const known=new Set<string>((inventory.records||[]).map((row:any)=>String(row.url||'')));
   const outcomes=await Promise.all(batch.map(async locality=>{
-    const domainProfile=locality.sourceDomains?.[0];if(!domainProfile)return {locality:locality.id,domain:'',leads:[],status:'no_source_domain'};
-    const domain=String(domainProfile.domain||'').toLowerCase().replace(/^https?:\/\//,'').replace(/\/$/,'');
-    const slug=waybackSlug(locality.canonicalName);
-    const archiveTerms='archiv|geschichte|history|chronik|brosch|unterkunft|ferien|gastgeber|tourismus|publikation|ferienwohnung|ferienhaus|apartment|chalet|vermiet';
-    const urlPattern=domainProfile.localitySpecific?archiveTerms:escapeArchiveRegex(slug);
-    const query=new URL('https://web.archive.org/cdx/search/cdx');
-    query.searchParams.set('url',domain+'/*');query.searchParams.set('output','json');
-    query.searchParams.set('fl','original,timestamp,statuscode,mimetype,digest');
-    query.searchParams.append('filter','statuscode:200');query.searchParams.append('filter','mimetype:text/html|application/pdf');
-    query.searchParams.append('filter','original:.*('+urlPattern+').*');query.searchParams.set('collapse','urlkey');query.searchParams.set('limit','80');
+    const domainProfile=locality.sourceDomains?.[0];if(!domainProfile)return {locality:locality.id,domain:'',leads:[],providers:{},ePage:1,sPage:1,iaPage:1,openAlexCursor:'*',openAlexPages:0};
+    const domain=String(domainProfile.domain||'').toLowerCase().replace(/^https?:\\/\\//,'').replace(/\\/$/,'');
+    const slug=waybackSlug(locality.canonicalName);const archiveTerms='archiv|geschichte|history|chronik|brosch|unterkunft|ferien|gastgeber|tourismus|publikation|ferienwohnung|ferienhaus|apartment|chalet|vermiet';
+    const urlPattern=domainProfile.localitySpecific?archiveTerms:escapeArchiveRegex(slug);const query=new URL('https://web.archive.org/cdx/search/cdx');
+    query.searchParams.set('url',domain+'/*');query.searchParams.set('output','json');query.searchParams.set('fl','original,timestamp,statuscode,mimetype,digest');query.searchParams.append('filter','statuscode:200');query.searchParams.append('filter','mimetype:text/html|application/pdf');query.searchParams.append('filter','original:.*('+urlPattern+').*');query.searchParams.set('collapse','urlkey');query.searchParams.set('limit','80');
     const task=inventory.discoveryTasks?.find((item:any)=>item.locality===locality.id);
-    const ePage=Math.max(1,Math.min(3,Number(task?.ePeriodicaNextPage||1)));
-    const sPage=Math.max(1,Math.min(3,Number(task?.swissCollectionsNextPage||1)));
-    const [wayback,ePeriodica,swissCollections]=await Promise.all([
+    const ePage=Math.max(1,Math.min(3,Number(task?.ePeriodicaNextPage||1)));const sPage=Math.max(1,Math.min(3,Number(task?.swissCollectionsNextPage||1)));const iaPage=Math.max(1,Math.min(3,Number(task?.internetArchiveNextPage||1)));const oaCursor=String(task?.openAlexCursor||'*');const oaPages=Number(task?.openAlexPages||0);
+    const [wayback,ePeriodica,swissCollections,internetArchive,openAlex]=await Promise.all([
       (async()=>{try{const response=await fetch(query.toString(),{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public archival index research)','Accept':'application/json'},signal:AbortSignal.timeout(12000)});if(!response.ok)return {leads:[],status:'http_'+response.status};const cdx=parseWaybackCdxResponse(await response.text());const leads:any[]=[];const period=archivePeriodForLocality(locality.id);for(const row of cdx){if(leads.length>=3)break;const year=Number(String(row.timestamp).slice(0,4));if(!Number.isInteger(year)||year<period.from||year>period.to)continue;let original:URL;try{original=new URL(row.original);}catch{continue;}if(original.hostname!==domain&&!original.hostname.endsWith('.'+domain))continue;if(!domainProfile.localitySpecific&&!waybackSlug(original.pathname).includes(slug))continue;const mime=String(row.mimetype||'').toLowerCase();if(!['text/html','application/pdf','application/xhtml+xml'].includes(mime))continue;const snapshot='https://web.archive.org/web/'+row.timestamp+'id_/'+row.original;if(known.has(snapshot)||isArchiveSearchListingUrl(snapshot))continue;leads.push({recordId:stableArchiveId(snapshot),locality:locality.id,family:'wayback_discovery',title:'Wayback snapshot candidate for '+locality.canonicalName+': '+original.pathname.slice(0,180),url:snapshot,period:'Wayback CDX capture '+year,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:'Official municipal domain '+domain,sourceType:'public_archive_snapshot'});known.add(snapshot);}return {leads,status:leads.length?'leads_added':'no_candidates'};}catch(error){return {leads:[],status:'error:'+String((error as Error)?.message||error).slice(0,100)};}})(),
       fetchCatalogueLeadBatch(locality,'e_periodica',ePage,known),
-      fetchCatalogueLeadBatch(locality,'swisscollections',sPage,known)
+      fetchCatalogueLeadBatch(locality,'swisscollections',sPage,known),
+      fetchInternetArchiveLeadBatch(locality,iaPage,known),
+      fetchOpenAlexLeadBatch(locality,oaCursor,oaPages,known)
     ]);
-    return {locality:locality.id,domain,localitySpecific:domainProfile.localitySpecific,leads:[...wayback.leads,...ePeriodica.leads,...swissCollections.leads],providers:{wayback:wayback.status,e_periodica:ePeriodica.status,swisscollections:swissCollections.status},ePeriodicaNextPage:ePeriodica.nextPage,swissCollectionsNextPage:swissCollections.nextPage};
+    return {locality:locality.id,domain,leads:[...wayback.leads,...ePeriodica.leads,...swissCollections.leads,...internetArchive.leads,...openAlex.leads],providers:{wayback:wayback.status,e_periodica:ePeriodica.status,swisscollections:swissCollections.status,internet_archive:internetArchive.status,openalex:openAlex.status},ePage:ePeriodica.nextPage,sPage:swissCollections.nextPage,iaPage:internetArchive.nextPage,openAlexCursor:openAlex.nextCursor,openAlexPages:openAlex.nextPages};
   }));
-  const now=new Date().toISOString();inventory.discoveryCursorLocality=batch[batch.length-1].id;inventory.lastDiscoveryAt=now;
-  inventory.discoveryTasks=Array.isArray(inventory.discoveryTasks)?inventory.discoveryTasks:[];
+  const now=new Date().toISOString();inventory.discoveryCursorLocality=batch[batch.length-1].id;inventory.lastDiscoveryAt=now;inventory.discoveryTasks=Array.isArray(inventory.discoveryTasks)?inventory.discoveryTasks:[];
   const added:any[]=[];
   for(const outcome of outcomes){
     const task=inventory.discoveryTasks.find((item:any)=>item.locality===outcome.locality);
-    if(task){task.lastProbedAt=now;task.lastProvider='wayback_e_periodica_swisscollections';task.lastProviderStatuses=outcome.providers;task.lastStatus=outcome.leads.length?'leads_added':Object.values(outcome.providers).some((status:any)=>String(status).startsWith('error')||String(status).startsWith('http_'))?'provider_error':'probed_no_candidates';task.lastErrorProviders=Object.entries(outcome.providers).filter(([,status]:any)=>String(status).startsWith('error')||String(status).startsWith('http_'));task.ePeriodicaNextPage=outcome.ePeriodicaNextPage;task.swissCollectionsNextPage=outcome.swissCollectionsNextPage;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
-    else inventory.discoveryTasks.push({locality:outcome.locality,lastProbedAt:now,lastProvider:'wayback_e_periodica_swisscollections',lastProviderStatuses:outcome.providers,lastStatus:'probed',ePeriodicaNextPage:outcome.ePeriodicaNextPage,swissCollectionsNextPage:outcome.swissCollectionsNextPage,leadsAdded:outcome.leads.length});
-    for(const lead of outcome.leads){if(!inventory.records.some((row:any)=>row.url===lead.url&&row.locality===lead.locality)){added.push(lead);}}
+    const providerErrors=Object.entries(outcome.providers).filter(([,status]:any)=>String(status).startsWith('error')||String(status).startsWith('http_'));
+    if(task){task.lastProbedAt=now;task.lastProvider='wayback_e_periodica_swisscollections_internet_archive_openalex';task.lastProviderStatuses=outcome.providers;task.lastStatus=outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates';task.lastErrorProviders=providerErrors;task.ePeriodicaNextPage=outcome.ePage;task.swissCollectionsNextPage=outcome.sPage;task.internetArchiveNextPage=outcome.iaPage;task.openAlexCursor=outcome.openAlexCursor;task.openAlexPages=outcome.openAlexPages;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
+    else inventory.discoveryTasks.push({locality:outcome.locality,lastProbedAt:now,lastProvider:'wayback_e_periodica_swisscollections_internet_archive_openalex',lastProviderStatuses:outcome.providers,lastStatus:outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates',lastErrorProviders:providerErrors,ePeriodicaNextPage:outcome.ePage,swissCollectionsNextPage:outcome.sPage,internetArchiveNextPage:outcome.iaPage,openAlexCursor:outcome.openAlexCursor,openAlexPages:outcome.openAlexPages,leadsAdded:outcome.leads.length});
+    for(const lead of outcome.leads){if(!inventory.records.some((row:any)=>row.url===lead.url&&row.locality===lead.locality))added.push(lead);}
   }
   if(added.length)inventory.records=[...(inventory.records||[]),...added];
   const saved=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:'archive-discovery:'+batch.map(item=>item.id).join(',')});
