@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-792b186bb1b5a1a8",
+      "localityId": "felsberg",
+      "name": "Official municipality portal: Felsberg",
+      "canonicalUrl": "https://www.felsberg.ch/",
+      "canonicalDomain": "www.felsberg.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:06:49.111Z",
+      "lastCheckedAt": "2026-12-02T16:06:49.111Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
