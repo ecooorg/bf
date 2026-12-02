@@ -1,0 +1,167 @@
+Beggingen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Beggingen 
+
+ Beggingen
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Beggingen / Wabern-Bern , 1956-2017 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Luzern, ZHB , KA 11:1011 Stand 1982 , Gesamtnachführung 1982, Ausg. 1985 
+
+ Luzern, ZHB , KA 11:1011 Stand 2000 , Gesamtnachführung 2000, Ausg. 2003 
+
+ Luzern, ZHB , KA 11:1011 Stand 1988 , Gesamtnachführung 1988, Ausg. 1990 
+
+ Luzern, ZHB , KA 11:1011 Stand 1994 , Gesamtnachführung 1994, Ausg. 1997 
+
+ Luzern, ZHB , KA 11:1011 Stand 2007 , Stand des Karteninhaltes: 2007, Ausg. 2008 
+
+ Luzern, ZHB , KA 11:1011 Stand 1956 , Erstausg. 1956 
+
+ Luzern, ZHB , RK 30226 2017 , Stand des Karteninhaltes: 2016, Ausg. 2017 
+
+ Luzern, ZHB , KA 11:1011 Stand 2013 , Stand des Karteninhaltes: 2013, Ausg. 2014 
+
+ Luzern, ZHB , KA 11:1011 Stand 1971 , Gesamtnachführung 1971 
+
+ LEADER 
+ 00000nem a22000007c 4500 
+
+ 001 
+ 991173001571505501 
+
+ 005 
+ 20260708102058.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 201012m19562017sz | | ger d 
+
+ 019 
+
+ |a  Keine Exemplare anhängen! Ab Ausgabe 2018 wird jedes Blatt einzeln katalogisiert 
+ |5  RZS/LUZHB/20260515/afka 
+
+ 035 
+
+ |a  (IDSLU)000242238ILU01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991173001571505501 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914854440205505 
+ |9  (41SLSP_RZS)9914854440205505 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A198 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  622 
+ |2  IDS LU 
+
+ 084 
+
+ |a  RK 30226 
+ |2  rvk 
+
+ 084 
+
+ |a  ZI 9780 
+ |2  rvk 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Beggingen 
+
+ 250 
+
+ |a  [Verschiedene Auflagen] 
+
+ 255 
+
+ |a  1:25 000 
+
+ 264 
+
+ 1 
+
+ |a  Wabern-Bern 
+ |b  Eidg. Landestopographie 
+ |c  1956-2017 
+
+ 300 
+
+ |a  1 K

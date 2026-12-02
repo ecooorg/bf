@@ -20567,10 +20567,15 @@
       "title": "Bl. 1011 : Beggingen (1956-2017)",
       "url": "https://swisscollections.ch/Record/991173001571505501/HierarchyTree?recordID=991173001571505501",
       "period": "Discovered as a linked public archive/document from Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz 2024 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&#039;56&q",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991171889617505501?sid=268671152"
+      "discoveredFrom": "https://swisscollections.ch/Record/991171889617505501?sid=268671152",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:29:31.974Z",
+      "finalUrl": "https://swisscollections.ch/Record/991173001571505501/HierarchyTree?recordID=991173001571505501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:29:31.974Z"
     },
     {
       "recordId": "src-5a1992e2817822de",
@@ -67709,6 +67714,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991170432974105501/HierarchyTree?recordID=991170432974105501"
+    },
+    {
+      "recordId": "src-7d7cbeb992632672",
+      "sourceId": "src-7d7cbeb992632672",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "Beggingen",
+      "url": "https://swisscollections.ch/Record/991173001571505501",
+      "period": "Discovered as a linked public archive/document from Bl. 1011 : Beggingen (1956-2017)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991173001571505501/HierarchyTree?recordID=991173001571505501"
+    },
+    {
+      "recordId": "src-5a4b3c116d322fae",
+      "sourceId": "src-5a4b3c116d322fae",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991173001571505501/https&",
+      "period": "Discovered as a linked public archive/document from Bl. 1011 : Beggingen (1956-2017)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991173001571505501/HierarchyTree?recordID=991173001571505501"
+    },
+    {
+      "recordId": "src-22d88a4d6ae9622a",
+      "sourceId": "src-22d88a4d6ae9622a",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991173001571505501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1011 : Beggingen (1956-2017)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991173001571505501/HierarchyTree?recordID=991173001571505501"
+    },
+    {
+      "recordId": "src-f45cbba4db5b7956",
+      "sourceId": "src-f45cbba4db5b7956",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "Bl. 1047, Ed. 1955 : Basel (1955)",
+      "url": "https://swisscollections.ch/Record/991104776299705501/HierarchyTree?recordID=991104776299705501",
+      "period": "Discovered as a linked public archive/document from Bl. 1011 : Beggingen (1956-2017)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991173001571505501/HierarchyTree?recordID=991173001571505501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -67729,7 +67786,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T00:29:17.072Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T00:29:31.974Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

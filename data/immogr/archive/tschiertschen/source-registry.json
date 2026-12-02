@@ -3427,6 +3427,18 @@
       "lastCheckedAt": "2026-12-02T00:28:48.771Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e13f3f935721d225",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1011 : Beggingen (1956-2017)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991173001571505501/HierarchyTree?recordID=991173001571505501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:29:31.974Z",
+      "lastCheckedAt": "2026-12-02T00:29:31.974Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
