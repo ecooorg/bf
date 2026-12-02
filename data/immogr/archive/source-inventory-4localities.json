@@ -9626,11 +9626,17 @@
       "title": "Official municipality portal: Domleschg",
       "url": "https://www.domleschg.ch/",
       "period": "Official municipal entrypoint verified in Canton Graubünden municipality directory; gateway for local archive, publications, tourism and public records.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx",
-      "sourceType": "official_municipal_entrypoint"
+      "sourceType": "official_municipal_entrypoint",
+      "sourceId": "src-f530b2b67f22eb8f",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T16:42:22.900Z",
+      "finalUrl": "https://domleschg.ch/",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T16:42:22.900Z"
     },
     {
       "recordId": "municipal-flasch",
@@ -10509,8 +10515,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "cazis",
-  "lastCollectionAt": "2026-12-02T16:42:16.612Z",
+  "collectionCursorLocality": "domleschg",
+  "lastCollectionAt": "2026-12-02T16:42:22.900Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
