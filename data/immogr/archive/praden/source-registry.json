@@ -2699,6 +2699,18 @@
       "lastCheckedAt": "2026-12-02T00:34:50.476Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c6b9a3f5e6c0c886",
+      "localityId": "praden",
+      "name": "APK",
+      "canonicalUrl": "https://archive.org/details/apkarchive",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:35:37.772Z",
+      "lastCheckedAt": "2026-12-02T00:35:37.772Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
