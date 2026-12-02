@@ -5051,6 +5051,18 @@
       "lastCheckedAt": "2026-12-02T06:14:40.451Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2c601c5bf5148965",
+      "localityId": "chur",
+      "name": "Wettbewerbe 751",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Competitions&f:journal=sbz-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:19:09.702Z",
+      "lastCheckedAt": "2026-12-02T06:19:09.702Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
