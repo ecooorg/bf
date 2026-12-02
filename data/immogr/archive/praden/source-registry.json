@@ -3335,6 +3335,18 @@
       "lastCheckedAt": "2026-12-02T01:16:55.879Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5d1b9b84b0c357ca",
+      "localityId": "praden",
+      "name": "Blatt 1032, Ed 2021 : Diessenhofen (2021)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170716239105501/HierarchyTree?recordID=991170716239105501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:17:37.374Z",
+      "lastCheckedAt": "2026-12-02T01:17:37.374Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
