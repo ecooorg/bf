@@ -348,11 +348,12 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
         extracted++;
         const values=[...byId.values()];
         const match=byId.get(candidate.propertyId)||values.find((item:any)=>{
-          if(normalizePropertyIdentity(item.displayName)!==normalizePropertyIdentity(candidate.displayName))return false;
+          const existingName=normalizePropertyIdentity(item.displayName),candidateName=normalizePropertyIdentity(candidate.displayName);
+          if(existingName!==candidateName&&!existingName.startsWith(candidateName+' '))return false;
           if(candidate.mapReference&&item.mapReference!==candidate.mapReference)return false;
           if(candidate.rooms!==null&&candidate.rooms!==undefined&&item.rooms!==candidate.rooms)return false;
           if(candidate.areaSqm!==null&&candidate.areaSqm!==undefined&&item.areaSqm!==candidate.areaSqm)return false;
-          const sameNameAndMap=values.filter((other:any)=>normalizePropertyIdentity(other.displayName)===normalizePropertyIdentity(candidate.displayName)&&(!candidate.mapReference||other.mapReference===candidate.mapReference));
+          const sameNameAndMap=values.filter((other:any)=>{const name=normalizePropertyIdentity(other.displayName),baseName=normalizePropertyIdentity(candidate.displayName);return (name===baseName||name.startsWith(baseName+' '))&&(!candidate.mapReference||other.mapReference===candidate.mapReference);});
           return (candidate.rooms!=null||candidate.areaSqm!=null||sameNameAndMap.length===1);
         });
         if(!match){byId.set(candidate.propertyId,candidate);added++;continue;}
