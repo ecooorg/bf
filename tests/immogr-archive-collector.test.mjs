@@ -262,6 +262,18 @@ test('manual upload parser turns unnumbered residential brochure lines into unit
  assert.equal(candidates[0].status,'needs_review');
 });
 
+test('catalogue parser extracts only locality-linked address and public contacts',()=>{
+ const locality=ARCHIVE_LOCALITIES[0];
+ const doc={documentId:'manual-address-2015',sourceId:'manual-address-2015',localityId:locality.id,sourceFamily:'owner_supplied_public_exports',title:'Example_Unterkunftsverzeichnis_2015',url:'https://example.org/archive.pdf',publishedAt:'2015-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};
+ const text='Ferienwohnung Bergblick — Dorfstrasse 25, 3084 Wabern — Bächli 35A, 7064 '+locality.canonicalName+' — Tel +41 81 373 12 56 — owner@example.ch';
+ const candidates=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},text,'2026-12-02T00:00:00.000Z');
+ assert.equal(candidates.length,1);
+ assert.equal(candidates[0].address,'Bächli 35A, 7064 '+locality.canonicalName);
+ assert.ok(candidates[0].contacts.some(contact=>contact.type==='phone'&&contact.value==='+41 81 373 12 56'));
+ assert.ok(candidates[0].contacts.some(contact=>contact.type==='email'&&contact.value==='owner@example.ch'));
+ assert.ok(candidates[0].contacts.every(contact=>contact.directness==='historical_public_listing'));
+});
+
 test('manual brochure section headings classify coded holiday-apartment entries but not hotel rows',()=>{
  const locality=ARCHIVE_LOCALITIES[0];
  const doc={documentId:'manual-guide-2023',sourceId:'manual-guide-2023',localityId:locality.id,sourceFamily:'owner_supplied_public_exports',title:'Example_Sommer_Guide_2023',url:'https://example.org/guide.pdf',publishedAt:'2023-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};
