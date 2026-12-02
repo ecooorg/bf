@@ -33755,10 +33755,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/journals/aid-001?lang=en",
       "period": "Discovered as a linked public archive/document from L'aide sociale : la revue spécialisée de la CSIAS Neu Zuletzt ergänzt 06.10.2026 2025-ff.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals/aid-001"
+      "discoveredFrom": "https://www.e-periodica.ch/journals/aid-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:31:01.824Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/aid-001?lang=en",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:31:01.824Z"
     },
     {
       "recordId": "src-ea016382828ef770",
@@ -223683,7 +223688,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T09:30:43.628Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T09:31:01.824Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
