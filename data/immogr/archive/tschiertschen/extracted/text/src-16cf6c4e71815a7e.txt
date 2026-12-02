@@ -1,0 +1,196 @@
+Ascona: Pensione Seeschloss - Castello 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Ascona: Pensione Seeschloss -... 
+
+ Ascona: Pensione Seeschloss - Castello
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Ascona: Pensione Seeschloss - Castello / 1944-1944 
+
+ Mappe 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA PA 554 A 10 ( Band-Nr. 1 (Aktenzeichen 129/3) )
+
+ LEADER 
+ 00000npmaa2200000 c 4500 
+
+ 001 
+ 991170522956005501 
+
+ 005 
+ 20240904191949.0 
+
+ 006 
+ k||| i| 
+
+ 007 
+ kv#||| 
+
+ 007 
+ aj#||||| 
+
+ 007 
+ cr#||||||||||| 
+
+ 008 
+ 170119m19441944xx und d 
+
+ 019 
+
+ |a  Exemplarspezifische Aufnahme, gesperrt für Veränderungen und das Anhängen von Signaturen. 
+ |5  HAN/11.11.2020/bmt 
+
+ 024 
+ 7 
+
+ |a  10.7891/e-manuscripta-89589 
+ |2  doi 
+
+ 035 
+
+ |a  (HAN)000302464DSV05 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170522956005501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972438167505504 
+ |9  (41SLSP_UBS)9972438167505504 
+
+ 040 
+
+ |a  CH-001880-7 
+ |b  ger 
+ |e  HAN-Katalogisierungsregeln 
+
+ 046 
+
+ |a  m 
+ |c  1944 
+ |e  1944 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Ascona: Pensione Seeschloss - Castello 
+
+ 264 
+
+ 0 
+
+ |c  1944-1944 
+
+ 300 
+
+ |a  Mappe 
+
+ 336 
+
+ |b  xxx 
+ |2  rdacontent 
+
+ 337 
+
+ |b  c 
+ |2  rdamedia 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  cr 
+ |2  rdacarrier 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 351 
+
+ |c  Dossier=File 
+
+ 490 
+ 1 
+
+ |a  Archiv Schweizerische Hotel-Treuhand-Gesellschaft. A, Planarchiv 
+ |v  10 
+
+ 500 
+
+ |a  Besitzer: Albin Schumacher; Handänderungen: 1929/1937. Architekt: G. Broggini, Ascona 
+
+ 500 
+
+ |a  Archivalienart: Manuskript, Bildmaterial, Kartenmaterial 
+
+ 500 
+
+ |a  Ausgewählte Teile digital verfügbar 
+
+ 506 
+
+ |a  Die Benutzungsbestimmungen 

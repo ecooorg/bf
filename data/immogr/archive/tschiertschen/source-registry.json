@@ -3775,6 +3775,18 @@
       "lastCheckedAt": "2026-12-02T00:52:30.081Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-16cf6c4e71815a7e",
+      "localityId": "tschiertschen",
+      "name": "10 : Ascona: Pensione Seeschloss - Castello (1944)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522956005501/HierarchyTree?recordID=991170522956005501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:53:10.271Z",
+      "lastCheckedAt": "2026-12-02T00:53:10.271Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

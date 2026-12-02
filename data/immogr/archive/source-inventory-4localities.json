@@ -24023,10 +24023,15 @@
       "title": "10 : Ascona: Pensione Seeschloss - Castello (1944)",
       "url": "https://swisscollections.ch/Record/991170522956005501/HierarchyTree?recordID=991170522956005501",
       "period": "Discovered as a linked public archive/document from Tschiertschen: Hotel Pension Jäger 1945-1946 Dossier=File Basel, Schweiz. Wirtschaftsarchiv , SWA PA 554 B 560 ( Band-Nr. 95 (Aktenzeichen 468/1) )",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991170522882405501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522882405501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:53:10.271Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170522956005501/HierarchyTree?recordID=991170522956005501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:53:10.271Z"
     },
     {
       "recordId": "src-216b1d37fe117e23",
@@ -72842,6 +72847,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/view/htr-002/1974/83/1008"
+    },
+    {
+      "recordId": "src-d617200eac856ac7",
+      "sourceId": "src-d617200eac856ac7",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Ascona: Pensione Seeschloss -...",
+      "url": "https://swisscollections.ch/Record/991170522956005501",
+      "period": "Discovered as a linked public archive/document from 10 : Ascona: Pensione Seeschloss - Castello (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522956005501/HierarchyTree?recordID=991170522956005501"
+    },
+    {
+      "recordId": "src-1901957d599387d7",
+      "sourceId": "src-1901957d599387d7",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991170522956005501/https&",
+      "period": "Discovered as a linked public archive/document from 10 : Ascona: Pensione Seeschloss - Castello (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522956005501/HierarchyTree?recordID=991170522956005501"
+    },
+    {
+      "recordId": "src-69e21abe8af024d8",
+      "sourceId": "src-69e21abe8af024d8",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991170522956005501/&",
+      "period": "Discovered as a linked public archive/document from 10 : Ascona: Pensione Seeschloss - Castello (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522956005501/HierarchyTree?recordID=991170522956005501"
+    },
+    {
+      "recordId": "src-5b5b12c32d2a8d0f",
+      "sourceId": "src-5b5b12c32d2a8d0f",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Digitalisat in e-manuscripta",
+      "url": "https://swisscollections.ch/Record/991170522956005501/http&",
+      "period": "Discovered as a linked public archive/document from 10 : Ascona: Pensione Seeschloss - Castello (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522956005501/HierarchyTree?recordID=991170522956005501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -72862,7 +72919,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T00:53:03.379Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T00:53:10.271Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
