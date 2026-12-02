@@ -16,7 +16,7 @@ const LOCALITIES = ARCHIVE_LOCALITY_IDS;
 const MAX_RESPONSE_BYTES = 15 * 1024 * 1024;
 const MAX_TEXT_CHARS = 100_000;
 const MAX_UNLICENSED_EXTRACT_CHARS = MAX_TEXT_CHARS; // Owner-directed personal archive; original binary rights gate remains in force
-const ARCHIVE_BATCH_SIZE = 10;
+const ARCHIVE_BATCH_SIZE = 8;
 const ARCHIVE_BATCH_BUDGET_MS = 240_000;
 const MAX_PDF_PAGES = 250;
 const MAX_TOTAL_BYTES = 500_000_000;
@@ -52,6 +52,7 @@ const ARCHIVE_SOURCE_FAMILIES = [
 let batchInFlight = false;
 let propertyProcessingInFlight = false;
 let githubRateLimitUntil = 0;
+const blobTextCache = new Map<string,string>();
 
 type Lead = { recordId:string; locality:string; family:string; title:string; url:string; period?:string; discoveryStatus?:string; fullCaptureStatus?:string; rightsReview?:string; attempts?:number; [key:string]:unknown };
 export function mayStoreArchiveOriginal(rightsReview:string|undefined):boolean {
@@ -514,9 +515,9 @@ async function discoverNextArchiveSources():Promise<Record<string,unknown>>{
   if(!/^[a-f0-9]{40}$/i.test(parentSha))throw new Error('INVALID_MAIN_REF');
   const commit=await apiRequest('/git/commits/'+parentSha);const tree=await apiRequest('/git/trees/'+commit.tree.sha+'?recursive=1');
   if(tree.truncated)throw new Error('GITHUB_TREE_TRUNCATED');
-  const entries=tree.tree||[];const inventoryItem=entries.find((item:any)=>item.path===INVENTORY_PATH);
+  const entries=tree.tree||[];(entries as any).__refSha=parentSha;const inventoryItem=entries.find((item:any)=>item.path===INVENTORY_PATH);
   if(!inventoryItem)return {status:'blocked',reason:'SOURCE_INVENTORY_MISSING'};
-  const inventory=JSON.parse(decodeBlob(await apiRequest('/git/blobs/'+inventoryItem.sha)));
+  const inventory=JSON.parse(await readExistingBlobFromTree(entries,INVENTORY_PATH));
   const targets=ARCHIVE_LOCALITIES.filter(item=>Array.isArray(item.sourceDomains)&&item.sourceDomains.length>0);
   if(!targets.length)return {status:'idle',reason:'NO_VERIFIED_SOURCE_DOMAINS'};
   const cursor=String(inventory.discoveryCursorLocality||'');const startIndex=targets.findIndex(item=>item.id===cursor);
@@ -972,4 +973,11 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
   throw new Error('ARCHIVE_COMMIT_RETRY_EXHAUSTED');
 }
 async function getBaseTreeSha(parentSha:string):Promise<string>{const c=await apiRequest('/git/commits/'+parentSha);return String(c.tree.sha);}
-async function readExistingBlobFromTree(entries:any[],path:string):Promise<string>{const item=entries.find(x=>x.path===path);if(!item)return '';const blob=await apiRequest('/git/blobs/'+item.sha);return decodeBlob(blob);}
+async function readExistingBlobFromTree(entries:any[],path:string):Promise<string>{
+  const item=entries.find((x:any)=>x.path===path);if(!item)return '';
+  const sha=String(item.sha||'');if(sha&&blobTextCache.has(sha))return blobTextCache.get(sha)!;
+  const ref=String((entries as any).__refSha||'main');
+  const rawPath=String(path).split('/').map(encodeURIComponent).join('/');
+  try{const response=await fetch('https://raw.githubusercontent.com/'+REPOSITORY+'/'+ref+'/'+rawPath,{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public GitHub archive reader)'},signal:AbortSignal.timeout(7000)});if(response.ok){const content=await response.text();if(sha){if(blobTextCache.size>1500)blobTextCache.clear();blobTextCache.set(sha,content);}return content;}}catch{}
+  const blob=await apiRequest('/git/blobs/'+sha);const content=decodeBlob(blob);if(sha){if(blobTextCache.size>1500)blobTextCache.clear();blobTextCache.set(sha,content);}return content;
+}
