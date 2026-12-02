@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-02T05:24:06.482Z",
+  "updatedAt": "2026-12-02T05:26:57.778Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -26,7 +26,7 @@
       "priority": 1,
       "status": "partially_collected",
       "sourceCount": 3,
-      "documentCount": 3
+      "documentCount": 2
     },
     {
       "id": "local_associations_and_directories",
@@ -49,8 +49,8 @@
       "label": "commons_image_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 12,
-      "documentCount": 12
+      "sourceCount": 13,
+      "documentCount": 13
     },
     {
       "id": "wikidata_discovery",
@@ -134,9 +134,9 @@
     }
   ],
   "totals": {
-    "sources": 402,
-    "documents": 387,
-    "pages": 256,
+    "sources": 403,
+    "documents": 388,
+    "pages": 368,
     "entries": 0,
     "propertyRecords": 0
   },

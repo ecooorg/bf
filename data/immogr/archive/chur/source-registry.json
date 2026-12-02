@@ -4823,6 +4823,18 @@
       "lastCheckedAt": "2026-12-02T05:24:06.482Z",
       "rightsStatus": "Public domain",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4374250ce3d89fff",
+      "localityId": "chur",
+      "name": "Original image: File:The neume (IA neume1924newe).pdf",
+      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/The_neume_%28IA_neume1924newe%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "canonicalDomain": "upload.wikimedia.org",
+      "sourceFamily": "commons_image_discovery",
+      "firstSeenAt": "2026-12-02T05:26:57.778Z",
+      "lastCheckedAt": "2026-12-02T05:26:57.778Z",
+      "rightsStatus": "Public domain",
+      "status": "captured_text"
     }
   ]
 }
