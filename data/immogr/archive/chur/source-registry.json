@@ -2195,6 +2195,18 @@
       "lastCheckedAt": "2026-12-02T00:48:28.176Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4f68a2aff38b576c",
+      "localityId": "chur",
+      "name": "Chur Ca. 1980 Dossier=File Basel, Schweiz. Wirtschaftsarchiv , SWA PA 526 F 2.1.3",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522693905501?sid=268671766",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:49:50.672Z",
+      "lastCheckedAt": "2026-12-02T00:49:50.672Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
