@@ -3815,6 +3815,18 @@
       "lastCheckedAt": "2026-12-02T01:57:09.477Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f470ce091c28880c",
+      "localityId": "passugg",
+      "name": "Artikel 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Allenspach,%20V.",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:57:53.581Z",
+      "lastCheckedAt": "2026-12-02T01:57:53.581Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

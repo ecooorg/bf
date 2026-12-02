@@ -18952,10 +18952,15 @@
       "title": "Artikel 1",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Allenspach,%20V.",
       "period": "Discovered as a linked public archive/document from Allenspach, V. 5",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V."
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:57:53.581Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Allenspach,%20V.",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:57:53.581Z"
     },
     {
       "recordId": "src-d83d1d117a19a2bf",
@@ -97727,6 +97732,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002&expand=journal"
+    },
+    {
+      "recordId": "src-02e095e53b72299c",
+      "sourceId": "src-02e095e53b72299c",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Article&q=passugg&f:author=Allenspach%2C+V.&lang=de",
+      "period": "Discovered as a linked public archive/document from Artikel 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Allenspach,%20V."
+    },
+    {
+      "recordId": "src-ffed38a20d54b015",
+      "sourceId": "src-ffed38a20d54b015",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Article&q=passugg&f:author=Allenspach%2C+V.&lang=fr",
+      "period": "Discovered as a linked public archive/document from Artikel 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Allenspach,%20V."
+    },
+    {
+      "recordId": "src-fb6d0adee8d6a24f",
+      "sourceId": "src-fb6d0adee8d6a24f",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Article&q=passugg&f:author=Allenspach%2C+V.&lang=en",
+      "period": "Discovered as a linked public archive/document from Artikel 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Allenspach,%20V."
+    },
+    {
+      "recordId": "src-db99eeb60356647a",
+      "sourceId": "src-db99eeb60356647a",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Mitteilungen der Entomologischen Gesellschaft Basel 1",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Allenspach,%20V.&f:journal=enh-003",
+      "period": "Discovered as a linked public archive/document from Artikel 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Allenspach,%20V."
+    },
+    {
+      "recordId": "src-31df51b4baee5934",
+      "sourceId": "src-31df51b4baee5934",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Entomologische Gesellschaft Basel 1",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Allenspach,%20V.&f:editor=Entomologische%20Gesellschaft%20Basel",
+      "period": "Discovered as a linked public archive/document from Artikel 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Allenspach,%20V."
+    },
+    {
+      "recordId": "src-4d3b2c62bd3c2f11",
+      "sourceId": "src-4d3b2c62bd3c2f11",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Naturwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:type=Article&f:author=Allenspach,%20V.",
+      "period": "Discovered as a linked public archive/document from Artikel 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Article&f:author=Allenspach,%20V."
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -97747,7 +97830,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T01:57:42.974Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T01:57:53.581Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
