@@ -7223,6 +7223,18 @@
       "lastCheckedAt": "2026-12-02T08:00:18.482Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fbbc1e5eb3f0ddb4",
+      "localityId": "passugg",
+      "name": "Le paysan enchaîné : organe officiel de l'Union romande des agriculteurs Neu Zuletzt ergänzt 28.09.2026 1948-1950",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/lep-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:02:19.181Z",
+      "lastCheckedAt": "2026-12-02T08:02:19.181Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
