@@ -28931,10 +28931,15 @@
       "title": "Die Sozialhilfe : das Fachmagazin der SKOS Neu Zuletzt ergänzt 21.09.2026 2025-ff.",
       "url": "https://www.e-periodica.ch/journals/zes-004",
       "period": "Discovered as a linked public archive/document from Deutsch",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=de"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=de",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:07:58.579Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/zes-004",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:07:58.579Z"
     },
     {
       "recordId": "src-be7da4379f274f8e",
@@ -206974,6 +206979,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1946/0/274"
+    },
+    {
+      "recordId": "src-a36fe3c6245945f3",
+      "sourceId": "src-a36fe3c6245945f3",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/zes-004?lang=de",
+      "period": "Discovered as a linked public archive/document from Die Sozialhilfe : das Fachmagazin der SKOS Neu Zuletzt ergänzt 21.09.2026 2025-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/zes-004"
+    },
+    {
+      "recordId": "src-2ee5dd2f5c12d9d9",
+      "sourceId": "src-2ee5dd2f5c12d9d9",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/zes-004?lang=fr",
+      "period": "Discovered as a linked public archive/document from Die Sozialhilfe : das Fachmagazin der SKOS Neu Zuletzt ergänzt 21.09.2026 2025-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/zes-004"
+    },
+    {
+      "recordId": "src-d44b6624c7467b07",
+      "sourceId": "src-d44b6624c7467b07",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/zes-004?lang=en",
+      "period": "Discovered as a linked public archive/document from Die Sozialhilfe : das Fachmagazin der SKOS Neu Zuletzt ergänzt 21.09.2026 2025-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/zes-004"
+    },
+    {
+      "recordId": "src-b35608dc52c5d37e",
+      "sourceId": "src-b35608dc52c5d37e",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "1903 &ndash; 1966",
+      "url": "https://www.e-periodica.ch/journals/zes-001",
+      "period": "Discovered as a linked public archive/document from Die Sozialhilfe : das Fachmagazin der SKOS Neu Zuletzt ergänzt 21.09.2026 2025-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/zes-004"
+    },
+    {
+      "recordId": "src-c207bd50a1c381a0",
+      "sourceId": "src-c207bd50a1c381a0",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "1967 &ndash; 1996",
+      "url": "https://www.e-periodica.ch/journals/zes-002",
+      "period": "Discovered as a linked public archive/document from Die Sozialhilfe : das Fachmagazin der SKOS Neu Zuletzt ergänzt 21.09.2026 2025-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/zes-004"
+    },
+    {
+      "recordId": "src-880a8e6b99bb4fda",
+      "sourceId": "src-880a8e6b99bb4fda",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "1997 &ndash; 2024",
+      "url": "https://www.e-periodica.ch/journals/zes-003",
+      "period": "Discovered as a linked public archive/document from Die Sozialhilfe : das Fachmagazin der SKOS Neu Zuletzt ergänzt 21.09.2026 2025-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/zes-004"
+    },
+    {
+      "recordId": "src-51e68e0c6e7f6891",
+      "sourceId": "src-51e68e0c6e7f6891",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "L'aide sociale : la revue spécialisée de la CSIAS",
+      "url": "https://www.e-periodica.ch/digbib/volumes?UID=aid-001",
+      "period": "Discovered as a linked public archive/document from Die Sozialhilfe : das Fachmagazin der SKOS Neu Zuletzt ergänzt 21.09.2026 2025-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/zes-004"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -206994,7 +207090,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:07:42.884Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:07:58.579Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

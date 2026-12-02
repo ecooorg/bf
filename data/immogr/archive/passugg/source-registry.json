@@ -7271,6 +7271,18 @@
       "lastCheckedAt": "2026-12-02T08:06:51.985Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ba4c121940b79ef6",
+      "localityId": "passugg",
+      "name": "Die Sozialhilfe : das Fachmagazin der SKOS Neu Zuletzt ergänzt 21.09.2026 2025-ff.",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/zes-004",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:07:58.579Z",
+      "lastCheckedAt": "2026-12-02T08:07:58.579Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
