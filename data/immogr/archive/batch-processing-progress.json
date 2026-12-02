@@ -4,9 +4,10 @@
   "status": "running",
   "totalLocalities": 45,
   "completedLocalities": [
-    "tschiertschen"
+    "tschiertschen",
+    "praden"
   ],
-  "currentLocality": "praden",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -17,8 +18,18 @@
       "processedLocalities": [
         "tschiertschen"
       ]
+    },
+    {
+      "localityId": "praden",
+      "status": "completed",
+      "commitSha": "2d18fab89cd3917cac8a3a10d215ba739b698598",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "praden"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:23:18.314Z"
+  "updatedAt": "2026-12-02T21:23:26.217Z"
 }
