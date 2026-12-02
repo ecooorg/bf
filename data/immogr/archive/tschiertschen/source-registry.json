@@ -3811,6 +3811,18 @@
       "lastCheckedAt": "2026-12-02T00:54:50.681Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0df89f401a868188",
+      "localityId": "tschiertschen",
+      "name": "13 : Ascona: Albergo Elvezia (1944)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522955705501/HierarchyTree?recordID=991170522955705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:55:29.872Z",
+      "lastCheckedAt": "2026-12-02T00:55:29.872Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
