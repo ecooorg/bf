@@ -12899,17 +12899,17 @@
       "capturedAt": "2026-12-02T19:06:16.113Z"
     },
     {
-      "recordId": "src-a3b4039f47baff9a",
-      "locality": "rhazuns",
+      "recordId": "src-d079ed24947d60c1",
+      "sourceId": "src-d079ed24947d60c1",
+      "locality": "reichenau",
       "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Rhäzüns: Rhaezuens. Canton Graubünden Gez. v. L. Rohbock.; Stahlst. v. Joh. Poppel Rohbock, Ludwig 1852 1 Druckgrafik Zürich, ZB, Graphische Sammlung , Feh D 387",
-      "url": "https://swisscollections.ch/Record/991171637257505501?sid=268730837",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "title": "Über swisscollections",
+      "url": "https://swisscollections.ch/About",
+      "period": "Discovered as a linked public archive/document from SwissCollections record for Reichenau: Prospekt, nach welchem die Herrschaft von Reichenau und Damins schon seit dem 2ten Aprill des Jahrs 1793 eine Erziehungs- und Schul-Anstalt in ihrem Schlosse Reichenau, in der Republik Graubünden eröfnet ... hat [1795?] [Erscheinungsort nicht ermittelbar] : [Verlag nicht ermittelbar] Basel, Universitätsbibliothek , UBH Falk 2949:10",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
+      "discoveredFrom": "https://swisscollections.ch/Record/991095237759705501?sid=268730728"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12938,7 +12938,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "reichenau",
-  "lastCollectionAt": "2026-12-02T19:10:10.413Z",
+  "lastCollectionAt": "2026-12-02T19:06:16.113Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
@@ -13506,11 +13506,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T19:09:59.599Z",
-      "leadsAdded": 21,
+      "lastProbedAt": "2026-12-02T17:42:40.249Z",
+      "leadsAdded": 14,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "leads_added",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_local_matches",
@@ -13519,16 +13519,19 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
-      "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-02T19:09:59.599Z"
+      "openAlexPages": 0
     },
     {
       "locality": "tamins",
@@ -14749,7 +14752,7 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "rhazuns",
-  "lastDiscoveryAt": "2026-12-02T19:09:59.599Z",
+  "discoveryCursorLocality": "reichenau",
+  "lastDiscoveryAt": "2026-12-02T19:06:04.818Z",
   "propertyProcessingCursorLocality": "chur"
 }
