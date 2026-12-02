@@ -6887,6 +6887,18 @@
       "lastCheckedAt": "2026-12-02T07:08:32.224Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-70fccf36cf0584ab",
+      "localityId": "passugg",
+      "name": "Hans Fischer, ein grosser Förderer des Saurer-Museums",
+      "canonicalUrl": "https://www.e-periodica.ch/view/sag-001/2021/0/111",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:09:33.025Z",
+      "lastCheckedAt": "2026-12-02T07:09:33.025Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
