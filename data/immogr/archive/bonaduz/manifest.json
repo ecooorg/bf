@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-02T21:20:10.071Z",
+  "updatedAt": "2026-12-02T21:23:52.715Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -274,8 +274,8 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T19:34:12.199Z",
-    "documentsScanned": 4,
+    "lastProcessedAt": "2026-12-02T21:23:52.715Z",
+    "documentsScanned": 5,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
@@ -285,28 +285,34 @@
     "reviewRequired": 0,
     "documentExtraction": {
       "doc-ce9c571f815d8f68": {
-        "parserVersion": 2,
+        "parserVersion": 6,
         "textSha256": "9f457440445520f4ba4ff5b70667f6aa820cd9e5ad3f6c1624b020aaa7e4ffda",
         "candidateCount": 0,
-        "processedAt": "2026-12-02T19:34:12.199Z"
+        "processedAt": "2026-12-02T21:23:52.715Z"
       },
       "doc-8f8727f0692f51a3": {
-        "parserVersion": 2,
+        "parserVersion": 6,
         "textSha256": "84422871bd335c4c7a81d20655fa9b040c9cd90feaa2e94e8ad757decc0ed67b",
         "candidateCount": 0,
-        "processedAt": "2026-12-02T19:34:12.199Z"
+        "processedAt": "2026-12-02T21:23:52.715Z"
       },
       "doc-af31dab2c1a5cd3a": {
-        "parserVersion": 2,
+        "parserVersion": 6,
         "textSha256": "84422871bd335c4c7a81d20655fa9b040c9cd90feaa2e94e8ad757decc0ed67b",
         "candidateCount": 0,
-        "processedAt": "2026-12-02T19:34:12.199Z"
+        "processedAt": "2026-12-02T21:23:52.715Z"
       },
       "doc-05c21880bdd2e6b1": {
-        "parserVersion": 2,
+        "parserVersion": 6,
         "textSha256": "84422871bd335c4c7a81d20655fa9b040c9cd90feaa2e94e8ad757decc0ed67b",
         "candidateCount": 0,
-        "processedAt": "2026-12-02T19:34:12.199Z"
+        "processedAt": "2026-12-02T21:23:52.715Z"
+      },
+      "doc-1ff3d5a953bfd1d7": {
+        "parserVersion": 6,
+        "textSha256": "84422871bd335c4c7a81d20655fa9b040c9cd90feaa2e94e8ad757decc0ed67b",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T21:23:52.715Z"
       }
     }
   },
