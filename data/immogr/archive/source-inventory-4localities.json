@@ -17098,10 +17098,15 @@
       "title": "6",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001&page=6",
       "period": "Discovered as a linked public archive/document from Schweizerisches Handelsamtsblatt = Feuille officielle suisse du commerce = Foglio ufficiale svizzero di commercio 203",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:04:17.671Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001&page=6",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:04:17.671Z"
     },
     {
       "recordId": "src-0c239f6a535983a4",
@@ -75346,6 +75351,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991035309479705501/HierarchyTree?recordID=991035309479705501"
+    },
+    {
+      "recordId": "src-d17016ea870bf9cf",
+      "sourceId": "src-d17016ea870bf9cf",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&page=6&lang=de&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001&page=6"
+    },
+    {
+      "recordId": "src-3a674591121f6974",
+      "sourceId": "src-3a674591121f6974",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&page=6&lang=fr&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001&page=6"
+    },
+    {
+      "recordId": "src-1256afdc8868c0b6",
+      "sourceId": "src-1256afdc8868c0b6",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&page=6&lang=en&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001&page=6"
+    },
+    {
+      "recordId": "src-17f747699d8d4dba",
+      "sourceId": "src-17f747699d8d4dba",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": ". Mineralwasser von den berühmten Passuggerqnellcn in der Trinkhalle Rabiusa- schlucht. — Prospekte gerne zu",
+      "url": "https://www.e-periodica.ch/view/sha-001/1904/22/747",
+      "period": "Discovered as a linked public archive/document from 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001&page=6"
+    },
+    {
+      "recordId": "src-40e4000e935e442a",
+      "sourceId": "src-40e4000e935e442a",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": ". Kttnilignn^ Aul Grund der bezüglichen Bestimmungen des Generalpfandbriefes ddo. Passugg , 1. Juli 1901... Kantonalbank und bei der tit. Bank für Graubücden be",
+      "url": "https://www.e-periodica.ch/view/sha-001/1909/27/1283",
+      "period": "Discovered as a linked public archive/document from 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001&page=6"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -75366,7 +75436,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T01:04:07.276Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T01:04:17.671Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
