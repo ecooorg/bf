@@ -5843,6 +5843,18 @@
       "lastCheckedAt": "2026-12-02T04:52:08.573Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-faa0ebc350c18ecf",
+      "localityId": "passugg",
+      "name": "Zeitschrift Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:53:16.178Z",
+      "lastCheckedAt": "2026-12-02T04:53:16.178Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

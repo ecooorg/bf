@@ -23513,10 +23513,15 @@
       "title": "Zeitschrift Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun",
       "url": "https://www.e-periodica.ch/journals/jbl-002",
       "period": "Discovered as a linked public archive/document from Prospekt &quot;Tagesschule Passugg &quot;",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/view/jbl-002/2002/64/400"
+      "discoveredFrom": "https://www.e-periodica.ch/view/jbl-002/2002/64/400",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:53:16.178Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/jbl-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:53:16.178Z"
     },
     {
       "recordId": "src-82d917536b877a89",
@@ -165549,6 +165554,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?f:topic=technology&lang=fr&q=praden"
+    },
+    {
+      "recordId": "src-6be151831dcba0fe",
+      "sourceId": "src-6be151831dcba0fe",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/jbl-002?lang=de",
+      "period": "Discovered as a linked public archive/document from Zeitschrift Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/jbl-002"
+    },
+    {
+      "recordId": "src-19a67b9edb811bbb",
+      "sourceId": "src-19a67b9edb811bbb",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/jbl-002?lang=fr",
+      "period": "Discovered as a linked public archive/document from Zeitschrift Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/jbl-002"
+    },
+    {
+      "recordId": "src-90259597719677bd",
+      "sourceId": "src-90259597719677bd",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/jbl-002?lang=en",
+      "period": "Discovered as a linked public archive/document from Zeitschrift Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/jbl-002"
+    },
+    {
+      "recordId": "src-1e6833e834ea66f4",
+      "sourceId": "src-1e6833e834ea66f4",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "1883 &ndash; 1941",
+      "url": "https://www.e-periodica.ch/journals/jbl-001",
+      "period": "Discovered as a linked public archive/document from Zeitschrift Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/jbl-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -165569,7 +165626,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T04:53:02.481Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T04:53:16.178Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
