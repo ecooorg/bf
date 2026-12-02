@@ -6479,6 +6479,18 @@
       "lastCheckedAt": "2026-12-02T09:27:44.824Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b60f5b2511b76748",
+      "localityId": "chur",
+      "name": "Nachruf 281",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Obituary&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:28:48.217Z",
+      "lastCheckedAt": "2026-12-02T09:28:48.217Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
