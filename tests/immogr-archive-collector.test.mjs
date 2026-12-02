@@ -39,7 +39,7 @@ test('existing KeepAlive callback is wired to archive collection without touchin
  assert.match(routes,/return async \(\) => \{ const result = await runArchiveCollectionCycle\(\)/);
  assert.match(keepAlive,/onScheduledVisit\(\)/);
  assert.match(collector,/message:'\[skip render\] \[skip ci\] ImmoGR archive capture/);
- assert.match(collector,/ARCHIVE_BATCH_SIZE = 20/);
+  assert.match(collector,/ARCHIVE_BATCH_SIZE = 8/);
  assert.match(collector,/numFound/);assert.match(collector,/startIndex/);assert.match(collector,/next_cursor/);assert.match(collector,/search-continue/);assert.match(collector,/hydra:member/);assert.match(collector,/hydra:next/);assert.match(collector,/json\?\.datasets/);assert.match(collector,/json\?\.records/);assert.match(collector,/api\/explore\/v2\.1/);assert.match(collector,/secondary rate/);assert.match(collector,/GITHUB_RETRY_EXHAUSTED/);assert.match(collector,/ARCHIVE_ROOT_PATH='data\/immogr\/archive\//);
  assert.match(keepAlive,/cadence 3–4 min/);assert.match(keepAlive,/scheduled visit deferred while archive batch is running/);assert.match(keepAlive,/schedule\(nextGapMs\(\)\)/);
  const changed=['server/immogr/archive-collector.ts','server/immogr/index.ts','server/keepAlive.ts'];
@@ -112,7 +112,8 @@ test('collector writes permitted original bytes and includes binary byte length 
  const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
  assert.match(collector,/updates\[originalPath\]=\{base64:capture\.originalBase64\}/);
  assert.match(collector,/updateByteLength\(content\)/);
- assert.match(collector,/encoding:binary\?'base64':'utf-8'/);
+  assert.ok(collector.includes("if(typeof content==='string'){treeItems.push({path,mode:'100644',type:'blob',content});continue;}"));
+  assert.ok(collector.includes("apiRequest('/git/blobs','POST',{content:content.base64,encoding:'base64'})"));
 });
 
 
