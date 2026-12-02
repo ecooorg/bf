@@ -3755,6 +3755,18 @@
       "lastCheckedAt": "2026-12-02T01:53:02.772Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a4621e446e092ce0",
+      "localityId": "passugg",
+      "name": "Chronik für den Monat Dezember 1914",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bmb-001/1915/0/28",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:53:48.476Z",
+      "lastCheckedAt": "2026-12-02T01:53:48.476Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
