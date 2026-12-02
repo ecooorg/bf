@@ -22041,10 +22041,15 @@
       "title": "knowledge collection",
       "url": "https://openalex.org/keywords/knowledge-collection",
       "period": "Discovered as a linked public archive/document from Research catalogue: Queries and Questionnaires. Collecting Local and Popular Knowledge in 17th and 18th Century Europe",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://openalex.org/W2294676497"
+      "discoveredFrom": "https://openalex.org/W2294676497",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:51:00.078Z",
+      "finalUrl": "https://openalex.org/keywords/knowledge-collection",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-02T00:51:00.078Z"
     },
     {
       "recordId": "src-e06fd9c6db857099",
@@ -72128,7 +72133,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T00:50:49.272Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T00:51:00.078Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

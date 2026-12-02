@@ -3739,6 +3739,18 @@
       "lastCheckedAt": "2026-12-02T00:50:00.579Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-a1fb8b2d4d8dd6a6",
+      "localityId": "tschiertschen",
+      "name": "knowledge collection",
+      "canonicalUrl": "https://openalex.org/keywords/knowledge-collection",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-02T00:51:00.078Z",
+      "lastCheckedAt": "2026-12-02T00:51:00.078Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }
