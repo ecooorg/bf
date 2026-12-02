@@ -5735,6 +5735,18 @@
       "lastCheckedAt": "2026-12-02T07:59:29.288Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1449ebbc60d928c5",
+      "localityId": "chur",
+      "name": "Artikel 86",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Article&f:author=Gantenbein,%20K%C3%B6bi",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:01:19.777Z",
+      "lastCheckedAt": "2026-12-02T08:01:19.777Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
