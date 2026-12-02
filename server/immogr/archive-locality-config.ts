@@ -7,6 +7,7 @@ export type ArchiveLocalityProfile = {
   aliases: string[];
   postcodes: string[];
   archivePriority?: number;
+  period?: { from: number; to: number };
   archiveState: string;
 };
 
@@ -23,6 +24,7 @@ function loadArchiveLocalities(): ArchiveLocalityProfile[] {
       aliases: Array.isArray(target.aliases) ? target.aliases.map(String) : [],
       postcodes: Array.isArray(target.postcodes) ? target.postcodes.map(String) : [],
       archivePriority: Number.isFinite(Number(target.archivePriority)) ? Number(target.archivePriority) : undefined,
+      period: target.period && Number.isFinite(Number(target.period.from)) && Number.isFinite(Number(target.period.to)) ? { from: Number(target.period.from), to: Number(target.period.to) } : undefined,
       archiveState: String(target.archiveState)
     }))
     .sort((a: ArchiveLocalityProfile, b: ArchiveLocalityProfile) =>
@@ -32,6 +34,11 @@ function loadArchiveLocalities(): ArchiveLocalityProfile[] {
 
 export const ARCHIVE_LOCALITIES = loadArchiveLocalities();
 export const ARCHIVE_LOCALITY_IDS = ARCHIVE_LOCALITIES.map(locality => locality.id);
+
+export function archivePeriodForLocality(localityId: string): { from: number; to: number } {
+  const profile = ARCHIVE_LOCALITIES.find(locality => locality.id === localityId);
+  return profile?.period || { from: 2006, to: 2026 };
+}
 
 export function normalizeLocalityText(value: string): string {
   return String(value || '')
