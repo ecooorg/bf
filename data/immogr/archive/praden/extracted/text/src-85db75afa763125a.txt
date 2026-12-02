@@ -1,0 +1,193 @@
+Diessenhofen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Diessenhofen 
+
+ Diessenhofen: Feuerthalen - Thayngen - Stein a. Rh.
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Diessenhofen : Feuerthalen - Thayngen - Stein a. Rh. - Wabern , [2016] 
+
+ 1 Karte : farbig ; 48 x 70 cm, gefaltet 19 x 13 cm 
+
+ Bern, UB Speichermagazin , BeM KAF 74 
+
+ Solothurn, Zentralbibliothek , ZBS GB 326/1032 E 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1032 Ed 2016 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1032:2016 ( Plano )
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991138636229705501 
+
+ 005 
+ 20220714101536.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 201012t20162016sz a | ger d 
+
+ 020 
+
+ |a  9783302010328 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0083811 
+ |e  E0085220 
+ |f  N0474516 
+ |g  N0473838 
+
+ 035 
+
+ |a  (swissbib)23885292X-41slsp_network 
+
+ 035 
+
+ |a  23885292X 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)006621015DSV01 
+
+ 035 
+
+ |a  (NEBIS)010677170EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991138636229705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9966210150105504 
+ |9  (41SLSP_UBS)9966210150105504 
+
+ 035 
+
+ |a  (41SLSP_UZB)990106771700205508 
+ |9  (41SLSP_UZB)990106771700205508 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9966210150105528 
+ |9  (41SLSP_ZBS)9966210150105528 
+
+ 035 
+
+ |a  (41SLSP_UBE)99116708477805511 
+ |9  (41SLSP_UBE)99116708477805511 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A100 
+ |b  ger 
+ |e  rda 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  gg 
+ |2  SzZuIDS BS/BE 
+
+ 082 
+ 0 
+ 4 
+
+ |a  912 
+ |2  22 
+
+ 082 
+ 1 
+ 4 
+
+ |a  910 
+ |2  15 
+
+ 082 
+ 1 
+ 4 
+
+ |a  914.94 
+ |2  15 
+
+ 084 
+
+ |a  910 
+ |2  sdnb 
+
+ 110 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |0  (DE-588)1084574-4 
+ |e  Kartograf 
