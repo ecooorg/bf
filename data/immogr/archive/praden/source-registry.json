@@ -325,42 +325,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-d741343c7785674c",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T21:57:56.274Z",
-      "lastCheckedAt": "2026-12-01T21:57:56.274Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-877c2d5ad49b5bfb",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T21:59:47.042Z",
-      "lastCheckedAt": "2026-12-01T21:59:47.042Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-87c9077db3e9c340",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T22:00:22.379Z",
-      "lastCheckedAt": "2026-12-01T22:00:22.379Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-d8fffac6073e928a",
       "localityId": "praden",
       "name": "Heft 867",
@@ -1213,18 +1177,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-db29d5a1c17b372e",
-      "localityId": "praden",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&expand=topic",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T22:57:23.572Z",
-      "lastCheckedAt": "2026-12-01T22:57:23.572Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-d50d545463cbf11d",
       "localityId": "praden",
       "name": "(Broschüre): Zur Geschichte der Gemeinde Wiesen (S. 34) 25 Valentin Jenny: Praden — Bündner",
@@ -1345,42 +1297,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-42a1a2ab9851b6ed",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:05:27.279Z",
-      "lastCheckedAt": "2026-12-01T23:05:27.279Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-0d170a9f60efa04f",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:06:27.073Z",
-      "lastCheckedAt": "2026-12-01T23:06:27.073Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-a691f946763ae320",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:07:08.885Z",
-      "lastCheckedAt": "2026-12-01T23:07:08.885Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-2b04419656477381",
       "localityId": "praden",
       "name": "Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 518",
@@ -1485,42 +1401,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-01T23:14:11.977Z",
       "lastCheckedAt": "2026-12-01T23:14:11.977Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d4310b594eb6e935",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Article&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:14:46.475Z",
-      "lastCheckedAt": "2026-12-01T23:14:46.475Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-3dc2a14c82a21efd",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Article&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:15:25.776Z",
-      "lastCheckedAt": "2026-12-01T23:15:25.776Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-397ed05dd33380e0",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Article&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:16:04.975Z",
-      "lastCheckedAt": "2026-12-01T23:16:04.975Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -1633,42 +1513,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-d1933ccede594a97",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Group&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:23:35.575Z",
-      "lastCheckedAt": "2026-12-01T23:23:35.575Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b1c3a7ab8705f653",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Group&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:24:19.974Z",
-      "lastCheckedAt": "2026-12-01T23:24:19.974Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-56fd60aa0c6ab452",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Group&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:25:55.273Z",
-      "lastCheckedAt": "2026-12-01T23:25:55.273Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-b804ff48038f2a77",
       "localityId": "praden",
       "name": "Illustrierte schweizerische Handwerker-Zeitung : unabhängiges Geschäftsblatt der gesamten Meisterschaft aller Handwerke und Gewerbe 25",
@@ -1773,42 +1617,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-01T23:32:25.580Z",
       "lastCheckedAt": "2026-12-01T23:32:25.580Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-1e06c8e75b766b18",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Index&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:33:12.871Z",
-      "lastCheckedAt": "2026-12-01T23:33:12.871Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-365c70b1d6b846d5",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Index&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:33:55.672Z",
-      "lastCheckedAt": "2026-12-01T23:33:55.672Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-e50da0c17eea3cfb",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Index&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:34:38.175Z",
-      "lastCheckedAt": "2026-12-01T23:34:38.175Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -1921,42 +1729,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-09e89971ed6610b5",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Chapter&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:42:27.273Z",
-      "lastCheckedAt": "2026-12-01T23:42:27.273Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-64c87c3cb06c7e75",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Chapter&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:43:10.477Z",
-      "lastCheckedAt": "2026-12-01T23:43:10.477Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b4acfd574b549818",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Chapter&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:43:53.781Z",
-      "lastCheckedAt": "2026-12-01T23:43:53.781Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-646046fb1e658ca9",
       "localityId": "praden",
       "name": "Quellen und Forschungen zur Bündner Geschichte 17",
@@ -2017,18 +1789,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-4f1f11cb912a99fa",
-      "localityId": "praden",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Chapter&expand=journal",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:48:27.679Z",
-      "lastCheckedAt": "2026-12-01T23:48:27.679Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-95801864e832a4b2",
       "localityId": "praden",
       "name": "Saulle Hippenmeyer, Immacolata 7",
@@ -2061,42 +1821,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-01T23:50:39.077Z",
       "lastCheckedAt": "2026-12-01T23:50:39.077Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-2bc1dae73ed602f6",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:51:23.778Z",
-      "lastCheckedAt": "2026-12-01T23:51:23.778Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-f49263aa4c672e73",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:52:37.971Z",
-      "lastCheckedAt": "2026-12-01T23:52:37.971Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d3f1b5e69ecf7b03",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T23:53:16.474Z",
-      "lastCheckedAt": "2026-12-01T23:53:16.474Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -2209,42 +1933,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-ee9c675b4e1c6099",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&f:journal=sha-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T00:00:21.873Z",
-      "lastCheckedAt": "2026-12-02T00:00:21.873Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b3d8cb555e1344ab",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&f:journal=sha-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T00:01:08.975Z",
-      "lastCheckedAt": "2026-12-02T00:01:08.975Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-39cfe5ea16804ef9",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&f:journal=sha-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T00:01:49.371Z",
-      "lastCheckedAt": "2026-12-02T00:01:49.371Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-36e157797ef6df53",
       "localityId": "praden",
       "name": "Staatssekretariat für Wirtschaft 518",
@@ -2349,42 +2037,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T00:08:37.579Z",
       "lastCheckedAt": "2026-12-02T00:08:37.579Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b4532430dba80f7c",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T00:09:23.571Z",
-      "lastCheckedAt": "2026-12-02T00:09:23.571Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-4f1792e166ecda67",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T00:10:05.772Z",
-      "lastCheckedAt": "2026-12-02T00:10:05.772Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b3d7694f667b1477",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T00:11:45.675Z",
-      "lastCheckedAt": "2026-12-02T00:11:45.675Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -3457,42 +3109,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-85f72512599b91a4",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&f:journal=bmb-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:25:01.975Z",
-      "lastCheckedAt": "2026-12-02T01:25:01.975Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-3561614af24bee8d",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&f:journal=bmb-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:25:49.681Z",
-      "lastCheckedAt": "2026-12-02T01:25:49.681Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-7623c253842882e0",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&f:journal=bmb-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:26:35.973Z",
-      "lastCheckedAt": "2026-12-02T01:26:35.973Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-6e1f699c900e9580",
       "localityId": "praden",
       "name": "Inhaltsverzeichnis 1",
@@ -3601,42 +3217,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-903b10647b444f19",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&f:journal=jbl-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:34:41.578Z",
-      "lastCheckedAt": "2026-12-02T01:34:41.578Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-36282464ea19d00b",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&f:journal=jbl-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:35:30.477Z",
-      "lastCheckedAt": "2026-12-02T01:35:30.477Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-171d7eb100acf461",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&f:journal=jbl-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:36:32.476Z",
-      "lastCheckedAt": "2026-12-02T01:36:32.476Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-b9b4d2d213ee26b2",
       "localityId": "praden",
       "name": "Artikel 13",
@@ -3669,18 +3249,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T01:38:47.777Z",
       "lastCheckedAt": "2026-12-02T01:38:47.777Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-c6859f9aaf0049dc",
-      "localityId": "praden",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-002&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:39:32.575Z",
-      "lastCheckedAt": "2026-12-02T01:39:32.575Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -3741,42 +3309,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T01:43:21.982Z",
       "lastCheckedAt": "2026-12-02T01:43:21.982Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-0eb3a9292d6684f3",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&f:journal=jbl-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:44:41.575Z",
-      "lastCheckedAt": "2026-12-02T01:44:41.575Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-7717d81f1ac02589",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&f:journal=jbl-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:45:25.176Z",
-      "lastCheckedAt": "2026-12-02T01:45:25.176Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-88c4bd4462003617",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&f:journal=jbl-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:46:11.578Z",
-      "lastCheckedAt": "2026-12-02T01:46:11.578Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -3889,42 +3421,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-69dc75a637ae86c4",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&expand=journal",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:54:25.684Z",
-      "lastCheckedAt": "2026-12-02T01:54:25.684Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-76017588ee94de52",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&expand=journal",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:55:12.976Z",
-      "lastCheckedAt": "2026-12-02T01:55:12.976Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-74ac98635f21e59d",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&expand=journal",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:55:59.979Z",
-      "lastCheckedAt": "2026-12-02T01:55:59.979Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-2ff3a58349a4d1bb",
       "localityId": "praden",
       "name": "Zeige 12 mehr",
@@ -4029,42 +3525,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T02:03:13.280Z",
       "lastCheckedAt": "2026-12-02T02:03:13.280Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-5bd2adbd6ff2e05d",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&f:author=%5Bs.n.%5D",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:04:00.370Z",
-      "lastCheckedAt": "2026-12-02T02:04:00.370Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-027b3a4010e9c136",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&f:author=%5Bs.n.%5D",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:05:26.571Z",
-      "lastCheckedAt": "2026-12-02T02:05:26.571Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-5cc0c544c99782a5",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&f:author=%5Bs.n.%5D",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:06:16.871Z",
-      "lastCheckedAt": "2026-12-02T02:06:16.871Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -4177,42 +3637,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-ceb1460c829de8b4",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&f:author=Saulle+Hippenmeyer%2C+Immacolata",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:16:08.671Z",
-      "lastCheckedAt": "2026-12-02T02:16:08.671Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-189f2fb8db64084e",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&f:author=Saulle+Hippenmeyer%2C+Immacolata",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:16:59.871Z",
-      "lastCheckedAt": "2026-12-02T02:16:59.871Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-96f6aa792bcfdf24",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&f:author=Saulle+Hippenmeyer%2C+Immacolata",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:17:51.571Z",
-      "lastCheckedAt": "2026-12-02T02:17:51.571Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-d47a8e64c2b3dc44",
       "localityId": "praden",
       "name": "Anhang 1",
@@ -4257,42 +3681,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T02:21:54.979Z",
       "lastCheckedAt": "2026-12-02T02:21:54.979Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-1287bfa178df7822",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&f:author=Collenberg%2C+Adolf",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:22:43.171Z",
-      "lastCheckedAt": "2026-12-02T02:22:43.171Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-cf9c724aaae098fc",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&f:author=Collenberg%2C+Adolf",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:23:34.871Z",
-      "lastCheckedAt": "2026-12-02T02:23:34.871Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-e3d3f1a071b5c49f",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&f:author=Collenberg%2C+Adolf",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:24:52.980Z",
-      "lastCheckedAt": "2026-12-02T02:24:52.980Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -4405,42 +3793,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-ec528f9236437ac1",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&f:author=Maissen%2C+Felici",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:33:52.471Z",
-      "lastCheckedAt": "2026-12-02T02:33:52.471Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-731d3f41b420bc3d",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&f:author=Maissen%2C+Felici",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:34:39.772Z",
-      "lastCheckedAt": "2026-12-02T02:34:39.772Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-01b07394ec9dd6cf",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&f:author=Maissen%2C+Felici",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:35:29.672Z",
-      "lastCheckedAt": "2026-12-02T02:35:29.672Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-bd0568fe2652caba",
       "localityId": "praden",
       "name": "Igl Ischi : organ della Romania (Societat de Students Romontschs) 3",
@@ -4509,42 +3861,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T02:40:44.774Z",
       "lastCheckedAt": "2026-12-02T02:40:44.774Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-f1b0a1424a702d62",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&f:author=Sprecher%2C+F.",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:41:34.182Z",
-      "lastCheckedAt": "2026-12-02T02:41:34.182Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-8178b8bca4fdc4ac",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&f:author=Sprecher%2C+F.",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:43:12.671Z",
-      "lastCheckedAt": "2026-12-02T02:43:12.671Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-7aef004d0dc2c828",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&f:author=Sprecher%2C+F.",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:43:57.771Z",
-      "lastCheckedAt": "2026-12-02T02:43:57.771Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -4657,42 +3973,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-805501f0a724271e",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&expand=author",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:52:26.584Z",
-      "lastCheckedAt": "2026-12-02T02:52:26.584Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-929660fa3ee268fa",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&expand=author",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:53:15.380Z",
-      "lastCheckedAt": "2026-12-02T02:53:15.380Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-6f6a1dd973143cec",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&expand=author",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:54:03.179Z",
-      "lastCheckedAt": "2026-12-02T02:54:03.179Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-65d48cb3fd349987",
       "localityId": "praden",
       "name": "Heft 867",
@@ -4797,42 +4077,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T03:02:51.281Z",
       "lastCheckedAt": "2026-12-02T03:02:51.281Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-a40145c6c3af0bda",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:03:48.380Z",
-      "lastCheckedAt": "2026-12-02T03:03:48.380Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-4dd1f1c6d0e38dc3",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:04:43.784Z",
-      "lastCheckedAt": "2026-12-02T03:04:43.784Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-40e9c4b5ab0b629a",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:05:39.272Z",
-      "lastCheckedAt": "2026-12-02T03:05:39.272Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -4945,42 +4189,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-a0366b15773128c6",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=F.+Pieth&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:15:22.172Z",
-      "lastCheckedAt": "2026-12-02T03:15:22.172Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-0b3a8d63811511a0",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=F.+Pieth&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:16:10.775Z",
-      "lastCheckedAt": "2026-12-02T03:16:10.775Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-90f0d80623336c3b",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=F.+Pieth&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:17:01.576Z",
-      "lastCheckedAt": "2026-12-02T03:17:01.576Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-fbd21e9d12680ce5",
       "localityId": "praden",
       "name": "Artikel 59",
@@ -5089,42 +4297,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-25d2dfa54411238d",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Lehrpersonen+Graub%C3%BCnden&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:26:25.281Z",
-      "lastCheckedAt": "2026-12-02T03:26:25.281Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-14423e3765e72dda",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Lehrpersonen+Graub%C3%BCnden&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:27:30.673Z",
-      "lastCheckedAt": "2026-12-02T03:27:30.673Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-49e51696c1f7bf30",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Lehrpersonen+Graub%C3%BCnden&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:28:25.475Z",
-      "lastCheckedAt": "2026-12-02T03:28:25.475Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-29d7e1858da2f61b",
       "localityId": "praden",
       "name": "Artikel 13",
@@ -5157,18 +4329,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T03:31:16.082Z",
       "lastCheckedAt": "2026-12-02T03:31:16.082Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-dfbb08ca8912ae0c",
-      "localityId": "praden",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:editor=Lehrpersonen%20Graub%C3%BCnden&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:32:09.375Z",
-      "lastCheckedAt": "2026-12-02T03:32:09.375Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -5229,42 +4389,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T03:37:14.371Z",
       "lastCheckedAt": "2026-12-02T03:37:14.371Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b005636aae73b439",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:38:05.377Z",
-      "lastCheckedAt": "2026-12-02T03:38:05.377Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-09baff404861823c",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:38:56.878Z",
-      "lastCheckedAt": "2026-12-02T03:38:56.878Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-99d9f8176e070fe9",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:40:34.380Z",
-      "lastCheckedAt": "2026-12-02T03:40:34.380Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -5377,42 +4501,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-651eab321add49c4",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=B%C3%BCndnerischer+Lehrerverein&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:52:24.373Z",
-      "lastCheckedAt": "2026-12-02T03:52:24.373Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-4b72ecfd0830b069",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=B%C3%BCndnerischer+Lehrerverein&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:53:14.777Z",
-      "lastCheckedAt": "2026-12-02T03:53:14.777Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d04218cd2c60c728",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=B%C3%BCndnerischer+Lehrerverein&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:54:06.676Z",
-      "lastCheckedAt": "2026-12-02T03:54:06.676Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-0a37cfc66e3a88f3",
       "localityId": "praden",
       "name": "Artikel 44",
@@ -5517,42 +4605,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T04:06:54.378Z",
       "lastCheckedAt": "2026-12-02T04:06:54.378Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-2c22b04220e8ab6c",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&expand=editor",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T04:07:48.374Z",
-      "lastCheckedAt": "2026-12-02T04:07:48.374Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-43ae1db4454a7605",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&expand=editor",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T04:10:59.183Z",
-      "lastCheckedAt": "2026-12-02T04:10:59.183Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-41441d8b9455801a",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&expand=editor",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T04:11:53.780Z",
-      "lastCheckedAt": "2026-12-02T04:11:53.780Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -5665,42 +4717,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-3ddd45aeb684d7f6",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=social+sciences&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T04:27:20.071Z",
-      "lastCheckedAt": "2026-12-02T04:27:20.071Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d9d1dac16a1fdf06",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=social+sciences&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T04:28:08.671Z",
-      "lastCheckedAt": "2026-12-02T04:28:08.671Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-8615f1ae39154564",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=social+sciences&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T04:30:14.174Z",
-      "lastCheckedAt": "2026-12-02T04:30:14.174Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-4959dfc0c364258d",
       "localityId": "praden",
       "name": "Heft 863",
@@ -5805,42 +4821,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T04:38:34.272Z",
       "lastCheckedAt": "2026-12-02T04:38:34.272Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-de5ea545f5cc904b",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T04:39:58.471Z",
-      "lastCheckedAt": "2026-12-02T04:39:58.471Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-815b7f53945edb0b",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T04:40:54.983Z",
-      "lastCheckedAt": "2026-12-02T04:40:54.983Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-301d08abeb6e793c",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T04:41:52.272Z",
-      "lastCheckedAt": "2026-12-02T04:41:52.272Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -5953,42 +4933,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-045c66b0f09deea6",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=technology&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T04:51:55.279Z",
-      "lastCheckedAt": "2026-12-02T04:51:55.279Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-cdd8d45004e26fec",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=technology&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T04:53:02.481Z",
-      "lastCheckedAt": "2026-12-02T04:53:02.481Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-166a749e466b8727",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=technology&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T04:53:57.477Z",
-      "lastCheckedAt": "2026-12-02T04:53:57.477Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-abc79f0fe9892697",
       "localityId": "praden",
       "name": "Rubrik 44",
@@ -6049,18 +4993,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-7bd1d36b24844053",
-      "localityId": "praden",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T05:03:39.075Z",
-      "lastCheckedAt": "2026-12-02T05:03:39.075Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-cc6db9b1d7d5bebe",
       "localityId": "praden",
       "name": "Schweizerische Zeitschrift für Forstwesen = Swiss foresty journal = Journal forestier suisse 16",
@@ -6093,42 +5025,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T05:07:13.474Z",
       "lastCheckedAt": "2026-12-02T05:07:13.474Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-543aba66dc287d93",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=arts%2C+architecture&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T05:09:44.171Z",
-      "lastCheckedAt": "2026-12-02T05:09:44.171Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-337435d0baffb04e",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=arts%2C+architecture&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T05:10:35.480Z",
-      "lastCheckedAt": "2026-12-02T05:10:35.480Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-eb636bbdcb48e405",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=arts%2C+architecture&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T05:11:30.677Z",
-      "lastCheckedAt": "2026-12-02T05:11:30.677Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -6241,42 +5137,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-0c89cc7de98b26b8",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=sciences&lang=de&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T05:25:36.180Z",
-      "lastCheckedAt": "2026-12-02T05:25:36.180Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-9a3a8c72a24d89ec",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=sciences&lang=fr&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T05:26:27.180Z",
-      "lastCheckedAt": "2026-12-02T05:26:27.180Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-0f2a55e321a5619b",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=sciences&lang=en&q=praden",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T05:27:44.276Z",
-      "lastCheckedAt": "2026-12-02T05:27:44.276Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-b07917cbbb883ef7",
       "localityId": "praden",
       "name": "Artikel 40",
@@ -6381,42 +5241,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T05:45:06.503Z",
       "lastCheckedAt": "2026-12-02T05:45:06.503Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-4087eb966f44c375",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&expand=topic",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T05:46:08.409Z",
-      "lastCheckedAt": "2026-12-02T05:46:08.409Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-8eaa6d141ff31f36",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&expand=topic",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T05:47:09.210Z",
-      "lastCheckedAt": "2026-12-02T05:47:09.210Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b0a650caf069da41",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&expand=topic",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T05:48:08.810Z",
-      "lastCheckedAt": "2026-12-02T05:48:08.810Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -6613,42 +5437,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-4b20153c3406c1ff",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&page=2",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:09:50.005Z",
-      "lastCheckedAt": "2026-12-02T06:09:50.005Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-dc7556f13c52b0ec",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&page=2",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:10:49.910Z",
-      "lastCheckedAt": "2026-12-02T06:10:49.910Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-2e687487b9dab804",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&page=2",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:14:10.047Z",
-      "lastCheckedAt": "2026-12-02T06:14:10.047Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-e96092491dd453ab",
       "localityId": "praden",
       "name": "Zeige 12 mehr",
@@ -6693,18 +5481,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T06:28:35.671Z",
       "lastCheckedAt": "2026-12-02T06:28:35.671Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-f250fe7b8caa2ca1",
-      "localityId": "praden",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&expand=topic&page=2",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:30:25.292Z",
-      "lastCheckedAt": "2026-12-02T06:30:25.292Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -6757,42 +5533,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-18a7b1b79a2a76c5",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&page=3",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:38:05.962Z",
-      "lastCheckedAt": "2026-12-02T06:38:05.962Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-18d915a77233ed3d",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&page=3",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:40:53.562Z",
-      "lastCheckedAt": "2026-12-02T06:40:53.562Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-c4bf06905d2e4fc2",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&page=3",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:41:58.875Z",
-      "lastCheckedAt": "2026-12-02T06:41:58.875Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-1561b2488e529e6a",
       "localityId": "praden",
       "name": "Zeige 12 mehr",
@@ -6841,18 +5581,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-7dc4c170c52c8ff8",
-      "localityId": "praden",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&expand=topic&page=3",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:47:30.066Z",
-      "lastCheckedAt": "2026-12-02T06:47:30.066Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-285894236d155558",
       "localityId": "praden",
       "name": "Register der schweizerischen Ortsnamen = Index géographique de la Suisse",
@@ -6885,42 +5613,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T06:54:31.073Z",
       "lastCheckedAt": "2026-12-02T06:54:31.073Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-7ae80f5a53be33ca",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&page=4",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:55:54.062Z",
-      "lastCheckedAt": "2026-12-02T06:55:54.062Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-1d88dd103f0a77ac",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&page=4",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:57:00.766Z",
-      "lastCheckedAt": "2026-12-02T06:57:00.766Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-0f9c29767cdcced7",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&page=4",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:58:47.608Z",
-      "lastCheckedAt": "2026-12-02T06:58:47.608Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -6973,54 +5665,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-8191bcd58603a5cf",
-      "localityId": "praden",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&expand=topic&page=4",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:05:39.427Z",
-      "lastCheckedAt": "2026-12-02T07:05:39.427Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-627daaea34d2579c",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&page=5",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:06:52.222Z",
-      "lastCheckedAt": "2026-12-02T07:06:52.222Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-85356d06e9b69b24",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&page=5",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:07:55.923Z",
-      "lastCheckedAt": "2026-12-02T07:07:55.923Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-eb4d9aa51e43a4bf",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&page=5",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:09:17.421Z",
-      "lastCheckedAt": "2026-12-02T07:09:17.421Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-fe110d24894890a2",
       "localityId": "praden",
       "name": "Zeige 12 mehr",
@@ -7069,54 +5713,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-48ff7ee835b8b73d",
-      "localityId": "praden",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&expand=topic&page=5",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:18:38.518Z",
-      "lastCheckedAt": "2026-12-02T07:18:38.518Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-108b394a20de3747",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&page=6",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:21:01.241Z",
-      "lastCheckedAt": "2026-12-02T07:21:01.241Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-2149d05ae872e1f5",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&page=6",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:25:09.992Z",
-      "lastCheckedAt": "2026-12-02T07:25:09.992Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-75af4a0731f2cee6",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&page=6",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:26:55.272Z",
-      "lastCheckedAt": "2026-12-02T07:26:55.272Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-93a6b50b070eb63a",
       "localityId": "praden",
       "name": "Zeige 12 mehr",
@@ -7153,18 +5749,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-6ae059aef4d987c9",
-      "localityId": "praden",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&expand=topic&page=6",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:33:09.277Z",
-      "lastCheckedAt": "2026-12-02T07:33:09.277Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-2a2be05f29f30779",
       "localityId": "praden",
       "name": "Zeige 45 mehr",
@@ -7173,42 +5757,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T07:34:12.571Z",
       "lastCheckedAt": "2026-12-02T07:34:12.571Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-eb34e204451bd150",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&page=7",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:35:42.373Z",
-      "lastCheckedAt": "2026-12-02T07:35:42.373Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-62ee34912e5226f9",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&page=7",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:39:19.540Z",
-      "lastCheckedAt": "2026-12-02T07:39:19.540Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b20846450e4b57bf",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&page=7",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:41:23.833Z",
-      "lastCheckedAt": "2026-12-02T07:41:23.833Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -7261,18 +5809,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-5f1252b5dcfa06fc",
-      "localityId": "praden",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&expand=topic&page=7",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:49:19.768Z",
-      "lastCheckedAt": "2026-12-02T07:49:19.768Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-ca61ff9ee8c972f3",
       "localityId": "praden",
       "name": "11",
@@ -7281,42 +5817,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T07:53:34.609Z",
       "lastCheckedAt": "2026-12-02T07:53:34.609Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-64e3959e57e50ea9",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&page=8",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:55:13.459Z",
-      "lastCheckedAt": "2026-12-02T07:55:13.459Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-5f8dcc9eb08bdf68",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&page=8",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:56:45.977Z",
-      "lastCheckedAt": "2026-12-02T07:56:45.977Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d34609526521c646",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&page=8",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:57:48.988Z",
-      "lastCheckedAt": "2026-12-02T07:57:48.988Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -7369,18 +5869,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-75b907a80a60a166",
-      "localityId": "praden",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&expand=topic&page=8",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:05:01.002Z",
-      "lastCheckedAt": "2026-12-02T08:05:01.002Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-be9620f4d1244e0d",
       "localityId": "praden",
       "name": "Chronik",
@@ -7413,42 +5901,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T08:08:46.186Z",
       "lastCheckedAt": "2026-12-02T08:08:46.186Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d3f54b3f937f0493",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&page=9",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:10:59.182Z",
-      "lastCheckedAt": "2026-12-02T08:10:59.182Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-78f022e25abae7b0",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&page=9",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:12:05.091Z",
-      "lastCheckedAt": "2026-12-02T08:12:05.091Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-32f1f2b82379baf0",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&page=9",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:13:12.083Z",
-      "lastCheckedAt": "2026-12-02T08:13:12.083Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -7501,18 +5953,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-f2fe91f2646a07fc",
-      "localityId": "praden",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&expand=topic&page=9",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:19:14.785Z",
-      "lastCheckedAt": "2026-12-02T08:19:14.785Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-873e66df7bcb87a7",
       "localityId": "praden",
       "name": "Der Wald in der bündnerischen Kulturgeschichte",
@@ -7533,42 +5973,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T08:21:25.379Z",
       "lastCheckedAt": "2026-12-02T08:21:25.379Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-2e97c8dfb3049ddd",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=praden&page=10",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:22:56.952Z",
-      "lastCheckedAt": "2026-12-02T08:22:56.952Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b4ad3fcc19437bd0",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=praden&page=10",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:24:07.253Z",
-      "lastCheckedAt": "2026-12-02T08:24:07.253Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-1b6d9222fb96764a",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&page=10",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:25:15.154Z",
-      "lastCheckedAt": "2026-12-02T08:25:15.154Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -7617,18 +6021,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T08:32:57.196Z",
       "lastCheckedAt": "2026-12-02T08:32:57.196Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-87ecef886c70df79",
-      "localityId": "praden",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&expand=topic&page=10",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:35:05.250Z",
-      "lastCheckedAt": "2026-12-02T08:35:05.250Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -7741,18 +6133,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-88d2bf31e74f19a3",
-      "localityId": "praden",
-      "name": "PREHISTOIRE» di A. Vayson de Pradenne Volumetto molto chiaro e utile, della rinomata « Collection Armand... genere nelle scuole popolari. Il Pradenne sostiene c",
-      "canonicalUrl": "https://www.e-periodica.ch/view/esi-001/1940/82/126",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:51:22.120Z",
-      "lastCheckedAt": "2026-12-02T08:51:22.120Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-1101e1359a7c5c30",
       "localityId": "praden",
       "name": "2",
@@ -7857,42 +6237,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T09:03:54.217Z",
       "lastCheckedAt": "2026-12-02T09:03:54.217Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d7ccede303b0ff5c",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=de&f:journal=sha-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:05:00.329Z",
-      "lastCheckedAt": "2026-12-02T09:05:00.329Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-5758d807462f0c45",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=fr&f:journal=sha-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:06:08.823Z",
-      "lastCheckedAt": "2026-12-02T09:06:08.823Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-22433f39f43d7d71",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=en&f:journal=sha-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:07:48.329Z",
-      "lastCheckedAt": "2026-12-02T09:07:48.329Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -8005,42 +6349,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-9c527c562c961e10",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=de&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:19:45.326Z",
-      "lastCheckedAt": "2026-12-02T09:19:45.326Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-37c985ea8ff43c72",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=fr&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:21:02.120Z",
-      "lastCheckedAt": "2026-12-02T09:21:02.120Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-790ac67a263f3cc2",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=en&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:22:29.822Z",
-      "lastCheckedAt": "2026-12-02T09:22:29.822Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-cb19ed2add449f50",
       "localityId": "praden",
       "name": "Staatssekretariat für Wirtschaft 284",
@@ -8149,42 +6457,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-b5e134a6515e9ce2",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=de&f:journal=slz-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:36:24.522Z",
-      "lastCheckedAt": "2026-12-02T09:36:24.522Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-42aec8b2e26a21c7",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=fr&f:journal=slz-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:37:35.819Z",
-      "lastCheckedAt": "2026-12-02T09:37:35.819Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-1658dae8d6029b38",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=en&f:journal=slz-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:39:25.226Z",
-      "lastCheckedAt": "2026-12-02T09:39:25.226Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-f2ef3b2db7514ea8",
       "localityId": "praden",
       "name": "Typ Heft",
@@ -8229,42 +6501,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T09:44:55.627Z",
       "lastCheckedAt": "2026-12-02T09:44:55.627Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-4e20f7b2c1232eb5",
-      "localityId": "praden",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=de&f:journal=sfb-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:46:03.517Z",
-      "lastCheckedAt": "2026-12-02T09:46:03.517Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-2764cddf1287f21f",
-      "localityId": "praden",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=fr&f:journal=sfb-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:47:10.217Z",
-      "lastCheckedAt": "2026-12-02T09:47:10.217Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-4c82397808a61ca7",
-      "localityId": "praden",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&lang=en&f:journal=sfb-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:48:37.521Z",
-      "lastCheckedAt": "2026-12-02T09:48:37.521Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -8337,6 +6573,18 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T10:10:10.049Z",
       "lastCheckedAt": "2026-12-02T10:10:10.049Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0bcc7770e2e80950",
+      "localityId": "praden",
+      "name": "Römerzeit her. Vergl. pag. 407. 2) Planta vermutet, es sei darunter das spätere Kloster Praden",
+      "canonicalUrl": "https://www.e-periodica.ch/view/jbl-001/1891/9/30",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:11:18.287Z",
+      "lastCheckedAt": "2026-12-02T10:11:18.287Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     }
