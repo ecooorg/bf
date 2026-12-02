@@ -2723,6 +2723,18 @@
       "lastCheckedAt": "2026-12-02T00:45:23.972Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7ab5a500e050ddd3",
+      "localityId": "passugg",
+      "name": "S.G. 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=S.G.&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T00:46:46.173Z",
+      "lastCheckedAt": "2026-12-02T00:46:46.173Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
