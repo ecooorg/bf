@@ -1,3 +1,7 @@
+## C132 — P132.14: correct catalogue row parsing (2026-12-02)
+- Correct escaped newline, whitespace and Unicode-normalization patterns in the scheduled catalogue extractor. The first production pass completed safely but returned zero candidates because the row regex was over-escaped; this patch enables the intended numbered-entry extraction.
+- Synchronize package metadata to 132.14.
+
 ## C132 — P132.13: bound scheduled extraction reads (2026-12-02)
 - Filter archive documents by rental-relevant source family before fetching separate text blobs, avoiding unnecessary GitHub API reads across the historical and museum corpus.
 - Synchronize package metadata to 132.13.
