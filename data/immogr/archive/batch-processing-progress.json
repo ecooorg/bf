@@ -46,9 +46,10 @@
     "scharans",
     "sils-im-domleschg",
     "st-peter",
-    "summaprada"
+    "summaprada",
+    "thusis"
   ],
-  "currentLocality": "thusis",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -491,8 +492,18 @@
       "processedLocalities": [
         "summaprada"
       ]
+    },
+    {
+      "localityId": "thusis",
+      "status": "completed",
+      "commitSha": "47da28d650fb1b417df2fbfe8627dfe59d4e78e0",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "thusis"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:39:19.083Z"
+  "updatedAt": "2026-12-02T21:39:25.376Z"
 }
