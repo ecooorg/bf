@@ -2375,6 +2375,18 @@
       "lastCheckedAt": "2026-12-02T11:50:51.321Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-494a058f0ae3f6ca",
+      "localityId": "chur",
+      "name": "Klettern und Bouldern",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/de/aktivitaeten/ganzjaehrig/klettern-bouldern",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T11:58:16.466Z",
+      "lastCheckedAt": "2026-12-02T11:58:16.466Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

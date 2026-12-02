@@ -10769,10 +10769,15 @@
       "title": "Klettern und Bouldern",
       "url": "https://www.chur.graubuenden.ch/de/aktivitaeten/ganzjaehrig/klettern-bouldern",
       "period": "Discovered as a linked public archive/document from Chur regional accommodation directory — Chur/7000 entries only",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte"
+      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:58:16.466Z",
+      "finalUrl": "https://www.chur.graubuenden.ch/de/aktivitaeten/ganzjaehrig/klettern-bouldern",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:58:16.466Z"
     },
     {
       "recordId": "src-05a2375a306801cc",
@@ -10859,6 +10864,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T11:50:51.321Z",
+  "lastCollectionAt": "2026-12-02T11:58:16.466Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
