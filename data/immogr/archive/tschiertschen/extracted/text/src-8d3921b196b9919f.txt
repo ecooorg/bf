@@ -1,0 +1,180 @@
+Erläuterungen zur geologischen Karte des Blauenberges bei Basel in 1:25, 000 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Erläuterungen zur geologischen... 
+
+ Erläuterungen zur geologischen Karte des Blauenberges bei Basel in 1:25, 000
+
+ Greppin, Edouard 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Erläuterungen zur geologischen Karte des Blauenberges bei Basel in 1:25, 000 / Edouard Greppin - Bern , 1908 
+
+ 1 Alas (23 S.) : Karten 
+
+ Zürich, ZB, Kartensammlung , Kart 4277: 7 B ( Karte unter ... )
+
+ LEADER 
+ 00000nem a22000002c 4500 
+
+ 001 
+ 991155944729705501 
+
+ 005 
+ 20260708105752.0 
+
+ 007 
+ ad ||||| 
+
+ 008 
+ 950620s1908 sz | | ger|d 
+
+ 034 
+ 0 
+
+ |a  a 
+
+ 035 
+
+ |a  (swissbib)17273813X-41slsp_network 
+
+ 035 
+
+ |a  17273813X 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)006261778EBI01 
+
+ 035 
+
+ |a  (Sz)vtls000888017 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991155944729705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990062617780205508 
+ |9  (41SLSP_UZB)990062617780205508 
+
+ 040 
+
+ |a  Sz 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Greppin, Edouard 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Erläuterungen zur geologischen Karte des Blauenberges bei Basel in 1:25, 000 
+ |c  Edouard Greppin 
+
+ 255 
+
+ |a  Versch. Masstäbe 
+
+ 264 
+
+ 1 
+
+ |a  Bern 
+ |b  Komm. A. Francke 
+ |c  1908 
+
+ 300 
+
+ |a  1 Alas (23 S.) 
+ |b  Karten 
+
+ 490 
+ 1 
+
+ |a  Geologische Karte der Schweiz. Erläuterungen 
+ |v  7 
+
+ 500 
+
+ |a  Topogr. Grundlage: Topogr. Atlas der Schweiz 1:25 000 
+
+ 655 
+
+ 7 
+
+ |a  Atlas 
+ |2  gnd-content 
+
+ 690 
+
+ |a  Blauenberg 
+ |2  uzb-Z9 
+
+ 690 
+
+ |a  Geologie / Einzelne Gebiete und Orte / Europa / Schweiz / Jura / Aargauer, Basler u. Solothurner Jura 
+ |2  uzb-Z9 
+
+ 830

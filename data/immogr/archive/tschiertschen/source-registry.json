@@ -4267,6 +4267,18 @@
       "lastCheckedAt": "2026-12-02T01:23:20.275Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8d3921b196b9919f",
+      "localityId": "tschiertschen",
+      "name": "7 : Erläuterungen zur geologischen Karte des Blauenberges bei Basel in 1:25, 000 / Edouard Greppin (...",
+      "canonicalUrl": "https://swisscollections.ch/Record/991155944729705501/HierarchyTree?recordID=991155944729705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:24:07.972Z",
+      "lastCheckedAt": "2026-12-02T01:24:07.972Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
