@@ -2567,6 +2567,18 @@
       "lastCheckedAt": "2026-12-02T00:34:59.377Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-520702094bdaec54",
+      "localityId": "passugg",
+      "name": "1 : Deutschland, Berlin: Restaurant Terminus - Menu, carte du soir (1910-1920)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170493593805501/HierarchyTree?recordID=991170493593805501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:35:46.873Z",
+      "lastCheckedAt": "2026-12-02T00:35:46.873Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
