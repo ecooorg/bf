@@ -3583,6 +3583,18 @@
       "lastCheckedAt": "2026-12-02T00:39:25.371Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-01c2dd4bc1b82b81",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1012, Ed. 1957 : Singen (1957)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991038600179705501/HierarchyTree?recordID=991038600179705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:40:04.976Z",
+      "lastCheckedAt": "2026-12-02T00:40:04.976Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

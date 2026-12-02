@@ -21147,10 +21147,15 @@
       "title": "Bl. 1012, Ed. 1957 : Singen (1957)",
       "url": "https://swisscollections.ch/Record/991038600179705501/HierarchyTree?recordID=991038600179705501",
       "period": "Discovered as a linked public archive/document from Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz [2016] © 2016 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991124172699705501?sid=268671152"
+      "discoveredFrom": "https://swisscollections.ch/Record/991124172699705501?sid=268671152",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:40:04.976Z",
+      "finalUrl": "https://swisscollections.ch/Record/991038600179705501/HierarchyTree?recordID=991038600179705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:40:04.976Z"
     },
     {
       "recordId": "src-bc6c16669215e3a7",
@@ -69901,6 +69906,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991170717879005501/HierarchyTree?recordID=991170717879005501"
+    },
+    {
+      "recordId": "src-27db3ee76ec9b489",
+      "sourceId": "src-27db3ee76ec9b489",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "Singen",
+      "url": "https://swisscollections.ch/Record/991038600179705501",
+      "period": "Discovered as a linked public archive/document from Bl. 1012, Ed. 1957 : Singen (1957)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991038600179705501/HierarchyTree?recordID=991038600179705501"
+    },
+    {
+      "recordId": "src-bc97868924c5a816",
+      "sourceId": "src-bc97868924c5a816",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991038600179705501/https&",
+      "period": "Discovered as a linked public archive/document from Bl. 1012, Ed. 1957 : Singen (1957)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991038600179705501/HierarchyTree?recordID=991038600179705501"
+    },
+    {
+      "recordId": "src-fbdc02d8821754dd",
+      "sourceId": "src-fbdc02d8821754dd",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991038600179705501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1012, Ed. 1957 : Singen (1957)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991038600179705501/HierarchyTree?recordID=991038600179705501"
+    },
+    {
+      "recordId": "src-bdebaef7b73d8d45",
+      "sourceId": "src-bdebaef7b73d8d45",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "Bl. 1047, Ed. 1960 : Basel (1961)",
+      "url": "https://swisscollections.ch/Record/991062421829705501/HierarchyTree?recordID=991062421829705501",
+      "period": "Discovered as a linked public archive/document from Bl. 1012, Ed. 1957 : Singen (1957)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991038600179705501/HierarchyTree?recordID=991038600179705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -69921,7 +69978,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T00:39:55.771Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T00:40:04.976Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
