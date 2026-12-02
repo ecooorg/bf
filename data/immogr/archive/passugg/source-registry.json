@@ -3959,6 +3959,18 @@
       "lastCheckedAt": "2026-12-02T02:07:20.575Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-15b215d1869a7ceb",
+      "localityId": "passugg",
+      "name": "Georg Jenny, Quellenweg, 7062 Passugg , gesandt werden. (Siehe Meldekarte Seite 30). Schiers",
+      "canonicalUrl": "https://www.e-periodica.ch/view/jbl-002/1985/45/633",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:08:07.179Z",
+      "lastCheckedAt": "2026-12-02T02:08:07.179Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

@@ -19834,10 +19834,15 @@
       "title": "Georg Jenny, Quellenweg, 7062 Passugg , gesandt werden. (Siehe Meldekarte Seite 30). Schiers",
       "url": "https://www.e-periodica.ch/view/jbl-002/1985/45/633",
       "period": "Discovered as a linked public archive/document from Jenny, Georg 5",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Jenny,%20Georg"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Jenny,%20Georg",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:08:07.179Z",
+      "finalUrl": "https://www.e-periodica.ch/view/jbl-002/1985/45/633",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:08:07.179Z"
     },
     {
       "recordId": "src-87975948c7555433",
@@ -102914,7 +102919,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T02:07:55.971Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T02:08:07.179Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
