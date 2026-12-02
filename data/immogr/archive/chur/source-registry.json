@@ -1763,6 +1763,18 @@
       "lastCheckedAt": "2026-12-02T00:15:57.375Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f25b5e2c09b2a039",
+      "localityId": "chur",
+      "name": "Öffnungszeiten",
+      "canonicalUrl": "https://www.chur.ch/index.php/oeffnungszeiten",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:16:38.972Z",
+      "lastCheckedAt": "2026-12-02T00:16:38.972Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
