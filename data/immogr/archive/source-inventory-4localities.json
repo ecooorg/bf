@@ -34361,10 +34361,15 @@
       "title": "Register 1",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
       "period": "Discovered as a linked public archive/document from Verein für Bündner Kulturforschung 45",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:45:02.977Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:45:02.977Z"
     },
     {
       "recordId": "src-176834885d3be6ba",
@@ -142038,6 +142043,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?f:editor=Schweizerischer+Lehrerverein&lang=de&q=tschiertschen"
+    },
+    {
+      "recordId": "src-8f1eb284ed1bc120",
+      "sourceId": "src-8f1eb284ed1bc120",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=praden&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=de",
+      "period": "Discovered as a linked public archive/document from Register 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+    },
+    {
+      "recordId": "src-c26a58657f2593fb",
+      "sourceId": "src-c26a58657f2593fb",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=praden&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=fr",
+      "period": "Discovered as a linked public archive/document from Register 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+    },
+    {
+      "recordId": "src-4a07464605ce5409",
+      "sourceId": "src-4a07464605ce5409",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Index&q=praden&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=en",
+      "period": "Discovered as a linked public archive/document from Register 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+    },
+    {
+      "recordId": "src-cf14aa8bab8d5530",
+      "sourceId": "src-cf14aa8bab8d5530",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Bündner Monatsblatt : Zeitschrift für Bündner Geschichte, Landeskunde und Baukultur 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bmb-002",
+      "period": "Discovered as a linked public archive/document from Register 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+    },
+    {
+      "recordId": "src-5136c0532504f496",
+      "sourceId": "src-5136c0532504f496",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Geschichte, Geografie 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:type=Index&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "period": "Discovered as a linked public archive/document from Register 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -142058,7 +142128,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T03:44:48.576Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T03:45:02.977Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
