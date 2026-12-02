@@ -3979,6 +3979,18 @@
       "lastCheckedAt": "2026-12-02T01:04:34.871Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-403163dac8d78a90",
+      "localityId": "tschiertschen",
+      "name": "1881 : Die Herrschaft St. Jörgenberg im grauen Bund / von Prof. Muoth (1881)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991004965769705501/HierarchyTree?recordID=991004965769705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:05:38.672Z",
+      "lastCheckedAt": "2026-12-02T01:05:38.672Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -1,0 +1,193 @@
+Die Herrschaft St. Jörgenberg im grauen Bund 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Die Herrschaft St. Jörgenberg... 
+
+ Die Herrschaft St. Jörgenberg im grauen Bund
+
+ Muoth, Giachen Caspar 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Die Herrschaft St. Jörgenberg im grauen Bund / von Prof. Muoth - [Erscheinungsort nicht ermittelbar] , [1881] 
+
+ LEADER 
+ 00000naa a22000002c 4500 
+
+ 001 
+ 991004965769705501 
+
+ 005 
+ 20201223023145.0 
+
+ 008 
+ 030508s1881 sz 00| | ger|d 
+
+ 035 
+
+ |a  (swissbib)016468171-41slsp_network 
+
+ 035 
+
+ |a  016468171 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSLU)000918617ILU01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991004965769705501 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914316144405505 
+ |9  (41SLSP_RZS)9914316144405505 
+
+ 040 
+
+ |a  COO 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Muoth, Giachen Caspar 
+ |d  1844-1906 
+ |0  (DE-588)122349520 
+
+ 245 
+ 1 
+ 0 
+
+ |a  <<Die>> Herrschaft St. Jörgenberg im grauen Bund 
+ |c  von Prof. Muoth 
+
+ 264 
+
+ 1 
+
+ |a  [Erscheinungsort nicht ermittelbar] 
+ |c  [1881] 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 651 
+
+ 0 
+
+ |a  Graubünden (Switzerland) 
+ |x  History 
+
+ 773 
+ 0 
+
+ |t  Bündnerisches Monatsblatt 
+ |g  1881 
+ |g  yr:1881 
+ |g  no:1881 
+ |q  1881 
+ |w  (IDSLU)000247891ILU01 
+
+ 986 
+
+ |a  (41SLSP_RZS)9914316144405505 
+ |9  (41SLSP_RZS)9914316144405505 
+
+ 990 
+
+ |f  medea 490062 
+ |9  LOCAL 
+ |9  (41SLSP_RZS)9914316144405505 
+
+ 998 
+
+ |a  no_inventory_analytical 
+ |9  local 
+ |9  (41SLSP_RZS)9914316144405505 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Hierarchie / Kontext (aufklap
