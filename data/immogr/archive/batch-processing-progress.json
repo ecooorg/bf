@@ -56,21 +56,27 @@
       "localityId": "tschiertschen",
       "status": "completed",
       "commitSha": "2326a46b1dbfb4b95614b144383ed9c0b52c05e3",
-      "newCards": 0,
-      "totalCards": 0,
+      "newCards": 2,
+      "totalCards": 34,
       "processedLocalities": [
         "tschiertschen"
-      ]
+      ],
+      "existingCards": 32,
+      "candidates": 33,
+      "documents": 88
     },
     {
       "localityId": "praden",
       "status": "completed",
       "commitSha": "2d18fab89cd3917cac8a3a10d215ba739b698598",
       "newCards": 0,
-      "totalCards": 0,
+      "totalCards": 5,
       "processedLocalities": [
         "praden"
-      ]
+      ],
+      "existingCards": 5,
+      "candidates": 0,
+      "documents": 104
     },
     {
       "localityId": "passugg",
@@ -80,17 +86,23 @@
       "totalCards": 0,
       "processedLocalities": [
         "passugg"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 38
     },
     {
       "localityId": "chur",
       "status": "completed",
       "commitSha": "dd19242f55970a9c93ee1fb6370a111d1fa683e0",
       "newCards": 0,
-      "totalCards": 0,
+      "totalCards": 5,
       "processedLocalities": [
         "chur"
-      ]
+      ],
+      "existingCards": 5,
+      "candidates": 0,
+      "documents": 196
     },
     {
       "localityId": "araschgen",
@@ -101,7 +113,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "araschgen"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 0
     },
     {
       "localityId": "bonaduz",
@@ -111,7 +126,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "bonaduz"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 5
     },
     {
       "localityId": "churwalden",
@@ -121,7 +139,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "churwalden"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 8
     },
     {
       "localityId": "domat-ems",
@@ -131,7 +152,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "domat-ems"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 9
     },
     {
       "localityId": "felsberg",
@@ -142,7 +166,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "felsberg"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 1
     },
     {
       "localityId": "haldenstein",
@@ -153,7 +180,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "haldenstein"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 3
     },
     {
       "localityId": "igis",
@@ -164,7 +194,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "igis"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 1
     },
     {
       "localityId": "landquart",
@@ -175,7 +208,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "landquart"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 4
     },
     {
       "localityId": "maladers",
@@ -186,7 +222,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "maladers"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 8
     },
     {
       "localityId": "malix",
@@ -197,7 +236,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "malix"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 0
     },
     {
       "localityId": "reichenau",
@@ -208,7 +250,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "reichenau"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 5
     },
     {
       "localityId": "rhazuns",
@@ -219,7 +264,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "rhazuns"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 5
     },
     {
       "localityId": "tamins",
@@ -229,7 +277,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "tamins"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 1
     },
     {
       "localityId": "trimmis",
@@ -239,7 +290,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "trimmis"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 1
     },
     {
       "localityId": "trin",
@@ -249,7 +303,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "trin"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 4
     },
     {
       "localityId": "trin-digg",
@@ -259,7 +316,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "trin-digg"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 3
     },
     {
       "localityId": "trin-mulin",
@@ -269,7 +329,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "trin-mulin"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 5
     },
     {
       "localityId": "untervaz",
@@ -279,7 +342,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "untervaz"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 4
     },
     {
       "localityId": "zizers",
@@ -289,7 +355,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "zizers"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 6
     },
     {
       "localityId": "cazis",
@@ -299,7 +368,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "cazis"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 4
     },
     {
       "localityId": "domleschg",
@@ -309,7 +381,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "domleschg"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 2
     },
     {
       "localityId": "flasch",
@@ -319,7 +394,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "flasch"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 8
     },
     {
       "localityId": "flims",
@@ -329,7 +407,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "flims"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 1
     },
     {
       "localityId": "grusch",
@@ -339,7 +420,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "grusch"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 1
     },
     {
       "localityId": "jenins",
@@ -349,7 +433,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "jenins"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 1
     },
     {
       "localityId": "laax",
@@ -359,7 +446,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "laax"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 10
     },
     {
       "localityId": "lenzerheide",
@@ -369,7 +459,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "lenzerheide"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 4
     },
     {
       "localityId": "maienfeld",
@@ -379,7 +472,10 @@
       "totalCards": 1,
       "processedLocalities": [
         "maienfeld"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 1,
+      "documents": 7
     },
     {
       "localityId": "malans",
@@ -389,7 +485,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "malans"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 4
     },
     {
       "localityId": "mastrils",
@@ -400,7 +499,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "mastrils"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 0
     },
     {
       "localityId": "parpan",
@@ -411,7 +513,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "parpan"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 0
     },
     {
       "localityId": "pratval",
@@ -421,7 +526,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "pratval"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 6
     },
     {
       "localityId": "rodels",
@@ -431,7 +539,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "rodels"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 3
     },
     {
       "localityId": "rothenbrunnen",
@@ -441,7 +552,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "rothenbrunnen"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 4
     },
     {
       "localityId": "says",
@@ -451,7 +565,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "says"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 4
     },
     {
       "localityId": "scharans",
@@ -461,7 +578,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "scharans"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 7
     },
     {
       "localityId": "sils-im-domleschg",
@@ -471,7 +591,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "sils-im-domleschg"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 10
     },
     {
       "localityId": "st-peter",
@@ -481,7 +604,10 @@
       "totalCards": 1,
       "processedLocalities": [
         "st-peter"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 1,
+      "documents": 2
     },
     {
       "localityId": "summaprada",
@@ -492,7 +618,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "summaprada"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 0
     },
     {
       "localityId": "thusis",
@@ -502,7 +631,10 @@
       "totalCards": 0,
       "processedLocalities": [
         "thusis"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 9
     },
     {
       "localityId": "valbella",
@@ -513,10 +645,21 @@
       "totalCards": 0,
       "processedLocalities": [
         "valbella"
-      ]
+      ],
+      "existingCards": 0,
+      "candidates": 0,
+      "documents": 0
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
   "updatedAt": "2026-12-02T21:39:30.393Z",
-  "finishedAt": "2026-12-02T21:39:30.393Z"
+  "finishedAt": "2026-12-02T21:39:30.393Z",
+  "summary": {
+    "localitiesProcessed": 45,
+    "documentsProcessed": 586,
+    "candidates": 35,
+    "existingCards": 42,
+    "newCards": 4,
+    "totalCards": 46
+  }
 }
