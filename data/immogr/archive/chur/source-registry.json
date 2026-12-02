@@ -2543,6 +2543,18 @@
       "lastCheckedAt": "2026-12-02T21:25:27.604Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3a7633769fb1a135",
+      "localityId": "chur",
+      "name": "SwissCollections record for Chur: Predigten zu Chur in Graubünden gehalten von Wilhelm Heinrich Winning 1767 Zürich und Chur : bei Orell, Gessner, Walser und Comp. Zürich, ZB, Alte Drucke und Rara , TT 559",
+      "canonicalUrl": "https://swisscollections.ch/Record/991073942089705501?sid=268743194",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T23:54:18.849Z",
+      "lastCheckedAt": "2026-12-02T23:54:18.849Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
