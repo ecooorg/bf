@@ -3931,6 +3931,18 @@
       "lastCheckedAt": "2026-12-02T01:01:49.874Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-57e77248d381c562",
+      "localityId": "tschiertschen",
+      "name": "1853 : Die Zeichen und Ausdrücke des Kalenders (1853)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991000884569705501/HierarchyTree?recordID=991000884569705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:02:32.771Z",
+      "lastCheckedAt": "2026-12-02T01:02:32.771Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

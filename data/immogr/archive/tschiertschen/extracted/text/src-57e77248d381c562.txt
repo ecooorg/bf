@@ -1,0 +1,200 @@
+Die Zeichen und Ausdrücke des Kalenders 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Die Zeichen und Ausdrücke des... 
+
+ Die Zeichen und Ausdrücke des Kalenders: (Vortrag)
+
+ Cassian, Heinrich 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Die Zeichen und Ausdrücke des Kalenders : (Vortrag) - [Erscheinungsort nicht ermittelbar] , [1853] 
+
+ 1 Bd. 
+
+ LEADER 
+ 00000naa a22000002c 4500 
+
+ 001 
+ 991000884569705501 
+
+ 005 
+ 20201223013933.0 
+
+ 008 
+ 100505s1853 sz 00| | ger 
+
+ 035 
+
+ |a  (swissbib)005748704-41slsp_network 
+
+ 035 
+
+ |a  005748704 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSLU)000865090ILU01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991000884569705501 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914316150705505 
+ |9  (41SLSP_RZS)9914316150705505 
+
+ 040 
+
+ |a  SzZuIDS LU LUZHB 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Cassian, Heinrich 
+
+ 245 
+ 1 
+ 0 
+
+ |a  <<Die>> Zeichen und Ausdrücke des Kalenders 
+ |b  (Vortrag) 
+
+ 264 
+
+ 1 
+
+ |a  [Erscheinungsort nicht ermittelbar] 
+ |c  [1853] 
+
+ 300 
+
+ |a  1 Bd. 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 773 
+ 0 
+
+ |t  Bündnerisches Monatsblatt 
+ |g  1853 
+ |g  yr:1853 
+ |g  no:1853 
+ |q  1853 
+ |w  (IDSLU)000247891ILU01 
+
+ 986 
+
+ |a  (41SLSP_RZS)9914316150705505 
+ |9  (41SLSP_RZS)9914316150705505 
+
+ 990 
+
+ |f  medea 440983 
+ |9  LOCAL 
+ |9  (41SLSP_RZS)9914316150705505 
+
+ 998 
+
+ |a  no_inventory_analytical 
+ |9  local 
+ |9  (41SLSP_RZS)9914316150705505 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Hierarchie / Kontext (aufklappbar) 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Ressourcentyp: 
+
+ Alte 
