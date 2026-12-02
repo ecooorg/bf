@@ -715,7 +715,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       if(regionalManual&&!blockHasLocality)continue;
       const titleSource=codedRow?.[1]||line.split(/[—–:|,]/)[0];
       const title=titleSource.replace(/&#0*39;/g,"'").replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/^[-•*\d.)\s]+/,'').trim().slice(0,90);
-      if(!title||/^(?:ferienwohnungen?|ferienhäuser?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus)$/i.test(title))continue;
+      if(!title||/^(?:ferienwohnung(?:en)?|ferienhaus(?:er)?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus)$/i.test(title))continue;
       if(title.length>=3&&!known.has(title.toLowerCase())){rows.push([null,null,title,quote]);known.add(title.toLowerCase());}
     }
   }
