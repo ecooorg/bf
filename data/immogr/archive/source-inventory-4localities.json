@@ -10768,15 +10768,15 @@
       "title": "Chur guest-card accommodation partners directory",
       "url": "https://www.chur.graubuenden.ch/de/angebot/gaestekarte-chur",
       "period": "Current directory; verify independent residential units only",
-      "discoveryStatus": "discovered",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "sourceId": "src-a182a1334d38f53e",
       "attempts": 0,
-      "lastAttemptAt": null,
-      "finalUrl": null,
+      "lastAttemptAt": "2026-12-02T12:14:49.380Z",
+      "finalUrl": "https://www.chur.graubuenden.ch/de/angebot/gaestekarte-chur",
       "captureReason": null,
-      "capturedAt": null,
+      "capturedAt": "2026-12-02T12:14:49.380Z",
       "discoveredFrom": "Official Chur tourism guest-card accommodation partners directory; re-queued after relevance filter correction"
     }
   ],
@@ -10799,6 +10799,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T12:07:10.343Z",
+  "lastCollectionAt": "2026-12-02T12:14:49.380Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
