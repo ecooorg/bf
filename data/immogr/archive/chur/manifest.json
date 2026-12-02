@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-02T11:10:02.731Z",
+  "updatedAt": "2026-12-02T11:12:23.196Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -25,64 +25,64 @@
       "label": "public_documents_and_maps",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 3,
-      "documentCount": 2
+      "sourceCount": 2,
+      "documentCount": 1
     },
     {
       "id": "local_associations_and_directories",
       "label": "local_associations_and_directories",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 3,
-      "documentCount": 3
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "wikipedia_discovery",
       "label": "wikipedia_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 3,
-      "documentCount": 3
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "commons_image_discovery",
       "label": "commons_image_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 10,
-      "documentCount": 10
+      "sourceCount": 3,
+      "documentCount": 3
     },
     {
       "id": "wikidata_discovery",
       "label": "wikidata_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "e_periodica_discovery",
       "label": "e_periodica_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 15,
-      "documentCount": 15
+      "sourceCount": 13,
+      "documentCount": 13
     },
     {
       "id": "internet_archive_discovery",
       "label": "internet_archive_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 13,
-      "documentCount": 13
+      "sourceCount": 12,
+      "documentCount": 12
     },
     {
       "id": "openalex_discovery",
       "label": "openalex_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 25,
-      "documentCount": 25
+      "sourceCount": 16,
+      "documentCount": 16
     },
     {
       "id": "memobase_audiovisual_discovery",
@@ -105,8 +105,8 @@
       "label": "graubunden_open_data_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "city_archive_catalogue",
@@ -121,16 +121,16 @@
       "label": "historical_photo_catalogue",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 19,
-      "documentCount": 19
+      "sourceCount": 9,
+      "documentCount": 9
     },
     {
       "id": "historical_local_history",
       "label": "historical_local_history",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 5,
-      "documentCount": 5
+      "sourceCount": 1,
+      "documentCount": 1
     },
     {
       "id": "owner_supplied_public_exports",
@@ -142,9 +142,9 @@
     }
   ],
   "totals": {
-    "sources": 229,
-    "documents": 215,
-    "pages": 256,
+    "sources": 187,
+    "documents": 173,
+    "pages": 2,
     "entries": 0,
     "propertyRecords": 0
   },
@@ -165,20 +165,20 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T10:34:03.462Z",
-    "documentsScanned": 211,
+    "lastProcessedAt": "2026-12-02T11:12:23.196Z",
+    "documentsScanned": 173,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
-    "removedJunkDocuments": 60,
+    "removedJunkDocuments": 42,
     "manualDocuments": 0,
     "reviewRequired": 0
   },
   "yearCoverage": {
     "2006": {
       "sourcePeriodClaims": 0,
-      "publishedDocuments": 3,
+      "publishedDocuments": 5,
       "propertyCandidates": 0
     },
     "2007": {

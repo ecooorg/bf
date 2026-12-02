@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:24:22.104Z",
-  "updatedAt": "2026-12-02T11:10:55.127Z",
+  "updatedAt": "2026-12-02T11:12:23.196Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -17,64 +17,64 @@
       "label": "public_documents_and_maps",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 2,
-      "documentCount": 2
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "local_associations_and_directories",
       "label": "local_associations_and_directories",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "commons_image_discovery",
       "label": "commons_image_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "wikipedia_discovery",
       "label": "wikipedia_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "e_periodica_discovery",
       "label": "e_periodica_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 82,
-      "documentCount": 82
+      "sourceCount": 28,
+      "documentCount": 28
     },
     {
       "id": "wikidata_discovery",
       "label": "wikidata_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "internet_archive_discovery",
       "label": "internet_archive_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "openalex_discovery",
       "label": "openalex_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 10,
-      "documentCount": 10
+      "sourceCount": 5,
+      "documentCount": 5
     },
     {
       "id": "wayback_discovery",
@@ -97,16 +97,16 @@
       "label": "swisscollections_bibliographic_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 22,
-      "documentCount": 22
+      "sourceCount": 8,
+      "documentCount": 8
     },
     {
       "id": "graubunden_open_data_discovery",
       "label": "graubunden_open_data_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "owner_supplied_public_exports",
@@ -118,8 +118,8 @@
     }
   ],
   "totals": {
-    "sources": 123,
-    "documents": 123,
+    "sources": 42,
+    "documents": 42,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0
@@ -143,13 +143,13 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T10:34:03.462Z",
-    "documentsScanned": 115,
+    "lastProcessedAt": "2026-12-02T11:12:23.196Z",
+    "documentsScanned": 42,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
-    "removedJunkDocuments": 76,
+    "removedJunkDocuments": 81,
     "manualDocuments": 0,
     "reviewRequired": 0
   },
@@ -191,71 +191,71 @@
     },
     "2013": {
       "sourcePeriodClaims": 0,
-      "publishedDocuments": 3,
+      "publishedDocuments": 1,
       "propertyCandidates": 0
     },
     "2014": {
       "sourcePeriodClaims": 0,
-      "publishedDocuments": 5,
-      "propertyCandidates": 0
-    },
-    "2015": {
-      "sourcePeriodClaims": 2,
-      "publishedDocuments": 5,
-      "propertyCandidates": 0
-    },
-    "2016": {
-      "sourcePeriodClaims": 2,
       "publishedDocuments": 4,
       "propertyCandidates": 0
     },
+    "2015": {
+      "sourcePeriodClaims": 0,
+      "publishedDocuments": 0,
+      "propertyCandidates": 0
+    },
+    "2016": {
+      "sourcePeriodClaims": 0,
+      "publishedDocuments": 0,
+      "propertyCandidates": 0
+    },
     "2017": {
-      "sourcePeriodClaims": 2,
+      "sourcePeriodClaims": 0,
       "publishedDocuments": 0,
       "propertyCandidates": 0
     },
     "2018": {
-      "sourcePeriodClaims": 2,
+      "sourcePeriodClaims": 0,
       "publishedDocuments": 1,
       "propertyCandidates": 0
     },
     "2019": {
-      "sourcePeriodClaims": 2,
+      "sourcePeriodClaims": 0,
       "publishedDocuments": 0,
       "propertyCandidates": 0
     },
     "2020": {
-      "sourcePeriodClaims": 2,
+      "sourcePeriodClaims": 0,
       "publishedDocuments": 0,
       "propertyCandidates": 0
     },
     "2021": {
-      "sourcePeriodClaims": 2,
-      "publishedDocuments": 1,
+      "sourcePeriodClaims": 0,
+      "publishedDocuments": 0,
       "propertyCandidates": 0
     },
     "2022": {
-      "sourcePeriodClaims": 2,
+      "sourcePeriodClaims": 0,
       "publishedDocuments": 0,
       "propertyCandidates": 0
     },
     "2023": {
-      "sourcePeriodClaims": 2,
+      "sourcePeriodClaims": 0,
       "publishedDocuments": 0,
       "propertyCandidates": 0
     },
     "2024": {
-      "sourcePeriodClaims": 2,
-      "publishedDocuments": 1,
+      "sourcePeriodClaims": 0,
+      "publishedDocuments": 0,
       "propertyCandidates": 0
     },
     "2025": {
-      "sourcePeriodClaims": 3,
-      "publishedDocuments": 6,
+      "sourcePeriodClaims": 0,
+      "publishedDocuments": 0,
       "propertyCandidates": 0
     },
     "2026": {
-      "sourcePeriodClaims": 3,
+      "sourcePeriodClaims": 0,
       "publishedDocuments": 0,
       "propertyCandidates": 0
     }

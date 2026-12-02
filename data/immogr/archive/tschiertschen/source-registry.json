@@ -99,32 +99,6 @@
       "notes": "Historical destination article; not a property list."
     },
     {
-      "sourceId": "src-tsch-trade-profile-2012",
-      "localityId": "tschiertschen",
-      "sourceFamily": "historical_newspapers_and_classifieds",
-      "title": "Christian Engi — local entrepreneur and holiday apartment rentals",
-      "publisher": "Bündner Gewerbe",
-      "url": "https://www.kgv-gr.ch/files/Buendner_Gewerbe/BG_2012_01.pdf",
-      "sourceType": "trade_magazine_pdf",
-      "publishedAt": "2012",
-      "retrievedAt": "2026-12-01T15:40:00Z",
-      "discoveryStatus": "discovered",
-      "notes": "Profile states business includes real estate and holiday apartment rentals; possible independent follow-up, not verified unit/owner evidence."
-    },
-    {
-      "sourceId": "src-tsch-regional-profile",
-      "localityId": "tschiertschen",
-      "sourceFamily": "public_documents_and_maps",
-      "title": "Regionsprofil Arosa-Schanfigg — tourism and housing history",
-      "publisher": "Institut für Kulturforschung Graubünden",
-      "url": "https://kulturforschung.ch/storage/publikationen/innovation-durch-kultur/regionsprofil-arosa-schanfigg.pdf",
-      "sourceType": "regional_research_pdf",
-      "publishedAt": "circa 2011",
-      "retrievedAt": "2026-12-01T15:40:00Z",
-      "discoveryStatus": "discovered",
-      "notes": "Historical research about second homes, hotel decline and holiday apartment rentals; contextual only."
-    },
-    {
       "sourceId": "src-tsch-hls-history",
       "localityId": "tschiertschen",
       "sourceFamily": "public_documents_and_maps",
@@ -189,76 +163,6 @@
       "notes": "Directory index showed 32 current results. Only matches to the 2015/16 historical candidates were selectively extracted as corroboration; it is not used as the historical property discovery seed."
     },
     {
-      "sourceId": "src-tsch-manual-porta-fnxxii-086",
-      "localityId": "tschiertschen",
-      "sourceFamily": "museum_and_photo_archives",
-      "title": "FN XXII/086 Hotel/Pension Brüesch with surroundings",
-      "url": "https://portacultura.gr.ch/records/f37a79ac1f33470192fbd3bedf8da920",
-      "dateRange": "ca. 1953",
-      "sourceType": "public_source",
-      "discoveryStatus": "metadata_captured",
-      "retrievedAt": "2026-12-01T17:01:51.442Z",
-      "status": "metadata_only",
-      "rightsStatus": "metadata_only; Copyright Staatsarchiv GR",
-      "notes": "Josef Schmidli glass negative; hotel/pension with church tower and neighbouring buildings. Free to view; reproduction copyright reserved."
-    },
-    {
-      "sourceId": "src-tsch-manual-porta-fnxxii-052",
-      "localityId": "tschiertschen",
-      "sourceFamily": "museum_and_photo_archives",
-      "title": "FN XXII/052 Pension Brüesch Stübli (now Hotel Gürgaletsch)",
-      "url": "https://portacultura.gr.ch/records/365da959f7f744cdac4df681b2f557d8",
-      "dateRange": "ca. 1953",
-      "sourceType": "public_source",
-      "discoveryStatus": "metadata_captured",
-      "retrievedAt": "2026-12-01T17:01:51.442Z",
-      "status": "metadata_only",
-      "rightsStatus": "metadata_only; Copyright Staatsarchiv GR",
-      "notes": "Josef Schmidli photograph of the Stübli. Free to view; reproduction copyright reserved."
-    },
-    {
-      "sourceId": "src-tsch-manual-porta-fnxxii-050",
-      "localityId": "tschiertschen",
-      "sourceFamily": "museum_and_photo_archives",
-      "title": "FN XXII/050 Pension Brüesch hall",
-      "url": "https://portacultura.gr.ch/records/f7ae7acca7464313a8f3a39ab72e5997",
-      "dateRange": "ca. 1953",
-      "sourceType": "public_source",
-      "discoveryStatus": "metadata_captured",
-      "retrievedAt": "2026-12-01T17:01:51.442Z",
-      "status": "metadata_only",
-      "rightsStatus": "metadata_only; Copyright Staatsarchiv GR",
-      "notes": "Josef Schmidli photograph of the hall with set tables. Free to view; reproduction copyright reserved."
-    },
-    {
-      "sourceId": "src-tsch-manual-porta-fnxxii-053",
-      "localityId": "tschiertschen",
-      "sourceFamily": "museum_and_photo_archives",
-      "title": "FN XXII/053 Pension Brüesch hall",
-      "url": "https://portacultura.gr.ch/records/ba0a297de5e94a389a1cd1fa4f2a1dfd",
-      "dateRange": "ca. 1953",
-      "sourceType": "public_source",
-      "discoveryStatus": "metadata_captured",
-      "retrievedAt": "2026-12-01T17:01:51.442Z",
-      "status": "metadata_only",
-      "rightsStatus": "metadata_only; Copyright Staatsarchiv GR",
-      "notes": "Josef Schmidli glass negative of the Pension Brüesch hall. Free to view; reproduction copyright reserved."
-    },
-    {
-      "sourceId": "src-tsch-manual-porta-fnxxii-057",
-      "localityId": "tschiertschen",
-      "sourceFamily": "museum_and_photo_archives",
-      "title": "FN XXII/057 Pension Brüesch extension, valley side",
-      "url": "https://portacultura.gr.ch/records/657dd18a28b1447b9364cb7888876ca8",
-      "dateRange": "ca. 1953",
-      "sourceType": "public_source",
-      "discoveryStatus": "metadata_captured",
-      "retrievedAt": "2026-12-01T17:01:51.442Z",
-      "status": "metadata_only",
-      "rightsStatus": "metadata_only; Copyright Staatsarchiv GR",
-      "notes": "Josef Schmidli glass negative showing the valley-side extension and mountain view. Free to view; reproduction copyright reserved."
-    },
-    {
       "sourceId": "src-tsch-porta-frxxiv-047",
       "localityId": "tschiertschen",
       "sourceFamily": "museum_and_photo_archives",
@@ -271,48 +175,6 @@
       "status": "metadata_only",
       "rightsStatus": "Free to view; use rights marked internal",
       "notes": "Undated aerial/half-total photograph of western village, 65 × 65 cm. Copyright Meliorations- und Vermessungsamt Graubünden."
-    },
-    {
-      "sourceId": "src-tsch-eperiodica-gudasptiz-1924",
-      "localityId": "tschiertschen",
-      "sourceFamily": "historical_geography_and_topography",
-      "title": "Von der Güdaspitz und anderem von Tschiertschen",
-      "url": "https://www.e-periodica.ch/cntmng?pid=ngg-002%3A1924%3A64%3A%3A464#page=2",
-      "dateRange": "1924",
-      "sourceType": "public_source",
-      "discoveryStatus": "metadata_captured",
-      "retrievedAt": "2026-12-01T17:07:45.391Z",
-      "status": "metadata_only",
-      "rightsStatus": "Metadata and brief summary only; publication copyright/access terms pending",
-      "notes": "Article by Prof. Dr. Chr. Tarnuzzer describing the Güdaspitz and surrounding alpine landscape above Tschiertschen; includes topographic, natural-history and walking-route context."
-    },
-    {
-      "sourceId": "src-tsch-eperiodica-tschiertschen-valzeina-1983",
-      "localityId": "tschiertschen",
-      "sourceFamily": "historical_demography_and_social_history",
-      "title": "Tschiertschen und Valzeina — marriage patterns and social networks",
-      "url": "https://www.e-periodica.ch/cntmng?pid=jgb-003%3A1983%3A55%3A%3A695#page=12",
-      "dateRange": "1983",
-      "sourceType": "public_source",
-      "discoveryStatus": "metadata_captured",
-      "retrievedAt": "2026-12-01T17:07:45.391Z",
-      "status": "metadata_only",
-      "rightsStatus": "Metadata and brief summary only; publication copyright/access terms pending",
-      "notes": "Scholarly social-history article compares marriage patterns 1850–1970, local endogamy and social ties across the Plessur; discusses alpine seasonal contacts and funerary customs."
-    },
-    {
-      "sourceId": "src-tsch-eperiodica-hadrian-aureus-1941",
-      "localityId": "tschiertschen",
-      "sourceFamily": "archaeology_and_historical_findings",
-      "title": "Roman aureus of Hadrian found below Tschiertschen cemetery",
-      "url": "https://www.e-periodica.ch/cntmng?pid=jas-002%3A1940%3A32%3A%3A338#page=38",
-      "dateRange": "1941",
-      "sourceType": "public_source",
-      "discoveryStatus": "metadata_captured",
-      "retrievedAt": "2026-12-01T17:07:45.391Z",
-      "status": "metadata_only",
-      "rightsStatus": "Metadata and brief summary only; publication copyright/access terms pending",
-      "notes": "Archaeological note reports a Hadrian aureus discovered in a field below the cemetery at Tschiertschen; cites the 1939 annual report of the Historical-Antiquarian Society of Graubünden."
     },
     {
       "sourceId": "src-tsch-archive-church-registers",
@@ -343,20 +205,6 @@
       "notes": "Dataset has more than 1.29 million rows and a 152.2 MB CSV; Open-by licence with attribution. Full CSV intentionally not downloaded; only Tschiertschen rows should be extracted."
     },
     {
-      "sourceId": "src-tsch-archive-swisstopo-maps",
-      "localityId": "tschiertschen",
-      "sourceFamily": "historical_cartography",
-      "title": "swisstopo historical map collections",
-      "url": "https://www.swisstopo.admin.ch/en/historical-maps",
-      "dateRange": "1845–present",
-      "sourceType": "public_source",
-      "discoveryStatus": "metadata_captured",
-      "retrievedAt": "2026-12-01T17:18:40.727Z",
-      "status": "metadata_only",
-      "rightsStatus": "Public catalogue metadata; full document/image access and rights review pending",
-      "notes": "Official map archive includes Dufour maps 1845–1865, Siegfried maps 1870–1949 and old National Maps from 1938/1952 onward; georeferenced historical editions support landscape-change research."
-    },
-    {
       "sourceId": "src-tsch-archive-merger-2024",
       "localityId": "tschiertschen",
       "sourceFamily": "municipal_reorganization",
@@ -383,18 +231,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-138b25cc924f363c",
-      "localityId": "tschiertschen",
-      "name": "Graubünden audiovisual portal locality results",
-      "canonicalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kbg/online/av-portal/Seiten/av-portal.aspx?tag=tschiertschen",
-      "canonicalDomain": "www.gr.ch",
-      "sourceFamily": "local_associations_and_directories",
-      "firstSeenAt": "2026-12-01T17:33:10.156Z",
-      "lastCheckedAt": "2026-12-01T17:33:10.156Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-tsch-porta-municipal-doc-20c",
       "localityId": "tschiertschen",
       "name": "A I/20b 122 — Tschiertschen (20th century dossier)",
@@ -406,19 +242,6 @@
       "rightsStatus": "Free to view; 0-year protection; reproduction rights not specified, original not copied.",
       "status": "metadata_only",
       "notes": "State Archive dossier A I/20b 122, category Urkunde, paper, Altbestand; freely viewable, 0-year protection; original held at Staatsarchiv Graubünden."
-    },
-    {
-      "sourceId": "src-tsch-porta-zeznas-aerial",
-      "localityId": "tschiertschen",
-      "name": "FR XXIV/053 — Tschiertschen (Zeznas), aerial photograph / half-total view",
-      "canonicalUrl": "https://portacultura.gr.ch/api/records/e519c7a2a6a048389d2e50ff5f8b66e9/export/",
-      "canonicalDomain": "portacultura.gr.ch",
-      "sourceFamily": "museum_and_photo_archives",
-      "firstSeenAt": "2026-12-01T17:39:05.194Z",
-      "lastCheckedAt": "2026-12-01T17:39:05.194Z",
-      "rightsStatus": "Copyright Meliorations- und Vermessungsamt GR; protection period expired 1991; reproduction restrictions apply; image not copied.",
-      "status": "metadata_only",
-      "notes": "Black-and-white aerial photograph of Tschiertschen (Zeznas), format 40×70 cm; provenance Meliorations- und Vermessungsamt; category photography; freely viewable; 30-year protection ended 02.01.1991."
     },
     {
       "sourceId": "src-tsch-friiischtailer-history",
@@ -581,78 +404,6 @@
       "lastCheckedAt": "2026-12-01T21:52:24.371Z",
       "rightsStatus": "pending",
       "status": "captured_text"
-    },
-    {
-      "sourceId": "src-2a59f58a244a8876",
-      "localityId": "tschiertschen",
-      "name": "Wikimedia Commons media search: Tschiertschen",
-      "canonicalUrl": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Tschiertschen%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
-      "canonicalDomain": "commons.wikimedia.org",
-      "sourceFamily": "commons_image_discovery",
-      "firstSeenAt": "2026-12-01T21:53:01.973Z",
-      "lastCheckedAt": "2026-12-01T21:53:01.973Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-d49124dd1f33dcca",
-      "localityId": "tschiertschen",
-      "name": "Wikipedia search: Tschiertschen",
-      "canonicalUrl": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Tschiertschen%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json",
-      "canonicalDomain": "de.wikipedia.org",
-      "sourceFamily": "wikipedia_discovery",
-      "firstSeenAt": "2026-12-01T21:53:34.873Z",
-      "lastCheckedAt": "2026-12-01T21:53:34.873Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d69df3e842a29f06",
-      "localityId": "tschiertschen",
-      "name": "Wikidata entity search: Tschiertschen",
-      "canonicalUrl": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tschiertschen%20Graub%C3%BCnden%20history&language=de&limit=20&format=json",
-      "canonicalDomain": "www.wikidata.org",
-      "sourceFamily": "wikidata_discovery",
-      "firstSeenAt": "2026-12-01T21:54:06.181Z",
-      "lastCheckedAt": "2026-12-01T21:54:06.181Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-d0bf6ec82db79b6f",
-      "localityId": "tschiertschen",
-      "name": "Internet Archive catalogue search: Tschiertschen",
-      "canonicalUrl": "https://archive.org/advancedsearch.php?q=title%3A%22Tschiertschen%22%20OR%20description%3A%22Tschiertschen%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=mediatype&rows=25&page=1&output=json",
-      "canonicalDomain": "archive.org",
-      "sourceFamily": "internet_archive_discovery",
-      "firstSeenAt": "2026-12-01T21:56:06.687Z",
-      "lastCheckedAt": "2026-12-01T21:56:06.687Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-33e89cc6c528b753",
-      "localityId": "tschiertschen",
-      "name": "OpenAlex research catalogue search: Tschiertschen",
-      "canonicalUrl": "https://api.openalex.org/works?search=Tschiertschen%20Graub%C3%BCnden%20history&per-page=20",
-      "canonicalDomain": "api.openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-01T21:57:09.676Z",
-      "lastCheckedAt": "2026-12-01T21:57:09.676Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-8ccd94ff39507a9b",
-      "localityId": "tschiertschen",
-      "name": "Canton Graubünden open-data catalogue search: Tschiertschen",
-      "canonicalUrl": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Tschiertschen&limit=20&offset=0",
-      "canonicalDomain": "data.gr.ch",
-      "sourceFamily": "graubunden_open_data_discovery",
-      "firstSeenAt": "2026-12-01T22:02:50.222Z",
-      "lastCheckedAt": "2026-12-01T22:02:50.222Z",
-      "rightsStatus": "pending",
-      "status": "metadata_only"
     },
     {
       "sourceId": "src-7699ea06a792c8dc",
@@ -847,42 +598,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-440053ae317bf3d5",
-      "localityId": "tschiertschen",
-      "name": "Research catalogue: Wissenschaftsgeschichte und Geschichte des Wissens im Dialog - Connecting Science and Knowledge: Schauplätze der Forschung - Scenes of Research",
-      "canonicalUrl": "https://openalex.org/W2496892551",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-01T22:31:02.478Z",
-      "lastCheckedAt": "2026-12-01T22:31:02.478Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-849c04d47fe053a8",
-      "localityId": "tschiertschen",
-      "name": "Jahresrechnung Skiliftanlagen Tschiertschen AG Tschiertschen : Skiliftanlagen Tschiertschen AG Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 703 ( Bei der B",
-      "canonicalUrl": "https://swisscollections.ch/Record/991002995259705501?sid=268671512",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-01T22:34:47.775Z",
-      "lastCheckedAt": "2026-12-01T22:34:47.775Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-4100f4595c16660a",
-      "localityId": "tschiertschen",
-      "name": "Stiftungsurkunde der &quot;ewigen Mess&quot; zu Tschiertschen vom Jahre 1488 1899 [Erscheinungsort nicht ermittelbar]",
-      "canonicalUrl": "https://swisscollections.ch/Record/991103690689705501?sid=268671512",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-01T22:35:57.572Z",
-      "lastCheckedAt": "2026-12-01T22:35:57.572Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-7e143941480ac832",
       "localityId": "tschiertschen",
       "name": "Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:10 500 und 1:14 000 ; ",
@@ -928,18 +643,6 @@
       "firstSeenAt": "2026-12-01T22:41:06.474Z",
       "lastCheckedAt": "2026-12-01T22:41:06.474Z",
       "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-99bb3b5e57bd8532",
-      "localityId": "tschiertschen",
-      "name": "Vom Scan zum BIM-Modell: Hotel Belvedere, Grindelwald Neun Geschosse, ein komplexer Bestand, eine verlässliche Planungsgrundlage: Die HMQ AG hat das Hotel Belve",
-      "canonicalUrl": "https://gebaeudeaufnahme.ch/news/696/scan-zum-bim-modell-hotel-belvedere-grindelwald.html",
-      "canonicalDomain": "gebaeudeaufnahme.ch",
-      "sourceFamily": "built_heritage_history",
-      "firstSeenAt": "2026-12-01T22:41:49.872Z",
-      "lastCheckedAt": "2026-12-01T22:41:49.872Z",
-      "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
       "status": "captured_text"
     },
     {
@@ -1063,78 +766,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-27c0d0ad512d9afd",
-      "localityId": "tschiertschen",
-      "name": "V&amp;R unipress eBooks",
-      "canonicalUrl": "https://openalex.org/sources/S4306464261",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-02T00:48:37.872Z",
-      "lastCheckedAt": "2026-12-02T00:48:37.872Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-15661495d380f83f",
-      "localityId": "tschiertschen",
-      "name": "Wissenschaftsgeschichte und Geschichte des Wissens im Dialog - Connecting Science and Knowledge: Schauplätze der Forschung - Scenes of Research",
-      "canonicalUrl": "https://openalex.org/works/W2496892551",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-02T00:49:16.871Z",
-      "lastCheckedAt": "2026-12-02T00:49:16.871Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-98f80a95e1c5849a",
-      "localityId": "tschiertschen",
-      "name": "Simona Boscani Leoni",
-      "canonicalUrl": "https://openalex.org/authors/A5021597549",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-02T00:50:00.579Z",
-      "lastCheckedAt": "2026-12-02T00:50:00.579Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-a1fb8b2d4d8dd6a6",
-      "localityId": "tschiertschen",
-      "name": "knowledge collection",
-      "canonicalUrl": "https://openalex.org/keywords/knowledge-collection",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-02T00:51:00.078Z",
-      "lastCheckedAt": "2026-12-02T00:51:00.078Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-e59132059c303196",
-      "localityId": "tschiertschen",
-      "name": "history of research",
-      "canonicalUrl": "https://openalex.org/keywords/research-history",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-02T00:51:45.182Z",
-      "lastCheckedAt": "2026-12-02T00:51:45.182Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-4c0a547b652ba320",
-      "localityId": "tschiertschen",
-      "name": "Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde",
-      "canonicalUrl": "https://swisscollections.ch/Record/991031289979705501/HierarchyTree?recordID=991031289979705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:00:57.676Z",
-      "lastCheckedAt": "2026-12-02T01:00:57.676Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-7ab761a406909bee",
       "localityId": "tschiertschen",
       "name": "1852 : Georg Jenatsch (1852)",
@@ -1195,18 +826,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-403163dac8d78a90",
-      "localityId": "tschiertschen",
-      "name": "1881 : Die Herrschaft St. Jörgenberg im grauen Bund / von Prof. Muoth (1881)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991004965769705501/HierarchyTree?recordID=991004965769705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:05:38.672Z",
-      "lastCheckedAt": "2026-12-02T01:05:38.672Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-e1ce4fa432f387a9",
       "localityId": "tschiertschen",
       "name": "1881 : Eine Erinnerung am Prof. G[ottfried] L[udwig] Theobald (1881)",
@@ -1215,18 +834,6 @@
       "sourceFamily": "swisscollections_bibliographic_discovery",
       "firstSeenAt": "2026-12-02T01:06:43.477Z",
       "lastCheckedAt": "2026-12-02T01:06:43.477Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-910a2e9e7b742c66",
-      "localityId": "tschiertschen",
-      "name": "1897 : Aus alten Besatzungsprotokollen der Gerichtsgemeinde Ilanz-Grub (1773-1786) / mitgeteilt von...",
-      "canonicalUrl": "https://swisscollections.ch/Record/991090972509705501/HierarchyTree?recordID=991090972509705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:07:22.471Z",
-      "lastCheckedAt": "2026-12-02T01:07:22.471Z",
       "rightsStatus": "pending",
       "status": "captured_text"
     },
@@ -1291,138 +898,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-cfd59d20625565a6",
-      "localityId": "tschiertschen",
-      "name": "Geologische Karte der Schweiz",
-      "canonicalUrl": "https://swisscollections.ch/Record/991132775289705501/HierarchyTree?recordID=991132775289705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:18:52.471Z",
-      "lastCheckedAt": "2026-12-02T01:18:52.471Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d75a8b05f5d35d6b",
-      "localityId": "tschiertschen",
-      "name": "0 : Übersicht der Geologischen Karte der Schweiz 1:100 000 (Dufourkarte) und der Geologischen Spezia...",
-      "canonicalUrl": "https://swisscollections.ch/Record/991044739819705501/HierarchyTree?recordID=991044739819705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:19:35.681Z",
-      "lastCheckedAt": "2026-12-02T01:19:35.681Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-bd6a50ec74874fa5",
-      "localityId": "tschiertschen",
-      "name": "[No. 1] : Karte vom Canton Basel / entworfen von Andreas Kündig im Verlag von C. Detloff in Basel ;...",
-      "canonicalUrl": "https://swisscollections.ch/Record/991088616229705501/HierarchyTree?recordID=991088616229705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:20:17.771Z",
-      "lastCheckedAt": "2026-12-02T01:20:17.771Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-65d304e519936691",
-      "localityId": "tschiertschen",
-      "name": "[No. 2] : Geologische Karte der Umgebung von Brugg (Aargau) / von C. Moesch (1867)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991131115519705501/HierarchyTree?recordID=991131115519705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:21:00.971Z",
-      "lastCheckedAt": "2026-12-02T01:21:00.971Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-f9f360625ac6eef0",
-      "localityId": "tschiertschen",
-      "name": "[No. 5] : Geologische Karte des Sentis / aufgenommen von Arnold Escher von der Linth in den Jahren 1...",
-      "canonicalUrl": "https://swisscollections.ch/Record/991046630329705501/HierarchyTree?recordID=991046630329705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:21:48.082Z",
-      "lastCheckedAt": "2026-12-02T01:21:48.082Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-09f68cf5a1c0bbf0",
-      "localityId": "tschiertschen",
-      "name": "[No. 6a] : Geognostische Karte des Sanct Gotthard / aufgenommen in den Jahren 1864, 1865, 1866 u. 18...",
-      "canonicalUrl": "https://swisscollections.ch/Record/991023280599705501/HierarchyTree?recordID=991023280599705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:22:34.977Z",
-      "lastCheckedAt": "2026-12-02T01:22:34.977Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-2ac816424f12784b",
-      "localityId": "tschiertschen",
-      "name": "[No. 7] : Carte géologique de la partie sud des Alpes Vaudoises et des portions limitrophes du Valai...",
-      "canonicalUrl": "https://swisscollections.ch/Record/991119178009705501/HierarchyTree?recordID=991119178009705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:23:20.275Z",
-      "lastCheckedAt": "2026-12-02T01:23:20.275Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-8d3921b196b9919f",
-      "localityId": "tschiertschen",
-      "name": "7 : Erläuterungen zur geologischen Karte des Blauenberges bei Basel in 1:25, 000 / Edouard Greppin (...",
-      "canonicalUrl": "https://swisscollections.ch/Record/991155944729705501/HierarchyTree?recordID=991155944729705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:24:07.972Z",
-      "lastCheckedAt": "2026-12-02T01:24:07.972Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-aa9ed6ec0f44812a",
-      "localityId": "tschiertschen",
-      "name": "Nr. 10, 1889 : Geologische Excursionskarte der Umgebungen von Bern / bearbeitet von Fr. Jenny, A. Ba...",
-      "canonicalUrl": "https://swisscollections.ch/Record/991086953359705501/HierarchyTree?recordID=991086953359705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:24:50.975Z",
-      "lastCheckedAt": "2026-12-02T01:24:50.975Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-fb29cdb9542d752f",
-      "localityId": "tschiertschen",
-      "name": "No. 17 : Geologische Karte des Diorit-Gebietes von Disentis bis Brigels / Leo Wehrli ; Schweiz. Geol...",
-      "canonicalUrl": "https://swisscollections.ch/Record/991076428289705501/HierarchyTree?recordID=991076428289705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:25:38.077Z",
-      "lastCheckedAt": "2026-12-02T01:25:38.077Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b380502e0765c701",
-      "localityId": "tschiertschen",
-      "name": "[No. 18] : Geologische Karte des Calanda / aufgenommen 1893 1894 von Chr. Piperoff ; westlich der Ta...",
-      "canonicalUrl": "https://swisscollections.ch/Record/991028434129705501/HierarchyTree?recordID=991028434129705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:26:25.273Z",
-      "lastCheckedAt": "2026-12-02T01:26:25.273Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-98f92c8229a09d2d",
       "localityId": "tschiertschen",
       "name": "Bl. 1034, Ed. 2010 : Kreuzlingen (2010)",
@@ -1481,18 +956,6 @@
       "lastCheckedAt": "2026-12-02T01:37:07.982Z",
       "rightsStatus": "pending",
       "status": "captured_text"
-    },
-    {
-      "sourceId": "src-1841d3b5e231607b",
-      "localityId": "tschiertschen",
-      "name": "Referenzblatt 3D",
-      "canonicalUrl": "https://gebaeudeaufnahme.ch/media/uploads/news/696/documents/grindelwald-hotel-belvedere-referenzblatt-3d-hmq.pdf",
-      "canonicalDomain": "gebaeudeaufnahme.ch",
-      "sourceFamily": "built_heritage_history",
-      "firstSeenAt": "2026-12-02T01:37:54.080Z",
-      "lastCheckedAt": "2026-12-02T01:37:54.080Z",
-      "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
-      "status": "manual_review"
     },
     {
       "sourceId": "src-225b3ca253f49b89",
@@ -1579,18 +1042,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-6bea6d71d1f67190",
-      "localityId": "tschiertschen",
-      "name": "Vor bald 100 Jahren : wie sich der Automobildienst PTT bemühte, den Winter-Postautomobilbetrieb in den Griff zu bekommen : vom Pferdepostschlitten zum komfortab",
-      "canonicalUrl": "https://www.e-periodica.ch/view/sag-001/2014/0/88",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "periodical_archives",
-      "firstSeenAt": "2026-12-02T07:13:41.927Z",
-      "lastCheckedAt": "2026-12-02T07:13:41.927Z",
-      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-3eb9836536806ed0",
       "localityId": "tschiertschen",
       "name": "Tourismus in Tschiertschen im 20. Jahrhun­dert. Chur 2003. Dröge, Franz, und Thomas Krämer- Badoni. Die",
@@ -1636,18 +1087,6 @@
       "firstSeenAt": "2026-12-02T10:45:58.814Z",
       "lastCheckedAt": "2026-12-02T10:45:58.814Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-449cef60a74f538e",
-      "localityId": "tschiertschen",
-      "name": "1899 : Stiftungsurkunde der \"ewigen Mess\" zu Tschiertschen vom Jahre 1488 (1899)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991103690689705501/HierarchyTree?recordID=991103690689705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T10:47:08.505Z",
-      "lastCheckedAt": "2026-12-02T10:47:08.505Z",
-      "rightsStatus": "pending",
       "status": "captured_text"
     },
     {

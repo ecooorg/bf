@@ -25,18 +25,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-052991dfd7b3dcda",
-      "localityId": "praden",
-      "name": "Graubünden audiovisual portal",
-      "canonicalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kbg/online/av-portal/Seiten/av-portal.aspx",
-      "canonicalDomain": "www.gr.ch",
-      "sourceFamily": "local_associations_and_directories",
-      "firstSeenAt": "2026-12-01T21:24:14.893Z",
-      "lastCheckedAt": "2026-12-01T21:24:14.893Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-091fc5f292a8b4aa",
       "localityId": "praden",
       "name": "Former municipal history / merger page",
@@ -58,78 +46,6 @@
       "firstSeenAt": "2026-12-01T21:26:03.623Z",
       "lastCheckedAt": "2026-12-01T21:26:03.623Z",
       "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-981b23839d65428f",
-      "localityId": "praden",
-      "name": "State Archive historical Gemeinde/circle registers",
-      "canonicalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/digitalisiertebestaende/Seiten/default.aspx",
-      "canonicalDomain": "www.gr.ch",
-      "sourceFamily": "public_documents_and_maps",
-      "firstSeenAt": "2026-12-01T21:26:30.017Z",
-      "lastCheckedAt": "2026-12-01T21:26:30.017Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-050ae6ba3b6e18fc",
-      "localityId": "praden",
-      "name": "Wikipedia search: Praden",
-      "canonicalUrl": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Praden%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json",
-      "canonicalDomain": "de.wikipedia.org",
-      "sourceFamily": "wikipedia_discovery",
-      "firstSeenAt": "2026-12-01T21:30:21.663Z",
-      "lastCheckedAt": "2026-12-01T21:30:21.663Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-a334c041751fb2b2",
-      "localityId": "praden",
-      "name": "Wikimedia Commons media search: Praden",
-      "canonicalUrl": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Praden%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
-      "canonicalDomain": "commons.wikimedia.org",
-      "sourceFamily": "commons_image_discovery",
-      "firstSeenAt": "2026-12-01T21:34:15.926Z",
-      "lastCheckedAt": "2026-12-01T21:34:15.926Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-1670dec4cf602ce9",
-      "localityId": "praden",
-      "name": "Wikidata entity search: Praden",
-      "canonicalUrl": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Praden%20Graub%C3%BCnden%20history&language=de&limit=20&format=json",
-      "canonicalDomain": "www.wikidata.org",
-      "sourceFamily": "wikidata_discovery",
-      "firstSeenAt": "2026-12-01T21:38:11.132Z",
-      "lastCheckedAt": "2026-12-01T21:38:11.132Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-778493ab9be4651b",
-      "localityId": "praden",
-      "name": "Internet Archive catalogue search: Praden",
-      "canonicalUrl": "https://archive.org/advancedsearch.php?q=title%3A%22Praden%22%20OR%20description%3A%22Praden%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=mediatype&rows=25&page=1&output=json",
-      "canonicalDomain": "archive.org",
-      "sourceFamily": "internet_archive_discovery",
-      "firstSeenAt": "2026-12-01T21:39:03.777Z",
-      "lastCheckedAt": "2026-12-01T21:39:03.777Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-360b12829da44ec5",
-      "localityId": "praden",
-      "name": "OpenAlex research catalogue search: Praden",
-      "canonicalUrl": "https://api.openalex.org/works?search=Praden%20Graub%C3%BCnden%20history&per-page=20",
-      "canonicalDomain": "api.openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-01T21:39:57.487Z",
-      "lastCheckedAt": "2026-12-01T21:39:57.487Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
     {
@@ -167,18 +83,6 @@
       "lastCheckedAt": "2026-12-01T21:45:55.372Z",
       "rightsStatus": "pending",
       "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-95d6949fccd68e5e",
-      "localityId": "praden",
-      "name": "Geschichte",
-      "canonicalUrl": "https://pro-tschiertschen-praden.ch/kulturverein-pro-tschiertschen-praden/geschichte-von-pro-tschiertschen-praden",
-      "canonicalDomain": "pro-tschiertschen-praden.ch",
-      "sourceFamily": "local_associations_and_directories",
-      "firstSeenAt": "2026-12-01T21:46:29.376Z",
-      "lastCheckedAt": "2026-12-01T21:46:29.376Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
     },
     {
       "sourceId": "src-9ff72cba85e5d703",
@@ -263,18 +167,6 @@
       "lastCheckedAt": "2026-12-01T21:51:57.691Z",
       "rightsStatus": "pending",
       "status": "captured_text"
-    },
-    {
-      "sourceId": "src-ac044bc6f5690dbe",
-      "localityId": "praden",
-      "name": "Canton Graubünden open-data catalogue search: Praden",
-      "canonicalUrl": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Praden&limit=20&offset=0",
-      "canonicalDomain": "data.gr.ch",
-      "sourceFamily": "graubunden_open_data_discovery",
-      "firstSeenAt": "2026-12-01T21:53:42.279Z",
-      "lastCheckedAt": "2026-12-01T21:53:42.279Z",
-      "rightsStatus": "pending",
-      "status": "metadata_only"
     },
     {
       "sourceId": "src-6ad4ccf7f5b1d36e",
@@ -417,18 +309,6 @@
       "sourceFamily": "internet_archive_discovery",
       "firstSeenAt": "2026-12-01T22:14:25.281Z",
       "lastCheckedAt": "2026-12-01T22:14:25.281Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-43da34398af7c8cc",
-      "localityId": "praden",
-      "name": "Research catalogue: Temperatur und Wasserqualität der Plessur, des Tiejer Bachs und der Landquart bei Klosters/Äuja (Kt. Graubünden): Daten und Interpretation",
-      "canonicalUrl": "https://openalex.org/W7233652932",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-01T22:14:58.176Z",
-      "lastCheckedAt": "2026-12-01T22:14:58.176Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -1057,18 +937,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-172a4c736d4b1fac",
-      "localityId": "praden",
-      "name": "Swiss Federal Institute for Forest, Snow and Landscape Research,",
-      "canonicalUrl": "https://openalex.org/funders/F4320329132",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-02T00:44:29.474Z",
-      "lastCheckedAt": "2026-12-02T00:44:29.474Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-6ebbe8533ac0663c",
       "localityId": "praden",
       "name": "Pro Tschiertschen-Praden Mitteilungen 18/2020",
@@ -1246,174 +1114,6 @@
       "firstSeenAt": "2026-12-02T00:56:59.871Z",
       "lastCheckedAt": "2026-12-02T00:56:59.871Z",
       "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-3e48afccf2494896",
-      "localityId": "praden",
-      "name": "Bl. 1012, Ed. 2016 : Singen (2016)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991056287699705501/HierarchyTree?recordID=991056287699705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T00:57:51.272Z",
-      "lastCheckedAt": "2026-12-02T00:57:51.272Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-79a9c2352dae69c5",
-      "localityId": "praden",
-      "name": "Bl. 1031 : Neunkirch (1955-2017)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991173165020805501/HierarchyTree?recordID=991173165020805501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T00:58:28.878Z",
-      "lastCheckedAt": "2026-12-02T00:58:28.878Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b79f6329372e1ac6",
-      "localityId": "praden",
-      "name": "Bl. 1031, Ed. 2008 : Neunkirch (2008)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991108127349705501/HierarchyTree?recordID=991108127349705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:05:49.071Z",
-      "lastCheckedAt": "2026-12-02T01:05:49.071Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-3f40f4901912269a",
-      "localityId": "praden",
-      "name": "Bl. 1031, Ed. 2014 : Neunkirch (2014)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991139155519705501/HierarchyTree?recordID=991139155519705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:06:53.972Z",
-      "lastCheckedAt": "2026-12-02T01:06:53.972Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-cb6c34a9a6353c92",
-      "localityId": "praden",
-      "name": "Bl. 1031, Ed. 2017 : Neunkirch (2017)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991107035149705501/HierarchyTree?recordID=991107035149705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:07:32.179Z",
-      "lastCheckedAt": "2026-12-02T01:07:32.179Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-14275b1a35e396bb",
-      "localityId": "praden",
-      "name": "Blatt 1031, Ed 2021 : Neunkirch (2021)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991170716241005501/HierarchyTree?recordID=991170716241005501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:08:12.275Z",
-      "lastCheckedAt": "2026-12-02T01:08:12.275Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-eb76958dc491dfbb",
-      "localityId": "praden",
-      "name": "Bl. 1032 : Diessenhofen (1957-2016)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991173040462505501/HierarchyTree?recordID=991173040462505501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:09:11.971Z",
-      "lastCheckedAt": "2026-12-02T01:09:11.971Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-02d0df1b2c488c43",
-      "localityId": "praden",
-      "name": "Bl. 1032, Ed. 2010 : Diessenhofen (2010)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991104403029705501/HierarchyTree?recordID=991104403029705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:15:43.973Z",
-      "lastCheckedAt": "2026-12-02T01:15:43.973Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-85db75afa763125a",
-      "localityId": "praden",
-      "name": "Bl. 1032, Ed. 2016 : Diessenhofen (2016)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991138636229705501/HierarchyTree?recordID=991138636229705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:16:55.879Z",
-      "lastCheckedAt": "2026-12-02T01:16:55.879Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-5d1b9b84b0c357ca",
-      "localityId": "praden",
-      "name": "Blatt 1032, Ed 2021 : Diessenhofen (2021)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991170716239105501/HierarchyTree?recordID=991170716239105501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:17:37.374Z",
-      "lastCheckedAt": "2026-12-02T01:17:37.374Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-33e459197aaf9445",
-      "localityId": "praden",
-      "name": "Bl. 1033, Ed. 2010 : Steckborn (2010)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991112394739705501/HierarchyTree?recordID=991112394739705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T01:24:21.174Z",
-      "lastCheckedAt": "2026-12-02T01:24:21.174Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b6145b70032a1333",
-      "localityId": "praden",
-      "name": "Das Bündner Dorf und sein Mythos : zum Wandel von Idealen zwischen Heimatschutz, Tourismus und Massenmedien",
-      "canonicalUrl": "https://www.e-periodica.ch/view/bmb-002/2017/0/185",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:32:19.774Z",
-      "lastCheckedAt": "2026-12-02T06:32:19.774Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-65765a2d2bff3b83",
-      "localityId": "praden",
-      "name": "Bibliographie der Schweizergeschichte",
-      "canonicalUrl": "https://www.e-periodica.ch/view/sfm-002/2007/0/156",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:33:31.578Z",
-      "lastCheckedAt": "2026-12-02T06:33:31.578Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-5ba8a1c569ea8fe4",
-      "localityId": "praden",
-      "name": "Adflata cœlo plena veraci Deo Nec operta fiacri fupparo filentii Irrumpere aude, fed pradenter",
-      "canonicalUrl": "https://www.e-periodica.ch/view/muh-001/1746/1/225",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:41:12.548Z",
-      "lastCheckedAt": "2026-12-02T08:41:12.548Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
     {

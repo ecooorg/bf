@@ -49,114 +49,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-a54b2895f15e346b",
-      "localityId": "chur",
-      "name": "State Archive photo collection finding aids",
-      "canonicalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/fotosammlungen/Seiten/Fotosammlung.aspx",
-      "canonicalDomain": "www.gr.ch",
-      "sourceFamily": "local_associations_and_directories",
-      "firstSeenAt": "2026-12-01T21:25:50.440Z",
-      "lastCheckedAt": "2026-12-01T21:25:50.440Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-981b23839d65428f",
-      "localityId": "chur",
-      "name": "State Archive digitized holdings",
-      "canonicalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/dienstleistungen/bestaende/digitalisiertebestaende/Seiten/default.aspx",
-      "canonicalDomain": "www.gr.ch",
-      "sourceFamily": "public_documents_and_maps",
-      "firstSeenAt": "2026-12-01T21:26:17.791Z",
-      "lastCheckedAt": "2026-12-01T21:26:17.791Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-12cc395c139db803",
-      "localityId": "chur",
-      "name": "State Archive regional archive and cultural links",
-      "canonicalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/ueberuns/links/Seiten/default.aspx",
-      "canonicalDomain": "www.gr.ch",
-      "sourceFamily": "local_associations_and_directories",
-      "firstSeenAt": "2026-12-01T21:27:28.164Z",
-      "lastCheckedAt": "2026-12-01T21:27:28.164Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-052991dfd7b3dcda",
-      "localityId": "chur",
-      "name": "Graubünden audiovisual archive portal",
-      "canonicalUrl": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kbg/online/av-portal/Seiten/av-portal.aspx",
-      "canonicalDomain": "www.gr.ch",
-      "sourceFamily": "local_associations_and_directories",
-      "firstSeenAt": "2026-12-01T21:30:06.032Z",
-      "lastCheckedAt": "2026-12-01T21:30:06.032Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-1b728a47a4c4bb94",
-      "localityId": "chur",
-      "name": "Wikipedia search: Chur",
-      "canonicalUrl": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Chur%20Graub%C3%BCnden%20history&srnamespace=0&srlimit=20&format=json",
-      "canonicalDomain": "de.wikipedia.org",
-      "sourceFamily": "wikipedia_discovery",
-      "firstSeenAt": "2026-12-01T21:33:05.617Z",
-      "lastCheckedAt": "2026-12-01T21:33:05.617Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-66db7417b8eceebe",
-      "localityId": "chur",
-      "name": "Wikimedia Commons media search: Chur",
-      "canonicalUrl": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur%20historical%20photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
-      "canonicalDomain": "commons.wikimedia.org",
-      "sourceFamily": "commons_image_discovery",
-      "firstSeenAt": "2026-12-01T21:37:22.849Z",
-      "lastCheckedAt": "2026-12-01T21:37:22.849Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-83ea2db9a4c210ce",
-      "localityId": "chur",
-      "name": "Wikidata entity search: Chur",
-      "canonicalUrl": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Chur%20Graub%C3%BCnden%20history&language=de&limit=20&format=json",
-      "canonicalDomain": "www.wikidata.org",
-      "sourceFamily": "wikidata_discovery",
-      "firstSeenAt": "2026-12-01T21:38:52.301Z",
-      "lastCheckedAt": "2026-12-01T21:38:52.301Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-58020b6a05ee18fc",
-      "localityId": "chur",
-      "name": "Internet Archive catalogue search: Chur",
-      "canonicalUrl": "https://archive.org/advancedsearch.php?q=title%3A%22Chur%22%20OR%20description%3A%22Chur%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=mediatype&rows=25&page=1&output=json",
-      "canonicalDomain": "archive.org",
-      "sourceFamily": "internet_archive_discovery",
-      "firstSeenAt": "2026-12-01T21:39:45.460Z",
-      "lastCheckedAt": "2026-12-01T21:39:45.460Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-83441d9ec3fa98cb",
-      "localityId": "chur",
-      "name": "OpenAlex research catalogue search: Chur",
-      "canonicalUrl": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20history&per-page=20",
-      "canonicalDomain": "api.openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-01T21:42:05.882Z",
-      "lastCheckedAt": "2026-12-01T21:42:05.882Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-13b85ab2843c8e35",
       "localityId": "chur",
       "name": "Fotoalben",
@@ -505,30 +397,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-ace9c0224cca22da",
-      "localityId": "chur",
-      "name": "Canton Graubünden open-data catalogue search: Chur",
-      "canonicalUrl": "https://data.gr.ch/api/explore/v2.1/catalog/datasets?search=Chur&limit=20&offset=0",
-      "canonicalDomain": "data.gr.ch",
-      "sourceFamily": "graubunden_open_data_discovery",
-      "firstSeenAt": "2026-12-01T22:09:47.691Z",
-      "lastCheckedAt": "2026-12-01T22:09:47.691Z",
-      "rightsStatus": "pending",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-89ae3827497647c9",
-      "localityId": "chur",
-      "name": "Search pagination continuation",
-      "canonicalUrl": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Chur+Graub%C3%BCnden+history&srnamespace=0&srlimit=20&format=json&sroffset=20&continue=-%7C%7C",
-      "canonicalDomain": "de.wikipedia.org",
-      "sourceFamily": "wikipedia_discovery",
-      "firstSeenAt": "2026-12-01T22:10:22.580Z",
-      "lastCheckedAt": "2026-12-01T22:10:22.580Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-e289d9dbfa034198",
       "localityId": "chur",
       "name": "Strassennamen und ihre Geschichte",
@@ -562,18 +430,6 @@
       "firstSeenAt": "2026-12-01T22:19:57.182Z",
       "lastCheckedAt": "2026-12-01T22:19:57.182Z",
       "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-fc7d67b5927ee53c",
-      "localityId": "chur",
-      "name": "Search pagination continuation",
-      "canonicalUrl": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=20&continue=gsroffset%7C%7C",
-      "canonicalDomain": "commons.wikimedia.org",
-      "sourceFamily": "commons_image_discovery",
-      "firstSeenAt": "2026-12-01T22:20:37.275Z",
-      "lastCheckedAt": "2026-12-01T22:20:37.275Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
     {
@@ -1921,30 +1777,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-216f14870404b3a0",
-      "localityId": "chur",
-      "name": "Search pagination continuation",
-      "canonicalUrl": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Chur+Graub%C3%BCnden+history&srnamespace=0&srlimit=20&format=json&sroffset=40&continue=-%7C%7C",
-      "canonicalDomain": "de.wikipedia.org",
-      "sourceFamily": "wikipedia_discovery",
-      "firstSeenAt": "2026-12-02T00:51:35.376Z",
-      "lastCheckedAt": "2026-12-02T00:51:35.376Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-27f271ab93700b39",
-      "localityId": "chur",
-      "name": "Fotos",
-      "canonicalUrl": "https://foto-ch.ch/photos",
-      "canonicalDomain": "foto-ch.ch",
-      "sourceFamily": "historical_photo_catalogue",
-      "firstSeenAt": "2026-12-02T01:00:46.871Z",
-      "lastCheckedAt": "2026-12-02T01:00:46.871Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-8eb91256121de597",
       "localityId": "chur",
       "name": "Stadtarchiv Chur",
@@ -1953,18 +1785,6 @@
       "sourceFamily": "historical_photo_catalogue",
       "firstSeenAt": "2026-12-02T01:01:39.077Z",
       "lastCheckedAt": "2026-12-02T01:01:39.077Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-786650552795f721",
-      "localityId": "chur",
-      "name": "Foto Gross",
-      "canonicalUrl": "https://foto-ch.ch/persons/detail/23203",
-      "canonicalDomain": "foto-ch.ch",
-      "sourceFamily": "historical_photo_catalogue",
-      "firstSeenAt": "2026-12-02T01:02:22.382Z",
-      "lastCheckedAt": "2026-12-02T01:02:22.382Z",
       "rightsStatus": "pending",
       "status": "captured_text"
     },
@@ -1981,78 +1801,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-27ef11d46fab3021",
-      "localityId": "chur",
-      "name": "Original image: File:Sevelen - Old Station SBB (Intro).jpg",
-      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Sevelen_-_Old_Station_SBB_%28Intro%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "canonicalDomain": "upload.wikimedia.org",
-      "sourceFamily": "commons_image_discovery",
-      "firstSeenAt": "2026-12-02T01:06:29.772Z",
-      "lastCheckedAt": "2026-12-02T01:06:29.772Z",
-      "rightsStatus": "CC BY 2.0",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-dca30157e60b1f7a",
-      "localityId": "chur",
-      "name": "Search pagination continuation",
-      "canonicalUrl": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C",
-      "canonicalDomain": "commons.wikimedia.org",
-      "sourceFamily": "commons_image_discovery",
-      "firstSeenAt": "2026-12-02T01:09:35.578Z",
-      "lastCheckedAt": "2026-12-02T01:09:35.578Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-05db46790baa0e98",
-      "localityId": "chur",
-      "name": "Original image: File:California Digital Library (IA missionarchitect00duelrich).pdf",
-      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/California_Digital_Library_%28IA_missionarchitect00duelrich%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "canonicalDomain": "upload.wikimedia.org",
-      "sourceFamily": "commons_image_discovery",
-      "firstSeenAt": "2026-12-02T01:10:17.572Z",
-      "lastCheckedAt": "2026-12-02T01:10:17.572Z",
-      "rightsStatus": "Public domain",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-a41d0b277a4a15ac",
-      "localityId": "chur",
-      "name": "1896 : Mitteilungen über die kirchl. Organisation des Bistums Chur im XV. Jahrhundert (1896)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991053453989705501/HierarchyTree?recordID=991053453989705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "historical_local_history",
-      "firstSeenAt": "2026-12-02T02:37:53.874Z",
-      "lastCheckedAt": "2026-12-02T02:37:53.874Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-1c01384ef8f4f534",
-      "localityId": "chur",
-      "name": "landscape planning,",
-      "canonicalUrl": "https://openalex.org/keywords/landscape-planning",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-02T03:11:55.073Z",
-      "lastCheckedAt": "2026-12-02T03:11:55.073Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-bc0074de27bada01",
-      "localityId": "chur",
-      "name": "urban planning history,",
-      "canonicalUrl": "https://openalex.org/keywords/urban-planning-history",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-02T03:12:47.472Z",
-      "lastCheckedAt": "2026-12-02T03:12:47.472Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-16b2a1867ddd3074",
       "localityId": "chur",
       "name": "Chronos Verlag eBooks",
@@ -2061,78 +1809,6 @@
       "sourceFamily": "openalex_discovery",
       "firstSeenAt": "2026-12-02T03:14:06.371Z",
       "lastCheckedAt": "2026-12-02T03:14:06.371Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-ee5081daaafcc475",
-      "localityId": "chur",
-      "name": "Digital and Traditional Archives Management",
-      "canonicalUrl": "https://openalex.org/topics/T11657",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-02T03:14:56.983Z",
-      "lastCheckedAt": "2026-12-02T03:14:56.983Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-4bef8c258814cc4c",
-      "localityId": "chur",
-      "name": "archival description,",
-      "canonicalUrl": "https://openalex.org/keywords/archival-description",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-02T03:15:46.872Z",
-      "lastCheckedAt": "2026-12-02T03:15:46.872Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-ff31e5f85d670a47",
-      "localityId": "chur",
-      "name": "archival order,",
-      "canonicalUrl": "https://openalex.org/keywords/archival-order",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-02T03:16:36.177Z",
-      "lastCheckedAt": "2026-12-02T03:16:36.177Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-47f0970f753f3d9d",
-      "localityId": "chur",
-      "name": "archival principles,",
-      "canonicalUrl": "https://openalex.org/keywords/archival-principles",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-02T03:17:27.983Z",
-      "lastCheckedAt": "2026-12-02T03:17:27.983Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-01ca6975b7d9198b",
-      "localityId": "chur",
-      "name": "open archives,",
-      "canonicalUrl": "https://openalex.org/keywords/open-archives",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-02T03:18:28.979Z",
-      "lastCheckedAt": "2026-12-02T03:18:28.979Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "metadata_only"
-    },
-    {
-      "sourceId": "src-7bc504fcd3ad1734",
-      "localityId": "chur",
-      "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "canonicalUrl": "https://openalex.org/sources/S4306400562",
-      "canonicalDomain": "openalex.org",
-      "sourceFamily": "openalex_discovery",
-      "firstSeenAt": "2026-12-02T03:19:22.274Z",
-      "lastCheckedAt": "2026-12-02T03:19:22.274Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -2341,18 +2017,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-65e2b333a50afb68",
-      "localityId": "chur",
-      "name": "1899 : Ordnungen und Bräuche eines Ehrs. Handwerks der Tischmacheren in der Stadt Chur (1899)",
-      "canonicalUrl": "https://swisscollections.ch/Record/991053454039705501/HierarchyTree?recordID=991053454039705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "historical_local_history",
-      "firstSeenAt": "2026-12-02T04:40:28.175Z",
-      "lastCheckedAt": "2026-12-02T04:40:28.175Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-f84704d303a1a88e",
       "localityId": "chur",
       "name": "Ansichtskarten (Chur) .st0 { fill-rule: evenodd; clip-rule: evenodd; } Jean Gaberell, Lienhard &amp; Salzborn, Wehrli AG, Max Künzli, Domenic Mischol, Jules Gei",
@@ -2413,66 +2077,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-bc090049f8638b24",
-      "localityId": "chur",
-      "name": "Witschi, Peter: Das Staatsarchiv Appenzell Ausserrhoden. Führer durch Geschichte und Bestände , Herisau: Staatsarchiv Appenzell Ausserrhoden, 2008 [Online-Zugri",
-      "canonicalUrl": "https://foto-ch.ch/literature/detail/18830",
-      "canonicalDomain": "foto-ch.ch",
-      "sourceFamily": "historical_photo_catalogue",
-      "firstSeenAt": "2026-12-02T04:51:28.876Z",
-      "lastCheckedAt": "2026-12-02T04:51:28.876Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-a477c508e232669b",
-      "localityId": "chur",
-      "name": "Foto Gross AG: Homepage , Stand Mai 2014: http://www.fotogross.ch/.",
-      "canonicalUrl": "https://foto-ch.ch/literature/detail/12714",
-      "canonicalDomain": "foto-ch.ch",
-      "sourceFamily": "historical_photo_catalogue",
-      "firstSeenAt": "2026-12-02T04:52:23.075Z",
-      "lastCheckedAt": "2026-12-02T04:52:23.075Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-512bca122d6c310d",
-      "localityId": "chur",
-      "name": "Alghisi, Giuliano et al. (Hg.): Grazie a voi. Ricordi e Stima - Fotografien zur italienischen Migration in der Schweiz , Zürich: Limmat Verlag 2016.",
-      "canonicalUrl": "https://foto-ch.ch/literature/detail/15919",
-      "canonicalDomain": "foto-ch.ch",
-      "sourceFamily": "historical_photo_catalogue",
-      "firstSeenAt": "2026-12-02T04:55:18.871Z",
-      "lastCheckedAt": "2026-12-02T04:55:18.871Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-7c9008f3463e4c84",
-      "localityId": "chur",
-      "name": "Historischer Verein des Kantons St. Gallen: Rietmann, Gossauer, Maeder &amp; Co.. Neues zur St. Galler Fotografiegeschichte , in: Neujahrsblatt 159, St. Gallen:",
-      "canonicalUrl": "https://foto-ch.ch/literature/detail/22648",
-      "canonicalDomain": "foto-ch.ch",
-      "sourceFamily": "historical_photo_catalogue",
-      "firstSeenAt": "2026-12-02T04:56:14.573Z",
-      "lastCheckedAt": "2026-12-02T04:56:14.573Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-06d7d156a0152315",
-      "localityId": "chur",
-      "name": "Hugger, Paul (Hg.): Welten aus Fels und Eis. Alpine Fotografie in der Schweiz, Geschichte und Gegenwart , Zürich: NZZ libro 2009.",
-      "canonicalUrl": "https://foto-ch.ch/literature/detail/4983",
-      "canonicalDomain": "foto-ch.ch",
-      "sourceFamily": "historical_photo_catalogue",
-      "firstSeenAt": "2026-12-02T05:01:19.776Z",
-      "lastCheckedAt": "2026-12-02T05:01:19.776Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-47b983db2bdfbdcb",
       "localityId": "chur",
       "name": "Rundgang durch Chur Chur, Stadtarchiv",
@@ -2482,90 +2086,6 @@
       "firstSeenAt": "2026-12-02T05:02:15.078Z",
       "lastCheckedAt": "2026-12-02T05:02:15.078Z",
       "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-0bf50d1cd645c7e4",
-      "localityId": "chur",
-      "name": "Frauenfeld in historischen Bildern Frauenfeld, Genius Media AG",
-      "canonicalUrl": "https://foto-ch.ch/exhibitions/detail/8637",
-      "canonicalDomain": "foto-ch.ch",
-      "sourceFamily": "historical_photo_catalogue",
-      "firstSeenAt": "2026-12-02T05:03:09.981Z",
-      "lastCheckedAt": "2026-12-02T05:03:09.981Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-109d7e7ddfc65977",
-      "localityId": "chur",
-      "name": "«L'objectif subjectif. Collections de photographies ethno-historiques en Suisse. Das subjektive Objektiv. Sammlungen historisch-ethnographischer Photographien i",
-      "canonicalUrl": "https://foto-ch.ch/literature/detail/214",
-      "canonicalDomain": "foto-ch.ch",
-      "sourceFamily": "historical_photo_catalogue",
-      "firstSeenAt": "2026-12-02T05:04:07.574Z",
-      "lastCheckedAt": "2026-12-02T05:04:07.574Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-172e94dba8179948",
-      "localityId": "chur",
-      "name": "Fotos",
-      "canonicalUrl": "https://foto-ch.ch/about/entities/photos",
-      "canonicalDomain": "foto-ch.ch",
-      "sourceFamily": "historical_photo_catalogue",
-      "firstSeenAt": "2026-12-02T05:05:03.978Z",
-      "lastCheckedAt": "2026-12-02T05:05:03.978Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-9efbdc3bcdac79a9",
-      "localityId": "chur",
-      "name": "Search pagination continuation",
-      "canonicalUrl": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=60&continue=gsroffset%7C%7C",
-      "canonicalDomain": "commons.wikimedia.org",
-      "sourceFamily": "commons_image_discovery",
-      "firstSeenAt": "2026-12-02T05:06:46.381Z",
-      "lastCheckedAt": "2026-12-02T05:06:46.381Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-00b0581afd0b6648",
-      "localityId": "chur",
-      "name": "Original image: File:Key to the classed catalogue for the languages and literatures (IA keytoclassedcata00rowerich).pdf",
-      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Key_to_the_classed_catalogue_for_the_languages_and_literatures_%28IA_keytoclassedcata00rowerich%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "canonicalDomain": "upload.wikimedia.org",
-      "sourceFamily": "commons_image_discovery",
-      "firstSeenAt": "2026-12-02T05:24:06.482Z",
-      "lastCheckedAt": "2026-12-02T05:24:06.482Z",
-      "rightsStatus": "Public domain",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-9fdb50f3f4773caa",
-      "localityId": "chur",
-      "name": "Nigrizia (Vérone). North-Africa (Londres). Baptist missionary Herald (Londres). Church missionary Intelligencer and Record (Londres). Missionary Herald (Boston)",
-      "canonicalUrl": "https://www.e-periodica.ch/view/aec-001/1889/10/485",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:21:56.783Z",
-      "lastCheckedAt": "2026-12-02T08:21:56.783Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-0267f9ad5fd44e04",
-      "localityId": "chur",
-      "name": "). Church missionary Intelligencer and Reeord (Londres). Missionary Herald (Boston). Baptist Missionary...). Monthly Record of the Fror Church ol Scotland (Edim",
-      "canonicalUrl": "https://www.e-periodica.ch/view/aec-001/1887/8/362",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:23:31.357Z",
-      "lastCheckedAt": "2026-12-02T08:23:31.357Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
     {
@@ -2722,30 +2242,6 @@
       "firstSeenAt": "2026-12-02T11:06:02.622Z",
       "lastCheckedAt": "2026-12-02T11:06:02.622Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-ddf24770a00b8311",
-      "localityId": "chur",
-      "name": "Mitteilungen über die kirchl....",
-      "canonicalUrl": "https://swisscollections.ch/Record/991053453989705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "historical_local_history",
-      "firstSeenAt": "2026-12-02T11:07:12.530Z",
-      "lastCheckedAt": "2026-12-02T11:07:12.530Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-76a7a6b6821fe035",
-      "localityId": "chur",
-      "name": "Ordnungen und Bräuche eines Eh...",
-      "canonicalUrl": "https://swisscollections.ch/Record/991053454039705501",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "historical_local_history",
-      "firstSeenAt": "2026-12-02T11:10:02.731Z",
-      "lastCheckedAt": "2026-12-02T11:10:02.731Z",
-      "rightsStatus": "pending",
       "status": "captured_text"
     }
   ]
