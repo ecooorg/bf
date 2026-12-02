@@ -17350,10 +17350,15 @@
       "title": "J.C. 1",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=J.C.&f:journal=jbl-002",
       "period": "Discovered as a linked public archive/document from Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun 190",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=jbl-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=jbl-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:15:16.871Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=J.C.&f:journal=jbl-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:15:16.871Z"
     },
     {
       "recordId": "src-93db62d3d98209d9",
@@ -77892,6 +77897,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991038779779705501/HierarchyTree?recordID=991038779779705501"
+    },
+    {
+      "recordId": "src-67f67298cee14b26",
+      "sourceId": "src-67f67298cee14b26",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=J.C.&lang=de&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from J.C. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=J.C.&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-823f243d39a55c84",
+      "sourceId": "src-823f243d39a55c84",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=J.C.&lang=fr&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from J.C. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=J.C.&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-2a90b24011c798f6",
+      "sourceId": "src-2a90b24011c798f6",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=J.C.&lang=en&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from J.C. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=J.C.&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-8d5b3724122ce3af",
+      "sourceId": "src-8d5b3724122ce3af",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=J.C.",
+      "period": "Discovered as a linked public archive/document from J.C. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=J.C.&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-d75e06cc10f81f78",
+      "sourceId": "src-d75e06cc10f81f78",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Lehrpersonen Graubünden 1",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=J.C.&f:editor=Lehrpersonen%20Graub%C3%BCnden&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from J.C. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=J.C.&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-16c8a134808efc05",
+      "sourceId": "src-16c8a134808efc05",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:author=J.C.&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from J.C. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=J.C.&f:journal=jbl-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -77912,7 +77995,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T01:15:06.571Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T01:15:16.871Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

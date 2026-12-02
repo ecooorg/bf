@@ -3179,6 +3179,18 @@
       "lastCheckedAt": "2026-12-02T01:14:38.375Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-081a082b36044cdb",
+      "localityId": "passugg",
+      "name": "J.C. 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=J.C.&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:15:16.871Z",
+      "lastCheckedAt": "2026-12-02T01:15:16.871Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
