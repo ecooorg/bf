@@ -12016,16 +12016,17 @@
       "title": "SwissCollections record for Reichenau: Prospekt, nach welchem die Herrschaft von Reichenau und Damins schon seit dem 2ten Aprill des Jahrs 1793 eine Erziehungs- und Schul-Anstalt in ihrem Schlosse Reichenau, in der Republik Graubünden eröfnet ... hat [1795?] [Erscheinungsort nicht ermittelbar] : [Verlag nicht ermittelbar] Basel, Universitätsbibliothek , UBH Falk 2949:10",
       "url": "https://swisscollections.ch/Record/991095237759705501?sid=268727248",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Reichenau%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
       "sourceType": "public_catalogue_record",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-02T18:01:08.656Z",
-      "lastError": "fetch failed",
-      "nextAttemptAt": "2026-12-02T18:11:08.856Z",
-      "failureClass": "transient"
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T18:11:59.483Z",
+      "sourceId": "src-38ff0516817bddba",
+      "finalUrl": "https://swisscollections.ch/Record/991095237759705501?sid=268727248",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T18:11:59.483Z"
     },
     {
       "recordId": "src-3818a2fae03cf73d",
@@ -12346,8 +12347,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "domat-ems",
-  "lastCollectionAt": "2026-12-02T18:11:52.781Z",
+  "collectionCursorLocality": "reichenau",
+  "lastCollectionAt": "2026-12-02T18:11:59.483Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
