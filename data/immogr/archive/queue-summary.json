@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:26:09.457Z",
+  "generatedAt": "2026-12-02T17:26:14.561Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4650,8 +4650,8 @@
     },
     "laax": {
       "queue": {
-        "total": 10,
-        "pending": 8,
+        "total": 9,
+        "pending": 7,
         "captured": 1,
         "metadata_only": 0,
         "manual_review": 1,
@@ -4678,13 +4678,13 @@
           "total": 1
         },
         "e_periodica_discovery": {
-          "pending": 2,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 2
+          "total": 1
         },
         "swisscollections_bibliographic_discovery": {
           "pending": 2,

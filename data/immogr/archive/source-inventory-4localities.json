@@ -11175,19 +11175,6 @@
       "sourceType": "public_catalogue_record"
     },
     {
-      "recordId": "src-67fbbe6058c08aad",
-      "locality": "laax",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Laax: /view/mgd-004/2008/0/147",
-      "url": "https://www.e-periodica.ch/view/mgd-004/2008/0/147",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Laax%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-40ed004de1ab2883",
       "locality": "laax",
       "family": "e_periodica_discovery",
@@ -11696,8 +11683,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "flasch",
-  "lastCollectionAt": "2026-12-02T17:26:09.457Z",
+  "collectionCursorLocality": "laax",
+  "lastCollectionAt": "2026-12-02T17:26:14.561Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
