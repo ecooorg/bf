@@ -1,16 +1,33 @@
-import { useEffect, useState, type CSSProperties } from 'react';
+import { useState } from 'react';
 type ArchiveEvidence = { sourceId: string; documentId?: string; url: string; title?: string; page?: number | null; entry?: string | null; quote?: string; publishedAt?: string | null; retrievedAt?: string | null; confidence?: string };
-type ArchiveCard = { id: string; title: string; url: string; host: string; locality: string; address?: string | null; unitType?: string; rooms?: number | null; areaSqm?: number | null; mapReference?: string | null; excerpt: string; sourceId: string; status?: string; evidence: ArchiveEvidence[]; rentalEpisodes: Array<{ from?: string | null; to?: string | null; format?: string }>; roles: Array<{ name: string; role: string; confidence?: string }>; contacts: Array<{ type: string; value: string; role: string; directness?: string }>; supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt: string; sourceFamily: string; pageCount?: number; sha256?: string }> };
-type CoverageFamily = { id: string; label: string; status: string; sourceCount: number; documentCount: number; note?: string };
+type ArchiveCard = { id: string; title: string; url: string; host: string; locality: string; address?: string | null; unitType?: string; rooms?: number | null; areaSqm?: number | null; mapReference?: string | null; bedsText?: string | null; priceText?: string | null; excerpt: string; sourceId: string; status?: string; evidence: ArchiveEvidence[]; rentalEpisodes: Array<{ from?: string | null; to?: string | null; format?: string }>; roles: Array<{ name: string; role: string; confidence?: string }>; contacts: Array<{ type: string; value: string; role: string; directness?: string }>; supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt: string; sourceFamily: string; pageCount?: number; sha256?: string }> };
 type DocumentMatch = { id: string; title: string; url: string; archiveUrl?: string | null; publisher?: string | null; sourceFamily: string; publishedAt?: string | null; retrievedAt: string; excerpt: string; score: number };
-type ArchiveReport = { success: boolean; mode: string; localityId: string; localityName: string; summary: Record<string, number>; cards: ArchiveCard[]; documentMatches: DocumentMatch[]; coverage: CoverageFamily[]; completeness: { assessedAt: string | null; complete: boolean; unresolvedFamilies: string[]; notes: string[] }; disclaimer: string };
-type ArchiveStatus = { success: boolean; localityId: string; localityName: string; sources: number; documents: number; propertyRecords: number; sourceFamiliesTotal: number; sourceFamiliesCovered: number; sourceFamiliesUnresolved: number; searchReady: boolean };
+type ArchiveReport = { success: boolean; mode: string; localityId: string; localityName: string; summary: Record<string, number>; cards: ArchiveCard[]; documentMatches: DocumentMatch[]; coverage: unknown[]; completeness: unknown; disclaimer: string };
 const LOCALITIES = [
  ['chur','Chur'],['araschgen','Araschgen'],['bonaduz','Bonaduz'],['churwalden','Churwalden'],['domat-ems','Domat/Ems'],['felsberg','Felsberg'],['haldenstein','Haldenstein'],['igis','Igis'],['landquart','Landquart'],['maladers','Maladers'],['malix','Malix'],['passugg','Passugg'],['praden','Praden'],['reichenau','Reichenau'],['rhazuns','Rhäzüns'],['tamins','Tamins'],['trimmis','Trimmis'],['trin','Trin'],['trin-digg','Trin Digg'],['trin-mulin','Trin Mulin'],['tschiertschen','Tschiertschen'],['untervaz','Untervaz'],['zizers','Zizers'],['cazis','Cazis'],['domleschg','Domleschg'],['flasch','Fläsch'],['flims','Flims'],['grusch','Grüsch'],['jenins','Jenins'],['laax','Laax'],['lenzerheide','Lenzerheide'],['maienfeld','Maienfeld'],['malans','Malans'],['mastrils','Mastrils'],['parpan','Parpan'],['pratval','Pratval'],['rodels','Rodels'],['rothenbrunnen','Rothenbrunnen'],['says','Says'],['scharans','Scharans'],['sils-im-domleschg','Sils im Domleschg'],['st-peter','St. Peter'],['summaprada','Summaprada'],['thusis','Thusis'],['valbella','Valbella'],
 ] as const;
-const cardStyle: CSSProperties = { border: '1px solid #29435f', borderRadius: 10, background: '#0d1b2c', padding: 11, minWidth: 0, overflow: 'hidden' };
-const chipStyle: CSSProperties = { display: 'inline-block', background: '#172b41', borderRadius: 5, padding: '3px 6px', fontSize: 11, color: '#c6d8ea', marginRight: 4, marginBottom: 4 };
-const statusLabel: Record<string,string> = { not_started:'Не исследовано', sources_discovered:'Источники найдены', partially_collected:'Частично собрано', collected:'Собрано', unavailable:'Недоступно', manual_review:'Нужна проверка' };
+const blue = '#0b5394';
+const red = '#cc0000';
+const rowStyle = { margin: '7px 0', lineHeight: 1.5, fontSize: 14 } as const;
+function Missing({children}:{children:string}) { return <span style={{color:red}}>{children}</span>; }
+function Value({children}:{children:React.ReactNode}) { return <span style={{color:blue}}>{children}</span>; }
+function PropertyCard({card}:{card:ArchiveCard}) {
+ const ownerNames=[...new Set(card.roles.map(role=>role.name).filter(Boolean))];
+ const phone=card.contacts.filter(item=>item.type==='phone');
+ const emails=card.contacts.filter(item=>item.type==='email');
+ const websites=card.contacts.filter(item=>item.type==='website');
+ const characteristics=[card.unitType&&({apartment:'квартира для отдыха',house:'дом целиком',chalet:'шале',room:'комната',other:'жилой объект',unknown:''} as Record<string,string>)[card.unitType],card.rooms!=null?card.rooms+' комнаты':null,card.areaSqm!=null?card.areaSqm+' м²':null,card.bedsText].filter(Boolean).join(', ');
+ const sources=[...new Map(card.evidence.filter(item=>item.url).map(item=>[item.url,item])).values()];
+ return <article data-testid="immogr-property-card" style={{border:'1px solid #d6dce3',borderRadius:8,background:'#fff',color:'#202124',padding:'15px 17px',minWidth:0,boxShadow:'0 1px 3px rgba(0,0,0,.08)'}}>
+  <h3 style={{fontSize:18,fontWeight:700,margin:'0 0 11px',lineHeight:1.3}}>{card.title}</h3>
+  <p style={rowStyle}><strong>Адрес:</strong> {card.address?<Value>{card.address}</Value>:<Missing>не указан</Missing>}</p>
+  <p style={rowStyle}><strong>Владелец:</strong> {ownerNames.length?<Value>{ownerNames.join('; ')}</Value>:<Missing>имя владельца/контактного лица не указано</Missing>}</p>
+  <p style={rowStyle}><strong>Контакты:</strong> {phone.length?<Value>{phone.map(x=><span key={x.value}>{x.value}</span>).reduce((a,b)=><>{a}; {b}</>)}</Value>:<Missing>телефон не указан</Missing>}; {emails.length?<Value>{emails.map(x=><a key={x.value} href={'mailto:'+x.value} style={{color:blue}}>{x.value}</a>)}</Value>:<Missing>e-mail не указан</Missing>}; {websites.length?<Value>{websites.map(x=><a key={x.value} href={x.value} target="_blank" rel="noopener noreferrer" style={{color:blue}}>сайт владельца</a>)}</Value>:<Missing>личный сайт не указан</Missing>}</p>
+  <p style={rowStyle}><strong>Характеристики:</strong> {characteristics?<Value>{characteristics}</Value>:<Missing>тип объекта, комнаты и площадь не указаны</Missing>}</p>
+  <p style={rowStyle}><strong>Цена / тариф:</strong> {card.priceText?<Value>{card.priceText}</Value>:<Missing>цена / тариф не указан</Missing>}</p>
+  <p style={{...rowStyle,marginBottom:0}}><strong>Источники:</strong> {sources.length||card.supportingDocuments?.length?<Value>{sources.map((source,i)=><span key={source.url}>{i>0?'; ':''}<a href={source.url} target="_blank" rel="noopener noreferrer" style={{color:blue}}>{source.title||source.entry||'Источник '+(i+1)}</a></span>)}{card.supportingDocuments?.map((doc,i)=><span key={doc.id}>{sources.length||i?'; ':''}<a href={doc.url} target="_blank" rel="noopener noreferrer" style={{color:blue}}>{doc.title}</a></span>)}</Value>:<Missing>источники не указаны</Missing>}</p>
+ </article>;
+}
 export default function ImmoGR() {
  const [selected,setSelected]=useState('tschiertschen'),[selectorOpen,setSelectorOpen]=useState(false),[busy,setBusy]=useState(false);
  const [report,setReport]=useState<ArchiveReport|null>(null),[error,setError]=useState('');
@@ -25,7 +42,7 @@ export default function ImmoGR() {
  }
  const cards=report?.cards||[];
  const localityName=LOCALITIES.find(([id])=>id===selected)?.[1]||'Tschiertschen';
- return <main data-testid="immogr-root" style={{maxWidth:1240,margin:'0 auto',padding:'12px',color:'#eef4ff',fontFamily:'system-ui,sans-serif'}}>
+ return <main data-testid="immogr-root" style={{maxWidth:1240,margin:'0 auto',padding:'12px',fontFamily:'system-ui,sans-serif'}}>
   <section data-testid="immogr-search" style={{display:'flex',flexWrap:'wrap',gap:8,marginBottom:12}}>
    <button type="button" data-testid="immogr-locality-select" onClick={()=>setSelectorOpen(v=>!v)} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700}}>Выбрать населённый пункт: {localityName} ▾</button>
    <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Поиск…':'Запустить поиск'}</button>
@@ -35,15 +52,8 @@ export default function ImmoGR() {
   </div>}
   {error&&<div role="alert" style={{padding:10,marginBottom:12,borderRadius:8,background:'#38271f',border:'1px solid #79523c',color:'#ffd0bd'}}>{error}</div>}
   <section aria-label="Карточки объектов" aria-live="polite">
-   {cards.length>0&&<div data-testid="immogr-candidate-cards" style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,330px),1fr))',gap:10,alignItems:'start'}}>
-    {cards.map(card=><article key={card.id} style={cardStyle}>
-     <h3 style={{fontSize:17,lineHeight:1.25,margin:'0 0 8px',overflowWrap:'anywhere'}}>{card.url?<a href={card.url} target="_blank" rel="noopener noreferrer" style={{color:'#f1f6ff',textDecoration:'none'}}>{card.title}</a>:card.title}</h3>
-     <div style={{marginBottom:7}}><span style={chipStyle}>{card.locality}</span>{card.unitType&&<span style={chipStyle}>{({apartment:'Квартира',house:'Дом',chalet:'Шале',room:'Комната',other:'Жилой объект',unknown:''} as Record<string,string>)[card.unitType]||card.unitType}</span>}</div>
-     {card.address&&<p style={{fontSize:13,margin:'5px 0',color:'#d5e2ef'}}>{card.address}</p>}
-     {(card.rooms!=null||card.areaSqm!=null||card.mapReference)&&<p style={{fontSize:13,margin:'5px 0',color:'#d5e2ef'}}>{[card.rooms!=null?card.rooms+' комн.':null,card.areaSqm!=null?card.areaSqm+' м²':null,card.mapReference?'карта '+card.mapReference:null].filter(Boolean).join(' · ')}</p>}
-     {card.excerpt&&<p style={{color:'#c7d5e3',fontSize:13,lineHeight:1.45,margin:'8px 0 0'}}>{card.excerpt}</p>}
-     {card.contacts.length>0&&<div style={{fontSize:12,marginTop:9,color:'#d5e2ef'}}>{card.contacts.map(x=>({phone:'Тел.',email:'Email',website:'Сайт'} as Record<string,string>)[x.type]||x.type).map((label,i)=><div key={i}>{label}: {card.contacts[i].value}</div>)}</div>}
-    </article>)}
+   {cards.length>0&&<div data-testid="immogr-candidate-cards" style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,380px),1fr))',gap:12,alignItems:'start'}}>
+    {cards.map(card=><PropertyCard key={card.id} card={card}/>)}
    </div>}
   </section>
  </main>;
