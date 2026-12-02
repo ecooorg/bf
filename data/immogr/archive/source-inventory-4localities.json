@@ -31667,10 +31667,15 @@
       "title": "Deutsch",
       "url": "https://www.e-periodica.ch/journals/scw-001?lang=de",
       "period": "Discovered as a linked public archive/document from Dr Schwarzbueb : Jahr- und Heimatbuch für das Schwarzbubenland und das Laufental Neu Zuletzt ergänzt 25.11.2026 1923-ff.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals/scw-001"
+      "discoveredFrom": "https://www.e-periodica.ch/journals/scw-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:00:31.317Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/scw-001?lang=de",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:00:31.317Z"
     },
     {
       "recordId": "src-88c19a1d42a0faa7",
@@ -216996,7 +217001,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T09:00:14.423Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T09:00:31.317Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
