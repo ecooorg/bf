@@ -5,9 +5,10 @@
   "totalLocalities": 45,
   "completedLocalities": [
     "tschiertschen",
-    "praden"
+    "praden",
+    "passugg"
   ],
-  "currentLocality": "passugg",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -28,8 +29,18 @@
       "processedLocalities": [
         "praden"
       ]
+    },
+    {
+      "localityId": "passugg",
+      "status": "completed",
+      "commitSha": "d31c24f9405292d18ef8a6fbc5e18fef4eb578af",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "passugg"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:23:27.527Z"
+  "updatedAt": "2026-12-02T21:23:36.345Z"
 }
