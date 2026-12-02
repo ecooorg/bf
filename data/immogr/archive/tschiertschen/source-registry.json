@@ -5203,6 +5203,18 @@
       "lastCheckedAt": "2026-12-02T02:30:42.376Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-59b0dce5b0b01a77",
+      "localityId": "tschiertschen",
+      "name": "Deutsch",
+      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:author=Coaz%2C+C.",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T02:31:32.574Z",
+      "lastCheckedAt": "2026-12-02T02:31:32.574Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
