@@ -29,9 +29,10 @@
     "zizers",
     "cazis",
     "domleschg",
-    "flasch"
+    "flasch",
+    "flims"
   ],
-  "currentLocality": "flims",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -301,8 +302,18 @@
       "processedLocalities": [
         "flasch"
       ]
+    },
+    {
+      "localityId": "flims",
+      "status": "completed",
+      "commitSha": "fe74cd3e83dc41b03735598653044789c30d322b",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "flims"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:36:34.031Z"
+  "updatedAt": "2026-12-02T21:36:39.957Z"
 }
