@@ -193,3 +193,12 @@ test('P132.27 dated manual PDFs can produce review candidates; pre-period Jäger
  assert.ok(collector.includes('family===\'owner_supplied_public_exports\'&&!years.length'));
  assert.ok(!collector.includes('hotel|pension|gasthof|kurhaus'));
 });
+
+test('P132.27 museum report issue numbers do not assign locality and hotel/group lodging is not a residential candidate',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const manualIndex=await readFile(new URL('../server/immogr/manual-upload-index.ts',import.meta.url),'utf8');
+ const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
+ assert.ok(!manualIndex.includes("name.includes('jb23')"));
+ assert.ok(!manualIndex.includes("name.includes('jb24')"));
+ assert.ok(!collector.includes('hotel|pension|gasthof|kurhaus'));
+});
