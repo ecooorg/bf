@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-71107a482eb636b0",
+      "localityId": "igis",
+      "name": "Internet Archive record for Igis: CIA Reading Room cia-rdp91-00403r000200730028-5: FR:ZYSSET H TO:PEREZ A",
+      "canonicalUrl": "https://archive.org/details/cia-readingroom-document-cia-rdp91-00403r000200730028-5",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T16:54:14.274Z",
+      "lastCheckedAt": "2026-12-02T16:54:14.274Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
