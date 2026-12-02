@@ -5179,6 +5179,18 @@
       "lastCheckedAt": "2026-12-02T02:29:01.372Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1d161be944402bfb",
+      "localityId": "tschiertschen",
+      "name": "Verein für Bündner Kulturforschung 43",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=%5Bs.n.%5D&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T02:29:50.678Z",
+      "lastCheckedAt": "2026-12-02T02:29:50.678Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
