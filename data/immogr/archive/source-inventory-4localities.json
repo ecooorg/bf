@@ -10805,10 +10805,15 @@
       "title": "Broschüren",
       "url": "https://www.chur.graubuenden.ch/de/service/broschueren",
       "period": "Discovered as a linked public archive/document from Chur regional accommodation directory — Chur/7000 entries only",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte"
+      "discoveredFrom": "https://www.chur.graubuenden.ch/de/unterkuenfte",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:59:08.162Z",
+      "finalUrl": "https://www.chur.graubuenden.ch/de/service/broschueren",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:59:08.162Z"
     },
     {
       "recordId": "src-0cb50e7be14cfb7d",
@@ -10869,6 +10874,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T11:58:39.763Z",
+  "lastCollectionAt": "2026-12-02T11:59:08.162Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
