@@ -1,6 +1,6 @@
 # BiForge — Changelog
 
-This is the single canonical project history and evidence record. It combines every record formerly held in `CHANGELOG.md` and `TECHNICAL_REPORT.md`, preserving both change descriptions and technical implementation/verification notes. Matching patch records are grouped together; records without a matching patch remain present as separate entries. Entries are ordered newest first. Historical source files under `docs/LOG/` are retained as archives, not current instructions.
+This is the single canonical project history and evidence record. It combines every record formerly held in `CHANGELOG.md` and `TECHNICAL_REPORT.md`, preserving both change descriptions and technical implementation/verification notes. Matching patch records are grouped together; records without a matching patch remain present as separate entries. Numbered patch entries are ordered strictly by patch identifier in descending natural/numeric order (including dotted components and letter suffixes); calendar dates are metadata and do not override patch order. Non-patch historical records follow the numbered patch sequence. Historical source files under `docs/LOG/` are retained as archives, not current instructions.
 
 ## 2026-12-02 — P132.25A — align archive snapshot regression counts
 
