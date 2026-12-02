@@ -39301,10 +39301,15 @@
       "title": "Mis Chur (ausgewählt)",
       "url": "https://www.chur.ch/index.php/mischur",
       "period": "Discovered as a linked public archive/document from Mis Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/_rtr/imelder"
+      "discoveredFrom": "https://www.chur.ch/index.php/_rtr/imelder",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:25:02.983Z",
+      "finalUrl": "https://www.chur.ch/index.php/mischur",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:25:02.983Z"
     },
     {
       "recordId": "src-ae512bbf1b48ce6d",
@@ -134667,7 +134672,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T03:24:50.082Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T03:25:02.983Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
