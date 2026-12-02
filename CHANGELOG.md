@@ -1,3 +1,7 @@
+## C132 — P132.21: persist candidate cleanup (2026-12-02)
+- Count card de-duplication as a data change so obsolete generated duplicates are committed even when their evidence is already present on the established unit card.
+- Synchronize package metadata to 132.21.
+
 ## C132 — P132.20: prefer established unit cards over generated duplicates (2026-12-02)
 - Prefer existing unit-level property records over previously generated building-level candidates when room count, area and map reference identify the same unit. Remove the duplicate candidate after transferring its evidence.
 - Synchronize package metadata to 132.20.
