@@ -20202,10 +20202,15 @@
       "title": "Original image: File:The New-York Evangelist 1887-07-21- Vol 58 Iss 29 (IA sim evangelist-and-religious-review 1887-07-21 58 29).pdf",
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_New-York_Evangelist_1887-07-21-_Vol_58_Iss_29_%28IA_sim_evangelist-and-religious-review_1887-07-21_58_29%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "Public domain",
-      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=20&continue=gsroffset%7C%7C"
+      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=20&continue=gsroffset%7C%7C",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T01:11:54.372Z",
+      "lastError": "SOURCE_TOO_LARGE",
+      "nextAttemptAt": "2026-12-02T01:16:54.521Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-6e07fe406a800eb2",
@@ -77182,7 +77187,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T01:11:44.579Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T01:11:54.372Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
