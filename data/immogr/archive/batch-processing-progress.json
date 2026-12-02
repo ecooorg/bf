@@ -7,9 +7,10 @@
     "tschiertschen",
     "praden",
     "passugg",
-    "chur"
+    "chur",
+    "araschgen"
   ],
-  "currentLocality": "araschgen",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -50,8 +51,19 @@
       "processedLocalities": [
         "chur"
       ]
+    },
+    {
+      "localityId": "araschgen",
+      "status": "idle",
+      "reason": "no_new_property_evidence",
+      "commitSha": "218165ec654352aa7061d83166925547527d53b5",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "araschgen"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:23:47.627Z"
+  "updatedAt": "2026-12-02T21:23:50.117Z"
 }
