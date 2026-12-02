@@ -46942,10 +46942,15 @@
       "title": "7",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001&page=7",
       "period": "Discovered as a linked public archive/document from Schweizerisches Handelsamtsblatt = Feuille officielle suisse du commerce = Foglio ufficiale svizzero di commercio 284",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:33:02.127Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001&page=7",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:33:02.127Z"
     },
     {
       "recordId": "src-b32ef73e7117cac1",
@@ -224062,6 +224067,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&f:journal=sha-002&page=4"
+    },
+    {
+      "recordId": "src-cdad91b655fd21cf",
+      "sourceId": "src-cdad91b655fd21cf",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&page=7&lang=de&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001&page=7"
+    },
+    {
+      "recordId": "src-c4acc73a36694d9e",
+      "sourceId": "src-c4acc73a36694d9e",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&page=7&lang=fr&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001&page=7"
+    },
+    {
+      "recordId": "src-4c453ad68c519929",
+      "sourceId": "src-4c453ad68c519929",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&page=7&lang=en&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001&page=7"
+    },
+    {
+      "recordId": "src-2929c484476f0b65",
+      "sourceId": "src-2929c484476f0b65",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "11",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001&page=11",
+      "period": "Discovered as a linked public archive/document from 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001&page=7"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -224082,7 +224139,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T09:32:43.817Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T09:33:02.127Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
