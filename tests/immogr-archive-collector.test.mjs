@@ -64,7 +64,8 @@ test('New search runs selected-locality extraction before refreshing the cards',
  assert.match(processor,/priorExtraction\?\.parserVersion===PROPERTY_EXTRACTION_PARSER_VERSION&&knownTextSha&&priorExtraction\.textSha256===knownTextSha/);
  assert.match(processor,/if\(!requestedLocalityId\)\{\s*propertyProcessingCursorLocality=locality\.id/);
 });
-\ntest('archive collector skips retry cooldown records without starving configured localities',()=>{
+
+test('archive collector skips retry cooldown records without starving configured localities',()=>{
  const [first,second]=ARCHIVE_LOCALITIES;
  const delayed={locality:first.id,fullCaptureStatus:'pending',nextAttemptAt:'2999-01-01T00:00:00.000Z',url:'https://example.org/delayed'};
  const eligible={locality:second.id,fullCaptureStatus:'pending',url:'https://example.org/eligible'};
