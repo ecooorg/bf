@@ -7703,6 +7703,18 @@
       "lastCheckedAt": "2026-12-02T08:46:34.924Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c58aa92107802315",
+      "localityId": "praden",
+      "name": "hotelleriesuisse 6",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:47:38.124Z",
+      "lastCheckedAt": "2026-12-02T08:47:38.124Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

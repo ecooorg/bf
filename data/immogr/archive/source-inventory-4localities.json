@@ -45032,10 +45032,15 @@
       "title": "hotelleriesuisse 6",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse",
       "period": "Discovered as a linked public archive/document from Deutsch",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=praden"
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=praden",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:47:38.124Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:47:38.124Z"
     },
     {
       "recordId": "src-26cf33ed7fc4aa48",
@@ -213690,6 +213695,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=4"
+    },
+    {
+      "recordId": "src-1a7f7af63e463cec",
+      "sourceId": "src-1a7f7af63e463cec",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:editor=hotelleriesuisse&lang=de",
+      "period": "Discovered as a linked public archive/document from hotelleriesuisse 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse"
+    },
+    {
+      "recordId": "src-0ebf55c2a96f5fab",
+      "sourceId": "src-0ebf55c2a96f5fab",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:editor=hotelleriesuisse&lang=fr",
+      "period": "Discovered as a linked public archive/document from hotelleriesuisse 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse"
+    },
+    {
+      "recordId": "src-f0c1a4eaae754575",
+      "sourceId": "src-f0c1a4eaae754575",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:editor=hotelleriesuisse&lang=en",
+      "period": "Discovered as a linked public archive/document from hotelleriesuisse 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse"
+    },
+    {
+      "recordId": "src-30f1f1f7b13a0f56",
+      "sourceId": "src-30f1f1f7b13a0f56",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Typ Heft",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:editor=hotelleriesuisse",
+      "period": "Discovered as a linked public archive/document from hotelleriesuisse 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse"
+    },
+    {
+      "recordId": "src-771b323f8b757f70",
+      "sourceId": "src-771b323f8b757f70",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "HTR Hotel-Revue 4",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse&f:journal=htr-005",
+      "period": "Discovered as a linked public archive/document from hotelleriesuisse 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse"
+    },
+    {
+      "recordId": "src-ce86dd7368ed1cb9",
+      "sourceId": "src-ce86dd7368ed1cb9",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Hotel- + Tourismus-Revue 2",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse&f:journal=htr-004",
+      "period": "Discovered as a linked public archive/document from hotelleriesuisse 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse"
+    },
+    {
+      "recordId": "src-e916d381a0b4fe0e",
+      "sourceId": "src-e916d381a0b4fe0e",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Partnerschaft zwischen Chur Tourismus und Tschiertschen- Praden Arosa Tourismus und «Vier Pfoten... von Tschiertschen- Praden (v. L): Johann-Georg Bircher, Tour",
+      "url": "https://www.e-periodica.ch/view/htr-005/2019/0/159",
+      "period": "Discovered as a linked public archive/document from hotelleriesuisse 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=hotelleriesuisse"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -213710,7 +213806,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T08:47:22.917Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T08:47:38.124Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
