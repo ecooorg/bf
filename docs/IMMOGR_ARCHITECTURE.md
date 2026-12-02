@@ -73,3 +73,12 @@ Archive collection is separate and resumable. Durable locality files include `ma
 `data/immogr/archive/manual_uploads/` is a shared intake folder. The indexer identifies PDFs by explicit locality filename aliases, extracts text, computes SHA-256 and presents the documents to the scheduled property processor. Manual PDFs are not merely attached as search evidence: the catalogue parser also examines their numbered and unnumbered residential entries and can create evidence-linked `needs_review` candidates. It does not fabricate a property when the document contains no eligible rental entry.
 
 For regional/multi-locality catalogues, an entry must identify the target locality or postal code; neighbouring-locality entries remain unassigned. Image-only, encrypted, corrupt, oversized or inaccessible PDFs are not silently treated as processed; they remain skipped or manual-review gaps. Original binary retention remains subject to the repository rights gate.
+
+
+## 9. Runtime diagnostics and bounded processing (2026-12-02)
+
+The production archive collector and property-card processor emit structured JSON events prefixed with `[ImmoGRDiagnostics]` to Render application logs. Events carry a run/request ID and cover cycle start/end, GitHub tree snapshot identity, locality batch selection, per-locality document/property counts, per-document extraction outcomes, candidate-card formation, archive write paths/byte counts/commit SHA, local archive search counts, durations and process memory snapshots. Logs must never include access tokens, raw page bodies, extracted full text, or private contact payloads.
+
+Property-card processing is round-robin and bounded to one locality per cycle. It must not parse all 45 locality document/property archives into one Node.js heap at once. The raw GitHub text cache is bounded by both entry count and total bytes and excludes large blobs. Locality selection advances in-process between cycles; a process restart may restart the round-robin cursor without losing archive data or processing eligibility.
+
+Diagnostic counts distinguish source documents, extracted candidates, saved property records, evidence, rental episodes, owner-role attribution, and public contacts. A candidate is not a verified property or an owner record. Render memory and run diagnostics are operational evidence, not proof of complete archive coverage.

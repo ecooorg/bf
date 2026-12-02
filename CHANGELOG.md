@@ -1,3 +1,19 @@
+## 2026-12-02 — P132.31 — bound ImmoGR memory and add end-to-end diagnostics
+
+### Change record
+
+**Summary:** Fix the confirmed Node.js heap exhaustion in scheduled ImmoGR processing and emit correlated, structured diagnostics across collection, document extraction, property-card formation, archive persistence and local archive search.
+
+### Technical record
+
+- **Root cause:** Render recorded `FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory` and terminated the ImmoGR process with exit 134. The property processor iterated over all 45 locality archives in one cycle, parsing documents, extracted text and property records together. The raw GitHub text cache also allowed up to 1,500 entries without a byte limit.
+- **Bounded processing:** Process one locality per scheduled property-processing cycle in round-robin order. This preserves all locality data and eventual processing coverage while limiting peak working set. Bound the GitHub text cache to 8 MiB, 64 entries and 256 KiB per cached blob; large documents are not cached.
+- **Diagnostics:** Add run-correlated JSON events for collection lifecycle, source captures, archive tree identity, locality/document processing, extracted candidates, card fields/evidence, archive write paths and byte counts, search counts, elapsed time and process memory. Do not log tokens, page bodies, extracted full text or contact values.
+- **Regression coverage:** Add a round-robin locality-batch test covering one-locality processing, multiple-locality selection and wraparound.
+- **Verification:** Pending GitHub Actions and Render deployment verification for this commit. The historical OOM evidence is from Render event `server_failed` at 2026-12-02T17:41:30Z and the critical heap-limit log at 17:41:29Z.
+
+**Runtime scope:** All 45 locality archives remain enabled; each cycle processes one locality and advances the in-process cursor. The archive-first search contract and existing collection schedule remain unchanged.
+
 # BiForge — Changelog
 
 ## 2026-12-02 — P132.30 — enable scheduled collection across all 45 ImmoGR localities

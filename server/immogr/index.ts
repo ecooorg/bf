@@ -33,7 +33,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       propertyProcessorInFlight = true;
       try {
         const result = await runArchivePropertyProcessingCycle();
-        console.info('[ImmoGRArchive] scheduled property processing', result);
+        console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'property-card-processor', event: 'scheduled_cycle_result', ...result }));
         if (result.status === 'skipped' && result.reason === 'archive_collection_in_flight' && !propertyRetryTimer) {
           propertyRetryTimer = setTimeout(() => {
             propertyRetryTimer = null;
@@ -240,10 +240,17 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     res.setHeader('Cache-Control', 'no-store');
     const localityId = String(req.body?.localityId || 'tschiertschen').trim();
     const query = String(req.body?.query || '').trim().slice(0, 500);
-    try { return res.json({ success: true, mode: 'github_locality_archive', externalSearchProvidersInvoked: false,
-      ...await searchLocalityArchive(localityId, query) }); }
+    const requestId = randomUUID();
+    const startedAt = Date.now();
+    console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'search_started', requestId, localityId, queryLength: query.length }));
+    try {
+      const result = await searchLocalityArchive(localityId, query);
+      console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'search_completed', requestId, localityId, queryLength: query.length, durationMs: Date.now() - startedAt, summary: result.summary, cardsReturned: result.cards.length, cardsWithEvidence: result.cards.filter((card: any) => card.evidence?.length).length, cardsWithOwnerRole: result.cards.filter((card: any) => card.roles?.some((role: any) => /owner|landlord/i.test(String(role.role || '')))).length, cardsWithPublicContacts: result.cards.filter((card: any) => card.contacts?.length).length, documentMatchesReturned: result.documentMatches.length }));
+      return res.json({ success: true, mode: 'github_locality_archive', externalSearchProvidersInvoked: false, ...result });
+    }
     catch (error) {
       const code = String((error as Error)?.message || error);
+      console.error('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'search_failed', requestId, localityId, queryLength: query.length, durationMs: Date.now() - startedAt, errorCode: code.slice(0, 180) }));
       return res.status(code === 'UNKNOWN_LOCALITY' ? 400 : 503).json({ success: false,
         code: code === 'UNKNOWN_LOCALITY' ? 'UNKNOWN_LOCALITY' : 'IMMOGR_ARCHIVE_READ_FAILED',
         error: code === 'UNKNOWN_LOCALITY' ? 'Unknown locality.' : 'The local GitHub archive could not be searched.' });

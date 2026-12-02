@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, selectPropertyProcessingBatch, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 
 test('archive collector skips retry cooldown records without starving configured localities',()=>{
@@ -503,4 +503,19 @@ test('all 45 locality profiles have stable unique archive priorities',()=>{
  assert.equal(ARCHIVE_LOCALITIES.length,45);
  assert.equal(new Set(ARCHIVE_LOCALITIES.map(locality=>locality.archivePriority)).size,45);
  assert.ok(ARCHIVE_LOCALITIES.every(locality=>Number.isFinite(locality.archivePriority)));
+});
+
+
+test('P132.31 property processing selects a bounded round-robin locality batch',()=>{
+ const localities=ARCHIVE_LOCALITIES.map(item=>({id:item.id,name:item.canonicalName}));
+ const first=selectPropertyProcessingBatch(localities,'',1);
+ assert.equal(first.length,1);
+ assert.equal(first[0].id,localities[0].id);
+ const second=selectPropertyProcessingBatch(localities,first[0].id,1);
+ assert.equal(second.length,1);
+ assert.equal(second[0].id,localities[1].id);
+ const wrap=selectPropertyProcessingBatch(localities,localities.at(-1).id,1);
+ assert.equal(wrap[0].id,localities[0].id);
+ assert.equal(selectPropertyProcessingBatch(localities,'',3).length,3);
+ assert.deepEqual(selectPropertyProcessingBatch([], '', 1),[]);
 });

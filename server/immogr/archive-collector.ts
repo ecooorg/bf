@@ -1,4 +1,4 @@
-import { createHash } from 'node:crypto';
+import { createHash, randomUUID } from 'node:crypto';
 import { lookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
@@ -53,6 +53,25 @@ let batchInFlight = false;
 let propertyProcessingInFlight = false;
 let githubRateLimitUntil = 0;
 const blobTextCache = new Map<string,string>();
+let blobTextCacheBytes = 0;
+const MAX_BLOB_CACHE_BYTES = 8 * 1024 * 1024;
+const MAX_BLOB_CACHE_ENTRY_BYTES = 256 * 1024;
+const MAX_BLOB_CACHE_ENTRIES = 64;
+function cacheBlobText(sha:string, content:string):void {
+  const bytes=Buffer.byteLength(content,'utf8');
+  if(bytes>MAX_BLOB_CACHE_ENTRY_BYTES)return;
+  const previous=blobTextCache.get(sha);
+  if(previous!==undefined){blobTextCacheBytes-=Buffer.byteLength(previous,'utf8');blobTextCache.delete(sha);}
+  while(blobTextCache.size>=MAX_BLOB_CACHE_ENTRIES||blobTextCacheBytes+bytes>MAX_BLOB_CACHE_BYTES){
+    const oldest=blobTextCache.keys().next().value as string|undefined;
+    if(!oldest)break;
+    const value=blobTextCache.get(oldest);
+    if(value!==undefined)blobTextCacheBytes-=Buffer.byteLength(value,'utf8');
+    blobTextCache.delete(oldest);
+  }
+  blobTextCache.set(sha,content);
+  blobTextCacheBytes+=bytes;
+}
 
 type Lead = { recordId:string; locality:string; family:string; title:string; url:string; period?:string; discoveryStatus?:string; fullCaptureStatus?:string; rightsReview?:string; attempts?:number; [key:string]:unknown };
 export function mayStoreArchiveOriginal(rightsReview:string|undefined):boolean {
@@ -461,6 +480,7 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Rec
     if(textPath)updates[textPath]=capture.text;
     if(originalPath&&capture.originalBase64)updates[originalPath]={base64:capture.originalBase64};
     const result=await persistArchiveChanges({parentSha,entries,inventory,updates,now,leadUrl:lead.url});
+    console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'archive-collector',event:'source_archived',localityId:locality,sourceId,title:String(lead.title||'').slice(0,180),sourceFamily:lead.family,captureStatus:capture.status,contentType:capture.contentType,textChars:capture.text.length,textBytes:Buffer.byteLength(capture.text,'utf8'),pageCount:capture.pageCount||0,discoveredLinks:(capture.discoveredLinks||[]).length,storedText:Boolean(textPath),storedOriginal:Boolean(originalPath),documentPath:docPath,registryPath,manifestPath,textPath:textPath||null,originalPath:originalPath||null,archiveBytes:result.archiveBytes,commitSha:result.commitSha}));
     return {status:'captured',locality,sourceId,title:lead.title,captureStatus:capture.status,contentType:capture.contentType,textChars:capture.text.length,pageCount:capture.pageCount||0,commitSha:result.commitSha,archiveBytes:result.archiveBytes};
   }catch(error){console.error('[ImmoGRArchive] cycle failed',String((error as Error)?.message||error).slice(0,220));return {status:'error',url:activeLead?.url,locality:activeLead?.locality,reason:String((error as Error)?.message||error).slice(0,220)};}
 }
@@ -588,7 +608,9 @@ async function discoverNextArchiveSources():Promise<Record<string,unknown>>{
 export async function runArchiveCollectionCycle():Promise<Record<string,unknown>>{
   if(Date.now()<githubRateLimitUntil)return {status:'rate_limited',retryAt:new Date(githubRateLimitUntil).toISOString()};
   if(batchInFlight||propertyProcessingInFlight)return {status:'skipped',reason:batchInFlight?'batch_already_in_flight':'property_processing_in_flight'};
-  batchInFlight=true;const started=Date.now();const results:Record<string,unknown>[]=[];const skipUrls:string[]=[];
+  batchInFlight=true;const started=Date.now();const runId=randomUUID();const results:Record<string,unknown>[]=[];const skipUrls:string[]=[];
+  const memory=()=>{const m=process.memoryUsage();return {rssMb:Math.round(m.rss/1048576),heapUsedMb:Math.round(m.heapUsed/1048576),externalMb:Math.round(m.external/1048576)};};
+  console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'archive-collector',event:'collection_cycle_started',runId,at:new Date(started).toISOString(),localityCount:LOCALITIES.length,batchSize:ARCHIVE_BATCH_SIZE,budgetMs:ARCHIVE_BATCH_BUDGET_MS,memory:memory()}));
   try{
     let discovery:Record<string,unknown>={status:'not_run'};
     try{discovery=await discoverNextArchiveSources();}catch(error){discovery={status:'error',reason:String((error as Error)?.message||error).slice(0,180)};console.warn('[ImmoGRArchive] archive source discovery failed',discovery.reason);}
@@ -600,11 +622,21 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
     const captured=results.filter(x=>x.status==='captured').length;
     const errors=results.filter(x=>x.status==='source_error'||x.status==='error').length;
     const byLocality:Record<string,number>={};for(const row of results){const loc=String(row.locality||'');if(loc&&row.status==='captured')byLocality[loc]=(byLocality[loc]||0)+1;}
-    return {status:results.length?'batch_completed':'idle',discovery,processed:results.length,captured,errors,byLocality,durationMs:Date.now()-started,results};
+    const report={status:results.length?'batch_completed':'idle',runId,discovery,processed:results.length,captured,errors,byLocality,durationMs:Date.now()-started,results};
+    console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'archive-collector',event:'collection_cycle_completed',runId,status:report.status,discoveryStatus:discovery.status,processed:results.length,captured,errors,byLocality,durationMs:report.durationMs,memory:memory()}));
+    return report;
   }finally{batchInFlight=false;}
 }
 
 const PROPERTY_LOCALITIES = ARCHIVE_LOCALITIES.map(locality=>({id:locality.id,name:locality.canonicalName}));
+const PROPERTY_LOCALITIES_PER_CYCLE = 1;
+let propertyProcessingCursorLocality = '';
+export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
+  if(!localities.length)return [];
+  const start=localities.findIndex(item=>item.id===cursor);
+  const count=Math.max(1,Math.min(localities.length,Math.floor(Number(limit)||1)));
+  return Array.from({length:count},(_,offset)=>localities[(Math.max(-1,start)+1+offset)%localities.length]);
+}
 function normalizePropertyIdentity(value:string):string {
   return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 }
@@ -736,6 +768,10 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
 async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string,unknown>> {
   if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
   const now=new Date().toISOString();
+  const runId=randomUUID();
+  const started=Date.now();
+  const memory=()=>{const m=process.memoryUsage();return {rssMb:Math.round(m.rss/1048576),heapUsedMb:Math.round(m.heapUsed/1048576),externalMb:Math.round(m.external/1048576),blobCacheEntries:blobTextCache.size,blobCacheMb:Math.round(blobTextCacheBytes/1048576*100)/100};};
+  console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'processing_cycle_started',runId,at:now,localityCount:PROPERTY_LOCALITIES.length,localitiesPerCycle:PROPERTY_LOCALITIES_PER_CYCLE,cursor:propertyProcessingCursorLocality||null,memory:memory()}));
   const ref=await apiRequest('/git/ref/heads/main');
   const parentSha=String(ref?.object?.sha||'');
   if(!/^[a-f0-9]{40}$/i.test(parentSha))throw new Error('INVALID_MAIN_REF');
@@ -745,8 +781,12 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
   const entries=tree.tree||[];
   const inventory=JSON.parse(await readExistingBlobFromTree(entries,INVENTORY_PATH)||'{}');
   const updates:Record<string,any>={},byLocality:Record<string,any>={};
-  for(const locality of PROPERTY_LOCALITIES){
+  const localityBatch=selectPropertyProcessingBatch(PROPERTY_LOCALITIES,propertyProcessingCursorLocality,PROPERTY_LOCALITIES_PER_CYCLE);
+  console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'archive_snapshot_loaded',runId,commitSha:parentSha,treeEntries:entries.length,archiveTreeEntries:entries.filter((item:any)=>String(item.path||'').startsWith(ARCHIVE_ROOT_PATH)).length,selectedLocalities:localityBatch.map(item=>item.id),memory:memory()}));
+  for(const locality of localityBatch){
+    const localityStarted=Date.now();
     const base='data/immogr/archive/'+locality.id;
+    console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'locality_processing_started',runId,localityId:locality.id,localityName:locality.name,memory:memory()}));
     const storedDocs=parseJsonl(await readExistingBlobFromTree(entries,base+'/documents.jsonl')||'');
     const docs:any[]=[];const removedDocs:any[]=[];const manualReviewSourceIds=new Set<string>();const extractedTextByDocumentId=new Map<string,string>();
     for(const doc of storedDocs){
@@ -763,6 +803,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     const manualDocs=await readManualUploadDocuments(locality.id);
     const allDocs=[...docs,...manualDocs];
     const storedProperties=parseJsonl(await readExistingBlobFromTree(entries,base+'/properties.jsonl')||'');
+    console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'locality_archive_loaded',runId,localityId:locality.id,sourceDocuments:storedDocs.length,retainedDocuments:docs.length,removedDocuments:removedDocs.length,manualDocuments:manualDocs.length,properties:storedProperties.length,documentTextChars:docs.reduce((sum:number,doc:any)=>sum+String(doc.extractedText||'').length,0),memory:memory()}));
     const properties=storedProperties.filter((item:any)=>isValidCurrentTourismPropertyRecord(item,locality.id));
     const byId=new Map<string,any>(properties.map((item:any)=>[String(item.propertyId),item]));
     let extracted=0,added=0,updated=0,deduplicated=0;
@@ -771,8 +812,11 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
       let text=String(doc.extractedText||extractedTextByDocumentId.get(String(doc.documentId||''))||'');
       if(!text&&doc.textPath)text=await readExistingBlobFromTree(entries,String(doc.textPath)).catch(()=> '');
       if(!text)continue;
-      for(const candidate of extractArchivedRentalCandidates(doc,locality,text,now)){
+      const documentCandidates=extractArchivedRentalCandidates(doc,locality,text,now);
+      console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'document_extraction_completed',runId,localityId:locality.id,documentId:doc.documentId||null,sourceId:doc.sourceId||null,sourceFamily:doc.sourceFamily||'unknown',title:String(doc.title||'').slice(0,180),textChars:text.length,pageCount:Number(doc.pageCount||0),candidateCount:documentCandidates.length,extractionMethod:'scheduled_archive_catalogue_parser'}));
+      for(const candidate of documentCandidates){
         extracted++;
+        console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'property_card_candidate_formed',runId,localityId:locality.id,propertyId:candidate.propertyId,title:String(candidate.displayName||'').slice(0,180),unitType:candidate.unitType,evidenceCount:(candidate.evidence||[]).length,rentalEpisodeCount:(candidate.rentalEpisodes||[]).length,publicContactCount:(candidate.contacts||[]).length,hasAddress:Boolean(candidate.address),status:candidate.status}));
         const values=[...byId.values()];
         if(candidate.unitType==='house'&&candidate.mapReference&&candidate.rooms!=null&&candidate.areaSqm!=null){
           const componentUnits=values.filter((item:any)=>item.unitType==='apartment'&&normalizePropertyIdentity(item.displayName).startsWith(normalizePropertyIdentity(candidate.displayName)+' ')&&item.mapReference===candidate.mapReference&&item.rooms!=null&&item.areaSqm!=null);
@@ -888,11 +932,19 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
       coverageManifest.updatedAt=now;updates[manifestPath]=JSON.stringify(coverageManifest,null,2)+'\n';
     }
     byLocality[locality.id]={documents:docs.length+manualDocs.length,existingCards:properties.length,candidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,totalCards:byId.size};
+    propertyProcessingCursorLocality=locality.id;
+    console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'locality_processing_completed',runId,localityId:locality.id,...byLocality[locality.id],durationMs:Date.now()-localityStarted,memory:memory()}));
   }
   const changedPaths=Object.keys(updates);
-  if(!changedPaths.length)return {status:'idle',reason:'no_new_property_evidence',byLocality};
+  if(!changedPaths.length){
+    const report={status:'idle',reason:'no_new_property_evidence',runId,processedLocalities:localityBatch.map(item=>item.id),nextCursor:propertyProcessingCursorLocality,byLocality,durationMs:Date.now()-started};
+    console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'processing_cycle_completed',...report,memory:memory()}));
+    return report;
+  }
   const saved=await persistArchiveChanges({parentSha,entries,inventory,updates,now,leadUrl:'immogr-property-processing'});
-  return {status:'completed',commitSha:saved.commitSha,archiveBytes:saved.archiveBytes,changedPaths,byLocality};
+  const report={status:'completed',runId,commitSha:saved.commitSha,archiveBytes:saved.archiveBytes,changedPaths,processedLocalities:localityBatch.map(item=>item.id),nextCursor:propertyProcessingCursorLocality,byLocality,durationMs:Date.now()-started};
+  console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'processing_cycle_completed',...report,memory:memory()}));
+  return report;
 }
 
 const ARCHIVE_ROOT_PATH='data/immogr/archive/';
@@ -1002,9 +1054,10 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
 async function getBaseTreeSha(parentSha:string):Promise<string>{const c=await apiRequest('/git/commits/'+parentSha);return String(c.tree.sha);}
 async function readExistingBlobFromTree(entries:any[],path:string):Promise<string>{
   const item=entries.find((x:any)=>x.path===path);if(!item)return '';
-  const sha=String(item.sha||'');if(sha&&blobTextCache.has(sha))return blobTextCache.get(sha)!;
+  const sha=String(item.sha||'');
+  if(sha&&blobTextCache.has(sha)){const cached=blobTextCache.get(sha)!;blobTextCache.delete(sha);blobTextCache.set(sha,cached);return cached;}
   const ref=String((entries as any).__refSha||'main');
   const rawPath=String(path).split('/').map(encodeURIComponent).join('/');
-  try{const response=await fetch('https://raw.githubusercontent.com/'+REPOSITORY+'/'+ref+'/'+rawPath,{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public GitHub archive reader)'},signal:AbortSignal.timeout(7000)});if(response.ok){const content=await response.text();if(sha){if(blobTextCache.size>1500)blobTextCache.clear();blobTextCache.set(sha,content);}return content;}}catch{}
-  const blob=await apiRequest('/git/blobs/'+sha);const content=decodeBlob(blob);if(sha){if(blobTextCache.size>1500)blobTextCache.clear();blobTextCache.set(sha,content);}return content;
+  try{const response=await fetch('https://raw.githubusercontent.com/'+REPOSITORY+'/'+ref+'/'+rawPath,{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public GitHub archive reader)'},signal:AbortSignal.timeout(7000)});if(response.ok){const content=await response.text();if(sha)cacheBlobText(sha,content);return content;}}catch{}
+  const blob=await apiRequest('/git/blobs/'+sha);const content=decodeBlob(blob);if(sha)cacheBlobText(sha,content);return content;
 }
