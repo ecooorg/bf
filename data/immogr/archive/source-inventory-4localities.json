@@ -17782,10 +17782,15 @@
       "title": "Bündnerischer Lehrerverein 30",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer%20Lehrerverein",
       "period": "Discovered as a linked public archive/document from [s.n.] 270",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:34:09.677Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:34:09.677Z"
     },
     {
       "recordId": "src-8e8dc3bd650c4c06",
@@ -86812,6 +86817,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=F.%20Pieth&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-a34660835b9b8205",
+      "sourceId": "src-a34660835b9b8205",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer+Lehrerverein&lang=de",
+      "period": "Discovered as a linked public archive/document from Bündnerischer Lehrerverein 30",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+    },
+    {
+      "recordId": "src-f1cb37d97eeb2790",
+      "sourceId": "src-f1cb37d97eeb2790",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer+Lehrerverein&lang=fr",
+      "period": "Discovered as a linked public archive/document from Bündnerischer Lehrerverein 30",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+    },
+    {
+      "recordId": "src-bc59468fd9f34052",
+      "sourceId": "src-bc59468fd9f34052",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer+Lehrerverein&lang=en",
+      "period": "Discovered as a linked public archive/document from Bündnerischer Lehrerverein 30",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+    },
+    {
+      "recordId": "src-1416849d90be027e",
+      "sourceId": "src-1416849d90be027e",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Autor [s.n.]",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "period": "Discovered as a linked public archive/document from Bündnerischer Lehrerverein 30",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+    },
+    {
+      "recordId": "src-cdd03e78602a7940",
+      "sourceId": "src-cdd03e78602a7940",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 30",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "period": "Discovered as a linked public archive/document from Bündnerischer Lehrerverein 30",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+    },
+    {
+      "recordId": "src-1c9c792525b46d3f",
+      "sourceId": "src-1c9c792525b46d3f",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer%20Lehrerverein&page=2",
+      "period": "Discovered as a linked public archive/document from Bündnerischer Lehrerverein 30",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+    },
+    {
+      "recordId": "src-4217642e46cf7f4d",
+      "sourceId": "src-4217642e46cf7f4d",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "3",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer%20Lehrerverein&page=3",
+      "period": "Discovered as a linked public archive/document from Bündnerischer Lehrerverein 30",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer%20Lehrerverein"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -86832,7 +86928,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T01:33:57.972Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T01:34:09.677Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

@@ -3467,6 +3467,18 @@
       "lastCheckedAt": "2026-12-02T01:33:21.974Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c5b681f25b2c67c9",
+      "localityId": "passugg",
+      "name": "Bündnerischer Lehrerverein 30",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:34:09.677Z",
+      "lastCheckedAt": "2026-12-02T01:34:09.677Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
