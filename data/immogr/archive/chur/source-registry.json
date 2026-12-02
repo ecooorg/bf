@@ -2375,6 +2375,18 @@
       "lastCheckedAt": "2026-12-02T12:02:27.454Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ae22f9a1f6ebd323",
+      "localityId": "chur",
+      "name": "Official municipality portal: Chur",
+      "canonicalUrl": "https://www.chur.ch/",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:53:42.164Z",
+      "lastCheckedAt": "2026-12-02T16:53:42.164Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
