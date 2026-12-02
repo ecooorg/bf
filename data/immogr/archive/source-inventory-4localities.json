@@ -32740,10 +32740,15 @@
       "title": "Verein für Bündner Kulturforschung 10",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Berther,%20Norbert&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
       "period": "Discovered as a linked public archive/document from Berther, Norbert 10",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Berther,%20Norbert"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Berther,%20Norbert",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:47:18.371Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Berther,%20Norbert&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:47:18.371Z"
     },
     {
       "recordId": "src-ee6d09baf397c772",
@@ -119272,6 +119277,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&expand=type"
+    },
+    {
+      "recordId": "src-5fb02f06858db411",
+      "sourceId": "src-5fb02f06858db411",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Berther%2C+Norbert&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=de",
+      "period": "Discovered as a linked public archive/document from Verein für Bündner Kulturforschung 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Berther,%20Norbert&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+    },
+    {
+      "recordId": "src-6f6c241a307cfe2f",
+      "sourceId": "src-6f6c241a307cfe2f",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Berther%2C+Norbert&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=fr",
+      "period": "Discovered as a linked public archive/document from Verein für Bündner Kulturforschung 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Berther,%20Norbert&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+    },
+    {
+      "recordId": "src-6eebac648814410b",
+      "sourceId": "src-6eebac648814410b",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Berther%2C+Norbert&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=en",
+      "period": "Discovered as a linked public archive/document from Verein für Bündner Kulturforschung 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Berther,%20Norbert&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+    },
+    {
+      "recordId": "src-5c6a0ff907eabe67",
+      "sourceId": "src-5c6a0ff907eabe67",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Geschichte, Geografie 10",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:author=Berther,%20Norbert&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "period": "Discovered as a linked public archive/document from Verein für Bündner Kulturforschung 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Berther,%20Norbert&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -119292,7 +119349,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T02:47:06.074Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T02:47:18.371Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
