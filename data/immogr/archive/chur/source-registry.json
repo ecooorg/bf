@@ -6671,6 +6671,18 @@
       "lastCheckedAt": "2026-12-02T09:49:10.817Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d39b0e342855e9c8",
+      "localityId": "chur",
+      "name": "Schweizerische Bauzeitung 9’247",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:editor=Verlags-AG%20der%20akademischen%20technischen%20Vereine&f:journal=sbz-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:52:25.884Z",
+      "lastCheckedAt": "2026-12-02T09:52:25.884Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
