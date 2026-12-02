@@ -17332,10 +17332,15 @@
       "title": "Schmid, Martin 2",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid,%20Martin&f:journal=jbl-002",
       "period": "Discovered as a linked public archive/document from Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun 190",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=jbl-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=jbl-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:14:38.375Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid,%20Martin&f:journal=jbl-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:14:38.375Z"
     },
     {
       "recordId": "src-081a082b36044cdb",
@@ -77729,6 +77734,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991094360109705501/HierarchyTree?recordID=991094360109705501"
+    },
+    {
+      "recordId": "src-66093a8dedb3d162",
+      "sourceId": "src-66093a8dedb3d162",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid%2C+Martin&lang=de&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Schmid, Martin 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid,%20Martin&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-25d71e9fd6f45534",
+      "sourceId": "src-25d71e9fd6f45534",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid%2C+Martin&lang=fr&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Schmid, Martin 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid,%20Martin&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-4ec62bbe3b421650",
+      "sourceId": "src-4ec62bbe3b421650",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid%2C+Martin&lang=en&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Schmid, Martin 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid,%20Martin&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-77597711dd958c47",
+      "sourceId": "src-77597711dd958c47",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid,%20Martin",
+      "period": "Discovered as a linked public archive/document from Schmid, Martin 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid,%20Martin&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-d6af3247213b2985",
+      "sourceId": "src-d6af3247213b2985",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Lehrpersonen Graubünden 2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid,%20Martin&f:editor=Lehrpersonen%20Graub%C3%BCnden&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Schmid, Martin 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid,%20Martin&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-5eac97c6105979ee",
+      "sourceId": "src-5eac97c6105979ee",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:author=Schmid,%20Martin&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Schmid, Martin 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid,%20Martin&f:journal=jbl-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -77749,7 +77832,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T01:14:26.978Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T01:14:38.375Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
