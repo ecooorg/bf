@@ -38149,10 +38149,15 @@
       "title": "book trade,",
       "url": "https://openalex.org/keywords/book-trade",
       "period": "Discovered as a linked public archive/document from Research catalogue: \"Raget von Plant, Bürger zuo Chur, hat das Buoch zu Genff koufft\": Buchhandel, Buchdruck und Reformation in den Drei Bünden",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://openalex.org/W2933482307"
+      "discoveredFrom": "https://openalex.org/W2933482307",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:21:56.579Z",
+      "finalUrl": "https://openalex.org/keywords/book-trade",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-02T03:21:56.579Z"
     },
     {
       "recordId": "src-9d9f91ef7bce4a07",
@@ -133671,7 +133676,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T03:21:42.382Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T03:21:56.579Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

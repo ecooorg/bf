@@ -3899,6 +3899,18 @@
       "lastCheckedAt": "2026-12-02T03:21:03.879Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4fd47fd323c25b93",
+      "localityId": "chur",
+      "name": "book trade,",
+      "canonicalUrl": "https://openalex.org/keywords/book-trade",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-02T03:21:56.579Z",
+      "lastCheckedAt": "2026-12-02T03:21:56.579Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }
