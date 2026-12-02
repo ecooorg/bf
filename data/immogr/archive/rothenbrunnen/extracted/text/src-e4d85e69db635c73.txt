@@ -1,0 +1,326 @@
+Bad Rothenbrunnen in Graubünden 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Bad Rothenbrunnen in Graubünde... 
+
+ Bad Rothenbrunnen in Graubünden
+
+ Tarnuzzer, Christian 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Bad Rothenbrunnen in Graubünden / Christian Tarnuzzer - Zürich , 1897 
+
+ 1 Band : Ill. 
+
+ Zürich, ZB, Weitere Sammlungen , DU 1690 
+
+ LEADER 
+ 00000nam a22000002c 4500 
+
+ 001 
+ 991053461359705501 
+
+ 005 
+ 20241220132622.0 
+
+ 008 
+ 941027s1897 sz a |||| 00| | fre|d 
+
+ 035 
+
+ |a  (swissbib)175643628-41slsp_network 
+
+ 035 
+
+ |a  175643628 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)006593668EBI01 
+
+ 035 
+
+ |a  (Sz)vtls000733280 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991053461359705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990065936680205508 
+ |9  (41SLSP_UZB)990065936680205508 
+
+ 040 
+
+ |a  Sz 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Tarnuzzer, Christian 
+ |d  1860-1925 
+ |0  (DE-588)11761436X 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Bad Rothenbrunnen in Graubünden 
+ |c  Christian Tarnuzzer 
+
+ 264 
+
+ 1 
+
+ |a  Zürich 
+ |b  Orell Füssli 
+ |c  1897 
+
+ 300 
+
+ |a  1 Band 
+ |b  Ill. 
+
+ 852 
+ 4 
+
+ |b  Z01 
+ |c  05 
+ |j  DU 1690 
+ |9  (41SLSP_UZB)990065936680205508 
+
+ 900 
+
+ |a  IDSZRMedeaZBZ 
+ |b  IDSZRSWK 
+
+ 900 
+
+ |a  IDSZDEOD 
+
+ 949 
+
+ |c  05 
+ |p  11 
+ |j  DU 1690 
+ |b  Z01 
+ |9  (41SLSP_UZB)990065936680205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990065936680205508 
+ |9  (41SLSP_UZB)990065936680205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Weitere Sammlungen , DU 1690 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Alte Drucke und Rara 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Bad Rothenbrunnen in Graubünden / Christian Tarnuzzer 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Zürich , Orell Füssli , 1897 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Band : Ill. 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Person: 
+
+ Tarnuzzer, Christian (1860-1925) GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ Zürich 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Französisch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991053461359705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)175643628-41slsp_network 
+
+ 175643628 
+
+ (NEBIS)006593668EBI01 
+
+ (Sz)vtls000733280 
+
+ (EXLNZ-41SLSP_NETWORK)991053461359705501 
+
+ (41SLSP_UZB)990065936680205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen
