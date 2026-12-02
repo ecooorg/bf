@@ -79720,10 +79720,15 @@
       "title": "Rundgang durch Chur Chur, Stadtarchiv",
       "url": "https://foto-ch.ch/exhibitions/detail/19831",
       "period": "Discovered as a linked public archive/document from Foto Gross",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203"
+      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T05:02:15.078Z",
+      "finalUrl": "https://foto-ch.ch/exhibitions/detail/19831",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T05:02:15.078Z"
     },
     {
       "recordId": "src-0bf50d1cd645c7e4",
@@ -167195,7 +167200,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T05:02:00.771Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T05:02:15.078Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

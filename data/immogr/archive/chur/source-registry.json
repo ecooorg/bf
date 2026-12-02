@@ -4751,6 +4751,18 @@
       "lastCheckedAt": "2026-12-02T05:01:19.776Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-47b983db2bdfbdcb",
+      "localityId": "chur",
+      "name": "Rundgang durch Chur Chur, Stadtarchiv",
+      "canonicalUrl": "https://foto-ch.ch/exhibitions/detail/19831",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T05:02:15.078Z",
+      "lastCheckedAt": "2026-12-02T05:02:15.078Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
