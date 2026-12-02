@@ -3407,6 +3407,18 @@
       "lastCheckedAt": "2026-12-02T02:43:34.983Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-54e9eaf40a5a0f27",
+      "localityId": "chur",
+      "name": "Werbung 20’567",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:44:20.673Z",
+      "lastCheckedAt": "2026-12-02T02:44:20.673Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
