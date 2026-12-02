@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-02T16:42:03.202Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0ae5fcc3b2627ab6",
+      "localityId": "untervaz",
+      "name": "E-Periodica record for Untervaz: Die Fundstellen Untervaz -Haselboden und -Haselbodensenke : Forschungen zur Wirtschaftsgeschichte jungsteinzeitlicher Trockenbodensiedlungen Graubündens",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bmb-002/2010/0/381",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T17:15:25.473Z",
+      "lastCheckedAt": "2026-12-02T17:15:25.473Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

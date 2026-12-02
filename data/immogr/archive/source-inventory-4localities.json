@@ -10948,11 +10948,17 @@
       "title": "E-Periodica record for Untervaz: Die Fundstellen Untervaz -Haselboden und -Haselbodensenke : Forschungen zur Wirtschaftsgeschichte jungsteinzeitlicher Trockenbodensiedlungen Graubündens",
       "url": "https://www.e-periodica.ch/view/bmb-002/2010/0/381",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-0ae5fcc3b2627ab6",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:15:25.473Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-002/2010/0/381",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:15:25.473Z"
     },
     {
       "recordId": "src-8ab6ff2dd880197a",
@@ -11402,8 +11408,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin-mulin",
-  "lastCollectionAt": "2026-12-02T17:15:21.168Z",
+  "collectionCursorLocality": "untervaz",
+  "lastCollectionAt": "2026-12-02T17:15:25.473Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
