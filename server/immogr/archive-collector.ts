@@ -44,8 +44,10 @@ export function selectNextArchiveLead(records:Lead[],cursorLocality?:string,skip
 export function stableArchiveId(url:string):string { return 'src-'+createHash('sha256').update(url).digest('hex').slice(0,16); }
 
 export function isArchiveJunkTitle(value:string):boolean {
-  const text=String(value||'').toLowerCase().replaceAll('é','e').replaceAll('è','e').replaceAll('ê','e').replaceAll('ë','e').replaceAll('ô','o').replaceAll('ö','o').replaceAll('à','a').replaceAll('ä','a').replaceAll('ù','u').replaceAll('û','u').replaceAll('ü','u').replaceAll('ç','c').replace(/[^a-z0-9]+/g,' ').trim();
-  return text==='deutsch'||text==='francais'||text==='english'||text==='italiano'||text==='rumantsch'||text==='romansh'||/\bzeige\s+\d+\s+mehr\b/.test(text)||text.includes('les cahiers des musees de motiers')||text.includes('vayson de pradenne');
+  const text=String(value||'').toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+  return ['deutsch','francais','english','italiano','rumantsch','romansh','request rejected','access denied','403 forbidden','404 not found','page not found','skip to content','weiter zur navigation','zur navigation','navigation uberspringen'].includes(text)||
+    /^error(?:\\s+\\d+)?$/.test(text)||/^zeige\\s+\\d+\\s+mehr$/.test(text)||
+    text.includes('les cahiers des musees de motiers')||text.includes('vayson de pradenne');
 }
 function archiveUrlEvidence(value:any):string {
   const raw=String(value||'').trim();
@@ -59,11 +61,14 @@ export function isOutsideArchivePeriod(localityId:string,value:any):boolean {
 export function isArchiveSearchListingUrl(value:any):boolean {
   try {
     const url=new URL(String(value||''));
-    const pathname=url.pathname.toLowerCase();
-    const query=url.search.toLowerCase();
-    return pathname.split('/').includes('search')||
-      (pathname.endsWith('/results')&&['lookfor=','q=','query='].some(key=>query.includes(key)))||
-      pathname.includes('/cdx/search/cdx');
+    const pathname=url.pathname.toLowerCase().replace(/\\/$/,'');
+    const params=url.searchParams;
+    const apiSearch=pathname.endsWith('/api.php')&&(params.has('list')||params.has('generator')||params.get('action')==='wbsearchentities'||params.has('gsrsearch')||params.has('srsearch'));
+    const catalogueSearch=pathname.endsWith('/advancedsearch.php')||(pathname.endsWith('/volumes')&&params.has('q'))||(pathname.endsWith('/works')&&params.has('search'));
+    const openDataCatalogue=pathname.endsWith('/api/explore/v2.1/catalog/datasets');
+    return pathname.split('/').includes('search')||pathname.includes('/cdx/search/cdx')||
+      (pathname.endsWith('/results')&&['lookfor','q','query'].some(key=>params.has(key)))||
+      pathname.endsWith('/record/search')||apiSearch||catalogueSearch||openDataCatalogue;
   } catch { return false; }
 }
 export function isRelevantArchiveLead(lead:Lead):boolean {
@@ -72,18 +77,18 @@ export function isRelevantArchiveLead(lead:Lead):boolean {
   const evidence=[lead.title,archiveUrlEvidence(lead.url),lead.period,archiveUrlEvidence(lead.discoveredFrom)].join(' ');
   return !isOutsideArchivePeriod(locality,evidence)&&hasLocalitySignal(locality,evidence);
 }
-export function prepareArchiveQueue(records:Lead[]):{records:Lead[];rejectedJunk:number;manualReviewCount:number}{
- const retained:Lead[]=[];let rejectedJunk=0;let manualReviewCount=0;
+export function prepareArchiveQueue(records:Lead[]):{records:Lead[];rejectedJunk:number;rejectedIrrelevant:number;manualReviewCount:number}{
+ const retained:Lead[]=[];let rejectedJunk=0;let rejectedIrrelevant=0;let manualReviewCount=0;
  for(const row of records){
-  if(isArchiveJunkTitle(String(row.title||''))){rejectedJunk++;continue;}
-  if(isArchiveSearchListingUrl(row.url)){retained.push({...row,fullCaptureStatus:'manual_review',manualReviewReason:'Search listing pages are discovery-only and are not archived as locality documents'});manualReviewCount++;continue;}
   const locality=String(row.locality||'');
-  if(locality&&isOutsideArchivePeriod(locality,[row.title,archiveUrlEvidence(row.url),row.period].join(' '))){retained.push({...row,fullCaptureStatus:'manual_review',manualReviewReason:'Source date is outside the locality archive period'});manualReviewCount++;continue;}
-  const pending=row.fullCaptureStatus==='pending'||!row.fullCaptureStatus;
-  if(pending&&!isRelevantArchiveLead(row)){retained.push({...row,fullCaptureStatus:'manual_review',manualReviewReason:'Missing whole-word locality signal in title, URL path, period or parent source context'});manualReviewCount++;continue;}
+  if(!LOCALITIES.includes(locality)){rejectedIrrelevant++;continue;}
+  if(isArchiveJunkTitle(String(row.title||''))||isArchiveSearchListingUrl(row.url)){rejectedJunk++;continue;}
+  const evidence=[row.title,archiveUrlEvidence(row.url),row.period,archiveUrlEvidence(row.discoveredFrom)].join(' ');
+  if(isOutsideArchivePeriod(locality,evidence)||!hasLocalitySignal(locality,evidence)){rejectedIrrelevant++;continue;}
+  if(row.fullCaptureStatus==='manual_review')manualReviewCount++;
   retained.push(row);
  }
- return {records:retained,rejectedJunk,manualReviewCount};
+ return {records:retained,rejectedJunk,rejectedIrrelevant,manualReviewCount};
 }
 
 export function mayExpandArchiveQueue(records:Lead[],currentLead:Lead):boolean {
@@ -93,13 +98,12 @@ export function isArchiveJunkDocument(doc:any,localityId=''):boolean {
   const title=String(doc.title||'');
   const publisherTitle=String(doc.publisherTitle||'');
   const locality=String(localityId||doc.localityId||doc.locality||'');
-  if(isArchiveJunkTitle(title)||isArchiveJunkTitle(publisherTitle)||isArchiveSearchListingUrl(doc.url||doc.sourceUrl))return true;
-  if(locality&&isOutsideArchivePeriod(locality,[title,publisherTitle,archiveUrlEvidence(doc.url||doc.sourceUrl),doc.period,doc.publishedAt].join(' ')))return true;
-  if(title.toLowerCase().includes('e-periodica')&&isArchiveJunkTitle(publisherTitle))return true;
-  if(title.toLowerCase().includes('vayson de pradenne')||title.toLowerCase().includes('les cahiers des musees de motiers'))return true;
+  const url=doc.url||doc.sourceUrl;
+  if(isArchiveJunkTitle(title)||isArchiveJunkTitle(publisherTitle)||isArchiveSearchListingUrl(url))return true;
+  const evidence=[title,publisherTitle,archiveUrlEvidence(url),doc.period,doc.sourcePeriod,doc.publishedAt,doc.extractedText].filter(Boolean).join(' ');
+  if(locality&&(isOutsideArchivePeriod(locality,evidence)||!hasLocalitySignal(locality,evidence)))return true;
   return false;
 }
-
 
 export function extractIIIFManifest(manifest:any):{title:string;text:string;pageCount:number;links:Array<{url:string;label:string}>} {
   const metadata=Array.isArray(manifest?.metadata)?manifest.metadata:[];
@@ -312,11 +316,12 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Rec
     const preparedQueue=prepareArchiveQueue(rawRecords);
     const records=preparedQueue.records;
     const rejectedRecords=preparedQueue.rejectedJunk;
+    const rejectedIrrelevant=preparedQueue.rejectedIrrelevant;
     const manualReviewCount=preparedQueue.manualReviewCount;
     inventory.records=records;
     const lead=selectNextArchiveLead(records,String(inventory.collectionCursorLocality||''),skipUrls);
     activeLead=lead||undefined;
-    if(!lead){if(rejectedRecords||manualReviewCount){const cleaned=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now:new Date().toISOString(),leadUrl:'immogr-relevance-cleanup'});return {status:'queue_cleaned',rejectedRecords,manualReviewCount,commitSha:cleaned.commitSha};}return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};}
+    if(!lead){if(rejectedRecords||rejectedIrrelevant||manualReviewCount){const cleaned=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now:new Date().toISOString(),leadUrl:'immogr-relevance-cleanup'});return {status:'queue_cleaned',rejectedRecords,rejectedIrrelevant,manualReviewCount,commitSha:cleaned.commitSha};}return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};}
     const locality=String(lead.locality);
     const now=new Date().toISOString();
     const sourceId=stableArchiveId(lead.url);
@@ -333,6 +338,19 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Rec
       inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
       const changed=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:lead.url});
       return {status:'source_error',locality,sourceId,attempts,reason:lead.lastError,commitSha:changed.commitSha};
+    }
+    const capturedEvidence=[lead.title,lead.period,archiveUrlEvidence(lead.url),capture.title,capture.text].filter(Boolean).join(' ');
+    if(isArchiveJunkTitle(capture.title)||isArchiveSearchListingUrl(capture.finalUrl)){
+      lead.fullCaptureStatus='manual_review';lead.manualReviewReason='Capture returned an error/interstitial/search index; the page itself is not archived';
+      inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
+      const changed=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:lead.url});
+      return {status:'manual_review',locality,reason:lead.manualReviewReason,commitSha:changed.commitSha};
+    }
+    if(!hasLocalitySignal(locality,capturedEvidence)){
+      inventory.records=records.filter((row:any)=>String(row.url||'')!==String(lead.url||''));
+      inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
+      const changed=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:lead.url});
+      return {status:'filtered',locality,reason:'Captured title/text has no whole-phrase locality signal',commitSha:changed.commitSha};
     }
     const base='data/immogr/archive/'+locality;
     const docPath=base+'/documents.jsonl',registryPath=base+'/source-registry.json',manifestPath=base+'/manifest.json';
@@ -374,7 +392,7 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Rec
       const sameSite=isSameSiteUrl(capture.finalUrl,u.toString());
       const hint=(link.label+' '+u.pathname+' '+u.search).toLowerCase();
       const archiveHint=/(archiv|geschichte|chronik|brosch|katalog|catalogue|catalog|karte|map|foto|bild|image|iiif|canvas|scan|museum|dokument|document|prospekt|tourismus|ortsnamen|publikation|newspaper|periodical|collection|snapshot|book|file|research|heritage|cultura|record|object|article|digital|manuscript|handschrift|letter|brief|journal|issue|volume|postcard|plan|report|index|item|unterkunft|ferienwohnung|ferienhaus|gastgeber)/i.test(hint)||hint.includes('.pdf');
-      const localHint=hasLocalitySignal(locality,link.label+' '+u.toString()+' '+lead.title+' '+lead.url);
+      const localHint=hasLocalitySignal(locality,link.label+' '+u.toString()+' '+capture.title+' '+capture.text);
       const blockedHosts=['booking.com','airbnb.com','vrbo.com','homegate.ch','immoscout24.ch','comparis.ch','flatfox.ch','realadvisor.ch','tripadvisor.com','expedia.com','agoda.com','facebook.com','instagram.com','google.com','bing.com','yahoo.com'];
       const blockedHost=blockedHosts.some(host=>u.hostname===host||u.hostname.endsWith('.'+host));
       const excluded=blockedHost||isArchiveSearchListingUrl(u.toString())||/[?&](utm_[^=]*|gclid|fbclid)=/i.test(u.search);
@@ -494,8 +512,13 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
   for(const locality of PROPERTY_LOCALITIES){
     const base='data/immogr/archive/'+locality.id;
     const storedDocs=parseJsonl(await readExistingBlobFromTree(entries,base+'/documents.jsonl')||'');
-    const docs=storedDocs.filter((doc:any)=>!isArchiveJunkDocument(doc,locality.id));
-    const removedDocs=storedDocs.filter((doc:any)=>isArchiveJunkDocument(doc,locality.id));
+    const docs:any[]=[];const removedDocs:any[]=[];const extractedTextByDocumentId=new Map<string,string>();
+    for(const doc of storedDocs){
+      let extractedText=String(doc.extractedText||'');
+      if(!extractedText&&doc.textPath)extractedText=await readExistingBlobFromTree(entries,String(doc.textPath)).catch(()=> '');
+      if(isArchiveJunkDocument({...doc,extractedText},locality.id))removedDocs.push(doc);
+      else {docs.push(doc);extractedTextByDocumentId.set(String(doc.documentId||''),extractedText);}
+    }
     const manualDocs=await readManualUploadDocuments(locality.id);
     const allDocs=[...docs,...manualDocs];
     const properties=parseJsonl(await readExistingBlobFromTree(entries,base+'/properties.jsonl')||'');
@@ -503,7 +526,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     let extracted=0,added=0,updated=0,deduplicated=0;
     for(const doc of allDocs){
       if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds|owner_supplied_public_exports/.test(String(doc.sourceFamily||'')))continue;
-      let text=String(doc.extractedText||'');
+      let text=String(doc.extractedText||extractedTextByDocumentId.get(String(doc.documentId||''))||'');
       if(!text&&doc.textPath)text=await readExistingBlobFromTree(entries,String(doc.textPath)).catch(()=> '');
       if(!text)continue;
       for(const candidate of extractArchivedRentalCandidates(doc,locality,text,now)){
@@ -568,7 +591,9 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     }
     const registryBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{"sources":[]}');
     const rowsBefore=Array.isArray(registryBefore)?registryBefore:(registryBefore.sources||[]);
-    const removedSearchSources=rowsBefore.filter((row:any)=>isArchiveSearchListingUrl(row.canonicalUrl||row.url)||isOutsideArchivePeriod(locality.id,[row.title,row.period,archiveUrlEvidence(row.canonicalUrl||row.url)].join(' '))).length;
+    const retainedDocSourceIds=new Set(docs.map((doc:any)=>String(doc.sourceId||'')));
+    const sourceIsJunk=(row:any)=>isArchiveJunkTitle(String(row.name||''))||isArchiveSearchListingUrl(row.canonicalUrl||row.url)||isOutsideArchivePeriod(locality.id,[row.name,row.period,archiveUrlEvidence(row.canonicalUrl||row.url)].join(' '))||(!hasLocalitySignal(locality.id,[row.name,archiveUrlEvidence(row.canonicalUrl||row.url),row.period].join(' '))&&!retainedDocSourceIds.has(String(row.sourceId||'')));
+    const removedSearchSources=rowsBefore.filter(sourceIsJunk).length;
     const manifestBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/manifest.json')||'{}');
     const expectedOwnerSources=manualDocs.filter((doc:any)=>doc.sourceFamily==='owner_supplied_public_exports').length;
     const currentOwnerFamily=(manifestBefore.sourceFamilies||[]).find((family:any)=>family.id==='owner_supplied_public_exports');
@@ -577,7 +602,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
       const rows=rowsBefore;
       const removedIds=new Set(removedDocs.map((doc:any)=>String(doc.sourceId||'')));
       const retainedIds=new Set(docs.map((doc:any)=>String(doc.sourceId||'')));
-      const nextRows=rows.filter((row:any)=>(!removedIds.has(String(row.sourceId||''))||retainedIds.has(String(row.sourceId||'')))&&!isArchiveSearchListingUrl(row.canonicalUrl||row.url)&&!isOutsideArchivePeriod(locality.id,[row.title,row.period,archiveUrlEvidence(row.canonicalUrl||row.url)].join(' ')));
+      const nextRows=rows.filter((row:any)=>(!removedIds.has(String(row.sourceId||''))||retainedIds.has(String(row.sourceId||'')))&&!sourceIsJunk(row));
       const removedSearchSourcesAfter=rows.length-nextRows.length;
       if(removedDocs.length)updates[base+'/documents.jsonl']=jsonl(docs);
       if(removedDocs.length||removedSearchSourcesAfter)updates[base+'/source-registry.json']=JSON.stringify({sources:nextRows},null,2)+'\n';

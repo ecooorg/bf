@@ -232,19 +232,19 @@ test('P132.27 source and GitHub request timeouts retry with bounded backoff',asy
  assert.ok(collector.includes('if(!isTimeoutError(error)||attempt===2)'));
 });
 
-test('locality filter retains uncertain leads as manual_review instead of deleting a locality queue',()=>{
+test('archive queue drops search indexes, off-locality leads and junk before capture',()=>{
  const [first,second]=ARCHIVE_LOCALITIES;
  const validFirst={locality:first.id,title:first.canonicalName+' accommodation source',url:'https://example.org/'+first.id,fullCaptureStatus:'pending'};
  const validSecond={locality:second.id,title:second.canonicalName+' accommodation source',url:'https://example.org/'+second.id,fullCaptureStatus:'pending'};
- const uncertain={locality:second.id,title:'Regional archive index',url:'https://example.org/archive',fullCaptureStatus:'pending'};
+ const unrelated={locality:second.id,title:'Regional archive index',url:'https://example.org/archive',fullCaptureStatus:'pending'};
  const junk={locality:first.id,title:'Vayson de Pradenne',url:'https://example.org/junk',fullCaptureStatus:'pending'};
- const result=prepareArchiveQueue([validFirst,validSecond,uncertain,junk]);
- assert.equal(result.records.length,3);
- assert.equal(result.rejectedJunk,1);
- assert.equal(result.manualReviewCount,1);
- assert.equal(result.records.find(x=>x.url===validFirst.url).fullCaptureStatus,'pending');
- assert.equal(result.records.find(x=>x.url===validSecond.url).fullCaptureStatus,'pending');
- assert.equal(result.records.find(x=>x.url===uncertain.url).fullCaptureStatus,'manual_review');
+ const search={locality:second.id,title:'Search Passugg',url:'https://api.memobase.ch/record/search?q=Passugg',fullCaptureStatus:'pending'};
+ const result=prepareArchiveQueue([validFirst,validSecond,unrelated,junk,search]);
+ assert.equal(result.records.length,2);
+ assert.equal(result.rejectedJunk,2);
+ assert.equal(result.rejectedIrrelevant,1);
+ assert.ok(result.records.some(x=>x.url===validFirst.url));
+ assert.ok(result.records.some(x=>x.url===validSecond.url));
 });
 
 test('manual upload parser turns unnumbered residential brochure lines into unit candidates and rejects hotel rooms',()=>{
@@ -292,11 +292,15 @@ test('e-periodica search result pages are discovery-only and never archived as d
  assert.equal(isArchiveSearchListingUrl('https://swisscollections.ch/Search/Results?lookfor=praden'),true);
  assert.equal(isArchiveSearchListingUrl('https://web.archive.org/cdx/search/cdx?url=example.org'),true);
  assert.equal(isArchiveSearchListingUrl('https://api.memobase.ch/record/search?q=praden'),true);
+ assert.equal(isArchiveSearchListingUrl('https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Praden'),true);
+ assert.equal(isArchiveSearchListingUrl('https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Passugg'),true);
+ assert.equal(isArchiveSearchListingUrl('https://www.googleapis.com/books/v1/volumes?q=Chur'),true);
  assert.equal(isRelevantArchiveLead(searchLead),false);
  const prepared=prepareArchiveQueue([searchLead]);
- assert.equal(prepared.records[0].fullCaptureStatus,'manual_review');
+ assert.equal(prepared.records.length,0);
+ assert.equal(prepared.rejectedJunk,1);
  const previouslyCaptured=prepareArchiveQueue([{...searchLead,fullCaptureStatus:'captured_text'}]);
- assert.equal(previouslyCaptured.records[0].fullCaptureStatus,'manual_review');
+ assert.equal(previouslyCaptured.records.length,0);
  assert.equal(isArchiveSearchListingUrl('https://example.org/results?lookfor=ferienwohnung'),true);
  assert.equal(isArchiveSearchListingUrl('https://web.archive.org/cdx/search/cdx?url=example.org'),true);
  assert.equal(isArchiveSearchListingUrl('https://example.org/files/unterkunftsverzeichnis.pdf'),false);
@@ -309,6 +313,21 @@ test('archive admission and cleanup enforce each locality profile date window',(
  assert.equal(isOutsideArchivePeriod('praden','Praden Unterkunftsverzeichnis 2015'),false);
  const outOfPeriod={locality:'praden',title:'Praden 1949',url:'https://example.org/praden/1949.pdf',period:'1949',fullCaptureStatus:'pending'};
  assert.equal(isRelevantArchiveLead(outOfPeriod),false);
- assert.equal(prepareArchiveQueue([outOfPeriod]).records[0].fullCaptureStatus,'manual_review');
+ assert.equal(prepareArchiveQueue([outOfPeriod]).records.length,0);
  assert.equal(isArchiveJunkDocument({title:'Praden 1949',url:'https://example.org/praden/1949.pdf'},'praden'),true);
+});
+
+test('owner-supplied PDF extraction retains the full private archive text allowance',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const manualIndex=await readFile(new URL('../server/immogr/manual-upload-index.ts',import.meta.url),'utf8');
+ assert.match(manualIndex,/MAX_EXTRACTED_CHARS = 1_500_000/);
+ assert.match(manualIndex,/slice\\(0, MAX_EXTRACTED_CHARS\\)/);
+ assert.doesNotMatch(manualIndex,/slice\\(0,\\s*2000\\)/);
+});
+
+test('captured archive documents must carry a whole-phrase locality signal and are purged otherwise',()=>{
+ const locality=ARCHIVE_LOCALITIES.find(x=>x.id==='praden')||ARCHIVE_LOCALITIES[0];
+ assert.equal(isArchiveJunkDocument({title:'Request Rejected',publisherTitle:'Praden archive PDF',url:'https://example.org/praden.pdf'},locality.id),true);
+ assert.equal(isArchiveJunkDocument({title:'Unrelated museum article',publisherTitle:'Museum journal',url:'https://example.org/article.pdf',extractedText:'A general Swiss museum record.'},locality.id),true);
+ assert.equal(isArchiveJunkDocument({title:'Praden accommodation brochure',publisherTitle:'Praden Tourism',url:'https://example.org/praden.pdf',extractedText:'Ferienwohnung in Praden.'},locality.id),false);
 });
