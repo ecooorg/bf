@@ -5387,6 +5387,18 @@
       "lastCheckedAt": "2026-12-02T04:05:55.971Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-daa213743f5056d7",
+      "localityId": "passugg",
+      "name": "Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde 60",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=history,%20geography&f:journal=bmb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:07:08.280Z",
+      "lastCheckedAt": "2026-12-02T04:07:08.280Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
