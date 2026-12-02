@@ -44,7 +44,7 @@
     "rothenbrunnen",
     "says"
   ],
-  "currentLocality": null,
+  "currentLocality": "scharans",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -449,5 +449,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:38:49.349Z"
+  "updatedAt": "2026-12-02T21:38:51.037Z"
 }
