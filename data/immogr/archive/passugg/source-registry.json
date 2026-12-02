@@ -5327,6 +5327,18 @@
       "lastCheckedAt": "2026-12-02T03:57:15.682Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3be21af514c3845d",
+      "localityId": "passugg",
+      "name": "Werbung 29",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=history,%20geography&f:type=Advertising",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:59:27.175Z",
+      "lastCheckedAt": "2026-12-02T03:59:27.175Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
