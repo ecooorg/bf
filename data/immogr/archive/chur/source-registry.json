@@ -2003,6 +2003,18 @@
       "lastCheckedAt": "2026-12-02T00:31:09.573Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a55e3f7e1c12a2a9",
+      "localityId": "chur",
+      "name": "Zuzug I Umzug I Wegzug",
+      "canonicalUrl": "https://www.chur.ch/index.php/einwohnerdienste",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:31:53.974Z",
+      "lastCheckedAt": "2026-12-02T00:31:53.974Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
