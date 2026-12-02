@@ -272,7 +272,7 @@ Detailed `REQ-*` criteria live in `TECHNICAL_SPECIFICATION.md`. This map must no
 | `BIO-005` | Architect: useful validated downloadable artifact on success; honest SUCCESS/PARTIAL/FAILED otherwise. | Spec §§7.1, 10.2; `REQ-GEN-*`; `REQ-UI-001` | Real artifact, validators, download policy, recovery. |
 | `BIO-006` | User outcomes primary; tests/CI/deploy reported separately. | `REQ-TEST-001`; testing docs | Evidence labeled by type and commit. |
 | `BIO-007` | Requirements stay traceable; none silently dropped. | Spec + `ROADMAP.md` | No orphan requirements/stages. |
-| `BIO-008` | Preserve completed stages and historical evidence; add status, do not rewrite the past. New changelog/report lines must stay maximally short (see §5 History density). | Roadmap, report, changelog, user-value docs | Additive + dense history. |
+| `BIO-008` | Preserve completed stages and historical evidence; add status, do not rewrite the past. New changelog records must stay maximally short (see §5 History density). | Roadmap, changelog, user-value docs | Additive + dense history. |
 | `BIO-009` | Each session reconstructs state and chooses its own task; prior assistants do not bind the next. | This file + roadmap | Task derived from current gaps. |
 
 New obligations need owner approval before becoming normative.
@@ -345,7 +345,7 @@ Mandatory tests and gates for **this** change always apply; P4 is extra standalo
 
 ### History density (binding — canonical changelog)
 
-`CHANGELOG.md` is the only current project-history file. It contains both product/change records and technical implementation/verification evidence; use one patch heading with clearly labelled `Change record` and `Technical record` subsections where both kinds of information exist. Do not create, restore, or reference a separate `CHANGELOG.md`.
+`CHANGELOG.md` is the only current project-history file. It contains both product/change records and technical implementation/verification evidence; use one patch heading with clearly labelled `Change record` and `Technical record` subsections where both kinds of information exist. Do not create, restore, or reference a separate `TECHNICAL_REPORT.md`.
 
 **MUST NOT** rewrite or delete existing historical records during ordinary patch updates. The Owner may explicitly authorize a full-history consolidation or correction. New records are added at the top and remain concise, factual, and evidence-bounded. Record implementation scope, tests, observed outcomes, and `NOT_RUN` limits without inventing results.
 
