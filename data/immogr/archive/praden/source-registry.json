@@ -2999,6 +2999,18 @@
       "lastCheckedAt": "2026-12-02T00:55:01.775Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e06fd9c6db857099",
+      "localityId": "praden",
+      "name": "mehr...",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/fotowettbewerb",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-02T00:55:40.271Z",
+      "lastCheckedAt": "2026-12-02T00:55:40.271Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
