@@ -13471,56 +13471,23 @@
       "sourceType": "public_catalogue_record"
     },
     {
-      "recordId": "src-b705f0ea31c5b59e",
-      "locality": "thusis",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Thusis: Unsere Rechnungen : 1. Januar bis 31. Dezember 1940",
-      "url": "https://www.e-periodica.ch/view/ims-004/1940/77/182",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Thusis%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-2971d00f88fca54c",
-      "locality": "thusis",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Thusis: /view/ims-004/1940/77/183",
-      "url": "https://www.e-periodica.ch/view/ims-004/1940/77/183",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Thusis%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-8d776050c1f11365",
-      "locality": "thusis",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Thusis: /view/ims-004/1940/77/184",
-      "url": "https://www.e-periodica.ch/view/ims-004/1940/77/184",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Thusis%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-762fdc9b3ce35cee",
       "locality": "thusis",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Thusis: Geschichte der Reformation von Graubünden : aus zuverlässigen Quellen sorgfältig geschöpft, und auf Befehl der Hochwürdigen, im Juni zu Schuls im Unterengadin gehaltenen evangel. Synode, als Denkmal der dritten Sekular-Jubelfeier der Bündnerischen Reformation herausgegeben von Leonhard Truog, Pfarrer in Thusis, Mitglied des evang. Kantonal-Kirchenraths und Vice-Dekan des Löbl. grauen obern Bundes ",
       "url": "https://swisscollections.ch/Record/991003504729705501?sid=268735448",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Thusis%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-762fdc9b3ce35cee",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T20:56:20.620Z",
+      "finalUrl": "https://swisscollections.ch/Record/991003504729705501?sid=268735448",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T20:56:20.620Z"
     },
     {
       "recordId": "src-eed1e66d5f546e2a",
@@ -13574,8 +13541,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "sils-im-domleschg",
-  "lastCollectionAt": "2026-12-02T20:53:14.421Z",
+  "collectionCursorLocality": "thusis",
+  "lastCollectionAt": "2026-12-02T20:56:20.620Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

@@ -1,0 +1,426 @@
+Geschichte der Reformation von Graubünden 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Geschichte der Reformation von... 
+
+ Geschichte der Reformation von Graubünden: aus zuverlässigen Quellen sorgfältig geschöpft, und auf Befehl der Hochwürdigen, im Juni zu Schuls im Unterengadin gehaltenen evangel. Sy...
+
+ Truog, Leonhard 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Bestellen via eBooks on Demand (EOD). Basel, Universitätsbibliothek 
+
+ Bestellen via eBooks on Demand (EOD). Bern, Universitätsbibliothek 
+
+ Kurzformat 
+
+ Geschichte der Reformation von Graubünden : aus zuverlässigen Quellen sorgfältig geschöpft, und auf Befehl der Hochwürdigen, im Juni zu Schuls im Unterengadin gehaltenen evangel. Synode, als Denkmal der dritten Sekular-Jubelfeier der Bündnerischen Reformation herausgegeben / von Leonhard Truog, Pfarrer in Thusis, Mitglied des evang. Kantonal-Kirchenraths und Vice-Dekan des Löbl. grauen obern Bundes - Chur , 1819 
+
+ XII S., [2] Bl., 132 S. : 8° 
+
+ Bern, UB Münstergasse , MUE Laut 835 : 7 
+
+ Bern, UB Speichermagazin , BeM ZB Theol 4669 ( beigebunden Kind, Reformation )
+
+ Basel, Universitätsbibliothek , UBH VB D 510:3 
+
+ LEADER 
+ 00000nam a22000007c 4500 
+
+ 001 
+ 991003504729705501 
+
+ 005 
+ 20240321233813.0 
+
+ 008 
+ 050111s1819 sz 00| | ger 
+
+ 019 
+
+ |a  Unikatsaufnahme, gesperrt für das Anhängen weiterer Signaturen 
+ |5  IDSBB/13.08.2020/bv,cpi 
+
+ 035 
+
+ |a  (swissbib)046402969-41slsp_network 
+
+ 035 
+
+ |a  046402969 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)003511895DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991003504729705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9935118950105504 
+ |9  (41SLSP_UBS)9935118950105504 
+
+ 035 
+
+ |a  (41SLSP_UBE)99116744092605511 
+ |9  (41SLSP_UBE)99116744092605511 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A100 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Truog, Leonhard 
+ |d  1760-1848 
+ |0  (DE-588)100647979 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Geschichte der Reformation von Graubünden 
+ |b  aus zuverlässigen Quellen sorgfältig geschöpft, und auf Befehl der Hochwürdigen, im Juni zu Schuls im Unterengadin gehaltenen evangel. Synode, als Denkmal der dritten Sekular-Jubelfeier der Bündnerischen Reformation herausgegeben 
+ |c  von Leonhard Truog, Pfarrer in Thusis, Mitglied des evang. Kantonal-Kirchenraths und Vice-Dekan des Löbl. grauen obern Bundes 
+
+ 264 
+
+ 1 
+
+ |a  Chur 
+ |b  gedruckt bei A. T. Otto 
+ |c  1819 
+
+ 300 
+
+ |a  XII S., [2] Bl., 132 S. 
+ |c  8° 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 700 
+ 1 
+
+ |a  Otto, A. T. 
+ |4  prt 
+ |0  (DE-588)112591047X 
+
+ 751 
+
+ |a  Chur 
+ |0  (DE-588)4010189-7 
+
+ 852 
+ 4 
+
+ |b  B404 
+ |c  404U3 
+ |j  MUE Laut 835 : 7 
+ |9  (41SLSP_UBE)99116744092605511 
+
+ 852 
+ 4 
+
+ |b  B400 
+ |c  400H2 
+ |j  BeM ZB Theol 4669 
+ |9  (41SLSP_UBE)99116744092605511 
+
+ 852 
+ 4 
+
+ |b  A100 
+ |c  MAG 
+ |j  UBH VB D 510:3 
+ |9  (41SLSP_UBS)9935118950105504 
+
+ 900 
+
+ |a  IDSIxunikat 
+
+ 949 
+
+ |c  404U3 
+ |p  12 
+ |j  MUE Laut 835 : 7 
+ |b  B404 
+ |9  (41SLSP_UBE)99116744092605511 
+
+ 949 
+
+ |c  400H2 
+ |z  beigebunden Kind, Reformation 
+ |p  10 
+ |j  BeM ZB Theol 4669 
+ |b  B400 
+ |9  (41SLSP_UBE)99116744092605511 
+
+ 949 
+
+ |c  MAG 
+ |p  12 
+ |j  UBH VB D 510:3 
+ |b  A100 
+ |9  (41SLSP_UBS)9935118950105504 
+
+ 986 
+
+ |a  (41SLSP_UBE)99116744092605511 
+ |9  (41SLSP_UBE)99116744092605511 
+
+ 986 
+
+ |a  (41SLSP_UBS)9935118950105504 
+ |9  (41SLSP_UBS)9935118950105504 
+
+ 990 
+
+ |f  akmedea 
+ |9  local 
+ |9  (41SLSP_UBS)9935118950105504 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Bern, UB Münstergasse , MUE Laut 835 : 7 
+
+ Bern, UB Speichermagazin , BeM ZB Theol 4669 ( beigebunden Kind, Reformation )
+
+ Basel, Universitätsbibliothek , UBH VB D 510:3 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Alte Drucke und Rara 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Geschichte der Reformation von Graubünden : aus zuverlässigen Quellen sorgfältig geschöpft, und auf Befehl der Hochwürdigen, im Juni zu Schuls im Unterengadin gehaltenen evangel. Synode, als Denkmal der dritten Sekular-Jubelfeier der Bündnerischen Reformation herausgegeben / von Leonhard Truog, Pfarrer in Thusis, Mitglied des evang. Kantonal-Kirchenraths und Vice-Dekan des Löbl. grauen obern Bundes 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Chur , gedruckt bei A. T. Otto , 1819 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ XII S., [2] Bl., 132 S. ; 8° 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Person: 
+
+ DruckerIn 
+
+ Otto, A. T. GND 
+
+ (weitere ohne Rolle) 
+
+ Truog, Leonhard (1760-1848) GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort (normiert): 
+
+ Chur GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ Chur 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991003504729705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)046402969-41slsp_network 
+
+ 046402969 
+
+ (IDSBB)003511895DSV01 
+
+ (EXLNZ-41SLSP_NETWORK)991003504729705501 
+
+ (41SLSP_UBS)9935118950105504 
+
+ (41SLSP_UBE)99116744092605511 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen
