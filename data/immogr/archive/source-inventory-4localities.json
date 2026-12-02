@@ -10660,15 +10660,15 @@
       "title": "Chur Summer Guide 2023 — accommodation section, pages 48–51",
       "url": "https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf",
       "period": "2023",
-      "discoveryStatus": "discovered",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "sourceId": "src-b10194b25c06d2cd",
       "attempts": 0,
-      "lastAttemptAt": null,
-      "finalUrl": null,
+      "lastAttemptAt": "2026-12-02T11:45:06.906Z",
+      "finalUrl": "https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf",
       "captureReason": null,
-      "capturedAt": null,
+      "capturedAt": "2026-12-02T11:45:06.906Z",
       "discoveredFrom": "Official Chur tourism publication; owner manual-upload source list"
     },
     {
@@ -10780,7 +10780,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:43:11.107Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T11:45:06.906Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

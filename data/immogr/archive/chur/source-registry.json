@@ -2315,6 +2315,18 @@
       "lastCheckedAt": "2026-12-02T11:25:10.941Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b10194b25c06d2cd",
+      "localityId": "chur",
+      "name": "Chur Summer Guide 2023 — accommodation section, pages 48–51",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T11:45:06.906Z",
+      "lastCheckedAt": "2026-12-02T11:45:06.906Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
