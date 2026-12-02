@@ -5063,6 +5063,18 @@
       "lastCheckedAt": "2026-12-02T03:33:16.772Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0b043324b3208bf2",
+      "localityId": "passugg",
+      "name": "Anhang 60",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:type=Appendix",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:34:10.273Z",
+      "lastCheckedAt": "2026-12-02T03:34:10.273Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
