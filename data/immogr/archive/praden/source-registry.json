@@ -2639,6 +2639,18 @@
       "lastCheckedAt": "2026-12-02T00:30:50.571Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0fa5790814db84b3",
+      "localityId": "praden",
+      "name": "USGS Maps",
+      "canonicalUrl": "https://archive.org/details/maps_usgs",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:31:33.575Z",
+      "lastCheckedAt": "2026-12-02T00:31:33.575Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
