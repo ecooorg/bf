@@ -4211,6 +4211,18 @@
       "lastCheckedAt": "2026-12-02T02:17:51.571Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d47a8e64c2b3dc44",
+      "localityId": "praden",
+      "name": "Anhang 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Appendix&f:author=Saulle%20Hippenmeyer,%20Immacolata",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:18:41.871Z",
+      "lastCheckedAt": "2026-12-02T02:18:41.871Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
