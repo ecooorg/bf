@@ -4811,6 +4811,18 @@
       "lastCheckedAt": "2026-12-02T03:13:53.373Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a8318a0c51f50944",
+      "localityId": "passugg",
+      "name": "Delegiertenversammlung des SGB DS: 31. Mai 2003 in Passugg . Text und Fotos: Peter Hemmi",
+      "canonicalUrl": "https://www.e-periodica.ch/view/vpl-002/2002/2/156",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:14:44.976Z",
+      "lastCheckedAt": "2026-12-02T03:14:44.976Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
