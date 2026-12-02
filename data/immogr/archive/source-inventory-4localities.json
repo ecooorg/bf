@@ -13279,19 +13279,6 @@
       "capturedAt": "2026-12-02T20:16:23.914Z"
     },
     {
-      "recordId": "src-3c8ae02d8cb77858",
-      "locality": "parpan",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Parpan: /view/enh-006/2011/4/250",
-      "url": "https://www.e-periodica.ch/view/enh-006/2011/4/250",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Parpan%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-4efd8714f0c34e0c",
       "locality": "parpan",
       "family": "e_periodica_discovery",
@@ -13302,45 +13289,6 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=Parpan%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-dcd1bac1565bbb6a",
-      "locality": "pratval",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Pratval: Die Wohnbevölkerung des Kantons Graubünden nach den eidg. Volkszählungen von 1850-1930",
-      "url": "https://www.e-periodica.ch/view/bmb-001/1931/0/85",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Pratval%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-0825e4714b5dd8b9",
-      "locality": "pratval",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Pratval: /view/bmb-001/1931/0/86",
-      "url": "https://www.e-periodica.ch/view/bmb-001/1931/0/86",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Pratval%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-641f4d14883fd291",
-      "locality": "pratval",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Pratval: /view/bmb-001/1931/0/89",
-      "url": "https://www.e-periodica.ch/view/bmb-001/1931/0/89",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Pratval%20Graub%C3%BCnden&page=3",
       "sourceType": "public_catalogue_record"
     },
     {
@@ -13395,8 +13343,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "maienfeld",
-  "lastCollectionAt": "2026-12-02T20:22:37.812Z",
+  "collectionCursorLocality": "parpan",
+  "lastCollectionAt": "2026-12-02T20:25:44.115Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
