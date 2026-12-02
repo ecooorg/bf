@@ -90195,10 +90195,15 @@
       "title": ", 19.02.2020-26.07.2020. Erica Pedretti. Fremd genug, Chur , Bündner Kunstmuseum, 22.02.2020-26.07.2020. Markus Kägi",
       "url": "https://www.e-periodica.ch/view/rab-005/2020/107/44",
       "period": "Discovered as a linked public archive/document from Bibliothèque nationale suisse 6",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Group&f:author=Biblioth%C3%A8que%20nationale%20suisse"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Group&f:author=Biblioth%C3%A8que%20nationale%20suisse",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:54:36.715Z",
+      "finalUrl": "https://www.e-periodica.ch/view/rab-005/2020/107/44",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:54:36.715Z"
     },
     {
       "recordId": "src-faeb5836b24c2bdd",
@@ -182777,7 +182782,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T10:54:20.321Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T10:54:36.715Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
