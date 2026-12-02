@@ -13100,6 +13100,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Fl%C3%A4sch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-7705da4b7fe33773",
+      "locality": "jenins",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Jenins: Submissions- und Stellen-Anzeiger",
+      "url": "https://www.e-periodica.ch/view/ihz-001/1919/35/841",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Jenins%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-126f015685f63301",
+      "locality": "jenins",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Jenins: /view/ihz-001/1919/35/842",
+      "url": "https://www.e-periodica.ch/view/ihz-001/1919/35/842",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Jenins%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-6a97ada83ab47552",
+      "locality": "jenins",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Jenins: Archiv für historische Kunstdenkmäler",
+      "url": "https://www.e-periodica.ch/view/jsn-001/1938/47/276",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Jenins%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-86f11b5007b72a1e",
+      "locality": "jenins",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Jenins: Aspermont bei Jenins J Rahn 1906 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 8",
+      "url": "https://swisscollections.ch/Record/991050682979705501?sid=268732796",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Jenins%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-224123c55fa17d1b",
+      "locality": "jenins",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Jenins: Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins : Ortsplan [1998] 3 Pläne auf 1 Blatt [Ca. 1:12 000] ; E 9°26'-E 9°33'/N 47°01'-N 46°54' Zürich, ZB, Kartensammlung , 16 Jh 08: 21",
+      "url": "https://swisscollections.ch/Record/991098724949705501?sid=268732796",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Jenins%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b6bfca664eb986f5",
+      "locality": "jenins",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Jenins: Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins : Ortsplan 2003 3 Pläne auf 1 Blatt [Ca. 1:12 000] ; E 9°25'-E 9°35'/N 47°02'-N 46°51' Zürich, ZB, Kartensammlung , 16 Jh 09: 12",
+      "url": "https://swisscollections.ch/Record/991100825339705501?sid=268732796",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Jenins%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14251,36 +14329,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T18:04:44.855Z",
-      "leadsAdded": 9,
+      "lastProbedAt": "2026-12-02T19:59:15.081Z",
+      "leadsAdded": 15,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
-        "swisscollections": "error:fetch failed",
+        "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "http_503"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
-        ],
-        [
-          "swisscollections",
-          "error:fetch failed"
+          "error:The operation was aborted due to timeout"
         ],
         [
           "openalex",
-          "http_429"
+          "http_503"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T19:59:15.081Z"
     },
     {
       "locality": "laax",
@@ -14915,7 +14990,7 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "grusch",
-  "lastDiscoveryAt": "2026-12-02T19:58:20.889Z",
+  "discoveryCursorLocality": "jenins",
+  "lastDiscoveryAt": "2026-12-02T19:59:15.081Z",
   "propertyProcessingCursorLocality": "churwalden"
 }
