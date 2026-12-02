@@ -4487,6 +4487,18 @@
       "lastCheckedAt": "2026-12-02T02:39:06.374Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8088b8fc81eb54d4",
+      "localityId": "praden",
+      "name": "Literatur 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=literature&f:author=Maissen,%20Felici",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:39:54.581Z",
+      "lastCheckedAt": "2026-12-02T02:39:54.581Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

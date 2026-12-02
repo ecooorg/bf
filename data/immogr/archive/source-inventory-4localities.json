@@ -30959,10 +30959,15 @@
       "title": "Literatur 3",
       "url": "https://www.e-periodica.ch/search?q=praden&f:topic=literature&f:author=Maissen,%20Felici",
       "period": "Discovered as a linked public archive/document from Maissen, Felici 5",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Maissen,%20Felici"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Maissen,%20Felici",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:39:54.581Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=literature&f:author=Maissen,%20Felici",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:39:54.581Z"
     },
     {
       "recordId": "src-ba861db211a9d7c3",
@@ -116959,6 +116964,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=sciences&f:author=Coaz,%20C."
+    },
+    {
+      "recordId": "src-fcb6f9ec5fbe29c5",
+      "sourceId": "src-fcb6f9ec5fbe29c5",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:topic=literature&q=praden&f:author=Maissen%2C+Felici&lang=de",
+      "period": "Discovered as a linked public archive/document from Literatur 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=literature&f:author=Maissen,%20Felici"
+    },
+    {
+      "recordId": "src-10d26912fb74f3a0",
+      "sourceId": "src-10d26912fb74f3a0",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:topic=literature&q=praden&f:author=Maissen%2C+Felici&lang=fr",
+      "period": "Discovered as a linked public archive/document from Literatur 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=literature&f:author=Maissen,%20Felici"
+    },
+    {
+      "recordId": "src-5fe09b47827caa00",
+      "sourceId": "src-5fe09b47827caa00",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:topic=literature&q=praden&f:author=Maissen%2C+Felici&lang=en",
+      "period": "Discovered as a linked public archive/document from Literatur 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=literature&f:author=Maissen,%20Felici"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -116979,7 +117023,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T02:39:43.175Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T02:39:54.581Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
