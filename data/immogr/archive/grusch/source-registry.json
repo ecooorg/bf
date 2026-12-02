@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-f1216c0e73817a51",
+      "localityId": "grusch",
+      "name": "Official municipality portal: Grüsch",
+      "canonicalUrl": "https://www.gruesch.ch/",
+      "canonicalDomain": "www.gruesch.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:45:34.598Z",
+      "lastCheckedAt": "2026-12-02T16:45:34.598Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
