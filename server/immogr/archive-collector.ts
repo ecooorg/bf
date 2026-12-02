@@ -250,7 +250,6 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Rec
     inventory.records=records;
     const lead=selectNextArchiveLead(records,String(inventory.collectionCursorLocality||''),skipUrls);
     activeLead=lead||undefined;
-    activeLead=lead||undefined;
     if(!lead){if(rejectedRecords){const cleaned=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now:new Date().toISOString(),leadUrl:'immogr-relevance-cleanup'});return {status:'queue_cleaned',rejectedRecords,commitSha:cleaned.commitSha};}return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};}
     const locality=String(lead.locality);
     const now=new Date().toISOString();
@@ -500,7 +499,7 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
       coverageManifest.yearCoverage=yearCoverage;
       coverageManifest.totals={...(coverageManifest.totals||{}),documents:docs.length+manualDocs.length,propertyRecords:byId.size};
       coverageManifest.processing={...(coverageManifest.processing||{}),manualDocuments:manualDocs.length,documentsScanned:allDocs.length};
-      coverageManifest.updatedAt=now;updates[manifestPath]=JSON.stringify(coverageManifest,null,2)+'\\n';
+      coverageManifest.updatedAt=now;updates[manifestPath]=JSON.stringify(coverageManifest,null,2)+'\n';
     }
     byLocality[locality.id]={documents:docs.length+manualDocs.length,existingCards:properties.length,candidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,totalCards:byId.size};
   }
