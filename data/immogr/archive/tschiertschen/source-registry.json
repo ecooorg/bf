@@ -3967,6 +3967,18 @@
       "lastCheckedAt": "2026-12-02T01:03:56.774Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-91037ebbe9fc9d88",
+      "localityId": "tschiertschen",
+      "name": "1858, Nr. 2, S. 19-27 : Beitrag zur Geschichte des bündnerischen Schulwesens (1858)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991112013609705501/HierarchyTree?recordID=991112013609705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:04:34.871Z",
+      "lastCheckedAt": "2026-12-02T01:04:34.871Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
