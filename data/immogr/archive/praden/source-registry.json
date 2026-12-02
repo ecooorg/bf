@@ -2651,6 +2651,18 @@
       "lastCheckedAt": "2026-12-02T00:31:33.575Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-afafbbab4a70da4a",
+      "localityId": "praden",
+      "name": "NASA Images",
+      "canonicalUrl": "https://archive.org/details/nasa",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:32:16.772Z",
+      "lastCheckedAt": "2026-12-02T00:32:16.772Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
