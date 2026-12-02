@@ -6119,6 +6119,18 @@
       "lastCheckedAt": "2026-12-02T08:48:09.420Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a13ea32d2d143714",
+      "localityId": "chur",
+      "name": "6",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=6",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:49:44.427Z",
+      "lastCheckedAt": "2026-12-02T08:49:44.427Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

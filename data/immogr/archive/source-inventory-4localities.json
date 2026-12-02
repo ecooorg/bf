@@ -91620,10 +91620,15 @@
       "title": "6",
       "url": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=6",
       "period": "Discovered as a linked public archive/document from Moynier, Gustave 129",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:49:44.427Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=6",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:49:44.427Z"
     },
     {
       "recordId": "src-b2e86f4f191a06a9",
@@ -214071,6 +214076,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:type=Issue"
+    },
+    {
+      "recordId": "src-4fc409fa7d91a4e3",
+      "sourceId": "src-4fc409fa7d91a4e3",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier%2C+Gustave&page=6&lang=de",
+      "period": "Discovered as a linked public archive/document from 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=6"
+    },
+    {
+      "recordId": "src-cc6f2e443399ecc2",
+      "sourceId": "src-cc6f2e443399ecc2",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier%2C+Gustave&page=6&lang=fr",
+      "period": "Discovered as a linked public archive/document from 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=6"
+    },
+    {
+      "recordId": "src-c6372845e649005f",
+      "sourceId": "src-c6372845e649005f",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier%2C+Gustave&page=6&lang=en",
+      "period": "Discovered as a linked public archive/document from 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=6"
+    },
+    {
+      "recordId": "src-43c83b5746bfef0a",
+      "sourceId": "src-43c83b5746bfef0a",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Nigrizia (Vérone). North-Africa (Londres). Baptist missionary Herald (Londres). Church missionary Intelligencer and Record (Londres). Missionary Herald (Boston)",
+      "url": "https://www.e-periodica.ch/view/aec-001/1889/10/307",
+      "period": "Discovered as a linked public archive/document from 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=6"
+    },
+    {
+      "recordId": "src-c0cb0be180a8c276",
+      "sourceId": "src-c0cb0be180a8c276",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Nigrizia (Vérone). North-Africa (Londres). Baptist missionary Herald (Londres). Church missionary Intelligencer and Record (Londres). Missionary Herald (Boston)",
+      "url": "https://www.e-periodica.ch/view/aec-001/1889/10/413",
+      "period": "Discovered as a linked public archive/document from 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=6"
+    },
+    {
+      "recordId": "src-43f7293fca9f3109",
+      "sourceId": "src-43f7293fca9f3109",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "(Gotha) Church missionary Intelligeneer and Record (Londres). Missionary Herald (Boston). American... Missionary Society (Londres). Monthly Record of the Free C",
+      "url": "https://www.e-periodica.ch/view/aec-001/1886/7/126",
+      "period": "Discovered as a linked public archive/document from 6",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=6"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -214091,7 +214174,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T08:48:55.424Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T08:49:44.427Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
