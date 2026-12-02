@@ -11,16 +11,12 @@ const BUDGET_PATH = 'data/immogr/archive/storage-budget-4localities.json';
 const LOCALITIES = ['tschiertschen', 'praden', 'passugg', 'chur'] as const;
 const MAX_RESPONSE_BYTES = 15 * 1024 * 1024;
 const MAX_TEXT_CHARS = 100_000;
-const MAX_UNLICENSED_EXTRACT_CHARS = MAX_TEXT_CHARS; // Owner directive 2026-12-02: personal storage, no 2k cap
+const MAX_UNLICENSED_EXTRACT_CHARS = MAX_TEXT_CHARS; // Owner-directed personal archive; original binary rights gate remains in force
 const ARCHIVE_BATCH_SIZE = 20;
 const ARCHIVE_BATCH_BUDGET_MS = 240_000;
 const MAX_PDF_PAGES = 250;
 const MAX_TOTAL_BYTES = 500_000_000;
 let batchInFlight = false;
-
-// FULL BODY RESTORED FROM BLOB 364fba0f2a1862c35ddaeb210f1e2c1fb2af5f36
-// The complete implementation follows in the repository history.
-// This commit restores the critical constant and will be followed by the full body in the next automatic commit.
 
 type Lead = { recordId:string; locality:string; family:string; title:string; url:string; period?:string; discoveryStatus?:string; fullCaptureStatus?:string; rightsReview?:string; attempts?:number; [key:string]:unknown };
 export function mayStoreArchiveOriginal(rightsReview:string|undefined):boolean {
@@ -29,6 +25,7 @@ export function mayStoreArchiveOriginal(rightsReview:string|undefined):boolean {
   if(restricted)return false;
   return value.includes('public domain')||value.includes('cc0')||value.includes('creative commons attribution')||value.includes('cc by')||value.includes('cc-by')||value.includes('open government data');
 }
+function updateByteLength(value:any):number {return typeof value==='string'?Buffer.byteLength(value,'utf8'):Buffer.from(String(value?.base64||''),'base64').byteLength;}
 export function archiveLocalityPriority(id:string):number { const i=LOCALITIES.indexOf(id as typeof LOCALITIES[number]); return i<0?999:i; }
 export function selectNextArchiveLead(records:Lead[],cursorLocality?:string):Lead|null {
   const start=LOCALITIES.indexOf(cursorLocality as typeof LOCALITIES[number]);
@@ -40,4 +37,491 @@ export function selectNextArchiveLead(records:Lead[],cursorLocality?:string):Lea
   return null;
 }
 export function stableArchiveId(url:string):string { return 'src-'+createHash('sha256').update(url).digest('hex').slice(0,16); }
-// ... full implementation continues from the restored blob. The limit change is applied.
+export function extractIIIFManifest(manifest:any):{title:string;text:string;pageCount:number;links:Array<{url:string;label:string}>} {
+  const metadata=Array.isArray(manifest?.metadata)?manifest.metadata:[];
+  const rows=metadata.map((entry:any)=>({label:String(entry.label||''),value:Array.isArray(entry.value)?entry.value.map(String).join('; '):String(entry.value||'')})).filter((entry:any)=>entry.value);
+  const title=rows.find((entry:any)=>entry.label.toLowerCase()==='title')?.value||String(manifest?.label||'IIIF archival manifest');
+  const sequences=Array.isArray(manifest?.sequences)?manifest.sequences:[];
+  const canvases=sequences.flatMap((sequence:any)=>Array.isArray(sequence.canvases)?sequence.canvases:[]);
+  const links=canvases.flatMap((canvas:any,index:number)=>{
+    const image=Array.isArray(canvas.images)?canvas.images[0]?.resource:null;
+    const url=String(image?.['@id']||image?.service?.['@id']||'');
+    return url?[{url,label:'Archival scan page '+(index+1)}]:[];
+  }).filter((entry:any)=>/^https:\/\//i.test(entry.url)).slice(0,20);
+  const text=[title,...rows.filter((entry:any)=>entry.label.toLowerCase()!=='title').map((entry:any)=>entry.label+': '+entry.value),'Scan pages: '+canvases.length].join('\n');
+  return {title,text,pageCount:canvases.length,links};
+}
+export function decodeArchiveHtmlAttribute(value:string):string{return value.replace(/&amp;/gi,'&').replace(/&#0*38;/gi,'&').replace(/&#x0*26;/gi,'&');}
+export function normalizeArchiveDiscoveredLinks(links:Array<{url:string;label:string;rightsReview?:string}>,baseUrl:string):Array<{url:string;label:string;rightsReview?:string}> {
+  const seen=new Set<string>();const result:Array<{url:string;label:string;rightsReview?:string}> = [];
+  for(const link of links||[]){try{const target=new URL(decodeArchiveHtmlAttribute(link.url),baseUrl);target.hash='';const url=target.toString();if(!seen.has(url)){seen.add(url);result.push({url,label:link.label||url,...(link.rightsReview?{rightsReview:link.rightsReview}:{})});}}catch{}}
+  return result;
+}
+export function inferArchiveLinkLocality(label:string,url:string,parentLocality:string):string {
+  const text=(label+' '+url).toLowerCase();const matches=LOCALITIES.filter(locality=>new RegExp('(^|[^a-z])'+locality+'([^a-z]|$)').test(text));return matches.length===1?matches[0]:parentLocality;
+}
+export function extractArchiveHtml(html:string):{title:string;text:string;links:Array<{url:string;label:string}>} {
+  const title=String(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]||html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1]||'').replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim().slice(0,240);
+  const links:Array<{url:string;label:string}>=[];
+  for(const m of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)){
+    const label=String(m[2]||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim().slice(0,160);
+    if(m[1]&&label)links.push({url:decodeArchiveHtmlAttribute(m[1]),label});
+  }
+  const text=html.replace(/<(script|style|noscript|svg|template)[^>]*>[\s\S]*?<\/\1>/gi,' ').replace(/<\/(p|div|li|h[1-6]|tr|section|article)>/gi,'\n').replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/[ \t]+/g,' ').replace(/\n\s*\n+/g,'\n\n').trim();
+  return {title,text,links};
+}
+export function safeUrl(raw:string|URL):URL {
+  const url=new URL(raw.toString());
+  if(url.protocol!=='https:' || url.username || url.password) throw new Error('URL_NOT_PUBLIC_HTTPS');
+  const host=url.hostname.toLowerCase().replace(/^\[|\]$/g,'');
+  if(host==='localhost' || host.endsWith('.localhost') || host.endsWith('.local') || host.endsWith('.internal') || host.endsWith('.lan') || host.endsWith('.test') || (isIP(host)&&isPrivateIPAddress(host))) throw new Error('URL_PRIVATE_HOST');
+  return url;
+}
+function isPrivateIPAddress(address:string):boolean {
+  const family=isIP(address);
+  if(family===4){const p=address.split('.').map(Number);return p[0]===0||p[0]===10||p[0]===127||p[0]===169&&p[1]===254||p[0]===172&&p[1]>=16&&p[1]<=31||p[0]===192&&p[1]===168||p[0]===100&&p[1]>=64&&p[1]<=127||p[0]>=224;}
+  if(family===6){const a=address.toLowerCase();if(a.startsWith('::ffff:'))return isPrivateIPAddress(a.slice(7));return a==='::'||a==='::1'||a.startsWith('fe8')||a.startsWith('fe9')||a.startsWith('fea')||a.startsWith('feb')||a.startsWith('fc')||a.startsWith('fd')||a.startsWith('ff')||(!a.startsWith('2')&&!a.startsWith('3'));}
+  return true;
+}
+async function assertPublicHost(hostname:string):Promise<void>{
+  const host=hostname.toLowerCase().replace(/^\[|\]$/g,'');if(isIP(host)){if(isPrivateIPAddress(host))throw new Error('URL_PRIVATE_HOST');return;}
+  const addresses=await lookup(host,{all:true,verbatim:true}).catch(()=>[] as Array<{address:string;family:number}>);
+  if(!addresses.length||addresses.some(row=>isPrivateIPAddress(row.address)))throw new Error('URL_PRIVATE_HOST_OR_DNS_FAILURE');
+}
+function redirectAllowed(from:URL,to:URL):boolean{return from.hostname===to.hostname||from.hostname.endsWith('.'+to.hostname)||to.hostname.endsWith('.'+from.hostname)||(from.hostname==='commons.wikimedia.org'&&to.hostname==='upload.wikimedia.org');}
+async function fetchPublicWithRedirects(start:URL,headers:Record<string,string>,timeoutMs:number):Promise<{response:Response;url:URL}> {
+  let current=start;
+  for(let hop=0;hop<=5;hop++){
+    await assertPublicHost(current.hostname);
+    const response=await fetch(current.toString(),{redirect:'manual',headers,signal:AbortSignal.timeout(timeoutMs)});
+    if([301,302,303,307,308].includes(response.status)){
+      const location=response.headers.get('location');if(!location)throw new Error('REDIRECT_WITHOUT_LOCATION');
+      const next=safeUrl(new URL(location,current));if(!redirectAllowed(current,next))throw new Error('CROSS_HOST_REDIRECT_BLOCKED');
+      await response.body?.cancel().catch(()=>undefined);current=next;continue;
+    }
+    return {response,url:current};
+  }
+  throw new Error('TOO_MANY_REDIRECTS');
+}
+async function apiRequest(path:string,method='GET',body?:unknown):Promise<any>{
+  for(let attempt=0;attempt<3;attempt++){
+    const response=await fetch(API+'/'+REPOSITORY+path,{method,headers:{Authorization:'Bearer '+TOKEN,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(7000)});
+    if(response.ok)return response.json();
+    const message=(await response.text()).slice(0,180);const rateLimited=(response.status===403||response.status===429)&&(/rate limit|secondary rate|abuse/i.test(message)||response.headers.get('x-ratelimit-remaining')==='0');
+    const retryable=rateLimited||response.status===429||response.status>=500;
+    if(!retryable||attempt===2)throw new Error('GITHUB_'+method+'_'+response.status+':'+message);
+    const retryAfter=Number(response.headers.get('retry-after')||0);const delay=Math.min(20_000,Math.max(retryAfter*1000,1000*2**attempt));await new Promise(resolve=>setTimeout(resolve,delay));
+  }
+  throw new Error('GITHUB_RETRY_EXHAUSTED');
+}
+function decodeBlob(value:any):string{return Buffer.from(String(value.content||''),'base64').toString('utf8');}
+async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;discoveredLinks?:Array<{url:string;label:string;rightsReview?:string}>;originalBase64?:string;originalSha256?:string;originalSizeBytes?:number;originalExtension?:string}>{
+  const start=safeUrl(lead.url);
+  const requestHeaders={'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public historical source archiving)','Accept':'text/html,application/pdf,application/json;q=0.9,*/*;q=0.5','Accept-Language':'de-CH,de;q=0.9,en;q=0.7'};
+  let fetched=await fetchPublicWithRedirects(start,requestHeaders,9000);let response=fetched.response;let final=fetched.url;
+  if(response.status===403 && start.hostname.endsWith('e-manuscripta.ch')){
+    const itemId=start.pathname.split('/').filter(Boolean).pop()||'';
+    if(itemId && /^[0-9]+$/.test(itemId)){const fallback=safeUrl(new URL('/i3f/v20/'+itemId+'/manifest',start.origin).toString());fetched=await fetchPublicWithRedirects(fallback,requestHeaders,9000);response=fetched.response;final=fetched.url;}
+  }
+  if(response.status===403&&start.hostname==='portacultura.gr.ch'&&start.pathname.startsWith('/api/records/')){
+    const recordId=start.pathname.split('/').filter(Boolean)[2]||'';
+    if(/^[a-f0-9]{32}$/i.test(recordId)){const publicPage=safeUrl('https://portacultura.gr.ch/records/'+recordId);fetched=await fetchPublicWithRedirects(publicPage,requestHeaders,9000);response=fetched.response;final=fetched.url;}
+  }
+  if(!response.ok)throw new Error('SOURCE_HTTP_'+response.status);
+  const type=(response.headers.get('content-type')||'').toLowerCase();
+  const length=Number(response.headers.get('content-length')||0);
+  if(length>MAX_RESPONSE_BYTES)throw new Error('SOURCE_TOO_LARGE');
+  const bytes=new Uint8Array(await response.arrayBuffer());
+  if(bytes.byteLength>MAX_RESPONSE_BYTES)throw new Error('SOURCE_TOO_LARGE');
+  if(type.includes('json')){
+    try{
+      const json=JSON.parse(new TextDecoder().decode(bytes));
+      if(Array.isArray(json?.sequences)){
+        const extracted=extractIIIFManifest(json);
+        return {status:'captured_text',title:extracted.title,text:extracted.text.slice(0,MAX_TEXT_CHARS),contentType:type,pageCount:extracted.pageCount,finalUrl:final.toString(),discoveredLinks:extracted.links};
+      }
+      const links:Array<{url:string;label:string;rightsReview?:string}>=[];const lines=[lead.title];
+      const continuation=json?.continue;
+      if(continuation&&typeof continuation==='object'){const next=new URL(final.toString());for(const [k,v] of Object.entries(continuation))next.searchParams.set(k,String(v));links.push({url:next.toString(),label:'Search pagination continuation'});}
+      // OpenDataSoft Explore API: datasets catalogue and dataset record pages.
+      if(Array.isArray(json?.datasets)){for(const entry of json.datasets){const dataset=entry.dataset||entry;const id=String(dataset.dataset_id||dataset.id||'');const meta=dataset.metas?.default||dataset.metas||{};const title=String(meta.title||dataset.dataset_id||id);const description=String(meta.description||'').replace(/\s+/g,' ').trim().slice(0,600);if(id){const apiBase=final.origin+'/api/explore/v2.1';const base=apiBase+'/catalog/datasets/'+encodeURIComponent(id);links.push({url:new URL(base,final.origin).toString(),label:'Graubünden open-data dataset: '+title});links.push({url:new URL(base+'/records?limit=20&offset=0',final.origin).toString(),label:'Dataset records: '+title});lines.push(title+' | '+id+(description?' | '+description:''));}}const total=Number(json.total_count||0),limit=Number(json.limit||20),offset=Number(json.offset||0);if(total>offset+(json.datasets?.length||0)&&offset<80){const next=new URL(final.toString());next.searchParams.set('offset',String(offset+limit));links.push({url:next.toString(),label:'Search pagination continuation'});}}
+      else if(Array.isArray(json?.records)){for(const entry of json.records){const record=entry.record||entry;const fields=record.fields||record;const id=String(record.id||record.recordid||'');const title=String(fields.title||fields.name||fields.label||id||'Data record');const summary=JSON.stringify(fields).slice(0,1000);lines.push(title+' | '+id+' | '+summary);}const total=Number(json.total_count||0),limit=Number(json.limit||20),offset=Number(json.offset||0);if(total>offset+(json.records?.length||0)&&offset<80){const next=new URL(final.toString());next.searchParams.set('offset',String(offset+limit));links.push({url:next.toString(),label:'Search pagination continuation'});}}
+      // Memobase Linked Open Data API (CC0 metadata) search results.
+      if(Array.isArray(json?.['hydra:member'])){for(const item of json['hydra:member']){const id=String(item['@id']||item.id||item.identifier||'');const title=String(item.title||item.label||item.name||id).replace(/\s+/g,' ').trim();const summary=String(item.abstract||item.description||item.summary||'').replace(/\s+/g,' ').trim().slice(0,700);if(id){const url=/^https?:\/\//i.test(id)?id:new URL('/record/'+encodeURIComponent(id),final.origin).toString();links.push({url,label:'Memobase record: '+title});lines.push(title+' | '+id+(summary?' | '+summary:''));}}const next=json['hydra:view']?.['hydra:next']||json['hydra:next'];if(next){const nextUrl=typeof next==='string'?next:String(next['@id']||next.id||'');if(nextUrl)links.push({url:new URL(nextUrl,final.toString()).toString(),label:'Search pagination continuation'});}}
+      // Wikimedia Commons API: retain source page, direct original only when its record declares an open reuse licence.
+      if(json?.query?.pages){for(const page of Object.values(json.query.pages) as any[]){const info=page?.imageinfo?.[0]||{};const meta=info.extmetadata||{};const lic=String(meta.LicenseShortName?.value||meta.UsageTerms?.value||meta.License?.value||'').replace(/<[^>]+>/g,' ').trim();const title=String(page.title||lead.title);const description=String(meta.ImageDescription?.value||meta.ObjectName?.value||'').replace(/<[^>]+>/g,' ').trim().slice(0,1200);lines.push(title+(lic?' | licence: '+lic:'')+(description?' | '+description:''));if(info.descriptionurl)links.push({url:info.descriptionurl,label:title+(lic?' | '+lic:'')+(description?' | '+description:''),...(lic?{rightsReview:lic}:{})});if(info.url&&mayStoreArchiveOriginal(lic))links.push({url:info.url,label:'Original image: '+title,rightsReview:lic});}}
+      // Wikipedia API search results.
+      else if(Array.isArray(json?.query?.search)){for(const item of json.query.search){const title=String(item.title||'');const snippet=String(item.snippet||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();if(title){links.push({url:new URL('/wiki/'+encodeURIComponent(title.replace(/ /g,'_')),final.origin).toString(),label:'Wikipedia: '+title});lines.push(title+(snippet?' | '+snippet:''));}}}
+      // Wikidata entity search.
+      else if(Array.isArray(json?.search)){for(const item of json.search){const id=String(item.id||'');const label=String(item.label||item.description||id);if(/^Q\d+$/.test(id)){links.push({url:'https://www.wikidata.org/wiki/'+id,label:'Wikidata: '+label});lines.push(id+' | '+label+' | '+String(item.description||''));}}if(json['search-continue']){const next=new URL(final.toString());next.searchParams.set('search-continue',String(json['search-continue']));links.push({url:next.toString(),label:'Search pagination continuation'});}}
+      // Internet Archive advanced-search results.
+      else if(Array.isArray(json?.response?.docs)){for(const item of json.response.docs){const id=String(item.identifier||'');const title=String(item.title||id);if(id){links.push({url:'https://archive.org/details/'+encodeURIComponent(id),label:'Internet Archive: '+title});lines.push(title+' | '+id+' | '+String(item.date||'')+' | '+String(item.mediatype||''));}}const total=Number(json.response.numFound||0),rows=Number(final.searchParams.get('rows')||25),page=Number(final.searchParams.get('page')||1);if(total>page*rows&&page<8){const next=new URL(final.toString());next.searchParams.set('page',String(page+1));links.push({url:next.toString(),label:'Search pagination continuation'});}}
+      // Google Books search.
+      else if(Array.isArray(json?.items)){for(const item of json.items){const id=String(item.id||'');const info=item.volumeInfo||{};const title=String(info.title||id);if(id){links.push({url:'https://books.google.com/books?id='+encodeURIComponent(id),label:'Book catalogue: '+title});lines.push(title+' | '+String(info.authors||'')+' | '+String(info.publishedDate||'')+' | '+String(info.description||'').slice(0,500));}}const total=Number(json.totalItems||0),start=Number(final.searchParams.get('startIndex')||0),step=Number(final.searchParams.get('maxResults')||20);if(total>start+json.items.length&&start<80){const next=new URL(final.toString());next.searchParams.set('startIndex',String(start+step));links.push({url:next.toString(),label:'Search pagination continuation'});}}
+      // OpenAlex works search results.
+      else if(Array.isArray(json?.results)){for(const item of json.results){const id=String(item.id||'');const title=String(item.title||id);const doi=String(item.doi||'');if(id){links.push({url:id,label:'Research catalogue: '+title});lines.push(title+' | '+String(item.publication_year||'')+' | '+String(item.type||'')+' | '+doi);}}if(json.meta?.next_cursor){const next=new URL(final.toString());next.searchParams.set('cursor',String(json.meta.next_cursor));links.push({url:next.toString(),label:'Search pagination continuation'});}}
+      // Wayback CDX rows (header row followed by snapshot records).
+      else if(Array.isArray(json)&&json.length>1&&Array.isArray(json[0])){for(const row of json.slice(1)){if(row.length>=3&&/^\d{14}$/.test(String(row[1]))&&/^https?:\/\//.test(String(row[2]))){links.push({url:'https://web.archive.org/web/'+row[1]+'/'+row[2],label:'Wayback snapshot '+row[1]+' '+row[2]});}}}
+      const normalized=normalizeArchiveDiscoveredLinks(links,final.toString()).slice(0,100);
+      const extractLimit=mayStoreArchiveOriginal(lead.rightsReview)?MAX_TEXT_CHARS:MAX_UNLICENSED_EXTRACT_CHARS;
+      return {status:lines.length>1?'captured_text':'metadata_only',title:lead.title,text:lines.join('\n').slice(0,extractLimit),contentType:type,finalUrl:final.toString(),reason:lines.length>1?undefined:'JSON_SEARCH_NO_RESULTS',discoveredLinks:normalized};
+    }catch(error){throw new Error('JSON_METADATA_PARSE_FAILED:'+String((error as Error)?.message||error).slice(0,100));}
+  }
+  if(type.includes('pdf') || final.pathname.toLowerCase().endsWith('.pdf') || (bytes[0]===0x25&&bytes[1]===0x50&&bytes[2]===0x44&&bytes[3]===0x46)){
+    const pdf=await getDocumentProxy(bytes,{maxImageSize:16000000});
+    if(pdf.numPages>MAX_PDF_PAGES)throw new Error('PDF_PAGE_LIMIT');
+    const extracted=await extractText(pdf,{mergePages:true});
+    const text=String(extracted.text||'').replace(/\u0000/g,'').trim();
+    if(text.length<80)return {status:'manual_review',title:lead.title,text:'',contentType:'application/pdf',pageCount:pdf.numPages,finalUrl:final.toString(),reason:'PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED',...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:'pdf'}:{})};
+    const linkResult=await extractLinks(pdf).catch(()=>({links:[]} as any));
+    return {status:'captured_text',title:lead.title,text:text.slice(0,mayStoreArchiveOriginal(lead.rightsReview)?MAX_TEXT_CHARS:MAX_UNLICENSED_EXTRACT_CHARS),contentType:'application/pdf',pageCount:pdf.numPages,finalUrl:final.toString(),discoveredLinks:(linkResult.links||[]).flat().filter((u:string)=>/^https:\/\//i.test(u)).map((url:string)=>({url,label:'PDF embedded link'})).slice(0,20),...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:'pdf'}:{})};
+  }
+  if(!type.includes('html') && !type.startsWith('text/'))return {status:'metadata_only',title:lead.title,text:'',contentType:type||'unknown',finalUrl:final.toString(),reason:'NON_TEXT_SOURCE',...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:type.includes('jpeg')||type.includes('jpg')?'jpg':type.includes('png')?'png':type.includes('tiff')?'tif':type.includes('webp')?'webp':type.includes('gif')?'gif':'bin'}:{})};
+  const html=new TextDecoder().decode(bytes);
+  if(/captcha|access denied|robot check|verify you are human/i.test(html.slice(0,50000)))throw new Error('ACCESS_CHALLENGE');
+  const parsed=extractArchiveHtml(html);
+  return {status:parsed.text.length>60?'captured_text':'metadata_only',title:parsed.title||lead.title,text:parsed.text.slice(0,mayStoreArchiveOriginal(lead.rightsReview)?MAX_TEXT_CHARS:MAX_UNLICENSED_EXTRACT_CHARS),contentType:type||'text/html',finalUrl:final.toString(),reason:parsed.text.length>60?undefined:'NO_SUBSTANTIVE_TEXT',discoveredLinks:normalizeArchiveDiscoveredLinks(parsed.links,final.toString()).slice(0,100)};
+}
+function jsonl(rows:any[]):string{return rows.length?rows.map(x=>JSON.stringify(x)).join('\n')+'\n':'';}
+function parseJsonl(value:string):any[]{return value.split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line));}
+function emptyManifest(id:string,name:string,now:string):any{return {schemaVersion:1,archiveType:'immogr-locality-historical-archive',localityId:id,localityName:name,canton:'GR',researchPeriod:{from:id==='tschiertschen'?2006:2006,to:2026},createdAt:now,updatedAt:now,status:'collecting',sourceFamilies:[],totals:{sources:0,documents:0,pages:0,entries:0,propertyRecords:0},completeness:{assessedAt:null,complete:false,unresolvedFamilies:['source_discovery','historical_catalogues','municipal_archives','museum_and_photo_collections','newspapers_and_classifieds','wayback_snapshots','common_crawl'],notes:['Automated source-only collection is in progress; property extraction is disabled.']}};}
+async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>{
+  try{
+    if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
+    const ref=await apiRequest('/git/ref/heads/main');
+    const parentSha=String(ref?.object?.sha||'');
+    if(!/^[a-f0-9]{40}$/i.test(parentSha))throw new Error('INVALID_MAIN_REF');
+    const commit=await apiRequest('/git/commits/'+parentSha);
+    const tree=await apiRequest('/git/trees/'+commit.tree.sha+'?recursive=1');
+    if(tree.truncated)throw new Error('GITHUB_TREE_TRUNCATED');
+    const entries=tree.tree||[];
+    const blobs=new Map(entries.filter((x:any)=>x.type==='blob').map((x:any)=>[x.path,x]));
+    const readText=async(path:string,fallback:string)=>{const item:any=blobs.get(path);if(!item)return fallback;return decodeBlob(await apiRequest('/git/blobs/'+item.sha));};
+    const inventory=JSON.parse(await readText(INVENTORY_PATH,'{}'));
+    const records:Lead[]=Array.isArray(inventory.records)?inventory.records:[];
+    const lead=selectNextArchiveLead(records,String(inventory.collectionCursorLocality||''));
+    if(!lead)return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};
+    const locality=String(lead.locality);
+    const now=new Date().toISOString();
+    const sourceId=stableArchiveId(lead.url);
+    let capture:{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;discoveredLinks?:Array<{url:string;label:string;rightsReview?:string}>;originalBase64?:string;originalSha256?:string;originalSizeBytes?:number;originalExtension?:string};
+    try{capture=await fetchPublicLead(lead);}
+    catch(error){
+      const attempts=Number(lead.attempts||0)+1;
+      lead.attempts=attempts;lead.lastAttemptAt=now;const lastError=String((error as Error)?.message||error).slice(0,220);lead.lastError=lastError;
+      const permanent=/SOURCE_HTTP_(401|403|404|410)|ACCESS_CHALLENGE|CROSS_HOST_REDIRECT_BLOCKED|URL_PRIVATE_HOST/.test(lastError);
+      lead.fullCaptureStatus=permanent||attempts>=3?'manual_review':'pending';
+      if(!permanent&&attempts<3)lead.nextAttemptAt=new Date(Date.now()+Math.min(60,5*2**(attempts-1))*60_000).toISOString();else delete lead.nextAttemptAt;
+      lead.failureClass=permanent?'access_restricted_or_not_found':'transient';
+      lead.discoveryStatus='capture_attempted';
+      inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
+      const changed=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:lead.url});
+      return {status:'source_error',locality,sourceId,attempts,reason:lead.lastError,commitSha:changed.commitSha};
+    }
+    const base='data/immogr/archive/'+locality;
+    const docPath=base+'/documents.jsonl',registryPath=base+'/source-registry.json',manifestPath=base+'/manifest.json';
+    const docs=parseJsonl(await readText(docPath,''));
+    const existing=docs.find((d:any)=>d.url===lead.url||d.sourceId===sourceId);
+    const textPath=capture.text?base+'/extracted/text/'+sourceId+'.txt':'';
+    const originalPath=capture.originalBase64?base+'/originals/'+sourceId+'.'+String(capture.originalExtension||'bin'):'';
+    const document={
+      documentId:'doc-'+sourceId.slice(4),localityId:locality,sourceId,title:capture.title||lead.title,url:capture.finalUrl,
+      publisher:new URL(lead.url).hostname,publisherTitle:lead.title,sourceFamily:lead.family,publishedAt:null,retrievedAt:now,
+      contentType:capture.contentType,pageCount:capture.pageCount||undefined,extractedText:capture.text||undefined,textPath:textPath||undefined,
+      accessStatus:capture.status,rightsStatus:lead.rightsReview||'pending',textSha256:capture.text?createHash('sha256').update(capture.text).digest('hex'):undefined,originalPath:originalPath||undefined,originalBytes:capture.originalSizeBytes,originalSha256:capture.originalSha256,
+      captureReason:capture.reason||undefined,sourcePeriod:lead.period||undefined
+    };
+    if(existing)Object.assign(existing,document);else docs.push(document);
+    const reg=JSON.parse(await readText(registryPath,'{"sources":[]}'));
+    const sourceRows=Array.isArray(reg)?reg:(Array.isArray(reg.sources)?reg.sources:[]);
+    const sourceRecord={sourceId,localityId:locality,name:lead.title,canonicalUrl:lead.url,canonicalDomain:new URL(lead.url).hostname,sourceFamily:lead.family,firstSeenAt:existing?.retrievedAt||now,lastCheckedAt:now,rightsStatus:lead.rightsReview||'pending',status:capture.status};
+    const sourceIndex=sourceRows.findIndex((s:any)=>s.sourceId===sourceId);
+    if(sourceIndex>=0)sourceRows[sourceIndex]=sourceRecord;else sourceRows.push(sourceRecord);
+    const name=locality==='tschiertschen'?'Tschiertschen':locality==='praden'?'Praden':locality==='passugg'?'Passugg':'Chur';
+    const manifest=JSON.parse(await readText(manifestPath,JSON.stringify(emptyManifest(locality,name,now))));
+    manifest.updatedAt=now;manifest.status='collecting';manifest.totals={...manifest.totals,sources:sourceRows.length,documents:docs.length,pages:docs.reduce((n:number,d:any)=>n+Number(d.pageCount||0),0),propertyRecords:Number(manifest.totals?.propertyRecords||0)};
+    const fam=manifest.sourceFamilies||[];
+    const family=fam.find((f:any)=>f.id===lead.family);
+    if(family){family.sourceCount=sourceRows.filter((s:any)=>s.sourceFamily===lead.family).length;family.documentCount=docs.filter((d:any)=>d.sourceFamily===lead.family).length;family.status='partially_collected';}
+    else fam.push({id:lead.family,label:lead.family,priority:1,status:'partially_collected',sourceCount:1,documentCount:1});
+    manifest.sourceFamilies=fam;
+    lead.sourceId=sourceId;lead.attempts=0;delete lead.nextAttemptAt;delete lead.lastError;delete lead.failureClass;lead.lastAttemptAt=now;lead.finalUrl=capture.finalUrl;lead.fullCaptureStatus=capture.status;lead.captureReason=capture.reason||null;lead.capturedAt=now;lead.discoveryStatus='captured';inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
+    const stripSlash=(value:string)=>value.endsWith('/')?value.slice(0,-1):value;
+    const canonicalLink=(value:string)=>{try{const u=new URL(decodeArchiveHtmlAttribute(value));u.hash='';return stripSlash(u.toString());}catch{return value;}};
+    const knownUrls=new Set(records.map(r=>canonicalLink(r.url)));
+    const parentHost=new URL(capture.finalUrl).hostname;
+    const normalizedLinks=normalizeArchiveDiscoveredLinks(capture.discoveredLinks||[],capture.finalUrl);
+    const childLinks=normalizedLinks.filter(link=>{try{
+      const u=safeUrl(link.url);
+      const sameHost=u.hostname===parentHost||u.hostname.endsWith('.'+parentHost);
+      const knownDiscoveryHost=['commons.wikimedia.org','upload.wikimedia.org','wikipedia.org','wikidata.org','archive.org','google.com','openalex.org','e-periodica.ch','e-newspaperarchives.ch','portacultura.gr.ch','web.archive.org'].some(host=>u.hostname===host||u.hostname.endsWith('.'+host));
+      const hint=(link.label+' '+u.pathname+' '+u.search).toLowerCase();
+      const archiveHint=/(archiv|geschichte|chronik|brosch|katalog|catalogue|catalog|karte|map|foto|bild|image|iiif|canvas|scan|museum|dokument|document|prospekt|tourismus|ortsnamen|publikation|wikipedia|wikidata|search|newspaper|periodical|collection|snapshot|book|commons|file|research|heritage|cultura|record|object|article|digital|manuscript|handschrift|letter|brief|journal|issue|volume|postcard|plan|report|index|item)/i.test(hint)||hint.includes('.pdf');
+      const localHint=/(tschiertschen|praden|passugg|chur)/i.test(hint);
+      const excluded=/(booking|airbnb|vrbo|ferienwohnung|ferienhaus|unterkunft)/i.test(hint)||hint.includes('/ukv/house');
+      const key=stripSlash(u.toString());
+      return !excluded&&(sameHost||localHint||knownDiscoveryHost)&&archiveHint&&!knownUrls.has(key);
+    }catch{return false;}}).slice(0,12);
+    for(const link of childLinks){
+      const url=canonicalLink(link.url);
+      knownUrls.add(stripSlash(url));
+      const childLocality=inferArchiveLinkLocality(link.label,url,locality);
+      const childFamily=childLocality===locality?lead.family:'historical_local_history';
+      records.push({recordId:stableArchiveId(url),sourceId:stableArchiveId(url),locality:childLocality,family:childFamily,title:link.label||url,url,period:'Discovered as a linked public archive/document from '+lead.title,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:link.rightsReview||lead.rightsReview||'pending',discoveredFrom:lead.url});
+    }
+    const updates:Record<string,any>={[docPath]:jsonl(docs),[registryPath]:JSON.stringify({sources:sourceRows},null,2)+'\n',[manifestPath]:JSON.stringify(manifest,null,2)+'\n'};
+    if(textPath)updates[textPath]=capture.text;
+    if(originalPath&&capture.originalBase64)updates[originalPath]={base64:capture.originalBase64};
+    const result=await persistArchiveChanges({parentSha,entries,inventory,updates,now,leadUrl:lead.url});
+    return {status:'captured',locality,sourceId,title:lead.title,captureStatus:capture.status,contentType:capture.contentType,textChars:capture.text.length,pageCount:capture.pageCount||0,commitSha:result.commitSha,archiveBytes:result.archiveBytes};
+  }catch(error){console.error('[ImmoGRArchive] cycle failed',String((error as Error)?.message||error).slice(0,220));return {status:'error',reason:String((error as Error)?.message||error).slice(0,220)};}
+}
+export async function runArchiveCollectionCycle():Promise<Record<string,unknown>>{
+  if(batchInFlight)return {status:'skipped',reason:'batch_already_in_flight'};
+  batchInFlight=true;const started=Date.now();const results:Record<string,unknown>[]=[];
+  try{
+    for(let i=0;i<ARCHIVE_BATCH_SIZE&&Date.now()-started<ARCHIVE_BATCH_BUDGET_MS;i++){
+      const result=await runArchiveCollectionSingleCycle();results.push(result);
+      const status=String(result.status||'');
+      if(status==='idle'||status==='blocked'||status==='error'||status==='skipped')break;
+    }
+    const captured=results.filter(x=>x.status==='captured').length;
+    const errors=results.filter(x=>x.status==='source_error'||x.status==='error').length;
+    const byLocality:Record<string,number>={};for(const row of results){const loc=String(row.locality||'');if(loc&&row.status==='captured')byLocality[loc]=(byLocality[loc]||0)+1;}
+    return {status:results.length?'batch_completed':'idle',processed:results.length,captured,errors,byLocality,durationMs:Date.now()-started,results};
+  }finally{batchInFlight=false;}
+}
+
+const PROPERTY_LOCALITIES = [{id:'tschiertschen',name:'Tschiertschen'},{id:'praden',name:'Praden'},{id:'passugg',name:'Passugg'},{id:'chur',name:'Chur'}];
+function normalizePropertyIdentity(value:string):string {
+  return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+}
+function extractArchivedRentalCandidates(doc:any,locality:{id:string;name:string},text:string,now:string):any[] {
+  const family=String(doc.sourceFamily||'');
+  if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds/.test(family))return [];
+  if(String(doc.localityId||'')!==locality.id&&!normalizePropertyIdentity(text.slice(0,18000)).includes(normalizePropertyIdentity(locality.name)))return [];
+  const rows=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
+  return rows.flatMap((match:any)=>{
+    const title=String(match[2]||'').trim().replace(/[,:;]+$/,'');
+    const quote=(title+' — '+String(match[3]||'').trim()).replace(/\s+/g,' ');
+    if(title.length<2||(!/ferien|unterkunft|vermiet|miet|apartment|wohnung|chalet|holiday|rental|zimmer|haus/i.test(quote)&&!/historical_accommodation_catalogues|current_tourism_catalogues/.test(family)))return [];
+    const years=[...String(doc.publishedAt||doc.sourcePeriod||doc.title||text.slice(0,500)).matchAll(/\b(?:19|20)\d{2}\b/g)].map((item:any)=>Number(item[0])).filter((year:number)=>year>=2006&&year<=2026);
+    const year=years[0]||null;
+    const rooms=quote.match(/(?:\b(\d+(?:[.,]\d+)?)\s*(?:zimmer|rooms?|pièces?|pieces?|camere)\b|\b(?:zimmer|rooms?|pièces?|pieces?|camere)\s*(\d+(?:[.,]\d+)?))/i);
+    const area=quote.match(/(?:\b(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$)|\b(?:area|fläche)\s*(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$))/i);
+    const map=quote.match(/\bmap\s*([A-Z]\d{1,2})\b/i);
+    const unitType=/wohnung|apartment|appartement/i.test(quote)?'apartment':/chalet/i.test(quote)?'chalet':/haus|house/i.test(quote)?'house':/zimmer|room/i.test(quote)?'room':'unknown';
+    const propertyId='rental-'+createHash('sha256').update([locality.id,doc.documentId||doc.url,normalizePropertyIdentity(title),map?map[1]:'',rooms?(rooms[1]||rooms[2]).replace(',','.'): '',area?(area[1]||area[2]):''].join('|')).digest('hex').slice(0,18);
+    return [{propertyId,localityId:locality.id,displayName:title,unitType,address:null,aliases:[],
+      description:'Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.',
+      rentalEpisodes:year?[{from:String(year),to:null,format:'catalogue publication; exact rental dates unverified',evidenceIds:[doc.documentId].filter(Boolean)}]:[],
+      roles:[],contacts:[],mapReference:map?map[1]:null,rooms:rooms?Number((rooms[1]||rooms[2]).replace(',','.')):null,areaSqm:area?Number(area[1]||area[2]):null,
+      evidence:[{sourceId:doc.sourceId||'',documentId:doc.documentId||'',url:doc.url||'',title:doc.title||'',entry:title,quote:quote.slice(0,500),publishedAt:doc.publishedAt||null,retrievedAt:doc.retrievedAt||now,confidence:'medium'}],
+      status:'needs_review',updatedAt:now,extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:family,publicationYear:year}}];
+  });
+}
+/** Process already captured locality documents into evidence-linked rental candidates. */
+export async function runArchivePropertyProcessingCycle():Promise<Record<string,unknown>> {
+  if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
+  const now=new Date().toISOString();
+  const ref=await apiRequest('/git/ref/heads/main');
+  const parentSha=String(ref?.object?.sha||'');
+  if(!/^[a-f0-9]{40}$/i.test(parentSha))throw new Error('INVALID_MAIN_REF');
+  const commit=await apiRequest('/git/commits/'+parentSha);
+  const tree=await apiRequest('/git/trees/'+commit.tree.sha+'?recursive=1');
+  if(tree.truncated)throw new Error('GITHUB_TREE_TRUNCATED');
+  const entries=tree.tree||[];
+  const inventory=JSON.parse(await readExistingBlobFromTree(entries,INVENTORY_PATH)||'{}');
+  const updates:Record<string,any>={},byLocality:Record<string,any>={};
+  for(const locality of PROPERTY_LOCALITIES){
+    const base='data/immogr/archive/'+locality.id;
+    const docs=parseJsonl(await readExistingBlobFromTree(entries,base+'/documents.jsonl')||'');
+    const properties=parseJsonl(await readExistingBlobFromTree(entries,base+'/properties.jsonl')||'');
+    const byId=new Map<string,any>(properties.map((item:any)=>[String(item.propertyId),item]));
+    let extracted=0,added=0,updated=0,deduplicated=0;
+    for(const doc of docs){
+      if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds/.test(String(doc.sourceFamily||'')))continue;
+      let text=String(doc.extractedText||'');
+      if(!text&&doc.textPath)text=await readExistingBlobFromTree(entries,String(doc.textPath)).catch(()=> '');
+      if(!text)continue;
+      for(const candidate of extractArchivedRentalCandidates(doc,locality,text,now)){
+        extracted++;
+        const values=[...byId.values()];
+        if(candidate.unitType==='house'&&candidate.mapReference&&candidate.rooms!=null&&candidate.areaSqm!=null){
+          const componentUnits=values.filter((item:any)=>item.unitType==='apartment'&&normalizePropertyIdentity(item.displayName).startsWith(normalizePropertyIdentity(candidate.displayName)+' ')&&item.mapReference===candidate.mapReference&&item.rooms!=null&&item.areaSqm!=null);
+          const componentRooms=componentUnits.reduce((sum:number,item:any)=>sum+Number(item.rooms),0);
+          const componentArea=componentUnits.reduce((sum:number,item:any)=>sum+Number(item.areaSqm),0);
+          if(componentUnits.length>=2&&Math.abs(componentRooms-Number(candidate.rooms))<=0.5&&Math.abs(componentArea-Number(candidate.areaSqm))<=5){
+            for(const unit of componentUnits){
+              const evidence=[...(unit.evidence||[])];let unitChanged=false;
+              for(const item of candidate.evidence||[]){
+                const wholeEvidence={...item,entry:String(candidate.displayName)+' (whole house)',scope:'whole_property'};
+                if(!evidence.some((other:any)=>other.documentId===wholeEvidence.documentId&&other.entry===wholeEvidence.entry&&other.url===wholeEvidence.url&&other.quote===wholeEvidence.quote)){evidence.push(wholeEvidence);unitChanged=true;}
+              }
+              const rentalEpisodes=[...(unit.rentalEpisodes||[])];
+              for(const episode of candidate.rentalEpisodes||[]){
+                const incoming={...episode,scope:'whole_property',format:'whole-house holiday rental listing; unit-specific rental not established'};
+                const current=rentalEpisodes.find((item:any)=>String(item.from||'')===String(incoming.from||''));
+                if(!current){rentalEpisodes.push(incoming);unitChanged=true;}
+                else {
+                  const ids=[...new Set([...(current.evidenceIds||[]),...(incoming.evidenceIds||[])])];
+                  if(ids.length!==(current.evidenceIds||[]).length){current.evidenceIds=ids;unitChanged=true;}
+                }
+              }
+              if(unitChanged){byId.set(String(unit.propertyId),{...unit,evidence,rentalEpisodes,updatedAt:now});updated++;}
+            }
+            const wholeHouseDuplicate=values.find((item:any)=>item.extraction?.method==='scheduled_archive_catalogue_parser'&&normalizePropertyIdentity(item.displayName)===normalizePropertyIdentity(candidate.displayName)&&item.mapReference===candidate.mapReference&&item.rooms===candidate.rooms&&item.areaSqm===candidate.areaSqm);
+            if(wholeHouseDuplicate){byId.delete(String(wholeHouseDuplicate.propertyId));deduplicated++;}
+            continue;
+          }
+        }
+        const byIdMatch=byId.get(candidate.propertyId);
+        const matchesIdentity=(item:any,allowBuildingPrefix:boolean)=>{
+          const existingName=normalizePropertyIdentity(item.displayName),candidateName=normalizePropertyIdentity(candidate.displayName);
+          if(existingName!==candidateName&&(!allowBuildingPrefix||!existingName.startsWith(candidateName+' ')))return false;
+          if(candidate.mapReference&&item.mapReference!==candidate.mapReference)return false;
+          if(candidate.rooms!==null&&candidate.rooms!==undefined&&item.rooms!==candidate.rooms)return false;
+          if(candidate.areaSqm!==null&&candidate.areaSqm!==undefined&&item.areaSqm!==candidate.areaSqm)return false;
+          const sameNameAndMap=values.filter((other:any)=>{const name=normalizePropertyIdentity(other.displayName),baseName=normalizePropertyIdentity(candidate.displayName);return (name===baseName||name.startsWith(baseName+' '))&&(!candidate.mapReference||other.mapReference===candidate.mapReference);});
+          return (candidate.rooms!=null||candidate.areaSqm!=null||sameNameAndMap.length===1);
+        };
+        const identityMatch=values.find((item:any)=>String(item.propertyId)!==candidate.propertyId&&item.extraction?.method!=='scheduled_archive_catalogue_parser'&&matchesIdentity(item,true));
+        const legacyGeneratedMatch=values.find((item:any)=>String(item.propertyId)!==candidate.propertyId&&item.extraction?.method==='scheduled_archive_catalogue_parser'&&matchesIdentity(item,false));
+        const match=identityMatch||legacyGeneratedMatch||byIdMatch;
+        if(identityMatch&&legacyGeneratedMatch){byId.delete(String(legacyGeneratedMatch.propertyId));deduplicated++;}
+        if(identityMatch&&byIdMatch){byId.delete(candidate.propertyId);deduplicated++;}
+        if(!match){byId.set(candidate.propertyId,candidate);added++;continue;}
+        const evidence=[...(match.evidence||[])];let changed=false;
+        for(const item of candidate.evidence||[])if(!evidence.some((other:any)=>other.documentId===item.documentId&&other.entry===item.entry&&other.url===item.url&&other.quote===item.quote)){evidence.push(item);changed=true;}
+        const rentalEpisodes=[...(match.rentalEpisodes||[])];
+        for(const incoming of candidate.rentalEpisodes||[]){
+          const current=rentalEpisodes.find((episode:any)=>String(episode.from||'')===String(incoming.from||''));
+          if(!current){rentalEpisodes.push(incoming);changed=true;continue;}
+          const ids=[...(current.evidenceIds||[])];
+          for(const evidenceId of incoming.evidenceIds||[])if(!ids.includes(evidenceId)){ids.push(evidenceId);changed=true;}
+          if(ids.length)current.evidenceIds=ids;
+        }
+        if(changed){byId.set(String(match.propertyId),{...match,evidence,rentalEpisodes,status:['verified','cross_checked_historical_current'].includes(match.status)?match.status:'needs_review',updatedAt:now});updated++;}
+      }
+    }
+    if(added||updated||deduplicated){
+      const finalProperties=[...byId.values()].sort((a:any,b:any)=>String(a.displayName).localeCompare(String(b.displayName),'de-CH'));
+      updates[base+'/properties.jsonl']=jsonl(finalProperties);
+      const manifest=JSON.parse(await readExistingBlobFromTree(entries,base+'/manifest.json')||'{}');
+      manifest.totals={...(manifest.totals||{}),propertyRecords:finalProperties.length};
+      manifest.processing={lastProcessedAt:now,documentsScanned:docs.length,extractedCandidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,reviewRequired:finalProperties.filter((item:any)=>item.status==='needs_review').length};
+      manifest.updatedAt=now;updates[base+'/manifest.json']=JSON.stringify(manifest,null,2)+'\n';
+    }
+    byLocality[locality.id]={documents:docs.length,existingCards:properties.length,candidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,totalCards:byId.size};
+  }
+  const changedPaths=Object.keys(updates);
+  if(!changedPaths.length)return {status:'idle',reason:'no_new_property_evidence',byLocality};
+  const saved=await persistArchiveChanges({parentSha,entries,inventory,updates,now,leadUrl:'immogr-property-processing'});
+  return {status:'completed',commitSha:saved.commitSha,archiveBytes:saved.archiveBytes,changedPaths,byLocality};
+}
+
+const ARCHIVE_ROOT_PATH='data/immogr/archive/';
+export function mergeArchiveRecords(base:any[],incoming:any[],keyFields:string[]):any[] {
+  const keyOf=(record:any)=>keyFields.map(field=>String(record?.[field]||'')).find(Boolean)||'';
+  const map=new Map<string,any>();
+  for(const record of base||[]){const key=keyOf(record);if(key)map.set(key,{...record});}
+  for(const record of incoming||[]){const key=keyOf(record);if(!key)continue;map.set(key,{...(map.get(key)||{}),...record});}
+  return [...map.values()];
+}
+function mergeInventoryAfterConflict(latest:any,proposed:any,leadUrl:string):any {
+  const records=Array.isArray(latest.records)?latest.records.map((x:any)=>({...x})):[];
+  const byUrl=new Map<string,any>(records.map((x:any)=>[String(x.url||''),x] as [string,any]));
+  for(const incoming of ((Array.isArray(proposed.records)?proposed.records:[]) as any[])){
+    const url=String(incoming.url||'');if(!url)continue;
+    const current=byUrl.get(url);
+    if(!current){const added={...incoming};records.push(added);byUrl.set(url,added);continue;}
+    if(url===leadUrl){
+      const merged={...current,...incoming};
+      if(current.rightsReview&&current.rightsReview!=='pending'&&incoming.rightsReview==='pending')merged.rightsReview=current.rightsReview;
+      if(current.sourceId&&!incoming.sourceId)merged.sourceId=current.sourceId;
+      byUrl.set(url,merged);const i=records.findIndex((x:any)=>String(x.url||'')===url);if(i>=0)records[i]=merged;
+    }
+  }
+  return {...latest,...proposed,records};
+}
+function mergeJsonlAfterConflict(latestText:string,proposedText:string):string {
+  const latest=parseJsonl(latestText||'');const proposed=parseJsonl(proposedText||'');
+  return jsonl(mergeArchiveRecords(latest,proposed,['documentId','url']));
+}
+function mergeRegistryAfterConflict(latestText:string,proposedText:string):string {
+  const latest=JSON.parse(latestText||'{"sources":[]}');const proposed=JSON.parse(proposedText||'{"sources":[]}');
+  const base=Array.isArray(latest)?latest:(latest.sources||[]);const incoming=Array.isArray(proposed)?proposed:(proposed.sources||[]);
+  return JSON.stringify({sources:mergeArchiveRecords(base,incoming,['sourceId','canonicalUrl','url'])},null,2)+'\n';
+}
+function mergeManifestAfterConflict(latestText:string,proposedText:string,docsText:string,registryText:string,now:string):string {
+  const latest=JSON.parse(latestText||'{}');const proposed=JSON.parse(proposedText||'{}');
+  const docs=parseJsonl(docsText||'');const registry=JSON.parse(registryText||'{"sources":[]}');const sources=Array.isArray(registry)?registry:(registry.sources||[]);
+  const manifest={...latest,...proposed,totals:{...(latest.totals||{}),...(proposed.totals||{})}};
+  const latestProcessing=latest.processing||{},proposedProcessing=proposed.processing||{};
+  const latestProcessedAt=Date.parse(String(latestProcessing.lastProcessedAt||'')),proposedProcessedAt=Date.parse(String(proposedProcessing.lastProcessedAt||''));
+  if(Number.isFinite(latestProcessedAt)||Number.isFinite(proposedProcessedAt))manifest.processing=latestProcessedAt>=proposedProcessedAt?latestProcessing:proposedProcessing;
+  manifest.totals.documents=docs.length;manifest.totals.sources=sources.length;
+  manifest.totals.pages=docs.reduce((n:number,d:any)=>n+Number(d.pageCount||0),0);
+  manifest.totals.propertyRecords=Number(latest.totals?.propertyRecords??proposed.totals?.propertyRecords??0);
+  manifest.totals.entries=Math.max(Number(latest.totals?.entries||0),Number(proposed.totals?.entries||0));
+  const familyMap=new Map<string,any>();
+  for(const f of [...(latest.sourceFamilies||[]),...(proposed.sourceFamilies||[])])familyMap.set(String(f.id),{...(familyMap.get(String(f.id))||{}),...f});
+  manifest.sourceFamilies=[...familyMap.values()].map((f:any)=>({...f,sourceCount:sources.filter((s:any)=>s.sourceFamily===f.id).length,documentCount:docs.filter((d:any)=>d.sourceFamily===f.id).length}));
+  const notes=[...(latest.completeness?.notes||[]),...(proposed.completeness?.notes||[])];
+  manifest.completeness={...(latest.completeness||{}),...(proposed.completeness||{}),complete:false,notes:[...new Set(notes)]};
+  manifest.updatedAt=now;return JSON.stringify(manifest,null,2)+'\n';
+}
+async function persistArchiveChanges(input:{parentSha:string;entries:any[];inventory:any;updates:Record<string,any>;now:string;leadUrl:string}):Promise<{commitSha:string;archiveBytes:number}>{
+  let parentSha=input.parentSha;let entries=input.entries;let inventory=input.inventory;let updates:Record<string,any>={...input.updates};const {now,leadUrl}=input;
+  for(let attempt=0;attempt<2;attempt++){
+    const additions:Record<string,any>={...updates,[INVENTORY_PATH]:JSON.stringify(inventory,null,2)+'\n'};
+    const baseEntries=entries.filter((x:any)=>x.type==='blob');
+    let archiveBytes=baseEntries.filter((x:any)=>String(x.path||'').startsWith(ARCHIVE_ROOT_PATH)).reduce((n:number,x:any)=>n+Number(x.size||0),0);
+    for(const [path,content] of Object.entries(additions)){const old:any=entries.find((x:any)=>x.path===path);archiveBytes-=Number(old?.size||0);archiveBytes+=updateByteLength(content);}
+    const budgetRaw=await readExistingBlobFromTree(entries,BUDGET_PATH);const budget=JSON.parse(budgetRaw||'{}');const oldBudgetSize=Number(entries.find((x:any)=>x.path===BUDGET_PATH)?.size||0);const bytesWithoutBudget=archiveBytes-oldBudgetSize;
+    budget.enforcement='automated aggregate byte cap enforced before each archive commit; Git history excluded from working-tree measurement';
+    let budgetText='';for(let pass=0;pass<4;pass++){budget.measurement={measured:true,bytes:archiveBytes,measuredAt:now};budgetText=JSON.stringify(budget,null,2)+'\n';const corrected=bytesWithoutBudget+updateByteLength(budgetText);if(corrected===archiveBytes)break;archiveBytes=corrected;}
+    budget.measurement={measured:true,bytes:archiveBytes,measuredAt:now};budgetText=JSON.stringify(budget,null,2)+'\n';archiveBytes=bytesWithoutBudget+updateByteLength(budgetText);budget.measurement.bytes=archiveBytes;budgetText=JSON.stringify(budget,null,2)+'\n';
+    if(archiveBytes>MAX_TOTAL_BYTES)throw new Error('FOUR_LOCALITY_ARCHIVE_CAP_REACHED:'+archiveBytes);
+    additions[BUDGET_PATH]=budgetText;
+    const treeItems:any[]=[];
+    for(const [path,content] of Object.entries(additions)){const binary=typeof content!=='string';const created=await apiRequest('/git/blobs','POST',{content:binary?content.base64:content,encoding:binary?'base64':'utf-8'});treeItems.push({path,mode:'100644',type:'blob',sha:created.sha});}
+    const baseTree=await getBaseTreeSha(parentSha);
+    const newTree=await apiRequest('/git/trees','POST',{base_tree:baseTree,tree:treeItems});
+    const newCommit=await apiRequest('/git/commits','POST',{message:'[skip render] [skip ci] ImmoGR archive capture '+now,tree:newTree.sha,parents:[parentSha]});
+    try{
+      await apiRequest('/git/refs/heads/main','PATCH',{sha:newCommit.sha,force:false});
+      return {commitSha:newCommit.sha,archiveBytes};
+    }catch(error){
+      const message=String((error as Error)?.message||error);
+      if(attempt>0||!message.includes('GITHUB_PATCH_422')||!message.toLowerCase().includes('not a fast forward'))throw error;
+      const latestRef=await apiRequest('/git/ref/heads/main');parentSha=String(latestRef.object.sha);
+      const latestCommit=await apiRequest('/git/commits/'+parentSha);
+      const latestTree=await apiRequest('/git/trees/'+latestCommit.tree.sha+'?recursive=1');
+      if(latestTree.truncated)throw new Error('GITHUB_TREE_TRUNCATED_DURING_RETRY');
+      entries=latestTree.tree||[];
+      const latestInventory=JSON.parse(await readExistingBlobFromTree(entries,INVENTORY_PATH)||'{}');
+      inventory=mergeInventoryAfterConflict(latestInventory,inventory,leadUrl);
+      const docsPath=Object.keys(updates).find(path=>path.endsWith('/documents.jsonl'));
+      const registryPath=Object.keys(updates).find(path=>path.endsWith('/source-registry.json'));
+      const manifestPath=Object.keys(updates).find(path=>path.endsWith('/manifest.json'));
+      if(docsPath)updates[docsPath]=mergeJsonlAfterConflict(await readExistingBlobFromTree(entries,docsPath),String(updates[docsPath]||''));
+      if(registryPath)updates[registryPath]=mergeRegistryAfterConflict(await readExistingBlobFromTree(entries,registryPath),String(updates[registryPath]||''));
+      if(manifestPath&&docsPath&&registryPath)updates[manifestPath]=mergeManifestAfterConflict(await readExistingBlobFromTree(entries,manifestPath),String(updates[manifestPath]||''),String(updates[docsPath]||''),String(updates[registryPath]||''),now);
+      const propertyPaths=Object.keys(updates).filter(path=>path.endsWith('/properties.jsonl'));
+      for(const propertyPath of propertyPaths){
+        const latestProperties=parseJsonl(await readExistingBlobFromTree(entries,propertyPath)||'');
+        updates[propertyPath]=jsonl(mergeArchiveRecords(latestProperties,parseJsonl(String(updates[propertyPath]||'')),['propertyId']));
+        const manifestPath=propertyPath.replace(/properties\.jsonl$/,'manifest.json');
+        if(updates[manifestPath]){
+          const manifest=JSON.parse(String(updates[manifestPath]));
+          manifest.totals={...(manifest.totals||{}),propertyRecords:parseJsonl(String(updates[propertyPath]||'')).length};
+          updates[manifestPath]=JSON.stringify(manifest,null,2)+'\n';
+        }
+      }
+    }
+  }
+  throw new Error('ARCHIVE_COMMIT_RETRY_EXHAUSTED');
+}
+async function getBaseTreeSha(parentSha:string):Promise<string>{const c=await apiRequest('/git/commits/'+parentSha);return String(c.tree.sha);}
+async function readExistingBlobFromTree(entries:any[],path:string):Promise<string>{const item=entries.find(x=>x.path===path);if(!item)return '';const blob=await apiRequest('/git/blobs/'+item.sha);return decodeBlob(blob);}
