@@ -4619,6 +4619,18 @@
       "lastCheckedAt": "2026-12-02T02:49:04.072Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a4a2e80cc6167cf0",
+      "localityId": "praden",
+      "name": "Geschichte, Geografie 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:author=Sprecher,%20F.",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:49:51.977Z",
+      "lastCheckedAt": "2026-12-02T02:49:51.977Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
