@@ -4483,6 +4483,18 @@
       "lastCheckedAt": "2026-12-02T01:37:54.080Z",
       "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
       "status": "manual_review"
+    },
+    {
+      "sourceId": "src-0e4df264f6e81600",
+      "localityId": "tschiertschen",
+      "name": "Deutsch",
+      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:journal=bmb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T01:38:36.981Z",
+      "lastCheckedAt": "2026-12-02T01:38:36.981Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
