@@ -41484,10 +41484,15 @@
       "title": "Beratungsstelle Basel geltend. Gisela Riegert von der Bildungsstätte Fontana Passugg führt aus, dass",
       "url": "https://www.e-periodica.ch/view/son-006/2008/102/42",
       "period": "Discovered as a linked public archive/document from Sonos / Schweizerischer Verband für Gehörlosen- und Hörgeschädigten-Organisationen 46",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:journal=son-006"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Group&f:journal=son-006",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:47:24.310Z",
+      "finalUrl": "https://www.e-periodica.ch/view/son-006/2008/102/42",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:47:24.310Z"
     },
     {
       "recordId": "src-3afed3b2251fb161",
@@ -182727,7 +182732,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T10:47:08.505Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T10:47:24.310Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
