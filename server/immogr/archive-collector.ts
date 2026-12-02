@@ -459,7 +459,7 @@ export function parseWaybackCdxResponse(payload:string):Array<{original:string;t
     .filter((row:any)=>row.original&&/^https?:\/\//i.test(row.original)&&row.statuscode==='200');
 }
 function waybackSlug(value:string):string{return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
-function escapeArchiveRegex(value:string):string{return value.replace(/[.*+?^${}()|[\]\\]/g,'\\export async function runArchiveCollectionCycle():Promise<Record<string,unknown>>{');}
+function escapeArchiveRegex(value:string):string{return [...value].map(char=>'.*+?^${}()|[]\\'.includes(char)?'\\'+char:char).join('');}
 async function discoverNextWaybackLeads():Promise<Record<string,unknown>>{
   if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
   const ref=await apiRequest('/git/ref/heads/main');const parentSha=String(ref?.object?.sha||'');
@@ -516,6 +516,8 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
   if(batchInFlight||propertyProcessingInFlight)return {status:'skipped',reason:batchInFlight?'batch_already_in_flight':'property_processing_in_flight'};
   batchInFlight=true;const started=Date.now();const results:Record<string,unknown>[]=[];const skipUrls:string[]=[];
   try{
+    let discovery:Record<string,unknown>={status:'not_run'};
+    try{discovery=await discoverNextWaybackLeads();}catch(error){discovery={status:'error',reason:String((error as Error)?.message||error).slice(0,180)};console.warn('[ImmoGRArchive] Wayback discovery failed',discovery.reason);}
     for(let i=0;i<ARCHIVE_BATCH_SIZE&&Date.now()-started<ARCHIVE_BATCH_BUDGET_MS;i++){
       const result=await runArchiveCollectionSingleCycle(skipUrls);results.push(result);
       const status=String(result.status||'');
