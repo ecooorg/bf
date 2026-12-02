@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T10:46:50.008Z",
+  "generatedAt": "2026-12-02T10:47:08.505Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -13,8 +13,8 @@
     "tschiertschen": {
       "queue": {
         "total": 3144,
-        "pending": 13,
-        "captured": 112,
+        "pending": 12,
+        "captured": 113,
         "metadata_only": 16,
         "manual_review": 3003,
         "error": 0,
@@ -319,8 +319,8 @@
           "total": 1
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 1,
-          "captured": 41,
+          "pending": 0,
+          "captured": 42,
           "metadata_only": 0,
           "manual_review": 289,
           "error": 0,

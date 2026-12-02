@@ -68820,10 +68820,15 @@
       "title": "1899 : Stiftungsurkunde der \"ewigen Mess\" zu Tschiertschen vom Jahre 1488 (1899)",
       "url": "https://swisscollections.ch/Record/991103690689705501/HierarchyTree?recordID=991103690689705501",
       "period": "Discovered as a linked public archive/document from Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991031289979705501/HierarchyTree?recordID=991031289979705501"
+      "discoveredFrom": "https://swisscollections.ch/Record/991031289979705501/HierarchyTree?recordID=991031289979705501",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:47:08.505Z",
+      "finalUrl": "https://swisscollections.ch/Record/991103690689705501/HierarchyTree?recordID=991103690689705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:47:08.505Z"
     },
     {
       "recordId": "src-ba3e0f3d84a58646",
@@ -182722,7 +182727,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T10:46:50.008Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T10:47:08.505Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
