@@ -10220,10 +10220,15 @@
       "title": ", im Dunkelries, in Tschingels. Der Obstbau bildet eine Zierde der Umgebung von Chur und eine... ein vorzüglich feines Tafelobst. Es ist in den letzten Jahren s",
       "url": "https://www.e-periodica.ch/view/bmb-001/1867/18/44",
       "period": "Discovered as a linked public archive/document from Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde 896",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=bmb-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=bmb-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:18:06.074Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-001/1867/18/44",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:18:06.074Z"
     },
     {
       "recordId": "src-b5bdf4fa4a0b5228",
@@ -10324,7 +10329,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:17:55.680Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T11:18:06.074Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
