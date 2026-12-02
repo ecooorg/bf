@@ -7699,6 +7699,18 @@
       "lastCheckedAt": "2026-12-02T10:20:16.296Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bc724a09430c18ff",
+      "localityId": "tschiertschen",
+      "name": "253 Truog-Saluz, Tina, Das Vermächtnis. Eine Bündner Familien¬ geschichte. Basel. (1931). 8°. Bb 480 Tscharner, Jean de — v. Charensol, G. Tschiertschen . Verfa",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bmb-001/1933/0/290",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T10:20:42.489Z",
+      "lastCheckedAt": "2026-12-02T10:20:42.489Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
