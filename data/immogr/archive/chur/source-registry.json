@@ -5663,6 +5663,18 @@
       "lastCheckedAt": "2026-12-02T07:48:46.370Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-338ddb6d5997f443",
+      "localityId": "chur",
+      "name": "Schweizerische Zeitschrift für Geschichte = Revue suisse d'histoire = Rivista storica svizzera 19",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=M%C3%BCller,%20Iso&f:journal=szg-006",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:50:04.180Z",
+      "lastCheckedAt": "2026-12-02T07:50:04.180Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
