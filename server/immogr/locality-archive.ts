@@ -158,10 +158,11 @@ export async function searchLocalityArchive(localityId: string, query = '', limi
   const searchable = normalize([document.title, document.publisher, document.sourceFamily, document.url, document.archiveUrl, content].join(' '));
   const matched = terms.filter(term => searchable.includes(term));
   if (terms.length && !matched.length) return null;
+  const titleMatches = terms.filter(term => normalize(document.title).includes(term));
   return { id: document.documentId, title: document.title, url: document.url, archiveUrl: document.archiveUrl || null,
    publisher: document.publisher || null, sourceFamily: document.sourceFamily, publishedAt: document.publishedAt || null,
    retrievedAt: document.retrievedAt, excerpt: documentExcerpt(content || document.title, terms),
-   score: terms.length ? matched.length / terms.length : 1 };
+   score: terms.length ? matched.length / terms.length + titleMatches.length / terms.length : 1 };
  }))).filter((item): item is NonNullable<typeof item> => Boolean(item));
  documentMatches.sort((a,b) => b.score - a.score || a.title.localeCompare(b.title, 'de-CH'));
  return { localityId, localityName: locality.name, query,

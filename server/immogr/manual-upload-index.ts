@@ -101,7 +101,7 @@ export async function readManualUploadDocuments(localityId: string): Promise<Man
   for (const filename of selected) {
     try {
       const document = await loadOne(localityId, filename);
-      if (document?.extractedText.trim()) documents.push(document);
+      if (document) documents.push(document);
     } catch (error) {
       // A corrupt, encrypted, oversized or unsupported PDF must not break the
       // entire locality search; it remains visible as a failed manual upload.
