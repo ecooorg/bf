@@ -2351,6 +2351,18 @@
       "lastCheckedAt": "2026-12-02T11:50:22.315Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a182a1334d38f53e",
+      "localityId": "chur",
+      "name": "Chur guest-card accommodation partners directory",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/de/angebot/gaestekarte-chur",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T11:50:39.909Z",
+      "lastCheckedAt": "2026-12-02T11:50:39.909Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
