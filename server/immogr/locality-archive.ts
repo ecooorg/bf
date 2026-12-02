@@ -32,6 +32,7 @@ export type ArchiveSearchCard = {
  httpStatus: number; fetchedAt: string; evidence: ArchiveEvidence[];
  rentalEpisodes: NonNullable<ArchiveProperty['rentalEpisodes']>; roles: NonNullable<ArchiveProperty['roles']>;
  contacts: NonNullable<ArchiveProperty['contacts']>;
+ supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt: string; sourceFamily: string; pageCount?: number; sha256?: string }>;
 };
 export type ArchiveStatusResult = { localityId: string; localityName: string; manifest: LocalityArchiveManifest; sources: number; documents: number;
  propertyRecords: number; sourceFamiliesTotal: number; sourceFamiliesCovered: number; sourceFamiliesUnresolved: number; searchReady: boolean };
@@ -88,7 +89,7 @@ export async function readLocalityArchive(localityId: string) {
  const sources = Array.isArray(sourceRegistry) ? sourceRegistry : Array.isArray(sourceRegistry?.sources) ? sourceRegistry.sources : [];
  const storedDocuments = await readJsonl<ArchiveDocument>(archivePath(localityId, 'documents.jsonl'));
  const manualDocuments = await readManualUploadDocuments(localityId);
- const documents = [...storedDocuments, ...manualDocuments];
+ const documents: ArchiveDocument[] = [...storedDocuments, ...manualDocuments];
  const properties = await readJsonl<ArchiveProperty>(archivePath(localityId, 'properties.jsonl'));
  return {
   manifest, sources: [...sources.filter(item => item && item.localityId === localityId && typeof item.sourceId === 'string'),
