@@ -379,7 +379,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       // host names and hotel rooms are not independent dwelling candidates.
       if(line.length<18||line.length>600||!/ferienwohnung|ferienhaus|apartment|appartement|wohnung|chalet/i.test(line)||/museum/i.test(line))continue;
       const title=line.split(/[—–:|,;]/)[0].replace(/^[-•*\d.)\s]+/,'').trim().slice(0,90);
-      if(title.length>=3&&!known.has(title.toLowerCase())){rows.push([null,title,line]);known.add(title.toLowerCase());}
+      if(title.length>=3&&!known.has(title.toLowerCase())){rows.push([null,null,title,line]);known.add(title.toLowerCase());}
     }
   }
   return rows.flatMap((match:any)=>{
