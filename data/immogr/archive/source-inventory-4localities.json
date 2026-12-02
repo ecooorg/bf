@@ -13754,11 +13754,17 @@
       "title": "SwissCollections record for Churwalden: Churwalden : klimatischer Höhenkurort, Ct. Graubünden, Schweiz [189-] Aarau : Atelier artistique Müller & Co Zürich, ZB, Weitere Sammlungen , A Bro 4940",
       "url": "https://swisscollections.ch/Record/991081534819705501?sid=268736275",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Churwalden%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-c412f7237399dfed",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T21:25:21.408Z",
+      "finalUrl": "https://swisscollections.ch/Record/991081534819705501?sid=268736275",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T21:25:21.408Z"
     },
     {
       "recordId": "src-43eca1cf429608e1",
@@ -13778,84 +13784,6 @@
       "finalUrl": "https://swisscollections.ch/Record/991057426449705501?sid=268736371",
       "captureReason": null,
       "capturedAt": "2026-12-02T21:22:10.059Z"
-    },
-    {
-      "recordId": "src-12c4699386c9ddc1",
-      "locality": "felsberg",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Felsberg: Arbeiten des Architekten J. Nold, Felsberg , Graubünden",
-      "url": "https://www.e-periodica.ch/view/sbk-001/1919/11/25",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-7cb19d572517d1ad",
-      "locality": "felsberg",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Felsberg: /view/sbk-001/1919/11/26",
-      "url": "https://www.e-periodica.ch/view/sbk-001/1919/11/26",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-7ab6ca2301062b1b",
-      "locality": "felsberg",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Felsberg: /view/sbk-001/1919/11/27",
-      "url": "https://www.e-periodica.ch/view/sbk-001/1919/11/27",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-1452d49011241fee",
-      "locality": "felsberg",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Felsberg: Felsberg [Johann Rudolf Rahn] 1904 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 57",
-      "url": "https://swisscollections.ch/Record/991050885559705501?sid=268736549",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Felsberg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-80486a12556f79aa",
-      "locality": "felsberg",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Felsberg: Felsberg [Johann Rudolf Rahn] 1904 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 56",
-      "url": "https://swisscollections.ch/Record/991041113849705501?sid=268736549",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Felsberg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-dd25d65d4697a0a1",
-      "locality": "felsberg",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Felsberg: Volkstümliches Graubünden : = Grischun popular = Grigione popolare [1983] ©1983 Aesch BL : Electromusic Zürich, ZB, Musikabteilung , Ton A 5834: 18",
-      "url": "https://swisscollections.ch/Record/991012015939705501?sid=268736549",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Felsberg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13883,8 +13811,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T21:22:16.462Z",
+  "collectionCursorLocality": "churwalden",
+  "lastCollectionAt": "2026-12-02T21:25:21.408Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
