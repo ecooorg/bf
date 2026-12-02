@@ -4283,6 +4283,18 @@
       "lastCheckedAt": "2026-12-02T02:23:34.871Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e3d3f1a071b5c49f",
+      "localityId": "praden",
+      "name": "English",
+      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=praden&f:author=Collenberg%2C+Adolf",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:24:52.980Z",
+      "lastCheckedAt": "2026-12-02T02:24:52.980Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
