@@ -4103,6 +4103,18 @@
       "lastCheckedAt": "2026-12-02T03:37:40.776Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0a5c32eb0737b4a6",
+      "localityId": "chur",
+      "name": "Prospektsammlung Schweizerisches Gastronomiemuseum",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432931905501/HierarchyTree?recordID=991170432931905501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:38:31.681Z",
+      "lastCheckedAt": "2026-12-02T03:38:31.681Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
