@@ -9802,10 +9802,10 @@
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/view/son-006/2014/108/154",
       "attempts": 0,
-      "lastAttemptAt": "2026-12-02T11:36:00.408Z",
+      "lastAttemptAt": "2026-12-02T11:36:10.414Z",
       "finalUrl": "https://www.e-periodica.ch/iiif/son-006:2014:108::326/manifest",
       "captureReason": null,
-      "capturedAt": "2026-12-02T11:36:00.408Z"
+      "capturedAt": "2026-12-02T11:36:10.414Z"
     },
     {
       "recordId": "src-51620a88c0a3ff93",
@@ -10518,6 +10518,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:36:00.408Z",
+  "lastCollectionAt": "2026-12-02T11:36:10.414Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
