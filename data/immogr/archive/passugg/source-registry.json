@@ -7415,6 +7415,18 @@
       "lastCheckedAt": "2026-12-02T08:21:41.588Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b179cccf7e73ef51",
+      "localityId": "passugg",
+      "name": "Zeiher Bilderbogen Nouveau Dernier ajout 29.06.2026 1976-1980",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/zhn-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:23:15.055Z",
+      "lastCheckedAt": "2026-12-02T08:23:15.055Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
