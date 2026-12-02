@@ -43992,10 +43992,15 @@
       "title": "Der Wald in der bündnerischen Kulturgeschichte",
       "url": "https://www.e-periodica.ch/view/bmb-001/1951/0/49",
       "period": "Discovered as a linked public archive/document from 9",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=9"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=9",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:20:19.389Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-001/1951/0/49",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:20:19.389Z"
     },
     {
       "recordId": "src-8e37cfaaf013ddff",
@@ -209392,6 +209397,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author&page=7"
+    },
+    {
+      "recordId": "src-9f91f8ea2379fd67",
+      "sourceId": "src-9f91f8ea2379fd67",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1951:0/manifest",
+      "period": "Discovered as a linked public archive/document from Der Wald in der bündnerischen Kulturgeschichte",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1951/0/49"
+    },
+    {
+      "recordId": "src-31fd4fd15a385045",
+      "sourceId": "src-31fd4fd15a385045",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1951:0::427/manifest",
+      "period": "Discovered as a linked public archive/document from Der Wald in der bündnerischen Kulturgeschichte",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1951/0/49"
+    },
+    {
+      "recordId": "src-e665c97f3481d379",
+      "sourceId": "src-e665c97f3481d379",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1951:0::428/manifest",
+      "period": "Discovered as a linked public archive/document from Der Wald in der bündnerischen Kulturgeschichte",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1951/0/49"
+    },
+    {
+      "recordId": "src-1487ef81493731cf",
+      "sourceId": "src-1487ef81493731cf",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1951:0::430/manifest",
+      "period": "Discovered as a linked public archive/document from Der Wald in der bündnerischen Kulturgeschichte",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1951/0/49"
+    },
+    {
+      "recordId": "src-159590b259c4d689",
+      "sourceId": "src-159590b259c4d689",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Artikel Zur Geschichte der Grenze zwischen Österreich und Graubünden im Münstertal Pieth, Friedrich",
+      "url": "https://www.e-periodica.ch/view/bmb-001/1951/0/4",
+      "period": "Discovered as a linked public archive/document from Der Wald in der bündnerischen Kulturgeschichte",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1951/0/49"
+    },
+    {
+      "recordId": "src-540d79e90995fc86",
+      "sourceId": "src-540d79e90995fc86",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1951:0::431/manifest",
+      "period": "Discovered as a linked public archive/document from Der Wald in der bündnerischen Kulturgeschichte",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1951/0/49"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -209412,7 +209495,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T08:20:01.693Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T08:20:19.389Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

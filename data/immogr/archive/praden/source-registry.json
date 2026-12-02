@@ -7511,6 +7511,18 @@
       "lastCheckedAt": "2026-12-02T08:19:14.785Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-873e66df7bcb87a7",
+      "localityId": "praden",
+      "name": "Der Wald in der bündnerischen Kulturgeschichte",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bmb-001/1951/0/49",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:20:19.389Z",
+      "lastCheckedAt": "2026-12-02T08:20:19.389Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
