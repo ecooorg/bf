@@ -79522,10 +79522,15 @@
       "title": "Foto Gross AG: Homepage , Stand Mai 2014: http://www.fotogross.ch/.",
       "url": "https://foto-ch.ch/literature/detail/12714",
       "period": "Discovered as a linked public archive/document from Foto Gross",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203"
+      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:52:23.075Z",
+      "finalUrl": "https://foto-ch.ch/literature/detail/12714",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:52:23.075Z"
     },
     {
       "recordId": "src-4d194014855056bb",
@@ -165281,7 +165286,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T04:52:08.573Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T04:52:23.075Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
