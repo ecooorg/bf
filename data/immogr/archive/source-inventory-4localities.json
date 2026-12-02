@@ -12722,11 +12722,15 @@
       "title": "Wayback snapshot candidate for Domat/Ems: /aktuelles/aktuelles-archiv.html",
       "url": "https://web.archive.org/web/20190818201459id_/https://www.domat-ems.ch/aktuelles/aktuelles-archiv.html",
       "period": "Wayback CDX capture 2019",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.domat-ems.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T18:35:42.641Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-04daea2d625618d1",
@@ -12753,71 +12757,6 @@
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.domat-ems.ch",
       "sourceType": "public_archive_snapshot"
-    },
-    {
-      "recordId": "src-f6208fc7c081b689",
-      "locality": "domat-ems",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Domat/Ems: Band 25 (1983)",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/5",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domat%2FEms%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-485a4f3d26c945a6",
-      "locality": "domat-ems",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Domat/Ems: /view/bjb-002/1983/25/6",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/6",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domat%2FEms%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-2571efccec9a2aaf",
-      "locality": "domat-ems",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Domat/Ems: /view/bjb-002/1983/25/8",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/8",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domat%2FEms%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-85ffaeb5a5025007",
-      "locality": "domat-ems",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Domat/Ems: Domat / Ems, Felsberg, Tamins : Ortsplan mit Strassenverzeichnis [2006] 1 Plan 1:11 000 ; E 9°24'-E 9°29'/N 46°51'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 22",
-      "url": "https://swisscollections.ch/Record/991009221999705501?sid=268729468",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-4ef42770912b9f1f",
-      "locality": "domat-ems",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Domat/Ems: [Ems-Chemie Holding - Domat-Ems] [Dokumentensammlung] 1962- Basel, Schweiz. Wirtschaftsarchiv , SWA Banken 1763",
-      "url": "https://swisscollections.ch/Record/991056234889705501?sid=268729468",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
     },
     {
       "recordId": "src-94fb2e604ac9d890",
@@ -12858,8 +12797,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "churwalden",
-  "lastCollectionAt": "2026-12-02T18:32:32.838Z",
+  "collectionCursorLocality": "domat-ems",
+  "lastCollectionAt": "2026-12-02T18:35:42.641Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
