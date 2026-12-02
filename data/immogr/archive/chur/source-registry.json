@@ -3683,6 +3683,18 @@
       "lastCheckedAt": "2026-12-02T03:04:14.272Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9af0f21c4cd5ab8b",
+      "localityId": "chur",
+      "name": "Buchbesprechung 26",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:journal=swo-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:05:13.171Z",
+      "lastCheckedAt": "2026-12-02T03:05:13.171Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
