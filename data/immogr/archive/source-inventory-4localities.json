@@ -10931,10 +10931,15 @@
       "title": "Cantonal museums of Graubünden",
       "url": "https://www.chur.graubuenden.ch/en/cantonal-museums-of-graubunden",
       "period": "Discovered as a linked public archive/document from EN",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.graubuenden.ch/en/newsletter-0"
+      "discoveredFrom": "https://www.chur.graubuenden.ch/en/newsletter-0",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T12:01:51.243Z",
+      "finalUrl": "https://www.chur.graubuenden.ch/en/cantonal-museums-of-graubunden",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T12:01:51.243Z"
     },
     {
       "recordId": "src-132a9813e05190e0",
@@ -11060,6 +11065,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T12:01:38.447Z",
+  "lastCollectionAt": "2026-12-02T12:01:51.243Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

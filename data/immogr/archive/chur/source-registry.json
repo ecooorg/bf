@@ -2483,6 +2483,18 @@
       "lastCheckedAt": "2026-12-02T12:01:38.447Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3cc11d1d5f68fc2f",
+      "localityId": "chur",
+      "name": "Cantonal museums of Graubünden",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/en/cantonal-museums-of-graubunden",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T12:01:51.243Z",
+      "lastCheckedAt": "2026-12-02T12:01:51.243Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
