@@ -1,6 +1,6 @@
-const baseUrl = String(process.env.IMMOGR_BATCH_BASE_URL || '').replace(/\\/$/, '');
+const baseUrl = String(process.env.IMMOGR_BATCH_BASE_URL || '').replace(/\/$/, '');
 const token = String(process.env.IMMOGR_BATCH_RUN_TOKEN || '');
-if (!/^https:\\/\\//i.test(baseUrl) || token.length < 32) {
+if (!/^https:\/\//i.test(baseUrl) || token.length < 32) {
   console.error('[ImmoGRBatchTrigger] missing or invalid base URL / run token');
   process.exit(2);
 }
