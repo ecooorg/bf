@@ -2519,6 +2519,18 @@
       "lastCheckedAt": "2026-12-02T01:37:43.871Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ed35ddde53926310",
+      "localityId": "chur",
+      "name": "Künste, Architektur 59’418",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:topic=arts,%20architecture",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:38:27.371Z",
+      "lastCheckedAt": "2026-12-02T01:38:27.371Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
