@@ -2087,6 +2087,18 @@
       "lastCheckedAt": "2026-12-02T00:39:55.771Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7400c540c3e44abb",
+      "localityId": "chur",
+      "name": "6 Planung, Bau, Erschliessung",
+      "canonicalUrl": "https://www.chur.ch/planung",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:40:35.080Z",
+      "lastCheckedAt": "2026-12-02T00:40:35.080Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
