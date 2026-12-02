@@ -3083,6 +3083,18 @@
       "lastCheckedAt": "2026-12-02T01:08:22.673Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-311695c0019b3328",
+      "localityId": "passugg",
+      "name": "Vereinsnachrichten 27",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=AssociationNews&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:09:23.984Z",
+      "lastCheckedAt": "2026-12-02T01:09:23.984Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
