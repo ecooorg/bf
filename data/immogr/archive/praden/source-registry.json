@@ -6515,6 +6515,18 @@
       "lastCheckedAt": "2026-12-02T06:00:05.303Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-341f9501a458bdb9",
+      "localityId": "praden",
+      "name": "Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde 83",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:journal=bmb-001&expand=topic",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:01:01.803Z",
+      "lastCheckedAt": "2026-12-02T06:01:01.803Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
