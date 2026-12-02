@@ -55,6 +55,15 @@ export function isRelevantArchiveLead(lead:Lead):boolean {
 export function mayExpandArchiveQueue(records:Lead[],currentLead:Lead):boolean {
   return !records.some(row=>row!==currentLead&&(row.fullCaptureStatus==='pending'||!row.fullCaptureStatus)&&isRelevantArchiveLead(row));
 }
+function isArchiveJunkDocument(doc:any):boolean {
+  const title=String(doc.title||'');
+  const publisherTitle=String(doc.publisherTitle||'');
+  if(isArchiveJunkTitle(title)||isArchiveJunkTitle(publisherTitle))return true;
+  if(title.toLowerCase().includes('e-periodica')&&isArchiveJunkTitle(publisherTitle))return true;
+  if(title.toLowerCase().includes('vayson de pradenne')||title.toLowerCase().includes('les cahiers des musees de motiers'))return true;
+  return false;
+}
+
 
 export function extractIIIFManifest(manifest:any):{title:string;text:string;pageCount:number;links:Array<{url:string;label:string}>} {
   const metadata=Array.isArray(manifest?.metadata)?manifest.metadata:[];
@@ -367,12 +376,14 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
   for(const locality of PROPERTY_LOCALITIES){
     const base='data/immogr/archive/'+locality.id;
     const storedDocs=parseJsonl(await readExistingBlobFromTree(entries,base+'/documents.jsonl')||'');
+    const docs=storedDocs.filter((doc:any)=>!isArchiveJunkDocument(doc));
+    const removedDocs=storedDocs.filter((doc:any)=>isArchiveJunkDocument(doc));
     const manualDocs=await readManualUploadDocuments(locality.id);
-    const docs=[...storedDocs,...manualDocs];
+    const allDocs=[...docs,...manualDocs];
     const properties=parseJsonl(await readExistingBlobFromTree(entries,base+'/properties.jsonl')||'');
     const byId=new Map<string,any>(properties.map((item:any)=>[String(item.propertyId),item]));
     let extracted=0,added=0,updated=0,deduplicated=0;
-    for(const doc of docs){
+    for(const doc of allDocs){
       if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds|owner_supplied_public_exports/.test(String(doc.sourceFamily||'')))continue;
       let text=String(doc.extractedText||'');
       if(!text&&doc.textPath)text=await readExistingBlobFromTree(entries,String(doc.textPath)).catch(()=> '');
@@ -437,12 +448,23 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
         if(changed){byId.set(String(match.propertyId),{...match,evidence,rentalEpisodes,status:['verified','cross_checked_historical_current'].includes(match.status)?match.status:'needs_review',updatedAt:now});updated++;}
       }
     }
-    if(added||updated||deduplicated){
+    if(added||updated||deduplicated||removedDocs.length){
+      if(removedDocs.length){
+        updates[base+'/documents.jsonl']=jsonl(docs);
+        const registry=JSON.parse(await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{"sources":[]}');
+        const rows=Array.isArray(registry)?registry:(registry.sources||[]);
+        const removedIds=new Set(removedDocs.map((doc:any)=>String(doc.sourceId||'')));
+        const retainedIds=new Set(docs.map((doc:any)=>String(doc.sourceId||'')));
+        const nextRows=rows.filter((row:any)=>!removedIds.has(String(row.sourceId||''))||retainedIds.has(String(row.sourceId||'')));
+        updates[base+'/source-registry.json']=JSON.stringify({sources:nextRows},null,2)+'\\n';
+        const retainedPaths=new Set(docs.map((doc:any)=>String(doc.textPath||'')).filter(Boolean));
+        for(const doc of removedDocs){const path=String(doc.textPath||'');if(path&&!retainedPaths.has(path))updates[path]=null;}
+      }
       const finalProperties=[...byId.values()].sort((a:any,b:any)=>String(a.displayName).localeCompare(String(b.displayName),'de-CH'));
       updates[base+'/properties.jsonl']=jsonl(finalProperties);
       const manifest=JSON.parse(await readExistingBlobFromTree(entries,base+'/manifest.json')||'{}');
-      manifest.totals={...(manifest.totals||{}),propertyRecords:finalProperties.length};
-      manifest.processing={lastProcessedAt:now,documentsScanned:docs.length,extractedCandidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,reviewRequired:finalProperties.filter((item:any)=>item.status==='needs_review').length};
+      manifest.totals={...(manifest.totals||{}),documents:docs.length,propertyRecords:finalProperties.length};
+      manifest.processing={lastProcessedAt:now,documentsScanned:allDocs.length,extractedCandidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,removedJunkDocuments:removedDocs.length,manualDocuments:manualDocs.length,reviewRequired:finalProperties.filter((item:any)=>item.status==='needs_review').length};
       manifest.updatedAt=now;updates[base+'/manifest.json']=JSON.stringify(manifest,null,2)+'\n';
     }
     byLocality[locality.id]={documents:docs.length,existingCards:properties.length,candidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,totalCards:byId.size};
@@ -518,7 +540,7 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
     if(archiveBytes>MAX_TOTAL_BYTES)throw new Error('FOUR_LOCALITY_ARCHIVE_CAP_REACHED:'+archiveBytes);
     additions[BUDGET_PATH]=budgetText;
     const treeItems:any[]=[];
-    for(const [path,content] of Object.entries(additions)){const binary=typeof content!=='string';const created=await apiRequest('/git/blobs','POST',{content:binary?content.base64:content,encoding:binary?'base64':'utf-8'});treeItems.push({path,mode:'100644',type:'blob',sha:created.sha});}
+    for(const [path,content] of Object.entries(additions)){if(content===null){treeItems.push({path,mode:'100644',type:'blob',sha:null});continue;}const binary=typeof content!=='string';const created=await apiRequest('/git/blobs','POST',{content:binary?content.base64:content,encoding:binary?'base64':'utf-8'});treeItems.push({path,mode:'100644',type:'blob',sha:created.sha});}
     const baseTree=await getBaseTreeSha(parentSha);
     const newTree=await apiRequest('/git/trees','POST',{base_tree:baseTree,tree:treeItems});
     const newCommit=await apiRequest('/git/commits','POST',{message:'[skip render] [skip ci] ImmoGR archive capture '+now,tree:newTree.sha,parents:[parentSha]});
