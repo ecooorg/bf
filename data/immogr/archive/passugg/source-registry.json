@@ -3875,6 +3875,18 @@
       "lastCheckedAt": "2026-12-02T02:01:09.571Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2bac28e0199b6697",
+      "localityId": "passugg",
+      "name": "Naturwissenschaften 5",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:author=Allenspach,%20V.",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:01:56.371Z",
+      "lastCheckedAt": "2026-12-02T02:01:56.371Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
