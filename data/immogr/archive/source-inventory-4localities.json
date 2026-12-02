@@ -24197,10 +24197,15 @@
       "title": "IIIF",
       "url": "https://www.e-periodica.ch/iiif/son-005:1995:89::299/manifest",
       "period": "Discovered as a linked public archive/document from Spatenstich für die Bildungsstätte Fontana Passugg",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/view/son-005/1995/89/158"
+      "discoveredFrom": "https://www.e-periodica.ch/view/son-005/1995/89/158",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T05:10:49.774Z",
+      "finalUrl": "https://www.e-periodica.ch/iiif/son-005:1995:89::299/manifest",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T05:10:49.774Z"
     },
     {
       "recordId": "src-0c499ebb9b8c037b",
@@ -169839,7 +169844,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T05:10:35.480Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T05:10:49.774Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
