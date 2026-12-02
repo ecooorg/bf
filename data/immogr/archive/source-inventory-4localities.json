@@ -13936,56 +13936,23 @@
       "capturedAt": "2026-12-02T22:05:20.945Z"
     },
     {
-      "recordId": "src-055f956310b6f5a4",
-      "locality": "trin-mulin",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Trin Mulin: Eine Gesandtschaftsreise junger Zürcher nach Venedig 1608",
-      "url": "https://www.e-periodica.ch/view/zut-001/1914/37/41",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-3320fc3e6e614c0a",
-      "locality": "trin-mulin",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Trin Mulin: /view/zut-001/1914/37/53",
-      "url": "https://www.e-periodica.ch/view/zut-001/1914/37/53",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-4c72f84f26f773fe",
-      "locality": "trin-mulin",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Trin Mulin: /view/zut-001/1914/37/78",
-      "url": "https://www.e-periodica.ch/view/zut-001/1914/37/78",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-13a50a397403320a",
       "locality": "trin-mulin",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Trin Mulin: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
       "url": "https://swisscollections.ch/Record/991060264509705501?sid=268738581",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Mulin%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-13a50a397403320a",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T22:08:56.848Z",
+      "finalUrl": "https://swisscollections.ch/Record/991060264509705501?sid=268738581",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T22:08:56.848Z"
     },
     {
       "recordId": "src-85af0f02a2510520",
@@ -14026,8 +13993,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-02T22:05:26.851Z",
+  "collectionCursorLocality": "trin-mulin",
+  "lastCollectionAt": "2026-12-02T22:08:56.848Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

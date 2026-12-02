@@ -1,0 +1,507 @@
+Laax, Flims 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Laax, Flims 
+
+ Laax, Flims: Ortspläne = location maps
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Laax, Flims : Ortspläne = location maps - [Flims] , [2007] 
+
+ 5 Pläne auf 1 Bl. : beidseitig bedruckt, mehrfarbig ; 31 x 28 cm und kleiner, auf Blatt 40 x 63 cm, gef. 20 x 11 cm 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 09: 30 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991060264509705501 
+
+ 005 
+ 20201228182657.0 
+
+ 008 
+ 080520s2007 sz | 0 ger|d 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  10000 
+ |d  E0091321 
+ |e  E0092155 
+ |f  N0465048 
+ |g  N0464711 
+
+ 035 
+
+ |a  (swissbib)167429000-41slsp_network 
+
+ 035 
+
+ |a  167429000 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)005640809EBI01 
+
+ 035 
+
+ |a  (Sz)vtls001533399 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991060264509705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990056408090205508 
+ |9  (41SLSP_UZB)990056408090205508 
+
+ 040 
+
+ |a  Sz 
+ |d  CH-ZuSLS 
+
+ 041 
+ 0 
+
+ |a  ger 
+ |a  eng 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Laax, Flims 
+ |b  Ortspläne = location maps 
+
+ 255 
+
+ |a  [Ca. 1:10 000] 
+ |c  E 9°13'21"-E 9°21'55"/N 46°50'48"-N 46°47'11" 
+
+ 264 
+
+ 1 
+
+ |a  [Flims] 
+ |b  [Flims Laax Falera Tourismus AG] 
+ |c  [2007] 
+
+ 300 
+
+ |a  5 Pläne auf 1 Bl. 
+ |b  beidseitig bedruckt, mehrfarbig 
+ |c  31 x 28 cm und kleiner, auf Blatt 40 x 63 cm, gef. 20 x 11 cm 
+
+ 500 
+
+ |a  "Bewilligung ALG vom 5.12.2007" 
+
+ 500 
+
+ |a  2 Nebenkarten: Übersichtskarte (Lagekarte); ÖV-Liniennetzplan 
+
+ 500 
+
+ |a  Enthält auch: Falera ; Sagogn ; Trin Dorf, Trin Mulin, Trin Digg 
+
+ 500 
+
+ |a  Strassenverzeichnis, Hotels und Unterkünfte, öffentliche und touristische Infrastruktur, touristische Informationen 
+
+ 505 
+ 0 
+ 0 
+
+ |t  Laax 
+ |t  Flims 
+ |t  Falera 
+ |t  Sagogn 
+ |t  Trin Dorf, Trin Mulin, Trin Digg 
+
+ 651 
+
+ 7 
+
+ |a  Flims 
+ |z  Region 
+ |0  (DE-588)4124983-5 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Laax 
+ |z  Region 
+ |0  (DE-588)4125723-6 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Falera (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Flims (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Laax (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Sagogn (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Trin (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 655 
+
+ 7 
+
+ |a  Stadtplan 
+ |2  gnd-content 
+
+ 710 
+ 2 
+
+ |a  Flims Laax Falera Tourismus AG 
+ |0  (DE-588)1086571819 
+
+ 852 
+ 4 
+
+ |b  Z04 
+ |c  KM05 
+ |j  16 Jh 09: 30 
+ |9  (41SLSP_UZB)990056408090205508 
+
+ 900 
+
+ |a  IDSZ2zbzkar200809e 
+ |c  IDSZ2gern 
+ |d  IDSZ2zbzswk200809c 
+
+ 949 
+
+ |c  KM05 
+ |p  68 
+ |j  16 Jh 09: 30 
+ |b  Z04 
+ |9  (41SLSP_UZB)990056408090205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990056408090205508 
+ |9  (41SLSP_UZB)990056408090205508 
+
+ 990 
+
+ |a  ZB912 
+ |2  Z01 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990056408090205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 09: 30 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Stadtplan 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Laax, Flims : Ortspläne = location maps 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ [Flims] , [Flims Laax Falera Tourismus AG] , [2007] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Kartendaten und Karteninformationen: 
+
+ [Ca. 1:10 000] ; E 9°13&#039;21"-E 9°21&#039;55"/N 46°50&#039;48"-N 46°47&#039;11" 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 5 Pläne auf 1 Bl. : beidseitig bedruckt, mehrfarbig ; 31 x 28 cm und kleiner, auf Blatt 40 x 63 cm, gef. 20 x 11 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Körperschaft: 
+
+ Flims Laax Falera Tourismus AG GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ [Flims] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Flims , Region GND 
+
+ Laax , Region GND 
+
+ Falera (Graubünden, Schweiz) 
+
+ Flims (Graubünden, Schweiz) 
+
+ Laax (Graubünden, Schweiz) 
+
+ Sagogn (Graubünden, Schweiz) 
+
+ Trin (Graubünden, Schweiz) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Stadtplan 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Inhalt und innere Ordnung
+
+ Inhalt: 
+
+ Laax 
+
+ Flims 
+
+ Falera 
+
+ Sagogn 
+
+ Trin Dorf, Trin Mulin, Trin Digg 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Anmerkungen
+
+ Allgemeine Anmerkung: 
+
+ "Bewilligung ALG vom 5.12.2007" 
+
+ 2 Nebenkarten: Übersichtskarte (Lagekarte); ÖV-Liniennetzplan 
+
+ Enthält auch: Falera ; Sagogn ; Trin Dorf, Trin Mulin, Trin Digg 
+
+ Strassenverzeichnis, Hotels und Unterkünfte, öffentliche und touristische Infrastruktur, touristische Informationen 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sprache, Schrift: 
+
+ Deutsch , Englisch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991060264509705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)167429000-41slsp_network 
+
+ 167429000 
+
+ (NEBIS)005640809EBI01 
+
+ (Sz)vtls001533399 
+
+ (EXLNZ-41SLSP_NETWORK)991060264509705501 
+
+ (41SLSP_UZB)990056408090205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen
