@@ -9791,11 +9791,17 @@
       "title": "Official municipality portal: Scharans",
       "url": "https://www.scharans.ch/",
       "period": "Official municipal entrypoint verified in Canton Graubünden municipality directory; gateway for local archive, publications, tourism and public records.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx",
-      "sourceType": "official_municipal_entrypoint"
+      "sourceType": "official_municipal_entrypoint",
+      "sourceId": "src-161fbde310228196",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T16:49:53.999Z",
+      "finalUrl": "https://scharans.ch/",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T16:49:53.999Z"
     },
     {
       "recordId": "municipal-sils-im-domleschg",
@@ -10728,8 +10734,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-02T16:49:49.002Z",
+  "collectionCursorLocality": "scharans",
+  "lastCollectionAt": "2026-12-02T16:49:53.999Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
