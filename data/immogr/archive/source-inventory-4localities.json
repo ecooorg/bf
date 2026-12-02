@@ -12083,10 +12083,15 @@
       "title": "Kauf eines Esels 26. Febr. 141 Ptolemais Euergetis Basel, Universitätsbibliothek , UBH P.Bas. 4",
       "url": "https://swisscollections.ch/Record/991170522731705501?sid=268671537",
       "period": "Discovered as a linked public archive/document from Stichwortsuche",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results"
+      "discoveredFrom": "https://swisscollections.ch/Search/Results",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:04:15.971Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170522731705501?sid=268671537",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:04:15.971Z"
     },
     {
       "recordId": "src-a95266648e53e24d",
@@ -61722,7 +61727,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T00:04:02.072Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T00:04:15.971Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
