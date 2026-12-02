@@ -4987,6 +4987,18 @@
       "lastCheckedAt": "2026-12-02T02:13:16.571Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7f131d3dee8a0b32",
+      "localityId": "tschiertschen",
+      "name": "Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde 186",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=bmb-001&expand=journal",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T02:15:02.781Z",
+      "lastCheckedAt": "2026-12-02T02:15:02.781Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
