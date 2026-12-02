@@ -11393,19 +11393,6 @@
       "capturedAt": "2026-12-02T17:19:05.659Z"
     },
     {
-      "recordId": "src-7207c810b084afef",
-      "locality": "rodels",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Rodels: Notariatsprotokoll von Peter Raschèr (Petrus Rasinus) Raschèr, Peter 1569 - 1578; enthält Streudaten: 1595 Dokument=Item=Pièce Zürich, ZB, Handschriftenabteilung , Ms Z IV 306 ( 1 Arbeitstag Bestellfrist )",
-      "url": "https://swisscollections.ch/Record/ZBCc359585f47034e0ab947d00c43a63cc6?sid=268725551",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rodels%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-e4d85e69db635c73",
       "locality": "rothenbrunnen",
       "family": "swisscollections_bibliographic_discovery",
@@ -11676,8 +11663,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "pratval",
-  "lastCollectionAt": "2026-12-02T17:26:24.360Z",
+  "collectionCursorLocality": "rodels",
+  "lastCollectionAt": "2026-12-02T17:26:28.462Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
