@@ -14157,11 +14157,17 @@
       "title": "SwissCollections record for Laax: Flims, Laax, Falera Graubünden Ferien 2026 1 Vogelschaukarte nicht massstabsgetreu ; E 9°08'-E 9°27'/N 46°54'-N 46°44' Zürich, ZB, Kartensammlung , 16 Jh 49: 94",
       "url": "https://swisscollections.ch/Record/991173081939905501?sid=268739992",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Laax%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-ef7c7968e83e187f",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T22:52:43.851Z",
+      "finalUrl": "https://swisscollections.ch/Record/991173081939905501?sid=268739992",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T22:52:43.851Z"
     },
     {
       "recordId": "src-97932eb4862a3a7c",
@@ -14194,84 +14200,6 @@
       "finalUrl": "https://swisscollections.ch/Record/991065717589705501?sid=268740285",
       "captureReason": null,
       "capturedAt": "2026-12-02T22:45:11.348Z"
-    },
-    {
-      "recordId": "src-75366a866944a57a",
-      "locality": "maienfeld",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Maienfeld: Protokoll der Delegiertenversammlung des Verbandes Lehrerinnen und Lehrer Graubünden : vom 17. September 2004, 13.45 Uhr in der Mehrzweckhalle Lust in Maienfeld",
-      "url": "https://www.e-periodica.ch/view/jbl-002/2004/66/168",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maienfeld%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-7f74002722fa01af",
-      "locality": "maienfeld",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Maienfeld: /view/jbl-002/2004/66/170",
-      "url": "https://www.e-periodica.ch/view/jbl-002/2004/66/170",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maienfeld%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-47f188920707c569",
-      "locality": "maienfeld",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Maienfeld: /view/jbl-002/2004/66/171",
-      "url": "https://www.e-periodica.ch/view/jbl-002/2004/66/171",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maienfeld%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-1e2bf60f3534f471",
-      "locality": "maienfeld",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Maienfeld: Maienfeld [Johann Rudolf Rahn] 1905 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVII, 37",
-      "url": "https://swisscollections.ch/Record/991138569369705501?sid=268740664",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maienfeld%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-1df6da55c83df2d5",
-      "locality": "maienfeld",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Maienfeld: Maienfeld J Rahn 1900 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVII, 39",
-      "url": "https://swisscollections.ch/Record/991050864359705501?sid=268740664",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maienfeld%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-322e39affb6529bc",
-      "locality": "maienfeld",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Maienfeld: Graubünden 1998 Kilchberg : Sinus Zürich, ZB, Musikabteilung , Ton F 3384",
-      "url": "https://swisscollections.ch/Record/991091911789705501?sid=268740664",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maienfeld%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14300,7 +14228,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "laax",
-  "lastCollectionAt": "2026-12-02T22:45:17.549Z",
+  "lastCollectionAt": "2026-12-02T22:52:43.851Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
