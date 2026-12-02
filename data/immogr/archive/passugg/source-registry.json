@@ -2471,6 +2471,18 @@
       "lastCheckedAt": "2026-12-02T00:28:27.471Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-67bb5a8caf63c1d1",
+      "localityId": "passugg",
+      "name": "Schweizer Hotelierverein (hotelleriesuisse)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432974105501/HierarchyTree?recordID=991170432974105501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:29:07.772Z",
+      "lastCheckedAt": "2026-12-02T00:29:07.772Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
