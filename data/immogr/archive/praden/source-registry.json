@@ -3059,6 +3059,18 @@
       "lastCheckedAt": "2026-12-02T00:59:04.872Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-87d014f422477456",
+      "localityId": "praden",
+      "name": "Bl. 1031, Ed. 1957 : Neunkirch (1958)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991047826389705501/HierarchyTree?recordID=991047826389705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:59:43.571Z",
+      "lastCheckedAt": "2026-12-02T00:59:43.571Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
