@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T10:11:18.287Z",
+  "generatedAt": "2026-12-02T10:12:20.631Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -310,8 +310,8 @@
           "total": 1
         }
       },
-      "documents": 612,
-      "manualDocuments": 0,
+      "documents": 614,
+      "manualDocuments": 2,
       "propertyCandidates": 32,
       "yearCoverage": {
         "2006": {
@@ -321,12 +321,12 @@
         },
         "2007": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2008": {
           "sourcePeriodClaims": 1,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2009": {
@@ -346,23 +346,23 @@
         },
         "2012": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2013": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2014": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2015": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
-          "propertyCandidates": 0
+          "publishedDocuments": 2,
+          "propertyCandidates": 32
         },
         "2016": {
           "sourcePeriodClaims": 24,
@@ -371,7 +371,7 @@
         },
         "2017": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2018": {
@@ -381,7 +381,7 @@
         },
         "2019": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2020": {
@@ -406,18 +406,18 @@
         },
         "2024": {
           "sourcePeriodClaims": 25,
-          "publishedDocuments": 0,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2025": {
           "sourcePeriodClaims": 2,
-          "publishedDocuments": 0,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2026": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
-          "propertyCandidates": 0
+          "publishedDocuments": 2,
+          "propertyCandidates": 12
         }
       }
     },
@@ -622,8 +622,8 @@
           "total": 1
         }
       },
-      "documents": 548,
-      "manualDocuments": 0,
+      "documents": 549,
+      "manualDocuments": 1,
       "propertyCandidates": 0,
       "yearCoverage": {
         "2006": {
@@ -668,67 +668,67 @@
         },
         "2014": {
           "sourcePeriodClaims": 1,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2015": {
           "sourcePeriodClaims": 1,
-          "publishedDocuments": 0,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2016": {
           "sourcePeriodClaims": 13,
-          "publishedDocuments": 0,
+          "publishedDocuments": 3,
           "propertyCandidates": 0
         },
         "2017": {
           "sourcePeriodClaims": 5,
-          "publishedDocuments": 0,
+          "publishedDocuments": 10,
           "propertyCandidates": 0
         },
         "2018": {
           "sourcePeriodClaims": 13,
-          "publishedDocuments": 0,
+          "publishedDocuments": 5,
           "propertyCandidates": 0
         },
         "2019": {
           "sourcePeriodClaims": 1,
-          "publishedDocuments": 0,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2020": {
           "sourcePeriodClaims": 1,
-          "publishedDocuments": 0,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2021": {
           "sourcePeriodClaims": 1,
-          "publishedDocuments": 0,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2022": {
           "sourcePeriodClaims": 1,
-          "publishedDocuments": 0,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2023": {
           "sourcePeriodClaims": 1,
-          "publishedDocuments": 0,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2024": {
           "sourcePeriodClaims": 1,
-          "publishedDocuments": 0,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2025": {
           "sourcePeriodClaims": 1,
-          "publishedDocuments": 0,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2026": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         }
       }
@@ -744,13 +744,13 @@
         "other": 0
       },
       "byFamily": {},
-      "documents": 679,
+      "documents": 527,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 3,
           "propertyCandidates": 0
         },
         "2007": {
@@ -785,22 +785,22 @@
         },
         "2013": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 2,
           "propertyCandidates": 0
         },
         "2014": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 5,
           "propertyCandidates": 0
         },
         "2015": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 5,
           "propertyCandidates": 0
         },
         "2016": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 4,
           "propertyCandidates": 0
         },
         "2017": {
@@ -810,7 +810,7 @@
         },
         "2018": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2019": {
@@ -825,7 +825,7 @@
         },
         "2021": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2022": {
@@ -840,12 +840,12 @@
         },
         "2024": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2025": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 6,
           "propertyCandidates": 0
         },
         "2026": {
@@ -866,7 +866,7 @@
         "other": 0
       },
       "byFamily": {},
-      "documents": 542,
+      "documents": 473,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {
@@ -902,7 +902,7 @@
         },
         "2012": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2013": {
@@ -937,7 +937,7 @@
         },
         "2019": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 0,
+          "publishedDocuments": 1,
           "propertyCandidates": 0
         },
         "2020": {

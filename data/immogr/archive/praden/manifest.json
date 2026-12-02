@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:11:52.408Z",
-  "updatedAt": "2026-12-02T10:11:18.287Z",
+  "updatedAt": "2026-12-02T10:12:20.631Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -111,7 +111,7 @@
   ],
   "totals": {
     "sources": 549,
-    "documents": 548,
+    "documents": 549,
     "pages": 332,
     "entries": 0,
     "propertyRecords": 0
@@ -131,5 +131,116 @@
     "notes": [
       "Dated residential accommodation entries are extracted into needs_review candidates; hotel/group accommodation and pre-period records are not residential property cards."
     ]
+  },
+  "yearCoverage": {
+    "2006": {
+      "sourcePeriodClaims": 0,
+      "publishedDocuments": 0,
+      "propertyCandidates": 0
+    },
+    "2007": {
+      "sourcePeriodClaims": 0,
+      "publishedDocuments": 0,
+      "propertyCandidates": 0
+    },
+    "2008": {
+      "sourcePeriodClaims": 0,
+      "publishedDocuments": 0,
+      "propertyCandidates": 0
+    },
+    "2009": {
+      "sourcePeriodClaims": 1,
+      "publishedDocuments": 0,
+      "propertyCandidates": 0
+    },
+    "2010": {
+      "sourcePeriodClaims": 1,
+      "publishedDocuments": 0,
+      "propertyCandidates": 0
+    },
+    "2011": {
+      "sourcePeriodClaims": 1,
+      "publishedDocuments": 0,
+      "propertyCandidates": 0
+    },
+    "2012": {
+      "sourcePeriodClaims": 1,
+      "publishedDocuments": 0,
+      "propertyCandidates": 0
+    },
+    "2013": {
+      "sourcePeriodClaims": 1,
+      "publishedDocuments": 0,
+      "propertyCandidates": 0
+    },
+    "2014": {
+      "sourcePeriodClaims": 1,
+      "publishedDocuments": 1,
+      "propertyCandidates": 0
+    },
+    "2015": {
+      "sourcePeriodClaims": 1,
+      "publishedDocuments": 2,
+      "propertyCandidates": 0
+    },
+    "2016": {
+      "sourcePeriodClaims": 13,
+      "publishedDocuments": 3,
+      "propertyCandidates": 0
+    },
+    "2017": {
+      "sourcePeriodClaims": 5,
+      "publishedDocuments": 10,
+      "propertyCandidates": 0
+    },
+    "2018": {
+      "sourcePeriodClaims": 13,
+      "publishedDocuments": 5,
+      "propertyCandidates": 0
+    },
+    "2019": {
+      "sourcePeriodClaims": 1,
+      "publishedDocuments": 2,
+      "propertyCandidates": 0
+    },
+    "2020": {
+      "sourcePeriodClaims": 1,
+      "publishedDocuments": 2,
+      "propertyCandidates": 0
+    },
+    "2021": {
+      "sourcePeriodClaims": 1,
+      "publishedDocuments": 2,
+      "propertyCandidates": 0
+    },
+    "2022": {
+      "sourcePeriodClaims": 1,
+      "publishedDocuments": 2,
+      "propertyCandidates": 0
+    },
+    "2023": {
+      "sourcePeriodClaims": 1,
+      "publishedDocuments": 2,
+      "propertyCandidates": 0
+    },
+    "2024": {
+      "sourcePeriodClaims": 1,
+      "publishedDocuments": 2,
+      "propertyCandidates": 0
+    },
+    "2025": {
+      "sourcePeriodClaims": 1,
+      "publishedDocuments": 2,
+      "propertyCandidates": 0
+    },
+    "2026": {
+      "sourcePeriodClaims": 0,
+      "publishedDocuments": 1,
+      "propertyCandidates": 0
+    }
+  },
+  "processing": {
+    "manualDocuments": 1,
+    "documentsScanned": 549
   }
 }

@@ -685,42 +685,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-9dbb3a6c839cc5ef",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T22:30:53.585Z",
-      "lastCheckedAt": "2026-12-01T22:30:53.585Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-6ad75c20a2af8a04",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T22:31:27.874Z",
-      "lastCheckedAt": "2026-12-01T22:31:27.874Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-6948b273600c6734",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-01T22:32:01.574Z",
-      "lastCheckedAt": "2026-12-01T22:32:01.574Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-b5faf26f2f508562",
       "localityId": "chur",
       "name": "Artikel 58’566",
@@ -2569,18 +2533,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-9d763212b8562800",
-      "localityId": "chur",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&expand=topic",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:41:35.679Z",
-      "lastCheckedAt": "2026-12-02T01:41:35.679Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-d5550d28a8727876",
       "localityId": "chur",
       "name": ", Regens am Priesterseminar in Chur , das Gnadenbild unter dem grossen Jubel des Volkes in die neue",
@@ -2601,42 +2553,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T01:42:59.581Z",
       "lastCheckedAt": "2026-12-02T01:42:59.581Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-c4112ee2c8208dd3",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Article&lang=de&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:43:45.075Z",
-      "lastCheckedAt": "2026-12-02T01:43:45.075Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-d60c9df838013c6d",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Article&lang=fr&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:45:03.078Z",
-      "lastCheckedAt": "2026-12-02T01:45:03.078Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-889f38ee114977b0",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Article&lang=en&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:45:48.471Z",
-      "lastCheckedAt": "2026-12-02T01:45:48.471Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -2749,42 +2665,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-48b28b55cabc6e96",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Group&lang=de&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:54:00.580Z",
-      "lastCheckedAt": "2026-12-02T01:54:00.580Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-4816653c3b0522d5",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Group&lang=fr&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:54:49.471Z",
-      "lastCheckedAt": "2026-12-02T01:54:49.471Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-8f4175f0d7d80753",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Group&lang=en&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T01:55:37.471Z",
-      "lastCheckedAt": "2026-12-02T01:55:37.471Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-f547a1209020b7e9",
       "localityId": "chur",
       "name": "The Swiss observer : the journal of the Federation of Swiss Societies in the UK 8’690",
@@ -2889,42 +2769,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T02:02:51.601Z",
       "lastCheckedAt": "2026-12-02T02:02:51.601Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-914d276ff2bb0cde",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:03:37.280Z",
-      "lastCheckedAt": "2026-12-02T02:03:37.280Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-137c5cf0d39ca636",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&lang=fr&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:04:25.571Z",
-      "lastCheckedAt": "2026-12-02T02:04:25.571Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-cdcc14f9dbaee51e",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Issue&lang=en&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:05:52.075Z",
-      "lastCheckedAt": "2026-12-02T02:05:52.075Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -3037,42 +2881,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-742821c2efcc1ad6",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Advertising&lang=de&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:15:43.171Z",
-      "lastCheckedAt": "2026-12-02T02:15:43.171Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-44a753e4c0f2ffc1",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Advertising&lang=fr&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:16:34.971Z",
-      "lastCheckedAt": "2026-12-02T02:16:34.971Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-f54b08689c2488dd",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=Advertising&lang=en&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:17:25.678Z",
-      "lastCheckedAt": "2026-12-02T02:17:25.678Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-60bc185689a4f808",
       "localityId": "chur",
       "name": "Schweizerische Bauzeitung 3’467",
@@ -3177,42 +2985,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T02:26:04.279Z",
       "lastCheckedAt": "2026-12-02T02:26:04.279Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-605ed0e0b805d20a",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=AssociationNews&lang=de&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:26:51.471Z",
-      "lastCheckedAt": "2026-12-02T02:26:51.471Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-273e7fbbe3766da4",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=AssociationNews&lang=fr&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:27:42.171Z",
-      "lastCheckedAt": "2026-12-02T02:27:42.171Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-73acc1f467b26aaf",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:type=AssociationNews&lang=en&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:28:49.184Z",
-      "lastCheckedAt": "2026-12-02T02:28:49.184Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -3337,42 +3109,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-07b4f07b05d2b853",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:38:41.980Z",
-      "lastCheckedAt": "2026-12-02T02:38:41.980Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-badfea0845bbe0fd",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:39:31.380Z",
-      "lastCheckedAt": "2026-12-02T02:39:31.380Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b49b377235d9fbd7",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=chur&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:40:19.579Z",
-      "lastCheckedAt": "2026-12-02T02:40:19.579Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-4f4eb69e0f5aee91",
       "localityId": "chur",
       "name": "Artikel 58’566",
@@ -3481,42 +3217,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-4a7bdd3be64244c9",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:49:27.479Z",
-      "lastCheckedAt": "2026-12-02T02:49:27.479Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-c3dbf1678bf90a63",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:50:17.072Z",
-      "lastCheckedAt": "2026-12-02T02:50:17.072Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-342006af8dfeede5",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=chur&f:journal=sha-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T02:51:11.982Z",
-      "lastCheckedAt": "2026-12-02T02:51:11.982Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-895ca11fee31eb79",
       "localityId": "chur",
       "name": "Anhang 30",
@@ -3621,42 +3321,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T02:59:00.975Z",
       "lastCheckedAt": "2026-12-02T02:59:00.975Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-e76038e7087f7598",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur&f:journal=swo-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:00:37.581Z",
-      "lastCheckedAt": "2026-12-02T03:00:37.581Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-55f2e952df8b29ed",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:journal=swo-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:01:32.579Z",
-      "lastCheckedAt": "2026-12-02T03:01:32.579Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-7fde32f4619c804d",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=chur&f:journal=swo-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T03:02:26.671Z",
-      "lastCheckedAt": "2026-12-02T03:02:26.671Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -4837,42 +4501,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-535e71e50f422248",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur&f:journal=neb-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T05:45:35.005Z",
-      "lastCheckedAt": "2026-12-02T05:45:35.005Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-f9121c932038ff57",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:journal=neb-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T05:46:37.606Z",
-      "lastCheckedAt": "2026-12-02T05:46:37.606Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-955c61e9928f9ffb",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=chur&f:journal=neb-001",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T05:47:38.800Z",
-      "lastCheckedAt": "2026-12-02T05:47:38.800Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-6a1605060af2f835",
       "localityId": "chur",
       "name": "Illustration 1’424",
@@ -4981,42 +4609,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-7742674f101d83c5",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur&f:journal=sbz-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:06:36.308Z",
-      "lastCheckedAt": "2026-12-02T06:06:36.308Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-c62e7ee7acfe9317",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:journal=sbz-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:08:21.600Z",
-      "lastCheckedAt": "2026-12-02T06:08:21.600Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-574f8d4cd50aa9b7",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=chur&f:journal=sbz-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:09:19.109Z",
-      "lastCheckedAt": "2026-12-02T06:09:19.109Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-6ebea54575709773",
       "localityId": "chur",
       "name": "Sonstiges 1’571",
@@ -5065,18 +4657,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-453e146ce115fe42",
-      "localityId": "chur",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:journal=sbz-002&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:21:40.530Z",
-      "lastCheckedAt": "2026-12-02T06:21:40.530Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-d389c85f99a71676",
       "localityId": "chur",
       "name": "[s.n.] 359",
@@ -5121,42 +4701,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T06:33:02.375Z",
       "lastCheckedAt": "2026-12-02T06:33:02.375Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-0904490e033b5c9c",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur&f:journal=jbl-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:35:08.145Z",
-      "lastCheckedAt": "2026-12-02T06:35:08.145Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-7a566393197de586",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:journal=jbl-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:36:06.145Z",
-      "lastCheckedAt": "2026-12-02T06:36:06.145Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-0364df29fd9a1b30",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=chur&f:journal=jbl-002",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:37:36.366Z",
-      "lastCheckedAt": "2026-12-02T06:37:36.366Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -5269,42 +4813,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-ec97629ffcaf68d2",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur&expand=journal",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:53:57.964Z",
-      "lastCheckedAt": "2026-12-02T06:53:57.964Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-8a1dd88ad536caec",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&expand=journal",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:55:04.671Z",
-      "lastCheckedAt": "2026-12-02T06:55:04.671Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-dddadb70e98ccf1d",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=chur&expand=journal",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T06:56:30.767Z",
-      "lastCheckedAt": "2026-12-02T06:56:30.767Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-02363def6351a57d",
       "localityId": "chur",
       "name": "Zeige 21 mehr",
@@ -5413,42 +4921,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-38ca923b7b2d98e3",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur&f:author=%5Bs.n.%5D",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:09:49.332Z",
-      "lastCheckedAt": "2026-12-02T07:09:49.332Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-b7f702890f49a490",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=%5Bs.n.%5D",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:10:54.820Z",
-      "lastCheckedAt": "2026-12-02T07:10:54.820Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-61495f71ea49293c",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=chur&f:author=%5Bs.n.%5D",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:11:56.927Z",
-      "lastCheckedAt": "2026-12-02T07:11:56.927Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-2d06163de07b2e9c",
       "localityId": "chur",
       "name": "Buchbesprechung 1’343",
@@ -5545,18 +5017,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-a66c81ff9407160b",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur&f:author=M%C3%BCller%2C+Iso",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:32:34.668Z",
-      "lastCheckedAt": "2026-12-02T07:32:34.668Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-6e0400c9a9e434e5",
       "localityId": "chur",
       "name": "Zeige 45 mehr",
@@ -5565,30 +5025,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T07:33:40.268Z",
       "lastCheckedAt": "2026-12-02T07:33:40.268Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-c13092897d23f860",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=M%C3%BCller%2C+Iso",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:34:45.273Z",
-      "lastCheckedAt": "2026-12-02T07:34:45.273Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-90d01bde5014d778",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=chur&f:author=M%C3%BCller%2C+Iso",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:36:29.066Z",
-      "lastCheckedAt": "2026-12-02T07:36:29.066Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -5701,42 +5137,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-1b46d12a00781e80",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur&f:author=Gantenbein%2C+K%C3%B6bi",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:57:16.979Z",
-      "lastCheckedAt": "2026-12-02T07:57:16.979Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-62c5b8ab7db33803",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=Gantenbein%2C+K%C3%B6bi",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:58:23.478Z",
-      "lastCheckedAt": "2026-12-02T07:58:23.478Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-2260675d981574d4",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=chur&f:author=Gantenbein%2C+K%C3%B6bi",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T07:59:29.288Z",
-      "lastCheckedAt": "2026-12-02T07:59:29.288Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-1449ebbc60d928c5",
       "localityId": "chur",
       "name": "Artikel 86",
@@ -5841,42 +5241,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T08:12:39.080Z",
       "lastCheckedAt": "2026-12-02T08:12:39.080Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-21db91668db609de",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur&f:author=Faure%2C+Charles",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:13:46.886Z",
-      "lastCheckedAt": "2026-12-02T08:13:46.886Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-7f198d38878f9661",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=Faure%2C+Charles",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:15:19.185Z",
-      "lastCheckedAt": "2026-12-02T08:15:19.185Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-ff0907ade5b6267b",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=chur&f:author=Faure%2C+Charles",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:16:22.388Z",
-      "lastCheckedAt": "2026-12-02T08:16:22.388Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -5989,42 +5353,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-10131c4d69328f2d",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur&f:author=Moynier%2C+Gustave",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:29:30.632Z",
-      "lastCheckedAt": "2026-12-02T08:29:30.632Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-daa09e9574281d49",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=Moynier%2C+Gustave",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:32:22.402Z",
-      "lastCheckedAt": "2026-12-02T08:32:22.402Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-dcbedb64a69e6d31",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=chur&f:author=Moynier%2C+Gustave",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:33:28.296Z",
-      "lastCheckedAt": "2026-12-02T08:33:28.296Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-7f08e655aaaedb70",
       "localityId": "chur",
       "name": "Inhaltsverzeichnis 14",
@@ -6129,42 +5457,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T08:49:44.427Z",
       "lastCheckedAt": "2026-12-02T08:49:44.427Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-ff50a337ca03efc5",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=de&q=chur&expand=author",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:50:50.827Z",
-      "lastCheckedAt": "2026-12-02T08:50:50.827Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-8f778d6b6c73e668",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&expand=author",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:51:55.223Z",
-      "lastCheckedAt": "2026-12-02T08:51:55.223Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-308c2efd1bb6b369",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?lang=en&q=chur&expand=author",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T08:52:58.618Z",
-      "lastCheckedAt": "2026-12-02T08:52:58.618Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -6277,42 +5569,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-78b6a0a4db629500",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=de&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:06:41.222Z",
-      "lastCheckedAt": "2026-12-02T09:06:41.222Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-339df14bf3d2443b",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=fr&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:08:22.019Z",
-      "lastCheckedAt": "2026-12-02T09:08:22.019Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-f3606a08716781e7",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=en&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:09:29.117Z",
-      "lastCheckedAt": "2026-12-02T09:09:29.117Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-15d3318ba0dbc793",
       "localityId": "chur",
       "name": "Heft 28’188",
@@ -6417,42 +5673,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T09:20:18.825Z",
       "lastCheckedAt": "2026-12-02T09:20:18.825Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-05a911e2d12ccca3",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Federation+of+Swiss+Societies+in+the+United+Kingdom&lang=de&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:21:54.924Z",
-      "lastCheckedAt": "2026-12-02T09:21:54.924Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-5be162cf867f007d",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Federation+of+Swiss+Societies+in+the+United+Kingdom&lang=fr&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:23:21.325Z",
-      "lastCheckedAt": "2026-12-02T09:23:21.325Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-8c4d78718b969789",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Federation+of+Swiss+Societies+in+the+United+Kingdom&lang=en&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:25:27.124Z",
-      "lastCheckedAt": "2026-12-02T09:25:27.124Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
@@ -6565,42 +5785,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-e578d4c17b2b0560",
-      "localityId": "chur",
-      "name": "Deutsch",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Verlags-AG+der+akademischen+technischen+Vereine&lang=de&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:38:14.518Z",
-      "lastCheckedAt": "2026-12-02T09:38:14.518Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-60c7e99dab374b05",
-      "localityId": "chur",
-      "name": "Français",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Verlags-AG+der+akademischen+technischen+Vereine&lang=fr&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:40:01.128Z",
-      "lastCheckedAt": "2026-12-02T09:40:01.128Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-0635f0a5b78c9e8e",
-      "localityId": "chur",
-      "name": "English",
-      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Verlags-AG+der+akademischen+technischen+Vereine&lang=en&q=chur",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:41:24.026Z",
-      "lastCheckedAt": "2026-12-02T09:41:24.026Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-f5a0257a16cf191c",
       "localityId": "chur",
       "name": "Werbung 5’238",
@@ -6657,18 +5841,6 @@
       "sourceFamily": "e_periodica_discovery",
       "firstSeenAt": "2026-12-02T09:47:44.817Z",
       "lastCheckedAt": "2026-12-02T09:47:44.817Z",
-      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-c27eb3cf28d6bb3c",
-      "localityId": "chur",
-      "name": "Zeige 5 mehr",
-      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:editor=Verlags-AG%20der%20akademischen%20technischen%20Vereine&expand=type",
-      "canonicalDomain": "www.e-periodica.ch",
-      "sourceFamily": "e_periodica_discovery",
-      "firstSeenAt": "2026-12-02T09:49:10.817Z",
-      "lastCheckedAt": "2026-12-02T09:49:10.817Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
     },
