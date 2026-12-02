@@ -6187,10 +6187,15 @@
       "title": "Poschiavo Poschiavo Sealina Schöllenen [Gem.] Scanvetg Schanfigg Prada Praden Scharans Scharans",
       "url": "https://www.e-periodica.ch/view/ann-001/2001/114/160",
       "period": "Discovered as a linked public archive/document from Collenberg, Adolf 5",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Article&f:author=Collenberg,%20Adolf"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Article&f:author=Collenberg,%20Adolf",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:05:50.140Z",
+      "finalUrl": "https://www.e-periodica.ch/view/ann-001/2001/114/160",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:05:50.140Z"
     },
     {
       "recordId": "src-764de14028d3755f",
@@ -7599,7 +7604,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T10:05:32.034Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T10:05:50.140Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

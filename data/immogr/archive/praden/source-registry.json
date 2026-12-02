@@ -8291,6 +8291,18 @@
       "lastCheckedAt": "2026-12-02T10:05:16.038Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3af3f51a54cdd296",
+      "localityId": "praden",
+      "name": "Poschiavo Poschiavo Sealina Schöllenen [Gem.] Scanvetg Schanfigg Prada Praden Scharans Scharans",
+      "canonicalUrl": "https://www.e-periodica.ch/view/ann-001/2001/114/160",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:05:50.140Z",
+      "lastCheckedAt": "2026-12-02T10:05:50.140Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
