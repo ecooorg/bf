@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T12:23:32.705Z",
+  "generatedAt": "2026-12-02T12:24:13.997Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -12,9 +12,9 @@
   "localities": {
     "tschiertschen": {
       "queue": {
-        "total": 135,
+        "total": 122,
         "pending": 0,
-        "captured": 118,
+        "captured": 105,
         "metadata_only": 7,
         "manual_review": 10,
         "error": 0,
@@ -158,12 +158,12 @@
         },
         "periodical_archives": {
           "pending": 0,
-          "captured": 27,
+          "captured": 14,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 27
+          "total": 14
         }
       },
       "documents": 83,
@@ -196,7 +196,7 @@
           "propertyCandidates": 0
         },
         "2011": {
-          "sourcePeriodClaims": 8,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -510,9 +510,9 @@
     },
     "passugg": {
       "queue": {
-        "total": 121,
+        "total": 54,
         "pending": 0,
-        "captured": 106,
+        "captured": 39,
         "metadata_only": 3,
         "manual_review": 12,
         "error": 0,
@@ -557,12 +557,12 @@
         },
         "e_periodica_discovery": {
           "pending": 0,
-          "captured": 97,
+          "captured": 30,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 97
+          "total": 30
         },
         "openalex_discovery": {
           "pending": 0,
