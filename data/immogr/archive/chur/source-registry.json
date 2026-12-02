@@ -5195,6 +5195,18 @@
       "lastCheckedAt": "2026-12-02T06:42:30.970Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5c6ef6ac8f792d8b",
+      "localityId": "chur",
+      "name": "Schmid, Martin 27",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Schmid,%20Martin&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:43:32.866Z",
+      "lastCheckedAt": "2026-12-02T06:43:32.866Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
