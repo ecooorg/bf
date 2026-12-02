@@ -38,6 +38,10 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
   assert.ok(ui.includes("'Новый поиск'"));
   assert.ok(ui.includes('card.address'));
   assert.ok(ui.includes('card.unitType'));
+  assert.ok(ui.indexOf('immogr-candidate-cards') < ui.indexOf('immogr-archive-documents'));
+  assert.ok(ui.includes('История сдачи'));
+  assert.ok(archive.includes('address: property.address || null'));
+  assert.ok(archive.includes('unitType: property.unitType || \'unknown\''));
   assert.ok(ui.includes('immogr-archive-query'));
   assert.ok(!ui.includes('source-first-benchmark') && !ui.includes('saved-cards') && !ui.includes('source-first-diagnostics'));
   assert.ok(routes.includes('searchLocalityArchive(localityId, query)'));
