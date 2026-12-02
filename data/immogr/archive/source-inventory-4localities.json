@@ -9514,11 +9514,17 @@
       "title": "Official municipality portal: Tamins",
       "url": "https://www.tamins.ch/",
       "period": "Official municipal entrypoint verified in Canton Graubünden municipality directory; gateway for local archive, publications, tourism and public records.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx",
-      "sourceType": "official_municipal_entrypoint"
+      "sourceType": "official_municipal_entrypoint",
+      "sourceId": "src-de4f3f1b14277afd",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T16:39:13.598Z",
+      "finalUrl": "https://www.tamins.ch/",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T16:39:13.598Z"
     },
     {
       "recordId": "municipal-trimmis",
@@ -10363,8 +10369,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rhazuns",
-  "lastCollectionAt": "2026-12-02T16:39:08.200Z",
+  "collectionCursorLocality": "tamins",
+  "lastCollectionAt": "2026-12-02T16:39:13.598Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

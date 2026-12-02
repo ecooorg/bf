@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-de4f3f1b14277afd",
+      "localityId": "tamins",
+      "name": "Official municipality portal: Tamins",
+      "canonicalUrl": "https://www.tamins.ch/",
+      "canonicalDomain": "www.tamins.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:39:13.598Z",
+      "lastCheckedAt": "2026-12-02T16:39:13.598Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
