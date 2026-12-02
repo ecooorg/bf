@@ -31,9 +31,10 @@
     "domleschg",
     "flasch",
     "flims",
-    "grusch"
+    "grusch",
+    "jenins"
   ],
-  "currentLocality": "jenins",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -323,8 +324,18 @@
       "processedLocalities": [
         "grusch"
       ]
+    },
+    {
+      "localityId": "jenins",
+      "status": "completed",
+      "commitSha": "972bb3e0e44a981086b593649f7ece84ec48ce0f",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "jenins"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:36:48.490Z"
+  "updatedAt": "2026-12-02T21:36:54.334Z"
 }
