@@ -22,7 +22,7 @@
     "rhazuns",
     "tamins"
   ],
-  "currentLocality": null,
+  "currentLocality": "trimmis",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -205,5 +205,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:31:55.741Z"
+  "updatedAt": "2026-12-02T21:31:57.075Z"
 }
