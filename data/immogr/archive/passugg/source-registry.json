@@ -2579,6 +2579,18 @@
       "lastCheckedAt": "2026-12-02T00:35:46.873Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-143653f14d1105d4",
+      "localityId": "passugg",
+      "name": "4 : Deutschland, Bremen: Norddeutscher Lloyd (1905)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432973505501/HierarchyTree?recordID=991170432973505501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:36:34.371Z",
+      "lastCheckedAt": "2026-12-02T00:36:34.371Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -15484,10 +15484,15 @@
       "title": "4 : Deutschland, Bremen: Norddeutscher Lloyd (1905)",
       "url": "https://swisscollections.ch/Record/991170432973505501/HierarchyTree?recordID=991170432973505501",
       "period": "Discovered as a linked public archive/document from Passugg: Fontes Helvetia Ca. 1940-ca. 1960 Teilserie=Sub-series=Sous-série Basel, Schweiz. Wirtschaftsarchiv , SWA PA 601 HAS 001.1.397",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991170432940005501?sid=268670759"
+      "discoveredFrom": "https://swisscollections.ch/Record/991170432940005501?sid=268670759",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:36:34.371Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170432973505501/HierarchyTree?recordID=991170432973505501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:36:34.371Z"
     },
     {
       "recordId": "src-e75b4d61fb4b9a3a",
@@ -69400,6 +69405,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991080784369705501/HierarchyTree?recordID=991080784369705501"
+    },
+    {
+      "recordId": "src-50846f4c3cd61b26",
+      "sourceId": "src-50846f4c3cd61b26",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Deutschland, Bremen: Norddeuts...",
+      "url": "https://swisscollections.ch/Record/991170432973505501",
+      "period": "Discovered as a linked public archive/document from 4 : Deutschland, Bremen: Norddeutscher Lloyd (1905)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170432973505501/HierarchyTree?recordID=991170432973505501"
+    },
+    {
+      "recordId": "src-242bf91d38931709",
+      "sourceId": "src-242bf91d38931709",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991170432973505501/https&",
+      "period": "Discovered as a linked public archive/document from 4 : Deutschland, Bremen: Norddeutscher Lloyd (1905)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170432973505501/HierarchyTree?recordID=991170432973505501"
+    },
+    {
+      "recordId": "src-2307ac632f9b3188",
+      "sourceId": "src-2307ac632f9b3188",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991170432973505501/&",
+      "period": "Discovered as a linked public archive/document from 4 : Deutschland, Bremen: Norddeutscher Lloyd (1905)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170432973505501/HierarchyTree?recordID=991170432973505501"
+    },
+    {
+      "recordId": "src-c5320cc8e85b4c9b",
+      "sourceId": "src-c5320cc8e85b4c9b",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "1 : Frankreich, Paris: Hôtel de Crillon - Menu, carte des vins (1938)",
+      "url": "https://swisscollections.ch/Record/991170493589405501/HierarchyTree?recordID=991170493589405501",
+      "period": "Discovered as a linked public archive/document from 4 : Deutschland, Bremen: Norddeutscher Lloyd (1905)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170432973505501/HierarchyTree?recordID=991170432973505501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -69420,7 +69477,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T00:36:24.179Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T00:36:34.371Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
