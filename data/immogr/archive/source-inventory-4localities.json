@@ -11580,6 +11580,266 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
       "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-04dee6ff2a7199fb",
+      "locality": "thusis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Thusis: Für die Jugendburg Ehrenfels bei Thusis ( Graubünden )",
+      "url": "https://www.e-periodica.ch/view/mit-001/1939/12/8",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Thusis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d93b1c4e5b829077",
+      "locality": "thusis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Thusis: /view/mit-001/1939/12/10",
+      "url": "https://www.e-periodica.ch/view/mit-001/1939/12/10",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Thusis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3c26f26e1d41944a",
+      "locality": "thusis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Thusis: Protokoll der Delegiertenversammlung des Verbandes Lehrerinnen und Lehrer Graubünden : vom 23. September 2005, 13.45 Uhr in der Mehrzweckhalle in Thusis",
+      "url": "https://www.e-periodica.ch/view/jbl-002/2005/67/166",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Thusis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f0e6478e6f2a743f",
+      "locality": "thusis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Thusis: Thusis, Cant. Graubünden [..]ttker dess. ; C. Huber sc. 1860 1 Druckgraphik Zürich, ZB, Graphische Sammlung , Thusis I, 7",
+      "url": "https://swisscollections.ch/Record/991050121969705501?sid=268726200",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Thusis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d43e39c2c737853a",
+      "locality": "thusis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Thusis: Thusis par A. Rumpf [1881?] Zurich : Orell Füssli Zürich, ZB, Verlagsbucharchiv , VAR 130: 1881:32",
+      "url": "https://swisscollections.ch/Record/991146253719705501?sid=268726200",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Thusis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-0d0b97232e54ddd4",
+      "locality": "thusis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Thusis: Thusis 2005 1 Karte 1:25 000 ; E 9°18'03\"-E 9°32'01\"/N 46°46'26\"-N 46°39'43\" ; winkeltreue schiefachsige Zylinderprojektion Bern, UB Speichermagazin , BeM ZB AL 549 f : 1215:2005 Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1215 Ed 2005 Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1215:2005 ( Plano )",
+      "url": "https://swisscollections.ch/Record/991041166799705501?sid=268726200",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Thusis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a8d1152bec5b2354",
+      "locality": "thusis",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Thusis: Thusis Switzerland Tourist Information Booklet",
+      "url": "https://archive.org/details/thusis-switzerland-tourist-information-booklet",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Thusis%22%20OR%20description%3A%22Thusis%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-a4c6696bc4bb0d3d",
+      "locality": "thusis",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Thusis: Thusis Switzerland Tourist Information",
+      "url": "https://archive.org/details/thusis-switzerland-tourist-information",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Thusis%22%20OR%20description%3A%22Thusis%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-3bb08fd11ddcbf95",
+      "locality": "valbella",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Valbella: Bistum Chur",
+      "url": "https://www.e-periodica.ch/view/ims-004/1949/86/38",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Valbella%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-109abfebbcf346ae",
+      "locality": "valbella",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Valbella: /view/ims-004/1949/86/73",
+      "url": "https://www.e-periodica.ch/view/ims-004/1949/86/73",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Valbella%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-411f070693d69057",
+      "locality": "valbella",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Valbella: /view/ims-004/1949/86/75",
+      "url": "https://www.e-periodica.ch/view/ims-004/1949/86/75",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Valbella%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-4d10896b5923a8d2",
+      "locality": "valbella",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Valbella: Lenzerheide, Valbella, 1500 m, Graubünden, Schweiz : Vogelschaukarte = Vue aérienne [gemalt von] M. Bieder [1961] 1 Vogelschaukarte Nicht massstabgetreu ; E 9°23'-E 10°00'/N 46°48'-N 46°17' Zürich, ZB, Kartensammlung , 16 Jh 48: 123",
+      "url": "https://swisscollections.ch/Record/991043266889705501?sid=268726202",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Valbella%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-35717c13ddce6087",
+      "locality": "valbella",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Valbella: Lenzerheide, Valbella : Ortsplan 1:10 000 : Wanderwege, Strassenverzeichnis, Information [1993] 1 Karte 1:10 000 ; E 9° 31'-E 9° 35'/N 46° 46'-N 46° 41' Zürich, ZB, Kartensammlung , 16 Jh 48: 89",
+      "url": "https://swisscollections.ch/Record/991089298439705501?sid=268726202",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Valbella%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3a5d8eec53dd0eca",
+      "locality": "valbella",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Valbella: Lenzerheide - Valbella : Graubünden - Schweiz Printed in Switzerland by C. J. Bucher AG C.-J.-Bucher-AG [1951-1960?] 1 Vogelschaukarte nicht massstabsgetreu ; E 9°30'-E 9°34'/N 46°45'-N 46°42' Zürich, ZB, Kartensammlung , 16 Jh 08: 56",
+      "url": "https://swisscollections.ch/Record/991172647541105501?sid=268726202",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Valbella%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-6ce90299bd1a5512",
+      "locality": "tschiertschen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Tschiertschen: Totentafel",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/228",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Tschiertschen%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-4a2cc7a12d7f7487",
+      "locality": "tschiertschen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Tschiertschen: /view/bjb-002/1989/31/229",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/229",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Tschiertschen%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-88ed991221312f32",
+      "locality": "tschiertschen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Tschiertschen: /view/bjb-002/1989/31/230",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/230",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Tschiertschen%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a5136d05ae5d2299",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Tschiertschen: [Bergbahnen Tschiertschen AG] [Dokumentensammlung] 1972- Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 703",
+      "url": "https://swisscollections.ch/Record/991140137839705501?sid=268726201",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-60509ccc106e84e9",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Tschiertschen: Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:10 500 und 1:14 000 ; E 9°34'-E 9°43'/N 46°51'-N 46°45' Zürich, ZB, Kartensammlung , 16 Jh 09: 45",
+      "url": "https://swisscollections.ch/Record/991062654079705501?sid=268726201",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-de420a1b78bf3a87",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Tschiertschen: Arosa, Langwies, Peist, Molinis, St. Peter, Pagig, Lüen, Castiel, Calfreisen, Praden, Tschiertschen : Ortsplan 2005 2 Pläne und 4 Vogelschaukarten auf 1 Bl. [Ca. 1:10 750 und ca. 1:14 100] ; E 9°34'-E 9°42'/N 46°51'-N 46°46' Zürich, ZB, Kartensammlung , 16 Jh 09: 20",
+      "url": "https://swisscollections.ch/Record/991063682719705501?sid=268726201",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12253,8 +12513,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T17:25:50.066Z",
+      "leadsAdded": 6,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "no_local_matches",
+        "openalex": "no_results"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "untervaz",
@@ -13023,8 +13303,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T17:25:50.066Z",
+      "leadsAdded": 8,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "http_503",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "leads_added",
+        "openalex": "no_local_matches"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "http_503"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "valbella",
@@ -13038,10 +13338,30 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T17:25:50.066Z",
+      "leadsAdded": 6,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "http_503",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "no_local_matches",
+        "openalex": "no_local_matches"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "http_503"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "summaprada",
-  "lastDiscoveryAt": "2026-12-02T17:22:08.431Z"
+  "discoveryCursorLocality": "tschiertschen",
+  "lastDiscoveryAt": "2026-12-02T17:25:50.066Z"
 }

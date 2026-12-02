@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:23:24.469Z",
+  "generatedAt": "2026-12-02T17:25:50.066Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -12,8 +12,8 @@
   "localities": {
     "tschiertschen": {
       "queue": {
-        "total": 122,
-        "pending": 0,
+        "total": 128,
+        "pending": 6,
         "captured": 105,
         "metadata_only": 7,
         "manual_review": 10,
@@ -148,13 +148,13 @@
           "total": 3
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 42,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 43
+          "total": 46
         },
         "periodical_archives": {
           "pending": 0,
@@ -164,6 +164,15 @@
           "error": 0,
           "other": 0,
           "total": 14
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 83,
@@ -6678,8 +6687,8 @@
     },
     "thusis": {
       "queue": {
-        "total": 2,
-        "pending": 0,
+        "total": 10,
+        "pending": 8,
         "captured": 1,
         "metadata_only": 0,
         "manual_review": 1,
@@ -6704,6 +6713,33 @@
           "error": 0,
           "other": 0,
           "total": 1
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        },
+        "swisscollections_bibliographic_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        },
+        "internet_archive_discovery": {
+          "pending": 2,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 2
         }
       },
       "documents": 1,
@@ -6819,8 +6855,8 @@
     },
     "valbella": {
       "queue": {
-        "total": 1,
-        "pending": 0,
+        "total": 7,
+        "pending": 6,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 1,
@@ -6836,6 +6872,24 @@
           "error": 0,
           "other": 0,
           "total": 1
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        },
+        "swisscollections_bibliographic_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 0,
