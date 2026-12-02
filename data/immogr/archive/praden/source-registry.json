@@ -2483,6 +2483,18 @@
       "lastCheckedAt": "2026-12-02T00:20:13.475Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8c6bbd1857c0b36b",
+      "localityId": "praden",
+      "name": "8",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-001&page=8",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T00:20:51.672Z",
+      "lastCheckedAt": "2026-12-02T00:20:51.672Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
