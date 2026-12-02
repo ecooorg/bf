@@ -91323,10 +91323,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/search?lang=en&q=chur&f:author=Moynier%2C+Gustave",
       "period": "Discovered as a linked public archive/document from Moynier, Gustave 129",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:33:28.296Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:33:28.296Z"
     },
     {
       "recordId": "src-7f08e655aaaedb70",
@@ -211740,7 +211745,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T08:33:12.903Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T08:33:28.296Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
