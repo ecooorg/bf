@@ -6347,6 +6347,18 @@
       "lastCheckedAt": "2026-12-02T05:42:19.203Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-be7752526cb329dc",
+      "localityId": "praden",
+      "name": "Jahresbericht der Naturforschenden Gesellschaft Graubünden 25",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=sciences&f:journal=ngg-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:43:15.310Z",
+      "lastCheckedAt": "2026-12-02T05:43:15.310Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
