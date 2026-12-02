@@ -9721,11 +9721,17 @@
       "title": "Official municipality portal: Laax",
       "url": "https://www.laax-gr.ch/",
       "period": "Official municipal entrypoint verified in Canton Graubünden municipality directory; gateway for local archive, publications, tourism and public records.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx",
-      "sourceType": "official_municipal_entrypoint"
+      "sourceType": "official_municipal_entrypoint",
+      "sourceId": "src-83366523ca4d56da",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T16:45:46.000Z",
+      "finalUrl": "https://www.laax-gr.ch/",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T16:45:46.000Z"
     },
     {
       "recordId": "municipal-maienfeld",
@@ -10617,8 +10623,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "jenins",
-  "lastCollectionAt": "2026-12-02T16:45:39.901Z",
+  "collectionCursorLocality": "laax",
+  "lastCollectionAt": "2026-12-02T16:45:46.000Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
