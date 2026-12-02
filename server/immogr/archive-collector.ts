@@ -37,6 +37,24 @@ export function selectNextArchiveLead(records:Lead[],cursorLocality?:string):Lea
   return null;
 }
 export function stableArchiveId(url:string):string { return 'src-'+createHash('sha256').update(url).digest('hex').slice(0,16); }
+
+export function hasLocalitySignal(locality:string,value:string):boolean {
+  const words=String(value||'').toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').split(' ').filter(Boolean);
+  const aliases:Record<string,string[]>={tschiertschen:['tschiertschen','tschierschen'],praden:['praden'],passugg:['passugg'],chur:['chur']};
+  return (aliases[locality]||[locality]).some(token=>words.includes(token));
+}
+export function isArchiveJunkTitle(value:string):boolean {
+  const text=String(value||'').normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  return text==='deutsch'||text==='francais'||text==='english'||text==='italiano'||text==='rumantsch'||text==='romansh'||text.includes('zeige 5 mehr')||text.includes('les cahiers des musees de motiers')||text.includes('vayson de pradenne');
+}
+export function isRelevantArchiveLead(lead:Lead):boolean {
+  const locality=String(lead.locality||'');
+  return LOCALITIES.includes(locality as typeof LOCALITIES[number])&&!isArchiveJunkTitle(String(lead.title||''))&&hasLocalitySignal(locality,[lead.title,lead.url,lead.period,lead.discoveredFrom].join(' '));
+}
+export function mayExpandArchiveQueue(records:Lead[],currentLead:Lead):boolean {
+  return !records.some(row=>row!==currentLead&&(row.fullCaptureStatus==='pending'||!row.fullCaptureStatus)&&isRelevantArchiveLead(row));
+}
+
 export function extractIIIFManifest(manifest:any):{title:string;text:string;pageCount:number;links:Array<{url:string;label:string}>} {
   const metadata=Array.isArray(manifest?.metadata)?manifest.metadata:[];
   const rows=metadata.map((entry:any)=>({label:String(entry.label||''),value:Array.isArray(entry.value)?entry.value.map(String).join('; '):String(entry.value||'')})).filter((entry:any)=>entry.value);
@@ -198,9 +216,12 @@ async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>
     const blobs=new Map(entries.filter((x:any)=>x.type==='blob').map((x:any)=>[x.path,x]));
     const readText=async(path:string,fallback:string)=>{const item:any=blobs.get(path);if(!item)return fallback;return decodeBlob(await apiRequest('/git/blobs/'+item.sha));};
     const inventory=JSON.parse(await readText(INVENTORY_PATH,'{}'));
-    const records:Lead[]=Array.isArray(inventory.records)?inventory.records:[];
+    const rawRecords:Lead[]=Array.isArray(inventory.records)?inventory.records:[];
+    const records=rawRecords.filter(isRelevantArchiveLead);
+    const rejectedRecords=rawRecords.length-records.length;
+    inventory.records=records;
     const lead=selectNextArchiveLead(records,String(inventory.collectionCursorLocality||''));
-    if(!lead)return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};
+    if(!lead){if(rejectedRecords){const cleaned=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now:new Date().toISOString(),leadUrl:'immogr-relevance-cleanup'});return {status:'queue_cleaned',rejectedRecords,commitSha:cleaned.commitSha};}return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};}
     const locality=String(lead.locality);
     const now=new Date().toISOString();
     const sourceId=stableArchiveId(lead.url);
@@ -251,16 +272,16 @@ async function runArchiveCollectionSingleCycle():Promise<Record<string,unknown>>
     const knownUrls=new Set(records.map(r=>canonicalLink(r.url)));
     const parentHost=new URL(capture.finalUrl).hostname;
     const normalizedLinks=normalizeArchiveDiscoveredLinks(capture.discoveredLinks||[],capture.finalUrl);
-    const childLinks=normalizedLinks.filter(link=>{try{
+    const childLinks=mayExpandArchiveQueue(records,lead)?normalizedLinks.filter(link=>{try{
       const u=safeUrl(link.url);
       const sameHost=u.hostname===parentHost||u.hostname.endsWith('.'+parentHost);
       const knownDiscoveryHost=['commons.wikimedia.org','upload.wikimedia.org','wikipedia.org','wikidata.org','archive.org','google.com','openalex.org','e-periodica.ch','e-newspaperarchives.ch','portacultura.gr.ch','web.archive.org'].some(host=>u.hostname===host||u.hostname.endsWith('.'+host));
       const hint=(link.label+' '+u.pathname+' '+u.search).toLowerCase();
       const archiveHint=/(archiv|geschichte|chronik|brosch|katalog|catalogue|catalog|karte|map|foto|bild|image|iiif|canvas|scan|museum|dokument|document|prospekt|tourismus|ortsnamen|publikation|wikipedia|wikidata|search|newspaper|periodical|collection|snapshot|book|commons|file|research|heritage|cultura|record|object|article|digital|manuscript|handschrift|letter|brief|journal|issue|volume|postcard|plan|report|index|item)/i.test(hint)||hint.includes('.pdf');
-      const localHint=/(tschiertschen|praden|passugg|chur)/i.test(hint);
+      const localHint=hasLocalitySignal(locality,link.label+' '+u.toString()+' '+lead.title+' '+lead.url);
       const excluded=/(booking|airbnb|vrbo|ferienwohnung|ferienhaus|unterkunft)/i.test(hint)||hint.includes('/ukv/house');
       const key=stripSlash(u.toString());
-      return !excluded&&(sameHost||localHint||knownDiscoveryHost)&&archiveHint&&!knownUrls.has(key);
+      return !excluded&&!isArchiveJunkTitle(link.label)&&(sameHost||localHint||knownDiscoveryHost)&&archiveHint&&localHint&&!knownUrls.has(key);
     }catch{return false;}}).slice(0,12);
     for(const link of childLinks){
       const url=canonicalLink(link.url);
