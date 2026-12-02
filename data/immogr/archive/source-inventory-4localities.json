@@ -15311,10 +15311,15 @@
       "title": "Chur : Touristik Stadtplan : mit Ausflugszielen ab Chur Herausgeber: GEOTrend GmbH, Luzern, Chur Tourismus, Chur GEOTrend 08/2018 1 Karte 1:10 000 ; E 9°29&#039",
       "url": "https://swisscollections.ch/Record/991054846729705501?sid=268671766",
       "period": "Discovered as a linked public archive/document from Swisscollections national library/archive catalogue search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur&type=AllFields&limit=50"
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur&type=AllFields&limit=50",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:44:08.279Z",
+      "finalUrl": "https://swisscollections.ch/Record/991054846729705501?sid=268671766",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:44:08.279Z"
     },
     {
       "recordId": "src-8edc6d16abaecbcd",
@@ -70739,7 +70744,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:43:56.976Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:44:08.279Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

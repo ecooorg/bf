@@ -2135,6 +2135,18 @@
       "lastCheckedAt": "2026-12-02T00:43:25.378Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0c2683e8eb867a2d",
+      "localityId": "chur",
+      "name": "Chur : Touristik Stadtplan : mit Ausflugszielen ab Chur Herausgeber: GEOTrend GmbH, Luzern, Chur Tourismus, Chur GEOTrend 08/2018 1 Karte 1:10 000 ; E 9°29&#039",
+      "canonicalUrl": "https://swisscollections.ch/Record/991054846729705501?sid=268671766",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:44:08.279Z",
+      "lastCheckedAt": "2026-12-02T00:44:08.279Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
