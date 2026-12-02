@@ -13,7 +13,7 @@
     "churwalden",
     "domat-ems"
   ],
-  "currentLocality": null,
+  "currentLocality": "felsberg",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -98,5 +98,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:12.929Z"
+  "updatedAt": "2026-12-02T21:24:14.242Z"
 }
