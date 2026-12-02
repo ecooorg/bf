@@ -42,7 +42,7 @@
     "pratval",
     "rodels"
   ],
-  "currentLocality": null,
+  "currentLocality": "rothenbrunnen",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -427,5 +427,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:38:32.972Z"
+  "updatedAt": "2026-12-02T21:38:34.548Z"
 }
