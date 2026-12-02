@@ -13595,6 +13595,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Praden%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d03667420edd40b4",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Passugg: Totentafel",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1970/12/215",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Passugg%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5a0df4384908a7ac",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Passugg: /view/bjb-002/1970/12/216",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1970/12/216",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Passugg%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-7b26679d8e1e6b98",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Passugg: /view/bjb-002/1970/12/217",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1970/12/217",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Passugg%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-08c355dacd712fe8",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Passugg: Exkursionskarte von Passugg und Umgebung R. Wildberger ; Hofer & Co 1918 1 Karte 1:20 000 Zürich, ZB, Kartensammlung , 16 Jh 07: 12 Expl 2 Zürich, ZB, Kartensammlung , 16 Jh 07: 12",
+      "url": "https://swisscollections.ch/Record/991082545399705501?sid=268735889",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f273bd68d08b8aac",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Passugg: Die Heilquellen von Passugg bei Chur von Dr. Ad. v. Planta-Reichenau 1867 Chur : Druck der Offizin von J.A. Pradella Zürich, ZB, Alte Drucke und Rara , Md L 493 Zürich, ZB, Alte Drucke und Rara , Md U 218: a , _",
+      "url": "https://swisscollections.ch/Record/991114874039705501?sid=268735889",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3544cad13d207d48",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Passugg: [Allegra Passugger Heilquellen AG - Churwalden/Passugg] [Dokumentensammlung] 1929- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I F 324",
+      "url": "https://swisscollections.ch/Record/991131832659705501?sid=268735889",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14073,11 +14151,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T18:22:25.971Z",
-      "leadsAdded": 9,
+      "lastProbedAt": "2026-12-02T21:10:33.213Z",
+      "leadsAdded": 15,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
@@ -14087,18 +14165,19 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
+          "error:The operation was aborted due to timeout"
         ],
         [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T21:10:33.213Z"
     },
     {
       "locality": "praden",
@@ -15417,7 +15496,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "praden",
-  "lastDiscoveryAt": "2026-12-02T21:06:42.433Z",
+  "discoveryCursorLocality": "passugg",
+  "lastDiscoveryAt": "2026-12-02T21:10:33.213Z",
   "propertyProcessingCursorLocality": "landquart"
 }
