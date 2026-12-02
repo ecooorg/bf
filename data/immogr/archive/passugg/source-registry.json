@@ -1331,6 +1331,18 @@
       "lastCheckedAt": "2026-12-02T10:54:20.321Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8056049822634538",
+      "localityId": "passugg",
+      "name": "Verkauf der Bildungsstätte Passugg wohl unausweichlich",
+      "canonicalUrl": "https://www.e-periodica.ch/view/son-006/2013/107/17",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:55:10.417Z",
+      "lastCheckedAt": "2026-12-02T10:55:10.417Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
