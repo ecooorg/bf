@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, selectPropertyProcessingBatch, selectNextDiscoveryLocality, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 
 test('historic newspaper and archive document families are eligible for rental-card extraction',()=>{
@@ -41,7 +41,30 @@ test('ImmoGR automatically loads and caches saved locality cards before a manual
  assert.match(routes,/mergeSavedImmoGRCardsIntoArchiveResults/);
 });
 
-test('archive collector skips retry cooldown records without starving configured localities',()=>{
+
+test('manual archive processing targets exactly the selected locality without advancing the scheduled cursor',()=>{
+ const localities=[{id:'chur'},{id:'tschiertschen'},{id:'valbella'}];
+ assert.deepEqual(selectPropertyProcessingLocalities(localities,'chur','valbella'),[{id:'valbella'}]);
+ assert.deepEqual(selectPropertyProcessingLocalities(localities,'chur','chur'),[{id:'chur'}]);
+ assert.deepEqual(selectPropertyProcessingLocalities(localities,'chur'),[{id:'tschiertschen'}]);
+ assert.deepEqual(selectPropertyProcessingLocalities(localities,'chur','unknown'),[]);
+});
+
+test('New search runs selected-locality extraction before refreshing the cards',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
+ const routes=await readFile(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
+ const processor=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
+ assert.match(routes,/app\.post\('\/api\/immogr\/process'/);
+ assert.match(routes,/runArchivePropertyProcessingCycle\(localityId\)/);
+ assert.match(ui,/fetch\('\/api\/immogr\/process'/);
+ assert.ok(ui.indexOf("fetch('/api/immogr/process'")<ui.indexOf("fetch('/api/immogr/search'",ui.indexOf('async function runSearch')));
+ assert.match(ui,/processed\.status===409&&processing\.retryable/);
+ assert.match(processor,/selectPropertyProcessingLocalities\(PROPERTY_LOCALITIES,savedPropertyCursor,requestedLocalityId\)/);
+ assert.match(processor,/priorExtraction\?\.parserVersion===PROPERTY_EXTRACTION_PARSER_VERSION&&knownTextSha&&priorExtraction\.textSha256===knownTextSha/);
+ assert.match(processor,/if\(!requestedLocalityId\)\{\s*propertyProcessingCursorLocality=locality\.id/);
+});
+\ntest('archive collector skips retry cooldown records without starving configured localities',()=>{
  const [first,second]=ARCHIVE_LOCALITIES;
  const delayed={locality:first.id,fullCaptureStatus:'pending',nextAttemptAt:'2999-01-01T00:00:00.000Z',url:'https://example.org/delayed'};
  const eligible={locality:second.id,fullCaptureStatus:'pending',url:'https://example.org/eligible'};

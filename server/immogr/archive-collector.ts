@@ -653,6 +653,10 @@ export function selectPropertyProcessingBatch<T extends {id:string}>(localities:
   const count=Math.max(1,Math.min(localities.length,Math.floor(Number(limit)||1)));
   return Array.from({length:count},(_,offset)=>localities[(Math.max(-1,start)+1+offset)%localities.length]);
 }
+export function selectPropertyProcessingLocalities<T extends {id:string}>(localities:T[],cursor:string,requestedLocalityId?:string):T[] {
+  if(requestedLocalityId){const selected=localities.find(item=>item.id===requestedLocalityId);return selected?[selected]:[];}
+  return selectPropertyProcessingBatch(localities,cursor,PROPERTY_LOCALITIES_PER_CYCLE);
+}
 function normalizePropertyIdentity(value:string):string {
   return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 }
@@ -774,15 +778,16 @@ export function isValidCurrentTourismPropertyRecord(property:any,localityId:stri
 }
 
 /** Process already captured locality documents into evidence-linked rental candidates. */
-export async function runArchivePropertyProcessingCycle():Promise<Record<string,unknown>> {
+export async function runArchivePropertyProcessingCycle(requestedLocalityId?:string):Promise<Record<string,unknown>> {
+  if(requestedLocalityId&&!PROPERTY_LOCALITIES.some(item=>item.id===requestedLocalityId))return {status:'error',reason:'UNKNOWN_LOCALITY',localityId:requestedLocalityId};
   if(Date.now()<githubRateLimitUntil)return {status:'rate_limited',retryAt:new Date(githubRateLimitUntil).toISOString()};
-  if(batchInFlight||propertyProcessingInFlight)return {status:'skipped',reason:batchInFlight?'archive_collection_in_flight':'property_processing_in_flight'};
+  if(batchInFlight||propertyProcessingInFlight)return {status:'skipped',reason:batchInFlight?'archive_collection_in_flight':'property_processing_in_flight',localityId:requestedLocalityId||null};
   propertyProcessingInFlight=true;
-  try{return await runArchivePropertyProcessingCycleUnlocked();}
+  try{return await runArchivePropertyProcessingCycleUnlocked(requestedLocalityId);}
   finally{propertyProcessingInFlight=false;}
 }
 
-async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string,unknown>> {
+async function runArchivePropertyProcessingCycleUnlocked(requestedLocalityId?:string):Promise<Record<string,unknown>> {
   if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
   const now=new Date().toISOString();
   const runId=randomUUID();
@@ -799,7 +804,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
   const inventory=JSON.parse(await readExistingBlobFromTree(entries,INVENTORY_PATH)||'{}');
   const updates:Record<string,any>={},byLocality:Record<string,any>={};
   const savedPropertyCursor=String(inventory.propertyProcessingCursorLocality||propertyProcessingCursorLocality||'');
-  const localityBatch=selectPropertyProcessingBatch(PROPERTY_LOCALITIES,savedPropertyCursor,PROPERTY_LOCALITIES_PER_CYCLE);
+  const localityBatch=selectPropertyProcessingLocalities(PROPERTY_LOCALITIES,savedPropertyCursor,requestedLocalityId);
   console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'archive_snapshot_loaded',runId,commitSha:parentSha,treeEntries:entries.length,archiveTreeEntries:entries.filter((item:any)=>String(item.path||'').startsWith(ARCHIVE_ROOT_PATH)).length,selectedLocalities:localityBatch.map(item=>item.id),memory:memory()}));
   for(const locality of localityBatch){
     const localityStarted=Date.now();
@@ -960,19 +965,21 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
       coverageManifest.updatedAt=now;updates[manifestPath]=JSON.stringify(coverageManifest,null,2)+'\n';
     }
     byLocality[locality.id]={documents:docs.length+manualDocs.length,existingCards:properties.length,candidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,totalCards:byId.size};
-    propertyProcessingCursorLocality=locality.id;
-    inventory.propertyProcessingCursorLocality=locality.id;
+    if(!requestedLocalityId){
+      propertyProcessingCursorLocality=locality.id;
+      inventory.propertyProcessingCursorLocality=locality.id;
+    }
     console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'locality_processing_completed',runId,localityId:locality.id,...byLocality[locality.id],skippedUnchangedDocuments,extractionStateChanged,durationMs:Date.now()-localityStarted,memory:memory()}));
   }
   const changedPaths=Object.keys(updates);
   if(!changedPaths.length){
-    const saved=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:'immogr-property-processing-cursor'});
-    const report={status:'idle',reason:'no_new_property_evidence',runId,commitSha:saved.commitSha,processedLocalities:localityBatch.map(item=>item.id),nextCursor:propertyProcessingCursorLocality,byLocality,durationMs:Date.now()-started};
+    const saved=requestedLocalityId?{commitSha:parentSha}:await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:'immogr-property-processing-cursor'});
+    const report={status:'idle',reason:'no_new_property_evidence',runId,commitSha:saved.commitSha,processedLocalities:localityBatch.map(item=>item.id),nextCursor:requestedLocalityId?String(inventory.propertyProcessingCursorLocality||'')||null:propertyProcessingCursorLocality,byLocality,durationMs:Date.now()-started};
     console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'processing_cycle_completed',...report,memory:memory()}));
     return report;
   }
   const saved=await persistArchiveChanges({parentSha,entries,inventory,updates,now,leadUrl:'immogr-property-processing'});
-  const report={status:'completed',runId,commitSha:saved.commitSha,archiveBytes:saved.archiveBytes,changedPaths,processedLocalities:localityBatch.map(item=>item.id),nextCursor:propertyProcessingCursorLocality,byLocality,durationMs:Date.now()-started};
+  const report={status:'completed',runId,commitSha:saved.commitSha,archiveBytes:saved.archiveBytes,changedPaths,processedLocalities:localityBatch.map(item=>item.id),nextCursor:requestedLocalityId?String(inventory.propertyProcessingCursorLocality||'')||null:propertyProcessingCursorLocality,durationMs:Date.now()-started};
   console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'processing_cycle_completed',...report,memory:memory()}));
   return report;
 }

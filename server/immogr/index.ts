@@ -235,6 +235,34 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         error: code === 'UNKNOWN_LOCALITY' ? 'Unknown locality.' : 'The local GitHub archive could not be read.' });
     }
   });
+  app.post('/api/immogr/process', async (req, res) => {
+    if (!requireOwner(req, res)) return;
+    res.setHeader('Cache-Control', 'no-store');
+    const localityId = String(req.body?.localityId || '').trim();
+    if (!localityId) return res.status(400).json({ success: false, code: 'LOCALITY_REQUIRED', error: 'Select a locality first.' });
+    const requestId = randomUUID();
+    const startedAt = Date.now();
+    console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'property-card-processor', event: 'button_processing_started', requestId, localityId }));
+    try {
+      const result = await runArchivePropertyProcessingCycle(localityId);
+      console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'property-card-processor', event: 'button_processing_completed', requestId, localityId, durationMs: Date.now() - startedAt, ...result }));
+      if (result.status === 'error' && result.reason === 'UNKNOWN_LOCALITY') {
+        return res.status(400).json({ success: false, code: 'UNKNOWN_LOCALITY', error: 'Unknown locality.' });
+      }
+      if (result.status === 'skipped') {
+        return res.status(409).json({ success: false, code: 'IMMOGR_PROCESSOR_BUSY', retryable: true, error: 'Архив сейчас обрабатывается фоновым процессом. Ожидаю освобождения обработчика.', ...result });
+      }
+      if (result.status === 'blocked' || result.status === 'rate_limited') {
+        return res.status(503).json({ success: false, code: 'IMMOGR_PROCESSOR_UNAVAILABLE', error: 'Обработчик архива временно недоступен.', ...result });
+      }
+      return res.json({ success: true, mode: 'selected_locality_archive_extraction', externalSearchProvidersInvoked: false, ...result });
+    } catch (error) {
+      const code = String((error as Error)?.message || error);
+      console.error('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'property-card-processor', event: 'button_processing_failed', requestId, localityId, durationMs: Date.now() - startedAt, errorCode: code.slice(0, 180) }));
+      return res.status(503).json({ success: false, code: 'IMMOGR_PROCESSING_FAILED', error: 'Не удалось обработать архив выбранного населённого пункта.' });
+    }
+  });
+
   app.post('/api/immogr/search', async (req, res) => {
     if (!requireOwner(req, res)) return;
     res.setHeader('Cache-Control', 'no-store');

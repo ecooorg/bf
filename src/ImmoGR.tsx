@@ -31,10 +31,11 @@ function PropertyCard({card}:{card:ArchiveCard}) {
 export default function ImmoGR() {
  const [selected,setSelected]=useState('tschiertschen'),[selectorOpen,setSelectorOpen]=useState(false),[busy,setBusy]=useState(false),[loadingSaved,setLoadingSaved]=useState(false);
  const [report,setReport]=useState<ArchiveReport|null>(null),[error,setError]=useState('');
+ const [processingReport,setProcessingReport]=useState<Record<string,any>|null>(null);
  const reportCache=useRef(new Map<string,ArchiveReport>()),requestSequence=useRef(0);
  useEffect(()=>{
   let active=true;const localityId=selected,sequence=++requestSequence.current;
-  setReport(reportCache.current.get(localityId)||null);setError('');setBusy(false);setLoadingSaved(true);
+  setReport(reportCache.current.get(localityId)||null);setError('');setProcessingReport(null);setBusy(false);setLoadingSaved(true);
   void fetch('/api/immogr/search',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({localityId})})
    .then(async response=>{const body=await response.json().catch(()=>({}));if(!response.ok||!body.success)throw new Error(body.error||('Archive load failed ('+response.status+')'));return body as ArchiveReport;})
    .then(body=>{if(active&&sequence===requestSequence.current){reportCache.current.set(localityId,body);setReport(body);}})
@@ -44,12 +45,26 @@ export default function ImmoGR() {
  },[selected]);
  async function runSearch() {
   const localityId=selected,sequence=++requestSequence.current;
-  setBusy(true);setLoadingSaved(false);setError('');
+  setBusy(true);setLoadingSaved(false);setError('');setProcessingReport(null);
   try {
+   let processing:any=null;
+   for(let attempt=0;attempt<19;attempt++){
+    const processed=await fetch('/api/immogr/process',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({localityId})});
+    processing=await processed.json().catch(()=>({}));
+    if(processed.status===409&&processing.retryable&&attempt<18){
+     if(sequence===requestSequence.current)setProcessingReport({status:'waiting',byLocality:{},attempt:attempt+1});
+     await new Promise(resolve=>setTimeout(resolve,10_000));
+     continue;
+    }
+    if(!processed.ok||!processing.success)throw new Error(processing.error||('Archive processing failed ('+processed.status+')'));
+    break;
+   }
+   if(!processing?.success)throw new Error('Не удалось дождаться освобождения обработчика архива. Повтори поиск.');
+   if(sequence===requestSequence.current)setProcessingReport(processing);
    const r=await fetch('/api/immogr/search',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({localityId})});
-   const b=await r.json().catch(()=>({}));if(!r.ok||!b.success)throw new Error(b.error||('Archive search failed ('+r.status+')'));
+   const b=await r.json().catch(()=>({}));if(!r.ok||!b.success)throw new Error(b.error||('Archive refresh failed ('+r.status+')'));
    if(sequence===requestSequence.current){const next=b as ArchiveReport;reportCache.current.set(localityId,next);setReport(next);}
-  } catch(e) { if(sequence===requestSequence.current)setError(e instanceof Error?e.message:'Не удалось выполнить поиск'); }
+  } catch(e) { if(sequence===requestSequence.current)setError(e instanceof Error?e.message:'Не удалось обработать архив'); }
   finally { if(sequence===requestSequence.current)setBusy(false); }
  }
  const cards=report?.localityId===selected?report.cards||[]:[];
@@ -57,11 +72,15 @@ export default function ImmoGR() {
  return <main data-testid="immogr-root" style={{maxWidth:1240,margin:'0 auto',padding:'12px',fontFamily:'system-ui,sans-serif'}}>
   <section data-testid="immogr-search" style={{display:'flex',flexWrap:'wrap',gap:8,marginBottom:12}}>
    <button type="button" data-testid="immogr-locality-select" onClick={()=>setSelectorOpen(v=>!v)} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700}}>Выбрать населённый пункт: {localityName} ▾</button>
-   <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Обновление…':'Новый поиск по архиву'}</button>
+   <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Обрабатываю архив…':'Новый поиск'}</button>
   </section>
   {selectorOpen&&<div style={{marginBottom:12,padding:10,border:'1px solid #29435f',borderRadius:9,background:'#0d1b2c'}}>
    <select aria-label="Населённый пункт" data-testid="immogr-locality-dropdown" value={selected} onChange={e=>{setSelected(e.target.value);setSelectorOpen(false);}} style={{width:'100%',minHeight:44,borderRadius:7,padding:8,color:'#eef4ff',background:'#14283e',border:'1px solid #52708e'}}>{LOCALITIES.map(([id,name])=><option key={id} value={id}>{name}</option>)}</select>
   </div>}
+  {processingReport&&<p role="status" data-testid="immogr-processing-result" style={{padding:10,marginBottom:12,borderRadius:8,background:'#17334a',color:'#d9edff'}}>
+   {processingReport.status==='waiting'?'Архив занят фоновым процессом; ожидаю освобождения и повторяю запуск…':'Обработка завершена: документы '+Number(processingReport.byLocality?.[selected]?.documents||0)+', кандидаты '+Number(processingReport.byLocality?.[selected]?.candidates||0)+', новые карточки '+Number(processingReport.byLocality?.[selected]?.newCards||0)+', дополнено карточек '+Number(processingReport.byLocality?.[selected]?.updatedCards||0)+'.'}
+   {processingReport.status==='idle'?' Новых карточек не найдено.':''}
+  </p>}
   {error&&<div role="alert" style={{padding:10,marginBottom:12,borderRadius:8,background:'#38271f',border:'1px solid #79523c',color:'#ffd0bd'}}>{error}</div>}
   <section aria-label="Карточки объектов" aria-live="polite">
    {loadingSaved&&cards.length===0&&<p role="status" data-testid="immogr-saved-cards-loading">Загружаю ранее сохранённые карточки…</p>}

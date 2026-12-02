@@ -1,3 +1,17 @@
+## 2026-12-02 — P132.36 — make New search process the selected locality archive
+
+### Change record
+
+New search now invokes the archive property extractor for the selected locality, persists newly formed or evidence-enriched property records to GitHub main, and refreshes the cards. Repeated clicks skip documents already checkpointed with the current parser version and extracted-text SHA-256; property identity deduplication prevents duplicate cards.
+
+### Technical record
+
+- **API:** Add owner-authenticated POST /api/immogr/process with exact locality targeting and structured processing diagnostics.
+- **Processor:** Support a targeted locality mode that does not advance the scheduled round-robin cursor; scheduled processing remains unchanged.
+- **UI:** Run extraction before refreshing search results, retry while the collector lock is held, and display document/candidate/new-card/updated-card counts.
+- **TEST:** Add regression coverage for target locality selection, route, button order, busy retry, and unchanged-document checkpoints.
+- **VERIFY:** GitHub Actions and Render deployment verification pending.
+
 ## 2026-12-02 — P132.35 — restore saved-card-first locality view and historic archive extraction
 
 ### Change record

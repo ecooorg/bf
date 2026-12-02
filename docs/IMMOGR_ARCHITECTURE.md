@@ -6,7 +6,7 @@
 
 `locality profile → approved source families → relevance-gated source queue → document/page capture → catalogue-entry extraction → independent residential-unit candidates → property/owner resolution → evidence-backed register`.
 
-ImmoGR is a historical-first, direct-to-owner prospect research system. The user-facing view loads saved cards immediately when a locality is selected, merging the selected locality's durable saved-run register with its canonical GitHub archive property records. The **New search** action re-reads that locality archive; it does not launch external discovery. Source collection and property extraction remain separate scheduled workflows.
+ImmoGR is a historical-first, direct-to-owner prospect research system. The user-facing view loads saved cards immediately when a locality is selected, merging the selected locality's durable saved-run register with its canonical GitHub archive property records. The **New search** action runs property extraction immediately against already captured documents for exactly that locality, persists new/updated records, then re-reads the locality archive. It does not launch external search or source discovery. Scheduled source collection and round-robin extraction remain active separately.
 
 ## 2. Target components
 
@@ -40,7 +40,7 @@ Use lawful public retrieval only. Respect robots, authentication, paywalls, CAPT
 
 | Capability | Status | Evidence / boundary |
 |---|---|---|
-| Saved-card-first locality view | IMPLEMENTED | Selecting a locality immediately loads and displays its cached saved cards; the API merges legacy durable saved-run cards with canonical `properties.jsonl` records without duplicating matching source URLs. No external-search fallback. |
+| Saved-card-first locality view | IMPLEMENTED | Selecting a locality immediately loads saved cards; the API merges legacy durable saved-run cards with canonical `properties.jsonl` records without duplicating matching source URLs. |
 | 45 locality profiles | IMPLEMENTED | The locality index contains the four calibration localities plus 41 additional targets; every target has a dedicated archive workspace. |
 | Scheduled source collection | IMPLEMENTED / PARTIAL | Render service `immogr` runs the resumable collector and persists state to `main`. Coverage and source-family completeness are not yet achieved. |
 | Admission/relevance filtering | IMPLEMENTED | Whole-phrase locality signal, date-window checks, junk-title and search-index rejection run before queue admission; current-tourism links are restricted to accommodation-related sources; non-accommodation tourism pages and IIIF stubs are excluded; captured content is checked before archiving. |
@@ -49,7 +49,8 @@ Use lawful public retrieval only. Respect robots, authentication, paywalls, CAPT
 | Automated text/PDF extraction | IMPLEMENTED / PARTIAL | Public text and text-layer PDFs are extracted up to 100,000 characters (owner PDFs: 1,500,000). The former 2,000-character local cap is absent. E-Periodica navigation-only shells are not treated as full text; IIIF canvases are image references, not OCR. Image-only PDFs still require manual review or OCR. |
 | Owner-supplied PDF intake | IMPLEMENTED | Files in `data/immogr/archive/manual_uploads/` are routed by locality filename aliases, checksummed and text-extracted up to 1,500,000 characters. The original-binary rights gate remains separate. |
 | Catalogue and historic-archive entry parser | IMPLEMENTED / PARTIAL | Numbered and unnumbered residential entries from historical/current tourism catalogues, newspapers/classifieds, Wayback, E-Periodica, SwissCollections and owner-supplied PDFs can become evidence-linked `needs_review` candidates. Hotel/group rooms are excluded; locality-specific entries in regional guides must carry locality/postcode evidence. |
-| Candidate property records | IMPLEMENTED / PARTIAL | 40 evidence-linked records in the latest snapshot: Tschiertschen 32, Praden 3, Chur 5, Passugg 0. The eight Praden/Chur additions are `needs_review`; a candidate is not a verified property or owner record. |
+| Button-triggered locality extraction | IMPLEMENTED / PARTIAL | New search invokes the property processor for exactly the selected locality, persists only changed/new property evidence, then refreshes cards. Parser-version + extracted-text SHA checkpoints skip unchanged documents on repeated clicks. |
+| Candidate property records | IMPLEMENTED / PARTIAL | Counts are read from the current locality archives; candidates are `needs_review` until verified and are not verified property or owner records. |
 | Owner/landlord resolution and direct-contact attribution | NOT_IMPLEMENTED end-to-end | Roles and contacts are part of the target model; systematic resolution/verification remains unfinished. |
 | Historical address reconciliation and complete rental episodes | NOT_IMPLEMENTED end-to-end | No complete locality-wide reconciliation/episode verification has been demonstrated. |
 | Full 2006–2026 source/page/entry coverage | NOT_IMPLEMENTED | The year ledger is generated, but empty years and unprocessed issues remain explicit gaps. |
@@ -64,7 +65,7 @@ The former Surface A / Surface B split, five-fact monthly-rent gate, 3.5–5.5 r
 
 ## 7. Owner-approved archive-first architecture
 
-The ImmoGR button reads `data/immogr/archive/<locality-id>/` through the locality archive service. It never invokes the shared BiForge search carousel or an external search engine. Local search returns property records already present in `properties.jsonl`; source/document counts are coverage metrics, not property results.
+The ImmoGR button invokes locality-scoped extraction over already captured `documents.jsonl` and extracted text in `data/immogr/archive/<locality-id>/`, persists new/updated `properties.jsonl` records on `main`, then reloads the locality archive. It never invokes the shared BiForge search carousel, external search engines, or source discovery. Repeated clicks skip unchanged documents by parser-version + extracted-text SHA-256 and deduplicate property identities.
 
 Archive collection is separate and resumable. Durable locality files include `manifest.json`, `source-registry.json`, `documents.jsonl` and `properties.jsonl`. The global source inventory and queue/year-coverage summary live under `data/immogr/archive/`. Missing files or empty catalogues mean “not yet archived”, not “no property exists”.
 
@@ -86,7 +87,7 @@ Diagnostic counts distinguish source documents, extracted candidates, saved prop
 
 ## 10. Incremental discovery and extraction budgets (2026-12-02)
 
-- The locality search reads saved `properties.jsonl` records before document matching. It does not clear cards or invoke external search.
+- Selecting a locality reads saved `properties.jsonl` records before the user presses New search. New search runs targeted extraction over the selected locality's already captured documents, then refreshes the cards. It does not clear cards or invoke external search/source discovery.
 - The collector rotates one locality per discovery cycle, persists provider cursors even when a page contains no new leads, and deduplicates against the saved source inventory. Wayback CDX has a 24-hour per-locality cooldown.
 - Each KeepAlive collection cycle captures at most two sources within 150 seconds. Property processing remains one locality per 10-minute cycle; its round-robin cursor is persisted to the GitHub inventory even when a locality has no new evidence.
-- A document extraction checkpoint records parser version, text SHA-256 and candidate count. Unchanged documents are skipped without re-downloading or parsing their text; only new or changed evidence is processed. Existing property records are loaded first and merged rather than rebuilt.
+- A document extraction checkpoint records parser version, text SHA-256 and candidate count. Unchanged documents are skipped on repeated button presses; only new or changed evidence is processed. Existing property records are loaded first and merged by property identity rather than rebuilt.
