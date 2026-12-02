@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:13:47.554Z",
+  "generatedAt": "2026-12-02T22:15:14.797Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3591,8 +3591,8 @@
     },
     "zizers": {
       "queue": {
-        "total": 7,
-        "pending": 0,
+        "total": 13,
+        "pending": 6,
         "captured": 6,
         "metadata_only": 0,
         "manual_review": 1,
@@ -3619,13 +3619,13 @@
           "total": 1
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 4,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 4
+          "total": 7
         },
         "internet_archive_discovery": {
           "pending": 0,
@@ -3635,6 +3635,15 @@
           "error": 0,
           "other": 0,
           "total": 1
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 6,

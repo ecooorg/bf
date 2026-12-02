@@ -14023,6 +14023,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=1",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e96136b95694c12a",
+      "locality": "zizers",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Zizers: Das Überführwerk Zizers , Graubündens grösste Strassenbrücke",
+      "url": "https://www.e-periodica.ch/view/sbz-002/1960/78/2518",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Zizers%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-fb851b28115e5c81",
+      "locality": "zizers",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Zizers: /view/sbz-002/1960/78/2519",
+      "url": "https://www.e-periodica.ch/view/sbz-002/1960/78/2519",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Zizers%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-459d80dda917b147",
+      "locality": "zizers",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Zizers: /view/sbz-002/1960/78/2521",
+      "url": "https://www.e-periodica.ch/view/sbz-002/1960/78/2521",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Zizers%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-813319b90cbc5919",
+      "locality": "zizers",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Zizers: [Höhere Fachschule für Sozialpädagogik - Zizers] [Dokumentensammlung] 2015- Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 1167",
+      "url": "https://swisscollections.ch/Record/991012109039705501?sid=268738764",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Zizers%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a173b7c089f4a2cf",
+      "locality": "zizers",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Zizers: [Stiftung Gott hilft - Zizers] [Dokumentensammlung] 2016- Basel, Schweiz. Wirtschaftsarchiv , SWA Soz. Inst. 569",
+      "url": "https://swisscollections.ch/Record/991131082519705501?sid=268738764",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Zizers%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5a3e408e44cb5c48",
+      "locality": "zizers",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Zizers: Landquart, Igis, Mastrils, Trimmis, Zizers, Says, Untervaz : Ortsplan [1998] 2 Pläne auf 1 Blatt [Ca. 1:11 500] ; E 9°31'-E 9°35'/N 46°58'-N 46°53' Zürich, ZB, Kartensammlung , 16 Jh 08: 20",
+      "url": "https://swisscollections.ch/Record/991083435699705501?sid=268738764",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Zizers%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14874,11 +14952,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T19:45:05.932Z",
-      "leadsAdded": 16,
+      "lastProbedAt": "2026-12-02T22:15:14.797Z",
+      "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_local_matches",
@@ -14887,17 +14965,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:45:05.932Z"
@@ -15779,7 +15853,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "untervaz",
-  "lastDiscoveryAt": "2026-12-02T22:11:53.900Z",
+  "discoveryCursorLocality": "zizers",
+  "lastDiscoveryAt": "2026-12-02T22:15:14.797Z",
   "propertyProcessingCursorLocality": "tamins"
 }
