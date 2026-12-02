@@ -14404,11 +14404,17 @@
       "title": "SwissCollections record for Sils im Domleschg: Ruines de Realta [Charles-Rodolphe Weibel-Comtesse] = Hoch-Realta 1840 1 Lithographie Zürich, ZB, Graphische Sammlung , Realta GR I, 4",
       "url": "https://swisscollections.ch/Record/991106555259705501?sid=268741998",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Sils%20im%20Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-90aed655abbc5ec2",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T23:30:20.953Z",
+      "finalUrl": "https://swisscollections.ch/Record/991106555259705501?sid=268741998",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T23:30:20.953Z"
     },
     {
       "recordId": "src-20f8573454f0f8bb",
@@ -14461,45 +14467,6 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
       "sourceType": "public_archive_catalogue_record"
-    },
-    {
-      "recordId": "src-9bd5a118de18225d",
-      "locality": "summaprada",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Summaprada: Band 20 (1978)",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1978/20/13",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Summaprada%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-619db74d6f80ab48",
-      "locality": "summaprada",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Summaprada: /view/bjb-002/1978/20/15",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1978/20/15",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Summaprada%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-0ad144faa489d7b1",
-      "locality": "summaprada",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Summaprada: Der freierwerbende Forstingenieur in der Fachgruppe der Forstingenieure",
-      "url": "https://www.e-periodica.ch/view/sbz-003/1986/104/3756",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Summaprada%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14527,8 +14494,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "scharans",
-  "lastCollectionAt": "2026-12-02T23:26:55.545Z",
+  "collectionCursorLocality": "sils-im-domleschg",
+  "lastCollectionAt": "2026-12-02T23:30:20.953Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
