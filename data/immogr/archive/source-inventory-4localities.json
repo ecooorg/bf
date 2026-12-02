@@ -9875,11 +9875,15 @@
       "title": "Swiss newspaper archive search: Malix",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Malix",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
-      "sourceType": "public_archive_search_query"
+      "sourceType": "public_archive_search_query",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T16:38:59.698Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "swiss-press-reichenau",
@@ -10349,8 +10353,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "maladers",
-  "lastCollectionAt": "2026-12-02T16:38:55.398Z",
+  "collectionCursorLocality": "malix",
+  "lastCollectionAt": "2026-12-02T16:38:59.698Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
