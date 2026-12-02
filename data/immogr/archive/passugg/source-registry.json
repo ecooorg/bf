@@ -7247,6 +7247,18 @@
       "lastCheckedAt": "2026-12-02T08:03:22.286Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d6df3762ffbcce19",
+      "localityId": "passugg",
+      "name": "Research report / Swiss Tropical Institute Neu Zuletzt ergänzt 24.09.2026 1989-1996",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/sti-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:05:19.598Z",
+      "lastCheckedAt": "2026-12-02T08:05:19.598Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
