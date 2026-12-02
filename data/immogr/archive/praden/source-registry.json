@@ -5171,6 +5171,18 @@
       "lastCheckedAt": "2026-12-02T03:32:09.375Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c5e242c660226e77",
+      "localityId": "praden",
+      "name": "Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun 57",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:editor=Lehrpersonen%20Graub%C3%BCnden&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:33:03.471Z",
+      "lastCheckedAt": "2026-12-02T03:33:03.471Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
