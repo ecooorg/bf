@@ -2543,6 +2543,18 @@
       "lastCheckedAt": "2026-12-02T00:24:13.381Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fa12c9c914b01aa9",
+      "localityId": "praden",
+      "name": "Live Music Archive",
+      "canonicalUrl": "https://archive.org/details/etree",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:24:55.572Z",
+      "lastCheckedAt": "2026-12-02T00:24:55.572Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
