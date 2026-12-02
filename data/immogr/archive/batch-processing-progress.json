@@ -9,7 +9,7 @@
     "passugg",
     "chur"
   ],
-  "currentLocality": null,
+  "currentLocality": "araschgen",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -53,5 +53,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:23:46.334Z"
+  "updatedAt": "2026-12-02T21:23:47.627Z"
 }
