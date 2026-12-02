@@ -9959,10 +9959,15 @@
       "title": "IIIF",
       "url": "https://www.e-periodica.ch/iiif/son-006:2006:100/manifest",
       "period": "Discovered as a linked public archive/document from Trommelwochenende in der Bildungsstätte Fontana in Passugg",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/view/son-006/2006/100/171"
+      "discoveredFrom": "https://www.e-periodica.ch/view/son-006/2006/100/171",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:37:56.612Z",
+      "finalUrl": "https://www.e-periodica.ch/iiif/son-006:2006:100/manifest",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:37:56.612Z"
     },
     {
       "recordId": "src-58e2ce60adc5acb6",
@@ -10558,6 +10563,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:37:46.308Z",
+  "lastCollectionAt": "2026-12-02T11:37:56.612Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
