@@ -41676,10 +41676,10 @@
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=4",
       "attempts": 0,
-      "lastAttemptAt": "2026-12-02T06:58:32.913Z",
+      "lastAttemptAt": "2026-12-02T06:58:47.608Z",
       "finalUrl": "https://www.e-periodica.ch/search?q=praden&page=4",
       "captureReason": null,
-      "capturedAt": "2026-12-02T06:58:32.913Z"
+      "capturedAt": "2026-12-02T06:58:47.608Z"
     },
     {
       "recordId": "src-c43b080aea19677a",
@@ -194391,6 +194391,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T06:58:32.913Z",
+  "lastCollectionAt": "2026-12-02T06:58:47.608Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
