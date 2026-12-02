@@ -6083,6 +6083,18 @@
       "lastCheckedAt": "2026-12-02T05:22:06.777Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1caee059fa992f4c",
+      "localityId": "passugg",
+      "name": "Rubrik Identität und Eigenständigkeit bewahren : kein Eintopf geplant",
+      "canonicalUrl": "https://www.e-periodica.ch/view/son-005/1995/89/14",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:22:59.271Z",
+      "lastCheckedAt": "2026-12-02T05:22:59.271Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
