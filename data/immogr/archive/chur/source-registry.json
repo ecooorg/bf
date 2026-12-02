@@ -4115,6 +4115,18 @@
       "lastCheckedAt": "2026-12-02T03:38:31.681Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ca5499df3e7138a5",
+      "localityId": "chur",
+      "name": "1 : Aargau (1900-1970)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432931805501/HierarchyTree?recordID=991170432931805501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:39:22.574Z",
+      "lastCheckedAt": "2026-12-02T03:39:22.574Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
