@@ -19055,10 +19055,15 @@
       "title": "Pro Tschiertschen-Praden Mitteilungen 14/2018",
       "url": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2018/07/1807_ProTsch_Mitteilungen_14_web.pdf",
       "period": "Discovered as a linked public archive/document from Mitteilungen",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/aktivitaeten-tschiertschen-praden/publikationen"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/aktivitaeten-tschiertschen-praden/publikationen",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:48:46.972Z",
+      "finalUrl": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2018/07/1807_ProTsch_Mitteilungen_14_web.pdf",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:48:46.972Z"
     },
     {
       "recordId": "src-7f6e01cc94de3415",
@@ -71728,7 +71733,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:48:37.872Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:48:46.972Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
