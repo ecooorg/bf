@@ -17,7 +17,7 @@
     "igis",
     "landquart"
   ],
-  "currentLocality": null,
+  "currentLocality": "maladers",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -146,5 +146,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:29.589Z"
+  "updatedAt": "2026-12-02T21:24:30.850Z"
 }
