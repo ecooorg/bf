@@ -14061,6 +14061,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Zizers%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2d1a5ea2a962452e",
+      "locality": "cazis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Cazis: Bronzezeitliche Mahlsteine von Mutta/Fellers und Cresta/ Cazis (Kanton Graubünden )",
+      "url": "https://www.e-periodica.ch/view/jas-002/1944/35/143",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Cazis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f4bfef63f62639fc",
+      "locality": "cazis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Cazis: /view/jas-002/1944/35/144",
+      "url": "https://www.e-periodica.ch/view/jas-002/1944/35/144",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Cazis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-4002daa60a264128",
+      "locality": "cazis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Cazis: Ein neuer Lehrgang erweitert die Sozialberufe um den Gemeindeanimator : ein Mann, der animiert und vernetzt",
+      "url": "https://www.e-periodica.ch/view/cuv-008/2020/91/330",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Cazis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-25d60cbd60ce5fe8",
+      "locality": "cazis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Cazis: Das Dominikanerinnenkloster Cazis : Vorgeschichte des ältesten Klosters im Bündnerland (700-1647) : Professliste des Dominikanerinnenklosters (1647-1978) [Lea Blöchlinger] [1980] Cazis : Dominikanerinnenkloster Frauenfeld, Kantonsbibliothek Thurgau , CC 642",
+      "url": "https://swisscollections.ch/Record/KBTG572561?sid=268738873",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Cazis%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e2ffdfa90dabc2ea",
+      "locality": "cazis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Cazis: [Edelobstkulturen Cresta AG - Cazis] [Dokumentensammlung] 1924 Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 341",
+      "url": "https://swisscollections.ch/Record/991090694109705501?sid=268738873",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Cazis%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a34489d12ce1fa6f",
+      "locality": "cazis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Cazis: [AVM - Abfallbewirtschaftungs-Verband Mittelbünden - Cazis] [Dokumentensammlung] 1999- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bz 78",
+      "url": "https://swisscollections.ch/Record/991115820959705501?sid=268738873",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Cazis%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14948,11 +15026,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T19:48:31.456Z",
-      "leadsAdded": 18,
+      "lastProbedAt": "2026-12-02T22:18:20.956Z",
+      "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
@@ -14961,17 +15039,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "http_503"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:48:31.456Z"
@@ -15813,7 +15887,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "zizers",
-  "lastDiscoveryAt": "2026-12-02T22:15:14.797Z",
+  "discoveryCursorLocality": "cazis",
+  "lastDiscoveryAt": "2026-12-02T22:18:20.956Z",
   "propertyProcessingCursorLocality": "tamins"
 }
