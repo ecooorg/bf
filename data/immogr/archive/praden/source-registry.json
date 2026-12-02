@@ -6179,6 +6179,18 @@
       "lastCheckedAt": "2026-12-02T05:15:37.680Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a4be547e4a827941",
+      "localityId": "praden",
+      "name": "Nachruf 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=arts,%20architecture&f:type=Obituary",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:18:25.676Z",
+      "lastCheckedAt": "2026-12-02T05:18:25.676Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
