@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-02T17:57:24.747Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a4c789a0dde13f41",
+      "localityId": "laax",
+      "name": "Internet Archive record for Laax: Snowboarding in Flims/Laax",
+      "canonicalUrl": "https://archive.org/details/Flickr-40885744055",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T17:57:41.551Z",
+      "lastCheckedAt": "2026-12-02T17:57:41.551Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
