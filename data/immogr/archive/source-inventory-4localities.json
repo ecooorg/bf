@@ -14511,6 +14511,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Thusis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3bb08fd11ddcbf95",
+      "locality": "valbella",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Valbella: Bistum Chur",
+      "url": "https://www.e-periodica.ch/view/ims-004/1949/86/38",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Valbella%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-109abfebbcf346ae",
+      "locality": "valbella",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Valbella: /view/ims-004/1949/86/73",
+      "url": "https://www.e-periodica.ch/view/ims-004/1949/86/73",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Valbella%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-411f070693d69057",
+      "locality": "valbella",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Valbella: /view/ims-004/1949/86/75",
+      "url": "https://www.e-periodica.ch/view/ims-004/1949/86/75",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Valbella%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-bde557f4a4d75f2b",
+      "locality": "valbella",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Valbella: Lenzerheide, Valbella, 1500 m, Graubünden, Schweiz : Vogelschaukarte = Vue aérienne [gemalt von] M. Bieder [1961] 1 Vogelschaukarte Nicht massstabgetreu ; E 9°23'-E 10°00'/N 46°48'-N 46°17' Zürich, ZB, Kartensammlung , 16 Jh 48: 123",
+      "url": "https://swisscollections.ch/Record/991043266889705501?sid=268742720",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Valbella%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-38c566bccf31d232",
+      "locality": "valbella",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Valbella: Lenzerheide, Valbella : Ortsplan 1:10 000 : Wanderwege, Strassenverzeichnis, Information [1993] 1 Karte 1:10 000 ; E 9° 31'-E 9° 35'/N 46° 46'-N 46° 41' Zürich, ZB, Kartensammlung , 16 Jh 48: 89",
+      "url": "https://swisscollections.ch/Record/991089298439705501?sid=268742720",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Valbella%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b65319911b7fa372",
+      "locality": "valbella",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Valbella: Lenzerheide - Valbella : Graubünden - Schweiz Printed in Switzerland by C. J. Bucher AG C.-J.-Bucher-AG [1951-1960?] 1 Vogelschaukarte nicht massstabsgetreu ; E 9°30'-E 9°34'/N 46°45'-N 46°42' Zürich, ZB, Kartensammlung , 16 Jh 08: 56",
+      "url": "https://swisscollections.ch/Record/991172647541105501?sid=268742720",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Valbella%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -16154,11 +16232,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T20:59:34.498Z",
-      "leadsAdded": 18,
+      "lastProbedAt": "2026-12-02T23:41:11.509Z",
+      "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_local_matches",
@@ -16167,23 +16245,19 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "thusis",
-  "lastDiscoveryAt": "2026-12-02T23:37:13.339Z",
+  "discoveryCursorLocality": "valbella",
+  "lastDiscoveryAt": "2026-12-02T23:41:11.509Z",
   "propertyProcessingCursorLocality": "domleschg"
 }
