@@ -8659,10 +8659,15 @@
       "title": "5 Finanzen, Volkswirtschaft",
       "url": "https://www.chur.ch/index.php/finanzen",
       "period": "Discovered as a linked public archive/document from Feuerwehr Einsatzberichte Archiv",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/einsatzberichtearchiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/einsatzberichtearchiv",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:25:14.971Z",
+      "finalUrl": "https://www.chur.ch/index.php/finanzen/kapitel/91",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:25:14.971Z"
     },
     {
       "recordId": "src-c96bb459e9a7a4cd",
@@ -66936,7 +66941,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:25:05.171Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:25:14.971Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

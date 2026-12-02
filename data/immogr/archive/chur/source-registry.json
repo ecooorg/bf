@@ -1907,6 +1907,18 @@
       "lastCheckedAt": "2026-12-02T00:24:35.571Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f58c61cf301f4b95",
+      "localityId": "chur",
+      "name": "5 Finanzen, Volkswirtschaft",
+      "canonicalUrl": "https://www.chur.ch/index.php/finanzen",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:25:14.971Z",
+      "lastCheckedAt": "2026-12-02T00:25:14.971Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
