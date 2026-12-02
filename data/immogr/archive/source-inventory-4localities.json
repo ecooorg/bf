@@ -12861,56 +12861,23 @@
       "capturedAt": "2026-12-02T18:59:49.055Z"
     },
     {
-      "recordId": "src-f8153005dc1ed904",
-      "locality": "reichenau",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Reichenau: Safien im Wandel der Zeiten",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1969/11/122",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Reichenau%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-b6d428d5fc1f4f56",
-      "locality": "reichenau",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Reichenau: /view/bjb-002/1969/11/127",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1969/11/127",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Reichenau%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-e62bf0bf9d95d386",
-      "locality": "reichenau",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Reichenau: Eines Bündners Besuch der \"Hohen Karlsschule\"",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1969/11/188",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Reichenau%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-1b623d0071c66c93",
       "locality": "reichenau",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Reichenau: Das Schloss Reichenau von der Churer-Strasse gesehen : = Le chateau de Reichenau vue depuis la route de Coire J.J. Meyer del. ; C. Rordorf sc. 1812 / 1847 1 Druckgraphik Zürich, ZB, Graphische Sammlung , GR Reichenau I, 12",
       "url": "https://swisscollections.ch/Record/991160158799705501?sid=268730728",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Reichenau%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-1b623d0071c66c93",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T19:06:09.707Z",
+      "finalUrl": "https://swisscollections.ch/Record/991160158799705501?sid=268730728",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T19:06:09.707Z"
     },
     {
       "recordId": "src-e9a10d4a3a02bc87",
@@ -12924,32 +12891,6 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Reichenau%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
       "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-85bf5a1da1e5f154",
-      "locality": "reichenau",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Reichenau: [Obrecht AG., Sägewerk und Holzhandel (Holzverwertung/Sägerei) - Reichenau] [Dokumentensammlung] 1972- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bc 498",
-      "url": "https://swisscollections.ch/Record/991066303749705501?sid=268730728",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Reichenau%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-99faa10ef06bae34",
-      "locality": "reichenau",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Reichenau: Gerhard Richter (German, 1932 - )",
-      "url": "https://archive.org/details/1445611955Sxvefixmhsv50dybnifo_201903",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Reichenau%22%20OR%20description%3A%22Reichenau%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12977,8 +12918,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "maladers",
-  "lastCollectionAt": "2026-12-02T19:03:27.406Z",
+  "collectionCursorLocality": "reichenau",
+  "lastCollectionAt": "2026-12-02T19:06:09.707Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
