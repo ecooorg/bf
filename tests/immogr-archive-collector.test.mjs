@@ -498,3 +498,9 @@ test('Internet Archive catalogue metadata parser keeps only records with identif
  assert.equal(parsed[0].identifier,'graubuenden-guide-2012');
  assert.match(parsed[0].description,/Chur/);
 });
+
+test('all 45 locality profiles have stable unique archive priorities',()=>{
+ assert.equal(ARCHIVE_LOCALITIES.length,45);
+ assert.equal(new Set(ARCHIVE_LOCALITIES.map(locality=>locality.archivePriority)).size,45);
+ assert.ok(ARCHIVE_LOCALITIES.every(locality=>Number.isFinite(locality.archivePriority)));
+});
