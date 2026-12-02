@@ -5815,6 +5815,18 @@
       "lastCheckedAt": "2026-12-02T03:17:41.678Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2ddf1c6f6c4c2a39",
+      "localityId": "tschiertschen",
+      "name": "Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 593",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=sha-002&expand=author",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T03:18:42.572Z",
+      "lastCheckedAt": "2026-12-02T03:18:42.572Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
