@@ -132,9 +132,16 @@ async function fetchPublicWithRedirects(start:URL,headers:Record<string,string>,
   }
   throw new Error('TOO_MANY_REDIRECTS');
 }
+function isTimeoutError(error:any):boolean{const message=String(error?.message||error);return error?.name==='TimeoutError'||error?.name==='AbortError'||/aborted due to timeout|timed out/i.test(message);}
+async function fetchPublicWithRetries(start:URL,headers:Record<string,string>):Promise<{response:Response;url:URL}>{
+ const timeouts=[9000,18000,30000];let lastError:any;
+ for(let attempt=0;attempt<timeouts.length;attempt++){try{return await fetchPublicWithRedirects(start,headers,timeouts[attempt]);}catch(error){lastError=error;if(!isTimeoutError(error)||attempt===timeouts.length-1)throw error;await new Promise(resolve=>setTimeout(resolve,500*(attempt+1)));}}
+ throw lastError||new Error('SOURCE_FETCH_RETRY_EXHAUSTED');
+}
+
 async function apiRequest(path:string,method='GET',body?:unknown):Promise<any>{
   for(let attempt=0;attempt<3;attempt++){
-    const response=await fetch(API+'/'+REPOSITORY+path,{method,headers:{Authorization:'Bearer '+TOKEN,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(7000)});
+    let response:Response;try{response=await fetch(API+'/'+REPOSITORY+path,{method,headers:{Authorization:'Bearer '+TOKEN,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(7000)});}catch(error){if(!isTimeoutError(error)||attempt===2)throw error;await new Promise(resolve=>setTimeout(resolve,500*(attempt+1)));continue;}
     if(response.ok)return response.json();
     const message=(await response.text()).slice(0,180);const rateLimited=(response.status===403||response.status===429)&&(/rate limit|secondary rate|abuse/i.test(message)||response.headers.get('x-ratelimit-remaining')==='0');
     const retryable=rateLimited||response.status===429||response.status>=500;
@@ -147,14 +154,14 @@ function decodeBlob(value:any):string{return Buffer.from(String(value.content||'
 async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;discoveredLinks?:Array<{url:string;label:string;rightsReview?:string}>;originalBase64?:string;originalSha256?:string;originalSizeBytes?:number;originalExtension?:string}>{
   const start=safeUrl(lead.url);
   const requestHeaders={'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public historical source archiving)','Accept':'text/html,application/pdf,application/json;q=0.9,*/*;q=0.5','Accept-Language':'de-CH,de;q=0.9,en;q=0.7'};
-  let fetched=await fetchPublicWithRedirects(start,requestHeaders,9000);let response=fetched.response;let final=fetched.url;
+  let fetched=await fetchPublicWithRetries(start,requestHeaders);let response=fetched.response;let final=fetched.url;
   if(response.status===403 && start.hostname.endsWith('e-manuscripta.ch')){
     const itemId=start.pathname.split('/').filter(Boolean).pop()||'';
-    if(itemId && /^[0-9]+$/.test(itemId)){const fallback=safeUrl(new URL('/i3f/v20/'+itemId+'/manifest',start.origin).toString());fetched=await fetchPublicWithRedirects(fallback,requestHeaders,9000);response=fetched.response;final=fetched.url;}
+    if(itemId && /^[0-9]+$/.test(itemId)){const fallback=safeUrl(new URL('/i3f/v20/'+itemId+'/manifest',start.origin).toString());fetched=await fetchPublicWithRetries(fallback,requestHeaders);response=fetched.response;final=fetched.url;}
   }
   if(response.status===403&&start.hostname==='portacultura.gr.ch'&&start.pathname.startsWith('/api/records/')){
     const recordId=start.pathname.split('/').filter(Boolean)[2]||'';
-    if(/^[a-f0-9]{32}$/i.test(recordId)){const publicPage=safeUrl('https://portacultura.gr.ch/records/'+recordId);fetched=await fetchPublicWithRedirects(publicPage,requestHeaders,9000);response=fetched.response;final=fetched.url;}
+    if(/^[a-f0-9]{32}$/i.test(recordId)){const publicPage=safeUrl('https://portacultura.gr.ch/records/'+recordId);fetched=await fetchPublicWithRetries(publicPage,requestHeaders);response=fetched.response;final=fetched.url;}
   }
   if(!response.ok)throw new Error('SOURCE_HTTP_'+response.status);
   const type=(response.headers.get('content-type')||'').toLowerCase();
