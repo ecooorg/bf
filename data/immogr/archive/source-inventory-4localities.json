@@ -11214,11 +11214,17 @@
       "title": "SwissCollections record for Laax: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
       "url": "https://swisscollections.ch/Record/991060264509705501?sid=268725122",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Laax%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-86a14d3f022cb4a6",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:50:56.354Z",
+      "finalUrl": "https://swisscollections.ch/Record/991060264509705501?sid=268725122",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:50:56.354Z"
     },
     {
       "recordId": "src-bef52eda924c12b5",
@@ -12079,8 +12085,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin-mulin",
-  "lastCollectionAt": "2026-12-02T17:50:50.950Z",
+  "collectionCursorLocality": "laax",
+  "lastCollectionAt": "2026-12-02T17:50:56.354Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
