@@ -2,6 +2,8 @@ import { mergeSavedImmoGRCardsIntoArchiveResults, readLocalityArchiveStatus, sea
 import { runArchiveCollectionCycle, runArchivePropertyProcessingCycle } from './archive-collector.ts';
 import type { Express } from 'express';
 import { randomUUID } from 'node:crypto';
+import { timingSafeEqual } from 'node:crypto';
+import { readImmoGRBatchProgress, startOrResumeImmoGRBatch } from './batch-processing.ts';
 import { getPool } from '../database.ts';
 import { recordApplicationLog } from '../projectDiagnostics.ts';
 import { IMMOGR_LOCALITIES, isImmoGRGroupMode, localitiesForMode } from './localities.ts';
@@ -235,6 +237,49 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         error: code === 'UNKNOWN_LOCALITY' ? 'Unknown locality.' : 'The local GitHub archive could not be read.' });
     }
   });
+  const batchToken = process.env.IMMOGR_BATCH_RUN_TOKEN || '';
+  const validBatchToken = (req: any): boolean => {
+    const supplied = String(req.headers.authorization || '').replace(/^Bearer\\s+/i, '');
+    if (!batchToken || supplied.length !== batchToken.length) return false;
+    try { return timingSafeEqual(Buffer.from(supplied), Buffer.from(batchToken)); } catch { return false; }
+  };
+  const batchStatus = async (res: any) => {
+    try { const progress = await readImmoGRBatchProgress(); return res.json({ success: true, progress, totalLocalities: IMMOGR_LOCALITIES.length }); }
+    catch { return res.status(503).json({ success: false, code: 'IMMOGR_BATCH_PROGRESS_UNAVAILABLE' }); }
+  };
+  app.get('/api/immogr/process-all/status', async (req, res) => {
+    if (!requireOwner(req, res)) return;
+    res.setHeader('Cache-Control', 'no-store');
+    return batchStatus(res);
+  });
+  app.post('/api/immogr/process-all', async (req, res) => {
+    if (!requireOwner(req, res)) return;
+    res.setHeader('Cache-Control', 'no-store');
+    try {
+      const result = await startOrResumeImmoGRBatch();
+      return res.status(result.started ? 202 : 200).json({ success: true, ...result, totalLocalities: IMMOGR_LOCALITIES.length });
+    } catch (error) {
+      console.error('[ImmoGRBatch] could not start batch', String((error as Error)?.message || error).slice(0, 180));
+      return res.status(503).json({ success: false, code: 'IMMOGR_BATCH_START_FAILED' });
+    }
+  });
+  app.get('/api/immogr/process-all/internal/status', async (req, res) => {
+    if (!validBatchToken(req)) return res.status(401).json({ success: false, code: 'UNAUTHORIZED' });
+    res.setHeader('Cache-Control', 'no-store');
+    return batchStatus(res);
+  });
+  app.post('/api/immogr/process-all/internal', async (req, res) => {
+    if (!validBatchToken(req)) return res.status(401).json({ success: false, code: 'UNAUTHORIZED' });
+    res.setHeader('Cache-Control', 'no-store');
+    try {
+      const result = await startOrResumeImmoGRBatch();
+      return res.status(result.started ? 202 : 200).json({ success: true, ...result, totalLocalities: IMMOGR_LOCALITIES.length });
+    } catch (error) {
+      console.error('[ImmoGRBatch] internal start failed', String((error as Error)?.message || error).slice(0, 180));
+      return res.status(503).json({ success: false, code: 'IMMOGR_BATCH_START_FAILED' });
+    }
+  });
+
   app.post('/api/immogr/process', async (req, res) => {
     if (!requireOwner(req, res)) return;
     res.setHeader('Cache-Control', 'no-store');
