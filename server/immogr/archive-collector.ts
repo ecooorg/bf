@@ -504,24 +504,39 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
     const area=quote.match(/(?:\b(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$)|\b(?:area|fläche)\s*(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$))/i);
     const map=quote.match(/\bmap\s*([A-Z]\d{1,2})\b/i);
     const unitType=/wohnung|apartment|appartement|studio/i.test(quote)?'apartment':/chalet/i.test(quote)?'chalet':/walserhaus|haus|house/i.test(quote)?'house':/zimmer|room/i.test(quote)?'room':'unknown';
-    // Extract only addresses adjacent to the locality mention, not an owner's unrelated postal address.
-    const addressParts=quote.split(/[,;—–|]/).map(value=>value.trim()).filter(Boolean);
-    const localityPartIndex=addressParts.findIndex(value=>value.toLowerCase().includes(locality.name.toLowerCase()));
-    const addressPartPattern=/^[\p{L}][\p{L}\p{N}.'’/-]*(?:\s+[\p{L}][\p{L}\p{N}.'’/-]*){0,3}\s+\d{1,4}[A-Za-z]?$/u;
-    const addressBefore=localityPartIndex>=0?addressParts.slice(0,localityPartIndex).reverse().find(value=>addressPartPattern.test(value)):null;
-    const addressAfter=localityPartIndex>=0?addressParts.slice(localityPartIndex+1).find(value=>addressPartPattern.test(value)):null;
-    const addressCandidate=addressBefore||addressAfter||null;
-    const address=addressCandidate&&localityPartIndex>=0?addressCandidate+', '+addressParts[localityPartIndex]:null;
+    // Restrict contact/address extraction to this listing, stopping before the next accommodation entry.
+    const titleOffset=quote.toLowerCase().indexOf(title.toLowerCase());
+    const afterTitle=titleOffset>=0?quote.slice(titleOffset+title.length):quote;
+    const boundaryPattern=/(?:^|[—–;|]\\s*)(?:hotel|pension|gasthof|gasthaus|hostel|restaurant|café|bar|ferienwohnung|ferienhaus|chalet|studio|apartment|appartement|walserhaus)\\s+[A-ZÄÖÜ]/gi;
+    let nextListing:RegExpExecArray|null=null;
+    let boundaryMatch:RegExpExecArray|null;
+    while((boundaryMatch=boundaryPattern.exec(afterTitle))!==null){
+      const nextTitle=String(boundaryMatch[0]).replace(/^[—–;|]\\s*/,'').trim();
+      if(normalizePropertyIdentity(nextTitle)===normalizePropertyIdentity(title)){continue;}
+      nextListing=boundaryMatch;break;
+    }
+    const detailQuote=titleOffset>=0?quote.slice(0,titleOffset+title.length+(nextListing?nextListing.index:afterTitle.length)):quote;
+    const addressParts=detailQuote.split(/[,;—–|]/).map(value=>value.trim()).filter(Boolean);
+    const localityPartIndex=addressParts.reduce((found,value,index)=>value.toLowerCase().includes(locality.name.toLowerCase())?index:found,-1);
+    const addressPartPattern=/^[\\p{L}][\\p{L}\\p{N}.'’/-]*(?:\\s+[\\p{L}][\\p{L}\\p{N}.'’/-]*){0,3}\\s+\\d{1,4}[A-Za-z]?$/u;
+    const isAddressPart=(value:string)=>addressPartPattern.test(value)&&! /^(?:rooms?|zimmer|contact|address|adresse|kontakt|tel|telephone|phone|fax|map|karte)\\b/i.test(value);
+    const samePartAddress=localityPartIndex>=0&&isAddressPart(addressParts[localityPartIndex])?addressParts[localityPartIndex]:null;
+    const addressBefore=localityPartIndex>=0?addressParts.slice(0,localityPartIndex).reverse().find(isAddressPart):null;
+    const addressAfter=localityPartIndex>=0?addressParts.slice(localityPartIndex+1).find(isAddressPart):null;
+    const addressCandidate=samePartAddress||addressBefore||addressAfter||null;
+    const localityLabel=localityPartIndex>=0?addressParts[localityPartIndex]:locality.name;
+    const address=addressCandidate?(samePartAddress?addressCandidate:addressCandidate+', '+localityLabel):null;
     const contactRole=family==='historical_accommodation_catalogues'||family==='owner_supplied_public_exports'&&year?'Historical public-source contact; ownership and current status unverified':'Public listing contact; legal ownership unverified';
     const directness=family==='historical_accommodation_catalogues'||family==='owner_supplied_public_exports'&&year?'historical_public_listing':'public_listing';
     const contacts:any[]=[];
-    for(const match of quote.matchAll(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi)){
+    for(const match of detailQuote.matchAll(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}/gi)){
       const value=String(match[0]).toLowerCase();
       if(!contacts.some(item=>item.type==='email'&&item.value===value))contacts.push({type:'email',value,role:contactRole,directness});
     }
-    for(const match of quote.matchAll(/(?:\+41\s*(?:\(0\)\s*)?\d{2}\s*\d{3}\s*\d{2}\s*\d{2}|0\d{2}\s*\d{3}\s*\d{2}\s*\d{2})/g)){
-      const value=String(match[0]).replace(/\s+/g,' ').trim();
-      if(!contacts.some(item=>item.type==='phone'&&item.value===value))contacts.push({type:'phone',value,role:contactRole,directness});
+    for(const match of detailQuote.matchAll(/(?:\\+41\\s*(?:\\(0\\)\\s*)?\\d{2}\\s*\\d{3}\\s*\\d{2}\\s*\\d{2}|0\\d{2}\\s*\\d{3}\\s*\\d{2}\\s*\\d{2})/g)){
+      const value=String(match[0]).replace(/\\s+/g,' ').trim();
+      const digits=value.replace(/\\D/g,'');
+      if(!contacts.some(item=>(item.type==='phone'||item.type==='telephone')&&String(item.value||'').replace(/\\D/g,'')===digits))contacts.push({type:'phone',value,role:contactRole,directness});
     }
     // The mission targets independent residential units, not hotel rooms or beds.
     if(unitType==='room')return [];
