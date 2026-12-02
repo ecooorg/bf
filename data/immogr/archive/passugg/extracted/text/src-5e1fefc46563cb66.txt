@@ -1,0 +1,4 @@
+IIIF
+https://www.e-periodica.ch/iiif/son-006:2006:100::28/canvas |  |  | 
+https://www.e-periodica.ch/iiif/son-006:2006:100::29/canvas |  |  | 
+https://www.e-periodica.ch/iiif/son-006:2006:100::30/canvas |  |  | 
