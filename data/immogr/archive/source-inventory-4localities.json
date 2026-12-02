@@ -8731,10 +8731,15 @@
       "title": "9 Anhang",
       "url": "https://www.chur.ch/index.php/anhang",
       "period": "Discovered as a linked public archive/document from Feuerwehr Einsatzberichte Archiv",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/einsatzberichtearchiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/einsatzberichtearchiv",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:28:37.572Z",
+      "finalUrl": "https://www.chur.ch/index.php/anhang/kapitel/95",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:28:37.572Z"
     },
     {
       "recordId": "src-8d916b2a997341f3",
@@ -67483,7 +67488,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:28:27.471Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:28:37.572Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

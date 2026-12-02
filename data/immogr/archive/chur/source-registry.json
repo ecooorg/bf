@@ -1955,6 +1955,18 @@
       "lastCheckedAt": "2026-12-02T00:27:58.771Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9f8260aff0386915",
+      "localityId": "chur",
+      "name": "9 Anhang",
+      "canonicalUrl": "https://www.chur.ch/index.php/anhang",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:28:37.572Z",
+      "lastCheckedAt": "2026-12-02T00:28:37.572Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
