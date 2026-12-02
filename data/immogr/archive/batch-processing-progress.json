@@ -37,7 +37,7 @@
     "lenzerheide",
     "maienfeld"
   ],
-  "currentLocality": null,
+  "currentLocality": "malans",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -370,5 +370,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:37:16.581Z"
+  "updatedAt": "2026-12-02T21:37:17.864Z"
 }
