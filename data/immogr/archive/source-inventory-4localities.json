@@ -10053,10 +10053,15 @@
       "title": "2. Bündner Bildungstag &quot;Ich und die anderen&quot; : an der Gehla in Chur , Mittwoch, 8. September 2010, 09.30 - 17.00 Uhr",
       "url": "https://www.e-periodica.ch/view/jbl-002/2010/72/65",
       "period": "Discovered as a linked public archive/document from [s.n.] 463",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=jbl-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=jbl-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:17:43.679Z",
+      "finalUrl": "https://www.e-periodica.ch/view/jbl-002/2010/72/65",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:17:43.679Z"
     },
     {
       "recordId": "src-ffcc7f21fc2e49e9",
@@ -10314,7 +10319,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:17:33.371Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T11:17:43.679Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

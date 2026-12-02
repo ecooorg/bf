@@ -2255,6 +2255,18 @@
       "lastCheckedAt": "2026-12-02T11:17:21.473Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4298f53fe8a979c7",
+      "localityId": "chur",
+      "name": "2. Bündner Bildungstag &quot;Ich und die anderen&quot; : an der Gehla in Chur , Mittwoch, 8. September 2010, 09.30 - 17.00 Uhr",
+      "canonicalUrl": "https://www.e-periodica.ch/view/jbl-002/2010/72/65",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T11:17:43.679Z",
+      "lastCheckedAt": "2026-12-02T11:17:43.679Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
