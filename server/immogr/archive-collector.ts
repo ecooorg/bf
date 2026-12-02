@@ -42,7 +42,7 @@ export function stableArchiveId(url:string):string { return 'src-'+createHash('s
 
 export function hasLocalitySignal(locality:string,value:string):boolean {
   const words=String(value||'').toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').split(' ').filter(Boolean);
-  const aliases:Record<string,string[]>={tschiertschen:['tschiertschen','tschierschen'],praden:['praden'],passugg:['passugg'],chur:['chur']};
+  const aliases:Record<string,string[]>={tschiertschen:['tschiertschen','tschierschen','7064'],praden:['praden','7063'],passugg:['passugg','7062'],chur:['chur','7000']};
   return (aliases[locality]||[locality]).some(token=>words.includes(token));
 }
 export function isArchiveJunkTitle(value:string):boolean {
@@ -214,7 +214,7 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
 function jsonl(rows:any[]):string{return rows.length?rows.map(x=>JSON.stringify(x)).join('\n')+'\n':'';}
 function parseJsonl(value:string):any[]{return value.split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line));}
 function archivePeriodIncludesYear(value:string,year:number):boolean{const found=String(value||'').match(/[0-9]{4}/g)||[];const years=found.map(Number).filter(y=>y>=2006&&y<=2026);if(years.length>=2)return year>=Math.min(...years)&&year<=Math.max(...years);return years.includes(year);}
-function buildArchiveYearCoverage(docs:any[],properties:any[]):Record<string,any>{const result:Record<string,any>={};for(let year=2006;year<=2026;year++){const sourcePeriodClaims=docs.filter((doc:any)=>archivePeriodIncludesYear(String(doc.sourcePeriod||doc.period||''),year)).length;const publishedDocuments=docs.filter((doc:any)=>String(doc.publishedAt||'').slice(0,4)===String(year)).length;const propertyCandidates=properties.filter((item:any)=>(item.rentalEpisodes||[]).some((episode:any)=>String(episode.from||'').slice(0,4)===String(year))).length;result[year]={sourcePeriodClaims,publishedDocuments,propertyCandidates};}return result;}
+function buildArchiveYearCoverage(docs:any[],properties:any[]):Record<string,any>{const result:Record<string,any>={};for(let year=2006;year<=2026;year++){const sourcePeriodClaims=docs.filter((doc:any)=>archivePeriodIncludesYear(String(doc.sourcePeriod||doc.period||''),year)).length;const publishedDocuments=docs.filter((doc:any)=>{const explicit=String(doc.publishedAt||'').slice(0,4)||String(doc.title||'').match(/[0-9]{4}/)?.[0]||'';return explicit===String(year);}).length;const propertyCandidates=properties.filter((item:any)=>(item.rentalEpisodes||[]).some((episode:any)=>String(episode.from||'').slice(0,4)===String(year))).length;result[year]={sourcePeriodClaims,publishedDocuments,propertyCandidates};}return result;}
 async function buildArchiveQueueSummary(inventory:any,entries:any[],now:string,updates:Record<string,any>={}):Promise<string>{
  const records=Array.isArray(inventory.records)?inventory.records:[];const years=Array.from({length:21},(_,i)=>2006+i);
  const summary:any={schemaVersion:1,generatedAt:now,period:{from:2006,to:2026},coverageBasis:{publishedDocuments:'explicit publishedAt metadata only',sourcePeriodClaims:'inventory period labels, not proof of a document for every year'},localities:{}};
@@ -362,6 +362,8 @@ function extractArchivedRentalCandidates(doc:any,locality:{id:string;name:string
   return rows.flatMap((match:any)=>{
     const title=String(match[2]||'').trim().replace(/[,:;]+$/,'');
     const quote=(title+' — '+String(match[3]||'').trim()).replace(/\s+/g,' ');
+    const regionalManual=family==='owner_supplied_public_exports'&&/guide|sommer|winter|region|brosch|sales[_ -]?manual/i.test(String(doc.title||''));
+    if(regionalManual&&!hasLocalitySignal(locality.id,quote))return [];
     if(family==='owner_supplied_public_exports'&&!/ferienwohnung|ferienhaus|unterkunft|gastgeber|apartment|appartement|wohnung|chalet/i.test(quote))return [];
     if(title.length<2||(!/ferien|unterkunft|vermiet|miet|apartment|wohnung|chalet|holiday|rental|zimmer|haus/i.test(quote)&&!/historical_accommodation_catalogues|current_tourism_catalogues/.test(family)))return [];
     const dateText=[doc.publishedAt,doc.sourcePeriod,doc.title,quote,text.slice(0,2500)].filter(Boolean).join(' ');
