@@ -9,9 +9,10 @@
     "passugg",
     "chur",
     "araschgen",
-    "bonaduz"
+    "bonaduz",
+    "churwalden"
   ],
-  "currentLocality": "churwalden",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -73,8 +74,18 @@
       "processedLocalities": [
         "bonaduz"
       ]
+    },
+    {
+      "localityId": "churwalden",
+      "status": "completed",
+      "commitSha": "378d666c90a505493094324fc037cd3a182e6ad4",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "churwalden"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:23:58.518Z"
+  "updatedAt": "2026-12-02T21:24:04.635Z"
 }
