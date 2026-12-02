@@ -5387,6 +5387,18 @@
       "lastCheckedAt": "2026-12-02T07:06:15.727Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ebc057099f615474",
+      "localityId": "chur",
+      "name": "Illustrierte schweizerische Handwerker-Zeitung : unabhängiges Geschäftsblatt der gesamten Meisterschaft aller Handwerke und Gewerbe 4’818",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:journal=ihz-001&expand=journal",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:07:24.626Z",
+      "lastCheckedAt": "2026-12-02T07:07:24.626Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
