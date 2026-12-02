@@ -1739,6 +1739,18 @@
       "lastCheckedAt": "2026-12-02T00:10:28.277Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fdb5264efcc5b7ee",
+      "localityId": "chur",
+      "name": "Mitarbeitende",
+      "canonicalUrl": "https://www.chur.ch/index.php/personenregister",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:15:14.272Z",
+      "lastCheckedAt": "2026-12-02T00:15:14.272Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
