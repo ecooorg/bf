@@ -33,9 +33,10 @@
     "flims",
     "grusch",
     "jenins",
-    "laax"
+    "laax",
+    "lenzerheide"
   ],
-  "currentLocality": "lenzerheide",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -345,8 +346,18 @@
       "processedLocalities": [
         "laax"
       ]
+    },
+    {
+      "localityId": "lenzerheide",
+      "status": "completed",
+      "commitSha": "85731272cf768dddf129fbc80623ea575999b999",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "lenzerheide"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:37:02.996Z"
+  "updatedAt": "2026-12-02T21:37:09.408Z"
 }
