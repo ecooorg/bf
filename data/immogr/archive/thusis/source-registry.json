@@ -119,6 +119,18 @@
       "lastCheckedAt": "2026-12-02T20:59:45.217Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-865e6db250b15483",
+      "localityId": "thusis",
+      "name": "SwissCollections record for Thusis: Die eisenhaltige Gypstherme von Pignieu-Andeer oberhalb Thusis an der Splügenstrasse : 3290 Fuss über Meer [Fr. Goll] 1882 Zürich : Orell, Füssli & Co. Luzern, ZHB , Bro.15987.8 Basel, Universitätsbibliothek , UBH hw IV 38:26",
+      "canonicalUrl": "https://swisscollections.ch/Record/991003388689705501?sid=268735448",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T21:06:53.423Z",
+      "lastCheckedAt": "2026-12-02T21:06:53.423Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
