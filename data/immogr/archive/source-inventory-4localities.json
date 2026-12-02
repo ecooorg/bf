@@ -76108,10 +76108,15 @@
       "title": ": Fontana Passugg , Bildung und Kultur für Gehörlose, Schwerhörige, Ertaubte, Cl-Träger und Hörende 7062 Passugg -Araschgen, Telefon 081 250 50 55 Fax 081 250 5",
       "url": "https://www.e-periodica.ch/view/vpl-002/2010/10/59",
       "period": "Discovered as a linked public archive/document from Visuell plus : Zeitschrift des Schweizerischen Gehörlosenbundes & Schweizerischen Gehörlosen Sportverbandes 113",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=vpl-002&expand=journal"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=vpl-002&expand=journal",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:54:20.321Z",
+      "finalUrl": "https://www.e-periodica.ch/view/vpl-002/2010/10/59",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:54:20.321Z"
     },
     {
       "recordId": "src-234fee1937d6b656",
@@ -182772,7 +182777,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T10:54:04.222Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T10:54:20.321Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
