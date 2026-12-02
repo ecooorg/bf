@@ -4631,6 +4631,18 @@
       "lastCheckedAt": "2026-12-02T02:58:49.172Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fcc44b61d1848058",
+      "localityId": "passugg",
+      "name": "Buchbesprechung 5",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=BookReview&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:00:23.974Z",
+      "lastCheckedAt": "2026-12-02T03:00:23.974Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
