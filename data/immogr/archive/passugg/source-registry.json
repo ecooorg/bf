@@ -4727,6 +4727,18 @@
       "lastCheckedAt": "2026-12-02T03:06:42.880Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4f2ac679992591f6",
+      "localityId": "passugg",
+      "name": "Heft 160",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&f:editor=Schweizerischer%20Geh%C3%B6rlosenbund",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:07:33.072Z",
+      "lastCheckedAt": "2026-12-02T03:07:33.072Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
