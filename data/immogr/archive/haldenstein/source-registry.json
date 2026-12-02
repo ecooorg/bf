@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-02T18:45:26.633Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fd2b9e243c1ed8ba",
+      "localityId": "haldenstein",
+      "name": "SwissCollections record for Haldenstein: Haldenstein [anonym] ; [nach Bullinger] 1757 / 1790 1 Zeichnung Zürich, ZB, Graphische Sammlung , STF Bullinger, Johann Balthasar XVII, 136",
+      "canonicalUrl": "https://swisscollections.ch/Record/991093657799705501?sid=268736636",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T21:31:03.342Z",
+      "lastCheckedAt": "2026-12-02T21:31:03.342Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

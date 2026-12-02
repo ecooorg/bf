@@ -13798,11 +13798,17 @@
       "title": "SwissCollections record for Haldenstein: Haldenstein [anonym] ; [nach Bullinger] 1757 / 1790 1 Zeichnung Zürich, ZB, Graphische Sammlung , STF Bullinger, Johann Balthasar XVII, 136",
       "url": "https://swisscollections.ch/Record/991093657799705501?sid=268736636",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Haldenstein%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-fd2b9e243c1ed8ba",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T21:31:03.342Z",
+      "finalUrl": "https://swisscollections.ch/Record/991093657799705501?sid=268736636",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T21:31:03.342Z"
     },
     {
       "recordId": "src-7c68846ba5d41bd1",
@@ -13822,6 +13828,32 @@
       "finalUrl": "https://swisscollections.ch/Record/991119521719705501?sid=268736848",
       "captureReason": null,
       "capturedAt": "2026-12-02T21:30:57.145Z"
+    },
+    {
+      "recordId": "src-f81fb7e547a05b74",
+      "sourceId": "src-f81fb7e547a05b74",
+      "locality": "haldenstein",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Digitalisat in e-manuscripta",
+      "url": "https://swisscollections.ch/Record/http&",
+      "period": "Discovered as a linked public archive/document from SwissCollections record for Haldenstein: Haldenstein [anonym] ; [nach Bullinger] 1757 / 1790 1 Zeichnung Zürich, ZB, Graphische Sammlung , STF Bullinger, Johann Balthasar XVII, 136",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991093657799705501?sid=268736636"
+    },
+    {
+      "recordId": "src-d079ed24947d60c1",
+      "sourceId": "src-d079ed24947d60c1",
+      "locality": "haldenstein",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Über swisscollections",
+      "url": "https://swisscollections.ch/About",
+      "period": "Discovered as a linked public archive/document from SwissCollections record for Haldenstein: Haldenstein [anonym] ; [nach Bullinger] 1757 / 1790 1 Zeichnung Zürich, ZB, Graphische Sammlung , STF Bullinger, Johann Balthasar XVII, 136",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991093657799705501?sid=268736636"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13849,8 +13881,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "landquart",
-  "lastCollectionAt": "2026-12-02T21:30:57.145Z",
+  "collectionCursorLocality": "haldenstein",
+  "lastCollectionAt": "2026-12-02T21:31:03.342Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
