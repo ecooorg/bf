@@ -21409,10 +21409,15 @@
       "title": "Passugg in der Bildungsstätte für Gehörlose, Schwerhörige und Ertaubte für Werbeaufnahmen. Visuell",
       "url": "https://www.e-periodica.ch/view/vpl-002/2002/2/201",
       "period": "Discovered as a linked public archive/document from Schweizerischer Gehörlosenbund 160",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizerischer%20Geh%C3%B6rlosenbund"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizerischer%20Geh%C3%B6rlosenbund",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:15:34.173Z",
+      "finalUrl": "https://www.e-periodica.ch/view/vpl-002/2002/2/201",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:15:34.173Z"
     },
     {
       "recordId": "src-9e2ffe48dc74f6b5",
@@ -130939,7 +130944,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T03:15:22.172Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T03:15:34.173Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

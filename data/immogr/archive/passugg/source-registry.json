@@ -4823,6 +4823,18 @@
       "lastCheckedAt": "2026-12-02T03:14:44.976Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6cae899ba97e1483",
+      "localityId": "passugg",
+      "name": "Passugg in der Bildungsstätte für Gehörlose, Schwerhörige und Ertaubte für Werbeaufnahmen. Visuell",
+      "canonicalUrl": "https://www.e-periodica.ch/view/vpl-002/2002/2/201",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:15:34.173Z",
+      "lastCheckedAt": "2026-12-02T03:15:34.173Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
