@@ -4931,6 +4931,18 @@
       "lastCheckedAt": "2026-12-02T05:59:36.511Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-dccc216e05cdbe53",
+      "localityId": "chur",
+      "name": "Boscovits, Fritz 56",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Boscovits,%20Fritz&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:01:30.708Z",
+      "lastCheckedAt": "2026-12-02T06:01:30.708Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
