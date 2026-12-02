@@ -354,7 +354,7 @@ function extractArchivedRentalCandidates(doc:any,locality:{id:string;name:string
   if(family==='owner_supplied_public_exports'){
     const known=new Set(rows.map((match:any)=>String(match[2]||'').trim().toLowerCase()));
     for(const line of text.split(/\r?\n/).map(value=>value.trim())){
-      if(line.length<18||line.length>600||!/ferienwohnung|ferienhaus|unterkunft|gastgeber|apartment|appartement|wohnung|chalet|hotel|pension|gasthof|kurhaus/i.test(line)||/museum/i.test(line))continue;
+      if(line.length<18||line.length>600||!/ferienwohnung|ferienhaus|unterkunft|gastgeber|apartment|appartement|wohnung|chalet/i.test(line)||/museum/i.test(line))continue;
       const title=line.split(/[—–:|,;]/)[0].trim().slice(0,90);
       if(title.length>=3&&!known.has(title.toLowerCase())){rows.push([null,null,title,line]);known.add(title.toLowerCase());}
     }
@@ -371,7 +371,7 @@ function extractArchivedRentalCandidates(doc:any,locality:{id:string;name:string
     const rooms=quote.match(/(?:\b(\d+(?:[.,]\d+)?)\s*(?:zimmer|rooms?|pièces?|pieces?|camere)\b|\b(?:zimmer|rooms?|pièces?|pieces?|camere)\s*(\d+(?:[.,]\d+)?))/i);
     const area=quote.match(/(?:\b(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$)|\b(?:area|fläche)\s*(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$))/i);
     const map=quote.match(/\bmap\s*([A-Z]\d{1,2})\b/i);
-    const unitType=/hotel|pension|gasthof|kurhaus/i.test(quote)?'hotel':/wohnung|apartment|appartement/i.test(quote)?'apartment':/chalet/i.test(quote)?'chalet':/haus|house/i.test(quote)?'house':/zimmer|room/i.test(quote)?'room':'unknown';
+    const unitType=/wohnung|apartment|appartement/i.test(quote)?'apartment':/chalet/i.test(quote)?'chalet':/haus|house/i.test(quote)?'house':/zimmer|room/i.test(quote)?'room':'unknown';
     const propertyId='rental-'+createHash('sha256').update([locality.id,doc.documentId||doc.url,normalizePropertyIdentity(title),map?map[1]:'',rooms?(rooms[1]||rooms[2]).replace(',','.'): '',area?(area[1]||area[2]):''].join('|')).digest('hex').slice(0,18);
     return [{propertyId,localityId:locality.id,displayName:title,unitType,address:null,aliases:[],
       description:'Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.',
