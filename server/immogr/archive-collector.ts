@@ -400,22 +400,22 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
     const lines=text.split(/(?:\\n|\r?\n)/).map(value=>value.trim());
     let residentialSection=false;
     for(const line of lines){
-      const isShortHeading=line.length<150&&!line.includes(',')&&!/\\d/.test(line);
+      const isShortHeading=line.length<150&&!line.includes(',')&&!/\d/.test(line);
       if(isShortHeading&&/ferienwohnungen|holiday apartments|holiday flats|ferienhauser|holiday homes/i.test(line)){
         residentialSection=true;
         continue;
       }
-      if(isShortHeading&&/hotels?|pensionen?|bed\\s*&\\s*breakfast|camping|gruppenunterkuenfte|hostels?|berghuetten|mountain huts/i.test(line)){
+      if(isShortHeading&&/hotels?|pensionen?|bed\s*&\s*breakfast|camping|gruppenunterkuenfte|hostels?|berghuetten|mountain huts/i.test(line)){
         residentialSection=false;
         continue;
       }
-      const codedRow=line.match(/^\\s*[A-Za-z]\\s+(.{3,90}?)(?:,\\s*|$)/);
+      const codedRow=line.match(/^\s*[A-Za-z]\s+(.{3,90}?)(?:,\s*|$)/);
       const explicitResidential=/ferienwohnung|ferienhaus|apartment|appartement|wohnung|chalet/i.test(line);
       const contextualResidential=residentialSection&&Boolean(codedRow)&&hasLocalitySignal(locality.id,line);
       if(line.length<18||line.length>600||(!explicitResidential&&!contextualResidential)||/museum/i.test(line))continue;
-      if(!explicitResidential&&/\\b(?:hotel|pension|gasthof|hostel|zimmer|room|bett|bed)\\b/i.test(line))continue;
+      if(!explicitResidential&&/\b(?:hotel|pension|gasthof|hostel|zimmer|room|bett|bed)\b/i.test(line))continue;
       const titleSource=codedRow?.[1]||line.split(/[—–:|,;]/)[0];
-      const title=titleSource.replace(/^[-•*\\d.)\\s]+/,'').trim().slice(0,90);
+      const title=titleSource.replace(/^[-•*\d.)\s]+/,'').trim().slice(0,90);
       const quote=contextualResidential?'Ferienwohnungen — '+line:line;
       if(title.length>=3&&!known.has(title.toLowerCase())){rows.push([null,null,title,quote]);known.add(title.toLowerCase());}
     }
