@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T11:00:39.133Z",
+  "generatedAt": "2026-12-02T11:04:49.325Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -12,11 +12,11 @@
   "localities": {
     "tschiertschen": {
       "queue": {
-        "total": 3144,
+        "total": 2857,
         "pending": 4,
         "captured": 121,
         "metadata_only": 16,
-        "manual_review": 3003,
+        "manual_review": 2716,
         "error": 0,
         "other": 0
       },
@@ -205,10 +205,10 @@
           "pending": 4,
           "captured": 25,
           "metadata_only": 0,
-          "manual_review": 2576,
+          "manual_review": 2289,
           "error": 0,
           "other": 0,
-          "total": 2605
+          "total": 2318
         },
         "bibliographic_catalogues": {
           "pending": 0,
@@ -459,11 +459,11 @@
     },
     "praden": {
       "queue": {
-        "total": 2734,
+        "total": 2494,
         "pending": 0,
         "captured": 112,
         "metadata_only": 7,
-        "manual_review": 2615,
+        "manual_review": 2375,
         "error": 0,
         "other": 0
       },
@@ -553,10 +553,10 @@
           "pending": 0,
           "captured": 5,
           "metadata_only": 0,
-          "manual_review": 2463,
+          "manual_review": 2223,
           "error": 0,
           "other": 0,
-          "total": 2468
+          "total": 2228
         },
         "internet_archive_discovery": {
           "pending": 0,
@@ -771,11 +771,11 @@
     },
     "passugg": {
       "queue": {
-        "total": 3599,
-        "pending": 78,
-        "captured": 103,
+        "total": 3293,
+        "pending": 77,
+        "captured": 104,
         "metadata_only": 9,
-        "manual_review": 3409,
+        "manual_review": 3103,
         "error": 0,
         "other": 0
       },
@@ -853,13 +853,13 @@
           "total": 1
         },
         "e_periodica_discovery": {
-          "pending": 78,
-          "captured": 76,
+          "pending": 77,
+          "captured": 77,
           "metadata_only": 0,
-          "manual_review": 2948,
+          "manual_review": 2642,
           "error": 0,
           "other": 0,
-          "total": 3102
+          "total": 2796
         },
         "internet_archive_discovery": {
           "pending": 0,
@@ -952,7 +952,7 @@
           "total": 1
         }
       },
-      "documents": 115,
+      "documents": 116,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {
@@ -1065,11 +1065,11 @@
     },
     "chur": {
       "queue": {
-        "total": 2829,
+        "total": 2743,
         "pending": 14,
         "captured": 206,
         "metadata_only": 14,
-        "manual_review": 2595,
+        "manual_review": 2509,
         "error": 0,
         "other": 0
       },
@@ -1150,10 +1150,10 @@
           "pending": 6,
           "captured": 13,
           "metadata_only": 0,
-          "manual_review": 2021,
+          "manual_review": 1935,
           "error": 0,
           "other": 0,
-          "total": 2040
+          "total": 1954
         },
         "internet_archive_discovery": {
           "pending": 0,
