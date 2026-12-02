@@ -2267,6 +2267,18 @@
       "lastCheckedAt": "2026-12-02T01:02:22.382Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2a484f70f5f3dcba",
+      "localityId": "chur",
+      "name": "Über fotoCH",
+      "canonicalUrl": "https://foto-ch.ch/about",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T01:03:06.071Z",
+      "lastCheckedAt": "2026-12-02T01:03:06.071Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
