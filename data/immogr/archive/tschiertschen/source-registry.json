@@ -3571,6 +3571,18 @@
       "lastCheckedAt": "2026-12-02T00:38:48.382Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c37d708b5aae7179",
+      "localityId": "tschiertschen",
+      "name": "Blatt 1011, Ed 2021 : Beggingen (2021)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170717879005501/HierarchyTree?recordID=991170717879005501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:39:25.371Z",
+      "lastCheckedAt": "2026-12-02T00:39:25.371Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

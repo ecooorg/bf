@@ -1,0 +1,185 @@
+Beggingen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Beggingen 
+
+ Beggingen: Wutach - Blumberg - Bargen
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Beggingen : Wutach - Blumberg - Bargen - [Wabern] , 2021 
+
+ 1 Karte : farbig ; 48 x 70 cm, auf Blatt 57 x 88 cm, gefaltet 19 x 11 cm 
+
+ Solothurn, Zentralbibliothek , ZBS FH G 29/1011 
+
+ Luzern, ZHB , RK 30226 2021 
+
+ Bern, UB Geografie , GIUB TK 1011 
+
+ Bern, UB Speichermagazin , BeM KAF 573 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1011 Ed 2021 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1011:2021 ( Plano )
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991170717879005501 
+
+ 005 
+ 20230531132050.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 931104t20212021sz ||||| c f| | ||ger|| 
+
+ 020 
+
+ |a  9783302010113 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0082420 
+ |e  E0083829 
+ |f  N0475152 
+ |g  N0474516 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170717879005501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972566017305504 
+ |9  (41SLSP_UBS)9972566017305504 
+
+ 035 
+
+ |a  (41SLSP_UZB)99117097714605508 
+ |9  (41SLSP_UZB)99117097714605508 
+
+ 035 
+
+ |a  (41SLSP_UBE)99117258213105511 
+ |9  (41SLSP_UBE)99117258213105511 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914330544005505 
+ |9  (41SLSP_RZS)9914330544005505 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9972361802205528 
+ |9  (41SLSP_ZBS)9972361802205528 
+
+ 040 
+
+ |a  CH-ZuSLS UZB ZB 
+ |b  ger 
+ |e  rda 
+
+ 072 
+
+ 7 
+
+ |a  622 
+ |2  IDS LU 
+
+ 082 
+ 7 
+ 4 
+
+ |a  912 
+ |2  23sdnb 
+
+ 082 
+ 1 
+ 4 
+
+ |a  914.94 
+ |2  23sdnb 
+
+ 084 
+
+ |a  RK 30226 
+ |2  rvk 
+
+ 110 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |0  (DE-588)1084574-4 
+ |e  Kartograf 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Beggingen 
+ |b  Wutach - Bl
