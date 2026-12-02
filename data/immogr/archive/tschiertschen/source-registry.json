@@ -4195,6 +4195,18 @@
       "lastCheckedAt": "2026-12-02T01:18:52.471Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d75a8b05f5d35d6b",
+      "localityId": "tschiertschen",
+      "name": "0 : Übersicht der Geologischen Karte der Schweiz 1:100 000 (Dufourkarte) und der Geologischen Spezia...",
+      "canonicalUrl": "https://swisscollections.ch/Record/991044739819705501/HierarchyTree?recordID=991044739819705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:19:35.681Z",
+      "lastCheckedAt": "2026-12-02T01:19:35.681Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

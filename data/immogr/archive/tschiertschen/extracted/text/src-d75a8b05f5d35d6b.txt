@@ -1,0 +1,125 @@
+Übersicht der Geologischen Karte der Schweiz 1:100 000 (Dufourkarte) und der Geologischen Spezialkarten der Schweiz 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Übersicht der Geologischen Kar... 
+
+ Übersicht der Geologischen Karte der Schweiz 1:100 000 (Dufourkarte) und der Geologischen Spezialkarten der Schweiz
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Übersicht der Geologischen Karte der Schweiz 1:100 000 (Dufourkarte) und der Geologischen Spezialkarten der Schweiz / herausgegeben von der Geologischen Kommission der Schweiz. Naturf. Gesellschaft von 1863-1930 = Assemblage des feuilles de la Carte géologique de la Suisse 1:100 000 (Carte Dufour) et des Cartes géologiques spéciales de la Suisse - [Bern] , 1931 
+
+ 1 Karte : mehrfarbig ; 54 x 55 cm 
+
+ Zürich, ZB, Kartensammlung , 5 Hb 67: 1 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991044739819705501 
+
+ 005 
+ 20260702122126.0 
+
+ 008 
+ 080813s1931 sz | | ger 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  660000 
+ |d  E0055700 
+ |e  E0103000 
+ |f  N0474800 
+ |g  N0454800 
+
+ 035 
+
+ |a  (swissbib)167425552-41slsp_network 
+
+ 035 
+
+ |a  167425552 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)005645230EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991044739819705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990056452300205508 
+ |9  (41SLSP_UZB)990056452300205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Übersicht der Geologischen Karte der Schweiz 1:100 000 (Dufourkarte) und der Geologischen Spezialkarten der Schweiz 
+ |c  herausgegeben von der Geologischen Kommission der Schweiz. Naturf. Gesellschaft von 1863-1930 = Assemblage des feuilles de la Carte géologique de la Suisse 1:100 
