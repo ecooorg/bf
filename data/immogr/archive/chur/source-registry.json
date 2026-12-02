@@ -3575,6 +3575,18 @@
       "lastCheckedAt": "2026-12-02T02:55:46.085Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4cf3ff0f8e5a10dc",
+      "localityId": "chur",
+      "name": "Sozialwissenschaften 23’417",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:topic=social%20sciences&f:journal=sha-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:56:36.176Z",
+      "lastCheckedAt": "2026-12-02T02:56:36.176Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
