@@ -90172,10 +90172,15 @@
       "title": "-15.11.2016. Solo Walks. Eine Galerie des Gehens, Chur , Bündner Kunstmuseum, 22.6.-6.11.2016. Künstlerfreunde",
       "url": "https://www.e-periodica.ch/view/rab-005/2016/103/105",
       "period": "Discovered as a linked public archive/document from Bibliothèque nationale suisse 6",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Group&f:author=Biblioth%C3%A8que%20nationale%20suisse"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Group&f:author=Biblioth%C3%A8que%20nationale%20suisse",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:53:46.721Z",
+      "finalUrl": "https://www.e-periodica.ch/view/rab-005/2016/103/105",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:53:46.721Z"
     },
     {
       "recordId": "src-da7b6b5c4b688601",
@@ -182762,7 +182767,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T10:53:27.612Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T10:53:46.721Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
