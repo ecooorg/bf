@@ -3671,6 +3671,18 @@
       "lastCheckedAt": "2026-12-02T01:47:04.871Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e8e3e74f3a1c0839",
+      "localityId": "passugg",
+      "name": "Jahresbericht der Naturforschenden Gesellschaft Graubünden 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:journal=ngg-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:47:47.973Z",
+      "lastCheckedAt": "2026-12-02T01:47:47.973Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
