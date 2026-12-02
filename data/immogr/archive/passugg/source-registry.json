@@ -2699,6 +2699,18 @@
       "lastCheckedAt": "2026-12-02T00:43:56.976Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-644391ca38f98c32",
+      "localityId": "passugg",
+      "name": "Stauber, Jules 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Stauber,%20Jules&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T00:44:41.084Z",
+      "lastCheckedAt": "2026-12-02T00:44:41.084Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
