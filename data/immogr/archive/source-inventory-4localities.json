@@ -11506,6 +11506,240 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Scharans%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-858a453787bcb946",
+      "locality": "sils-im-domleschg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Sils im Domleschg: Erinnerungen an Fürstenau",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/29",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Sils%20im%20Domleschg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d6baf2c928be7613",
+      "locality": "sils-im-domleschg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Sils im Domleschg: /view/bjb-002/1989/31/30",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/30",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Sils%20im%20Domleschg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-806ae8e0cebf0867",
+      "locality": "sils-im-domleschg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Sils im Domleschg: /view/bjb-002/1989/31/31",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/31",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Sils%20im%20Domleschg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-27b5ed39ec19da2e",
+      "locality": "sils-im-domleschg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Sils im Domleschg: Sils-Domleschg Ehrenfels R Rahn 1891 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 54",
+      "url": "https://swisscollections.ch/Record/991154508359705501?sid=268725982",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Sils%20im%20Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-0c9696c1ecb89363",
+      "locality": "sils-im-domleschg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Sils im Domleschg: Ruines de Realta [Charles-Rodolphe Weibel-Comtesse] = Hoch-Realta 1840 1 Lithographie Zürich, ZB, Graphische Sammlung , Realta GR I, 4",
+      "url": "https://swisscollections.ch/Record/991106555259705501?sid=268725982",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Sils%20im%20Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c6b52bf675144a23",
+      "locality": "sils-im-domleschg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Sils im Domleschg: Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] 2011 5 Pläne auf 1 Blatt 1:12 500 ; E 9°21'-E 9°28'/N 46°50'-N 46°40' Zürich, ZB, Kartensammlung , 16 Jh 09: 46",
+      "url": "https://swisscollections.ch/Record/991037386339705501?sid=268725982",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Sils%20im%20Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-ed96f26c2ee62ff3",
+      "locality": "st-peter",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for St. Peter: Mitteilungen",
+      "url": "https://www.e-periodica.ch/view/mgd-002/1979/36/40",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=St.%20Peter%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e577b2c009215bdb",
+      "locality": "st-peter",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for St. Peter: /view/mgd-002/1979/36/41",
+      "url": "https://www.e-periodica.ch/view/mgd-002/1979/36/41",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=St.%20Peter%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f03b0170e85143a2",
+      "locality": "st-peter",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for St. Peter: /view/mgd-002/1979/36/42",
+      "url": "https://www.e-periodica.ch/view/mgd-002/1979/36/42",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=St.%20Peter%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c6fbccc8f27d1604",
+      "locality": "st-peter",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for St. Peter: St. Moritz : 125 Jahre Erholung und Sport, Heilbad seit 3000 Jahren : 125 years of sporting activities, gracious living and health resort [Kaspar Peter] [1989] © 1989 Zürich : Orell Füssli Zürich, ZB, Weitere Sammlungen , GU 1195 Zürich, ZB, Verlagsbucharchiv , VAR 130: 1989:26 | G",
+      "url": "https://swisscollections.ch/Record/991096489249705501?sid=268725984",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=St.%20Peter%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-63577f0369d2370c",
+      "locality": "st-peter",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for St. Peter: Holiday in St. Moritz : = Ferien in St. Moritz [1977] ℗1977 [Schweiz] : Pick International Zürich, ZB, Musikabteilung , Ton A 5920",
+      "url": "https://swisscollections.ch/Record/991012355769705501?sid=268725984",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=St.%20Peter%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-105dd9080abeb60e",
+      "locality": "st-peter",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for St. Peter: St. Moritz : die Geschichte des mondänsten Dorfs der Welt Curt Riess [1968] ©1968 Zürich [etc.] : Classen Zürich, ZB, Verlagsbucharchiv , VAR 109: 1968:6 Zürich, ZB, Weitere Sammlungen , A III 8800",
+      "url": "https://swisscollections.ch/Record/991090294499705501?sid=268725984",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=St.%20Peter%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a6049ee0faf6d565",
+      "locality": "st-peter",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for St. Peter: 1930’S TRIP TO ITALY, SWITZERLAND & FRANCE SILENT HOME MOVIE VENICE, ROME, PARIS 58214",
+      "url": "https://archive.org/details/58214-carrier-landing-mishaps",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-03b379d3c15c212d",
+      "locality": "st-peter",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for St. Peter: 100 journeys for the spirit : sacred, inspiring, mysterious, enlightening",
+      "url": "https://archive.org/details/100journeysforsp0000unse",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-a6871e5dfbd00a1a",
+      "locality": "st-peter",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for St. Peter: Bertel Thorvaldsen (1797–1838)",
+      "url": "https://archive.org/details/C825001",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-9bd5a118de18225d",
+      "locality": "summaprada",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Summaprada: Band 20 (1978)",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1978/20/13",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Summaprada%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-619db74d6f80ab48",
+      "locality": "summaprada",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Summaprada: /view/bjb-002/1978/20/15",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1978/20/15",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Summaprada%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-0ad144faa489d7b1",
+      "locality": "summaprada",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Summaprada: Der freierwerbende Forstingenieur in der Fachgruppe der Forstingenieure",
+      "url": "https://www.e-periodica.ch/view/sbz-003/1986/104/3756",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Summaprada%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12849,8 +13083,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T17:22:08.431Z",
+      "leadsAdded": 6,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "no_results",
+        "openalex": "no_results"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "st-peter",
@@ -12864,8 +13118,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T17:22:08.431Z",
+      "leadsAdded": 9,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "leads_added",
+        "openalex": "no_local_matches"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
+      "openAlexCursor": "Ils0LjUzNTUxNzcsIDExOTkxNDU2MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMzEyMjI5Mzg5NSddIg==",
+      "openAlexPages": 1
     },
     {
       "locality": "summaprada",
@@ -12879,8 +13153,23 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T17:22:08.431Z",
+      "leadsAdded": 3,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "no_candidates",
+        "e_periodica": "leads_added",
+        "swisscollections": "no_results",
+        "internet_archive": "no_results",
+        "openalex": "no_results"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "thusis",
@@ -12913,6 +13202,6 @@
       "leadsAdded": 0
     }
   ],
-  "discoveryCursorLocality": "scharans",
-  "lastDiscoveryAt": "2026-12-02T17:18:44.685Z"
+  "discoveryCursorLocality": "summaprada",
+  "lastDiscoveryAt": "2026-12-02T17:22:08.431Z"
 }
