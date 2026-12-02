@@ -13967,11 +13967,17 @@
       "title": "SwissCollections record for Trin Mulin: Position de Trins entre Reichnau & Ilans dans la vallée du Rhin antérieur dans le canton des Grisons 1832 1 Manuskriptplan Kein Massstab angegeben ; E 9°17'-E 9°21'44\"/N 46°50'53\"-N 46°48'06\" Basel, Universitätsbibliothek , UBH Kartenslg Schw D 35b",
       "url": "https://swisscollections.ch/Record/991098050309705501?sid=268738581",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Mulin%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-85af0f02a2510520",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T22:11:58.451Z",
+      "finalUrl": "https://swisscollections.ch/Record/991098050309705501?sid=268738581",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T22:11:58.451Z"
     },
     {
       "recordId": "src-073f47c81ed01603",
@@ -14011,45 +14017,6 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=1",
       "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-974ad0ed6e5a0574",
-      "locality": "untervaz",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Untervaz: [Kieswerk Untervaz] [Dokumentensammlung] 1965-1968 Basel, Schweiz. Wirtschaftsarchiv , SWA Urprod. Ac 318",
-      "url": "https://swisscollections.ch/Record/991150483259705501?sid=268738663",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Untervaz%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-b2355c95438eb220",
-      "locality": "untervaz",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Untervaz: [Holcim (Schweiz) AG - Zementwerk Untervaz (Zementfabrik) - Untervaz] [Dokumentensammlung] 1957- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bc 34",
-      "url": "https://swisscollections.ch/Record/991105264459705501?sid=268738663",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Untervaz%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-a1c6261f4f01fd56",
-      "locality": "untervaz",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Untervaz: [Griston Holding (Kieswerk) - Untervaz] [Dokumentensammlung] 1996- Basel, Schweiz. Wirtschaftsarchiv , SWA Urprod. Ac 324",
-      "url": "https://swisscollections.ch/Record/991150217539705501?sid=268738663",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Untervaz%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14077,8 +14044,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-02T22:09:03.351Z",
+  "collectionCursorLocality": "trin-mulin",
+  "lastCollectionAt": "2026-12-02T22:11:58.451Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
