@@ -79253,10 +79253,15 @@
       "title": "Architektenträume. Projekte für das Grabenschulhaus in Chur (1891/92) Chur, Stadtgalerie, Stadtarchiv",
       "url": "https://foto-ch.ch/exhibitions/detail/19821",
       "period": "Discovered as a linked public archive/document from Stadtarchiv Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350"
+      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:47:36.178Z",
+      "finalUrl": "https://foto-ch.ch/exhibitions/detail/19821",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:47:36.178Z"
     },
     {
       "recordId": "src-21fca34e1da5d6ae",
@@ -163049,7 +163054,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T04:47:23.782Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T04:47:36.178Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
