@@ -4819,6 +4819,18 @@
       "lastCheckedAt": "2026-12-02T02:00:43.084Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2e999de0f7fcde7c",
+      "localityId": "tschiertschen",
+      "name": "Buchbesprechung 5",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=BookReview&f:journal=bmb-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T02:01:32.980Z",
+      "lastCheckedAt": "2026-12-02T02:01:32.980Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
