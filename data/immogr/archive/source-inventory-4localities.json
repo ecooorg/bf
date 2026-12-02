@@ -18970,10 +18970,15 @@
       "title": "Insecta Helvetica. Catalogus 4",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:journal=ihc-001",
       "period": "Discovered as a linked public archive/document from Allenspach, V. 5",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V."
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:58:41.071Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:journal=ihc-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:58:41.071Z"
     },
     {
       "recordId": "src-a36dd4d543165665",
@@ -98293,6 +98298,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-001&expand=journal"
+    },
+    {
+      "recordId": "src-33d096f21c42e456",
+      "sourceId": "src-33d096f21c42e456",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach%2C+V.&lang=de&f:journal=ihc-001",
+      "period": "Discovered as a linked public archive/document from Insecta Helvetica. Catalogus 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:journal=ihc-001"
+    },
+    {
+      "recordId": "src-c43a474272440813",
+      "sourceId": "src-c43a474272440813",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach%2C+V.&lang=fr&f:journal=ihc-001",
+      "period": "Discovered as a linked public archive/document from Insecta Helvetica. Catalogus 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:journal=ihc-001"
+    },
+    {
+      "recordId": "src-e715abbf8523637a",
+      "sourceId": "src-e715abbf8523637a",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach%2C+V.&lang=en&f:journal=ihc-001",
+      "period": "Discovered as a linked public archive/document from Insecta Helvetica. Catalogus 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:journal=ihc-001"
+    },
+    {
+      "recordId": "src-18b47f9c2db1ff33",
+      "sourceId": "src-18b47f9c2db1ff33",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Autor Allenspach, V.",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:journal=ihc-001",
+      "period": "Discovered as a linked public archive/document from Insecta Helvetica. Catalogus 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:journal=ihc-001"
+    },
+    {
+      "recordId": "src-4aeb1d94e6138c6d",
+      "sourceId": "src-4aeb1d94e6138c6d",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Schweizerische Entomologische Gesellschaft 4",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:editor=Schweizerische%20Entomologische%20Gesellschaft&f:journal=ihc-001",
+      "period": "Discovered as a linked public archive/document from Insecta Helvetica. Catalogus 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:journal=ihc-001"
+    },
+    {
+      "recordId": "src-21c9d010b9b2d3be",
+      "sourceId": "src-21c9d010b9b2d3be",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Naturwissenschaften 4",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:author=Allenspach,%20V.&f:journal=ihc-001",
+      "period": "Discovered as a linked public archive/document from Insecta Helvetica. Catalogus 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:journal=ihc-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -98313,7 +98396,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T01:58:30.574Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T01:58:41.071Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

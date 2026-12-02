@@ -3827,6 +3827,18 @@
       "lastCheckedAt": "2026-12-02T01:57:53.581Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d83d1d117a19a2bf",
+      "localityId": "passugg",
+      "name": "Insecta Helvetica. Catalogus 4",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:journal=ihc-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:58:41.071Z",
+      "lastCheckedAt": "2026-12-02T01:58:41.071Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
