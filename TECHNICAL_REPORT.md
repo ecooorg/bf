@@ -1,3 +1,7 @@
+## P132.25a — Archive snapshot test correction (2026-12-02)
+- **OBSERVED:** Core CI run 46825423198 failed only because the archive test expected 20 provisional records; current checked-in data has 10 provisional and 10 `needs_review` records.
+- **CHANGE:** Align the category test with the committed archive snapshot; no property statuses or records changed. Hosted CI will verify the commit.
+
 ## P132.9 — Manual PDF intake indexing (2026-12-02)
 - **CHANGE:** Added locality-aware, cached PDF text extraction from `manual_uploads/`; document search and exact property-name/address/alias supporting evidence now include those uploads. Binary files remain unchanged; rights remain unassessed.
 - **VERIFIED:** CI passed typecheck, core tests, registered-source smoke and production build (run 46818770285, commit `660ef22`). Render `immogr` is LIVE on that commit (deploy `dep-dc7qucbrjlhs73bq7o40`, 2026-12-02 05:41:22Z).
