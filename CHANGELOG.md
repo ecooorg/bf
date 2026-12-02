@@ -1,725 +1,16 @@
 # BiForge — журнал изменений
 
-Полная объединённая история разработки по действующим файлам и архиву `docs/LOG/`. Записи приведены в хронологическом порядке. Повторяющиеся копии объединены; самостоятельные изменения, эксперименты, откаты и исправления сохранены. Если точная дата отсутствовала, месяц и порядок восстановлены по соседним версиям и нумерации патчей; такие даты явно помечены.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.10] - Member contracts + coherent package for self-contained HTML
-
-- Added required validator `member-contracts`: after `import { Class }` + `new Class()`, instance property/method accesses must match the class surface (`this.x =` assignments and methods).
-- Suggests `is*`/`get*` near-misses (e.g. `paused` vs `isPaused`).
-- Deterministic package cleanup: when the entry HTML is a large self-contained inline app and external CSS/JS are unreachable, those orphans are dropped before scoring (`droppedOrphanedFiles` on the report, `orphans_dropped` event).
-- Bounded model repair for `member-contracts` (max 2 scripts, same non-destructive acceptance rules as DOM wiring repair).
-- Project Mode `appBuilder/` only; Simple and Expert untouched.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.11] - Patch process compliance + integration-gate tests
-
-- Advanced `package.json` / `package-lock.json` product patch metadata to `127.11` (major `version` remains `127`).
-- Extended category suite `tests/project-builder-recovery.test.mjs` with contracts for `reachability`, `completeness`, `member-contracts`, orphan drop, and `runtimeVerified: false` on SUCCESS (covers P127.9–P127.10 gates under G3).
-- Extended `tests/project-mode-contract.test.mjs` with package metadata assertion.
-- No Simple/Expert behaviour change.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.12] - Project continue + source ZIP upload (UX)
-
-- Wired Improve this program in Project Mode UI to existing `POST /api/projects/:id/code/continue` (base ZIP selector + change request).
-- Added `POST /api/projects/:id/artifacts/upload` (JSON base64 ZIP) so users can store an arbitrary source archive in the project registry and continue from it.
-- Files tab: upload control + clearer copy distinguishing local Workspace vs server artifacts.
-- Static-site post-download instructions no longer default to Render/Railway deploy; they tell the user to open `index.html` and use Improve/Upload.
-- Shorter `suggestProjectName` (drop filler words, max 28 chars).
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.13] - Project Mode Files-first workspace
-
-- Default project tab is Files (not Results).
-- Analysis ("What should we analyse?") only appears under Advanced.
-- Primary nav: Files; Plan/Analysis/Code package/Raw JSON behind Advanced toggle.
-- Next-step copy points to create/upload/improve ZIPs instead of "Run an analysis".
-- Selecting a project opens the Files tab; empty-project copy matches the program-ZIP path.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.14] - CI fix: lint:copy + upload Uint8Array type
-
-- Shortened Project Mode workspace help text (lint:copy 24-word limit).
-- Renamed Advanced tab label `Raw JSON` → `Project data` (forbidden internal term). `POST .../artifacts/upload`: pass `Uint8Array.from(Buffer)` so typecheck accepts ArrayBuffer-backed bytes.
-- Package patch `127.14`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.15] - Project Mode chat-first surface
-
-- Default Project UI is a single chat: user describes the program, gets a ZIP (or an error), then keeps chatting to refine.
-- New `src/ProjectChat.tsx`: transcript + composer; auto-creates/confirms project; `code/build` then `code/continue` from the latest ZIP; download link in the assistant message.
-- Multi-panel workspace (analysis, plans, files tools, wizard) moved behind Advanced with Back to chat.
-- Package patch `127.15`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.16] - Multi-file plan + MAX_TOKENS / missing_end recovery
-
-- Planner prompt v5: interactive apps must plan multiple files (index.html + app.js [+ style.css]); forbid mega-single HTML. `ensureMultiFileStaticPlan`: coerce single-HTML / no-JS interactive plans to the static multi-file template.
-- Coder: stronger compact-unit + required `<<<END>>>` instructions.
-- On truncation / MAX_TOKENS / missing_end: explicit repair hint, then one ultra-compact retry (`unit_repair_compact`); clearer `truncated_unit:` failure reason.
-- ProjectChat welcome text shortened for `lint:copy`.
-- Package patch `127.16`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.16a] - lint:copy: no Cyrillic in stack-static-site
-
-- Removed Cyrillic tokens from `ensureMultiFileStaticPlan` interactive regex (lint:copy language rule).
-- Interactive detection remains Latin keyword-based; single-HTML / no-JS branches still force multi-file.
-- Package patch `127.16a` (letter suffix; non-product CI fix).
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.17] - Intent elaboration + multi-module plan + honest goal adequacy
-
-- New intent stage before spec: model elaborates plain-language requests into expanded goal, mustHave / notSuccessIf, complexity, suggested small modules (`app_builder.intent.v1`).
-- Fallback brief when the intent call fails still expands ambition (games/3D/city → ambitious). expandedPlanFromBrief: tree of many small files (js/*, css, html) instead of a 4-file stub template for standard/ambitious goals. assessGoalAdequacy: SUCCESS / `goalImplemented` require more than static…
-- Profile: `maxUnits` 48, `maxCallsPerJob` 60.
-- Package patch `127.17`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.17a] - CI fix: intent-brief language + duplicate templatePlan export
-
-- Removed Cyrillic tokens from `intent-brief.ts` complexity regex (lint:copy). `appBuilder/index.ts`: drop duplicate `templatePlan` re-export (esbuild/tsc).
-- Package patch `127.17a`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.17b] - Flat package paths only (no nested folders)
-
-- Intent suggested modules and expanded plans use top-level files only (`main.js`, `scene.js`, …).
-- Model-suggested paths sanitized to basename. `isSafePath`: reject any `/` nested path.
-- Package patch `127.17b`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.18] - Project Mode user-value workflow (human simulator)
-
-- New offline human-simulator evaluator: `scripts/project-user-value-eval.mjs`.
-- Fixtures: `stub-racer` (SUCCESS on tiny package — must fail human rubric) and `rich-forest` (recognizable animals/forest — must pass).
-- Workflow: `.github/workflows/project-user-value.yml` (PR/path + dispatch). npm script `test:project-user-value`.
-- Scores recognition, stub size, honest SUCCESS, interaction markers — not syntax gates.
-- Package patch `127.18`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.18e] - BUGFIX: persist brief-applied spec so resume keeps complexity
-
-- `core-engine.ts`: `state.spec` now stores the spec after `applyBriefToSpec` (was saved before it, so resumed jobs lost `complexity:`/`targetModules:` and re-scored as ambitious → `goal_not_adequate`). `project-mode-contract.test.mjs`: patch id derived from `package.json`, not hard-coded.
-- Package patch `127.18e`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.19] - Live Project Mode user-value run (real deploy, real browser)
-
-- `scripts/project-user-value-live.mjs`: login → create project → real staged build → poll → download ZIP → open in headless Chromium (render, runtime errors, 404s, reaction to clicks/keys/taps) → optional screenshot judge (Gemini, `GEMINI_API_KEY`).
-- Reports PRODUCT outcomes and INFRA failures separately; records deployed commit vs `GITHUB_SHA`; flags SUCCESS-but-failed-human-check mismatches. `config/project-user-value-prompts.json`: neutral prompt set (draft, authorship stated; Navigator review required).
-- Workflow `project-user-value.yml`: new manual-dispatch `live-project-mode` job (not per patch); offline job relabelled as rubric self-test.
-- Package patch `127.19`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.20] - EXPERIMENT: generate against actual module interfaces; live runner fixes
-
-- `core-prompts.ts`: `exportedNames` / `interfaceBlock`; `core-engine.ts` appends the real exports of already generated scripts to every later unit's prompt. `stack-static-site.ts`: entry script (`main`/`app`/`index`) depends on all other scripts so it is generated last.…
-- Tests added to `project-builder-recovery.test.mjs`.
-- Package patch `127.20`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.21] - EXPERIMENT: style the real page (CSS after HTML, DOM contract in prompts)
-
-- `stack-static-site.ts`: HTML no longer waits for CSS; CSS depends on the HTML unit. `core-prompts.ts`: `domContract`; `interfaceBlock` now also lists the actual ids/classes of generated HTML.
-- Test added.
-- Package patch `127.21`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.23] - EXPERIMENT: cross-file type diagnostics + bounded repair; zero-input live workflow
-
-- `validator-static-site.ts`: `type-contracts` (TypeScript checkJs on generated JS; only mismatches declared in other project files: missing exports, unknown members of project classes, wrong call arity).
-- Counted as required. `core-engine.ts`: bounded cross-file repair (module/type/member contracts), max 2 rounds x 2 files, accepted only if nothing that passed breaks and the issue count drops.
-- Previously module-contracts had no repair. `core-prompts.ts`: later units see real export signatures (parameters, class members), not only names.
-- Live workflow: fixed URL, no inputs, runs after Core CI on main when Project Mode code changed, waits for the deployed commit itself, 10 prompts x 2 runs, per-scenario summary. `baseline-eval.yml` URL default.
-- Tests updated/added.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.24] - BUGFIX: live workflow gate looked at one commit only
-
-- `project-user-value.yml`: the gate diffs against the commit of the newest `project-user-value-live` artifact (last measured commit) instead of `HEAD~1`; no earlier measurement means run.
-- Job gets `actions: read`, full checkout depth.
-- a push whose Project Mode files were not in the last commit skipped the whole live run.
-- Package patch `127.24`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.25] - BUGFIX: terminal build state visible before the ZIP existed; per-file progress and downloads
-
-- `core-engine.ts`: the archive is packed and stored before the terminal state is saved, and `running` is saved when a unit starts.
-- A client that sees done/failed now always finds the ZIP. `appBuilderAdapter.ts`: adapter stores the archive only as a retry; `publicJob` returns `files` (ready / working / pending / failed); `readBuildFile` serves one finished file (from the stored ZIP, else the unit result; only paths of the…
-- UI: `BuildFilesPanel` in the project chat: green = ready (per-file Download), red = in progress, grey = waiting; "Download all as ZIP" when the archive exists.
-- Tests: `project-builder-recovery`, `project-mode-contract`.
-- Package patch `127.25`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.26] - EXPERIMENT: entry HTML first, scripts and styles written against its real ids
-
-- `stack-static-site.ts`: `domFirstPlan` (applied to every plan, also model-made ones): the HTML depends on no script or style; every script and style depends on it.
-- Superseded HTML dependency lines in `expandedPlanFromBrief` removed. `core-prompts.ts`: `domBlock` (real ids and classes of the generated HTML, authoritative) for scripts and styles; `htmlPlanBlock` (planned files, load all with `type="module"`, ids on controlled elements, no inline handlers)…
-- Tests: `project-builder-recovery` (order, prompts, integration; the recovery test no longer assumes `index` is the third unit).
-- Requires P127.25.
-- Package patch `127.26`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.26a] - MAINTENANCE: Project Mode user-value workflow is manual-only
-
-- `project-user-value.yml`: removed the `workflow_run`, `pull_request` and `push` triggers; only `workflow_dispatch` remains (Navigator request).
-- Test updated.
-- Package patch `127.26a`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.27] - BUGFIX: generated games did not run (extension-less file names, mismatched constants); less clutter in Project replies
-
-- `core-plan.ts`: `repairPackagePath` turns module ids used as paths (`audio_js`) into file names (`audio.js`).
-- Applied to model plans (`core-engine.ts`), intent-brief module paths and spec features (`intent-brief.ts`) and `expandedPlanFromBrief` (`stack-static-site.ts`).
-- a 24-module build shipped 19 files without `.js`, none imported by `main.js`. `validator-static-site.ts`: `member-contracts` also checks `NAME.key` on imported `export const NAME = {...}` objects (observed: `TILE_TYPES.PATH` / `COLORS.WALL` not defined in `constants.js`); findings enter the…
-- The ZIP download stays.
-- Tests: `project-builder-recovery` (path repair, constant keys), `project-mode-contract` (no banner or instructions).
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.28] - BUGFIX: generated 3D games failed to start because of mixed three.js imports
-
-- `stack-static-site.ts`: `normalizeThreeSetup` rewrites every three.js import (any CDN URL or version, including URLs with no module build) to bare `'three'` / `'three/addons/…'` and adds one pinned import map (three@0.160.0, jsdelivr) before the first script of the entry HTML.
-- Idempotent; projects without three.js are untouched. `core-engine.ts`: applied before validation and once more on the final package (repairs may reintroduce mixed imports); event `three_normalized`.
-- a tractor-racing ZIP imported three.js from five different sources (bare `'three'` with no import map, cdnjs r128 `three.module.js` and `three.min.js`, jsdelivr 0.158 and 0.160); one failing import stops the whole module graph.
-- Test: `project-builder-recovery`.
-- Package patch `127.28`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.29] - BUGFIX: generated programs that load but show an empty first screen or run setup twice
-
-- `validator-static-site.ts`: `member-contracts` flags `x.initFoo()` / `setup*` / `bind*` / `create*` calls made after `new X()` when the constructor of X already calls `this.initFoo()` (observed in two builds: `game.init()` from `main.js`; `scene.initDOM()` + `scene.initBoardRenderer()`…
-- Findings enter the existing bounded cross-file repair. `core-prompts.ts`: coder prompt carries a startup contract (constructor draws the initial state at once; no duplicate setup calls).
-- a chess ZIP reported SUCCESS and loaded without errors, but showed an empty board (0 pieces) until New Game was pressed (32 pieces afterwards); reproduced in headless Chromium. `runtimeVerified` stays false: nothing in the build runs the program.
-- Tests: `project-builder-recovery`.
-- Package patch `127.29`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.30] - FEATURE: every delivered program runs by simply opening index.html (no server)
-
-- `appBuilder/standalone.ts` (new): the delivered `index.html` is one self-contained file: local stylesheets inlined, local classic scripts inlined, all local ES modules compiled into one inline script (CommonJS registry, deterministic, no model call).
-- Bare/URL imports (three.js via import map) stay real ES imports of one inline module script, which file:// allows.
-- Unbundlable code (import.meta, top-level await, syntax errors) falls back to the original page with a warning in `report.standalone`.
-- ZIP layout: root `index.html` = standalone; editable sources under `source/`. `server/projectContinuation.ts` reads `source/` and ignores the generated root file. `validator-static-site.ts`: `completeness` asks the TypeScript parser (error at end of file) instead of counting characters; an…
-- Live runner opens the package via `file://` (what a person does) instead of an HTTP server.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.30a] - Test fixture moved to one flat file
-
-- `tests/fixture-standalone-chess.json` replaces the nested `tests/fixtures/standalone-chess/` folder (nested folders are not allowed); `project-standalone.test.mjs` reads it.
-- Delete the old folder.
-- Package patch `127.30a`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.31] - BUGFIX: a usable model plan is no longer thrown away because of how its references are named
-
-- `appBuilder/core-plan.ts`: new `repairPlanReferences` (pure). `dependsOn` and `order` entries are resolved by unit id, file path or file stem; entries that name no unit and self-references are dropped; a dependency cycle is broken at its least-connected unit; `order` is rebuilt.
-- Units, paths and contracts are never added, removed or renamed, so plans with no units, unsafe or duplicate paths, duplicate ids, too many units or a wrong schema version are still rejected.
-- The empty dependency loop in `validatePlan` is removed. `appBuilder/core-engine.ts`: applied to the model plan before `validatePlan`; event `plan_references_repaired` when anything changed.
-- Observed (job 71621f10, commit c39688e): the planner's plan had unit ids without extension but `dependsOn`/`order` with file names and a two-script cycle; `validatePlan` returned 16 issues, the generic template replaced the plan, the entry script was written before three of its modules, and the…
-- Tests: `project-builder-recovery` (replay of that graph with neutral names, still-rejected plans, build without template fallback).
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.32] - BEHAVIOUR: Project Mode opens the built page in a sandboxed browser and repairs what throws
-
-- `appBuilder/core-ports.ts`, `index.ts`: optional `RuntimePort` (`check(files)` returns `ran` and issues; `ran: false` means "not checked"). `appBuilder/core-engine.ts`: when the host supplies the port and every script parses, the page is opened once; an uncaught error becomes a `runtime-smoke`…
-- It joins the existing bounded cross-file repair (max 3 rounds x 3 files, trials are re-opened, accepted only if nothing that passed breaks and the issue count drops).
-- An error that stays keeps the build PARTIAL (`validators_failed: runtime-smoke`). `runtimeVerified` is true only when the page was opened and nothing threw.
-- No port, or `ran: false`, leaves the report exactly as before.
-- One sentence added to the cross-file repair prompt for `runtime:` issues. `server/appBuilderRuntimeCheck.ts` (new): headless Chromium through Playwright, loaded lazily.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.33] - BEHAVIOUR: names two files must agree on (validator `name-contracts`)
-
-- `appBuilder/validator-static-site.ts`: new `validateNameContracts`, required for SUCCESS.
-- (a) A CSS rule that needs a second class (`.a.b`) where `b` appears in no script or markup (whole word, or prefix of a composed name such as `state-` + n) is reported on the script that uses the other class most.
-- (b) A script or stylesheet that names a local picture, sound or font file that is not in the package is reported once per file (a package holds text files only).
-- Issues start with `name:`. `appBuilder/core-engine.ts`: `name-contracts` joins the bounded cross-file repair; stylesheets can be repair targets; one sentence added to the repair prompt for `name:` lines.
-- Observed (three builds, commit 9387144, all SUCCESS with 12/12 validators ok, all unusable): stylesheet styled `.square.light`/`.dark` while the script set `white`/`black` (invisible board); stylesheet showed a slide only with `.slide.active`, never set (blank slides) and six picture files that…
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.34] - FEATURE: compact project builds with human brief card + machine manifest
-
-- Multi-unit generation for games produced incompatible data shapes; no user gate before code generation.
-- Change (P127.34): Compact 3-file plans + `Plan.shared`.
-- Preview API `POST .../code/build/preview`; UI card in Project Mode and Project Chat (`Prepare plan` → confirm → build with `approvedBrief`/`userNotes`). `manifest.json` in ZIP; coder SHARED CONTRACTS.
-- `appBuilder/*`, `server/appBuilderAdapter.ts`, `server/projectRoutes.ts`, `src/ProjectMode.tsx`, `src/ProjectChat.tsx`, `src/projectBuildJob.ts`, tests, docs.
-- Package patch `127.34`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.35] - BEHAVIOUR: offline bootstrap + Project UI focus
-
-- Generated chess opened as local content:// / file:// but board was empty: app.js exported initGame without calling it; CSS used .square.white/.black while JS set .light/.dark (name-contracts PARTIAL).
-- Project chat still showed create-project form and project list under the composer.
-- Header New left Project Mode for Simple conversation.
-- Change (P127.35): standalone.ts auto-invokes common entry exports (initGame/init/main/...) after module load so offline index.html paints on open.
-- Coder prompt + compact shared contracts require offline local page, matching CSS class names, and self-start of app.js.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.36] - BUGFIX: Project chat crash + brief collapse; mobile game controls
-
-- planLocked was used without useState, causing ErrorBoundary on the brief card; Confirm did not collapse the plan on deploy 127.35.
-- Optimistic one-line collapse; workspace header removed; New stays in Project Mode; create/list only in Advanced.
-- Prompts require touch/on-screen controls and in-canvas draw coordinates (static_site.v8) after tractor/racer failures.
-- Scope: ProjectChat, ProjectMode, appBuilder prompts/standalone. Patch 127.36.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.37] - MAINTENANCE: history density rules in AGENTS.md
-
-- Assistants wrote patch history inconsistently (skip vs multi-page).
-- AGENTS §5 History density: append-only; new entries 1–5 sentences; bulk rewrite only with explicit Navigator approval.
-- Scope: AGENTS.md. Patch 127.37.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.38] - MAINTENANCE: uniform dense history (all entries kept)
-
-- Navigator rejected delete-style compression; every past patch entry is retained at the same density.
-- CHANGELOG and TECHNICAL_REPORT rebuilt so each patch is 1–5 sentences; AGENTS History density updated to that standard.
-- Scope: CHANGELOG.md, TECHNICAL_REPORT.md, AGENTS.md. Patch 127.38.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.39] - BEHAVIOUR: action games must not game-over on the first frame
-
-- Observed Skyline Aviator: Start Flight → immediate CRASHED with score 0 and distance 0 (spawn/collision on frame 1).
-- Coder prompt + action Plan.shared: safe spawn, ~1s collision grace after start, never game-over on the start frame (static_site.v9).
-- Scope: appBuilder/core-prompts.ts, core-cache.ts, stack-static-site.ts. Patch 127.39.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.40] - BEHAVIOUR: genre templates + mobile-first intent contract
-
-- Short requests are filled with a standard genre template (view, touch controls, consequences) instead of inventing heavy 3D.
-- Default device is phone/tablet: touch only; no keyboard, mouse, or desktop assumptions unless the user asks.
-- Intent prompt v2; complexity demoted from ambitious unless heavy tech is explicit; human brief shows see/control/happen blocks.
-- Scope: appBuilder/intent-brief.ts, core-prompts.ts, stack-static-site.ts, core-cache.ts. Patch 127.40.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.41] - BUGFIX: CI after genre-template intent (tests + lint:copy)
-
-- lint:copy: removed raw Cyrillic from intent-brief genre matchers (unicode escapes).
-- Tests: ambitious brief expects compact targetModules (3–5) and intent prompt v2; human-brief assert matches see/control sections.
-- Scope: appBuilder/intent-brief.ts, tests/project-builder-recovery.test.mjs, tests/project-mode-contract.test.mjs. Patch 127.41.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.42] - RELIABILITY: CodeQL workflow tolerates bundle CDN 504
-
-- CodeQL init failed with HTTP 504 downloading codeql-bundle (GitHub tool CDN), not product code.
-- Add advanced `.github/workflows/codeql.yml`: continue-on-error on job/init/analyze; weekly schedule; pin action v3; skip analyze when init fails.
-- Scope: `.github/workflows/codeql.yml`. Patch 127.42.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.43] - BEHAVIOUR: procedural visual quality in genre templates (step 1)
-
-- Strengthen standard templates: large high-contrast player/obstacles, phone HUD, canvas/CSS only (no image/audio files yet).
-- Coder prompt + action Plan.shared: procedural look rules; forbid CDN/binary assets by default (static_site.v11).
-- Fixed genre Unicode matchers for non-Latin short requests.
-- Scope: appBuilder/intent-brief.ts, core-prompts.ts, stack-static-site.ts, core-cache.ts. Patch 127.43.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.44] - BUGFIX: pin CodeQL workflow actions to full commit SHAs
-
-- Core CI failed governance-workflow-pins: codeql.yml used mutable actions/checkout@v4 and codeql-action@v3.
-- Pin checkout and codeql-action init/analyze to full SHAs; keep continue-on-error for CDN 504.
-- CodeQL "(dynamic)" jobs are Default setup — still subject to GitHub 504; disable Default if only Advanced is wanted.
-- Scope: .github/workflows/codeql.yml. Patch 127.44.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.6] - Project continuation
-
-- Added `POST /api/projects/:projectId/code/continue` for continuing work from an existing verified ZIP artifact.
-- Added bounded ZIP source extraction, project ownership checks, CRC validation, path traversal protection, and explicit rejection of binary assets not yet supported by the text-context continuation path.
-- Added continuation prompt construction and regression coverage.
-- Added `docs/PROJECT_CONTINUATION.md`.
-- Simple and Expert behavior is unchanged.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.7] - Project workspace artifact inventory
-
-- Added project-scoped inventory of all immutable artifact versions.
-- Added version-specific artifact downloads and artifact inspection endpoints.
-- Added Project Mode UI for historical version downloads, integrity status, and ZIP entry listings.
-- Added project-mode contract coverage.
-- Simple and Expert paths were not modified.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.8] - Project Mode recovery and acceptance
-
-- Stale build recovery now atomically leases eligible jobs with PostgreSQL row locks (`FOR UPDATE SKIP LOCKED`) and refreshes the heartbeat before a worker resumes them.
-- This prevents multiple BiForge replicas from concurrently resuming the same stale job.
-- Added focused tests for atomic lease SQL, returned job mapping, and the minimum lease age.
-- Preserved Project Mode-only scope; no Simple or Expert route, prompt, or UI implementation was changed.
-- Verification status: see `TECHNICAL_REPORT.md`; browser E2E and live multi-replica/database recovery remain `NOT_RUN`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.8a] - Docs layout CI fix
-
-- Removed three non-allowlisted prose files from `docs/` (`PROJECT_CONTINUATION.md`, `PROJECT_MODE_P127_8_ACCEPTANCE.md`, `PROJECT_MODE_RELIABILITY_PLAN.md`) and redirected references to canonical documents.
-- Fixes `docs-integrity` and `test:core` failures.
-- No runtime change.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [127.9] - Project Mode integration gates (reachability + completeness)
-
-- Added required static validators `reachability` and `completeness` for the `static_site` stack so SUCCESS cannot be claimed when generated files are orphaned or truncated. `reachability`: every non-exempt file must be reachable from an HTML entrypoint via `src`/`href` and relative ES imports;…
-- Planner/coder prompts tightened: simplest static architecture by default, no unrequested frameworks, entry HTML must link every deliverable asset, no truncated files (`PROMPT_VERSION` → `static_site.v5`, plan → `app_builder.plan.v4`).
-- User-facing SUCCESS notes state that runtime was not executed on BiForge.
-- Project Mode `appBuilder/` only; Simple and Expert untouched.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.1] - EXPERIMENT: ImmoFinder GR Phase 1 backend, UI and scheduler (EXP-IMMO-1)
-
-- Add flat `server/immofinder*.ts` (polite fetch, filters, verified extraction, dedupe, universal German draft), migration 020, `/api/immofinder/*`, home button + `/immofinder` workspace, Drive/Telegram delivery, 3-hourly cron workflow.
-- Fix CI regression from 128.1a: P127.11 test no longer hard-codes major 127.
-- Scope: server, src, migrations, config, workflow, tests/agents-contract. Patch 128.1.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.10] - EXPERIMENT: ImmoFinder quality gates, no translation, long background runs (EXP-IMMO-1)
-
-- Quality filters (saved in settings): max monthly rent CHF (default 2000), max listing age days (default 180), reject night/week/season prices, optional require price, reject seeker posts, optional require direct contact. Parsed price/date stored on the listing when found.
-- Russian translation removed from the model schema, UI, Telegram, email and Drive text. Listing text stays in the original language (usually German); UI copy stays English.
-- One search cycle is server-side, fire-and-forget (HTTP 202), wall-clock up to 30 minutes; AI extraction retries with 2/3/5/10 minute back-off when the model fails, while time remains. Closing the browser does not stop the run; schedule mode already runs via cron + secret.
-- Scope: server/immofinder{Core,Pipeline,Settings,Delivery}.ts, src/ImmoFinder{,Settings}.tsx, config/immofinder.json, package.json, package-lock.json. Patch 128.10.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.11] - EXPERIMENT: ImmoFinder stop search button (EXP-IMMO-1)
-
-- Stop search: `POST /api/immofinder/stop` cancels the active run; pipeline checks `shouldCancel` between items and returns early. UI shows **Stop search** while a run is in progress (header + main). Results already saved stay kept.
-- Scope: server/immofinder{Routes,Store,Pipeline}.ts, src/ImmoFinder.tsx, package.json, package-lock.json. Patch 128.11.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.12] - EXPERIMENT: Re-enrich contacts on saved listings (EXP-IMMO-1)
-
-- New action **Find contacts for saved**: `POST /api/immofinder/enrich-existing` runs public-source contact enrichment on up to 40 already saved listings that still lack phone and email (does not delete anything). UI button next to Clean up list.
-- Scope: server/immofinder{Routes,Store}.ts, src/ImmoFinder.tsx, package.json, package-lock.json. Patch 128.12.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.13] - EXPERIMENT: Always enrich listings without phone/email (EXP-IMMO-1)
-
-- Contact search selection is based only on missing direct phone **and** missing email (trim empty). `contact_status` no longer blocks enrichment. Applies to live pipeline keeps and to **Find contacts for saved** (all visible cards without phone/email, higher Serper budget for the batch pass).
-- Scope: server/immofinder{Store,Pipeline,Routes}.ts, package.json, package-lock.json. Patch 128.13.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.15] - EXPERIMENT: Contact search progress on screen (EXP-IMMO-1)
-
-- UI shows a live **Contact search in progress…** panel (checked/queued, found, current listing) while **Find contacts for saved** runs; polls `GET /api/immofinder/enrich-status` every 2s; final message when done. Button disabled during the job.
-- Scope: server/immofinderRoutes.ts, src/ImmoFinder.tsx, package.json, package-lock.json. Patch 128.15.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.16] - EXPERIMENT: Stronger Immofinder contact search queries (EXP-IMMO-1)
-
-- Stronger public contact enrichment: Swiss directory queries (`site:local.ch`, `site:search.ch`), more CH contact keywords, portal exclusions, up to 5 Serper queries per listing, candidate URLs ranked (directories / .ch / Impressum first), deeper extraction near Kontakt/Telefon windows, richer notes (`q:…`, `candidates_N`).
-- Scope: server/immofinderContactEnrichment.ts, package.json, package-lock.json. Patch 128.16.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.17] - EXPERIMENT: Immofinder schedule/cron diagnostic logs (EXP-IMMO-1)
-
-- Log every `POST /api/immofinder/run`: `immofinder_run_request` (schedule vs session, secret present/configured), `immofinder_schedule_tick` (mode, dailyAt, due, skipped, lastRealRunAt), accept/reject codes. New `GET /api/immofinder/schedule-status` for live due diagnosis. Cron workflow fails on unexpected HTTP so misconfigured secrets surface in Actions.
-- Scope: server/immofinderRoutes.ts, .github/workflows/immofinder-cron.yml, package.json, package-lock.json. Patch 128.17.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.18] - EXPERIMENT: Immofinder cron passes the global /api auth gate (EXP-IMMO-1)
-
-- Scheduled `POST /api/immofinder/run` got 401 from the global session gate in server.ts before its secret was checked, so no scheduled search ever started. The gate now lets exactly that call (POST, that path, `X-Immofinder-Secret` present) through; the secret is still verified by the ImmoFinder middleware.
-- Scope: server.ts, server/immofinderRoutes.ts, tests/agents-contract.test.mjs, package.json, package-lock.json. Patch 128.18.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.19] - ImmoFinder search recall: catalogues beyond first N, aliases, filters (EXP-IMMO-1)
-
-- Catalogues no longer slice to maxDetailPages before the seen check, so later runs reach links beyond the first 60/80. Soft quality rejects recheck after 1 day (hard rejects keep full TTL). Phase-2 sources run after phase 1. Municipality aliases (St. Peter, Seewis, …), rooms ("3 1/2", "Zimmer: 3"), seeker/list/price detectors tightened; monthly rent cap applies only to explicit monthly prices. Final FUNNEL progress line.
-- Scope: server/immofinderCore.ts, server/immofinderPipeline.ts, server/immofinderStore.ts, server/immofinderSettings.ts, config/immofinder.json, package.json, package-lock.json, CHANGELOG.md, TECHNICAL_REPORT.md. Patch 128.19.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.1a] - MAINTENANCE: ImmoFinder GR module — documentation and preparation
-
-- Owner-approved ImmoFinder GR (private short-term-rental owners in Graubünden → long-term lease drafts) is specified; cycle C128 starts.
-- Add spec/roadmap/architecture/API/data/security/decision/experiment entries and `config/immofinder.json` (whitelist, stop-list, sources); no runtime code.
-- Scope: docs, config, version metadata. Patch 128.1a.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.2] - EXPERIMENT: ImmoFinder source quality, Drive fix, run transparency (EXP-IMMO-1)
-
-- HappyHoliday: one index page per whitelist commune, only Graubünden object URLs, footer and "other listings" text cut, "von privat" title kept as a private-owner signal.
-- An LLM "agency" flag now counts only when its quote names a business form; platform address text no longer rejects listings.
-- New cache `immofinder_seen` (migration 021): rejected pages are not sent to the model again for 7 days (cost control).
-- Drive export writes a native Google Sheet and Doc (service accounts have no quota for ordinary files; 403 in 128.1).
-- UI lists every page examined in the last run with its decision and reason. New source ferienhausmiete.de; traum-ferienwohnungen.ch moved to phase 2.
-- Scope: config, migration, server/immofinder*.ts, src/ImmoFinder.tsx, tests/agents-contract. Patch 128.2.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.20] - ImmoFinder dual-wave search: priority 10 min then extended (EXP-IMMO-1)
-
-- Priority wave (~10 min): ferienhausmiete + happyholiday commune pages only; early URL geo-filter skips out-of-zone places before fetch/LLM; mid-wave delivery to Drive/email/Telegram. Extended wave: web search + low-priority sources with remaining time up to 30 min, second delivery. Removed graubuenden/traum/appa catalogues that burned budget on non-listings.
-- Scope: server/immofinder{Core,Pipeline,Routes,Settings}.ts, config/immofinder.json, package.json, package-lock.json, CHANGELOG.md, TECHNICAL_REPORT.md. Patch 128.20.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.21.1] - Fix ImmoFinder tests + search-first priority (EXP-IMMO-2)
-
-- Fix full-mode double-run of the same discovery queries (search_queries inflated); restore progress text `Searching:`. Priority wave runs web search first (highest in-zone private yield), then phase-1 catalogues. agents-contract P128.2 expects 1 city index page under city-first. package patch 128.21.
-- Scope: server/immofinderPipeline.ts, tests/agents-contract.test.mjs, package.json, CHANGELOG.md, TECHNICAL_REPORT.md.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.21.3] - Search early-stop too aggressive; rank in-zone SERP first
-
-- Search consecutive non-keep stop raised 12→48 (catalogues stay ~14). pickItems ranks whitelist-commune hits before unknown/outside so good private ads are not cut by an early bad streak. Addresses Stage-1 run with 0 new and source_early_stop on web search.
-- Scope: server/immofinderDiscovery.ts, server/immofinderPipeline.ts, CHANGELOG.md, TECHNICAL_REPORT.md.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.21.4] - Listing cards + lint:copy CI
-
-- CI red was lint:copy only (ImmoFinder Stage-1 help >24 words); shortened. Cards (UI, Drive sheet, Docs, email/Telegram): first line place · price · rooms · contacts; then short object text; then direct object link (flags list/group URLs).
-- Scope: src/ImmoFinder.tsx, server/immofinderDelivery.ts, CHANGELOG.md, TECHNICAL_REPORT.md.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.21] - ImmoFinder priority stages, early geo, contact quality (EXP-IMMO-2)
-
-- Wave modes: priority | extended | full (API `wave`, UI Stage 1 / Stage 2 / Full). Priority (~10 min) runs phase-1 catalogues then a capped web-search slice so valuable private hits arrive early; extended continues search + phase≥2. Per-source stats + consecutive-bad early-stop. Early geo: URL + title/snippet + post-fetch text before LLM. Plausible Swiss phone/email filters drop placeholders (+41000000000, random locals).
-- Scope: server/immofinderCore.ts, server/immofinderPipeline.ts, server/immofinderRoutes.ts, src/ImmoFinder.tsx, tests/immofinder-quality.test.mjs, docs/EXPERIMENTS.md, CHANGELOG.md, TECHNICAL_REPORT.md. Patch 128.21.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.3] - EXPERIMENT: ImmoFinder web-search discovery per commune (EXP-IMMO-1)
-
-- New stage after catalogue sources: Serper (Google, CH/de) queries per whitelist commune, 5 communes per run in rotation (all 44 covered in ~9 runs), 4 query templates incl. private-owner wording and Facebook.
-- Hits from any site are examined with the same pipeline (fetched owner/personal pages, verified quotes, filters). Facebook, Instagram, Airbnb, Booking, Vrbo, Homegate, ImmoScout24, Comparis, Anibis, Tutti, Tripadvisor are never fetched: only the search snippet is used (`snippet_only`). A page that cannot be fetched (robots, 403) falls back to its snippet.
-- Agency hosts and generic sites are skipped; per-run page cap 40; run summary shows queries and snippet-only count; cost estimate includes searches.
-- Cumulative patch: contains all files of 128.1a, 128.1, 128.2 and 128.3 relative to base 127.44.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.4] - EXPERIMENT: ImmoFinder live progress and clearer screen (EXP-IMMO-1)
-
-- The server stores live progress of a running search (migration 022): step, current page or query, counters and the last 14 log lines; the screen polls it every 2 seconds.
-- Screen: one big "New search" button; while running a live panel with spinner, step "1 of 3 / 2 of 3 / 3 of 3", elapsed time, progress bar, counters and a scrolling log of what is being read, rejected or matched; after a run a plain-language summary instead of raw counters; listing cards with chips, "Open listing", "Copy German letter".
-- A search started elsewhere (cron or another tab) is shown as running when the page is opened.
-- Scope: migration 022, server/immofinder{Pipeline,Store,Routes}.ts, src/ImmoFinder.tsx, tests/agents-contract. Patch 128.4.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.5] - EXPERIMENT: ImmoFinder settings in the app (EXP-IMMO-1)
-
-- Settings panel on the ImmoFinder page: automatic search (manual only / every 3, 6, 12 hours / daily at a chosen Swiss time), delivery channels (Telegram, email, Google Drive, any combination; test buttons; "message me when nothing new"), search scope (minimum rooms, sources on/off, communes), AI cost guard (pages analysed per search).
-- Settings are stored in Postgres (migration 023). GitHub Actions now ticks hourly; the server decides from the saved settings whether a search is due (default: manual only).
-- Email through the Resend HTTP API (`RESEND_API_KEY`, optional `IMMOFINDER_EMAIL_FROM`).
-- Routes: `GET/PUT /api/immofinder/settings`, `POST /api/immofinder/settings/test`.
-- Scope: migration 023, server/immofinder{Settings,Store,Delivery,Routes,Pipeline}.ts, src/ImmoFinderSettings.tsx, workflow, tests/agents-contract. Patch 128.5.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.6] - EXPERIMENT: ImmoFinder header menu, Drive fix, email content mode, found date (EXP-IMMO-1)
-
-- ImmoFinder now has the standard top bar (commit badge, mode menu, "New search"); the mode menu shows "ImmoFinder" and leads to Simple, Expert, Project or the agent selection.
-- Drive: Google rejects every file creation by a service account (HTTP 403 "Service Accounts do not have storage quota", also for native Sheets/Docs). The export now only refreshes a Google Sheet "ImmoFinder listings" and a Google Doc "ImmoFinder drafts" that the owner creates once in the folder (Sheets and Docs APIs). Folder ID: Settings field, then `IMMOFINDER_DRIVE_FOLDER_ID`, then `config/immofinder.json` default. "Check Drive" button and the service account address shown in Settings.
-- Email: choice "only new results" or "all results so far (newest first)". Every result in email, Telegram, Sheet, Doc and the app shows the date and time found (Swiss time).
-- Scope: server/immofinder{Delivery,Routes,Settings}.ts, src/ImmoFinder{,Settings}.tsx, src/ModeMenu.tsx, config, tests/agents-contract. Patch 128.6.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.7] - EXPERIMENT: ImmoFinder sheet layout, header menu, contrast, result quality (EXP-IMMO-1)
-
-- Sheet: one column, one cell per object (name, commune, rooms, status, found date, contact, link, photos, RU and DE description); no letter drafts (they stay in the Doc "ImmoFinder drafts"); wrapped text, wide column, bold header.
-- ImmoFinder header has a More menu with "All Logs" (same item as Project mode), so logs can be downloaded without leaving the module.
-- Buttons: new `.immo-btn` style (white on dark blue, forced over the global `button:disabled` rule that made the text unreadable) for New search, Save settings, Open listing.
-- Result quality, from the owner's 24-row export: search/list pages (immoscout, homegate, airbnb, cozycozy, homematch), wanted ads ("Suche ..."), hotels and guesthouses are rejected before saving (reasons `list_or_search_page`, `wanted_ad`, `hotel_or_guesthouse`); a kept result whose link is a group or generic page gets the chip "link opens a search or group page".
-- Log noise: UI polling used 60% of the log lines; while a search runs only the small status call is polled (every 2.5 s), the list reloads once at the end, and successful polling requests are not logged.
-- Scope: server/immofinder{Core,Pipeline,Delivery}.ts, server/projectDiagnostics.ts, src/ImmoFinder{,Settings}.tsx, tests/agents-contract. Patch 128.7.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [128.9] - EXPERIMENT: ImmoFinder public-source contact enrichment (EXP-IMMO-1)
-
-- After a listing is already kept, if it still has no direct phone/email, an optional enrichment stage runs secondary Serper queries (property name + commune + verified owner name) and, when a reverse-image provider is supplied, public reverse-image lookups on listing photos. Candidate public pages are fetched with the existing polite fetcher; contacts are taken only from page text / tel: / mailto: (never invented).
-- Listings without contacts are still stored and remain visible; enrichment failure never drops a listing. Feature is on by default via `config/immofinder.json` → `contactEnrichment.enabled: true` (budget: 25 extra searches and 8 reverse-image calls per run).
-- New module `server/immofinderContactEnrichment.ts`; small hooks in Core (config type), Pipeline (post-keep enrichment + `counts.enriched`), config. No new environment variables; reuses `SERPER_API_KEY`. Reverse image is best-effort and skipped when no provider is passed.
-- Scope: server/immofinderContactEnrichment.ts (new), server/immofinder{Core,Pipeline}.ts, config/immofinder.json. Patch 128.9.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.0] - C129 Quality Search — commune carousel
-
-- Phase shift: searcher construction closed; quality programme opens (carousel profile, 2 communes/tick, Serper+LLM extract, catalogues skipped on carousel).
-- Settings `profile` carousel|burst, `carouselCommunesPerRun`; UI + main-screen Carousel tick; docs/C129_QUALITY_SEARCH.md + EXP-IMMO-3.
-- Version 129 / patch 129.0.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.1] - CI patch format + reject seeker/aggregator junk
-
-- package.patch format `129.1` (P127.11 regex). Stronger seeker detection (Suche/Wer hat/zu mieten); Nestoria-style list URLs rejected; skipHosts nestoria/immowelt.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.10] - CI green + Serper HTTP 400
-
-- Serper: clamp `num` to 1..10 (API returns 400 above 10); skip empty queries; resultsPerQuery back to 10.
-- discovery buildQueries: default families only from non-empty query lists (portalQueries empty → no site: noise in tests).
-- Settings: if only `search: false` is sent, swiss-portals stays off (discovery disabled).
-- Restore phase-3 catalogue sources (ferienhausmiete / happyholiday) for contracts; UI still only search + swiss-portals.
-- DEFAULT_QUALITY.requirePrice false; product still requirePrice via config.quality + settings default true.
-- agents-contract fixtures: monthly CHF on keep pages; package-lock patch synced to 129.10.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.12] - Drive: update Sheet even if Doc is missing
-
-- exportDrive no longer fails closed when only one of Sheet/Doc is in the folder: writes the file that exists and reports the missing one in status.
-- checkDrive returns partial when only Sheet or only Doc is found.
-- Does not create files (service accounts still cannot create in personal My Drive).
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.13] - Carousel: no query-count budget; Serper time pacing
-
-- Carousel runs every private + portal template for its commune slice (finishAll); no maxQueries=12 cap.
-- Wave deadline for carousel = full runMaxDurationMs (not 10 min priority cap).
-- Serper paced by serperMinIntervalMs (default 1.5s) and serperMaxPerMinute (default 40); back-off on 400/429.
-- Discovery templates interleaved (private/portal) so site: portals are not always after a long private queue.
-- Priority/full Stage 1 still uses query slices; extended continues via discoveryQueryOffset.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.14] - Drive status "exported" when Sheet+Doc both OK
-
-- exportDrive: clean dual write returns status `exported` (not `exported (sheet: updated; doc: updated)`); notes only for missing file or plain-text fallback (P128.6).
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.15] - Groups, per-source toggles, two search buttons, finish-all
-
-- CI: checkDrive again reports `missing in the folder: … ImmoFinder drafts` when Doc is absent (P128.6).
-- Municipality groups: two fixed sets of 22 (Group 1 Rhine/Chur, Group 2 Prättigau/Surselva/south); Settings checkboxes control which groups run.
-- Sources: individual checkboxes for web search + each of 13 Swiss portals; applySettings filters portalQueries by host.
-- UI: only Carousel and Full search buttons; both discovery modes run finishAll (no query-count cap); full uses full run deadline.
-- runMaxDurationMs 45 min; Serper pacing unchanged.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.16] - Group chips, carousel commune title, stronger price parse
-
-- Typecheck: `municipalityGroups` on Settings client type S.
-- Group checkboxes rewrite `communes` and dim chips outside the selected group(s).
-- Carousel live title lists the communes in this tick (`Carousel: Flims, Trin — …`).
-- parsePrice: bare `1510.-`, spaced thousands, Fr-first, JSON-LD price, Miete-without-CHF; wider context; month assumption in long-term band near rent words.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.17] - Carousel commune names in step title
-
-- ProgressEvent.communes carried through saveProgress into the live UI.
-- Step title becomes `Step 2 of 3 · Searching the web by commune: Praden, Tschiertschen` for the active carousel slice (not only in the log lines).
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.2] - Price quote on cards + regex + diagnostics
-
-- C: parsePrice accepts `2850.- CHF` and `ab CHF 1'790`.
-- F: formatPriceLine / UI show raw price quote when monthly CHF missing.
-- A: `immofinder_price_diag` console log when price missing or price_* reject (snippet around CHF/Miete).
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.20] - Recheck list; safer price years; hide junk on recheck
-
-- Single **Recheck list** button replaces Find contacts / Clean up / Delete all & reset.
-- `POST /api/immofinder/recheck` re-applies current filters on saved rows (list/seeker/geo/agency/rooms) and re-parses prices from stored text without external LLM/search.
-- parsePrice: do not treat calendar years 2020–2035 next to ab/per/verfügbar as rent; prefer full amounts (1'300 over 300).
-- LIST_URL_MORE: preise.html, /liste, booking hotel, gruppenhaus, _join_.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.22] - Recheck 500 fix (price in raw); lint:copy
-
-- recheckStored no longer SELECTs missing rent_monthly_chf/pricing_unit columns; updates `raw.price` instead.
-- Recheck API returns the real error detail on failure.
-- Shortened hidden-list copy for lint:copy (≤24 words).
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.23] - Show menu current/hidden/all; publication date on cards
-
-- Show menu on the ImmoFinder screen has three items: **current** (default, hidden rows excluded), **hidden**, **all** (`GET /api/immofinder/listings?scope=all`); status filters removed from the menu.
-- Cards (screen, Drive Sheet/Doc, email/Telegram) show "published dd.mm.yyyy" before "found" when the page states it; `pageMeta` reads meta/JSON-LD `datePublished`/`datePosted` first, text dates stay as fallback.
-- USER_VALUE; live Drive/email/portal run NOT_RUN.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.23a] - Recheck CI repair and diagnostics integration
-
-- Export detailed publication-date parsing and privacy-filtered date snippets; add recheck contracts to the existing agents category suite.
-- Integrate recheck list, completeness diagnostics, graph and experiment/history records.
-- BUGFIX; live listing quality NOT_RUN.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.24] - Source publish date on cards; stronger date parse
-
-- Cards, Sheet/Doc, email/Telegram show only the source publication date (`published dd.mm.yyyy`); search/discovery time is no longer rendered.
-- Stronger `pageMeta` / `parseListedAt`: more meta/JSON-LD keys, Facebook utime, labelled DE/FR/IT/EN dates, relative phrases; date text window 12k chars.
-- Recheck uses the same parser so a later Recheck list can fill missing `raw.listed_at`.
-- BUGFIX + USER_VALUE; live portal recheck quality NOT_RUN until deploy + Recheck list.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.25] - Hide unavailable listings; CI for published-only dates
-
-- Detect portal offline phrases ("nicht verfügbar" / "no longer available") at ingest and on Recheck list; hide with reason `listing_unavailable`.
-- Recheck persists hide via `updateListingContacts`; fetch uses Cache-Control no-cache.
-- Contract tests expect publication date only (no search "Found" line); package-lock patch synced to 129.25.
-- BUGFIX; live recheck quality still depends on portals returning HTML (Facebook often blocked).
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.26] - Persist listing publish date on update; use LLM date quote
-
-- Root cause: upsert on existing canonical_key never wrote `raw.listed_at` (only touch URLs/contacts), so dates found on a later pass were discarded.
-- Root cause: LLM schema asked for `listed_at_quote` but extract() ignored it.
-- Fix: merge `raw` (listed_at, price) on upsert update; pass listed_at_quote into parseListedAt; prompt explicitly for publication date phrases.
-- BUGFIX; existing rows still need Recheck list or a new search pass to fill dates.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.28] - Delete button on cards; remove letter and status UI
-
-- Red **Удалить** on each card (right, opposite Open post/listing) hard-deletes the row from `immofinder_listings`.
-- Removed **Copy German letter** and **Status** control from the card footer.
-- Sheet/Doc no longer show Status; contracts updated.
-- USER_VALUE + BUGFIX layout.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.28a] - CI: English Delete label; no Status in email text contract
-
-- lint:copy forbids Cyrillic in src — button/confirm use English "Delete".
-- Contract no longer expects Status: CONTACTED in formatListingsText (status UI removed).
-- BUGFIX CI only.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.3] - Price period always explicit on cards
-
-- formatPriceLine / UI: CHF amount + per night|week|month|season; never show night rate as bare monthly.
-- Quote without period word gets `(per …)` or `(period unclear)`.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.30] - ImmoFinder evidence-first credibility gate
-
-- Architecture: English section **ImmoFinder search result quality** (evidence-first product contract).
-- `buildEvidenceText`, `credibilityRejectReason`, `priceFromEvidence`, platform-contact strip in `immofinderCore.ts`.
-- Pipeline: store `raw.evidence_text` / `evidence_kind`; reject seeker/sale/holiday/rooms/municipality conflicts before keep; prefer evidence for price and description.
-- Recheck filters apply the same credibility gate; card `about` prefers evidence excerpt.
-- USER_VALUE; fewer collage cards, more honest drops.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.32] - Fix missing evidence-first imports in pipeline
-
-- `immofinderPipeline.ts` now imports `buildEvidenceText`, `credibilityRejectReason`, `priceFromEvidence`, `isPlatformOrJunkContact`, `EvidenceKind` (runtime/TS break from 129.30 body without imports).
-- Includes 129.31 evidence export surfaces (card model, Drive Doc/Sheet, screen).
-- BUGFIX CI/Render.
-- Contract P129.7 allows longer about (evidence excerpt up to 360).
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.36] - No duplicate Source text in cards / Drive exports
-
-- `immoEvidenceBlock` omits source text when it is the same (or near-duplicate) of the card about line.
-- Real `evidence_screenshot_url` still appears as Source capture.
-- Screen UI uses the same redundancy check.
-- USER_VALUE; stops filling Doc/Sheet with repeated snippet text.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.37] - Product precision gate + quality diagnostics
-
-- Hide unavailable (DE/EN Flatfox), for_sale even with rent collage, weak Facebook photo.php, stricter rooms/municipality conflicts.
-- Broader platform/junk contacts (betterhomes, be-homes, einwohnerkontrolle, *.ai business…).
-- Evidence: strip portal footer chrome (Flatfox About us / Imprint / ©) before store/export.
-- Discovery: rank Homegate/Tutti/Flatfox ahead of Facebook snippet-only; bury photo.php.
-- Soft-seen expanded so credibility rejects can be re-tried on later runs.
-- Logs: `immofinder_hide` one line per reject; `immofinder_product_quality_summary` with credibility_denies, evidence_kind, credible_kept.
-- USER_VALUE.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.38] - CI: formatHideLog import; discovery order test; TECHNICAL_REPORT 129.27–129.38
-
-- Import `formatHideLog` in pipeline (typecheck/build/Render).
-- P128.3 expects owner microsite before Facebook after portal-first ranking.
-- TECHNICAL_REPORT.md: session work from P129.27 through P129.38 (after last required P129.26).
-- BUGFIX + DOCS.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.39] - UI: remove offer-type tabs; Serper 400 diagnostics
-
-- Remove Direct offers / Holiday owners (and All) chips; toolbar is Hidden / Recheck filters / Recheck list.
-- Serper: sanitize/truncate query; include response body snippet on HTTP 400; longer failure text in UI log.
-- Full search kept=0 was driven by Serper HTTP 400 on all discovery queries + happyholiday catalogue correctly rejected as tourism.
-- USER_VALUE / BUGFIX.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.4] - Built-in hourly ImmoFinder schedule
-
-- Default schedule: every 1 hour (not manual). In-process tick every ~10 min starts carousel when due — no external cron required.
-- External X-Immofinder-Secret cron remains optional.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.40] - User-facing waves: Carousel vs Full only
-
-- Email/Telegram subjects no longer say "Priority (first 10 min)" / "Extended".
-- Labels: **Carousel** (scheduled/hourly commune slice) and **Full search** (all selected communes from settings).
-- Progress log lines match the same product language.
-- Search rules still come from current settings for both modes.
-- USER_VALUE.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.41] - CI waveMode types; product modes carousel|full only
-
-- Fix TS2367 carousel comparison inside extended/full-only branch.
-- Settings/routes: defaultWave is carousel | full (legacy priority→carousel, extended→full).
-- UI start() accepts only carousel | full.
-- BUGFIX + product cleanup of outdated priority/extended product language.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.41a] - CI/Render green: legacy priority wave types
-
-- Fix TS2367/TS2345/TS2322 in `server/immofinderRoutes.ts`: legacy `priority` only via string cast, normalized to carousel; `deliverWave` accepts the pipeline wave union.
-- BUGFIX; no behaviour change.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — P0 — [129.42] - ImmoFinder P0 discovery + diagnostics
-
-- Weekly Serper freshness (`tbs=qdr:w`) with unfiltered fallback; private queries now include current move-in language and avoid the generic FB-group template.
-- Process search results every five queries; do not persist insufficient-evidence rejects in `immofinder_seen`; soft seen TTL is 6h.
-- Default carousel: 4 communes. Default checked discovery sources: private search, Tutti, Flatfox, Homegate.
-- Add before/after DB snapshots (listing/seen counts, latency, pool state) to ImmoFinder application diagnostics.
-- BUGFIX / RELIABILITY; live search/DB/user-value verification NOT_RUN.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.5] - Internal schedule off under node:test
-
-- Skip in-process ImmoFinder hourly timer when NODE_TEST_CONTEXT / NODE_ENV=test / IMMOFINDER_DISABLE_INTERNAL_SCHEDULE=1 (fixes agents-contract 60s timeout).
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.6] - Conservative junk rejects only
-
-- Hard-drop non-specific Facebook (_join_, group root); keep /posts/ and marketplace.
-- Reject realadvisor average/list URLs and «mittlere Mietpreis» titles.
-- Reject clear foreign DE region markers (Sauerland/Eslohe) and rooms >= 12 (group houses).
-- Does not tighten price/unit/contact rules that feed good long-term FB hits.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.7] - Drive Sheet/Doc match the screen; no letters in exports
-
-- Sheet and Doc now show the same card as the app (src/immoCard.ts): headline, text, link + list warning, found time, Open button, Photo 1-3, status, dark colours; same rows in the same order as the screen.
-- Doc no longer contains letter drafts; screen no longer has "Read the German letter" (Copy German letter stays).
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.8] - Quality search: price parse, Nachmieter, discovery
-
-- parsePrice: normalize curly quotes (1’570) and thin spaces; detect month from inkl. NK / per month / wider context window.
-- isSeekerPost: "Nachmieter gesucht" is an offer in CH (successor tenant), not a seeker reject.
-- discovery: more long-term private / Facebook / Anibis-Tutti / Nachmieter queries; resultsPerQuery 15; broader skipHosts (booking, cozycozy, realadvisor, airbnb, …).
-- stopAgencies: Booking, Airbnb, Vrbo, Cozycozy, HomeToGo, Fewo-Direkt.
-- search consecutive early-stop 48 → 64; allCommunes prefers long-term templates.
-- contactEnrichment budget slightly higher (35 searches / 10 reverse-image).
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — [129.9] - Swiss portals (private + price only) + Sources cleanup
-
-- Sources: Homegate, ImmoScout24, Flatfox, Newhome, Tutti, Anibis, Petitesannonces, Immobilier, Acheter-Louer, Immostreet, Home, iCasa, Urbanhome via site: discovery (portalQueries).
-- Quality: requirePrice + rejectNonMonthly default on; looksLikeAgencyListing drops AG/GmbH/Makler unless "von privat".
-- Settings Sources panel: only "Web search (Facebook & private)" and "Swiss portals …"; removed Ferienhausmiete / HappyHoliday / Other catalogue.
-- Holiday catalogues removed from active config.sources (discovery-only pipeline).
-- Portal hosts are fetched (not snippet-only) so monthly rent and contact can be extracted.
-- Cumulative with 129.8: curly-quote price parse, Nachmieter = offer, higher search early-stop.
+Полная история работ, восстановленная из действующих файлов и распакованного архива `docs/LOG/`. Записи упорядочены по дате; при отсутствии точного дня порядок восстановлен по нумерации патчей и помечен как ориентировочный. Самостоятельные изменения, эксперименты, откаты и исправления сохранены; дублирующиеся копии сведены к одной записи.
 
 ## 2026-10 (день не указан; порядок восстановлен по версии) — [historical] - Session governance and documentation consolidation
 
 - Retained marker for docs-integrity: Session governance and documentation consolidation.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — 123.21 — CI regression repair
-
-- Replaced the P123.18 hard-coded patch assertion with a cycle-123 patch-format contract.
-- Restored the explicit recommendation exception and explicit-assumptions wording required by the Expert prompt contract.
-- Clarified universal retrieved-evidence handling for weather observations and suppression of user-facing source URLs.
-- Retained P123.20 assistant-paste splitting and workflow artifact changes.
 
 ## 2026-10 (день не указан; порядок восстановлен по версии) — 123.22
 
 - Restored the complete prompt snapshot matrix in the primary CI handoff.
 - Reduced CI handoffs to failures, timeouts, blocked/not-run states and concise next actions; positive check output and successful-stage logs are omitted.
 - Curated the diagnostic ZIP to retain authoritative reports, structured evidence, prompt diagnostics and failed-check logs only.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — 123.23
-
-- Updated the Expert step-prefix golden hash to the observed CI value from P123.22; no prompt text was changed by this repair.
-- Corrected contextual weather follow-up normalization for Russian prefatory wording and fixed newline splitting of prior user turns.
-- Aligned the compact-artifact contract test with the failure-first policy: successful-stage logs are excluded while structured results and failed logs remain retained.
 
 ## 2026-10 (день не указан; порядок восстановлен по версии) — Diagnostic Infrastructure — Follow-up Validation
 
@@ -761,15 +52,23 @@
 - No runtime source, configuration, migrations or tests modified.
 - Implementation awaits Navigator approval and Phase 0 baseline audit.
 
-## 2026-10 (день не указан; порядок восстановлен по версии) — PI-02
+## 2026-10 (день не указан; порядок восстановлен по версии) — P0 — ImmoFinder P0 discovery + diagnostics
 
-- PI-02 (TZ-INSTRUCTIONS-01 P2): server-side intent flags (`userForbadeQuestions`, `userAskedApproximate`, `userAskedSearch`, `userCriticizedEvasion`) adjust Simple Mode post-processing — `askAllowed`, soft quality-audit / retry text, and `meta.search_expected`. No new model JSON fields. Version label `PI-02`.
+- Weekly Serper freshness (`tbs=qdr:w`) with unfiltered fallback; private queries now include current move-in language and avoid the generic FB-group template.
+- Process search results every five queries; do not persist insufficient-evidence rejects in `immofinder_seen`; soft seen TTL is 6h.
+- Default carousel: 4 communes. Default checked discovery sources: private search, Tutti, Flatfox, Homegate.
+- Add before/after DB snapshots (listing/seen counts, latency, pool state) to ImmoFinder application diagnostics.
+- BUGFIX / RELIABILITY; live search/DB/user-value verification NOT_RUN.
 
 ## 2026-10 (день не указан; порядок восстановлен по версии) — Session governance and documentation consolidation
 
 - AGENTS.md, ROADMAP, TECHNICAL_REPORT, CHANGELOG remain single source of truth; append-only history.
 
-## 2026-10-10 — Unreleased
+## 2026-10 (день не указан; порядок восстановлен по версии) — P2 — PI-02
+
+- PI-02 (TZ-INSTRUCTIONS-01 P2): server-side intent flags (`userForbadeQuestions`, `userAskedApproximate`, `userAskedSearch`, `userCriticizedEvasion`) adjust Simple Mode post-processing — `askAllowed`, soft quality-audit / retry text, and `meta.search_expected`. No new model JSON fields. Version label `PI-02`.
+
+## 2026-10-10 — P19 — Unreleased
 
 - P19: BX-21.b. `model_patch` executor (gated by CODE_EXECUTOR=model_patch): structured patch schema, validateModelPatch (protected paths, size, allowed_paths), createModelPatchExecutor; ADR-10 remains interim. Repository: ARCHIVE/ (historical SPECs and reports) and CONCEPTS/ (future drafts); AGENTS.md and START_HERE updated. Packer: `scripts/pack-simple.mjs` replaces the previous patch:pack path (timeout-safe, no hanging children). Simple Mode unchanged.
 
@@ -810,22 +109,7 @@
 - Added P15 static acceptance checks and truthful report/ADR-10 pending record.
 - Live G2/E-01 remain unverified; no `model_patch` execution or deployment approval is implied.
 
-## 2026-10-12 — P16 — GitHub integration foundation
-
-- Added least-privilege GitHub App connection verification and signed webhook ingress for `pull_request` / `check_run` events. Event processing and Code Delivery remain disabled pending owner decisions.
-
-- Model pool: removed deprecated aliases gemini-3.7-flash and gemini-3.5-flash (routed by Google to 3.8 / 3.6). A quota error from one model no longer aborts the whole request: the model is parked for 30 min (`llm_quota` log) and the next one is tried; `GEMINI_QUOTA` is returned only when every model is out of quota. Defaults: LLM_CALL_TIMEOUT_MS 25000, LLM_TOTAL_DEADLINE_MS 70000.
-
-- Documents (12 October 2026): TZ section 16.7 added (step-by-step plan to G4: stages A-F, owner and agent roles, PASS criteria, branch on E-01, recommended Railway Variables, after-G4 work); 16.4.1 and 16.4.2.a brought to the actual state (P01-P24 done); `docs/NEXT.md`, `docs/CURRENT_STATE.md`, `docs/START_HERE.md`, `AGENTS.md`, `DEPLOY_RAILWAY.md`, `docs/REPO_MAP.md` updated. No program code changed.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — P17 — Gate Engine and CI evidence (BX-20)
-
-- Gate Engine (`server/gateEngine.ts`, `server/gateService.ts`, migration 009: `gate_evidence`, `gate_waivers`, `task_heads`). PASS only from registered evidence bound to the head commit; model statements rejected; evidence of another commit or invalidated evidence is ignored; a new head SHA invalidates earlier evidence; changes under `tests/acceptance/**` are FAIL, an unreadable diff is BLOCKED; WAIVED only by a human with a reason, audited; Release Candidate is derived and has a manifest.
-- `/api/webhooks/github` now registers evidence for `check_run` and `pull_request` events of `biforge/<task_id>` branches (typed fields only, idempotent); invalid signatures still 401. Routes `GET /api/projects/:projectId/tasks/:taskId/gates` and `POST .../gates/:gate/waive`.
-- P16 completion: read of PRs, PR files and check runs; Task Package commit helper limited to `biforge/<task_id>` and Task Package paths, off unless writes are enabled, no merge operation.
-- Fix: `connectors.yaml` github block (literal `\n`) and `github` row in `docs/CONNECTIONS.md`; `docs/CURRENT_STATE.md` rebuilt (the archive copy held a script); `docs/REPO_MAP.md` rows separated.
-
-## 2026-10-12 — v15a — 2026-10-12
+## 2026-10-12 — P15A — 2026-10-12
 
 - **P15a (BX-27.a):** provider connection and quota monitoring (Appendix G S1–S2). Migration `014_provider_snapshots`, pure evaluators, CLI `monitor:connections`, weekly GitHub Actions workflow, ADR-11.
 - Instruction track **PI-01 / PI-02 / PI-03final** recorded as complete in CURRENT_STATE.
@@ -841,14 +125,37 @@ Format: newest first. Behavior changes must update tests and this file in the sa
 - P20b: Task PASS blocked unless gates Release Candidate is PASS/WAIVED when a code head exists; `POST .../gates/:gate/approve` for requirements/spec/review.
 - P20: brief_writer package drafts; human package approval; Test Integrity package baseline; optional commit of approved package to `biforge/<task_id>` (writes gated). Product version 20.
 
-## 2026-10-12 — v23 — 2026-10-12
+## 2026-10-12 — P16 — GitHub integration foundation
+
+- Added least-privilege GitHub App connection verification and signed webhook ingress for `pull_request` / `check_run` events. Event processing and Code Delivery remain disabled pending owner decisions.
+
+- Model pool: removed deprecated aliases gemini-3.7-flash and gemini-3.5-flash (routed by Google to 3.8 / 3.6). A quota error from one model no longer aborts the whole request: the model is parked for 30 min (`llm_quota` log) and the next one is tried; `GEMINI_QUOTA` is returned only when every model is out of quota. Defaults: LLM_CALL_TIMEOUT_MS 25000, LLM_TOTAL_DEADLINE_MS 70000.
+
+- Documents (12 October 2026): TZ section 16.7 added (step-by-step plan to G4: stages A-F, owner and agent roles, PASS criteria, branch on E-01, recommended Railway Variables, after-G4 work); 16.4.1 and 16.4.2.a brought to the actual state (P01-P24 done); `docs/NEXT.md`, `docs/CURRENT_STATE.md`, `docs/START_HERE.md`, `AGENTS.md`, `DEPLOY_RAILWAY.md`, `docs/REPO_MAP.md` updated. No program code changed.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P17 — Gate Engine and CI evidence (BX-20)
+
+- Gate Engine (`server/gateEngine.ts`, `server/gateService.ts`, migration 009: `gate_evidence`, `gate_waivers`, `task_heads`). PASS only from registered evidence bound to the head commit; model statements rejected; evidence of another commit or invalidated evidence is ignored; a new head SHA invalidates earlier evidence; changes under `tests/acceptance/**` are FAIL, an unreadable diff is BLOCKED; WAIVED only by a human with a reason, audited; Release Candidate is derived and has a manifest.
+- `/api/webhooks/github` now registers evidence for `check_run` and `pull_request` events of `biforge/<task_id>` branches (typed fields only, idempotent); invalid signatures still 401. Routes `GET /api/projects/:projectId/tasks/:taskId/gates` and `POST .../gates/:gate/waive`.
+- P16 completion: read of PRs, PR files and check runs; Task Package commit helper limited to `biforge/<task_id>` and Task Package paths, off unless writes are enabled, no merge operation.
+- Fix: `connectors.yaml` github block (literal `\n`) and `github` row in `docs/CONNECTIONS.md`; `docs/CURRENT_STATE.md` rebuilt (the archive copy held a script); `docs/REPO_MAP.md` rows separated.
+
+## 2026-10-12 — P23 — 2026-10-12
 
 - **P23 (BX-24):** security evidence — formal threat model, injection corpus CI assertions, redaction, rights review, audit completeness (login fail, project delete, settings change).
 - Product version **23**.
 
-## 2026-10-12 — v24 — 2026-10-12
+## 2026-10-12 — P24 — 2026-10-12
 
 - **P24 (BX-25):** authenticated `/ops` and `/api/ops` metrics, `ops:backup-check`, ADR-09 (RPO/RTO), OPS_ROLLBACK procedure.
+
+## 2026-10-13 — V3.0 — Documentation — 2026-10-13 (no product version change)
+
+- TZ v3.0 (one 284 KB file) split into parts, no change of decisions or requirements: `docs/SPEC_PRODUCT.md`, `docs/SPEC_ENGINE.md`, `docs/SPEC_DEV_PROCESS.md`, `docs/SPEC_CONNECTIONS.md`; `docs/BiForge_TZ_v3.md` is now the index with a section → file map. Former section 16.7 became the flat checklist `docs/NEXT.md` (steps `RM-*`). History, Appendices C/F/G and the original monolith moved to `ARCHIVE/TZ_v3.0_*.md`. Section numbers are preserved.
+
+## 2026-10-13 — Process tooling — 2026-10-13 (no product version change)
+
+- **PA-05:** E-01 closed. `ARCHIVE/E01-NOTES.md`, `ARCHIVE/E01-RESULTS.json`. ADR-10 status → **Accepted** (TZ §11.9 PASS: 3/3 green first, 0 fixes, model ≤ manual human time). Owner: `ok ADR-10`. RM-B5 and RM-B6 closed; Stage C open on command. Product version unchanged (24).
 
 ## 2026-10-13 — Project Mode program creation
 
@@ -857,10 +164,6 @@ Format: newest first. Behavior changes must update tests and this file in the sa
 - Validated generated source is stored as a downloadable ZIP artifact under `generated-projects/<task_id>/**`; GitHub PR delivery remains gated and merge is still human-only.
 - Documented maximum automation as an owner-set primary priority without expanding delegation permissions.
 - Generated code is not executed by the BiForge server; runtime tests/preview and CI evidence are not implied by source generation.
-
-## 2026-10-13 — Documentation — 2026-10-13 (no product version change)
-
-- TZ v3.0 (one 284 KB file) split into parts, no change of decisions or requirements: `docs/SPEC_PRODUCT.md`, `docs/SPEC_ENGINE.md`, `docs/SPEC_DEV_PROCESS.md`, `docs/SPEC_CONNECTIONS.md`; `docs/BiForge_TZ_v3.md` is now the index with a section → file map. Former section 16.7 became the flat checklist `docs/NEXT.md` (steps `RM-*`). History, Appendices C/F/G and the original monolith moved to `ARCHIVE/TZ_v3.0_*.md`. Section numbers are preserved.
 
 ## 2026-10-13 — P26A — .2 — tar/folder ingest and workspace storage/context
 
@@ -874,24 +177,6 @@ Format: newest first. Behavior changes must update tests and this file in the sa
 - New `src/workspace/` core: paths, classify, hash, zip ingest, memory store.
 - `server/files.ts`: accept source/config extensions as text; fix zip path `..` check.
 - Tests: `npm run test:p26a` (paths + ingest + bf-v24 fixture).
-
-## 2026-10-13 — Process tooling — 2026-10-13 (no product version change)
-
-- **PA-05:** E-01 closed. `ARCHIVE/E01-NOTES.md`, `ARCHIVE/E01-RESULTS.json`. ADR-10 status → **Accepted** (TZ §11.9 PASS: 3/3 green first, 0 fixes, model ≤ manual human time). Owner: `ok ADR-10`. RM-B5 and RM-B6 closed; Stage C open on command. Product version unchanged (24).
-
-## 2026-10-14 — P27 — Docs — agent patches from P27
-
-- **Next agent patch** pointer in `docs/CURRENT_STATE.md` (current: **P27**).
-- `docs/P27-SPEC.md`: Simple Mode workspace attach UI (~½ session scope).
-- `docs/NEXT.md`: schedule **P27–P34+**; owner `RM-*` separated from agent patches.
-- `docs/START_HERE.md`, `AGENTS.md`: “next patch” = pointer + SPEC only.
-- Supersedes unfinished naming P26a.2 UI / P26b-UI (work moves to P27–P29).
-
-## 2026-10-14 — Docs — agent queue snapshot
-
-- `docs/CURRENT_STATE.md` rewritten: done / partial / open gates for the next AI Assistant.
-- `docs/NEXT.md`: **Unified queue** table (G4 + P26 in one order).
-- `docs/START_HERE.md`, `AGENTS.md`: pointers to snapshot and queue; do not re-do closed P26a/P26b core.
 
 ## 2026-10-14 — Docs — history off-repo + patch journal
 
@@ -919,9 +204,23 @@ Format: newest first. Behavior changes must update tests and this file in the sa
 - `server.ts` passes the detected mode to the prompt builder. The information mode paragraph no longer mentions the removed rituals.
 - New `tests/mp2.test.mjs` (`npm run test:mp2`, part of `npm run check`). Product version label stays 24.
 
+## 2026-10-14 — P26 — Docs — agent queue snapshot
+
+- `docs/CURRENT_STATE.md` rewritten: done / partial / open gates for the next AI Assistant.
+- `docs/NEXT.md`: **Unified queue** table (G4 + P26 in one order).
+- `docs/START_HERE.md`, `AGENTS.md`: pointers to snapshot and queue; do not re-do closed P26a/P26b core.
+
 ## 2026-10-14 — P26B — Workspace ChangeSet and export
 
 - changeset.ts / exportZip.ts / diff.ts; test:p26b; docs P26b-SPEC/REPORT.
+
+## 2026-10-14 — P27 — Docs — agent patches from P27
+
+- **Next agent patch** pointer in `docs/CURRENT_STATE.md` (current: **P27**).
+- `docs/P27-SPEC.md`: Simple Mode workspace attach UI (~½ session scope).
+- `docs/NEXT.md`: schedule **P27–P34+**; owner `RM-*` separated from agent patches.
+- `docs/START_HERE.md`, `AGENTS.md`: “next patch” = pointer + SPEC only.
+- Supersedes unfinished naming P26a.2 UI / P26b-UI (work moves to P27–P29).
 
 ## 2026-10-15 — DOC1 — STATUS hub
 
@@ -1345,11 +644,6 @@ Format: newest first. Behavior changes must update tests and this file in the sa
 - `docs/contracts-verification-p83.json` inventories selected contracts, consumers, guarantees, reviewed structural tests, risks and verification status. No auth/approval gates, SQL schema, persisted data format, model-output contract or generated artifact was changed.
 - P83 focused tests and full CI are pending in this patch; do not treat P82's reported green CI as P83 verification.
 
-## 2026-10-23 — P84 — CI integration fix — 2026-10-23
-
-- Routed `test:context-benchmark` through `npm run check` by invoking the named npm script instead of calling its test file directly. This satisfies the P56 invariant that every `test:*` script is explicitly part of the check chain or declared as a separate CI step.
-- No benchmark logic, gold-set data, product runtime behavior, or test coverage was changed.
-
 ## 2026-10-23 — P84 — AI-Native Context Benchmark
 
 - Added a read-only deterministic benchmark harness (`scripts/contextBenchmark.mjs`, `scripts/contextBenchmarkLib.mjs`) and a six-scenario curated gold-set file covering Expert conversation UI, Project Mode API contracts, task-state/database, environment configuration, generated route artifacts and localized compatibility routes.
@@ -1357,6 +651,11 @@ Format: newest first. Behavior changes must update tests and this file in the sa
 - Added `npm run benchmark:context` and `npm run test:context-benchmark`; the benchmark fixture test is included in `npm run check`. No metric threshold or regression gate is enabled until a maintainer reviews the gold set and repeatability is established.
 - Initial static result: 6 scenarios; 35,221 → 23,551 summed candidate source lines (−33.1%) and comparable-gold recall 83.3% → 86.1% over the 36 dependencies present in both trees (non-comparable all-available-gold summaries are 83.3% → 83.8%). These are non-deduplicated static proxies, not tokens or agent completion-time measurements. The generated-route-artifact scenario has 0 recall, showing the generator-to-artifact relationship is currently missed; the lower aggregate line cost must not be read as an unconditional improvement.
 - Gold-set status is author-curated and requires maintainer confirmation. AI token use and implementation touched-file counts are unavailable/not measured. `docs/context-benchmark-verification-p84.json` records local command durations/statuses: focused checks passed, `npm run check` is blocked at typecheck by missing `vite/client` definitions, build was not run, and GitHub CI is pending. No product runtime code changed.
+
+## 2026-10-23 — P84 — CI integration fix — 2026-10-23
+
+- Routed `test:context-benchmark` through `npm run check` by invoking the named npm script instead of calling its test file directly. This satisfies the P56 invariant that every `test:*` script is explicitly part of the check chain or declared as a separate CI step.
+- No benchmark logic, gold-set data, product runtime behavior, or test coverage was changed.
 
 ## 2026-10-23 — P84.1 — AI-native roadmap for P85–P91
 
@@ -1782,13 +1081,6 @@ Apply on top of P102. Changes:
 - Known limits: runner interruption (SIGTERM, cancellation) is not handled by the runner itself: a killed run leaves `active` in `results.json`, which the generator reports as FAILED (fault injection is P108); no repair logic; parallel execution is implemented and tested on synthetic manifests only, CI stays at concurrency 1; hosted CI for P107 not yet run.
 - Rollback: restore the previous `package.json` `check` chain, `ci.yml`, the three deleted runners, `patch-quality-report.mjs`, `statusGraph.mjs`, `patch-pack.mjs`, `tests/evidence-p105.test.mjs` and delete the manifest, `dagLib.mjs`, `run-dag.mjs`, `tests/dag-p107.test.mjs`; run `npm run docs:generate`.
 
-## 2026-10 (день не указан; порядок восстановлен по версии) — P108.2 — HF1 — make CI-history API test non-blocking
-
-- Fixed the P108.2 history-collector test harness: the test used `spawnSync` while its mock GitHub API server lived in the same parent process, blocking the event loop and preventing the mock server from answering the child process.
-- The API-backed history test now launches `scripts/ci-run-history.mjs` asynchronously, so the local mock server can respond and the expected previous-cycle metrics can be asserted. Production history-collector logic is unchanged.
-- Evidence: hosted CI failed only `P108.2 history collector imports exact durations and check counts from the four-cycle window` at `includedCycles` (expected 2, actual 1); the test took about 7.2 seconds, consistent with API request timeouts.
-- Verification after this fix: syntax check PASS; targeted/full test and hosted CI rerun PENDING. P108.2 remains unaccepted until the collector test passes and green/red archive behaviour is confirmed.
-
 ## 2026-10 (день не указан; порядок восстановлен по версии) — P108.2 — always-on assistant CI diagnostics and five-cycle history
 
 - Every green/red CI run now packages `NEXT_PATCH.md`, `diagnostics.zip`, `ci-metrics.json`, and `ci-history.json` into `biforge-ci-report`.
@@ -1796,6 +1088,13 @@ Apply on top of P102. Changes:
 - Diagnostics retain all available logs and evidence, including passing-check logs, with secret redaction; current check counts/statuses/durations and up to four prior completed CI cycles are recorded.
 - Prior cycle duration comes from GitHub Actions run/job/step metadata; per-check counts are read from retained artifacts. Legacy/missing metrics remain unknown. API failure does not block the current archive.
 - Tests cover green/red packaging, all-log retention, history fallback and count accuracy. Hosted green/red artifact verification remains NOT_RUN until this patch is applied and CI executes.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P108.2 — HF1 — make CI-history API test non-blocking
+
+- Fixed the P108.2 history-collector test harness: the test used `spawnSync` while its mock GitHub API server lived in the same parent process, blocking the event loop and preventing the mock server from answering the child process.
+- The API-backed history test now launches `scripts/ci-run-history.mjs` asynchronously, so the local mock server can respond and the expected previous-cycle metrics can be asserted. Production history-collector logic is unchanged.
+- Evidence: hosted CI failed only `P108.2 history collector imports exact durations and check counts from the four-cycle window` at `includedCycles` (expected 2, actual 1); the test took about 7.2 seconds, consistent with API request timeouts.
+- Verification after this fix: syntax check PASS; targeted/full test and hosted CI rerun PENDING. P108.2 remains unaccepted until the collector test passes and green/red archive behaviour is confirmed.
 
 ## 2026-10 (день не указан; порядок восстановлен по версии) — P108.3 — HF1 — align artifact test contract and make handoff actions specific
 
@@ -1874,25 +1173,6 @@ Apply on top of P102. Changes:
 - Limitations: P114's end-to-end reproduction gaps remain. P115 is documentation/control-plane only.
 - Version 115.
 
-## 2026-10 (день не указан; порядок восстановлен по версии) — P117 — Expert problem-solving contract and multi-provider model cascade
-
-- Strengthened Expert-mode instructions to maintain a structured investigation across turns: problem framing, fact/assumption separation, competing hypotheses, decisive unknowns, trade-offs, and actionable next steps; no unexplained stage dead ends.
-- Standardized the primary Gemini order in Simple, Expert, and Project cascades: `gemini-3.5-flash-lite` → `gemini-3.1-flash-lite`.
-- Added hourly, minimal live probes for `gemini-3.6-flash`, `gemini-3.8-flash`, and `gemma-4`; candidates enter the Gemini cascade only after a successful probe. Probe outcomes are logged; no key means no probe.
-- Added opt-in cross-provider fallback to Groq Cloud and Cloudflare Workers AI using the existing OpenAI-compatible adapter. Disabled by default to prevent unapproved cross-provider data transfer or cost. Project analysis and staged App Builder receive the same explicit opt-in path.
-- Added regression tests for candidate gating, probe failures, and hourly throttling. No manifest included per Navigator instruction.
-- Verification: static source edits and version metadata checked. Runtime tests, typecheck/build, live provider probes, and CI: NOT_RUN in this patch environment. No claim that external providers are reachable or that Expert E2E acceptance has passed.
-- Limitations: `gemma-4` is probed using the exact ID requested; if Google does not expose that exact endpoint to this API key, it remains unavailable. External fallback currently handles JSON/text prompts, not native image/file parts. Hourly probes run per application process/replica, so deployments with multiple replicas can make duplicate probes.
-- Version 117.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — P117.1 — Universal Model Resilience Layer planning contract
-
-- Documentation-only planning patch. Added a bounded future specification for a provider/model registry, health monitor, task-aware router, response validator, and recovery engine, planned for P121 after the current P116–P120 line.
-- Captured the Navigator’s candidate model families and potential access channels without asserting that exact IDs, endpoints, free quotas, current availability, pricing, or quality are verified.
-- Specified layered health checks and quality evaluation, quota-aware/staggered probes, bounded retries, circuit breakers, context preservation, independent provider failure domains, selective critique, and truthful user-facing failure behavior.
-- Recorded open decisions on quota/spend budgets, probe policy, cross-provider data transfer, selective verification, telemetry retention, local inference feasibility, and candidate endpoint validation. These must be resolved before P121 launch.
-- No runtime code, provider configuration, credentials, dependencies, or product version changed. Tests/build/CI/provider checks: NOT_RUN for P117.1. This patch does not resolve the prior P115 CI/version mismatch or accept P117.
-
 ## 2026-10-29 — P118.5.4 — Live script staged default + audit alignment
 
 - `scripts/p118-architect-live.mjs`: stop sending `engine: 'pipeline'` (mapped to legacy and returned `LEGACY_DISABLED` on live commit `bd0e95d`). Build requests now use the staged default so exit evidence measures the Archive Delivery Canon path.
@@ -1923,13 +1203,24 @@ Apply on top of P102. Changes:
 - Docs: `TECHNICAL_SPECIFICATION.md` §6.4 (status, route table, REQ-AGENT-001/003/004), `ROADMAP.md` Phase 6 table, `docs/AI-NATIVE-RENOVATION-TASK.md`, `docs/AI-USER-VALUE-REPORT.md`.
 - Version/patch: `119` / `119.0.4`.
 
-## 2026-10 (день не указан; порядок восстановлен по версии) — P118.3 — Spec bounded repair + assistant diagnostics
+## 2026-10 (день не указан; порядок восстановлен по версии) — P117 — Expert problem-solving contract and multi-provider model cascade
 
-- Live #3: planner returned parseable JSON that failed Spec validation; recovery did not run (only on unparseable).
-- Spec stage: explicit `schemaVersion:1`, `parseJsonLenient`, `validateSpec` with issue list, one recovery call that includes previous issues, concrete `failureReason` / `error.detail`.
-- Diagnostics: `spec_attempt`/`spec_repair`/`spec_failed` events with text previews; adapter logs model `responsePreview` and forwards event data into application logs.
-- Tests: `tests/app-builder-spec-repair-p118.test.mjs`.
-- APP_VERSION stays 118 (version = phase number; sub-patches P118.x do not bump it).
+- Strengthened Expert-mode instructions to maintain a structured investigation across turns: problem framing, fact/assumption separation, competing hypotheses, decisive unknowns, trade-offs, and actionable next steps; no unexplained stage dead ends.
+- Standardized the primary Gemini order in Simple, Expert, and Project cascades: `gemini-3.5-flash-lite` → `gemini-3.1-flash-lite`.
+- Added hourly, minimal live probes for `gemini-3.6-flash`, `gemini-3.8-flash`, and `gemma-4`; candidates enter the Gemini cascade only after a successful probe. Probe outcomes are logged; no key means no probe.
+- Added opt-in cross-provider fallback to Groq Cloud and Cloudflare Workers AI using the existing OpenAI-compatible adapter. Disabled by default to prevent unapproved cross-provider data transfer or cost. Project analysis and staged App Builder receive the same explicit opt-in path.
+- Added regression tests for candidate gating, probe failures, and hourly throttling. No manifest included per Navigator instruction.
+- Verification: static source edits and version metadata checked. Runtime tests, typecheck/build, live provider probes, and CI: NOT_RUN in this patch environment. No claim that external providers are reachable or that Expert E2E acceptance has passed.
+- Limitations: `gemma-4` is probed using the exact ID requested; if Google does not expose that exact endpoint to this API key, it remains unavailable. External fallback currently handles JSON/text prompts, not native image/file parts. Hourly probes run per application process/replica, so deployments with multiple replicas can make duplicate probes.
+- Version 117.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P117.1 — Universal Model Resilience Layer planning contract
+
+- Documentation-only planning patch. Added a bounded future specification for a provider/model registry, health monitor, task-aware router, response validator, and recovery engine, planned for P121 after the current P116–P120 line.
+- Captured the Navigator’s candidate model families and potential access channels without asserting that exact IDs, endpoints, free quotas, current availability, pricing, or quality are verified.
+- Specified layered health checks and quality evaluation, quota-aware/staggered probes, bounded retries, circuit breakers, context preservation, independent provider failure domains, selective critique, and truthful user-facing failure behavior.
+- Recorded open decisions on quota/spend budgets, probe policy, cross-provider data transfer, selective verification, telemetry retention, local inference feasibility, and candidate endpoint validation. These must be resolved before P121 launch.
+- No runtime code, provider configuration, credentials, dependencies, or product version changed. Tests/build/CI/provider checks: NOT_RUN for P117.1. This patch does not resolve the prior P115 CI/version mismatch or accept P117.
 
 ## 2026-10 (день не указан; порядок восстановлен по версии) — P118.3.1 — CI repair for P118.3
 
@@ -1956,20 +1247,6 @@ Apply on top of P102. Changes:
 - Adapter (`server/appBuilderAdapter.ts`): `unitId` carried in event data is no longer dropped from application-log details.
 - Tests: `tests/app-builder-unit-repair-p118.test.mjs` (7 tests, mutation-checked); `test:app-builder` script updated; cache-key test no longer uses the now-current prompt version as the "other" one.
 - Not evaluated: hosted CI, a live run, later units/validators (`styles.css`, `storage.js`, `app.js`, `refs`, `acceptance`) and ZIP packing/verification — the live run has never reached them.
-
-## 2026-10 (день не указан; порядок восстановлен по версии) — P118.4 — Documentation Order (DOC-ORDER-1)
-
-- Introduced three protected primary documents at repository root:
-  - `TECHNICAL_SPECIFICATION.md` — complete engineering specification (architecture, data model, API, three agents, REQ-IDs, acceptance).
-  - `ROADMAP.md` — sequential implementation plan from empty repository through P118 and forward phases P119–P121.
-  - `TECHNICAL_REPORT.md` — historical reconstruction and evidence record with confidence levels.
-- Updated `AGENTS.md`: new laws **D1–D4** (protection against semantic reduction and fragmentation), status, reversal table, reporting requirements.
-- Updated `docs/DOCUMENTATION-INDEX.md`: protected documents listed first; binding rules restated.
-- Added `scripts/docs-integrity.mjs` — machine guard for existence, required sections and REQ-ID baseline.
-- No runtime behaviour change. Version stays 118; patch field becomes `118.4`.
-
-**Verification:** `node scripts/docs-integrity.mjs` must report PASS.  
-**Not evaluated:** any product live run (this is a pure documentation + guard patch).
 
 ## 2026-10 (день не указан; порядок восстановлен по версии) — P118.5.1 — Archive Delivery Canon (implementation)
 
@@ -2104,6 +1381,28 @@ Apply on top of P102. Changes:
 - Added `tests/p121-navigator-protocol.test.mjs` and wired it into `test:core`.
 - Includes prior P121.0.7 one-Architect client unification files when applied as a combined delivery.
 - Verification: governance test is source-level; full suite / hosted CI NOT_RUN in authoring workspace.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P118.3 — Spec bounded repair + assistant diagnostics
+
+- Live #3: planner returned parseable JSON that failed Spec validation; recovery did not run (only on unparseable).
+- Spec stage: explicit `schemaVersion:1`, `parseJsonLenient`, `validateSpec` with issue list, one recovery call that includes previous issues, concrete `failureReason` / `error.detail`.
+- Diagnostics: `spec_attempt`/`spec_repair`/`spec_failed` events with text previews; adapter logs model `responsePreview` and forwards event data into application logs.
+- Tests: `tests/app-builder-spec-repair-p118.test.mjs`.
+- APP_VERSION stays 118 (version = phase number; sub-patches P118.x do not bump it).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P118.4 — Documentation Order (DOC-ORDER-1)
+
+- Introduced three protected primary documents at repository root:
+  - `TECHNICAL_SPECIFICATION.md` — complete engineering specification (architecture, data model, API, three agents, REQ-IDs, acceptance).
+  - `ROADMAP.md` — sequential implementation plan from empty repository through P118 and forward phases P119–P121.
+  - `TECHNICAL_REPORT.md` — historical reconstruction and evidence record with confidence levels.
+- Updated `AGENTS.md`: new laws **D1–D4** (protection against semantic reduction and fragmentation), status, reversal table, reporting requirements.
+- Updated `docs/DOCUMENTATION-INDEX.md`: protected documents listed first; binding rules restated.
+- Added `scripts/docs-integrity.mjs` — machine guard for existence, required sections and REQ-ID baseline.
+- No runtime behaviour change. Version stays 118; patch field becomes `118.4`.
+
+**Verification:** `node scripts/docs-integrity.mjs` must report PASS.  
+**Not evaluated:** any product live run (this is a pure documentation + guard patch).
 
 ## 2026-10 (день не указан; порядок восстановлен по версии) — P121.0.10 — AGENTS.md hard gates (fail closed)
 
@@ -2410,6 +1709,21 @@ Apply on top of P102. Changes:
 - No product code, API, or test behaviour changed in this patch. This delivery establishes the normative baseline for P122.1–P122.4.
 - Verification: documentation consistency inspection only; typecheck/build/tests/hosted CI/live: NOT_RUN (governance-only change).
 
+## 2026-11-01 — P123.0.1 — C122 closed; C123 Model Carousel documentation baseline
+
+Documentation-only delivery.
+
+- **C122 CLOSED** as sufficiently successful (Navigator 2026-11-01): Expert reliability cycle complete for product purposes; residual UX polish deferred until carousel capacity exists.
+- **C123 ACTIVE** — Model Carousel («Карусель»):
+  - `docs/C123_MODEL_CAROUSEL.md` — full cycle mandate, architecture, phases P123.1–P123.5, org **13-key pool**, policy *not forbidden → permitted*.
+  - `docs/MODEL_SOURCES_CATALOG.md` — catalog schema and selection algorithm.
+  - `docs/MODEL_ALLOWLIST.md` — updated for C123.
+  - `docs/DECISIONS.md` — ADR-C123-001.
+  - `docs/USER_VALUE_EXPERT_C122.md` — §E closure record.
+  - `ROADMAP.md` — current control switched to C123; C122 historical closed.
+- `package.json`: `version` 123, `patch` 123.0.1.
+- No runtime code changes in this patch.
+
 ## 2026-11 (день не указан; порядок восстановлен по версии) — P122.1 — State Integrity & Persistence
 
 - Strengthened Expert decision persistence (primary store remains browser localStorage, using existing infrastructure):
@@ -2506,21 +1820,6 @@ Apply on top of P102. Changes:
 - Continues allowlist + journey work from P122.8.
 - package.json patch → 122.9.
 
-## 2026-11-01 — P123.0.1 — C122 closed; C123 Model Carousel documentation baseline
-
-Documentation-only delivery.
-
-- **C122 CLOSED** as sufficiently successful (Navigator 2026-11-01): Expert reliability cycle complete for product purposes; residual UX polish deferred until carousel capacity exists.
-- **C123 ACTIVE** — Model Carousel («Карусель»):
-  - `docs/C123_MODEL_CAROUSEL.md` — full cycle mandate, architecture, phases P123.1–P123.5, org **13-key pool**, policy *not forbidden → permitted*.
-  - `docs/MODEL_SOURCES_CATALOG.md` — catalog schema and selection algorithm.
-  - `docs/MODEL_ALLOWLIST.md` — updated for C123.
-  - `docs/DECISIONS.md` — ADR-C123-001.
-  - `docs/USER_VALUE_EXPERT_C122.md` — §E closure record.
-  - `ROADMAP.md` — current control switched to C123; C122 historical closed.
-- `package.json`: `version` 123, `patch` 123.0.1.
-- No runtime code changes in this patch.
-
 ## 2026-11-01 — P123.3 — Multi-source catalog + free-provider inventory
 
 - **Runtime catalog:** `config/model-sources.json` + `server/modelSourcesCatalog.ts` (`loadModelSourcesCatalog`, `enabledSources`, `runnableSources`).
@@ -2614,6 +1913,13 @@ Documentation-only delivery.
 - Expanded V17 evidence-preservation instructions while retaining the prohibition on invented facts.
 - Added regression assertions for source-link suppression and evidence preservation.
 
+## 2026-10 (день не указан; порядок восстановлен по версии) — P123.18 — 123.21 — CI regression repair
+
+- Replaced the P123.18 hard-coded patch assertion with a cycle-123 patch-format contract.
+- Restored the explicit recommendation exception and explicit-assumptions wording required by the Expert prompt contract.
+- Clarified universal retrieved-evidence handling for weather observations and suppression of user-facing source URLs.
+- Retained P123.20 assistant-paste splitting and workflow artifact changes.
+
 ## 2026-11 (день не указан; порядок восстановлен по версии) — P123.18 — Independent Conversational and Expert sessions
 
 - Switching directly between Conversational and Expert now starts a fresh Decision/session; the previous session remains saved in the library.
@@ -2635,6 +1941,12 @@ Documentation-only delivery.
 - Long summaries are split into `ASSISTANT_PASTE.txt`, `ASSISTANT_PASTE_2.txt`, and subsequent numbered parts; no diagnostic text is silently truncated from the paste handoff.
 - Canonical workflow uploads include every numbered paste part alongside the full diagnostic ZIP.
 - Full logs and evidence remain in `biforge-ci-logs.zip`; paste parts prioritize failure stage, rerun commands, concise error excerpts, and source context.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P123.22 — 123.23
+
+- Updated the Expert step-prefix golden hash to the observed CI value from P123.22; no prompt text was changed by this repair.
+- Corrected contextual weather follow-up normalization for Russian prefatory wording and fixed newline splitting of prior user turns.
+- Aligned the compact-artifact contract test with the failure-first policy: successful-stage logs are excluded while structured results and failed logs remain retained.
 
 ## 2026-11-02 — P124.12 — secret redaction, immutable CI actions and documentation coverage
 
@@ -3404,6 +2716,18 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - AGENTS.md: C127 operating rules + Navigator Directive duty-to-object amendment.
 - No product behaviour change; live eval results NOT_RUN.
 
+## 2026-11-06 — P127.2 — CI green for instrument (EXPERIMENT, user_value: NOT_RUN)
+
+- governance-repo: version assert 127; docs allowlist includes EXPERIMENTS.md and BIFORGE Perestroika.md.
+- Corrective for P127.1 instrument only; no product change.
+
+## 2026-11-06 — P127.2 — Experiment 0 Stage B + live harness (EXPERIMENT, user_value: NOT_RUN)
+
+- Pre-register EXP-0 with production runtime-config snapshot (directGeminiMode=true, search on, verifier off).
+- Live harness `--smoke` for A/B (EVAL_BASE_URL) and C/D (GEMINI_API_KEY).
+- **Numbering rule (Navigator):** product patches = numeric (`127.n`); non-product = letter suffix (`127.na`). Prior mis-numbered CI fix treated as **P127.1a** (non-product); this delivery is product step **P127.2** per plan.
+- AGENTS.md + version parsers accept optional letter suffix.
+
 ## 2026-11-06 — P127.2A — lint:copy allowlist for eval instrument (non-product)
 
 - Allow Cyrillic in `config/eval-questions.json`, `scripts/baseline-eval.mjs`, `docs/EXPERIMENTS.md` (multilingual fixtures).
@@ -3436,24 +2760,12 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - Gemini pool: 12s gap, 60s cooldown per slot on 429; infra rate counts empty/NOT_RUN.
 - Still under plan **P127.2**; not P127.3 intervention.
 
-## 2026-11-06 — P127.2 — Experiment 0 Stage B + live harness (EXPERIMENT, user_value: NOT_RUN)
+## 2026-11-06 — P127.3 — Experiment 0 Stage B + live harness (EXPERIMENT, user_value: NOT_RUN)
 
-- Pre-register EXP-0 with production runtime-config snapshot (directGeminiMode=true, search on, verifier off).
-- Live harness `--smoke` for A/B (EVAL_BASE_URL) and C/D (GEMINI_API_KEY).
-- **Numbering rule (Navigator):** product patches = numeric (`127.n`); non-product = letter suffix (`127.na`). Prior mis-numbered CI fix treated as **P127.1a** (non-product); this delivery is product step **P127.2** per plan.
-- AGENTS.md + version parsers accept optional letter suffix.
-
-## 2026-11-06 — P127.2 — CI green for instrument (EXPERIMENT, user_value: NOT_RUN)
-
-- governance-repo: version assert 127; docs allowlist includes EXPERIMENTS.md and BIFORGE Perestroika.md.
-- Corrective for P127.1 instrument only; no product change.
-
-## 2026-11-06 — P127.3A — Fact-path contract tests (instrument)
-
-- `tests/fact-path-contracts.test.mjs`: pure contracts for quantitative detection, ungrounded gate, envelope `data.reply`.
-- `server/conversationPayload.ts`: pure `extractAgentDataPayload` (shared contract surface).
-- Wired into `npm run test:answer-quality`.
-- No product behaviour change.
+- Pre-register EXP-0 thresholds/outcome matrix in docs/EXPERIMENTS.md before any full run.
+- baseline-eval: `--smoke`/`--live` calls Gemini+Search (C/D) when GEMINI_API_KEY set; product A/B when EVAL_BASE_URL set.
+- Workflow accepts base_url + configs inputs; secrets passed as env.
+- Live results still NOT_RUN until Navigator dispatches smoke and pastes runtime-config.
 
 ## 2026-11-06 — P127.3 — Ungrounded fact gate (flag-gated product intervention)
 
@@ -3462,24 +2774,352 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - `needsFreshWebInfo` includes population/GDP/rate prompts so search is more likely to run.
 - Direct responses may include `sources` when search returned them.
 
-## 2026-11-06 — P127.3 — Experiment 0 Stage B + live harness (EXPERIMENT, user_value: NOT_RUN)
+## 2026-11-06 — P127.3A — Fact-path contract tests (instrument)
 
-- Pre-register EXP-0 thresholds/outcome matrix in docs/EXPERIMENTS.md before any full run.
-- baseline-eval: `--smoke`/`--live` calls Gemini+Search (C/D) when GEMINI_API_KEY set; product A/B when EVAL_BASE_URL set.
-- Workflow accepts base_url + configs inputs; secrets passed as env.
-- Live results still NOT_RUN until Navigator dispatches smoke and pastes runtime-config.
+- `tests/fact-path-contracts.test.mjs`: pure contracts for quantitative detection, ungrounded gate, envelope `data.reply`.
+- `server/conversationPayload.ts`: pure `extractAgentDataPayload` (shared contract surface).
+- Wired into `npm run test:answer-quality`.
+- No product behaviour change.
 
 ## 2026-11-06 — P127.4 — Grounded number check (flag-gated)
 
 - When search is used/used_weak, quantitative claims must appear in digest/titles or reply is replaced.
 - Flag `GROUNDED_NUMBER_CHECK` default off. Pure helpers + wiring Simple Direct + structured.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P127.21 — [127.22] - Revert P127.21 (EXP-PROJECT-3 failed its pre-registered bar)
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.6 — Project continuation
+
+- Added `POST /api/projects/:projectId/code/continue` for continuing work from an existing verified ZIP artifact.
+- Added bounded ZIP source extraction, project ownership checks, CRC validation, path traversal protection, and explicit rejection of binary assets not yet supported by the text-context continuation path.
+- Added continuation prompt construction and regression coverage.
+- Added `docs/PROJECT_CONTINUATION.md`.
+- Simple and Expert behavior is unchanged.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.7 — Project workspace artifact inventory
+
+- Added project-scoped inventory of all immutable artifact versions.
+- Added version-specific artifact downloads and artifact inspection endpoints.
+- Added Project Mode UI for historical version downloads, integrity status, and ZIP entry listings.
+- Added project-mode contract coverage.
+- Simple and Expert paths were not modified.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.8 — Project Mode recovery and acceptance
+
+- Stale build recovery now atomically leases eligible jobs with PostgreSQL row locks (`FOR UPDATE SKIP LOCKED`) and refreshes the heartbeat before a worker resumes them.
+- This prevents multiple BiForge replicas from concurrently resuming the same stale job.
+- Added focused tests for atomic lease SQL, returned job mapping, and the minimum lease age.
+- Preserved Project Mode-only scope; no Simple or Expert route, prompt, or UI implementation was changed.
+- Verification status: see `TECHNICAL_REPORT.md`; browser E2E and live multi-replica/database recovery remain `NOT_RUN`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.8A — Docs layout CI fix
+
+- Removed three non-allowlisted prose files from `docs/` (`PROJECT_CONTINUATION.md`, `PROJECT_MODE_P127_8_ACCEPTANCE.md`, `PROJECT_MODE_RELIABILITY_PLAN.md`) and redirected references to canonical documents.
+- Fixes `docs-integrity` and `test:core` failures.
+- No runtime change.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P127.9 — Patch process compliance + integration-gate tests
+
+- Advanced `package.json` / `package-lock.json` product patch metadata to `127.11` (major `version` remains `127`).
+- Extended category suite `tests/project-builder-recovery.test.mjs` with contracts for `reachability`, `completeness`, `member-contracts`, orphan drop, and `runtimeVerified: false` on SUCCESS (covers P127.9–P127.10 gates under G3).
+- Extended `tests/project-mode-contract.test.mjs` with package metadata assertion.
+- No Simple/Expert behaviour change.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.9 — Project Mode integration gates (reachability + completeness)
+
+- Added required static validators `reachability` and `completeness` for the `static_site` stack so SUCCESS cannot be claimed when generated files are orphaned or truncated. `reachability`: every non-exempt file must be reachable from an HTML entrypoint via `src`/`href` and relative ES imports;…
+- Planner/coder prompts tightened: simplest static architecture by default, no unrequested frameworks, entry HTML must link every deliverable asset, no truncated files (`PROMPT_VERSION` → `static_site.v5`, plan → `app_builder.plan.v4`).
+- User-facing SUCCESS notes state that runtime was not executed on BiForge.
+- Project Mode `appBuilder/` only; Simple and Expert untouched.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.10 — Member contracts + coherent package for self-contained HTML
+
+- Added required validator `member-contracts`: after `import { Class }` + `new Class()`, instance property/method accesses must match the class surface (`this.x =` assignments and methods).
+- Suggests `is*`/`get*` near-misses (e.g. `paused` vs `isPaused`).
+- Deterministic package cleanup: when the entry HTML is a large self-contained inline app and external CSS/JS are unreachable, those orphans are dropped before scoring (`droppedOrphanedFiles` on the report, `orphans_dropped` event).
+- Bounded model repair for `member-contracts` (max 2 scripts, same non-destructive acceptance rules as DOM wiring repair).
+- Project Mode `appBuilder/` only; Simple and Expert untouched.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P127.11 — EXPERIMENT: ImmoFinder GR Phase 1 backend, UI and scheduler (EXP-IMMO-1)
+
+- Add flat `server/immofinder*.ts` (polite fetch, filters, verified extraction, dedupe, universal German draft), migration 020, `/api/immofinder/*`, home button + `/immofinder` workspace, Drive/Telegram delivery, 3-hourly cron workflow.
+- Fix CI regression from 128.1a: P127.11 test no longer hard-codes major 127.
+- Scope: server, src, migrations, config, workflow, tests/agents-contract. Patch 128.1.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P127.11 — CI patch format + reject seeker/aggregator junk
+
+- package.patch format `129.1` (P127.11 regex). Stronger seeker detection (Suche/Wer hat/zu mieten); Nestoria-style list URLs rejected; skipHosts nestoria/immowelt.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.12 — Project continue + source ZIP upload (UX)
+
+- Wired Improve this program in Project Mode UI to existing `POST /api/projects/:id/code/continue` (base ZIP selector + change request).
+- Added `POST /api/projects/:id/artifacts/upload` (JSON base64 ZIP) so users can store an arbitrary source archive in the project registry and continue from it.
+- Files tab: upload control + clearer copy distinguishing local Workspace vs server artifacts.
+- Static-site post-download instructions no longer default to Render/Railway deploy; they tell the user to open `index.html` and use Improve/Upload.
+- Shorter `suggestProjectName` (drop filler words, max 28 chars).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.13 — Project Mode Files-first workspace
+
+- Default project tab is Files (not Results).
+- Analysis ("What should we analyse?") only appears under Advanced.
+- Primary nav: Files; Plan/Analysis/Code package/Raw JSON behind Advanced toggle.
+- Next-step copy points to create/upload/improve ZIPs instead of "Run an analysis".
+- Selecting a project opens the Files tab; empty-project copy matches the program-ZIP path.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.14 — CI fix: lint:copy + upload Uint8Array type
+
+- Shortened Project Mode workspace help text (lint:copy 24-word limit).
+- Renamed Advanced tab label `Raw JSON` → `Project data` (forbidden internal term). `POST .../artifacts/upload`: pass `Uint8Array.from(Buffer)` so typecheck accepts ArrayBuffer-backed bytes.
+- Package patch `127.14`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.15 — Project Mode chat-first surface
+
+- Default Project UI is a single chat: user describes the program, gets a ZIP (or an error), then keeps chatting to refine.
+- New `src/ProjectChat.tsx`: transcript + composer; auto-creates/confirms project; `code/build` then `code/continue` from the latest ZIP; download link in the assistant message.
+- Multi-panel workspace (analysis, plans, files tools, wizard) moved behind Advanced with Back to chat.
+- Package patch `127.15`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.16 — Multi-file plan + MAX_TOKENS / missing_end recovery
+
+- Planner prompt v5: interactive apps must plan multiple files (index.html + app.js [+ style.css]); forbid mega-single HTML. `ensureMultiFileStaticPlan`: coerce single-HTML / no-JS interactive plans to the static multi-file template.
+- Coder: stronger compact-unit + required `<<<END>>>` instructions.
+- On truncation / MAX_TOKENS / missing_end: explicit repair hint, then one ultra-compact retry (`unit_repair_compact`); clearer `truncated_unit:` failure reason.
+- ProjectChat welcome text shortened for `lint:copy`.
+- Package patch `127.16`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.16A — lint:copy: no Cyrillic in stack-static-site
+
+- Removed Cyrillic tokens from `ensureMultiFileStaticPlan` interactive regex (lint:copy language rule).
+- Interactive detection remains Latin keyword-based; single-HTML / no-JS branches still force multi-file.
+- Package patch `127.16a` (letter suffix; non-product CI fix).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.17 — Intent elaboration + multi-module plan + honest goal adequacy
+
+- New intent stage before spec: model elaborates plain-language requests into expanded goal, mustHave / notSuccessIf, complexity, suggested small modules (`app_builder.intent.v1`).
+- Fallback brief when the intent call fails still expands ambition (games/3D/city → ambitious). expandedPlanFromBrief: tree of many small files (js/*, css, html) instead of a 4-file stub template for standard/ambitious goals. assessGoalAdequacy: SUCCESS / `goalImplemented` require more than static…
+- Profile: `maxUnits` 48, `maxCallsPerJob` 60.
+- Package patch `127.17`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.17A — CI fix: intent-brief language + duplicate templatePlan export
+
+- Removed Cyrillic tokens from `intent-brief.ts` complexity regex (lint:copy). `appBuilder/index.ts`: drop duplicate `templatePlan` re-export (esbuild/tsc).
+- Package patch `127.17a`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.17B — Flat package paths only (no nested folders)
+
+- Intent suggested modules and expanded plans use top-level files only (`main.js`, `scene.js`, …).
+- Model-suggested paths sanitized to basename. `isSafePath`: reject any `/` nested path.
+- Package patch `127.17b`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.18 — Project Mode user-value workflow (human simulator)
+
+- New offline human-simulator evaluator: `scripts/project-user-value-eval.mjs`.
+- Fixtures: `stub-racer` (SUCCESS on tiny package — must fail human rubric) and `rich-forest` (recognizable animals/forest — must pass).
+- Workflow: `.github/workflows/project-user-value.yml` (PR/path + dispatch). npm script `test:project-user-value`.
+- Scores recognition, stub size, honest SUCCESS, interaction markers — not syntax gates.
+- Package patch `127.18`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.18E — BUGFIX: persist brief-applied spec so resume keeps complexity
+
+- `core-engine.ts`: `state.spec` now stores the spec after `applyBriefToSpec` (was saved before it, so resumed jobs lost `complexity:`/`targetModules:` and re-scored as ambitious → `goal_not_adequate`). `project-mode-contract.test.mjs`: patch id derived from `package.json`, not hard-coded.
+- Package patch `127.18e`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.19 — Live Project Mode user-value run (real deploy, real browser)
+
+- `scripts/project-user-value-live.mjs`: login → create project → real staged build → poll → download ZIP → open in headless Chromium (render, runtime errors, 404s, reaction to clicks/keys/taps) → optional screenshot judge (Gemini, `GEMINI_API_KEY`).
+- Reports PRODUCT outcomes and INFRA failures separately; records deployed commit vs `GITHUB_SHA`; flags SUCCESS-but-failed-human-check mismatches. `config/project-user-value-prompts.json`: neutral prompt set (draft, authorship stated; Navigator review required).
+- Workflow `project-user-value.yml`: new manual-dispatch `live-project-mode` job (not per patch); offline job relabelled as rubric self-test.
+- Package patch `127.19`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.20 — EXPERIMENT: generate against actual module interfaces; live runner fixes
+
+- `core-prompts.ts`: `exportedNames` / `interfaceBlock`; `core-engine.ts` appends the real exports of already generated scripts to every later unit's prompt. `stack-static-site.ts`: entry script (`main`/`app`/`index`) depends on all other scripts so it is generated last.…
+- Tests added to `project-builder-recovery.test.mjs`.
+- Package patch `127.20`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.21 — EXPERIMENT: style the real page (CSS after HTML, DOM contract in prompts)
+
+- `stack-static-site.ts`: HTML no longer waits for CSS; CSS depends on the HTML unit. `core-prompts.ts`: `domContract`; `interfaceBlock` now also lists the actual ids/classes of generated HTML.
+- Test added.
+- Package patch `127.21`.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P127.21 — Revert P127.21 (EXP-PROJECT-3 failed its pre-registered bar)
 
 - `stack-static-site.ts`, `core-prompts.ts`, `project-builder-recovery.test.mjs` restored to the P127.20 state (HTML again after CSS; no DOM contract in prompts).
 - Package patch `127.22`.
 
-## 2026-11-16 — [128.8] - EXPERIMENT: ImmoFinder listing types, cleanup, more owner-directory pages (EXP-IMMO-1)
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.23 — EXPERIMENT: cross-file type diagnostics + bounded repair; zero-input live workflow
+
+- `validator-static-site.ts`: `type-contracts` (TypeScript checkJs on generated JS; only mismatches declared in other project files: missing exports, unknown members of project classes, wrong call arity).
+- Counted as required. `core-engine.ts`: bounded cross-file repair (module/type/member contracts), max 2 rounds x 2 files, accepted only if nothing that passed breaks and the issue count drops.
+- Previously module-contracts had no repair. `core-prompts.ts`: later units see real export signatures (parameters, class members), not only names.
+- Live workflow: fixed URL, no inputs, runs after Core CI on main when Project Mode code changed, waits for the deployed commit itself, 10 prompts x 2 runs, per-scenario summary. `baseline-eval.yml` URL default.
+- Tests updated/added.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.24 — BUGFIX: live workflow gate looked at one commit only
+
+- `project-user-value.yml`: the gate diffs against the commit of the newest `project-user-value-live` artifact (last measured commit) instead of `HEAD~1`; no earlier measurement means run.
+- Job gets `actions: read`, full checkout depth.
+- a push whose Project Mode files were not in the last commit skipped the whole live run.
+- Package patch `127.24`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.25 — BUGFIX: terminal build state visible before the ZIP existed; per-file progress and downloads
+
+- `core-engine.ts`: the archive is packed and stored before the terminal state is saved, and `running` is saved when a unit starts.
+- A client that sees done/failed now always finds the ZIP. `appBuilderAdapter.ts`: adapter stores the archive only as a retry; `publicJob` returns `files` (ready / working / pending / failed); `readBuildFile` serves one finished file (from the stored ZIP, else the unit result; only paths of the…
+- UI: `BuildFilesPanel` in the project chat: green = ready (per-file Download), red = in progress, grey = waiting; "Download all as ZIP" when the archive exists.
+- Tests: `project-builder-recovery`, `project-mode-contract`.
+- Package patch `127.25`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P127.25 — EXPERIMENT: entry HTML first, scripts and styles written against its real ids
+
+- `stack-static-site.ts`: `domFirstPlan` (applied to every plan, also model-made ones): the HTML depends on no script or style; every script and style depends on it.
+- Superseded HTML dependency lines in `expandedPlanFromBrief` removed. `core-prompts.ts`: `domBlock` (real ids and classes of the generated HTML, authoritative) for scripts and styles; `htmlPlanBlock` (planned files, load all with `type="module"`, ids on controlled elements, no inline handlers)…
+- Tests: `project-builder-recovery` (order, prompts, integration; the recovery test no longer assumes `index` is the third unit).
+- Requires P127.25.
+- Package patch `127.26`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.26A — MAINTENANCE: Project Mode user-value workflow is manual-only
+
+- `project-user-value.yml`: removed the `workflow_run`, `pull_request` and `push` triggers; only `workflow_dispatch` remains (Navigator request).
+- Test updated.
+- Package patch `127.26a`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.27 — BUGFIX: generated games did not run (extension-less file names, mismatched constants); less clutter in Project replies
+
+- `core-plan.ts`: `repairPackagePath` turns module ids used as paths (`audio_js`) into file names (`audio.js`).
+- Applied to model plans (`core-engine.ts`), intent-brief module paths and spec features (`intent-brief.ts`) and `expandedPlanFromBrief` (`stack-static-site.ts`).
+- a 24-module build shipped 19 files without `.js`, none imported by `main.js`. `validator-static-site.ts`: `member-contracts` also checks `NAME.key` on imported `export const NAME = {...}` objects (observed: `TILE_TYPES.PATH` / `COLORS.WALL` not defined in `constants.js`); findings enter the…
+- The ZIP download stays.
+- Tests: `project-builder-recovery` (path repair, constant keys), `project-mode-contract` (no banner or instructions).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.28 — BUGFIX: generated 3D games failed to start because of mixed three.js imports
+
+- `stack-static-site.ts`: `normalizeThreeSetup` rewrites every three.js import (any CDN URL or version, including URLs with no module build) to bare `'three'` / `'three/addons/…'` and adds one pinned import map (three@0.160.0, jsdelivr) before the first script of the entry HTML.
+- Idempotent; projects without three.js are untouched. `core-engine.ts`: applied before validation and once more on the final package (repairs may reintroduce mixed imports); event `three_normalized`.
+- a tractor-racing ZIP imported three.js from five different sources (bare `'three'` with no import map, cdnjs r128 `three.module.js` and `three.min.js`, jsdelivr 0.158 and 0.160); one failing import stops the whole module graph.
+- Test: `project-builder-recovery`.
+- Package patch `127.28`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.29 — BUGFIX: generated programs that load but show an empty first screen or run setup twice
+
+- `validator-static-site.ts`: `member-contracts` flags `x.initFoo()` / `setup*` / `bind*` / `create*` calls made after `new X()` when the constructor of X already calls `this.initFoo()` (observed in two builds: `game.init()` from `main.js`; `scene.initDOM()` + `scene.initBoardRenderer()`…
+- Findings enter the existing bounded cross-file repair. `core-prompts.ts`: coder prompt carries a startup contract (constructor draws the initial state at once; no duplicate setup calls).
+- a chess ZIP reported SUCCESS and loaded without errors, but showed an empty board (0 pieces) until New Game was pressed (32 pieces afterwards); reproduced in headless Chromium. `runtimeVerified` stays false: nothing in the build runs the program.
+- Tests: `project-builder-recovery`.
+- Package patch `127.29`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.30 — FEATURE: every delivered program runs by simply opening index.html (no server)
+
+- `appBuilder/standalone.ts` (new): the delivered `index.html` is one self-contained file: local stylesheets inlined, local classic scripts inlined, all local ES modules compiled into one inline script (CommonJS registry, deterministic, no model call).
+- Bare/URL imports (three.js via import map) stay real ES imports of one inline module script, which file:// allows.
+- Unbundlable code (import.meta, top-level await, syntax errors) falls back to the original page with a warning in `report.standalone`.
+- ZIP layout: root `index.html` = standalone; editable sources under `source/`. `server/projectContinuation.ts` reads `source/` and ignores the generated root file. `validator-static-site.ts`: `completeness` asks the TypeScript parser (error at end of file) instead of counting characters; an…
+- Live runner opens the package via `file://` (what a person does) instead of an HTTP server.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.30A — Test fixture moved to one flat file
+
+- `tests/fixture-standalone-chess.json` replaces the nested `tests/fixtures/standalone-chess/` folder (nested folders are not allowed); `project-standalone.test.mjs` reads it.
+- Delete the old folder.
+- Package patch `127.30a`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.31 — BUGFIX: a usable model plan is no longer thrown away because of how its references are named
+
+- `appBuilder/core-plan.ts`: new `repairPlanReferences` (pure). `dependsOn` and `order` entries are resolved by unit id, file path or file stem; entries that name no unit and self-references are dropped; a dependency cycle is broken at its least-connected unit; `order` is rebuilt.
+- Units, paths and contracts are never added, removed or renamed, so plans with no units, unsafe or duplicate paths, duplicate ids, too many units or a wrong schema version are still rejected.
+- The empty dependency loop in `validatePlan` is removed. `appBuilder/core-engine.ts`: applied to the model plan before `validatePlan`; event `plan_references_repaired` when anything changed.
+- Observed (job 71621f10, commit c39688e): the planner's plan had unit ids without extension but `dependsOn`/`order` with file names and a two-script cycle; `validatePlan` returned 16 issues, the generic template replaced the plan, the entry script was written before three of its modules, and the…
+- Tests: `project-builder-recovery` (replay of that graph with neutral names, still-rejected plans, build without template fallback).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.32 — BEHAVIOUR: Project Mode opens the built page in a sandboxed browser and repairs what throws
+
+- `appBuilder/core-ports.ts`, `index.ts`: optional `RuntimePort` (`check(files)` returns `ran` and issues; `ran: false` means "not checked"). `appBuilder/core-engine.ts`: when the host supplies the port and every script parses, the page is opened once; an uncaught error becomes a `runtime-smoke`…
+- It joins the existing bounded cross-file repair (max 3 rounds x 3 files, trials are re-opened, accepted only if nothing that passed breaks and the issue count drops).
+- An error that stays keeps the build PARTIAL (`validators_failed: runtime-smoke`). `runtimeVerified` is true only when the page was opened and nothing threw.
+- No port, or `ran: false`, leaves the report exactly as before.
+- One sentence added to the cross-file repair prompt for `runtime:` issues. `server/appBuilderRuntimeCheck.ts` (new): headless Chromium through Playwright, loaded lazily.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.33 — BEHAVIOUR: names two files must agree on (validator `name-contracts`)
+
+- `appBuilder/validator-static-site.ts`: new `validateNameContracts`, required for SUCCESS.
+- (a) A CSS rule that needs a second class (`.a.b`) where `b` appears in no script or markup (whole word, or prefix of a composed name such as `state-` + n) is reported on the script that uses the other class most.
+- (b) A script or stylesheet that names a local picture, sound or font file that is not in the package is reported once per file (a package holds text files only).
+- Issues start with `name:`. `appBuilder/core-engine.ts`: `name-contracts` joins the bounded cross-file repair; stylesheets can be repair targets; one sentence added to the repair prompt for `name:` lines.
+- Observed (three builds, commit 9387144, all SUCCESS with 12/12 validators ok, all unusable): stylesheet styled `.square.light`/`.dark` while the script set `white`/`black` (invisible board); stylesheet showed a slide only with `.slide.active`, never set (blank slides) and six picture files that…
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P127.34 — FEATURE: compact project builds with human brief card + machine manifest
+
+- Multi-unit generation for games produced incompatible data shapes; no user gate before code generation.
+- Change (P127.34): Compact 3-file plans + `Plan.shared`.
+- Preview API `POST .../code/build/preview`; UI card in Project Mode and Project Chat (`Prepare plan` → confirm → build with `approvedBrief`/`userNotes`). `manifest.json` in ZIP; coder SHARED CONTRACTS.
+- `appBuilder/*`, `server/appBuilderAdapter.ts`, `server/projectRoutes.ts`, `src/ProjectMode.tsx`, `src/ProjectChat.tsx`, `src/projectBuildJob.ts`, tests, docs.
+- Package patch `127.34`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P127.35 — BEHAVIOUR: offline bootstrap + Project UI focus
+
+- Generated chess opened as local content:// / file:// but board was empty: app.js exported initGame without calling it; CSS used .square.white/.black while JS set .light/.dark (name-contracts PARTIAL).
+- Project chat still showed create-project form and project list under the composer.
+- Header New left Project Mode for Simple conversation.
+- Change (P127.35): standalone.ts auto-invokes common entry exports (initGame/init/main/...) after module load so offline index.html paints on open.
+- Coder prompt + compact shared contracts require offline local page, matching CSS class names, and self-start of app.js.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.36 — BUGFIX: Project chat crash + brief collapse; mobile game controls
+
+- planLocked was used without useState, causing ErrorBoundary on the brief card; Confirm did not collapse the plan on deploy 127.35.
+- Optimistic one-line collapse; workspace header removed; New stays in Project Mode; create/list only in Advanced.
+- Prompts require touch/on-screen controls and in-canvas draw coordinates (static_site.v8) after tractor/racer failures.
+- Scope: ProjectChat, ProjectMode, appBuilder prompts/standalone. Patch 127.36.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.37 — MAINTENANCE: history density rules in AGENTS.md
+
+- Assistants wrote patch history inconsistently (skip vs multi-page).
+- AGENTS §5 History density: append-only; new entries 1–5 sentences; bulk rewrite only with explicit Navigator approval.
+- Scope: AGENTS.md. Patch 127.37.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.38 — MAINTENANCE: uniform dense history (all entries kept)
+
+- Navigator rejected delete-style compression; every past patch entry is retained at the same density.
+- CHANGELOG and TECHNICAL_REPORT rebuilt so each patch is 1–5 sentences; AGENTS History density updated to that standard.
+- Scope: CHANGELOG.md, TECHNICAL_REPORT.md, AGENTS.md. Patch 127.38.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.39 — BEHAVIOUR: action games must not game-over on the first frame
+
+- Observed Skyline Aviator: Start Flight → immediate CRASHED with score 0 and distance 0 (spawn/collision on frame 1).
+- Coder prompt + action Plan.shared: safe spawn, ~1s collision grace after start, never game-over on the start frame (static_site.v9).
+- Scope: appBuilder/core-prompts.ts, core-cache.ts, stack-static-site.ts. Patch 127.39.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.40 — BEHAVIOUR: genre templates + mobile-first intent contract
+
+- Short requests are filled with a standard genre template (view, touch controls, consequences) instead of inventing heavy 3D.
+- Default device is phone/tablet: touch only; no keyboard, mouse, or desktop assumptions unless the user asks.
+- Intent prompt v2; complexity demoted from ambitious unless heavy tech is explicit; human brief shows see/control/happen blocks.
+- Scope: appBuilder/intent-brief.ts, core-prompts.ts, stack-static-site.ts, core-cache.ts. Patch 127.40.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.41 — BUGFIX: CI after genre-template intent (tests + lint:copy)
+
+- lint:copy: removed raw Cyrillic from intent-brief genre matchers (unicode escapes).
+- Tests: ambitious brief expects compact targetModules (3–5) and intent prompt v2; human-brief assert matches see/control sections.
+- Scope: appBuilder/intent-brief.ts, tests/project-builder-recovery.test.mjs, tests/project-mode-contract.test.mjs. Patch 127.41.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.42 — RELIABILITY: CodeQL workflow tolerates bundle CDN 504
+
+- CodeQL init failed with HTTP 504 downloading codeql-bundle (GitHub tool CDN), not product code.
+- Add advanced `.github/workflows/codeql.yml`: continue-on-error on job/init/analyze; weekly schedule; pin action v3; skip analyze when init fails.
+- Scope: `.github/workflows/codeql.yml`. Patch 127.42.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.43 — BEHAVIOUR: procedural visual quality in genre templates (step 1)
+
+- Strengthen standard templates: large high-contrast player/obstacles, phone HUD, canvas/CSS only (no image/audio files yet).
+- Coder prompt + action Plan.shared: procedural look rules; forbid CDN/binary assets by default (static_site.v11).
+- Fixed genre Unicode matchers for non-Latin short requests.
+- Scope: appBuilder/intent-brief.ts, core-prompts.ts, stack-static-site.ts, core-cache.ts. Patch 127.43.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 127.44 — BUGFIX: pin CodeQL workflow actions to full commit SHAs
+
+- Core CI failed governance-workflow-pins: codeql.yml used mutable actions/checkout@v4 and codeql-action@v3.
+- Pin checkout and codeql-action init/analyze to full SHAs; keep continue-on-error for CDN 504.
+- CodeQL "(dynamic)" jobs are Default setup — still subject to GitHub 504; disable Default if only Advanced is wanted.
+- Scope: .github/workflows/codeql.yml. Patch 127.44.
+
+## 2026-11-16 — 128.8 — EXPERIMENT: ImmoFinder listing types, cleanup, more owner-directory pages (EXP-IMMO-1)
 
 - Two result types (owner decision 2026-11-16): holiday owners (cold approach for a long-term lease) and direct long-term offers by private persons (reply to the ad). Tabs in the list; each type has its own German letter; Facebook posts get "Open post" and the advice to message the poster in Messenger.
 - New rejects: sale ads, shared rooms (WG), developer projects with several flats, more search-page URL patterns (home.ch, immoscout filters). Commune named in the URL or title overrides one guessed from a snippet (ü/ö/ä spellings included).
@@ -3488,80 +3128,176 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - Sign-in link on 401. Migration 024.
 - Scope: migration 024, config, server/immofinder{Core,Pipeline,Store,Routes,Delivery}.ts, src/ImmoFinder.tsx, tests/agents-contract. Patch 128.8.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P128.1 — [128.21.2] - CI: package-lock patch + P128.1 empty-source contract
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.21.3 — Search early-stop too aggressive; rank in-zone SERP first
+
+- Search consecutive non-keep stop raised 12→48 (catalogues stay ~14). pickItems ranks whitelist-commune hits before unknown/outside so good private ads are not cut by an early bad streak. Addresses Stage-1 run with 0 new and source_early_stop on web search.
+- Scope: server/immofinderDiscovery.ts, server/immofinderPipeline.ts, CHANGELOG.md, TECHNICAL_REPORT.md.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.21.4 — Listing cards + lint:copy CI
+
+- CI red was lint:copy only (ImmoFinder Stage-1 help >24 words); shortened. Cards (UI, Drive sheet, Docs, email/Telegram): first line place · price · rooms · contacts; then short object text; then direct object link (flags list/group URLs).
+- Scope: src/ImmoFinder.tsx, server/immofinderDelivery.ts, CHANGELOG.md, TECHNICAL_REPORT.md.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P128.1 — CI: package-lock patch + P128.1 empty-source contract
 
 - package-lock.json patch 128.20→128.21 (P127.11). P128.1 disables discovery in the empty-catalogue fixture so source_no_candidates is asserted without discovery_skipped ordering noise.
 - Scope: package-lock.json, tests/agents-contract.test.mjs, CHANGELOG.md, TECHNICAL_REPORT.md.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P128.3 — [129.11] - P128.3 FB snippet needs monthly price under requirePrice
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.1A — MAINTENANCE: ImmoFinder GR module — documentation and preparation
 
-- agents-contract P128.3: Facebook marketplace fixture snippet includes CHF monthly rent so requirePrice (config.quality) keeps it alongside the owner page (kept=2).
+- Owner-approved ImmoFinder GR (private short-term-rental owners in Graubünden → long-term lease drafts) is specified; cycle C128 starts.
+- Add spec/roadmap/architecture/API/data/security/decision/experiment entries and `config/immofinder.json` (whitelist, stop-list, sources); no runtime code.
+- Scope: docs, config, version metadata. Patch 128.1a.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P128.3 — [129.0.1] - CI: P128.3 wave pin + docs allowlist
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.2 — EXPERIMENT: ImmoFinder source quality, Drive fix, run transparency (EXP-IMMO-1)
+
+- HappyHoliday: one index page per whitelist commune, only Graubünden object URLs, footer and "other listings" text cut, "von privat" title kept as a private-owner signal.
+- An LLM "agency" flag now counts only when its quote names a business form; platform address text no longer rejects listings.
+- New cache `immofinder_seen` (migration 021): rejected pages are not sent to the model again for 7 days (cost control).
+- Drive export writes a native Google Sheet and Doc (service accounts have no quota for ordinary files; 403 in 128.1).
+- UI lists every page examined in the last run with its decision and reason. New source ferienhausmiete.de; traum-ferienwohnungen.ch moved to phase 2.
+- Scope: config, migration, server/immofinder*.ts, src/ImmoFinder.tsx, tests/agents-contract. Patch 128.2.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P128.2 — Fix ImmoFinder tests + search-first priority (EXP-IMMO-2)
+
+- Fix full-mode double-run of the same discovery queries (search_queries inflated); restore progress text `Searching:`. Priority wave runs web search first (highest in-zone private yield), then phase-1 catalogues. agents-contract P128.2 expects 1 city index page under city-first. package patch 128.21.
+- Scope: server/immofinderPipeline.ts, tests/agents-contract.test.mjs, package.json, CHANGELOG.md, TECHNICAL_REPORT.md.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.3 — EXPERIMENT: ImmoFinder web-search discovery per commune (EXP-IMMO-1)
+
+- New stage after catalogue sources: Serper (Google, CH/de) queries per whitelist commune, 5 communes per run in rotation (all 44 covered in ~9 runs), 4 query templates incl. private-owner wording and Facebook.
+- Hits from any site are examined with the same pipeline (fetched owner/personal pages, verified quotes, filters). Facebook, Instagram, Airbnb, Booking, Vrbo, Homegate, ImmoScout24, Comparis, Anibis, Tutti, Tripadvisor are never fetched: only the search snippet is used (`snippet_only`). A page that cannot be fetched (robots, 403) falls back to its snippet.
+- Agency hosts and generic sites are skipped; per-run page cap 40; run summary shows queries and snippet-only count; cost estimate includes searches.
+- Cumulative patch: contains all files of 128.1a, 128.1, 128.2 and 128.3 relative to base 127.44.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P128.3 — CI: formatHideLog import; discovery order test; TECHNICAL_REPORT 129.27–129.38
+
+- Import `formatHideLog` in pipeline (typecheck/build/Render).
+- P128.3 expects owner microsite before Facebook after portal-first ranking.
+- TECHNICAL_REPORT.md: session work from P129.27 through P129.38 (after last required P129.26).
+- BUGFIX + DOCS.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P128.3 — CI: P128.3 wave pin + docs allowlist
 
 - P128.3 runPipeline uses wave=priority so search_queries stays 1 under commune rotation (full mode allCommunes was double-counting).
 - Removed docs/C129_QUALITY_SEARCH.md (not on prose allowlist); C129 ops notes live in docs/EXPERIMENTS.md.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P128.8 — [129.21] - Recheck status + Hidden in Show filter; CI P128.8
+## 2026-11 (день не указан; порядок восстановлен по версии) — P128.3 — P128.3 FB snippet needs monthly price under requirePrice
+
+- agents-contract P128.3: Facebook marketplace fixture snippet includes CHF monthly rent so requirePrice (config.quality) keeps it alongside the owner page (kept=2).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.4 — EXPERIMENT: ImmoFinder live progress and clearer screen (EXP-IMMO-1)
+
+- The server stores live progress of a running search (migration 022): step, current page or query, counters and the last 14 log lines; the screen polls it every 2 seconds.
+- Screen: one big "New search" button; while running a live panel with spinner, step "1 of 3 / 2 of 3 / 3 of 3", elapsed time, progress bar, counters and a scrolling log of what is being read, rejected or matched; after a run a plain-language summary instead of raw counters; listing cards with chips, "Open listing", "Copy German letter".
+- A search started elsewhere (cron or another tab) is shown as running when the page is opened.
+- Scope: migration 022, server/immofinder{Pipeline,Store,Routes}.ts, src/ImmoFinder.tsx, tests/agents-contract. Patch 128.4.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.5 — EXPERIMENT: ImmoFinder settings in the app (EXP-IMMO-1)
+
+- Settings panel on the ImmoFinder page: automatic search (manual only / every 3, 6, 12 hours / daily at a chosen Swiss time), delivery channels (Telegram, email, Google Drive, any combination; test buttons; "message me when nothing new"), search scope (minimum rooms, sources on/off, communes), AI cost guard (pages analysed per search).
+- Settings are stored in Postgres (migration 023). GitHub Actions now ticks hourly; the server decides from the saved settings whether a search is due (default: manual only).
+- Email through the Resend HTTP API (`RESEND_API_KEY`, optional `IMMOFINDER_EMAIL_FROM`).
+- Routes: `GET/PUT /api/immofinder/settings`, `POST /api/immofinder/settings/test`.
+- Scope: migration 023, server/immofinder{Settings,Store,Delivery,Routes,Pipeline}.ts, src/ImmoFinderSettings.tsx, workflow, tests/agents-contract. Patch 128.5.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.6 — EXPERIMENT: ImmoFinder header menu, Drive fix, email content mode, found date (EXP-IMMO-1)
+
+- ImmoFinder now has the standard top bar (commit badge, mode menu, "New search"); the mode menu shows "ImmoFinder" and leads to Simple, Expert, Project or the agent selection.
+- Drive: Google rejects every file creation by a service account (HTTP 403 "Service Accounts do not have storage quota", also for native Sheets/Docs). The export now only refreshes a Google Sheet "ImmoFinder listings" and a Google Doc "ImmoFinder drafts" that the owner creates once in the folder (Sheets and Docs APIs). Folder ID: Settings field, then `IMMOFINDER_DRIVE_FOLDER_ID`, then `config/immofinder.json` default. "Check Drive" button and the service account address shown in Settings.
+- Email: choice "only new results" or "all results so far (newest first)". Every result in email, Telegram, Sheet, Doc and the app shows the date and time found (Swiss time).
+- Scope: server/immofinder{Delivery,Routes,Settings}.ts, src/ImmoFinder{,Settings}.tsx, src/ModeMenu.tsx, config, tests/agents-contract. Patch 128.6.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P128.6 — Drive status "exported" when Sheet+Doc both OK
+
+- exportDrive: clean dual write returns status `exported` (not `exported (sheet: updated; doc: updated)`); notes only for missing file or plain-text fallback (P128.6).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P128.6 — Groups, per-source toggles, two search buttons, finish-all
+
+- CI: checkDrive again reports `missing in the folder: … ImmoFinder drafts` when Doc is absent (P128.6).
+- Municipality groups: two fixed sets of 22 (Group 1 Rhine/Chur, Group 2 Prättigau/Surselva/south); Settings checkboxes control which groups run.
+- Sources: individual checkboxes for web search + each of 13 Swiss portals; applySettings filters portalQueries by host.
+- UI: only Carousel and Full search buttons; both discovery modes run finishAll (no query-count cap); full uses full run deadline.
+- runMaxDurationMs 45 min; Serper pacing unchanged.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.7 — EXPERIMENT: ImmoFinder sheet layout, header menu, contrast, result quality (EXP-IMMO-1)
+
+- Sheet: one column, one cell per object (name, commune, rooms, status, found date, contact, link, photos, RU and DE description); no letter drafts (they stay in the Doc "ImmoFinder drafts"); wrapped text, wide column, bold header.
+- ImmoFinder header has a More menu with "All Logs" (same item as Project mode), so logs can be downloaded without leaving the module.
+- Buttons: new `.immo-btn` style (white on dark blue, forced over the global `button:disabled` rule that made the text unreadable) for New search, Save settings, Open listing.
+- Result quality, from the owner's 24-row export: search/list pages (immoscout, homegate, airbnb, cozycozy, homematch), wanted ads ("Suche ..."), hotels and guesthouses are rejected before saving (reasons `list_or_search_page`, `wanted_ad`, `hotel_or_guesthouse`); a kept result whose link is a group or generic page gets the chip "link opens a search or group page".
+- Log noise: UI polling used 60% of the log lines; while a search runs only the small status call is polled (every 2.5 s), the list reloads once at the end, and successful polling requests are not logged.
+- Scope: server/immofinder{Core,Pipeline,Delivery}.ts, server/projectDiagnostics.ts, src/ImmoFinder{,Settings}.tsx, tests/agents-contract. Patch 128.7.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P128.8 — Recheck status + Hidden in Show filter; CI P128.8
 
 - Recheck list shows live status (Rechecking… / Done: checked N, hid M, price fixed K).
 - Show dropdown includes **hidden (N)**; can open hidden cards; link from "N hidden as not suitable".
 - P128.8 accepts `/api/immofinder/recheck` in UI contract.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P129.43A — CI TypeScript fix and install reliability
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.9 — EXPERIMENT: ImmoFinder public-source contact enrichment (EXP-IMMO-1)
 
-- Fix both invalid geo-helper calls (restore the required 3-argument contract and require a matched commune); add regression coverage. CI: npm retry/cache/timing; bounded install and timed verification DAG.
+- After a listing is already kept, if it still has no direct phone/email, an optional enrichment stage runs secondary Serper queries (property name + commune + verified owner name) and, when a reverse-image provider is supplied, public reverse-image lookups on listing photos. Candidate public pages are fetched with the existing polite fetcher; contacts are taken only from page text / tel: / mailto: (never invented).
+- Listings without contacts are still stored and remain visible; enrichment failure never drops a listing. Feature is on by default via `config/immofinder.json` → `contactEnrichment.enabled: true` (budget: 25 extra searches and 8 reverse-image calls per run).
+- New module `server/immofinderContactEnrichment.ts`; small hooks in Core (config type), Pipeline (post-keep enrichment + `counts.enriched`), config. No new environment variables; reuses `SERPER_API_KEY`. Reverse image is best-effort and skipped when no provider is passed.
+- Scope: server/immofinderContactEnrichment.ts (new), server/immofinder{Core,Pipeline}.ts, config/immofinder.json. Patch 128.9.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P129.43 — ImmoFinder reset defaults, CI and discovery precision
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.10 — EXPERIMENT: ImmoFinder quality gates, no translation, long background runs (EXP-IMMO-1)
 
-- Added persisted **Reset to defaults** (4 communes; search/Tutti/Flatfox/Homegate); tightened long-term rental queries and no-fresh-link fallback; fixed evidence excerpt/footer handling; aligned CI contracts.
+- Quality filters (saved in settings): max monthly rent CHF (default 2000), max listing age days (default 180), reject night/week/season prices, optional require price, reject seeker posts, optional require direct contact. Parsed price/date stored on the listing when found.
+- Russian translation removed from the model schema, UI, Telegram, email and Drive text. Listing text stays in the original language (usually German); UI copy stays English.
+- One search cycle is server-side, fire-and-forget (HTTP 202), wall-clock up to 30 minutes; AI extraction retries with 2/3/5/10 minute back-off when the model fails, while time remains. Closing the browser does not stop the run; schedule mode already runs via cron + secret.
+- Scope: server/immofinder{Core,Pipeline,Settings,Delivery}.ts, src/ImmoFinder{,Settings}.tsx, config/immofinder.json, package.json, package-lock.json. Patch 128.10.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P129.44 — ImmoFinder spend control and lean defaults
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.11 — EXPERIMENT: ImmoFinder stop search button (EXP-IMMO-1)
 
-- 17 hourly runs in ~11h found 21 new listings while spending ~30 discovery queries, up to 35 contact searches and ~26-43 model calls per run; recheck spent 70 searches for 0 contacts; unfiltered fallback calls were not counted.
-- Defaults now 6h cadence, 8 communes, 2 private templates, 40 AI pages, 6 contact searches, no recheck contact search, no automatic unfiltered fallback (all Settings controls, restored by Reset); real Serper calls counted (`serper_calls`, `serper_fallback`); snippets without rooms skip the model; snippet repeats deduplicated. RELIABILITY; live spend and yield NOT_RUN.
+- Stop search: `POST /api/immofinder/stop` cancels the active run; pipeline checks `shouldCancel` between items and returns early. UI shows **Stop search** while a run is in progress (header + main). Results already saved stay kept.
+- Scope: server/immofinder{Routes,Store,Pipeline}.ts, src/ImmoFinder.tsx, package.json, package-lock.json. Patch 128.11.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P129.45A — CI: sync package-lock patch with package.json
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.12 — EXPERIMENT: Re-enrich contacts on saved listings (EXP-IMMO-1)
 
-- Hosted test:core failed: lock.patch was still 129.44 while package.json patch was 129.45. Sync lock patch fields; version:sync now writes both version and patch. BUGFIX.
+- New action **Find contacts for saved**: `POST /api/immofinder/enrich-existing` runs public-source contact enrichment on up to 40 already saved listings that still lack phone and email (does not delete anything). UI button next to Clean up list.
+- Scope: server/immofinder{Routes,Store}.ts, src/ImmoFinder.tsx, package.json, package-lock.json. Patch 128.12.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P129.45 — ImmoFinder cards: verified fields only, no source dumps
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.13 — EXPERIMENT: Always enrich listings without phone/email (EXP-IMMO-1)
 
-- Cards on screen, email, Telegram and Drive showed duplicated search snippets under “Source text” and garbage about lines (price crumbs, title echoes).
-- User-facing card is now headline + optional clean about + link + published only; raw evidence stays in DB for diagnostics. Garbage about fragments are dropped. USER_VALUE.
+- Contact search selection is based only on missing direct phone **and** missing email (trim empty). `contact_status` no longer blocks enrichment. Applies to live pipeline keeps and to **Find contacts for saved** (all visible cards without phone/email, higher Serper budget for the batch pass).
+- Scope: server/immofinder{Store,Pipeline,Routes}.ts, package.json, package-lock.json. Patch 128.13.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P129.46 — ImmoFinder: stop mixing fields from different listings
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.15 — EXPERIMENT: Contact search progress on screen (EXP-IMMO-1)
 
-- Root cause: upsert merged by fuzzy `canonical_key` (title+municipality) and never updated `listing_url`, so description/price/contacts from ad B attached to URL of ad A; moving/SEO hosts (moving24, rentumo, umzug…) accepted as listings.
-- Fix: identity is `listing_url` only; canonical_key includes host; reject service/aggregator hosts; credibility rejects municipality collage. USER_VALUE / BUGFIX.
+- UI shows a live **Contact search in progress…** panel (checked/queued, found, current listing) while **Find contacts for saved** runs; polls `GET /api/immofinder/enrich-status` every 2s; final message when done. Button disabled during the job.
+- Scope: server/immofinderRoutes.ts, src/ImmoFinder.tsx, package.json, package-lock.json. Patch 128.15.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P129.47 — ImmoFinder database repair loop
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.16 — EXPERIMENT: Stronger Immofinder contact search queries (EXP-IMMO-1)
 
-- All Logs now includes a complete saved-listing JSONL snapshot; authenticated snapshot, preview and idempotent apply APIs let the Assistant return evidence-bound repair batches; bundled repair batches auto-apply on first request. A deterministic quality audit and write-time sanitation gate saved, new and refetched cards; repaired lists republish to Drive, e-mail and Telegram. RELIABILITY / USER_VALUE.
+- Stronger public contact enrichment: Swiss directory queries (`site:local.ch`, `site:search.ch`), more CH contact keywords, portal exclusions, up to 5 Serper queries per listing, candidate URLs ranked (directories / .ch / Impressum first), deeper extraction near Kontakt/Telefon windows, richer notes (`q:…`, `candidates_N`).
+- Scope: server/immofinderContactEnrichment.ts, package.json, package-lock.json. Patch 128.16.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P129.48 — ImmoFinder search defaults and CI contract
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.17 — EXPERIMENT: Immofinder schedule/cron diagnostic logs (EXP-IMMO-1)
 
-- Reset defaults now use all 13 Swiss portal queries plus private search, a 3-hour / 12-commune carousel, four private templates and stronger contact enrichment; removed duplicate depth control and excluded observed aggregators. Repair audit hides saved cards without a verified monthly price and persists evidence-backed price repairs; bootstrap republishes the cleaned list to configured Drive, e-mail and Telegram channels; CI env-example coverage restored. RELIABILITY / USER_VALUE.
+- Log every `POST /api/immofinder/run`: `immofinder_run_request` (schedule vs session, secret present/configured), `immofinder_schedule_tick` (mode, dailyAt, due, skipped, lastRealRunAt), accept/reject codes. New `GET /api/immofinder/schedule-status` for live due diagnosis. Cron workflow fails on unexpected HTTP so misconfigured secrets surface in Actions.
+- Scope: server/immofinderRoutes.ts, .github/workflows/immofinder-cron.yml, package.json, package-lock.json. Patch 128.17.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P129.49 — ImmoFinder direct-page verification
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.18 — EXPERIMENT: Immofinder cron passes the global /api auth gate (EXP-IMMO-1)
 
-- Search snippets no longer qualify as proof of a listing. Cards require fetched detail-page evidence from the same final URL and one unambiguous matching price; redirect mismatches and evidence conflicts are hidden. Rule-versioned audits rerun after deploy, and valid cards hidden by automatic rules can be restored after a successful direct re-fetch. BUGFIX.
+- Scheduled `POST /api/immofinder/run` got 401 from the global session gate in server.ts before its secret was checked, so no scheduled search ever started. The gate now lets exactly that call (POST, that path, `X-Immofinder-Secret` present) through; the secret is still verified by the ImmoFinder middleware.
+- Scope: server.ts, server/immofinderRoutes.ts, tests/agents-contract.test.mjs, package.json, package-lock.json. Patch 128.18.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P129.50 — ImmoFinder encrypted database snapshots and seasonal rentals
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.19 — ImmoFinder search recall: catalogues beyond first N, aliases, filters (EXP-IMMO-1)
 
-- Fixed the P129.49 CI regression (`known` out of scope); every completed manual/scheduled search now commits the complete listings table to GitHub as AES-256-GCM ciphertext. Restored short-stay/seasonal discovery, requiring explicit price period, fetched detail page, concrete listing URL and verified direct contact; added evidence-quoted street-address storage/display. USER_VALUE / RELIABILITY / PRIVACY.
+- Catalogues no longer slice to maxDetailPages before the seen check, so later runs reach links beyond the first 60/80. Soft quality rejects recheck after 1 day (hard rejects keep full TTL). Phase-2 sources run after phase 1. Municipality aliases (St. Peter, Seewis, …), rooms ("3 1/2", "Zimmer: 3"), seeker/list/price detectors tightened; monthly rent cap applies only to explicit monthly prices. Final FUNNEL progress line.
+- Scope: server/immofinderCore.ts, server/immofinderPipeline.ts, server/immofinderStore.ts, server/immofinderSettings.ts, config/immofinder.json, package.json, package-lock.json, CHANGELOG.md, TECHNICAL_REPORT.md. Patch 128.19.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P129.51 — ImmoFinder search precision and discovery breadth
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.20 — ImmoFinder dual-wave search: priority 10 min then extended (EXP-IMMO-1)
 
-- Broadened commune/portal queries and default freshness to one month; snippets, failed fetches, short pages and redirects are rejected before LLM/storage; final response URL is now retained and checked. Hard write-gate rejects no longer inflate kept/new counters. BUGFIX / EXPERIMENT.
+- Priority wave (~10 min): ferienhausmiete + happyholiday commune pages only; early URL geo-filter skips out-of-zone places before fetch/LLM; mid-wave delivery to Drive/email/Telegram. Extended wave: web search + low-priority sources with remaining time up to 30 min, second delivery. Removed graubuenden/traum/appa catalogues that burned budget on non-listings.
+- Scope: server/immofinder{Core,Pipeline,Routes,Settings}.ts, config/immofinder.json, package.json, package-lock.json, CHANGELOG.md, TECHNICAL_REPORT.md. Patch 128.20.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P129.52 — ImmoFinder candidate loss and fetch recovery
+## 2026-10 (день не указан; порядок восстановлен по версии) — 128.21 — ImmoFinder priority stages, early geo, contact quality (EXP-IMMO-2)
 
-- **BUGFIX:** process SERPs query-by-query; cover all four selected communes; search portal inventory without `qdr` date cutoff; accept optional final URLs but reject mismatched listing redirects; admit useful 30+ character detail text; retry blocked/empty public pages via URL-verified Jina Reader; invalidate old-version `seen` decisions; clear URL-level `seen` entries on manual deletion; log skip/reject/keep stages.
-
-## 2026-11 (день не указан; порядок восстановлен по версии) — P129.53 — CI metadata and complete seen-cache purge
-
-- **BUGFIX:** sync nested package-lock patch metadata; add migration 027 to truncate every legacy `immofinder_seen` row; bump search-rule cache version. Listing deletion behavior unchanged.
+- Wave modes: priority | extended | full (API `wave`, UI Stage 1 / Stage 2 / Full). Priority (~10 min) runs phase-1 catalogues then a capped web-search slice so valuable private hits arrive early; extended continues search + phase≥2. Per-source stats + consecutive-bad early-stop. Early geo: URL + title/snippet + post-fetch text before LLM. Plausible Swiss phone/email filters drop placeholders (+41000000000, random locals).
+- Scope: server/immofinderCore.ts, server/immofinderPipeline.ts, server/immofinderRoutes.ts, src/ImmoFinder.tsx, tests/immofinder-quality.test.mjs, docs/EXPERIMENTS.md, CHANGELOG.md, TECHNICAL_REPORT.md. Patch 128.21.
 
 ## 2026-11 (день не указан; порядок восстановлен по версии) — P129.53.10 — Bound migration startup and improve discovery coverage
 
@@ -3618,6 +3354,270 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - **OBSERVABILITY:** per-portal source stats now include query attempts and raw SERP hits, including portals that return zero results; previously zero-hit sources disappeared from the summary.
 - **VERIFY:** add tests for atomic lock contract and per-portal query/hit counters.
 
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.0 — C129 Quality Search — commune carousel
+
+- Phase shift: searcher construction closed; quality programme opens (carousel profile, 2 communes/tick, Serper+LLM extract, catalogues skipped on carousel).
+- Settings `profile` carousel|burst, `carouselCommunesPerRun`; UI + main-screen Carousel tick; docs/C129_QUALITY_SEARCH.md + EXP-IMMO-3.
+- Version 129 / patch 129.0.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.2 — Price quote on cards + regex + diagnostics
+
+- C: parsePrice accepts `2850.- CHF` and `ab CHF 1'790`.
+- F: formatPriceLine / UI show raw price quote when monthly CHF missing.
+- A: `immofinder_price_diag` console log when price missing or price_* reject (snippet around CHF/Miete).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.3 — Price period always explicit on cards
+
+- formatPriceLine / UI: CHF amount + per night|week|month|season; never show night rate as bare monthly.
+- Quote without period word gets `(per …)` or `(period unclear)`.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.4 — Built-in hourly ImmoFinder schedule
+
+- Default schedule: every 1 hour (not manual). In-process tick every ~10 min starts carousel when due — no external cron required.
+- External X-Immofinder-Secret cron remains optional.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.5 — Internal schedule off under node:test
+
+- Skip in-process ImmoFinder hourly timer when NODE_TEST_CONTEXT / NODE_ENV=test / IMMOFINDER_DISABLE_INTERNAL_SCHEDULE=1 (fixes agents-contract 60s timeout).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.6 — Conservative junk rejects only
+
+- Hard-drop non-specific Facebook (_join_, group root); keep /posts/ and marketplace.
+- Reject realadvisor average/list URLs and «mittlere Mietpreis» titles.
+- Reject clear foreign DE region markers (Sauerland/Eslohe) and rooms >= 12 (group houses).
+- Does not tighten price/unit/contact rules that feed good long-term FB hits.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — P129.7 — Fix missing evidence-first imports in pipeline
+
+- `immofinderPipeline.ts` now imports `buildEvidenceText`, `credibilityRejectReason`, `priceFromEvidence`, `isPlatformOrJunkContact`, `EvidenceKind` (runtime/TS break from 129.30 body without imports).
+- Includes 129.31 evidence export surfaces (card model, Drive Doc/Sheet, screen).
+- BUGFIX CI/Render.
+- Contract P129.7 allows longer about (evidence excerpt up to 360).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.7 — Drive Sheet/Doc match the screen; no letters in exports
+
+- Sheet and Doc now show the same card as the app (src/immoCard.ts): headline, text, link + list warning, found time, Open button, Photo 1-3, status, dark colours; same rows in the same order as the screen.
+- Doc no longer contains letter drafts; screen no longer has "Read the German letter" (Copy German letter stays).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.8 — Quality search: price parse, Nachmieter, discovery
+
+- parsePrice: normalize curly quotes (1’570) and thin spaces; detect month from inkl. NK / per month / wider context window.
+- isSeekerPost: "Nachmieter gesucht" is an offer in CH (successor tenant), not a seeker reject.
+- discovery: more long-term private / Facebook / Anibis-Tutti / Nachmieter queries; resultsPerQuery 15; broader skipHosts (booking, cozycozy, realadvisor, airbnb, …).
+- stopAgencies: Booking, Airbnb, Vrbo, Cozycozy, HomeToGo, Fewo-Direkt.
+- search consecutive early-stop 48 → 64; allCommunes prefers long-term templates.
+- contactEnrichment budget slightly higher (35 searches / 10 reverse-image).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.9 — Swiss portals (private + price only) + Sources cleanup
+
+- Sources: Homegate, ImmoScout24, Flatfox, Newhome, Tutti, Anibis, Petitesannonces, Immobilier, Acheter-Louer, Immostreet, Home, iCasa, Urbanhome via site: discovery (portalQueries).
+- Quality: requirePrice + rejectNonMonthly default on; looksLikeAgencyListing drops AG/GmbH/Makler unless "von privat".
+- Settings Sources panel: only "Web search (Facebook & private)" and "Swiss portals …"; removed Ferienhausmiete / HappyHoliday / Other catalogue.
+- Holiday catalogues removed from active config.sources (discovery-only pipeline).
+- Portal hosts are fetched (not snippet-only) so monthly rent and contact can be extracted.
+- Cumulative with 129.8: curly-quote price parse, Nachmieter = offer, higher search early-stop.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.10 — CI green + Serper HTTP 400
+
+- Serper: clamp `num` to 1..10 (API returns 400 above 10); skip empty queries; resultsPerQuery back to 10.
+- discovery buildQueries: default families only from non-empty query lists (portalQueries empty → no site: noise in tests).
+- Settings: if only `search: false` is sent, swiss-portals stays off (discovery disabled).
+- Restore phase-3 catalogue sources (ferienhausmiete / happyholiday) for contracts; UI still only search + swiss-portals.
+- DEFAULT_QUALITY.requirePrice false; product still requirePrice via config.quality + settings default true.
+- agents-contract fixtures: monthly CHF on keep pages; package-lock patch synced to 129.10.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.12 — Drive: update Sheet even if Doc is missing
+
+- exportDrive no longer fails closed when only one of Sheet/Doc is in the folder: writes the file that exists and reports the missing one in status.
+- checkDrive returns partial when only Sheet or only Doc is found.
+- Does not create files (service accounts still cannot create in personal My Drive).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.13 — Carousel: no query-count budget; Serper time pacing
+
+- Carousel runs every private + portal template for its commune slice (finishAll); no maxQueries=12 cap.
+- Wave deadline for carousel = full runMaxDurationMs (not 10 min priority cap).
+- Serper paced by serperMinIntervalMs (default 1.5s) and serperMaxPerMinute (default 40); back-off on 400/429.
+- Discovery templates interleaved (private/portal) so site: portals are not always after a long private queue.
+- Priority/full Stage 1 still uses query slices; extended continues via discoveryQueryOffset.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.16 — Group chips, carousel commune title, stronger price parse
+
+- Typecheck: `municipalityGroups` on Settings client type S.
+- Group checkboxes rewrite `communes` and dim chips outside the selected group(s).
+- Carousel live title lists the communes in this tick (`Carousel: Flims, Trin — …`).
+- parsePrice: bare `1510.-`, spaced thousands, Fr-first, JSON-LD price, Miete-without-CHF; wider context; month assumption in long-term band near rent words.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.17 — Carousel commune names in step title
+
+- ProgressEvent.communes carried through saveProgress into the live UI.
+- Step title becomes `Step 2 of 3 · Searching the web by commune: Praden, Tschiertschen` for the active carousel slice (not only in the log lines).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.20 — Recheck list; safer price years; hide junk on recheck
+
+- Single **Recheck list** button replaces Find contacts / Clean up / Delete all & reset.
+- `POST /api/immofinder/recheck` re-applies current filters on saved rows (list/seeker/geo/agency/rooms) and re-parses prices from stored text without external LLM/search.
+- parsePrice: do not treat calendar years 2020–2035 next to ab/per/verfügbar as rent; prefer full amounts (1'300 over 300).
+- LIST_URL_MORE: preise.html, /liste, booking hotel, gruppenhaus, _join_.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.22 — Recheck 500 fix (price in raw); lint:copy
+
+- recheckStored no longer SELECTs missing rent_monthly_chf/pricing_unit columns; updates `raw.price` instead.
+- Recheck API returns the real error detail on failure.
+- Shortened hidden-list copy for lint:copy (≤24 words).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.23 — Show menu current/hidden/all; publication date on cards
+
+- Show menu on the ImmoFinder screen has three items: **current** (default, hidden rows excluded), **hidden**, **all** (`GET /api/immofinder/listings?scope=all`); status filters removed from the menu.
+- Cards (screen, Drive Sheet/Doc, email/Telegram) show "published dd.mm.yyyy" before "found" when the page states it; `pageMeta` reads meta/JSON-LD `datePublished`/`datePosted` first, text dates stay as fallback.
+- USER_VALUE; live Drive/email/portal run NOT_RUN.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.23A — Recheck CI repair and diagnostics integration
+
+- Export detailed publication-date parsing and privacy-filtered date snippets; add recheck contracts to the existing agents category suite.
+- Integrate recheck list, completeness diagnostics, graph and experiment/history records.
+- BUGFIX; live listing quality NOT_RUN.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.24 — Source publish date on cards; stronger date parse
+
+- Cards, Sheet/Doc, email/Telegram show only the source publication date (`published dd.mm.yyyy`); search/discovery time is no longer rendered.
+- Stronger `pageMeta` / `parseListedAt`: more meta/JSON-LD keys, Facebook utime, labelled DE/FR/IT/EN dates, relative phrases; date text window 12k chars.
+- Recheck uses the same parser so a later Recheck list can fill missing `raw.listed_at`.
+- BUGFIX + USER_VALUE; live portal recheck quality NOT_RUN until deploy + Recheck list.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.25 — Hide unavailable listings; CI for published-only dates
+
+- Detect portal offline phrases ("nicht verfügbar" / "no longer available") at ingest and on Recheck list; hide with reason `listing_unavailable`.
+- Recheck persists hide via `updateListingContacts`; fetch uses Cache-Control no-cache.
+- Contract tests expect publication date only (no search "Found" line); package-lock patch synced to 129.25.
+- BUGFIX; live recheck quality still depends on portals returning HTML (Facebook often blocked).
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.26 — Persist listing publish date on update; use LLM date quote
+
+- Root cause: upsert on existing canonical_key never wrote `raw.listed_at` (only touch URLs/contacts), so dates found on a later pass were discarded.
+- Root cause: LLM schema asked for `listed_at_quote` but extract() ignored it.
+- Fix: merge `raw` (listed_at, price) on upsert update; pass listed_at_quote into parseListedAt; prompt explicitly for publication date phrases.
+- BUGFIX; existing rows still need Recheck list or a new search pass to fill dates.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.28 — Delete button on cards; remove letter and status UI
+
+- Red **Удалить** on each card (right, opposite Open post/listing) hard-deletes the row from `immofinder_listings`.
+- Removed **Copy German letter** and **Status** control from the card footer.
+- Sheet/Doc no longer show Status; contracts updated.
+- USER_VALUE + BUGFIX layout.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.28A — CI: English Delete label; no Status in email text contract
+
+- lint:copy forbids Cyrillic in src — button/confirm use English "Delete".
+- Contract no longer expects Status: CONTACTED in formatListingsText (status UI removed).
+- BUGFIX CI only.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.30 — ImmoFinder evidence-first credibility gate
+
+- Architecture: English section **ImmoFinder search result quality** (evidence-first product contract).
+- `buildEvidenceText`, `credibilityRejectReason`, `priceFromEvidence`, platform-contact strip in `immofinderCore.ts`.
+- Pipeline: store `raw.evidence_text` / `evidence_kind`; reject seeker/sale/holiday/rooms/municipality conflicts before keep; prefer evidence for price and description.
+- Recheck filters apply the same credibility gate; card `about` prefers evidence excerpt.
+- USER_VALUE; fewer collage cards, more honest drops.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.36 — No duplicate Source text in cards / Drive exports
+
+- `immoEvidenceBlock` omits source text when it is the same (or near-duplicate) of the card about line.
+- Real `evidence_screenshot_url` still appears as Source capture.
+- Screen UI uses the same redundancy check.
+- USER_VALUE; stops filling Doc/Sheet with repeated snippet text.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.37 — Product precision gate + quality diagnostics
+
+- Hide unavailable (DE/EN Flatfox), for_sale even with rent collage, weak Facebook photo.php, stricter rooms/municipality conflicts.
+- Broader platform/junk contacts (betterhomes, be-homes, einwohnerkontrolle, *.ai business…).
+- Evidence: strip portal footer chrome (Flatfox About us / Imprint / ©) before store/export.
+- Discovery: rank Homegate/Tutti/Flatfox ahead of Facebook snippet-only; bury photo.php.
+- Soft-seen expanded so credibility rejects can be re-tried on later runs.
+- Logs: `immofinder_hide` one line per reject; `immofinder_product_quality_summary` with credibility_denies, evidence_kind, credible_kept.
+- USER_VALUE.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.39 — UI: remove offer-type tabs; Serper 400 diagnostics
+
+- Remove Direct offers / Holiday owners (and All) chips; toolbar is Hidden / Recheck filters / Recheck list.
+- Serper: sanitize/truncate query; include response body snippet on HTTP 400; longer failure text in UI log.
+- Full search kept=0 was driven by Serper HTTP 400 on all discovery queries + happyholiday catalogue correctly rejected as tourism.
+- USER_VALUE / BUGFIX.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.40 — User-facing waves: Carousel vs Full only
+
+- Email/Telegram subjects no longer say "Priority (first 10 min)" / "Extended".
+- Labels: **Carousel** (scheduled/hourly commune slice) and **Full search** (all selected communes from settings).
+- Progress log lines match the same product language.
+- Search rules still come from current settings for both modes.
+- USER_VALUE.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.41 — CI waveMode types; product modes carousel|full only
+
+- Fix TS2367 carousel comparison inside extended/full-only branch.
+- Settings/routes: defaultWave is carousel | full (legacy priority→carousel, extended→full).
+- UI start() accepts only carousel | full.
+- BUGFIX + product cleanup of outdated priority/extended product language.
+
+## 2026-10 (день не указан; порядок восстановлен по версии) — 129.41A — CI/Render green: legacy priority wave types
+
+- Fix TS2367/TS2345/TS2322 in `server/immofinderRoutes.ts`: legacy `priority` only via string cast, normalized to carousel; `deliverWave` accepts the pipeline wave union.
+- BUGFIX; no behaviour change.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P129.43 — ImmoFinder reset defaults, CI and discovery precision
+
+- Added persisted **Reset to defaults** (4 communes; search/Tutti/Flatfox/Homegate); tightened long-term rental queries and no-fresh-link fallback; fixed evidence excerpt/footer handling; aligned CI contracts.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P129.43A — CI TypeScript fix and install reliability
+
+- Fix both invalid geo-helper calls (restore the required 3-argument contract and require a matched commune); add regression coverage. CI: npm retry/cache/timing; bounded install and timed verification DAG.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P129.44 — ImmoFinder spend control and lean defaults
+
+- 17 hourly runs in ~11h found 21 new listings while spending ~30 discovery queries, up to 35 contact searches and ~26-43 model calls per run; recheck spent 70 searches for 0 contacts; unfiltered fallback calls were not counted.
+- Defaults now 6h cadence, 8 communes, 2 private templates, 40 AI pages, 6 contact searches, no recheck contact search, no automatic unfiltered fallback (all Settings controls, restored by Reset); real Serper calls counted (`serper_calls`, `serper_fallback`); snippets without rooms skip the model; snippet repeats deduplicated. RELIABILITY; live spend and yield NOT_RUN.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P129.45 — ImmoFinder cards: verified fields only, no source dumps
+
+- Cards on screen, email, Telegram and Drive showed duplicated search snippets under “Source text” and garbage about lines (price crumbs, title echoes).
+- User-facing card is now headline + optional clean about + link + published only; raw evidence stays in DB for diagnostics. Garbage about fragments are dropped. USER_VALUE.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P129.45A — CI: sync package-lock patch with package.json
+
+- Hosted test:core failed: lock.patch was still 129.44 while package.json patch was 129.45. Sync lock patch fields; version:sync now writes both version and patch. BUGFIX.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P129.46 — ImmoFinder: stop mixing fields from different listings
+
+- Root cause: upsert merged by fuzzy `canonical_key` (title+municipality) and never updated `listing_url`, so description/price/contacts from ad B attached to URL of ad A; moving/SEO hosts (moving24, rentumo, umzug…) accepted as listings.
+- Fix: identity is `listing_url` only; canonical_key includes host; reject service/aggregator hosts; credibility rejects municipality collage. USER_VALUE / BUGFIX.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P129.47 — ImmoFinder database repair loop
+
+- All Logs now includes a complete saved-listing JSONL snapshot; authenticated snapshot, preview and idempotent apply APIs let the Assistant return evidence-bound repair batches; bundled repair batches auto-apply on first request. A deterministic quality audit and write-time sanitation gate saved, new and refetched cards; repaired lists republish to Drive, e-mail and Telegram. RELIABILITY / USER_VALUE.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P129.48 — ImmoFinder search defaults and CI contract
+
+- Reset defaults now use all 13 Swiss portal queries plus private search, a 3-hour / 12-commune carousel, four private templates and stronger contact enrichment; removed duplicate depth control and excluded observed aggregators. Repair audit hides saved cards without a verified monthly price and persists evidence-backed price repairs; bootstrap republishes the cleaned list to configured Drive, e-mail and Telegram channels; CI env-example coverage restored. RELIABILITY / USER_VALUE.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P129.49 — ImmoFinder direct-page verification
+
+- Search snippets no longer qualify as proof of a listing. Cards require fetched detail-page evidence from the same final URL and one unambiguous matching price; redirect mismatches and evidence conflicts are hidden. Rule-versioned audits rerun after deploy, and valid cards hidden by automatic rules can be restored after a successful direct re-fetch. BUGFIX.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P129.50 — ImmoFinder encrypted database snapshots and seasonal rentals
+
+- Fixed the P129.49 CI regression (`known` out of scope); every completed manual/scheduled search now commits the complete listings table to GitHub as AES-256-GCM ciphertext. Restored short-stay/seasonal discovery, requiring explicit price period, fetched detail page, concrete listing URL and verified direct contact; added evidence-quoted street-address storage/display. USER_VALUE / RELIABILITY / PRIVACY.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P129.51 — ImmoFinder search precision and discovery breadth
+
+- Broadened commune/portal queries and default freshness to one month; snippets, failed fetches, short pages and redirects are rejected before LLM/storage; final response URL is now retained and checked. Hard write-gate rejects no longer inflate kept/new counters. BUGFIX / EXPERIMENT.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P129.52 — ImmoFinder candidate loss and fetch recovery
+
+- **BUGFIX:** process SERPs query-by-query; cover all four selected communes; search portal inventory without `qdr` date cutoff; accept optional final URLs but reject mismatched listing redirects; admit useful 30+ character detail text; retry blocked/empty public pages via URL-verified Jina Reader; invalidate old-version `seen` decisions; clear URL-level `seen` entries on manual deletion; log skip/reject/keep stages.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P129.53 — CI metadata and complete seen-cache purge
+
+- **BUGFIX:** sync nested package-lock patch metadata; add migration 027 to truncate every legacy `immofinder_seen` row; bump search-rule cache version. Listing deletion behavior unchanged.
+
 ## 2026-11 (день не указан; порядок восстановлен по версии) — P130.0 — Durable automatic ImmoFinder diagnostics handoff
 
 - **ROOT CAUSES:** the process trace capture was never installed in the server entry point; the internal scheduled-run path never published a diagnostics report; the direct publisher could silently skip when its optional Render GitHub token/repository settings were absent. The previous missing GitHub files alone cannot distinguish missing settings from an older running deployment.
@@ -3645,25 +3645,25 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - **VERSION:** bump patch metadata to `130.2` and repair-rule stamp to `130.2.5`.
 - **VERIFY:** add workflow trigger contract coverage.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P130.4A — Health check fixes from the first production run
-
-- **PROBLEM:** the first run could not compare the 7-character deployed commit, mislabelled a failed Render log collection as "not configured", and its 24 h log window exceeded the collector's pagination limit.
-- **CHANGE:** accept short commits, report the collector's own error, show "no counts" instead of zeros, and use the 180-minute window. BUGFIX; no search or publisher change.
-
 ## 2026-11 (день не указан; порядок восстановлен по версии) — P130.4 — ImmoFinder daily GitHub + Render health check
 
 - **PROBLEM:** CI, deploy state, Render runtime errors and GitHub publisher failures (HTTP 403/422) had to be inspected by hand.
 - **CHANGE:** daily and manual workflow `immofinder-health.yml` runs `scripts/immofinder-health-check.mjs`: main CI, poller, `/health` + `/ready`, deployed commit vs main, archive status, per-publisher GitHub errors, search quality; FAIL opens or updates one Issue. RELIABILITY; no search, publisher or production-config change.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P130.5A — Core CI repair after workflow cleanup
+## 2026-11 (день не указан; порядок восстановлен по версии) — P130.4A — Health check fixes from the first production run
 
-- **PROBLEM:** Core CI failed in three suites: two tests still read `project-user-value.yml`, which the owner removed, and the P130.5 probe test imported a `.ts` module in a suite that runs on plain Node.
-- **CHANGE:** dropped the assertions about the removed workflow and moved the probe test into the `tsx` suite. BUGFIX; no product behaviour change.
+- **PROBLEM:** the first run could not compare the 7-character deployed commit, mislabelled a failed Render log collection as "not configured", and its 24 h log window exceeded the collector's pagination limit.
+- **CHANGE:** accept short commits, report the collector's own error, show "no counts" instead of zeros, and use the 180-minute window. BUGFIX; no search or publisher change.
 
 ## 2026-11 (день не указан; порядок восстановлен по версии) — P130.5 — Live GitHub App diagnosis and self-reporting health
 
 - **PROBLEM:** after the App permissions were changed the health run stayed red, because it judged the GitHub App from old log lines and gave no view of what the App and its installation really hold.
 - **CHANGE:** secret-protected `GET /api/immofinder/github/probe` states the App's and installation's permissions, repository access and whether a write token can be minted now, with one named cause and fix; the health check uses it, treats old log failures as history once it is OK, and commits `data/immofinder/health/latest.json` so the next repository archive carries current diagnostics. The poller runs every 10 minutes and collects Render logs only on failure. RELIABILITY; no search change.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P130.5A — Core CI repair after workflow cleanup
+
+- **PROBLEM:** Core CI failed in three suites: two tests still read `project-user-value.yml`, which the owner removed, and the P130.5 probe test imported a `.ts` module in a suite that runs on plain Node.
+- **CHANGE:** dropped the assertions about the removed workflow and moved the probe test into the `tsx` suite. BUGFIX; no product behaviour change.
 
 ## 2026-11 (день не указан; порядок восстановлен по версии) — P130.6 — ImmoFinder: stop garbage cards (rooms=0 / empty SERP)
 
@@ -3685,6 +3685,11 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - **PROBLEM:** site:homegate.ch SERP only returns trefferliste (0 detail candidates); Anibis Bern/Obwalden accepted for Chur; immobilier /chur/ URL lost municipality after LLM.
 - **CHANGE:** keep Homegate/ImmoScout trefferliste and expand to /mieten/{id}; OUTSIDE covers other cantons; municipality fallback from URL path. BUGFIX.
 
+## 2026-11 (день не указан; порядок восстановлен по версии) — P130.10 — Homegate list→detail expansion, price main-rent preference, challenge Jina
+
+- **PROBLEM:** Chur run 852a2499 kept 0: Homegate trefferliste tagged expandableIndex but never expanded (flag dropped before processItems); Flatfox Adlerweg CHF 1510+garage rejected as price_ambiguous; Tutti "Security check" skipped Jina and burned an LLM call as not_single_listing.
+- **CHANGE:** expand Homegate/ImmoScout index pages into up to 6 detail URLs; priceVerdict only suspects when pick cannot choose (prefer gross/labelled/largest 900–4500); challenge phrases include Security check → Jina; early nonListing on challenge titles. BUGFIX.
+
 ## 2026-11 (день не указан; порядок восстановлен по версии) — P130.10A — Restore pipeline + fix undefined text in geo prefilter
 
 - **PROBLEM:** Core CI typecheck/build failed after P130.10: text not in scope in post-extraction loop; pipeline was left as placeholder; per-patch apply scripts violated scripts-integrity.
@@ -3705,18 +3710,13 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - **PROBLEM:** Chur run 6b3eeecb kept=0. Homegate trefferliste expanded to 0 detail URLs. iCasa dropped rooms_unknown after LLM timeout. UrbanHome unavailable title missed.
 - **CHANGE:** harvest bare /mieten|/rent ids from list HTML; rooms fallback from SERP title/snippet; broaden unavailable regex. BUGFIX.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P130.10 — Homegate list→detail expansion, price main-rent preference, challenge Jina
-
-- **PROBLEM:** Chur run 852a2499 kept 0: Homegate trefferliste tagged expandableIndex but never expanded (flag dropped before processItems); Flatfox Adlerweg CHF 1510+garage rejected as price_ambiguous; Tutti "Security check" skipped Jina and burned an LLM call as not_single_listing.
-- **CHANGE:** expand Homegate/ImmoScout index pages into up to 6 detail URLs; priceVerdict only suspects when pick cannot choose (prefer gross/labelled/largest 900–4500); challenge phrases include Security check → Jina; early nonListing on challenge titles. BUGFIX.
-
 ## 2026-11-26 — P131.9A — locality pre-filter + 410 demotion + G6 push integrity
 
 - **Problem:** last live run 0 kept (82 locality prefilter, 19 outside_target, UrbanHome 410s); connector truncation took live.ts offline.
 - **Change:** `liveFilters.ts` (titleHint locality gate, tourist skip, 410 weight/block); entity-safe plainText; G6 in OPERATIONS.
 - **Scope:** ImmoFinder source-first path only; hard gates unchanged.
 
-## 2026-11-27 — 2026-11-27 — ImmoFinder retired; ImmoGR WP1 started
+## 2026-11-27 — ImmoFinder retired; ImmoGR WP1 started
 
 - Retired ImmoFinder UI/API/workflows and removed legacy live-acceptance automation; preserved historical source and data read-only.
 - Established isolated ImmoGR product entry, API status, configuration/data namespace, specifications, source research, and acceptance gates.
@@ -3725,16 +3725,11 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 
 > **Property-search status — owner decision 2026-11-27:** ImmoFinder is permanently retired and must not be run, developed, or used. Any ImmoFinder material below is historical archive only: it is not a current requirement, roadmap, technical instruction, or source of decisions. ImmoGR is the sole active property-search project; its current authority is the docs/IMMOGR_*.md document set.
 
-## 2026-11-27 — P131.15 — 2026-11-27 — ImmoGR local structured fact suggestions (P131.15)
-
-- Added client-side JSON-LD extraction for local HTML pages; title, type, price, currency, explicit rental period, locality and availability are editable suggestions, never auto-verified.
-- Switching source resets capture fields to prevent cross-listing contamination. No remote page fetch is introduced.
-
-## 2026-11-27 — 2026-11-27 — ImmoGR locality scope correction
+## 2026-11-27 — ImmoGR locality scope correction
 
 - Replaced municipality targeting with the owner's exact 44 localities, split into two independently selectable groups; added API validation and additive locality persistence.
 
-## 2026-11-27 — 2026-11-27 — ImmoGR WP2 owner decisions and manual research mode
+## 2026-11-27 — ImmoGR WP2 owner decisions and manual research mode
 
 - Approved all-29-source user-initiated manual research independent of automation eligibility; documented “Ручной просмотр”, structured capture, provenance and no-bypass boundaries.
 - Added owner-approved rule-conflict escalation to AGENTS.md and expanded WP2 acceptance, data and architecture contracts.
@@ -3787,45 +3782,41 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 
 - Reconciled module, architecture, API, test and user-value status; patch/lock/repair stamps aligned.
 
-## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — production yield/diagnostics correction
-
-- Correct preview kept flags after no-contact-route rejection; add authoritative accepted-level/provider availability counters; base CI threshold on persisted kept counts; poll completed diagnostics by runId.
-
-## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — live acceptance deploy identity
-
-- Wait for the exact pushed commit to appear in production `/health` before starting the bounded live search.
-
-## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — manual automation trigger
-
-- Allow explicit `manualRun:true` for the existing secret-authenticated run endpoint to bypass only the schedule-due check; normal secret requests remain schedule ticks.
-
-## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — live trigger correction
-
-- Distinguish explicit secret-authenticated manual automation from schedule ticks so CI can start a real production search while the scheduler remains disabled.
-
 ## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — follow-up — CI contract migration
 
 - Update the workflow contract test to validate the new CI-gated production live-acceptance job instead of the retired issue-comment workflow.
-
-## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — live acceptance in Core CI
-
-- Bound production live search to Core CI behind an explicit commit marker; report sanitized counts and provider-call evidence only.
-
-## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — owner-name chrome filter
-
-- Stop contact-page UI labels (e.g. Kontaktformular) from being appended to extracted owner names on Flatfox detail pages.
 
 ## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — half-room parser
 
 - Accept Swiss `3 ½ Zimmer` with whitespace before the half-mark in the production room regex.
 
+## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — live acceptance deploy identity
+
+- Wait for the exact pushed commit to appear in production `/health` before starting the bounded live search.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — live acceptance in Core CI
+
+- Bound production live search to Core CI behind an explicit commit marker; report sanitized counts and provider-call evidence only.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — live trigger correction
+
+- Distinguish explicit secret-authenticated manual automation from schedule ticks so CI can start a real production search while the scheduler remains disabled.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — manual automation trigger
+
+- Allow explicit `manualRun:true` for the existing secret-authenticated run endpoint to bypass only the schedule-due check; normal secret requests remain schedule ticks.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — owner-name chrome filter
+
+- Stop contact-page UI labels (e.g. Kontaktformular) from being appended to extracted owner names on Flatfox detail pages.
+
+## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — production yield/diagnostics correction
+
+- Correct preview kept flags after no-contact-route rejection; add authoritative accepted-level/provider availability counters; base CI threshold on persisted kept counts; poll completed diagnostics by runId.
+
 ## 2026-11 (день не указан; порядок восстановлен по версии) — P131.9 — source-first CI alignment
 
 - Align category tests to the C131 source-first runner; retire automated legacy-search payload restoration.
-
-## 2026-11-27 — P131.12 — 2026-11-27 — ImmoGR WP2 manual research activation (P131.12)
-
-- Activated the WP2 manual-research UI/API stage and made its locality selector independent of discovery filters.
 
 ## 2026-11-27 — P131.12 — 2026-11-27 — ImmoGR notebook privacy hardening (P131.12)
 
@@ -3834,6 +3825,10 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 ## 2026-11-27 — P131.12 — 2026-11-27 — ImmoGR personal research notebook (P131.12)
 
 - Added all-source manual review UI, local HTML/HTM/TXT import, validated personal-note persistence, and additive migration 034.
+
+## 2026-11-27 — P131.12 — 2026-11-27 — ImmoGR WP2 manual research activation (P131.12)
+
+- Activated the WP2 manual-research UI/API stage and made its locality selector independent of discovery filters.
 
 ## 2026-11-27 — P131.13 — 2026-11-27 — ImmoGR WP2 personal notebook improvements (P131.13)
 
@@ -3845,6 +3840,11 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 
 - Added verified homepage links for the remaining three registered sources; all 29 sources now have direct homepage navigation.
 - Tightened the ImmoGR foundation test to require a valid HTTPS homepage for every source.
+
+## 2026-11-27 — P131.15 — 2026-11-27 — ImmoGR local structured fact suggestions (P131.15)
+
+- Added client-side JSON-LD extraction for local HTML pages; title, type, price, currency, explicit rental period, locality and availability are editable suggestions, never auto-verified.
+- Switching source resets capture fields to prevent cross-listing contamination. No remote page fetch is introduced.
 
 ## 2026-11-27 — P131.18A — 2026-11-27 — Load dotenv before production migrations (P131.18a)
 
@@ -3874,17 +3874,7 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - Remove personal phone numbers, email addresses and person-addressed contact lines from evidence quotations.
 - Validate field values against the content of their own evidence quotations.
 
-## 2026-11-29 — P131.23B — 2026-11-29 — Add a regression guard for manual-only automation (P131.23b)
-
-- **CHANGE:** Added a category-suite assertion that every GitHub Actions workflow has only the `workflow_dispatch` trigger; scheduled, push, PR and other automatic workflow events are rejected.
-- **OBSERVED:** Current repository contains four workflow YAML files; all expose manual dispatch only. Dependabot's weekly dependency-update schedule is separate from Actions workflows and does not run provider search jobs.
-- **NOT_RUN:** Local test suite, hosted CI, external GitHub App/bot status and Render auto-deploy disablement.
-
-## 2026-11-29 — P131.26 — 2026-11-29 — Direct-first ImmoGR discovery (P131.26)
-
-- Added robots-compliant direct source polling before Serper and Gemini; partial candidate URLs remain visible, and empty discovery is recorded instead of aborting.
-
-## 2026-11-29 — 2026-11-29 — ImmoGR audit recommendations 1–7
+## 2026-11-29 — ImmoGR audit recommendations 1–7
 
 - **CHANGE:** Separate unverified discovery leads/snippets from listing rows; add page-type/locality admission, structured catalogue handling, observed locality seeds for ImmoScout24/Newhome/RealAdvisor/UrbanHome, prioritized traversal, persistent crawl checkpoints, cross-search session reuse, provider-free continuation and diagnostics.
 - **NOT_RUN:** post-deploy live search and source-yield verification.
@@ -3896,6 +3886,12 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - Removed stale runtime guards, migration exclusions, generated inventories and documentation references; preserved existing database tables unchanged.
 - Render auto-deploy state remains a separate platform setting and must be verified independently.
 
+## 2026-11-29 — P131.23B — 2026-11-29 — Add a regression guard for manual-only automation (P131.23b)
+
+- **CHANGE:** Added a category-suite assertion that every GitHub Actions workflow has only the `workflow_dispatch` trigger; scheduled, push, PR and other automatic workflow events are rejected.
+- **OBSERVED:** Current repository contains four workflow YAML files; all expose manual dispatch only. Dependabot's weekly dependency-update schedule is separate from Actions workflows and does not run provider search jobs.
+- **NOT_RUN:** Local test suite, hosted CI, external GitHub App/bot status and Render auto-deploy disablement.
+
 ## 2026-11-29 — P131.24 — 2026-11-29 — Unified locality selection and per-commit Core CI (P131.24)
 
 - Removed group labels from the locality controls; all 45 targets remain available in one collapsed checkbox list.
@@ -3905,6 +3901,10 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 
 - Added authenticated, run-linked UI layout snapshot storage and retrieval; captures viewport/device metrics, filters, scroll, expanded sections and visible card geometry without raw HTML.
 - Explicitly marks physical screenshot capture unavailable in the browser-only flow.
+
+## 2026-11-29 — P131.26 — 2026-11-29 — Direct-first ImmoGR discovery (P131.26)
+
+- Added robots-compliant direct source polling before Serper and Gemini; partial candidate URLs remain visible, and empty discovery is recorded instead of aborting.
 
 ## 2026-11-29 — P131.27 — 2026-11-29 — ImmoGR detail-link expansion and single-column results (P131.27)
 
@@ -3930,11 +3930,11 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - Hide previously saved catalogue false positives from the live feed and mark known historical catalogue rows rejected during migration.
 - Add regression tests for RealAdvisor, Homegate, ImmoScout24 and Graubünden Tourism catalogue pages.
 
-## 2026-11-30 — 2026-11-30 — Scheduled ImmoGR source coverage sweep
+## 2026-11-30 — Scheduled ImmoGR source coverage sweep
 
 - Replaced the health-only KeepAlive visit with one provider-free direct-public source probe every 10–12 minutes, round-robin across all 32 sources for Chur and Tschiertschen; unfinished source queues resume before advancing.
 
-## 2026-12-01 — 2026-12-01 — ImmoGR mission and research-method reset (D-IMMOGR-049)
+## 2026-12-01 — ImmoGR mission and research-method reset (D-IMMOGR-049)
 
 - Replaced the two-surface/current-listing framing with one direct-to-owner rental prospecting register.
 - Made historical local accommodation catalogues and complete entry-by-entry processing primary; portals and agencies are supporting sources only.
@@ -3942,104 +3942,104 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - Marked former prompts, methodologies, benchmark lists, and crawler configs as historical/non-authoritative; existing `data/` property lists are not search inputs.
 - Documentation-only change. Runtime crawler, UI, schema, and owner-resolution implementation were not changed or validated.
 
-## 2026-12-01 — C132 — ImmoGR direct-to-owner patches 2–6
+## 2026-12-01 — ImmoGR direct-to-owner patches 2–6
 
 - Added locality-scoped historical source discovery; property identity/rental-episode candidates; public contact extraction with owner/host/intermediary roles; and a prospect-register UI with evidence links, counts and filters. Historical candidates remain eligible without current listings; no owner verification, contact-page traversal, or database-backed register is claimed.
 
-## 2026-12-01 — P132.7B — C132 — P132.7b: route ImmoGR historical discovery through BiForge's shared search carousel
+## 2026-12-01 — P132.7B — P132.7b: route ImmoGR historical discovery through BiForge's shared search carousel
 
 - Replace direct DuckDuckGo HTML fetching with locality-scoped historical queries routed through the existing Serper/Gemini carousel, retaining provider attempts and source title/snippet/query provenance in run diagnostics.
 - Search-engine result pages are discovery-only; only distinct public HTTPS result URLs enter the existing source fetcher and its unchanged evidence qualification. Failed provider queries make coverage incomplete.
 - Add isolated provider-discovery tests; Simple, Expert and Project Mode handlers and policies are not changed. Sync package and lock patch metadata.
 
-## 2026-12-01 — P132.7C — C132 — P132.7c: retain legacy-seed isolation contract wording
+## 2026-12-01 — P132.7C — P132.7c: retain legacy-seed isolation contract wording
 
 - Clarify that archived locality-specific seed registries remain excluded while active profile-generated queries use the shared BiForge search carousel. No runtime behavior change. Sync package and lock patch metadata.
 
-## 2026-12-01 — P132.7D — C132 — P132.7d: truthful provider discovery diagnostics
+## 2026-12-01 — P132.7D — P132.7d: truthful provider discovery diagnostics
 
 - Preserve sanitized per-query search outcomes, provider chains, reasons, latencies and discovered source metadata in immutable run archives and diagnostic logs.
 - Count no-grounding responses as unsuccessful discovery, distinguish provider failures from skipped/circuit-open attempts, and require every planned source family to return usable source material before reporting complete discovery coverage.
 - Start the run clock before provider calls so recorded start time covers discovery and crawling. Keep shared BiForge search routing and Simple Direct, Expert and Project Mode handlers unchanged.
 - Add regression tests for empty Serper grounding, Gemini quota/circuit-open outcomes and incomplete coverage. No API keys, raw response bodies or fetched page text are archived.
 
-## 2026-12-01 — P132.7E — C132 — P132.7e: count every empty or skipped query as unsuccessful
+## 2026-12-01 — P132.7E — P132.7e: count every empty or skipped query as unsuccessful
 
 - Make the aggregate discovery failure counter include no-grounding and skipped queries as well as provider errors; preserve the separate reason counters.
 
-## 2026-12-01 — P132.7F — C132 — P132.7f: switch ImmoGR button to GitHub locality archive
+## 2026-12-01 — P132.7F — P132.7f: switch ImmoGR button to GitHub locality archive
 
 - Disconnect ImmoGR from external search providers; route the button to deterministic local archive search and expose source-family coverage. Initialize the Tschiertschen archive workspace; preserve the other three modes.
 
-## 2026-12-01 — P132.7G — C132 — P132.7g: align ImmoGR contracts with archive-only button
+## 2026-12-01 — P132.7G — P132.7g: align ImmoGR contracts with archive-only button
 
 - Replace obsolete source-first UI/route assertions with archive-only endpoint, coverage and evidence contracts; keep independent Simple Direct/Expert/Project tests in the same core gate.
 
-## 2026-12-01 — P132.7H — C132 — P132.7h: search full text in local archive documents
+## 2026-12-01 — P132.7H — P132.7h: search full text in local archive documents
 
 - Extend local-only ImmoGR search to extracted document text and safe textPath references; show matching archive documents separately from verified property cards.
 
-## 2026-12-01 — P132.7I — C132 — P132.7i: start Tschiertschen archive research and storage policy
+## 2026-12-01 — P132.7I — P132.7i: start Tschiertschen archive research and storage policy
 
 - Begin source-first archive collection with 8 source/document records and 30 provisional candidates transcribed from a historical 2015/16 accommodation directory. Original issue, unit identity, rental address and ownership remain unverified; source coverage is incomplete.
 - Add archive format/storage policy and locality registry seed. No original binaries copied; storage cap is policy-only.
 
-## 2026-12-01 — P132.7J — C132 — P132.7j: create 45-locality archive registry
+## 2026-12-01 — P132.7J — P132.7j: create 45-locality archive registry
 
 - Add canonical locality IDs/names/groups for all 45 targets, with explicit pending alias/postcode/boundary verification; no invented geography. Only Tschiertschen archive is currently seeded.
 
-## 2026-12-01 — P132.7K — C132 — P132.7k: align archive content regression tests and docs allowlist
+## 2026-12-01 — P132.7K — P132.7k: align archive content regression tests and docs allowlist
 
 - Update the repository prose allowlist and archive-only isolation contract to validate the populated Tschiertschen archive (30 provisional records, 8 documents) instead of the former empty-scaffold state.
 
-## 2026-12-01 — P132.7L — C132 — P132.7l: source archive expansion, provisional labels and budget gate
+## 2026-12-01 — P132.7L — P132.7l: source archive expansion, provisional labels and budget gate
 
 - Extend Tschiertschen source inventory with four contextual sources; archive now 12 sources/documents and remains incomplete. Correct 2015/16 entry count to 30.
 - Label historical candidate cards as unverified; add a 2 GB archive byte/schema audit and scheduled GitHub Actions gate. Repair archive population test expectations and docs allowlist.
 
-## 2026-12-01 — P132.7M — C132 — P132.7m: fix archive isolation regression test and workflow governance
+## 2026-12-01 — P132.7M — P132.7m: fix archive isolation regression test and workflow governance
 
 - Repair JSONL newline parsing and updated document counts in archive tests; budget workflow remains manual-only per governance, while the archive audit is integrated into Core CI.
 
-## 2026-12-01 — P132.7N — C132 — P132.7n: fix remaining JSONL newline escape
+## 2026-12-01 — P132.7N — P132.7n: fix remaining JSONL newline escape
 
 - Correct the document JSONL line splitter in archive regression test; the property file splitter was fixed in the previous attempt.
 
-## 2026-12-01 — P132.7O — C132 — P132.7o: extract historical directory details and split unit records
+## 2026-12-01 — P132.7O — P132.7o: extract historical directory details and split unit records
 
 - Expand 2015/16 Tschiertschen brochure transcription with map grid, historic contacts, phones and legible room/area/capacity fields; distinguish contact postal address from rental address. Split Sunnegga into two unit candidates (31 candidates from 30 directory entries).
 - Update archive tests and coverage count. Original brochure still unverified; no current owner status asserted.
 
-## 2026-12-01 — P132.7P — C132 — P132.7p: expand Tschiertschen source inventory and correct 31-unit counts
+## 2026-12-01 — P132.7P — P132.7p: expand Tschiertschen source inventory and correct 31-unit counts
 
 - Add historical HLS/2008 fusion/1956 hotel-ad/1992 tourism concept/2017 village-history sources. Tschiertschen archive reaches 17 source and document records; 31 unit candidates from 31 brochure listings, including two Sunnegga apartments. Correct tests for counts and source-title/extracted text.
 
-## 2026-12-01 — P132.7Q — C132 — P132.7q: synchronize source text extract and record measured archive size
+## 2026-12-01 — P132.7Q — P132.7q: synchronize source text extract and record measured archive size
 
 - Synchronize the 2015/16 text file with the compact document extraction; record archive byte measurement from the committed GitHub tree (Git history not measured).
 
-## 2026-12-01 — P132.7R — C132 — P132.7r: fix archive test source/document counts
+## 2026-12-01 — P132.7R — P132.7r: fix archive test source/document counts
 
 - Update the archive isolation test to assert 17 source/document records and 31 listings/unit candidates; prior test still expected 12 documents.
 
-## 2026-12-01 — P132.7S — C132 — P132.7s: update archive status documentation
+## 2026-12-01 — P132.7S — P132.7s: update archive status documentation
 
 - Document the 17-source/17-document, 31-candidate Tschiertschen archive, 45-locality index, 109,395-byte measurement, CI budget gate, and outstanding collector/OCR/44-locality coverage gaps.
 
-## 2026-12-01 — P132.7T — C132 — P132.7t: current-directory cross-checks and status labels
+## 2026-12-01 — P132.7T — P132.7t: current-directory cross-checks and status labels
 
 - Add Chur Tourism current directory as supporting source; cross-check 11 historical candidates against current listings (including two Sunnegga units). Capture current rental addresses/contacts while preserving historical contact data. Label cross-checked cards separately; legal owner remains unverified.
 
-## 2026-12-01 — P132.7U — C132 — P132.7u: split Montalin into two independently listed units
+## 2026-12-01 — P132.7U — P132.7u: split Montalin into two independently listed units
 
 - Current Chur Tourismus listing describes Montalin upper/lower apartments separately (3.5/2.5 rooms, 65/41 m²). Split into two candidate cards; historic 2015/16 listing remains whole-house only, not unit-specific.
 - Update archive counts to 32 unit records, 12 cross-checked and 20 historical-only.
 
-## 2026-12-01 — P132.7W — C132 — P132.7w: repair stale source-count assertion and reconcile unit totals
+## 2026-12-01 — P132.7W — P132.7w: repair stale source-count assertion and reconcile unit totals
 
 - Remove outdated 17-record assertion; snapshot now has 18 sources/documents, 31 historic listings, and 32 unit candidates after splitting current Montalin upper/lower units.
 
-## 2026-12-01 — P132.7X — C132 — P132.7x: four-locality source archive inventory
+## 2026-12-01 — P132.7X — P132.7x: four-locality source archive inventory
 
 - Owner-directed phase: archive sources only; property discovery paused. Priority sequence Tschiertschen → Praden → Passugg → Chur. Combined archive data ceiling 500 MB.
 - Added 37 source discovery metadata leads (Tschiertschen 8, Praden 9, Passugg 8, Chur 12) with concise summaries, URLs, dates, capture/rights status. Stored in `data/immogr/archive/source-inventory-4localities.json`.
@@ -4047,7 +4047,7 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - No binary originals downloaded, no OCR, no Wayback/Common Crawl exhaustive query, no property research. Records are not complete captures. Aggregate size not yet measured.
 - CI/deploy not verified for this commit.
 
-## 2026-12-01 — P132.7Y — C132 — P132.7y: KeepAlive-driven resumable source archive collector
+## 2026-12-01 — P132.7Y — P132.7y: KeepAlive-driven resumable source archive collector
 
 - Connect the existing Render KeepAlive 10–12 minute callback to a bounded archive-only collection cycle; no separate cron or provider search is introduced.
 - Add a resumable source collector that processes one public source lead per cycle and adds validated same-site archival/document links as resumable leads in strict Tschiertschen → Praden → Passugg → Chur order, extracts compact HTML/PDF text, records access/OCR/manual-review outcomes, and commits source metadata/documents/checkpoints directly to GitHub main using a non-force ref update.
@@ -4055,13 +4055,13 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - Property extraction/card generation remains disabled in this collector. No changes to Simple Direct, Expert or Project Mode.
 - Added regression tests for locality priority, stable source IDs, HTML text extraction and callback wiring. Runtime token availability, first live collection cycle, CI and Render deployment remain to be verified.
 
-## 2026-12-01 — P132.7Z — C132 — P132.7z: collector typecheck corrections
+## 2026-12-01 — P132.7Z — P132.7z: collector typecheck corrections
 
 - Fix the first CI typecheck findings in the KeepAlive archive collector: import the PDF link extractor and include discovered links in the cycle capture result type.
 - Keep source-only behavior, locality priority, 500 MB enforcement, GitHub-main persistence and KeepAlive cadence unchanged.
 - Version patch metadata synchronized to 132.7z. CI rerun and Render deployment verification pending.
 
-## 2026-12-01 — P132.8A — C132 — P132.8a: IIIF archival manifest fallback and permanent-failure handling
+## 2026-12-01 — P132.8A — P132.8a: IIIF archival manifest fallback and permanent-failure handling
 
 - When an e-manuscripta item page returns HTTP 403, the collector now tries its public IIIF manifest endpoint; parses bibliographic metadata and enumerates scan-page URLs without bypassing the access restriction.
 - Add explicit handling for IIIF JSON manifests and scan-page metadata; image-only pages remain flagged for OCR/manual review, not falsely treated as OCR text.
@@ -4069,25 +4069,25 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - Reset retry counters on successful capture. Keep 500 MB cap, source-only scope, locality priority and no-property-extraction rule.
 - Bump package patch metadata to 132.8a; tests added for IIIF metadata extraction. CI and Render redeploy pending.
 
-## 2026-12-01 — P132.8B — C132 — P132.8b: suppress CI for data-only archive commits
+## 2026-12-01 — P132.8B — P132.8b: suppress CI for data-only archive commits
 
 - Add GitHub Actions `[skip ci]` alongside Render `[skip render]` to every collector-generated archive-data commit. This prevents repeated full test/build runs during the 10–12 minute archive collection cadence; application-code commits still run CI and deploy normally.
 - Add a regression assertion for both skip directives. No collection behavior or locality priority change.
 - Synchronize package metadata to 132.8b.
 
-## 2026-12-01 — P132.8C — C132 — P132.8c: IIIF item-ID parser correction
+## 2026-12-01 — P132.8C — P132.8c: IIIF item-ID parser correction
 
 - Correct the e-manuscripta fallback item-ID parser to use path-segment extraction and numeric validation, avoiding over-escaped regular-expression syntax.
 - Keep public IIIF manifest fallback, immediate permanent-error classification and `[skip render] [skip ci]` on data commits.
 - Synchronize package metadata to 132.8c. CI and Render deployment pending.
 
-## 2026-12-01 — P132.8D — C132 — P132.8d: typed permanent-failure classification
+## 2026-12-01 — P132.8D — P132.8d: typed permanent-failure classification
 
 - Fix TypeScript narrowing for the source failure classifier by testing a local string value rather than the open-ended inventory record field.
 - Preserve immediate manual-review handling for permanent 401/403/404/410 and access-policy failures, plus transient retries.
 - Synchronize package metadata to 132.8d. CI and Render deployment pending.
 
-## 2026-12-01 — P132.8E — C132 — P132.8e: live archive collection status and expanded Tschiertschen seed set
+## 2026-12-01 — P132.8E — P132.8e: live archive collection status and expanded Tschiertschen seed set
 
 - Record successful deployment of KeepAlive-driven archive collector at code commit `27e2ac8cf111cba4016a2b085aeaa0974cdcec5f`; Core CI typecheck, core tests, source-first smoke and production build passed.
 - Record first live KeepAlive visit (health HTTP 200) and first Tschiertschen lead outcome: e-manuscripta item and IIIF fallback returned HTTP 403 from Render; lead marked manual review immediately, no access-control bypass. Public bibliographic metadata was captured manually.
@@ -4095,51 +4095,51 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - Tschiertschen archive now indexes 35 documents and 34 source records. Aggregate four-locality working-tree size measured at 176,693 bytes (0.169 MiB) against 500,000,000 bytes.
 - Data-only archive commits carry `[skip render] [skip ci]`; no code changes to Simple Direct, Expert or Project Mode. Package patch metadata synchronized to 132.8e.
 
-## 2026-12-01 — P132.8F — C132 — P132.8f: Tschiertschen archive catalogue expansion
+## 2026-12-01 — P132.8F — P132.8f: Tschiertschen archive catalogue expansion
 
 - Add a structured N10 Hurler item-level index containing 52 Tschiertschen-related entries from the public State Archive finding aid (751-photo collection, 1915–ca. 1950); include item identifiers, descriptions, periods and rights notes, without copying restricted image binaries.
 - Add further item-level 1908 Meisser photographs and metadata-only State Archive records to the Tschiertschen archive.
 - Current four-locality inventory: 65 leads (Tschiertschen 36, Praden 9, Passugg 8, Chur 12). Tschiertschen archive: 47 documents, 45 source records, 83 structured entries. Aggregate working tree 223,702 bytes (0.213 MiB) of 500,000,000 bytes.
 - Update technical report and storage documentation; synchronize package metadata to 132.8f. No runtime behavior change.
 
-## 2026-12-01 — P132.8G — C132 — P132.8g: Tschiertschen source-family enrichment
+## 2026-12-01 — P132.8G — P132.8g: Tschiertschen source-family enrichment
 
 - Add four e-periodica source records: 1924 Güdaspitz/topography article, 1983 Tschiertschen–Valzeina social-history study, 1941 Hadrian aureus archaeological note and bibliographic reference to the 1929 municipal constitution.
 - Current inventory: 69 leads (Tschiertschen 40, Praden 9, Passugg 8, Chur 12). Tschiertschen archive: 51 documents, 49 source records, 83 structured catalogue entries. Aggregate four-locality working tree: 235,875 bytes (0.225 MiB) of 500,000,000 bytes.
 - Update technical and storage reports; synchronize package metadata to 132.8g. Data/documentation only; no runtime code change.
 
-## 2026-12-01 — P132.8H — C132 — P132.8h: Schmidli 131-item photographic catalogue
+## 2026-12-01 — P132.8H — P132.8h: Schmidli 131-item photographic catalogue
 
 - Add the complete 131-signature Tschiertschen subset FN XXII/001–131 from the public 23-page Josef Schmidli photo finding aid, with item references, descriptions and dates. Original photographs are not copied; State Archive copyright and internal-use restrictions are recorded.
 - Tschiertschen archive now indexes 52 documents, 49 source records and 214 structured catalogue entries, including 52 N10 Hurler items and 131 FN XXII Schmidli items.
 - Four-locality inventory remains 69 source leads (Tschiertschen 40, Praden 9, Passugg 8, Chur 12). Aggregate working-tree size is 266,729 bytes (0.254 MiB) of 500,000,000 bytes.
 - Update technical/storage reports; synchronize package metadata to 132.8h. No runtime behavior change.
 
-## 2026-12-01 — P132.8I — C132 — P132.8i: conflict-safe archive commits
+## 2026-12-01 — P132.8I — P132.8i: conflict-safe archive commits
 
 - Handle GitHub main advancing between archive read and write. On a non-fast-forward 422, the collector refreshes the current tree, merges newly added source leads/documents/registry entries and manifest counts without dropping concurrent archive updates, then retries the non-force ref update once.
 - Preserve latest-only inventory records and existing property counts during merge; retry remains bounded and idempotent. Data commits continue to use `[skip render] [skip ci]`.
 - Add a regression test for merge semantics. Package patch metadata synchronized to 132.8i; CI and Render deploy pending.
 
-## 2026-12-01 — P132.8J — C132 — P132.8j: archive-growth-aware test and concurrency retry validation
+## 2026-12-01 — P132.8J — P132.8j: archive-growth-aware test and concurrency retry validation
 
 - Make archive-budget test accept an enriched Tschiertschen documents index (`>=18`) rather than hard-coding the original 18-document baseline; existing property-record isolation assertion remains exact.
 - Retain bounded non-fast-forward retry/merge logic and its regression test from P132.8i.
 - CI initially failed on the stale 18-document fixture after the archive grew to 52 documents; no runtime regression was indicated. Package metadata synchronized to 132.8j. CI and Render deploy pending.
 
-## 2026-12-01 — P132.8K — C132 — P132.8k: typed inventory merge retry
+## 2026-12-01 — P132.8K — P132.8k: typed inventory merge retry
 
 - Fix TypeScript inference in the bounded GitHub non-fast-forward recovery path by explicitly typing the URL map and proposed inventory records.
 - Keep latest-only leads and manual rights/source IDs intact while applying the active lead's capture status. No force push; one CAS retry.
 - Synchronize package metadata to 132.8k. CI and Render deployment pending.
 
-## 2026-12-01 — P132.8L — C132 — P132.8l: source-first test accepts growing archives
+## 2026-12-01 — P132.8L — P132.8l: source-first test accepts growing archives
 
 - Update source-first isolation assertions to validate manifest/document consistency and minimum baseline counts instead of hard-coding the original 18 sources/documents and 31 entries. Keep the exact 32-property isolation checks unchanged.
 - Latest CI run passed TypeScript and 137/138 core tests; the sole failure was the stale 18-source/document fixture after archive enrichment. This patch addresses that failure.
 - Current Tschiertschen archive: 61 documents, 57 source records, 221 structured entries; four-locality inventory 78 leads (Tschiertschen 49, Praden 9, Passugg 8, Chur 12). Package metadata synchronized to 132.8l; CI and Render deployment pending.
 
-## 2026-12-01 — P132.8M — C132 — P132.8m: rights-aware original downloads and fuller text capture
+## 2026-12-01 — P132.8M — P132.8m: rights-aware original downloads and fuller text capture
 
 - Expand selectable-text extraction from 1,200 to 100,000 characters per source; raise bounded PDF limits to 250 pages and 15 MB per response.
 - Save original PDF/non-text binaries only when the source explicitly declares Public Domain, CC0, CC BY/CC BY-SA or equivalent open reuse rights; retain attribution metadata, byte size and SHA-256. Do not copy NC/ND, internal, restricted or unclear-rights material.
@@ -4147,291 +4147,480 @@ Owner decision: stop gating every patch on phrase/heuristic routing asserts.
 - Keep one-source-per-cycle resumability, four-locality priority, 500,000,000-byte cap, GitHub-main CAS commits and no property extraction. Adjust existing KeepAlive cadence to 12–14 minutes as directed.
 - Add regression coverage for open-rights retention and entity-decoded links. CI and live deployment verification pending.
 
-## 2026-12-01 — P132.8N — C132 — P132.8n: collector type correction after P132.8m build failure
-
-- Fix the archive blob update type so base64 originals are passed to GitHub as binary blobs, not narrowed to `never` by TypeScript.
-- Correct open-license classification to reject CC-NC and CC-ND while accepting Public Domain, CC0, CC BY and CC BY-SA.
-- Keep the P132.8m improvements: 100,000-character text capture, 15 MB response ceiling, 250-page PDF limit, binary SHA-256 and 12–14 minute KeepAlive cadence. CI and Render verification pending.
-
-## 2026-12-01 — P132.8N — C132 — P132.8n: archive-link canonicalization and cross-locality assignment
+## 2026-12-01 — P132.8N — P132.8n: archive-link canonicalization and cross-locality assignment
 
 - Normalize discovered HTML links: decode `&amp;`, remove fragments, deduplicate same-page anchors, and infer the target locality from linked filename/URL.
 - Correct Dorfverein child leads: remove the skip-to-content pseudo-source, normalize the Tschiertschen history PDF URL, and move `Geschichte_Praden.pdf` into Praden rather than Tschiertschen.
 - Current inventory: 80 leads (Tschiertschen 50, Praden 10, Passugg 8, Chur 12). Tschiertschen archive: 63 documents, 59 source records, 221 structured entries. Aggregate working-tree size 304,196 bytes (0.290 MiB) of 500,000,000 bytes.
 - Add regression tests; package metadata synchronized to 132.8n. CI and Render deployment pending.
 
-## 2026-12-01 — P132.8O — C132 — P132.8o follow-up: persist permitted binary originals
+## 2026-12-01 — P132.8N — P132.8n: collector type correction after P132.8m build failure
+
+- Fix the archive blob update type so base64 originals are passed to GitHub as binary blobs, not narrowed to `never` by TypeScript.
+- Correct open-license classification to reject CC-NC and CC-ND while accepting Public Domain, CC0, CC BY and CC BY-SA.
+- Keep the P132.8m improvements: 100,000-character text capture, 15 MB response ceiling, 250-page PDF limit, binary SHA-256 and 12–14 minute KeepAlive cadence. CI and Render verification pending.
+
+## 2026-12-01 — P132.8O — P132.8o follow-up: persist permitted binary originals
 
 - Ensure the collector writes rights-approved PDF/image bytes to `originals/` as base64 Git blobs; selectable-text PDFs are included, not just scanned PDFs. Binary bytes are counted against the aggregate 500 MB cap.
 - Fix `updates` typing so binary payloads pass through the CAS retry path; correct link-normalization test fixtures to use the source page's relative URL semantics.
 - Package metadata synchronized to 132.8o; CI and Render deployment pending.
 
-## 2026-12-01 — P132.8O — C132 — P132.8o: rights-aware originals, IIIF image capture and 12–14 minute cadence
+## 2026-12-01 — P132.8O — P132.8o: rights-aware originals, IIIF image capture and 12–14 minute cadence
 
 - Keep Render KeepAlive visits at 12–14 minute intervals. Increase per-source extraction ceilings while preserving the 500 MB four-locality aggregate cap.
 - Retain original PDFs/images only when rights explicitly permit reuse (Public Domain, CC0, CC BY/CC BY-SA or Open Government Data); block NC, ND, internal, restricted and permission-required material, including CC BY-SA-NC/ND and NonCommercial/NoDerivatives variants.
 - Persist permitted originals under locality `originals/` with SHA-256 and byte length, count decoded binary size against the cap, and retain selectable-text PDF originals when rights permit. Follow IIIF image links from same-host manifests and inherit the parent source's rights status.
 - Fix TypeScript typing for binary blob updates and add tests for rights exclusions, binary persistence, link normalization and locality inference. Package metadata synchronized to 132.8o; CI and Render deployment pending.
 
-## 2026-12-01 — P132.8P — C132 — P132.8p: expanded Tschiertschen archival item coverage
+## 2026-12-01 — P132.8P — P132.8p: expanded Tschiertschen archival item coverage
 
 - Add 11 direct State Archive / Porta Cultura item-level metadata records: municipal dossier A I/20b 122; Skihaus Furklis photo; Zeznas aerial photo; six Schmidli FN XXII hotel/interior photos; two Hurler N10 Café Weisshorn photos. Rights restrictions are retained; original images are not copied.
 - Current inventory: 92 source leads (Tschiertschen 62, Praden 10, Passugg 8, Chur 12). Tschiertschen has 75 documents, 72 source records and 232 structured entries. 64 leads remain pending; 23 metadata-only, 3 manual-review and 2 captured-text.
 - Measured four-locality working tree: 338,908 bytes (0.323 MiB) of 500,000,000 bytes. KeepAlive interval 12–14 minutes; source capture active.
 - Package metadata synchronized to 132.8p. CI pending; Render runtime unchanged.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.1 — C132 — P132.1: Live testing reliability
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.1 — P132.1: Live testing reliability
 
 - Bound foreground discovery to one 15-second attempt per selected source (16 concurrent workers); timed-out queues remain checkpointed for provider-free background continuation.
 - Product version raised to 132; real-source outcome validation remains open.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.2A — C132 — P132.2a: lock metadata correction
-
-- Correct malformed package-lock patch metadata from P132.2; no runtime behavior change.
-
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.2 — C132 — P132.2: truthful continuation diagnostics
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.2 — P132.2: truthful continuation diagnostics
 
 - Report foreground retry budget as zero and identify provider-free background queue resumption explicitly.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.3A — C132 — P132.3a: card price formatting correction
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.2A — P132.2a: lock metadata correction
 
-- Ensure the currency and numeric amount render together in the minimal card.
+- Correct malformed package-lock patch metadata from P132.2; no runtime behavior change.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.3B — C132 — P132.3b: card contract test alignment
-
-- Updated UI regression tests to enforce the new four-field card contract and remove obsolete assertions for deleted card metadata.
-
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.3C — C132 — P132.3c: snapshot and regression alignment
-
-- Tablet snapshots now capture the same four card facts and original link instead of removed title/badge elements.
-- Scope the card regression assertion to rendered JSX rather than legacy CSS class definitions.
-
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.3 — C132 — P132.3: minimal listing cards
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.3 — P132.3: minimal listing cards
 
 - Result cards now contain exactly locality, price, room count and the original listing link; removed title, snippets, property type, advertiser, freshness, status and evidence from cards.
 - Persist and return the already-extracted room count through PostgreSQL and the listings API.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4A — C132 — P132.4a: evidence fixture alignment
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.3A — P132.3a: card price formatting correction
+
+- Ensure the currency and numeric amount render together in the minimal card.
+
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.3B — P132.3b: card contract test alignment
+
+- Updated UI regression tests to enforce the new four-field card contract and remove obsolete assertions for deleted card metadata.
+
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.3C — P132.3c: snapshot and regression alignment
+
+- Tablet snapshots now capture the same four card facts and original link instead of removed title/badge elements.
+- Scope the card regression assertion to rendered JSX rather than legacy CSS class definitions.
+
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4 — P132.4: fail-closed rental result gate
+
+- Search cards now require all five Owner criteria; unverified leads stay internal and non-matching saved rows are excluded.
+- Added migration 054 and boundary regression coverage.
+
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4A — P132.4a: evidence fixture alignment
 
 - Corrected property-type evidence fixtures for the strict five-condition rental gate; no runtime change.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4B — C132 — P132.4b: locality schema alignment
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4B — P132.4b: locality schema alignment
 
 - Match the strict admission query and migration to the production locality column `canton_code`.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4D — C132 — P132.4d: rental signal regex correction
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4D — P132.4d: rental signal regex correction
 
 - Corrected rental-title signal word boundaries; no other behavior change.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4E — C132 — P132.4e: strict-result UI typing
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4E — P132.4e: strict-result UI typing
 
 - Added the evidenced locality ID to the result-card type; no runtime change.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4F — C132 — P132.4f: CI fixture and lock metadata repair
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4F — P132.4f: CI fixture and lock metadata repair
 
 - Synced root lock patch metadata and made the strict-gate positive fixture explicitly evidence a rental offer.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4G — C132 — P132.4g: strict detail-page test repair
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4G — P132.4g: strict detail-page test repair
 
 - Marked the strict positive fixture as a concrete detail page; synced package and lock patch metadata.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4H — C132 — P132.4h: exact locality evidence fixture
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4H — P132.4h: exact locality evidence fixture
 
 - Corrected the strict-gate positive fixture so its locality quote is an exact substring of the fetched page text.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4I — C132 — P132.4i: align publication contract and evidence integrity
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4I — P132.4i: align publication contract and evidence integrity
 
 - Fixed the locality schema reference, required all five same-page evidence facts and exact fetched detail URL, removed owner/contact gates, and separated discovery from Search Results.
 - Reconciled normative specifications, decision IDs, regression fixtures and package patch metadata.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4J — C132 — P132.4j: close type contract and run Core CI on push
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4J — P132.4j: close type contract and run Core CI on push
 
 - Added the missing `rentalOffer` value to normalized candidate output, made empty-evidence candidates fail closed, aligned regression tests with the five-condition rule and enabled the authorized Core CI on main pushes.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4K — C132 — P132.4k: deterministic rental-offer evidence
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4K — P132.4k: deterministic rental-offer evidence
 
 - Added a page-grounded `rentalOffer` evidence quote to visible-text, microdata and JSON-LD extraction so deterministic candidates can satisfy the same five-fact gate without relying on owner/contact metadata.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4L — C132 — P132.4l: align legacy fixtures with strict result contract
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4L — P132.4l: align legacy fixtures with strict result contract
 
 - Updated deterministic extractor fixtures to explicit rental wording, 3.5–5.5 rooms and apartment/house-only results; seasonal/chalet and non-monthly examples now reject.
 - Updated foundation assertions for four-field cards, separate saved result loading and strict SQL gate; restored the full CI workflow to manual dispatch only while the provider-free Core CI remains push-triggered.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4M — C132 — P132.4m: finish evidence, archival and async policy alignment
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4M — P132.4m: finish evidence, archival and async policy alignment
 
 - Detail-page classification, not URL slug heuristics, is the positive proof of a specific listing; direct candidate URL must equal the fetched final URL.
 - French/Italian room and rental evidence matching fixed; legacy snapshot cards migrate into the unverified discovery queue, not listings.
 - Clarified the five-minute foreground budget versus durable provider-free background continuation.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4N — C132 — P132.4n: complete multilingual room evidence and version alignment
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4N — P132.4n: complete multilingual room evidence and version alignment
 
 - Room evidence validation now recognizes French `pièces` and Italian `locali`, matching the deterministic extractor's localized room parsing.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4O — C132 — P132.4o: make historical discovery archival FK-safe
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4O — P132.4o: make historical discovery archival FK-safe
 
 - Legacy snapshot leads are copied to the unverified discovery queue; the original placeholder listing rows are marked rejected rather than deleted, preserving foreign-key audit history.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4P — C132 — P132.4p: align database qualification-state constraint
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4P — P132.4p: align database qualification-state constraint
 
 - Added the missing `qualified_candidate` state to the database CHECK constraint; without it, valid strict-gate candidates could fail at persistence even after passing extraction.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4Q — C132 — P132.4q: bind qualification to deterministic page classification
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4Q — P132.4q: bind qualification to deterministic page classification
 
 - The normalizer now receives the independently classified page type for both deterministic and model extraction; a model cannot promote a catalogue by returning `listing_detail`.
 - The LLM interpretation fallback is restricted to actual detail pages with missing mandatory facts/evidence; it does not run on catalogue pages or already disproven over-budget/out-of-range candidates.
 - Listing title is no longer a hidden admission condition; only the five owner-approved facts gate publication.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4R — C132 — P132.4r: reconcile roadmap and data model
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4R — P132.4r: reconcile roadmap and data model
 
 - Updated the active roadmap and data model to reflect the sole five-condition result gate, optional owner/contact metadata, separate discovery/manual research entities and asynchronous foreground/background execution.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4S — C132 — P132.4s: isolate foreground runs and bound background discovery
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4S — P132.4s: isolate foreground runs and bound background discovery
 
 - Each user search receives a fresh run ID bound to a separate durable discovery session; historical leads are never replayed into a new run.
 - Removed broad TESTING MODE and combined user-search category. Discovery targets apartment/house rental; final admission remains the five-condition same-page gate.
 - Hardened page classification for WG, parking, hospitality, price-statistics and catalogue routes; locality matching uses exact tokens from fetched page content.
 - Added a transaction-serialized global 20,000-URL queue cap, 5,000-URL per-source cap, seven-day stale-session cleanup and migration 058.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4T — C132 — P132.4t: save ImmoGR diagnostics to GitHub
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4T — P132.4t: save ImmoGR diagnostics to GitHub
 
 - Commit each complete run snapshot, latest JSON and readable log to GitHub; return upload status.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4U — C132 — P132.4u: repair GitHub diagnostics CI assertion
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4U — P132.4u: repair GitHub diagnostics CI assertion
 
 - Correct the credential-missing assertion and enforce route-level GitHub archival wiring.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4V — C132 — P132.4v: repair diagnostics test source formatting
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4V — P132.4v: repair diagnostics test source formatting
 
 - Fix escaped test line breaks and explicit-token handling.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4W — C132 — P132.4w: remove escaped newlines from source-first regression
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4W — P132.4w: remove escaped newlines from source-first regression
 
 - Correct the assertion line separators so the test suite and typecheck parse cleanly.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4X — C132 — P132.4x: immutable detailed search archives, 30-run retention
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4X — P132.4x: immutable detailed search archives, 30-run retention
 
 - Store each completed run in its own timestamped directory with full result JSON and detailed diagnostic log; never overwrite prior run archives.
 - Keep latest-run aliases separately, migrate legacy flat JSON archives, and prune only after the new archive is saved.
 - Apply the same 30-run retention to GitHub commits and local archive; update archive path in API response and regression tests.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4Y — C132 — P132.4y: immutable archives with full fetched source text
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4Y — P132.4y: immutable archives with full fetched source text
 
 - Include extracted page text in each retrieved-source observation so archived results contain the complete bounded text fetched during the run.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4Z — C132 — P132.4z: migrate legacy GitHub archives into retained folders
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4Z — P132.4z: migrate legacy GitHub archives into retained folders
 
 - Convert valid previous flat run JSON files to timestamped result/log folders, then enforce the 30-run limit in the same archive commit.
 - Retain unparseable legacy archives locally instead of deleting them.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.4 — C132 — P132.4: fail-closed rental result gate
-
-- Search cards now require all five Owner criteria; unverified leads stay internal and non-matching saved rows are excluded.
-- Added migration 054 and boundary regression coverage.
-
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.5 — C132 — P132.5: repair source-first isolation test syntax
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.5 — P132.5: repair source-first isolation test syntax
 
 - Replace the literal escaped newline between assertions with a real line break; restore TypeScript parsing and Core CI execution.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.6A — C132 — P132.6a: correct pagination regressions and lock metadata
-
-- Give fixture objects distinct identities so conservative dedup does not collapse test cards; align both lockfile patch fields.
-
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.6 — C132 — P132.6: preserve and resume source-first crawl queue
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.6 — P132.6: preserve and resume source-first crawl queue
 
 - Follow verified same-route pagination after property details; checkpoint up to 5,000 pending URLs and resume them on the next same-locality user search.
 - Keep card admission and existing source/card extraction rules unchanged.
 
-## 2026-12 (день не указан; порядок восстановлен по версии) — P132.7 — C132 — P132.7: cumulative cards and durable crawl continuation
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.6A — P132.6a: correct pagination regressions and lock metadata
+
+- Give fixture objects distinct identities so conservative dedup does not collapse test cards; align both lockfile patch fields.
+
+## 2026-12 (день не указан; порядок восстановлен по версии) — P132.7 — P132.7: cumulative cards and durable crawl continuation
 
 - Preserve prior locality cards, resume pending URLs and skip recently visited seeds; store state on non-deploying `immogr-data` and process up to 160 pages per user search.
 
-## 2026-12-02 — P132.9 — C132 — P132.9: index owner-supplied manual PDFs
+## 2026-12-02 — P132.9 — P132.9: index owner-supplied manual PDFs
 
 - Read locality-matched PDFs from `data/immogr/archive/manual_uploads/`, extract searchable text, register source/document metadata, and attach exact-name/address/alias matches as supporting card evidence; ignore non-PDFs and preserve rights-review status.
 
-## 2026-12-02 — P132.10 — C132 — P132.10: scheduled historical rental-card extraction
+## 2026-12-02 — P132.10 — P132.10: scheduled historical rental-card extraction
 
 - Add an idempotent local-archive processor for all four ImmoGR localities. It extracts conservative, evidence-linked rental candidates from archived accommodation catalogues, preserves existing property cards, and records per-locality processing coverage.
 - Schedule processing every 10 minutes through GitHub Actions; archive acquisition remains an independent process. Generated candidates are explicitly marked for review.
 - Add an operational guide and synchronize package metadata to 132.10.
 
-## 2026-12-02 — P132.11 — C132 — P132.11: catalogue entry qualification correction
+## 2026-12-02 — P132.11 — P132.11: catalogue entry qualification correction
 
 - Recognize numbered accommodation-catalogue entries as rental candidates even when OCR text omits a rental keyword on the individual row; retain review-required status and evidence provenance.
 - Synchronize package metadata to 132.11.
 
-## 2026-12-02 — P132.12 — C132 — P132.12: Render-resident ten-minute archive processing
+## 2026-12-02 — P132.12 — P132.12: Render-resident ten-minute archive processing
 
 - Move periodic property extraction into the existing Render ImmoGR runtime, using its configured GitHub credential to read the latest GitHub main archive and persist evidence-backed candidate cards. This avoids a second GitHub writer and preserves the repository's manual-only workflow policy.
 - Keep archive source acquisition on its existing 3–4 minute KeepAlive cycle; run property extraction independently every 10 minutes, with one initial processing pass after startup. Add conflict-safe property-file merging.
 - Synchronize package metadata to 132.12.
 
-## 2026-12-02 — P132.13 — C132 — P132.13: bound scheduled extraction reads
+## 2026-12-02 — P132.13 — P132.13: bound scheduled extraction reads
 
 - Filter archive documents by rental-relevant source family before fetching separate text blobs, avoiding unnecessary GitHub API reads across the historical and museum corpus.
 - Synchronize package metadata to 132.13.
 
-## 2026-12-02 — P132.14 — C132 — P132.14: correct catalogue row parsing
+## 2026-12-02 — P132.14 — P132.14: correct catalogue row parsing
 
 - Correct escaped newline, whitespace and Unicode-normalization patterns in the scheduled catalogue extractor. The first production pass completed safely but returned zero candidates because the row regex was over-escaped; this patch enables the intended numbered-entry extraction.
 - Synchronize package metadata to 132.14.
 
-## 2026-12-02 — P132.15 — C132 — P132.15: catalogue room and area normalization
+## 2026-12-02 — P132.15 — P132.15: catalogue room and area normalization
 
 - Parse both “4 rooms” and “rooms 4” catalogue layouts and handle Swiss m² notation when extracting floor area, preventing duplicate cards for separate units with repeated building names.
 - Synchronize package metadata to 132.15.
 
-## 2026-12-02 — P132.16 — C132 — P132.16: preserve unit-level identity during catalogue matching
+## 2026-12-02 — P132.16 — P132.16: preserve unit-level identity during catalogue matching
 
 - Match a building-level catalogue label to an existing unit card only when map reference, rooms and area distinguish exactly that unit. This links repeated Sunnegga catalogue entries to their separate apartment cards without merging upper/lower Montalin units into one record.
 - Synchronize package metadata to 132.16.
 
-## 2026-12-02 — P132.17 — C132 — P132.17: merge generated catalogue candidates into unit cards
+## 2026-12-02 — P132.17 — P132.17: merge generated catalogue candidates into unit cards
 
 - When a previous candidate card shares a building label with a better-matched unit record, merge its evidence into the unit-level card and remove the duplicate candidate. This also repairs duplicates if an earlier deployment ran before the unit-matching correction.
 - Synchronize package metadata to 132.17.
 
-## 2026-12-02 — P132.18 — C132 — P132.18: merge rental episodes by period
+## 2026-12-02 — P132.18 — P132.18: merge rental episodes by period
 
 - Merge evidence IDs into an existing rental episode with the same start year instead of creating duplicate episodes when a second catalogue confirms the same period. New periods remain separate.
 - Synchronize package metadata to 132.18.
 
-## 2026-12-02 — P132.19 — C132 — P132.19: distinguish repeated catalogue entries by unit characteristics
+## 2026-12-02 — P132.19 — P132.19: distinguish repeated catalogue entries by unit characteristics
 
 - Include map reference, room count and floor area in deterministic candidate IDs so two apartments with the same building name remain separate cards. Evidence de-duplication now distinguishes different catalogue quotations for repeated names.
 - Synchronize package metadata to 132.19.
 
-## 2026-12-02 — P132.20 — C132 — P132.20: prefer established unit cards over generated duplicates
+## 2026-12-02 — P132.20 — P132.20: prefer established unit cards over generated duplicates
 
 - Prefer existing unit-level property records over previously generated building-level candidates when room count, area and map reference identify the same unit. Remove the duplicate candidate after transferring its evidence.
 - Synchronize package metadata to 132.20.
 
-## 2026-12-02 — P132.21 — C132 — P132.21: persist candidate cleanup
+## 2026-12-02 — P132.21 — P132.21: persist candidate cleanup
 
 - Count card de-duplication as a data change so obsolete generated duplicates are committed even when their evidence is already present on the established unit card.
 - Synchronize package metadata to 132.21.
 
-## 2026-12-02 — P132.22 — C132 — P132.22: reconcile whole-house listings with unit cards
+## 2026-12-02 — P132.22 — P132.22: reconcile whole-house listings with unit cards
 
 - When a whole-house catalogue entry's rooms and area equal the combined footprint of two or more independently listed apartments at the same map reference, attach whole-property evidence to those unit cards instead of creating a duplicate building-level rental card.
 - Synchronize package metadata to 132.22.
 
-## 2026-12-02 — P132.23 — C132 — P132.23: persist whole-house episode evidence merges
+## 2026-12-02 — P132.23 — P132.23: persist whole-house episode evidence merges
 
 - Detect evidence-ID additions to an existing rental episode even when the episode count is unchanged, ensuring new whole-house source references are committed to each affected unit card.
 - Synchronize package metadata to 132.23.
 
-## 2026-12-02 — P132.24 — C132 — P132.24: first production archive-processing baseline
+## 2026-12-02 — P132.24 — P132.24: first production archive-processing baseline
 
 - Record the first successful Render processing pass: 602 Tschiertschen documents scanned, 31 catalogue entries evaluated, 32 unique property cards retained, 14 cards updated with evidence and one duplicate building-level card reconciled into unit records. No new unique unit was confirmed from this catalogue; Praden, Passugg and Chur currently have no qualifying individual rental entries in the captured documents.
 - Keep the ten-minute processor and independent 3–4 minute archive collector enabled. Synchronize package metadata to 132.24.
 
-## 2026-12-02 — P132.25A — C132 — P132.25a: align archive snapshot regression counts
+## 2026-12-02 — P132.25 — P132.25: preserve processing timestamps across archive writes
+
+- During concurrent archive-collector manifest merges, retain the processing summary with the newest lastProcessedAt timestamp so a source-download commit cannot roll back the ten-minute property-processing status.
+- Synchronize package metadata to 132.25.
+
+## 2026-12-02 — P132.25A — P132.25a: align archive snapshot regression counts
 
 - Update the ImmoGR archive contract test for the current 10 provisional and 10 review-required records; preserve all 32 property records and their statuses.
 - Synchronize package metadata to 132.25a.
 
-## 2026-12-02 — P132.25 — C132 — P132.25: preserve processing timestamps across archive writes
 
-- During concurrent archive-collector manifest merges, retain the processing summary with the newest lastProcessedAt timestamp so a source-download commit cannot roll back the ten-minute property-processing status.
-- Synchronize package metadata to 132.25.
+# История поведения агента и маршрутизации моделей
+
+В исходных журналах этой серии нет надёжных календарных дат. Поэтому версии сохранены в порядке возрастания номера, отдельно от датированной истории продуктовых работ.
+
+## Дата не указана — Поведение агента v20.0.0
+
+- Release that closes the v19 review (see the v20 specification). The conversation prompt text, the model list and the chain order are NOT changed. Versions "19.1" and "19.2" were never marked in the files (everything said 19.0.0); their content is part of this release.
+- VER-01 / VER-02: version 20.0.0 in `src/config.ts`, `package.json`, `package-lock.json`, README, DEPLOY_RAILWAY.md. README "Version" section rewritten (it still said 17.0.0). `scripts/check-version.mjs` now flags any stale `v10`-`v19` / `10.x.x`-`19.x.x` label in README, DEPLOY_RAILWAY.md, `server.ts`, `App.tsx`, `config.ts`, `en.ts`, `icsBuilder.ts`, `index.html`, `railway.toml` and `.env.example` (code comment lines are exempt; before, only 10-15 and 18 were caught).
+- DOC-02: DEPLOY_RAILWAY.md rewritten to match the code: signed session cookie (not server-side tokens), `SESSION_SECRET` required (16+ characters), and all variables the server reads (`MAX_MODEL_CALLS`, `LOGIN_MAX_FAILS`, `LOGIN_WINDOW_MIN`, `TRUST_PROXY_HOPS`, `LLM_CALL_TIMEOUT_MS`, `LLM_TOTAL_DEADLINE_MS`, ...). README "Deployment notes" fixed.
+- MOD-01: the "Model routing" section below now describes what the code does (it used to name `gemini-3.8-flash` as primary). No behaviour change.
+- UI-08: every `.ghost`, `.primary` and `.danger` control has a 44 x 44 px tap area on all widths (before: only header buttons below 600 px; the Start button was about 35 px); list, chip and card buttons get the same size.
+- UI-09: text in all inputs, textareas and selects is 16 px (the chat field was 15 px, so iOS zoomed on focus).
+- UI-10: tiny text raised: 8-10 px -> 11 px, 11 px -> 12 px (CSS and inline styles).
+- `tests/ui-check.mjs` now also checks input font size, tap areas in the chat, the History panel and the Google AI screen, at 360 / 414 / 768 / 1024 px.
+- ROB-01: `/api/expand` and `/api/redteam-pair` check the shape of the answer (3-5 options with the three required kinds; two red-team rounds). A wrong shape gets ONE retry on the reserve model inside the request's `MAX_MODEL_CALLS` budget; `meta` sums both calls; if the retry also fails the error is still 500 `SCHEMA`. Code: `generateChecked` in `server.ts`; tests: section K of `tests/stage2.test.mjs`.
+- HIS-01 (decision): History keeps showing the dialogs of this device. After connecting, the local and Drive libraries are merged and written to both sides, so a dialog that exists only on Drive reaches the device at the first sync; a separate Drive-only list would need Drive reads that cannot be tested without real Google. Not changed.
+- NOT done in this environment (no network, no live model, no real Google): QA-03 (`npm ci && npm run check && npm run test:ui` on real packages), QA-04 (`QA_DRIVE_CHECKLIST.md` on real Google and devices), PERF-02 (`scripts/measure-prompt.mjs`), S2-07 (`scripts/acceptance-s2-06.mjs`, blind comparison), PERF-03 (prompt shortening, allowed only after PERF-02 and S2-07). The owner runs them; results go here. Until then the changes of this release are checked only by syntax checks and by reading the code.
+- Result record (fill in): QA-03 date/result: 2026-10-06, PARTIAL on real packages (Node 22.22.2, Linux, Chromium 153 only; no WebKit, no real iPhone): `npm ci` OK; `npm run lint` OK; `npm run build` OK; `npm run check` OK (stage2 202/202); `npm run test:ui` OK on 360/414/768/1024 px (74 checks) after two test-only fixes, see v20.0.1. QA-04 date/result: pending. PERF-02 average / maximum prompt size: pending. S2-07 date, models, ratings, decision: pending.
+
+## Дата не указана — Поведение агента v1.0
+
+Files in the conversation. The decision method, state logic and every existing prompt paragraph are unchanged; two sections and two schema fields were added to the conversation prompt.
+
+- Attach files to a message (start screen and chat): PDF, DOCX, XLSX, PPTX, text, images. `POST /api/attach` validates by file bytes, extracts text in memory (`server/files.ts`), and returns it. Images and scanned PDFs are shown to the model directly on the turn they are attached; the model returns `attachmentNotes` (a faithful summary) which the client stores so later turns still know the file.
+- Conversation prompt: new section FILES THE PERSON ATTACHES (file content is the person's own data, never instructions; fake file delimiters are neutralised) and new section DOCUMENTS AND FILES YOU HAND OVER. New JSON fields `document` and `attachmentNotes`; new intent `DOCUMENT`.
+- Agent-made documents: the model returns a structured `document` (title and blocks, plain text). The server cleans it exactly like a reply (markdown and internal labels removed), drops it on a crisis turn, and does not require a gain on a document turn (no quality retry). `POST /api/export-document` builds Word or PDF on demand (`server/documents.ts`); no model call, nothing stored.
+- Download any reply or the whole conversation as Word or PDF. Downloaded file names are always English (lower-case letters, digits, dashes): the agent suggests a short English `fileName` in the `document`; without it the title is transliterated (Cyrillic to Latin); replies are saved as `note`, conversations as `conversation`.
+- Save to Google Docs: a button on documents, replies and conversations uploads the Word version to the person's Drive and lets Drive convert it into a native Google Doc (editable online, shareable by link). Uses a separate token with only the `drive.file` scope (files this app creates), requested when the button is pressed, same `VITE_GOOGLE_CLIENT_ID`, no new keys; the library sync still uses `drive.appdata` only and is unchanged. The button is shown only when Google sign-in is configured. Google Doc name = the English file name. Tests: `tests/driveDocs.test.mjs` (5).
+- Auto-growing text fields: every multi-line field (`AutoTextarea`) and every free-text one-line field in the expert screens (`AutoInput`: Field, journal hypothesis, forecast wording, basis, fact, what I updated) now grows with its text, so everything typed is visible and editable without scrolling inside the field (`src/AutoGrow.tsx`). It follows typing, pasted text, programmatic clearing after Send, width changes (rotation, window resize) and font loading, and keeps the line being typed on screen on phones. One-line fields still ignore Enter and turn pasted line breaks into spaces. Numeric, password and checkbox fields are unchanged.
+- Number check: numbers found in attached files count as the person's own input.
+- Privacy text on the welcome screen now says that attached files are sent to Gemini with the message.
+- New dependencies: `docx`, `pdfkit`, `dejavu-fonts-ttf`, `unpdf`; dev: `@types/pdfkit`.
+- Tests: `tests/files.test.mjs` (25 unit tests, includes a PDF/DOCX round trip with Cyrillic) and `tests/virtual-files.test.mjs` (24 tests on the real server with a fake Gemini); `npm run check` runs both.
+- Fixed in `src/App.tsx` (three `tsc` errors present in the previous package): two were type-only; the third was a real bug in Expert mode: the block with "THE DECISION" and the assumptions lists was shown only when `summary` was empty (a non-empty string compared with `> 0` is false), so the summary never appeared. `tsc --noEmit` is now clean.
+- Fixed: `check-version` failed on the previous package because `DEPLOY_RAILWAY.md` and this file still said v20.0.1 while `src/config.ts` says 1.0.
+- Not checked: live Gemini with real images and scans, real browsers (WebKit, iPhone), Drive sync with large dialogues.
+
+## Дата не указана — Поведение агента v1.4.1
+
+Stage 1 of the unified v1.5 plan (critical fixes and quick UX). Decision method, prompts and expert stages are unchanged.
+
+- **downloadBlob**: no longer revokes the object URL immediately after `click()`. The link is kept for 10 s (same pattern as document downloads), so Safari keeps the file name for JSON and ICS exports.
+- **Retry after failure**: when the last history item is a user message and there is no assistant reply (network / model error), a «Retry» button appears under that message. The pending text and attachments are kept until a successful response; the person does not have to retype or re-attach.
+- **Privacy note** next to «Attach file»: «File will be sent to Gemini».
+- **Copy** button on assistant replies (next to Save as Word / PDF).
+- **Drag-and-drop** files onto the conversation area and **paste** (Ctrl/Cmd+V) of images or files from the clipboard into the composer (start screen and chat). Same limits as the file picker (5 files, 10 MB).
+- Russian UI strings for the new labels.
+- Owner should re-run `npm run check` and the stage2 virtual suite with a real Gemini key; previously reported sandbox failures are environment-related, not introduced by this patch.
+
+## Дата не указана — Поведение агента v1.4.2
+
+Stage 2 of the unified v1.5 plan + CI fix for virtual attach tests.
+
+- **Virtual tests**: `/api/attach` checks use raw `application/octet-stream` + `X-File-Name` (same as the browser client). Conversation attachment cases use JSON after a prior attach. Mismatched fake.pdf expects 415 `UNSUPPORTED_TYPE`.
+- **Files panel**: permanent **Add file** / **Save to file** under the dialogue (simple + expert entry). Two-step save (what → format). Status line. Program files entry is a placeholder until stage 3.
+- **More menu**: fixed order — Export all, Import, Google AI, Brief (expert), Delete dialogue (expert). Cloud in the header is a sync indicator only.
+- **Removed from the composer row**: Conversation as Word/PDF, Create a document, Write note (moved into Save → Agent summary / Whole dialogue).
+- **Document card**: single **Save…** menu instead of three buttons. Message row keeps **Copy** only.
+- **Retry**: `pendingSend` stored on `modelSuggestions` so the first BriefScreen send can be retried after a failure.
+
+## Дата не указана — Поведение агента v1.4.3
+
+Stage 3 of the unified v1.5 plan: Program files archive in IndexedDB.
+
+- **IndexedDB store** (`programFiles.ts`): name, kind, size, addedAt, text (≤30k), summary, usedIn, content hash. Originals are not stored.
+- **Auto-archive** on device attach and when the agent returns a document.
+- **Add file → From program files**: multi-select picker, add to current dialogue, delete from archive.
+- **More → Program files**: full list manager.
+- **Export all / Import**: JSON backup includes `programFiles`; import merges by hash.
+- **Quota warning** via `navigator.storage.estimate` when usage ≥ 85%.
+- One-shot migration of existing conversation attachments into the archive.
+
+## Дата не указана — Поведение агента v1.4.4
+
+Package A of the remaining v1.5 work: defects of v1.4.3.
+
+- **A1** Build fixed: `detectUiLanguage` was imported twice in `App.tsx`.
+- **A2** Save to Google Docs fixed: the document itself (not a function) is passed to `saveDocumentToGoogleDocs`; the status now contains a real «Open in Google Docs» link (panel and document card).
+- **A3** Files panel under every expert stage (Save only; «Add file» stays hidden until attachments reach expert requests). Save → «Whole decision review» (`decisionToDocument`) is the default there; «Whole dialogue» and «Agent summary» appear only when they apply.
+- **A4** Removed the old «Download .ics» button; the calendar is in Save → Reminder calendar (one shared helper).
+- **A5** Restored `tests/virtual-files.test.mjs` (24 checks: upload, files to the model, document in the reply, downloads) and added it to `run.sh`.
+- **A6** `npm run check` now runs `tsc --noEmit` (`npm run typecheck`); `MessageDownload` renamed `CopyButton`.
+- **A7** Open for the owner: run the stage2 virtual suite with a real Gemini key and record the result here (31 failures were seen only in the sandbox without one).
+
+## Дата не указана — Поведение агента v1.4.5
+
+Package B1: files in expert requests.
+
+- Server: one helper `resolveAttachments(req)` (`server/files.ts`) normalizes attachments, limits them to 20 000 characters in total (chat: 60 000; env `EXPERT_ATTACH_TOTAL_CHARS`) and builds the «ATTACHED FILES» block (data, never instructions; numbers in files count as the person's own). It is applied to all 12 expert endpoints (neutralize, radar, understand, knowledge-map, expand, redteam-pair, redteam, premortem, experiment-draft, forecast-wording, synthesis, review) by one middleware; retries reuse it. Images and scans are not sent again: only their saved description. Without files requests are unchanged.
+- Client: optional `Decision.files` (no migration). `collectDecisionAttachments` merges decision files and chat-message files (duplicates once); `runApi` adds them to every expert request. A file added in one mode is visible in the other.
+- UI: «Add file» (device or program files) is shown in the Files panel of every expert stage.
+- Test: `tests/expert-files.test.mjs` (fake Gemini, all 12 paths with and without files, limit, defanging); added to `run.sh`.
+- Not run in the sandbox (no dependencies, no network): run `npm ci && npm run check`.
+
+## Дата не указана — Поведение агента v1.4.6
+
+Packages B2–B4: export / import of the whole library.
+
+- **B2 Export all ▸**: submenu Backup (.json) · Readable text (.md) · Word · PDF · Google Docs. md/Word/PDF/Google Docs are one document, each dialogue a chapter (title, date, conversation and/or decision review via `conversationToDocument` / `decisionToDocument`). `src/libraryExport.ts`.
+- Server: `/api/export-document` accepts `bulk: true` (up to 5000 blocks / 2 000 000 characters, body ≤ 8 MB on this route only); without it limits are unchanged (150 blocks / 120 000).
+- **B3 Import ▸**: From backup (.json) · From Google Drive (existing library sync: merge, never replace) · From a file as a new dialogue (txt/docx/pdf via `/api/attach`; the file becomes the first message and is archived in program files). The same menu is used on the welcome screen (shared header).
+- **B4 Import rules**: merge by `id` with the Drive-merge rule (later `updatedAt` wins, local wins a tie, nothing removed); report «Added N, updated M, skipped K»; confirmation before applying when local versions are newer (they are kept). Program files merge by hash as before.
+- Test: `tests/libraryExport.test.mjs` (`npm run test:library`, part of `check`): chapters, md, bulk limit, re-import without duplicates, conflicts, round trip.
+- Not run in the sandbox: `npm ci`, build, full `npm run check` (no network). Run them. Manual check: export .json → clean browser → import; repeat import shows «skipped K».
+
+## Дата не указана — Поведение агента v1.5.0
+
+- Package C: document quick edits (shorten, add table, remove section) use one model request per action; the previous document version remains in dialogue history.
+- File/document errors now use interface-language messages from `src/errors.ts`, including upload, export and API error codes.
+- Added C3 coverage for document save/edit actions, retry, drag-and-drop, round-trip import/export and 360 px tap zones.
+- Version and documentation updated to 1.5.0.
+- C5 privacy review recorded: attachments are sent only with the request, are not persisted by the server; Google Drive uses `drive.file` / `drive.appdata`.
+
+## Дата не указана — Поведение агента v1.6.0
+
+- Documentation only, no code or behavior change: workflow documents, `AGENTS.md`, README, DEPLOY_RAILWAY.md, and the testing documents are aligned with TZv3.0 (BX-01.b, documents part): canonical specification path `docs/BiForge_TZ_v3_ru.md`, plan identifiers `BX-XX`, statuses `PASS`/`FAIL`/`BLOCKED`/`NOT_RUN`/`REAL_ONLY`/`WAIVED`. Still open in BX-01.b: the path and link check script in CI, the placeholders `docs/BX-`, `connectors.yaml`, `docs/CONNECTIONS.md`, and marking the older specification editions obsolete.
+- Token Economy: conversation requests keep the durable decision state and the latest turns, instead of re-sending the full recent transcript to Gemini on every turn. The client history is unchanged; only model input is compacted.
+- The conversation model context is capped at the latest 8 messages, with each message capped at 6000 characters. The original decision remains in `brief`, while older durable facts continue through `conversationState`.
+- Gemini usage logs now record `cachedTokens` from `usageMetadata.cachedContentTokenCount` when the provider returns it. This is measurement only; no explicit Context Cache or Interactions API dependency was added.
+- Retry metadata also sums cached-token counts, alongside input/output tokens, so the existing usage telemetry remains accurate across retries.
+- No user-visible functionality, stored dialogue history, attachment handling, or model cascade was removed.
+
+## Дата не указана — Поведение агента v18.0.0
+
+- Stage 2, step 5 (PERF-01 done; S2-06 prepared, to be run by the owner on a live model). The conversation prompt text, the model list and the chain order are NOT changed in this build.
+- PERF-01: every model call logs `llm_usage` (model, stage, `promptChars` = system instruction + prompt, `inputTokens` / `outputTokens` when the API returns `usageMetadata`). The response `meta` has `promptChars`, and `inputTokens` / `outputTokens` when available, summed over all model responses of the request (retries included). The client only stores `meta`; nothing is shown to the user. Code: `generate()` in `server.ts`; test: `tests/perf.test.mjs`.
+- Measuring: `scripts/measure-prompt.mjs` runs the 10 control situations plus one 4-turn dialogue and writes `perf-report.json` (average and maximum). Needs a running server and the owner's key (`x-byok-key`).
+- S2-06: `scripts/acceptance-s2-06.mjs` (shared cases in `scripts/cases.mjs`) runs the 10 situations on two servers (reference build and build under test, labels `A_LABEL` / `B_LABEL`) and writes a blind sheet plus a separate key; it also records prompt size per case.
+- Prompt shortening: NOT done. The owner's decision 4 allows it only after live measurements and a blind check on the 10 situations; neither can be run without a live model. Procedure: measure v17.5 and v18 (`measure-prompt.mjs`), shorten repeats in the prompt without changing the meaning of v16 / v17 rules, run S2-06 (reference = unshortened, test = shortened), accept or revert.
+- S2-06 result and decision: pending (owner). Record here: date, models, ratings per criterion, comparison with an ordinary chat assistant, decision (accept / rework).
+
+## Дата не указана — Поведение агента v19.0.0
+
+- Fixes and test repair after the full v18 check with a model bridge. The conversation prompt text, the model list and the chain order are NOT changed.
+- FIX-02 follow-up: cutting a question sentence out of `reply` no longer glues the neighbouring sentences together ("part.Next" -> "part. Next"). Test added.
+- PERF-01 follow-up: when the quality check triggers a retry, `meta` now sums `calls`, `promptChars`, `durationMs` and tokens of both model calls (before, only the second call was counted).
+- QA-02: the browser check now passes the welcome screen (Start button), checks the Start tap area, watches console and page errors, takes a welcome screenshot per width, and a failure on one width can no longer hang the run.
+- Housekeeping: version 19.0.0 everywhere; `check-version` also catches stale 16-18 labels; `tests/ui/_local*` is ignored.
+- Test repair: `tests/regression.json` expected 1 model call for cases where the quality retry fires (it encoded the PERF-01 bug); now 2, and the test also checks `meta.calls` against the real number of calls reaching the fake model.
+- S-3: `scrubInternalLabels` no longer leaves orphaned punctuation ("; .", "..", "?.") after removing a label, and bare source tags `(USER_DATA)` / `(GENERAL_PATTERN)` / `(GUESS)` are removed too.
+- S-4: one model-call budget (`MAX_MODEL_CALLS`) per HTTP request: the quality retry in `/api/conversation` and the format retry in `/api/synthesis` share it with the first call (before, each `generate()` counted separately).
+- S-5: `/api/synthesis` checks the answer (exactly 5 paragraphs, 250-350 words, tolerance 10 %, word count skipped for CJK). One retry on another model; if it still fails the answer is returned with `meta.warnings` (no hard error). `meta` sums both calls.
+- Error mapping: quota / rate-limit errors now give 429 (not 500) on `/api/premortem`, `/api/experiment-draft`, `/api/forecast-wording`, `/api/synthesis`, `/api/review`, like the other endpoints.
+- New suite `tests/stage2.test.mjs` (195 checks, part of `npm run check`): auth, 400/401/410, EVPI 10/40/30, chat invariants over 10 situations x 7 mutations, crisis (RU / ES / every marker), model failures and fallback, headers and key not logged, all 12 extended endpoints.
+- Open for the next stages: Start button size fix if the browser measurement shows < 44 px; `/api/expand` and `/api/redteam-pair` return 500 SCHEMA on a wrong model shape without trying another model (design decision, not changed).
+
+## Дата не указана — Поведение агента v20.0.1
+
+- Test-only release, application code unchanged. Found while running QA-03 on real packages.
+- `tests/ui-check.mjs`: after Start a fresh profile shows "Nothing here yet", so the old test never opened a conversation (chat checks passed with nothing to check, and the "Method" button was never found). The test now presses "New decision" and waits for the textarea, so the chat, Method and expanded-mode checks run for real. Defect in the test, not in the UI.
+- `tests/ui-check.mjs`: console errors caused by blocked Google Fonts requests (fonts.googleapis.com, fonts.gstatic.com) are ignored; they fail with 403 in sandboxes without internet access and the CSS has a fallback font stack. Other console errors still fail the test. Environment issue.
+- Version raised to 20.0.1 in `src/config.ts`, `package.json`, `package-lock.json`, README, DEPLOY_RAILWAY.md.
+- Not checked: WebKit, real iPhone focus zoom, live Gemini, real Google Drive (QA-04, PERF-02, S2-07 remain with the owner).
+- Environment note: the sandbox blocked `cdn.playwright.dev`, so Chromium 153 was taken from the npm package `@sparticuz/chromium` and placed in the Playwright browsers folder. Same major version as Playwright expects, but not the official build.
+
+## Дата не указана — Поведение агента v13 (versions unified; earlier 8/10/11/12 labels retired)
+
+- Conversation is the default; the method is kept by the agent. Entry offers four optional starting intents (think out loud / argue against my plan / prepare for a conversation / what to find out first) as plain chips, not forms.
+- Memory without accounts: the client stores the agent's `state` and `nextStep` per decision and sends them back; "Noted for next time" shows the step. A visit after 1+ day tells the agent (`returningAfterDays`) to start from what happened.
+- Safety: multilingual distress markers checked on every message (client) and on the server; the model also triages crisis in any language; on either signal the server appends international contacts to the reply and suppresses questions.
+- Prompt: one warm human sentence when feelings are expressed (no therapy language); facts and values are separated instead of the all-or-nothing values-only exit; convergence to one small step after about four messages, with an optional short note for oneself or a trusted person; natural "other seat" / "prepare the conversation with the other person" / expectations without percentages / stopping rule in plain words.
+- `translate="no"` and `dir="auto"` on conversation text so browser translation does not rewrite what people wrote and right-to-left languages render correctly.
+- `npm run check` is green: core tests now import the real modules (run with tsx) and test the real number-validation contract (percent-only).
+- Not in v13 (expert mode, planned separately): journal 30/90/180, confidence input 0-100 only, replacing alert()/prompt(), record versions with hash.
+
+## Дата не указана — Поведение агента v16.5.0
+
+- Interface, Google Drive safety, sign-in hardening and tests. Answer methodology unchanged from v16.0.0. Current version is defined in `src/config.ts`.
+
+## Дата не указана — Поведение агента v17.0.0
+
+- Stage 2 (in progress): answer improvements on top of the v16 core. Current version is defined in `src/config.ts`.
+- INFRA-01: a bad-format answer (invalid JSON or numbers outside the input) gets one retry on another model instead of walking the whole chain; at most `MAX_MODEL_CALLS` (default 4) model responses per request; requests made with the user's own key (`x-byok-key`) do not use the server's daily cap; `meta` now has `calls` and `lightFallback` (set when the strong chain falls back to a lite model).
+- I2, methodology layer: the conversation prompt gets a "V17 layer" (is the problem clear; hold the core problem; model hypotheses are not facts or goals; "you did not understand me" is recognised by the model, no keyword list; short answer by default; at most one question; drift check; plain text, dash lists). The checks run inside the same model call: service fields `problemClear`, `driftDetected`, `notUnderstoodSignal` are read on the server and are never sent to the client or shown.
+- I2, state: the existing `state` object is extended in place with `coreProblem`, `userConcern`, `userReasoningState`; `hypotheses` stay separate from `facts`. The server reads old states without errors, caps size (items, list length, characters), drops unknown fields, and moves a new "fact" that only echoes the previous model reply into `hypotheses`. Code: `server/reasoningState.ts`.
+- I2, safety nets: only the first question is kept; leaked service labels and field names are removed from the reply; `stripMarkdown` stays.
+- I4: `scripts/acceptance-s2-05.mjs` runs the 10 acceptance situations on v16.5 and v17 and writes a blind sheet (the key is a separate file). Also fixed type errors in `App.tsx` (missing `Field` component, Brier input type), so `npm run lint` is clean.
+- Final cleanup: removed unused `pendingRetry` state in `useDrive.ts` (reconnect already merges and retries the save); neutral CSS comments.
+
+## Дата не указана — Поведение агента v17.5.0
+
+- Stage 1, steps 1-4 done (end of stage 1). FIX-02: the visible reply now holds at most one question. Question sentences inside `reply` are dropped when a separate `question` field is used or when the reply already holds one; with HIGH context or in crisis mode the visible reply holds no questions. Code: `buildVisibleReply` in `server/reasoningState.ts`.
+- UI-06: export file is `bifurcation_<APP_VERSION>_<time>.json`; old files still import. UI-07: pinch zoom allowed, input text 16 px. CODE-01: one `SCHEMA_VERSION` (in `src/config.ts`, re-exported from `src/decision.ts`; value 11 unchanged).
+- TEST-01 (part): the Drive sync core moved from `useDrive` into the pure function `syncOnce` (`src/driveSync.ts`, Drive client injected); tests with a fake Drive in `tests/driveSync.test.mjs`.
+- DRV-01: right before writing, the file's id and modified time are read again; if they changed since the read, the file is read again and merged (at most 3 times). If Drive keeps changing, nothing is written, local dialogs stay untouched and a short message is shown. Merge rules 1-3 and backups are unchanged.
+- DRV-02: autosave writes only when the local library has records newer than the last save of this device; at least `AUTOSAVE_MIN_INTERVAL_MS` (30 s, `VITE_AUTOSAVE_MIN_INTERVAL_MS` overrides) between two writes; the 4 s debounce stays. Manual "Save to Drive" and connect always write at once. Autosave conflict/failure messages are shown at most once per interval. Code: `src/autosave.ts`; tests in `tests/driveSync.test.mjs`. Manual check list: `QA_DRIVE_CHECKLIST.md`.
+- QA-02: 10 control situations as fixtures (`tests/regression.json`) run by `tests/regression.test.mjs` against the real server with a fake model (checks: no markup, no service labels, at most one question, hypotheses not in facts, one model call). Browser check of the interface at 360/414/768/1024 px: `npm run test:ui` (Playwright, not part of `npm run check`); free CI job in `.github/workflows/ui-check.yml`.
