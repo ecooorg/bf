@@ -21,6 +21,7 @@ const ARCHIVE_BATCH_BUDGET_MS = 240_000;
 const MAX_PDF_PAGES = 250;
 const MAX_TOTAL_BYTES = 500_000_000;
 let batchInFlight = false;
+let propertyProcessingInFlight = false;
 
 type Lead = { recordId:string; locality:string; family:string; title:string; url:string; period?:string; discoveryStatus?:string; fullCaptureStatus?:string; rightsReview?:string; attempts?:number; [key:string]:unknown };
 export function mayStoreArchiveOriginal(rightsReview:string|undefined):boolean {
@@ -344,7 +345,7 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Rec
   }catch(error){console.error('[ImmoGRArchive] cycle failed',String((error as Error)?.message||error).slice(0,220));return {status:'error',url:activeLead?.url,locality:activeLead?.locality,reason:String((error as Error)?.message||error).slice(0,220)};}
 }
 export async function runArchiveCollectionCycle():Promise<Record<string,unknown>>{
-  if(batchInFlight)return {status:'skipped',reason:'batch_already_in_flight'};
+  if(batchInFlight||propertyProcessingInFlight)return {status:'skipped',reason:batchInFlight?'batch_already_in_flight':'property_processing_in_flight'};
   batchInFlight=true;const started=Date.now();const results:Record<string,unknown>[]=[];const skipUrls:string[]=[];
   try{
     for(let i=0;i<ARCHIVE_BATCH_SIZE&&Date.now()-started<ARCHIVE_BATCH_BUDGET_MS;i++){
@@ -407,6 +408,13 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
 }
 /** Process already captured locality documents into evidence-linked rental candidates. */
 export async function runArchivePropertyProcessingCycle():Promise<Record<string,unknown>> {
+  if(batchInFlight||propertyProcessingInFlight)return {status:'skipped',reason:batchInFlight?'archive_collection_in_flight':'property_processing_in_flight'};
+  propertyProcessingInFlight=true;
+  try{return await runArchivePropertyProcessingCycleUnlocked();}
+  finally{propertyProcessingInFlight=false;}
+}
+
+async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string,unknown>> {
   if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
   const now=new Date().toISOString();
   const ref=await apiRequest('/git/ref/heads/main');
@@ -615,7 +623,7 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
       return {commitSha:newCommit.sha,archiveBytes};
     }catch(error){
       const message=String((error as Error)?.message||error);
-      if(attempt>=3||!message.includes('GITHUB_PATCH_422')||!message.toLowerCase().includes('not a fast forward'))throw error;
+      if(attempt>=3||!message.includes('GITHUB_PATCH_422'))throw error;
       const latestRef=await apiRequest('/git/ref/heads/main');parentSha=String(latestRef.object.sha);
       const latestCommit=await apiRequest('/git/commits/'+parentSha);
       const latestTree=await apiRequest('/git/trees/'+latestCommit.tree.sha+'?recursive=1');
