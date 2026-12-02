@@ -30,9 +30,10 @@
     "cazis",
     "domleschg",
     "flasch",
-    "flims"
+    "flims",
+    "grusch"
   ],
-  "currentLocality": "grusch",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -312,8 +313,18 @@
       "processedLocalities": [
         "flims"
       ]
+    },
+    {
+      "localityId": "grusch",
+      "status": "completed",
+      "commitSha": "5e7f75698fe8bc20dc5dfdb2a16a604b27ab86d3",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "grusch"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:36:41.389Z"
+  "updatedAt": "2026-12-02T21:36:46.897Z"
 }
