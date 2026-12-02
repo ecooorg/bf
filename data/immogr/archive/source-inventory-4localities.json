@@ -11789,11 +11789,17 @@
       "title": "SwissCollections record for Churwalden: Hôtel und Pension Krone Churwalden Graubünden Schweiz [Erscheinungsdatum nicht ermittelbar] s. l. Basel, Universitätsbibliothek , UBH hw IV 31:23",
       "url": "https://swisscollections.ch/Record/991091868509705501?sid=268726696",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Churwalden%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-6d9463979c5473a8",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:34:04.064Z",
+      "finalUrl": "https://swisscollections.ch/Record/991091868509705501?sid=268726696",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:34:04.064Z"
     },
     {
       "recordId": "src-160ba63594f857cc",
@@ -11834,8 +11840,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "bonaduz",
-  "lastCollectionAt": "2026-12-02T17:33:59.571Z",
+  "collectionCursorLocality": "churwalden",
+  "lastCollectionAt": "2026-12-02T17:34:04.064Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

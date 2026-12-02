@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-02T17:22:29.662Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6d9463979c5473a8",
+      "localityId": "churwalden",
+      "name": "SwissCollections record for Churwalden: Hôtel und Pension Krone Churwalden Graubünden Schweiz [Erscheinungsdatum nicht ermittelbar] s. l. Basel, Universitätsbibliothek , UBH hw IV 31:23",
+      "canonicalUrl": "https://swisscollections.ch/Record/991091868509705501?sid=268726696",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T17:34:04.064Z",
+      "lastCheckedAt": "2026-12-02T17:34:04.064Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
