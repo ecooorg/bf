@@ -4747,6 +4747,18 @@
       "lastCheckedAt": "2026-12-02T01:55:48.680Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2e70c7a983c82790",
+      "localityId": "tschiertschen",
+      "name": "2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=slz-002&page=2",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T01:56:44.171Z",
+      "lastCheckedAt": "2026-12-02T01:56:44.171Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
