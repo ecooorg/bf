@@ -19161,10 +19161,15 @@
       "title": "Pro Tschiertschen-Praden Mitteilungen 10/2016",
       "url": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2016/09/1607_ProTsch_mitteilungen-10.pdf",
       "period": "Discovered as a linked public archive/document from Mitteilungen",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/aktivitaeten-tschiertschen-praden/publikationen"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/aktivitaeten-tschiertschen-praden/publikationen",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:51:55.973Z",
+      "finalUrl": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2016/09/1607_ProTsch_mitteilungen-10.pdf",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:51:55.973Z"
     },
     {
       "recordId": "src-65ead2ff4a666241",
@@ -72465,7 +72470,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:51:45.182Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:51:55.973Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
