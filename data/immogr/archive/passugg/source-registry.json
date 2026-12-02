@@ -4523,6 +4523,18 @@
       "lastCheckedAt": "2026-12-02T02:51:00.183Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-64da468ef89a67bf",
+      "localityId": "passugg",
+      "name": "publireportage Passugg mit der Welt vernetzt Es gibt wohl keine globalisiertere Branche als die... Hospitality SSTH AG in Passugg ist Internationalität gelebter",
+      "canonicalUrl": "https://www.e-periodica.ch/view/htr-005/2014/0/1045",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:51:48.971Z",
+      "lastCheckedAt": "2026-12-02T02:51:48.971Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
