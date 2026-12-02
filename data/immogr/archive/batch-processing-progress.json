@@ -20,7 +20,7 @@
     "malix",
     "reichenau"
   ],
-  "currentLocality": null,
+  "currentLocality": "rhazuns",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -182,5 +182,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:43.548Z"
+  "updatedAt": "2026-12-02T21:24:44.878Z"
 }
