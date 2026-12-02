@@ -1,0 +1,155 @@
+Flüchtige Skizze der Gebirgsansicht der Montalinkette ect im Schanfigg bis Strelapass und Gürgaletsch 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Flüchtige Skizze der Gebirgsan... 
+
+ Flüchtige Skizze der Gebirgsansicht der Montalinkette ect im Schanfigg bis Strelapass und Gürgaletsch: gez vom Joch ob Chur 2038
+
+ Müller, Johann 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Flüchtige Skizze der Gebirgsansicht der Montalinkette ect im Schanfigg bis Strelapass und Gürgaletsch : gez vom Joch ob Chur 2038 / IM - [Schweiz] , den 26 Juli 1870 
+
+ 1 Panorama auf 6 Blättern : Feder auf Transparentpapier ; 26 x 192 cm, Blätter je: 26 x 32 cm 
+
+ Zürich, ZB, Kartensammlung , [Müller-Wegmann] P 290 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991050942379705501 
+
+ 005 
+ 20201126045032.0 
+
+ 007 
+ ay ||||| 
+
+ 007 
+ cr ||||||||||| 
+
+ 008 
+ 160127s1870 sz |||||| | | ||zxx d 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.7891/e-manuscripta-51975 
+ |2  doi 
+
+ 035 
+
+ |a  (swissbib)203687515-41slsp_network 
+
+ 035 
+
+ |a  203687515 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)010780184EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991050942379705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990107801840205508 
+ |9  (41SLSP_UZB)990107801840205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |b  ger 
+ |e  rda 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Müller, Johann 
+ |d  1810-1893 
+ |0  (DE-588)1072153475 
+ |e  Kartograf 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Flüchtige Skizze der Gebirgsansicht der Montalinkette ect im Schanfigg bis Strelapass und Gürgaletsch 
+ |b  gez vom Joch ob Chur 2038 
+ |c  IM 
+
+ 264 
+
+ 0 
+
+ |a  [Schweiz] 
+ |c  den 26 Juli 1870 
+
+ 30
