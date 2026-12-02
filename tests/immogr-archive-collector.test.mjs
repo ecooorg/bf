@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES } from '../server/immogr/archive-locality-config.ts';
 
 test('archive collector skips retry cooldown records without starving configured localities',()=>{
@@ -406,4 +406,11 @@ test('current tourism queues exclude unrelated attractions while retaining accom
  assert.equal(result.records[0].title,'Holiday apartments Chur');
  assert.equal(result.rejectedJunk,1);
  assert.equal(isArchiveJunkDocument({sourceFamily:'current_tourism_catalogues',title:'Klettern und Bouldern',url:'https://www.chur.graubuenden.ch/de/aktivitaeten/klettern-bouldern'},locality.id),true);
+});
+
+test('catalogue evidence upgrades an unknown property unit type without overwriting known types',()=>{
+ assert.equal(reconcileUnitType('unknown','apartment'),'apartment');
+ assert.equal(reconcileUnitType('unknown','house'),'house');
+ assert.equal(reconcileUnitType('house','apartment'),'house');
+ assert.equal(reconcileUnitType('apartment','unknown'),'apartment');
 });
