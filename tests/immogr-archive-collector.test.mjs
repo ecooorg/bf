@@ -351,3 +351,13 @@ test('current four-locality inventory rejects search listings and off-locality l
  assert.equal(synthetic.rejectedIrrelevant,1);
  assert.equal(synthetic.records.length,0);
 });
+
+test('official tourism catalogues parse locality-specific unnumbered apartments and exclude hotels',()=>{
+ const locality=ARCHIVE_LOCALITIES.find(x=>x.id==='chur')||ARCHIVE_LOCALITIES[0];
+ const doc={documentId:'chur-summer-guide-2023',sourceId:'chur-summer-guide-2023',localityId:locality.id,sourceFamily:'current_tourism_catalogues',title:'Chur Summer Guide 2023',url:'https://example.org/chur-summer-guide-2023.pdf',publishedAt:'2023-01-01'};
+ const candidates=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},'Ferienwohnungen\nFerienwohnung Caluori, 7000 Chur, 3 Zimmer, 70 m2\nHotel Alpenrose, 12 Zimmer, Frühstück\nHotels\nHotel City, 20 Zimmer, 40 Betten','2026-12-02T00:00:00.000Z');
+ assert.equal(candidates.length,1);
+ assert.equal(candidates[0].displayName,'Ferienwohnung Caluori');
+ const wrongLocality=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},'Ferienwohnungen\nFerienwohnung Bergblick, 7064 Tschiertschen, 3 Zimmer','2026-12-02T00:00:00.000Z');
+ assert.equal(wrongLocality.length,0);
+});
