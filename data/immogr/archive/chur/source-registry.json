@@ -2423,6 +2423,18 @@
       "lastCheckedAt": "2026-12-02T17:47:08.953Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-dce6a9035f0374c7",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: H.R. Giger Biomechanical Repository of Shadows",
+      "canonicalUrl": "https://archive.org/details/HansRuediGiger-Biomechanical-Repository",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T17:51:06.849Z",
+      "lastCheckedAt": "2026-12-02T17:51:06.849Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
