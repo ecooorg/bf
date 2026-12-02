@@ -35,7 +35,7 @@ const LOCALITY_ALIASES: Record<string, string[]> = {
 };
 
 export function localityForFilename(name: string): string | null {
-  const normalized = name.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLocaleLowerCase('de-CH');
+  const normalized = name.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('de-CH');
   const tokens = normalized.split(/[^a-z0-9]+/).filter(Boolean);
   for (const [locality, aliases] of Object.entries(LOCALITY_ALIASES)) {
     if (aliases.some(alias => tokens.includes(alias))) return locality;
