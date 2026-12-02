@@ -11418,11 +11418,17 @@
       "title": "SwissCollections record for Rothenbrunnen: Bad Rothenbrunnen in Graubünden von Christian Tarnuzzer 1897 Zürich : Orell Füssli Luzern, ZHB , Bro.28179.8",
       "url": "https://swisscollections.ch/Record/991069672379705501?sid=268725776",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rothenbrunnen%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-59cbc04c1f01c8ca",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:29:51.063Z",
+      "finalUrl": "https://swisscollections.ch/Record/991069672379705501?sid=268725776",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:29:51.063Z"
     },
     {
       "recordId": "src-3b626a070363b870",
@@ -11651,19 +11657,6 @@
       "sourceType": "public_catalogue_record"
     },
     {
-      "recordId": "src-6aa905aba42273b0",
-      "locality": "praden",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Praden: Arosa, Langwies, Peist, Molinis, St. Peter, Pagig, Lüen, Castiel, Calfreisen, Praden, Tschiertschen : Ortsplan 2005 2 Pläne und 4 Vogelschaukarten auf 1 Bl. [Ca. 1:10 750 und ca. 1:14 100] ; E 9°34'-E 9°42'/N 46°51'-N 46°46' Zürich, ZB, Kartensammlung , 16 Jh 09: 20",
-      "url": "https://swisscollections.ch/Record/991063682719705501?sid=268726460",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Praden%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-3ebe1acb2ca81a9a",
       "locality": "praden",
       "family": "swisscollections_bibliographic_discovery",
@@ -11677,19 +11670,6 @@
       "sourceType": "public_catalogue_record"
     },
     {
-      "recordId": "src-deb8ec60660983bb",
-      "locality": "passugg",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Passugg: Exkursionskarte von Passugg und Umgebung R. Wildberger ; Hofer & Co 1918 1 Karte 1:20 000 Zürich, ZB, Kartensammlung , 16 Jh 07: 12 Expl 2 Zürich, ZB, Kartensammlung , 16 Jh 07: 12",
-      "url": "https://swisscollections.ch/Record/991082545399705501?sid=268726461",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-3718d742dc39cd77",
       "locality": "passugg",
       "family": "swisscollections_bibliographic_discovery",
@@ -11700,45 +11680,6 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-c901a431521d72c5",
-      "locality": "passugg",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Passugg: [Allegra Passugger Heilquellen AG - Churwalden/Passugg] [Dokumentensammlung] 1929- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I F 324",
-      "url": "https://swisscollections.ch/Record/991131832659705501?sid=268726461",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-5878860cf2847cca",
-      "locality": "chur",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Chur: Chur, Graubünden : Schweiz = Suisse = Switzerland = Svizzera = Coire, Grisons : Suisse = Switzerland = Schweiz = Svizzera O.M. Müller [nach 1957] 1 Vogelschaukarte [Ca. 1:6 500] ; E 9°31'20\"-E 9°32'18\"/N 46°51'32\"-N 46°50'43\" Zürich, ZB, Kartensammlung , 16 Jh 08: 46",
-      "url": "https://swisscollections.ch/Record/991073624119705501?sid=268726463",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-b3da3a1500cea87e",
-      "locality": "chur",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Chur: Chur Graubünden Ca. 1950 Dokument=Item=Pièce Basel, Schweiz. Wirtschaftsarchiv , SWA PA 618 HAS 056.1.7000.1-1",
-      "url": "https://swisscollections.ch/Record/991170496927505501?sid=268726463",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
     },
     {
@@ -11832,8 +11773,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rodels",
-  "lastCollectionAt": "2026-12-02T17:26:28.462Z",
+  "collectionCursorLocality": "rothenbrunnen",
+  "lastCollectionAt": "2026-12-02T17:29:51.063Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
