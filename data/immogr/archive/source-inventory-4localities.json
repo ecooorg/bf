@@ -12028,11 +12028,17 @@
       "title": "SwissCollections record for Trin Mulin: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
       "url": "https://swisscollections.ch/Record/991060264509705501?sid=268727771",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Mulin%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-a1104be222275022",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:50:50.950Z",
+      "finalUrl": "https://swisscollections.ch/Record/991060264509705501?sid=268727771",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:50:50.950Z"
     },
     {
       "recordId": "src-dc4427b197e6a489",
@@ -12073,8 +12079,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin-digg",
-  "lastCollectionAt": "2026-12-02T17:50:46.452Z",
+  "collectionCursorLocality": "trin-mulin",
+  "lastCollectionAt": "2026-12-02T17:50:50.950Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
