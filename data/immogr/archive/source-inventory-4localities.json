@@ -26532,10 +26532,15 @@
       "title": "Bl. 1033, Ed. 1998 : Steckborn (1998)",
       "url": "https://swisscollections.ch/Record/991010893539705501/HierarchyTree?recordID=991010893539705501",
       "period": "Discovered as a linked public archive/document from Arosa [1969] 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&#039;56&quot; ; winkeltreue schiefachsige Zylinderprojek",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991092594439705501?sid=268671152"
+      "discoveredFrom": "https://swisscollections.ch/Record/991092594439705501?sid=268671152",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:22:47.378Z",
+      "finalUrl": "https://swisscollections.ch/Record/991010893539705501/HierarchyTree?recordID=991010893539705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:22:47.378Z"
     },
     {
       "recordId": "src-1e7adb74686ebcaf",
@@ -81720,6 +81725,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991023280599705501/HierarchyTree?recordID=991023280599705501"
+    },
+    {
+      "recordId": "src-9b0705433d67b938",
+      "sourceId": "src-9b0705433d67b938",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Steckborn",
+      "url": "https://swisscollections.ch/Record/991010893539705501",
+      "period": "Discovered as a linked public archive/document from Bl. 1033, Ed. 1998 : Steckborn (1998)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991010893539705501/HierarchyTree?recordID=991010893539705501"
+    },
+    {
+      "recordId": "src-1732f5aef1db9074",
+      "sourceId": "src-1732f5aef1db9074",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991010893539705501/https&",
+      "period": "Discovered as a linked public archive/document from Bl. 1033, Ed. 1998 : Steckborn (1998)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991010893539705501/HierarchyTree?recordID=991010893539705501"
+    },
+    {
+      "recordId": "src-3817339a74f02f94",
+      "sourceId": "src-3817339a74f02f94",
+      "locality": "praden",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991010893539705501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1033, Ed. 1998 : Steckborn (1998)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991010893539705501/HierarchyTree?recordID=991010893539705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -81740,7 +81784,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T01:22:34.977Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T01:22:47.378Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

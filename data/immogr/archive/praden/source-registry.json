@@ -3419,6 +3419,18 @@
       "lastCheckedAt": "2026-12-02T01:21:59.171Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8400474416e75707",
+      "localityId": "praden",
+      "name": "Bl. 1033, Ed. 1998 : Steckborn (1998)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991010893539705501/HierarchyTree?recordID=991010893539705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:22:47.378Z",
+      "lastCheckedAt": "2026-12-02T01:22:47.378Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
