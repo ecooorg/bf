@@ -52,7 +52,10 @@ function archiveUrlEvidence(value:any):string {
   try { const url=new URL(raw); return url.hostname+' '+url.pathname; } catch { return raw; }
 }
 export function isArchiveSearchListingUrl(value:any):boolean {
-  try { const url=new URL(String(value||'')); const pathname=url.pathname.toLowerCase(); return pathname==='/search'||pathname.endsWith('/search')||pathname.endsWith('/search/'); } catch { return false; }
+  try {
+    const pathname=new URL(String(value||'')).pathname.toLowerCase();
+    return pathname.endsWith('/search')||pathname.endsWith('/search/');
+  } catch { return false; }
 }
 export function isRelevantArchiveLead(lead:Lead):boolean {
   const locality=String(lead.locality||'');
@@ -380,13 +383,27 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
   const rows:any[]=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
   if(family==='owner_supplied_public_exports'){
     const known=new Set(rows.map((match:any)=>String(match[2]||'').trim().toLowerCase()));
-    for(const line of text.split(/(?:\\n|\r?\n)/).map(value=>value.trim())){
-      // Owner uploads may be bullet lists rather than numbered catalogue entries.
-      // Only admit self-contained residential units; generic "Unterkunft",
-      // host names and hotel rooms are not independent dwelling candidates.
-      if(line.length<18||line.length>600||!/ferienwohnung|ferienhaus|apartment|appartement|wohnung|chalet/i.test(line)||/museum/i.test(line))continue;
-      const title=line.split(/[—–:|,;]/)[0].replace(/^[-•*\d.)\s]+/,'').trim().slice(0,90);
-      if(title.length>=3&&!known.has(title.toLowerCase())){rows.push([null,null,title,line]);known.add(title.toLowerCase());}
+    const lines=text.split(/(?:\\n|\r?\n)/).map(value=>value.trim());
+    let residentialSection=false;
+    for(const line of lines){
+      const isShortHeading=line.length<150&&!line.includes(',')&&!/\\d/.test(line);
+      if(isShortHeading&&/ferienwohnungen|holiday apartments|holiday flats|ferienhauser|holiday homes/i.test(line)){
+        residentialSection=true;
+        continue;
+      }
+      if(isShortHeading&&/hotels?|pensionen?|bed\\s*&\\s*breakfast|camping|gruppenunterkuenfte|hostels?|berghuetten|mountain huts/i.test(line)){
+        residentialSection=false;
+        continue;
+      }
+      const codedRow=line.match(/^\\s*[A-Za-z]\\s+(.{3,90}?)(?:,\\s*|$)/);
+      const explicitResidential=/ferienwohnung|ferienhaus|apartment|appartement|wohnung|chalet/i.test(line);
+      const contextualResidential=residentialSection&&Boolean(codedRow)&&hasLocalitySignal(locality.id,line);
+      if(line.length<18||line.length>600||(!explicitResidential&&!contextualResidential)||/museum/i.test(line))continue;
+      if(!explicitResidential&&/\\b(?:hotel|pension|gasthof|hostel|zimmer|room|bett|bed)\\b/i.test(line))continue;
+      const titleSource=codedRow?.[1]||line.split(/[—–:|,;]/)[0];
+      const title=titleSource.replace(/^[-•*\\d.)\\s]+/,'').trim().slice(0,90);
+      const quote=contextualResidential?'Ferienwohnungen — '+line:line;
+      if(title.length>=3&&!known.has(title.toLowerCase())){rows.push([null,null,title,quote]);known.add(title.toLowerCase());}
     }
   }
   return rows.flatMap((match:any)=>{

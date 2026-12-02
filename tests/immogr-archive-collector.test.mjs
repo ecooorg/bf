@@ -241,6 +241,16 @@ test('manual upload parser turns unnumbered residential brochure lines into unit
  assert.equal(candidates[0].status,'needs_review');
 });
 
+test('manual brochure section headings classify coded holiday-apartment entries but not hotel rows',()=>{
+ const locality=ARCHIVE_LOCALITIES[0];
+ const doc={documentId:'manual-guide-2023',sourceId:'manual-guide-2023',localityId:locality.id,sourceFamily:'owner_supplied_public_exports',title:'Example_Sommer_Guide_2023',url:'https://example.org/guide.pdf',publishedAt:'2023-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};
+ const text='Ferienwohnungen | Holiday apartments\\nA Guest House '+locality.canonicalName+', Main Street 1, '+locality.canonicalName+'\\nHotels\\nB Hotel Example, Main Street 2, '+locality.canonicalName;
+ const candidates=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},text,'2026-12-02T00:00:00.000Z');
+ assert.equal(candidates.length,1);
+ assert.equal(candidates[0].displayName,'Guest House '+locality.canonicalName);
+ assert.equal(candidates[0].unitType,'apartment');
+});
+
 test('manual upload filename routing uses locality profile aliases and whole-phrase matching',async()=>{
  const {localityForFilename}=await import('../server/immogr/manual-upload-index.ts');
  for(const locality of ARCHIVE_LOCALITIES){
