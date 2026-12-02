@@ -16,6 +16,17 @@ test('historic newspaper and archive document families are eligible for rental-c
  assert.equal(isPropertyExtractionSourceFamily('wikidata_discovery'),false);
 });
 
+test('historical accommodation parser extracts numbered directory entries without dash separators',()=>{
+ const locality=ARCHIVE_LOCALITIES.find(item=>item.id==='chur');
+ const doc={documentId:'directory-chur-2015',sourceId:'directory-chur-2015',localityId:'chur',sourceFamily:'historical_accommodation_catalogues',title:'Unterkunftsverzeichnis Chur 2015',url:'https://example.org/chur-directory',publishedAt:'2015-01-01'};
+ const text=['Unterkunftsverzeichnis Chur 2015','1. Alpenblick','Ferienwohnung, 3 Zimmer, 7000 Chur, Map A2','2. Bergnest','Ferienhaus, 4 Zimmer, Chur, Map B3'].join('\\n');
+ const candidates=extractArchivedRentalCandidates(doc,{id:'chur',name:locality.canonicalName},text,'2026-12-02T00:00:00.000Z');
+ assert.equal(candidates.length,2);
+ assert.deepEqual(candidates.map(item=>item.displayName),['Alpenblick','Bergnest']);
+ assert.equal(candidates[0].rooms,3);
+ assert.equal(candidates[1].unitType,'house');
+});
+
 test('saved historical run cards are merged into locality archive cards and deduplicated by source URL',async()=>{
  const {mergeSavedImmoGRCardsIntoArchiveResults}=await import('../server/immogr/locality-archive.ts');
  const archiveCard={id:'property-1',title:'Bergblick',url:'https://example.org/flat',locality:'Chur',evidence:[{sourceId:'archive',url:'https://example.org/flat',title:'Archive'}],roles:[],contacts:[],rentalEpisodes:[]};
