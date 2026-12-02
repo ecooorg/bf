@@ -1,5 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { mkdtemp, writeFile, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { runBuild, formatFileMarker, SCHEMA_VERSION } from '../appBuilder/index.ts';
 import { ensureMultiFileStaticPlan, templatePlan, expandedPlanFromBrief } from '../appBuilder/stack-static-site.ts';
 import { assessGoalAdequacy, fallbackIntentBrief, parseIntentBrief, applyBriefToSpec } from '../appBuilder/intent-brief.ts';
@@ -693,6 +696,24 @@ const fakeRuntime = (isBroken) => { const seen = []; return { seen, async check(
   seen.push([...files.keys()].length);
   return isBroken(files) ? { ran: true, issues: [{ path: 'app.js', message: 'runtime: boom (at app.js:1)' }] } : { ran: true, issues: [] };
 } }; };
+
+test('P127.32 installs Chromium only when runtime checking is enabled and shares a concurrent first install', async () => {
+  const { ensureChromiumInstalled, runtimePortFromEnv } = await import('../server/appBuilderRuntimeCheck.ts');
+  assert.equal(runtimePortFromEnv({ PROJECT_RUNTIME_CHECK: 'false' }), undefined);
+  assert.ok(runtimePortFromEnv({ PROJECT_RUNTIME_CHECK: 'true' }));
+  const dir = await mkdtemp(join(tmpdir(), 'bf-chromium-lazy-'));
+  const executable = join(dir, 'chrome'); let installs = 0;
+  const install = async () => { installs++; await new Promise((resolve) => setTimeout(resolve, 15)); await writeFile(executable, 'browser'); };
+  try {
+    const results = await Promise.all([ensureChromiumInstalled(executable, install, true), ensureChromiumInstalled(executable, install, true), ensureChromiumInstalled(executable, install, true)]);
+    assert.equal(installs, 1, 'parallel jobs share one browser download');
+    assert.equal(results.filter(Boolean).length, 1);
+    assert.equal(await ensureChromiumInstalled(executable, install, true), false, 'later checks reuse the installed browser');
+    await rm(executable);
+    await assert.rejects(() => ensureChromiumInstalled(executable, install, false), /chromium_not_installed/);
+    assert.equal(installs, 1, 'disabled installation never downloads a browser');
+  } finally { await rm(dir, { recursive: true, force: true }); }
+});
 
 test('P127.32 a thrown runtime error is repaired once and only then runtimeVerified is true', async () => {
   const w = world();
