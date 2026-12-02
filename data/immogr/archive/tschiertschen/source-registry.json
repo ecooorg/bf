@@ -8131,6 +8131,18 @@
       "lastCheckedAt": "2026-12-02T07:56:01.363Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fc6684620de67ff4",
+      "localityId": "tschiertschen",
+      "name": "Register der schweizerischen Ortsnamen = Index géographique de la Suisse",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bib-003/1979/55/263",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T07:57:33.287Z",
+      "lastCheckedAt": "2026-12-02T07:57:33.287Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
