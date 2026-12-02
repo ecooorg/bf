@@ -28,6 +28,6 @@
     "Stop intake and prioritize metadata/extracts when approaching cap.",
     "Deduplicate with SHA256 only after checksum calculation.",
     "Respect copyright, access restrictions, robots/rate limits; no auth/CAPTCHA bypass.",
-    "Property discovery and card generation are prohibited during this phase."
+    "Owner-authorized extraction of dated residential entries from locality-routed manual PDFs is enabled; candidates remain needs_review until locality and independent-unit evidence is verified."
   ]
 }
