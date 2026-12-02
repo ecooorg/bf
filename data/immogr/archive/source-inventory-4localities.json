@@ -8713,10 +8713,15 @@
       "title": "8 Kommunale Betriebe",
       "url": "https://www.chur.ch/index.php/kommunalebetriebe",
       "period": "Discovered as a linked public archive/document from Feuerwehr Einsatzberichte Archiv",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/einsatzberichtearchiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/einsatzberichtearchiv",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:27:58.771Z",
+      "finalUrl": "https://www.chur.ch/index.php/kommunalebetriebe/kapitel/94",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:27:58.771Z"
     },
     {
       "recordId": "src-9f8260aff0386915",
@@ -67412,7 +67417,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:27:48.475Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:27:58.771Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
