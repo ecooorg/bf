@@ -2279,6 +2279,18 @@
       "lastCheckedAt": "2026-12-02T00:10:17.478Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0ca6e57ecde3e191",
+      "localityId": "passugg",
+      "name": "Handschrift (512&#039;842)",
+      "canonicalUrl": "https://swisscollections.ch/Search/Results?type=AllFields&filter[]=format_hierarchy_str_mv%3A0%2FMS%2F",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:15:46.181Z",
+      "lastCheckedAt": "2026-12-02T00:15:46.181Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
