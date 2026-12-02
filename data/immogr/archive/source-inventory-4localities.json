@@ -20518,10 +20518,15 @@
       "title": "5",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=5",
       "period": "Discovered as a linked public archive/document from Staatssekretariat für Wirtschaft 332",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:40:06.876Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=5",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:40:06.876Z"
     },
     {
       "recordId": "src-6d9c8517a418b520",
@@ -117003,6 +117008,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=literature&f:author=Maissen,%20Felici"
+    },
+    {
+      "recordId": "src-0f6a6be63044eb9d",
+      "sourceId": "src-0f6a6be63044eb9d",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&page=5&f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=de",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=5"
+    },
+    {
+      "recordId": "src-d6eb4cf3c5109b40",
+      "sourceId": "src-d6eb4cf3c5109b40",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&page=5&f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=fr",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=5"
+    },
+    {
+      "recordId": "src-b663e5093b518f6b",
+      "sourceId": "src-b663e5093b518f6b",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&page=5&f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=en",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=5"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -117023,7 +117067,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T02:39:54.581Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T02:40:06.876Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
