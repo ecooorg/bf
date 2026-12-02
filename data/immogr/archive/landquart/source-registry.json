@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-02T17:22:45.361Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-668d6e4b228ebeb3",
+      "localityId": "landquart",
+      "name": "Internet Archive record for Landquart: ★ 4K 🇨🇭 Samedan - Zernez - Landquart freight car view/ cab ride, Switzerland [05.2021]",
+      "canonicalUrl": "https://archive.org/details/youtube-4DcMcAHrURw",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T17:34:19.057Z",
+      "lastCheckedAt": "2026-12-02T17:34:19.057Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
