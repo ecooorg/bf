@@ -13228,11 +13228,17 @@
       "title": "SwissCollections record for Maienfeld: FremdeFrau : Beiträge zur Frauen- und Gechlechtergeschichte Graubündens im 19. und 20. Jahrhundert herausgegeben von Silke Redolfi, Silvia Hofmann, Ursula Jecklin ; wissenschaftliche Begleitung: Regina Wecker [2008] © 2008 Zürich : Verlag Neue Zürcher Zeitung Zürich, ZB, Verlagsbucharchiv , VAR 120: 2008:53 Zürich, ZB, Weitere Sammlungen , GC 22371: 4",
       "url": "https://swisscollections.ch/Record/991120173699705501?sid=268733443",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maienfeld%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-26bcf80f38eceab3",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T20:16:30.216Z",
+      "finalUrl": "https://swisscollections.ch/Record/991120173699705501?sid=268733443",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T20:16:30.216Z"
     },
     {
       "recordId": "src-0c664c4e2c442ac3",
@@ -13318,8 +13324,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "malans",
-  "lastCollectionAt": "2026-12-02T20:16:23.914Z",
+  "collectionCursorLocality": "maienfeld",
+  "lastCollectionAt": "2026-12-02T20:16:30.216Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

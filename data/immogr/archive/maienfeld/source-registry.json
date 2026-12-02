@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-02T20:12:53.923Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-26bcf80f38eceab3",
+      "localityId": "maienfeld",
+      "name": "SwissCollections record for Maienfeld: FremdeFrau : Beiträge zur Frauen- und Gechlechtergeschichte Graubündens im 19. und 20. Jahrhundert herausgegeben von Silke Redolfi, Silvia Hofmann, Ursula Jecklin ; wissenschaftliche Begleitung: Regina Wecker [2008] © 2008 Zürich : Verlag Neue Zürcher Zeitung Zürich, ZB, Verlagsbucharchiv , VAR 120: 2008:53 Zürich, ZB, Weitere Sammlungen , GC 22371: 4",
+      "canonicalUrl": "https://swisscollections.ch/Record/991120173699705501?sid=268733443",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T20:16:30.216Z",
+      "lastCheckedAt": "2026-12-02T20:16:30.216Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
