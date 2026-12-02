@@ -12823,69 +12823,23 @@
       "capturedAt": "2026-12-02T18:52:12.261Z"
     },
     {
-      "recordId": "src-6a97ada83ab47552",
-      "locality": "maladers",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Maladers: Archiv für historische Kunstdenkmäler",
-      "url": "https://www.e-periodica.ch/view/jsn-001/1938/47/276",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maladers%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-96f141845d0ea940",
-      "locality": "maladers",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Maladers: /view/jsn-001/1938/47/297",
-      "url": "https://www.e-periodica.ch/view/jsn-001/1938/47/297",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maladers%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-8b068f024c1e2f40",
-      "locality": "maladers",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Maladers: /view/jsn-001/1938/47/300",
-      "url": "https://www.e-periodica.ch/view/jsn-001/1938/47/300",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maladers%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-1b551929c9461871",
       "locality": "maladers",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Maladers: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:12 500] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 26",
       "url": "https://swisscollections.ch/Record/991057426449705501?sid=268730559",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-cdbd63211e626f38",
-      "locality": "maladers",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Maladers: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan [2002] 2 Pläne auf 1 Blatt [Ca. 1:12 200] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 4",
-      "url": "https://swisscollections.ch/Record/991088883309705501?sid=268730559",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-1b551929c9461871",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T18:59:42.353Z",
+      "finalUrl": "https://swisscollections.ch/Record/991057426449705501?sid=268730559",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T18:59:42.353Z"
     },
     {
       "recordId": "src-e578af11f8baaf5d",
@@ -12926,8 +12880,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "domat-ems",
-  "lastCollectionAt": "2026-12-02T18:52:19.757Z",
+  "collectionCursorLocality": "maladers",
+  "lastCollectionAt": "2026-12-02T18:59:42.353Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
