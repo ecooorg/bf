@@ -13847,19 +13847,6 @@
       "failureClass": "access_restricted_or_not_found"
     },
     {
-      "recordId": "src-d079ed24947d60c1",
-      "sourceId": "src-d079ed24947d60c1",
-      "locality": "haldenstein",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "Über swisscollections",
-      "url": "https://swisscollections.ch/About",
-      "period": "Discovered as a linked public archive/document from SwissCollections record for Haldenstein: Haldenstein [anonym] ; [nach Bullinger] 1757 / 1790 1 Zeichnung Zürich, ZB, Graphische Sammlung , STF Bullinger, Johann Balthasar XVII, 136",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991093657799705501?sid=268736636"
-    },
-    {
       "recordId": "src-3b553d66c284d9e8",
       "locality": "maladers",
       "family": "swisscollections_bibliographic_discovery",
@@ -13949,8 +13936,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "reichenau",
-  "lastCollectionAt": "2026-12-02T21:48:48.355Z",
+  "collectionCursorLocality": "haldenstein",
+  "lastCollectionAt": "2026-12-02T21:48:53.055Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
