@@ -731,6 +731,18 @@
       "lastCheckedAt": "2026-12-02T11:25:45.546Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fd484a8faa844a5f",
+      "localityId": "passugg",
+      "name": "Anhang Profil : die Stellenbörse für Hotellerie, Gastronomie und Tourismus = la bourse de l'emploi pour la restauration, l'hôtellerie et le tourisme [s.n.]",
+      "canonicalUrl": "https://www.e-periodica.ch/view/htr-005/2014/0/284",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T11:25:56.741Z",
+      "lastCheckedAt": "2026-12-02T11:25:56.741Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
