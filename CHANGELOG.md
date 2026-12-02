@@ -1,3 +1,16 @@
+## 2026-12-02 — P132.40 — do not classify room-count metadata as hotel-room inventory
+
+### Change record
+
+Fix a false negative where historical directory entries containing the phrase `rooms unknown` were classified as hotel rooms and discarded. Unit type is now classified as `room` only for explicit hotel/guest/single/double-room phrases; a home with unknown unit type remains a valid review candidate. Parser version 6 reprocesses prior documents.
+
+### Technical record
+
+- **Parser:** Separate residential room-count metadata from accommodation unit type. Preserve unknown unit types rather than dropping valid residential entries.
+- **Regression:** Add test for unknown unit type and test the committed Tschiertschen directory for at least 25 candidates including Aegerta and Bächli.
+- **Reprocessing:** Parser version 6 forces a one-time re-evaluation; unchanged documents are skipped afterward.
+- **VERIFY:** Self-test workflow and Render deploy pending.
+
 ## 2026-12-02 — P132.39 — separate historical-directory context from current regional listings
 
 ### Change record
