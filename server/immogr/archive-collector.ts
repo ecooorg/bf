@@ -506,16 +506,20 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
     const unitType=/wohnung|apartment|appartement|studio/i.test(quote)?'apartment':/chalet/i.test(quote)?'chalet':/walserhaus|haus|house/i.test(quote)?'house':/zimmer|room/i.test(quote)?'room':'unknown';
     // Restrict contact/address extraction to this listing, stopping before the next accommodation entry.
     const titleOffset=quote.toLowerCase().indexOf(title.toLowerCase());
-    const afterTitle=titleOffset>=0?quote.slice(titleOffset+title.length):quote;
+    const rawAfterTitle=titleOffset>=0?quote.slice(titleOffset+title.length):quote;
+    const afterTitleTrimmed=rawAfterTitle.replace(/^[\s—–;|•*]+/,'');
+    const repeatedTitle=titleOffset>=0&&normalizePropertyIdentity(afterTitleTrimmed.slice(0,title.length))===normalizePropertyIdentity(title);
+    const listingText=repeatedTitle?afterTitleTrimmed.slice(title.length).replace(/^[\s—–;|•*]+/,''):afterTitleTrimmed;
     const boundaryPattern=/(?:^|[—–;|]\s*)(?:hotels?\s+in|hotel|pension|gasthof|gasthaus|hostel|restaurant|café|bar|ferienwohnung|ferienhaus|chalet|studio|apartment|appartement|walserhaus)\s+[A-ZÄÖÜ]/gi;
     let nextListing:RegExpExecArray|null=null;
     let boundaryMatch:RegExpExecArray|null;
-    while((boundaryMatch=boundaryPattern.exec(afterTitle))!==null){
+    while((boundaryMatch=boundaryPattern.exec(listingText))!==null){
       const nextTitle=String(boundaryMatch[0]).replace(/^[—–;|]\s*/,'').trim();
       if(normalizePropertyIdentity(nextTitle)===normalizePropertyIdentity(title)){continue;}
       nextListing=boundaryMatch;break;
     }
-    const detailQuote=titleOffset>=0?quote.slice(0,titleOffset+title.length+(nextListing?nextListing.index:afterTitle.length)):quote;
+    const detailText=listingText.slice(0,nextListing?nextListing.index:listingText.length).trim();
+    const detailQuote=titleOffset>=0?[quote.slice(0,titleOffset+title.length),detailText].filter(Boolean).join(' — '):quote;
     const addressParts=detailQuote.split(/[,;—–|]/).map(value=>value.trim()).filter(Boolean);
     const localityPartIndex=addressParts.reduce((found,value,index)=>value.toLowerCase().includes(locality.name.toLowerCase())?index:found,-1);
     const addressPartPattern=/^[\p{L}][\p{L}\p{N}.'’/-]*(?:\s+[\p{L}][\p{L}\p{N}.'’/-]*){0,3}\s+\d{1,4}[A-Za-z]?$/u;
