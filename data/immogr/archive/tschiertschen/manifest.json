@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-02T10:28:29.688Z",
+  "updatedAt": "2026-12-02T10:31:39.365Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -238,7 +238,7 @@
       "priority": 1,
       "status": "partially_collected",
       "sourceCount": 415,
-      "documentCount": 413
+      "documentCount": 43
     },
     {
       "id": "bibliographic_catalogues",
@@ -294,7 +294,7 @@
       "priority": 1,
       "status": "partially_collected",
       "sourceCount": 1,
-      "documentCount": 1
+      "documentCount": 0
     },
     {
       "id": "swisscollections_bibliographic_discovery",
@@ -315,7 +315,7 @@
   ],
   "totals": {
     "sources": 635,
-    "documents": 620,
+    "documents": 249,
     "pages": 58,
     "entries": 237,
     "propertyRecords": 32
@@ -359,13 +359,15 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T06:27:11.274Z",
-    "documentsScanned": 616,
-    "extractedCandidates": 31,
+    "lastProcessedAt": "2026-12-02T10:31:39.365Z",
+    "documentsScanned": 251,
+    "extractedCandidates": 28,
     "newCards": 0,
-    "updatedCards": 2,
-    "reviewRequired": 1,
-    "manualDocuments": 2
+    "updatedCards": 0,
+    "deduplicatedCards": 0,
+    "removedJunkDocuments": 371,
+    "manualDocuments": 2,
+    "reviewRequired": 10
   },
   "yearCoverage": {
     "2006": {

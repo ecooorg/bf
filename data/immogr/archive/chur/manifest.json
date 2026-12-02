@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-02T10:28:10.184Z",
+  "updatedAt": "2026-12-02T10:31:39.365Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -65,8 +65,8 @@
       "label": "e_periodica_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 219,
-      "documentCount": 218
+      "sourceCount": 6,
+      "documentCount": 5
     },
     {
       "id": "internet_archive_discovery",
@@ -89,8 +89,8 @@
       "label": "memobase_audiovisual_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "swisscollections_bibliographic_discovery",
@@ -142,8 +142,8 @@
     }
   ],
   "totals": {
-    "sources": 489,
-    "documents": 474,
+    "sources": 275,
+    "documents": 260,
     "pages": 368,
     "entries": 0,
     "propertyRecords": 0
@@ -165,13 +165,13 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T10:12:20.631Z",
-    "documentsScanned": 473,
+    "lastProcessedAt": "2026-12-02T10:31:39.365Z",
+    "documentsScanned": 260,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
-    "removedJunkDocuments": 69,
+    "removedJunkDocuments": 214,
     "manualDocuments": 0,
     "reviewRequired": 0
   },
