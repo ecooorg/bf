@@ -48,11 +48,11 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
         propertyProcessorInFlight = false;
       }
     };
-    const initialProcessing = setTimeout(() => { void processArchivedProperties(); }, 20_000);
+    const initialProcessing = setTimeout(() => { void processArchivedProperties(); }, 5 * 60_000);
     initialProcessing.unref?.();
     const processingInterval = setInterval(() => { void processArchivedProperties(); }, 10 * 60_000);
     processingInterval.unref?.();
-    console.info('[ImmoGRArchive] property-card processing scheduled every 10 minutes');
+    console.info('[ImmoGRArchive] property-card processing starts after the initial 5-minute source-collection window, then repeats every 10 minutes');
   }
 
   const retiredForegroundPaths = [
