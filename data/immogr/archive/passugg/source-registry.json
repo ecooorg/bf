@@ -7295,6 +7295,18 @@
       "lastCheckedAt": "2026-12-02T08:10:09.686Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e236cba6a0ab613d",
+      "localityId": "passugg",
+      "name": "Zeiher Heimatblatt Neu Zuletzt ergänzt 11.09.2026 1980-ff.",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/zhn-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:11:17.783Z",
+      "lastCheckedAt": "2026-12-02T08:11:17.783Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
