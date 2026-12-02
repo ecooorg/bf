@@ -4307,6 +4307,18 @@
       "lastCheckedAt": "2026-12-02T02:34:52.175Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fd607b5cd4c96e7f",
+      "localityId": "passugg",
+      "name": "Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 129",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&f:journal=sha-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:35:40.474Z",
+      "lastCheckedAt": "2026-12-02T02:35:40.474Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
