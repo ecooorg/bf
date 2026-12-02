@@ -13684,11 +13684,17 @@
       "title": "Internet Archive record for Chur: Swiss authorities ban fireworks as heatwave parches Europe",
       "url": "https://archive.org/details/A63_20180726124816379",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-6475508e49bee1a2",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T21:22:16.462Z",
+      "finalUrl": "https://archive.org/details/A63_20180726124816379",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T21:22:16.462Z"
     },
     {
       "recordId": "src-9e9e0795c7d53995",
@@ -13799,8 +13805,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "domat-ems",
-  "lastCollectionAt": "2026-12-02T21:22:10.059Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T21:22:16.462Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

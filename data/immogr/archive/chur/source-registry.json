@@ -2519,6 +2519,18 @@
       "lastCheckedAt": "2026-12-02T21:19:15.545Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6475508e49bee1a2",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Swiss authorities ban fireworks as heatwave parches Europe",
+      "canonicalUrl": "https://archive.org/details/A63_20180726124816379",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T21:22:16.462Z",
+      "lastCheckedAt": "2026-12-02T21:22:16.462Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
