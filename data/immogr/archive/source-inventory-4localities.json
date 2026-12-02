@@ -12062,6 +12062,227 @@
       "lastError": "fetch failed",
       "nextAttemptAt": "2026-12-02T18:11:12.861Z",
       "failureClass": "transient"
+    },
+    {
+      "recordId": "src-b705f0ea31c5b59e",
+      "locality": "maienfeld",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Maienfeld: Unsere Rechnungen : 1. Januar bis 31. Dezember 1940",
+      "url": "https://www.e-periodica.ch/view/ims-004/1940/77/182",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maienfeld%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-8d776050c1f11365",
+      "locality": "maienfeld",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Maienfeld: /view/ims-004/1940/77/184",
+      "url": "https://www.e-periodica.ch/view/ims-004/1940/77/184",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maienfeld%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a5b14371f59d34cf",
+      "locality": "maienfeld",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Maienfeld: /view/ims-004/1940/77/211",
+      "url": "https://www.e-periodica.ch/view/ims-004/1940/77/211",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maienfeld%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-536e2d3a5046d4a5",
+      "locality": "maienfeld",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Maienfeld: Die Täler am Hinterrhein, Albulatal, Oberhalbstein, Münstertal, Engadin, Italienisch Bünden Büchli, Arnold 1990",
+      "url": "https://swisscollections.ch/Record/991140405419705501?sid=268727922",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maienfeld%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-54d759ad8d454658",
+      "locality": "maienfeld",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Maienfeld: Disentis/Mustér : Oberalp - Greina - Sumvitg Redaktion: Vital Eggenberger, Maienfeld (Skirouten); Martin Maier, Bern (Schneeschuhrouten) : mit Schneeschuh-, Ski- und Snowboardrouten Schweiz 2016 © 2015 1 Karte 1:50 000 ; E 8°36'45\"-E 9°04'32\"/N 46°46'59\"-N 46°33'42\" ; winkeltreue schiefachsige Zylinderprojektion Solothurn, Zentralbibliothek , ZBS FH G 32/01/256 Zürich, ZB, Kartensammlung , 4 Hb 88",
+      "url": "https://swisscollections.ch/Record/991019668699705501?sid=268727922",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maienfeld%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-7c00d4fcfa2a8524",
+      "locality": "maienfeld",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Maienfeld: FremdeFrau : Beiträge zur Frauen- und Gechlechtergeschichte Graubündens im 19. und 20. Jahrhundert herausgegeben von Silke Redolfi, Silvia Hofmann, Ursula Jecklin ; wissenschaftliche Begleitung: Regina Wecker [2008] © 2008 Zürich : Verlag Neue Zürcher Zeitung Zürich, ZB, Verlagsbucharchiv , VAR 120: 2008:53 Zürich, ZB, Weitere Sammlungen , GC 22371: 4",
+      "url": "https://swisscollections.ch/Record/991120173699705501?sid=268727922",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maienfeld%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-985b904aebf58fd1",
+      "locality": "malans",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Malans: Die Sammlungen in den Pfarreien und kleinere Vergabungen",
+      "url": "https://www.e-periodica.ch/view/ims-005/1950/87/93",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Malans%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-cdfcfb448d46eeba",
+      "locality": "malans",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Malans: /view/ims-005/1950/87/95",
+      "url": "https://www.e-periodica.ch/view/ims-005/1950/87/95",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Malans%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-9d2b2cdb7320253b",
+      "locality": "malans",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Malans: /view/ims-005/1950/87/116",
+      "url": "https://www.e-periodica.ch/view/ims-005/1950/87/116",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Malans%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-86be3f3c519139fa",
+      "locality": "malans",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Malans: Wanderkarte Aelplibahn Malans U. Wülser ; Schweizerische Bankgesellschaft 1984 1 Karte 1:25 000 ; E 9°31'-E 9°46'/N 47°05'-N 46°58' Zürich, ZB, Kartensammlung , 16 Jh 48: 31",
+      "url": "https://swisscollections.ch/Record/991009568909705501?sid=268727925",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Malans%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-91cea32c3063b3e8",
+      "locality": "malans",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Malans: [Teppichfabrik Malans AG] [Dokumentensammlung] 1972- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bd 271",
+      "url": "https://swisscollections.ch/Record/991011211649705501?sid=268727925",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Malans%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b7e49a7461a146b2",
+      "locality": "malans",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Malans: [Älplibahn Malans Genossenschaft] [Dokumentensammlung] 1992-2007 Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 729",
+      "url": "https://swisscollections.ch/Record/991037196629705501?sid=268727925",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Malans%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-787e8ac022add974",
+      "locality": "mastrils",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Mastrils: Die Sammlung in den Pfarreien",
+      "url": "https://www.e-periodica.ch/view/ims-005/1951/88/84",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Mastrils%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d82cb5633befbf9b",
+      "locality": "mastrils",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Mastrils: /view/ims-005/1951/88/85",
+      "url": "https://www.e-periodica.ch/view/ims-005/1951/88/85",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Mastrils%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c8343e412f866c67",
+      "locality": "mastrils",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Mastrils: /view/ims-005/1951/88/104",
+      "url": "https://www.e-periodica.ch/view/ims-005/1951/88/104",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Mastrils%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b72c274619acb616",
+      "locality": "mastrils",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Mastrils: Landquart, Igis, Mastrils, Trimmis, Zizers, Says, Untervaz : Ortsplan [1998] 2 Pläne auf 1 Blatt [Ca. 1:11 500] ; E 9°31'-E 9°35'/N 46°58'-N 46°53' Zürich, ZB, Kartensammlung , 16 Jh 08: 20",
+      "url": "https://swisscollections.ch/Record/991083435699705501?sid=268727924",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Mastrils%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-442d84beefe76c07",
+      "locality": "mastrils",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Mastrils: Prokop Von Templin Als Mensch, Prediger Und Dichter Dissertatio ... Vorgelegt Von P. Veit Gadient, O. M. Cap., Aus Mastrils (Kt. Graubünden) 1912 Regensburg : Verlag von J. Habbel Zürich, ZB, Alte Drucke und Rara , AWB 3040",
+      "url": "https://swisscollections.ch/Record/991051691939705501?sid=268727924",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Mastrils%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13318,26 +13539,30 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:11:42.662Z",
-      "leadsAdded": 9,
+      "lastProbedAt": "2026-12-02T18:08:49.174Z",
+      "leadsAdded": 15,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
-        "internet_archive": "leads_added",
-        "openalex": "no_local_matches"
+        "internet_archive": "no_local_matches",
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
     },
@@ -13353,25 +13578,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:11:42.662Z",
-      "leadsAdded": 6,
+      "lastProbedAt": "2026-12-02T18:08:49.174Z",
+      "leadsAdded": 12,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_local_matches"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -13388,25 +13617,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:11:42.662Z",
-      "leadsAdded": 5,
+      "lastProbedAt": "2026-12-02T18:08:49.174Z",
+      "leadsAdded": 10,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -13792,6 +14025,6 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "lenzerheide",
-  "lastDiscoveryAt": "2026-12-02T18:04:44.855Z"
+  "discoveryCursorLocality": "mastrils",
+  "lastDiscoveryAt": "2026-12-02T18:08:49.174Z"
 }
