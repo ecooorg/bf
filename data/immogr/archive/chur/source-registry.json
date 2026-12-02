@@ -4235,6 +4235,18 @@
       "lastCheckedAt": "2026-12-02T03:51:03.878Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-65f921718c50d172",
+      "localityId": "chur",
+      "name": "3 : Hotels Verenahof und Ochsen - Preisliste (1959)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170496964405501/HierarchyTree?recordID=991170496964405501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:51:56.972Z",
+      "lastCheckedAt": "2026-12-02T03:51:56.972Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
