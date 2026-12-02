@@ -14225,6 +14225,84 @@
       "finalUrl": "https://swisscollections.ch/Record/991037196629705501?sid=268740802",
       "captureReason": null,
       "capturedAt": "2026-12-02T22:56:03.052Z"
+    },
+    {
+      "recordId": "src-f6208fc7c081b689",
+      "locality": "parpan",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Parpan: Band 25 (1983)",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/5",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Parpan%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-485a4f3d26c945a6",
+      "locality": "parpan",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Parpan: /view/bjb-002/1983/25/6",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/6",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Parpan%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2571efccec9a2aaf",
+      "locality": "parpan",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Parpan: /view/bjb-002/1983/25/8",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/8",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Parpan%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-538fc9f14177685a",
+      "locality": "parpan",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Parpan: Parpan : Graubünden, Schweiz Layout und Vogelschaukarte: Hausamann & Brun Kur- und Verkehrsverein Parpan [zwischen 1970 und 1980?] 1 Vogelschaukarte nicht massstabsgetreu ; E 9°29'-E 9°36'/N 46°47'-N 46°43' Zürich, ZB, Kartensammlung , 16 Jh 48: 221",
+      "url": "https://swisscollections.ch/Record/991171345163605501?sid=268741030",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Parpan%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-8d3a8487257c2fb5",
+      "locality": "parpan",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Parpan: Kurort Parpan hrsg. vom Kurverein Parpan [ca. 1904] 1 Karte 1:25 000 ; E 9°30'-E 9°37'/N 46°47'-N 46°43' Zürich, ZB, Kartensammlung , 17 Jh 47: 1",
+      "url": "https://swisscollections.ch/Record/991073656469705501?sid=268741030",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Parpan%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c8d9d495d695a408",
+      "locality": "parpan",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Parpan: Exkursionskarte von Parpan und Umgebung bearbeitet durch das Ingenieurbüro Robert Wildberger ; Herausgeber: Kur- und Verkehrsverein Parpan [1935] 1 Karte 1:20 000 ; E 9°30'-E 9°37'/N 46°49'-N 46°43' Zürich, ZB, Kartensammlung , 16 Jh 47: 62",
+      "url": "https://swisscollections.ch/Record/991134891079705501?sid=268741030",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Parpan%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15508,11 +15586,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T20:22:26.251Z",
-      "leadsAdded": 18,
+      "lastProbedAt": "2026-12-02T23:02:47.498Z",
+      "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
@@ -15521,17 +15599,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "http_503"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:22:26.251Z"
@@ -15937,7 +16011,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "mastrils",
-  "lastDiscoveryAt": "2026-12-02T22:59:18.169Z",
+  "discoveryCursorLocality": "parpan",
+  "lastDiscoveryAt": "2026-12-02T23:02:47.498Z",
   "propertyProcessingCursorLocality": "trin-mulin"
 }
