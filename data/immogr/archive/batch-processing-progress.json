@@ -12,9 +12,10 @@
     "bonaduz",
     "churwalden",
     "domat-ems",
-    "felsberg"
+    "felsberg",
+    "haldenstein"
   ],
-  "currentLocality": "haldenstein",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -107,8 +108,19 @@
       "processedLocalities": [
         "felsberg"
       ]
+    },
+    {
+      "localityId": "haldenstein",
+      "status": "idle",
+      "reason": "no_new_property_evidence",
+      "commitSha": "a82e6a6e0d645631ca72dc47be483a231bad659e",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "haldenstein"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:18.173Z"
+  "updatedAt": "2026-12-02T21:24:20.974Z"
 }
