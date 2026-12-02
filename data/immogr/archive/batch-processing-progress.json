@@ -13,9 +13,10 @@
     "churwalden",
     "domat-ems",
     "felsberg",
-    "haldenstein"
+    "haldenstein",
+    "igis"
   ],
-  "currentLocality": "igis",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -119,8 +120,19 @@
       "processedLocalities": [
         "haldenstein"
       ]
+    },
+    {
+      "localityId": "igis",
+      "status": "idle",
+      "reason": "no_new_property_evidence",
+      "commitSha": "cf3adc71edd727f26ab2793ca01e3082535bbe6a",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "igis"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:22.440Z"
+  "updatedAt": "2026-12-02T21:24:25.364Z"
 }
