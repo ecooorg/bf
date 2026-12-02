@@ -6311,6 +6311,18 @@
       "lastCheckedAt": "2026-12-02T05:32:47.952Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-10b02e249798e071",
+      "localityId": "praden",
+      "name": "Kapitel 7",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=sciences&f:type=Chapter",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:33:46.156Z",
+      "lastCheckedAt": "2026-12-02T05:33:46.156Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
