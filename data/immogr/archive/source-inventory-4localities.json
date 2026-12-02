@@ -13684,6 +13684,58 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
       "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-85cafd8afdac4ea8",
+      "locality": "araschgen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Araschgen: Hans Fischer",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1988/30/134",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Araschgen%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f5dd843c5f72a1df",
+      "locality": "araschgen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Araschgen: /view/bjb-002/1988/30/135",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1988/30/135",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Araschgen%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-6764b9d0e8df8079",
+      "locality": "araschgen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Araschgen: /view/bjb-002/1988/30/140",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1988/30/140",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Araschgen%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e1f977b517a7bc43",
+      "locality": "araschgen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Araschgen: Exkursionskarte von Passugg und Umgebung R. Wildberger ; Hofer & Co 1918 1 Karte 1:20 000 Zürich, ZB, Kartensammlung , 16 Jh 07: 12 Expl 2 Zürich, ZB, Kartensammlung , 16 Jh 07: 12",
+      "url": "https://swisscollections.ch/Record/991082545399705501?sid=268736175",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Araschgen%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13767,12 +13819,12 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T18:26:38.564Z",
-      "leadsAdded": 12,
+      "lastProbedAt": "2026-12-02T21:17:22.413Z",
+      "leadsAdded": 16,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
@@ -13780,17 +13832,13 @@
       },
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:26:38.564Z"
@@ -15508,7 +15556,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "chur",
-  "lastDiscoveryAt": "2026-12-02T21:13:59.098Z",
+  "discoveryCursorLocality": "araschgen",
+  "lastDiscoveryAt": "2026-12-02T21:17:22.413Z",
   "propertyProcessingCursorLocality": "maladers"
 }
