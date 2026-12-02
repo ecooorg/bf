@@ -8,7 +8,7 @@
 
 ### Technical record
 
-**Implementation:** Restore the collector, integrate `manual_uploads` into the property-processing cycle, remove known junk document records and unreferenced text blobs, and support Git tree deletions. Increase the text-extract ceiling for the personal archive while retaining the separate original-binary rights gate. Regression coverage now includes locality relevance, queue gating and manual PDF processing. CI/Render verification pending.
+**Implementation:** Restore the collector, integrate `manual_uploads` into the property-processing cycle, remove known junk document records and unreferenced text blobs, and support Git tree deletions. Increase the text-extract ceiling for the personal archive while retaining the separate original-binary rights gate. Regression coverage now includes locality relevance, queue gating, manual PDF processing, per-family queue summaries, 2006–2026 year coverage, multi-attempt GitHub 422 recovery and batch continuation after a source error. CI/Render verification pending.
 
 ## 2026-12-02 — P132.26 — remove redundant historical docs archive
 
