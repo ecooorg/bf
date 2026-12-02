@@ -45,7 +45,7 @@ export function stableArchiveId(url:string):string { return 'src-'+createHash('s
 
 export function isArchiveJunkTitle(value:string):boolean {
   const text=String(value||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
-  return ['deutsch','francais','english','italiano','rumantsch','romansh','request rejected','access denied','403 forbidden','404 not found','page not found','skip to content','weiter zur navigation','zur navigation','navigation uberspringen'].includes(text)||
+  return ['deutsch','francais','english','italiano','rumantsch','romansh','request rejected','access denied','403 forbidden','404 not found','page not found','skip to content','weiter zur navigation','zur navigation','navigation uberspringen','iiif','iiif manifest','image manifest'].includes(text)||
     /^error(?:\s+\d+)?$/.test(text)||/^zeige\s+\d+\s+mehr$/.test(text)||
     text.includes('les cahiers des musees de motiers')||text.includes('vayson de pradenne');
 }
@@ -102,12 +102,21 @@ export function isIrrelevantCurrentTourismSource(family:string,title:string,url=
   return !residentialHint||nonResidential;
 }
 
+export function isEPeriodicaBoilerplateText(value:string):boolean {
+  const text=String(value||'').toLowerCase();
+  if(text.length<500||text.length>3500)return false;
+  const shellMarkers=['e–periodica','e-periodica','erweiterte suche','weiter zur navigation','weiter zum inhalt','zeitschrift'];
+  const matches=shellMarkers.filter(marker=>text.includes(marker)).length;
+  const articleEvidence=/ferienwohnung|ferienhaus|zu vermieten|mietwohnung|vermietung|apartment|appartement|publireportage|wohnungsangebot/i.test(text);
+  return matches>=4&&!articleEvidence;
+}
+
 export function isArchiveJunkDocument(doc:any,localityId=''):boolean {
   const title=String(doc.title||'');
   const publisherTitle=String(doc.publisherTitle||'');
   const locality=String(localityId||doc.localityId||doc.locality||'');
   const url=doc.url||doc.sourceUrl;
-  if(isArchiveJunkTitle(title)||isArchiveJunkTitle(publisherTitle)||isArchiveSearchListingUrl(url)||isIrrelevantCurrentTourismSource(String(doc.sourceFamily||doc.family||''),title,String(url||'')))return true;
+  if(isArchiveJunkTitle(title)||isArchiveJunkTitle(publisherTitle)||isArchiveSearchListingUrl(url)||isIrrelevantCurrentTourismSource(String(doc.sourceFamily||doc.family||''),title,String(url||''))||(String(doc.sourceFamily||'')==='e_periodica_discovery'&&isEPeriodicaBoilerplateText(String(doc.extractedText||doc.text||''))))return true;
   const evidence=[title,publisherTitle,archiveUrlEvidence(url),doc.period,doc.sourcePeriod,doc.publishedAt,doc.extractedText].filter(Boolean).join(' ');
   if(locality&&(isOutsideArchivePeriod(locality,evidence)||!hasLocalitySignal(locality,evidence)))return true;
   return false;
@@ -285,6 +294,7 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
   const html=new TextDecoder().decode(bytes);
   if(/captcha|access denied|robot check|verify you are human/i.test(html.slice(0,50000)))throw new Error('ACCESS_CHALLENGE');
   const parsed=extractArchiveHtml(html);
+  if(lead.family==='e_periodica_discovery'&&isEPeriodicaBoilerplateText(parsed.text))return {status:'manual_review',title:parsed.title||lead.title,text:'',contentType:type||'text/html',finalUrl:final.toString(),reason:'EPERIODICA_FULLTEXT_OR_OCR_REQUIRED',discoveredLinks:normalizeArchiveDiscoveredLinks(parsed.links,final.toString()).slice(0,100)};
   return {status:parsed.text.length>60?'captured_text':'metadata_only',title:parsed.title||lead.title,text:parsed.text.slice(0,mayStoreArchiveOriginal(lead.rightsReview)?MAX_TEXT_CHARS:MAX_UNLICENSED_EXTRACT_CHARS),contentType:type||'text/html',finalUrl:final.toString(),reason:parsed.text.length>60?undefined:'NO_SUBSTANTIVE_TEXT',discoveredLinks:normalizeArchiveDiscoveredLinks(parsed.links,final.toString()).slice(0,100)};
 }
 function jsonl(rows:any[]):string{return rows.length?rows.map(x=>JSON.stringify(x)).join('\n')+'\n':'';}
