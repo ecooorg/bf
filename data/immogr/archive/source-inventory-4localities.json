@@ -9552,11 +9552,15 @@
       "title": "Official municipality portal: Trin",
       "url": "https://www.trin.ch/",
       "period": "Official municipal entrypoint verified in Canton Graubünden municipality directory; gateway for local archive, publications, tourism and public records.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx",
-      "sourceType": "official_municipal_entrypoint"
+      "sourceType": "official_municipal_entrypoint",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T16:41:49.208Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "municipal-untervaz",
@@ -10479,8 +10483,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trimmis",
-  "lastCollectionAt": "2026-12-02T16:41:44.503Z",
+  "collectionCursorLocality": "trin",
+  "lastCollectionAt": "2026-12-02T16:41:49.208Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
