@@ -7187,6 +7187,18 @@
       "lastCheckedAt": "2026-12-02T07:57:02.180Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3968017bfd166948",
+      "localityId": "passugg",
+      "name": "Union des producteurs suisses : mensuel indépendant des agriculteurs romands Neu Zuletzt ergänzt 28.09.2026 1995-2001",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/uni-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:58:05.185Z",
+      "lastCheckedAt": "2026-12-02T07:58:05.185Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
