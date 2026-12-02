@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-5a8d6b0831941519",
+      "localityId": "trin-mulin",
+      "name": "SwissCollections record for Trin Mulin: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
+      "canonicalUrl": "https://swisscollections.ch/Record/991060264509705501?sid=268724320",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T17:00:24.167Z",
+      "lastCheckedAt": "2026-12-02T17:00:24.167Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
