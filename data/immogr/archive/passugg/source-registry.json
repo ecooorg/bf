@@ -2231,6 +2231,18 @@
       "lastCheckedAt": "2026-12-02T00:07:22.772Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-38132c5a2d1c4c2e",
+      "localityId": "passugg",
+      "name": "Archivmaterial (619&#039;005)",
+      "canonicalUrl": "https://swisscollections.ch/Search/Results?type=AllFields&filter[]=format_hierarchy_str_mv%3A0%2FAR%2F",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:08:07.971Z",
+      "lastCheckedAt": "2026-12-02T00:08:07.971Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
