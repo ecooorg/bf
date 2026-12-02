@@ -27746,10 +27746,15 @@
       "title": "Bd. 1",
       "url": "https://www.e-periodica.ch/search?q=praden&f:author=Bd.&f:journal=jbl-002",
       "period": "Discovered as a linked public archive/document from Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun 57",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:43:21.982Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Bd.&f:journal=jbl-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:43:21.982Z"
     },
     {
       "recordId": "src-dab4e47280bf10b8",
@@ -91467,6 +91472,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=%5Bs.n.%5D&f:journal=bmb-001"
+    },
+    {
+      "recordId": "src-30578fdba6098a70",
+      "sourceId": "src-30578fdba6098a70",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Bd.&lang=de&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Bd. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Bd.&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-1a4c40a5b7795429",
+      "sourceId": "src-1a4c40a5b7795429",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Bd.&lang=fr&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Bd. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Bd.&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-bf52632f97a07897",
+      "sourceId": "src-bf52632f97a07897",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Bd.&lang=en&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Bd. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Bd.&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-6667587e6531b27d",
+      "sourceId": "src-6667587e6531b27d",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Bd.",
+      "period": "Discovered as a linked public archive/document from Bd. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Bd.&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-11e89c0a261b40be",
+      "sourceId": "src-11e89c0a261b40be",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Lehrpersonen Graubünden 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Bd.&f:editor=Lehrpersonen%20Graub%C3%BCnden&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Bd. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Bd.&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-ec556cbc74f17fa2",
+      "sourceId": "src-ec556cbc74f17fa2",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:author=Bd.&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Bd. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Bd.&f:journal=jbl-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -91487,7 +91570,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T01:43:11.575Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T01:43:21.982Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
