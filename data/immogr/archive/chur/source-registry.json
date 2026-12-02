@@ -4295,6 +4295,18 @@
       "lastCheckedAt": "2026-12-02T03:55:46.480Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-50117d830ad5514a",
+      "localityId": "chur",
+      "name": "2 : Statuten der Usego (1951-1973)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522724405501/HierarchyTree?recordID=991170522724405501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:56:37.473Z",
+      "lastCheckedAt": "2026-12-02T03:56:37.473Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
