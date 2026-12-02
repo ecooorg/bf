@@ -5819,6 +5819,18 @@
       "lastCheckedAt": "2026-12-02T08:10:26.481Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8b45069200978562",
+      "localityId": "chur",
+      "name": "Kunst und Kultur Graubünden : Bündner Jahrbuch 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=bjb-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:11:33.584Z",
+      "lastCheckedAt": "2026-12-02T08:11:33.584Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
