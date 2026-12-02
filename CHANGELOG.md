@@ -1,5 +1,15 @@
 # BiForge — Changelog
 
+## 2026-12-02 — P132.27 — restore and harden ImmoGR archive collector
+
+### Change record
+
+**Summary:** Restore the complete collector after the main-branch file was reduced to a placeholder; admit only locality-supported sources, drain pending downloads before queue expansion, reject known junk, and process owner-supplied PDFs into property candidates. Preserve original-binary rights checks and add evidence-linked review candidates for all four localities.
+
+### Technical record
+
+**Implementation:** Restore the collector, integrate `manual_uploads` into the property-processing cycle, remove known junk document records and unreferenced text blobs, and support Git tree deletions. Increase the text-extract ceiling for the personal archive while retaining the separate original-binary rights gate. Regression coverage now includes locality relevance, queue gating and manual PDF processing. CI/Render verification pending.
+
 ## 2026-12-02 — P132.26 — remove redundant historical docs archive
 
 ### Change record
