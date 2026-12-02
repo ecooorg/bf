@@ -14380,56 +14380,23 @@
       "sourceType": "public_catalogue_record"
     },
     {
-      "recordId": "src-858a453787bcb946",
-      "locality": "sils-im-domleschg",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Sils im Domleschg: Erinnerungen an Fürstenau",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/29",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Sils%20im%20Domleschg%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-d6baf2c928be7613",
-      "locality": "sils-im-domleschg",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Sils im Domleschg: /view/bjb-002/1989/31/30",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/30",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Sils%20im%20Domleschg%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-806ae8e0cebf0867",
-      "locality": "sils-im-domleschg",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Sils im Domleschg: /view/bjb-002/1989/31/31",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/31",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Sils%20im%20Domleschg%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-2c0587dc9603c664",
       "locality": "sils-im-domleschg",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Sils im Domleschg: Sils-Domleschg Ehrenfels R Rahn 1891 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 54",
       "url": "https://swisscollections.ch/Record/991154508359705501?sid=268741998",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Sils%20im%20Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-2c0587dc9603c664",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T23:23:49.256Z",
+      "finalUrl": "https://swisscollections.ch/Record/991154508359705501?sid=268741998",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T23:23:49.256Z"
     },
     {
       "recordId": "src-90aed655abbc5ec2",
@@ -14483,8 +14450,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "scharans",
-  "lastCollectionAt": "2026-12-02T23:20:42.047Z",
+  "collectionCursorLocality": "sils-im-domleschg",
+  "lastCollectionAt": "2026-12-02T23:23:49.256Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
