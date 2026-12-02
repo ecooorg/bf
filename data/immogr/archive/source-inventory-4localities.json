@@ -12809,6 +12809,84 @@
       "finalUrl": "https://swisscollections.ch/Record/991093657799705501?sid=268729999",
       "captureReason": null,
       "capturedAt": "2026-12-02T18:45:26.633Z"
+    },
+    {
+      "recordId": "src-af0c56bb2a648c4b",
+      "locality": "igis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Igis: Über die Mundart der Davoser",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1975/17/127",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Igis%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-1878464b8d5fa0e6",
+      "locality": "igis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Igis: /view/bjb-002/1975/17/128",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1975/17/128",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Igis%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-261aa62aa868db8f",
+      "locality": "igis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Igis: /view/bjb-002/1975/17/129",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1975/17/129",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Igis%20Graub%C3%BCnden&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-0073d77a822f3369",
+      "locality": "igis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Igis: [Darlehenskasse - Igis] [Dokumentensammlung] 1921 Basel, Schweiz. Wirtschaftsarchiv , SWA Banken 865",
+      "url": "https://swisscollections.ch/Record/991006471549705501?sid=268730114",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Igis%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-490a9c6f13830c5e",
+      "locality": "igis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Igis: [Baugenossenschaft Igis - Landquart] [Dokumentensammlung] 1919 Basel, Schweiz. Wirtschaftsarchiv , SWA H + I H 407",
+      "url": "https://swisscollections.ch/Record/991002618459705501?sid=268730114",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Igis%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-311569d7642b3f48",
+      "locality": "igis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Igis: [Landqart AG - Igis/Landquart] [Dokumentensammlung] 1918- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Be 48",
+      "url": "https://swisscollections.ch/Record/991141214149705501?sid=268730114",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Igis%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13127,28 +13205,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:40:56.163Z",
-      "leadsAdded": 13,
+      "lastProbedAt": "2026-12-02T18:47:54.740Z",
+      "leadsAdded": 19,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_local_matches",
-        "openalex": "no_local_matches"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T18:47:54.740Z"
     },
     {
       "locality": "landquart",
@@ -14630,7 +14713,7 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "haldenstein",
-  "lastDiscoveryAt": "2026-12-02T18:45:12.846Z",
+  "discoveryCursorLocality": "igis",
+  "lastDiscoveryAt": "2026-12-02T18:47:54.740Z",
   "propertyProcessingCursorLocality": "praden"
 }
