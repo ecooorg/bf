@@ -34259,10 +34259,15 @@
       "title": "Religion 1",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=religion&f:type=Issue",
       "period": "Discovered as a linked public archive/document from Deutsch",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=passugg"
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=passugg",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:36:42.519Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=religion&f:type=Issue",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:36:42.519Z"
     },
     {
       "recordId": "src-1867173e0d02d67f",
@@ -224783,6 +224788,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&f:journal=sha-002&page=6"
+    },
+    {
+      "recordId": "src-0b6ae722360deac4",
+      "sourceId": "src-0b6ae722360deac4",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:topic=religion&f:type=Issue&q=passugg&lang=de",
+      "period": "Discovered as a linked public archive/document from Religion 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=religion&f:type=Issue"
+    },
+    {
+      "recordId": "src-42850d9fec93e425",
+      "sourceId": "src-42850d9fec93e425",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:topic=religion&f:type=Issue&q=passugg&lang=fr",
+      "period": "Discovered as a linked public archive/document from Religion 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=religion&f:type=Issue"
+    },
+    {
+      "recordId": "src-690654d011fa6e13",
+      "sourceId": "src-690654d011fa6e13",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:topic=religion&f:type=Issue&q=passugg&lang=en",
+      "period": "Discovered as a linked public archive/document from Religion 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=religion&f:type=Issue"
+    },
+    {
+      "recordId": "src-6b3d8c971ade164b",
+      "sourceId": "src-6b3d8c971ade164b",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Typ Heft",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=religion",
+      "period": "Discovered as a linked public archive/document from Religion 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=religion&f:type=Issue"
+    },
+    {
+      "recordId": "src-e1d6028b77271cb1",
+      "sourceId": "src-e1d6028b77271cb1",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Schweizerische Kirchenzeitung : Fachzeitschrift für Theologie und Seelsorge 1",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=religion&f:type=Issue&f:journal=skz-004",
+      "period": "Discovered as a linked public archive/document from Religion 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=religion&f:type=Issue"
+    },
+    {
+      "recordId": "src-49a72ce37e1f2849",
+      "sourceId": "src-49a72ce37e1f2849",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutschschweizerische Ordinarienkonferenz 1",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=religion&f:type=Issue&f:editor=Deutschschweizerische%20Ordinarienkonferenz",
+      "period": "Discovered as a linked public archive/document from Religion 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=religion&f:type=Issue"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -224803,7 +224886,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T09:36:24.522Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T09:36:42.519Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
