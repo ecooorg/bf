@@ -4187,6 +4187,18 @@
       "lastCheckedAt": "2026-12-02T03:44:31.777Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0e2210e969f74bcf",
+      "localityId": "chur",
+      "name": "1 : Baden - Excursionskarte (1900)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170496964705501/HierarchyTree?recordID=991170496964705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:45:30.977Z",
+      "lastCheckedAt": "2026-12-02T03:45:30.977Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
