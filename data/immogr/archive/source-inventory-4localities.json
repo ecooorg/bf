@@ -11936,11 +11936,17 @@
       "title": "SwissCollections record for Reichenau: Das Schloss Reichenau von der Churer-Strasse gesehen : = Le chateau de Reichenau vue depuis la route de Coire J.J. Meyer del. ; C. Rordorf sc. 1812 / 1847 1 Druckgraphik Zürich, ZB, Graphische Sammlung , GR Reichenau I, 12",
       "url": "https://swisscollections.ch/Record/991160158799705501?sid=268727248",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Reichenau%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-0e2a0f0f1f8dfe50",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:43:51.164Z",
+      "finalUrl": "https://swisscollections.ch/Record/991160158799705501?sid=268727248",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:43:51.164Z"
     },
     {
       "recordId": "src-38ff0516817bddba",
@@ -11994,8 +12000,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "malix",
-  "lastCollectionAt": "2026-12-02T17:43:46.051Z",
+  "collectionCursorLocality": "reichenau",
+  "lastCollectionAt": "2026-12-02T17:43:51.164Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

@@ -1,0 +1,594 @@
+Das Schloss Reichenau von der Churer-Strasse gesehen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Das Schloss Reichenau von der... 
+
+ Das Schloss Reichenau von der Churer-Strasse gesehen: = Le chateau de Reichenau vue depuis la route de Coire
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: graphik@zb.uzh.ch 
+
+ Kurzformat 
+
+ Das Schloss Reichenau von der Churer-Strasse gesehen : = Le chateau de Reichenau vue depuis la route de Coire / J.J. Meyer del. ; C. Rordorf sc. - [Schweiz] , [zwischen 1812 und 1847?] 
+
+ 1 Druckgraphik : Aquatinta ; Bild 14,3 x 19,3 cm, Platte 17,5 x 22,5 cm, Blatt 21,3 x 29,9 cm 
+
+ Zürich, ZB, Graphische Sammlung , GR Reichenau I, 12 
+
+ LEADER 
+ 00000nkm a2200000 c 4500 
+
+ 001 
+ 991160158799705501 
+
+ 005 
+ 20240314063812.0 
+
+ 007 
+ ki ||| 
+
+ 008 
+ 150401q18121847sz ||| i|zxx d 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.3931/e-rara-37338 
+ |2  doi 
+
+ 035 
+
+ |a  (swissbib)200645722-41slsp_network 
+
+ 035 
+
+ |a  200645722 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)010412917EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991160158799705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990104129170205508 
+ |9  (41SLSP_UZB)990104129170205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  <<Das>> Schloss Reichenau von der Churer-Strasse gesehen 
+ |b  = Le chateau de Reichenau vue depuis la route de Coire 
+ |c  J.J. Meyer del. ; C. Rordorf sc. 
+
+ 246 
+ 1 
+ 1 
+
+ |a  <<Le>> chateau de Reichenau vue depuis la route de Coire 
+
+ 264 
+
+ 1 
+
+ |a  [Schweiz] 
+ |b  [Verlag nicht ermittelbar] 
+ |c  [zwischen 1812 und 1847?] 
+
+ 300 
+
+ |a  1 Druckgraphik 
+ |b  Aquatinta 
+ |c  Bild 14,3 x 19,3 cm, Platte 17,5 x 22,5 cm, Blatt 21,3 x 29,9 cm 
+
+ 500 
+
+ |a  Das Blatt ist aufgeführt in: Leonhard Ziegler: "Catalogus Schweizerischer Prospecten und Landskarten", S. 258 
+
+ 500 
+
+ |a  Nummer oben rechts: "2." 
+
+ 520 
+
+ |a  Blick auf den Rhein mit Rheinbrücke und Schloss Reichenau. Auf dem Rhein ist ein Floss dargestellt. Die Staffage zeigt Wanderer und einen Hund 
+
+ 590 
+
+ |a  Aus der Sammlung Leonhard Ziegler zum Egli (1782-1854); Nummerierung Zieglers unten rechts: "11782" 
+
+ 650 
+
+ 7 
+
+ |a  Gedeckte Holzbrücke 
+ |0  (DE-588)4156195-8 
+ |2  gnd 
+
+ 650 
+
+ 7 
+
+ |a  Floß 
+ |0  (DE-588)4281436-4 
+ |2  gnd 
+
+ 651 
+
+ 4 
+
+ |a  Schloss Reichenau (Tamins) 
+
+ 651 
+
+ 7 
+
+ |a  Schloss Reichenau 
+ |g  Reichenau, Graubünden 
+ |0  (DE-588)1085669696 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Rhein 
+ |0  (DE-588)4049739-2 
+ |2  gnd 
+
+ 655 
+
+ 7 
+
+ |a  Bildliche Darstellung 
+ |2  gnd 
+
+ 700 
+ 1 
+
+ |a  Meyer, Johann Jakob 
+ |d  1787-1858 
+ |0  (DE-588)1055663355 
+
+ 700 
+ 1 
+
+ |a  Rordorf, Conrad Caspar 
+ |d  1800-1847 
+ |0  (DE-588)120470942 
+
+ 700 
+ 1 
+
+ |a  Ziegler, Leonhard 
+ |d  1749-1800 
+ |0  (DE-588)1056145315 
+ |e  früherer Eigentümer 
+ |4  fmo 
+
+ 852 
+ 4 
+
+ |b  Z02 
+ |c  GSM 
+ |j  GR Reichenau I, 12 
+ |9  (41SLSP_UZB)990104129170205508 
+
+ 856 
+ 4 
+
+ |u  http://dx.doi.org/10.3931/e-rara-37338 
+ |z  Online via e-rara.ch 
+ |x  Z01 
+ |3  Volltext 
+
+ 900 
+
+ |a  IDSZ2zbzmix201504e 
+ |c  IDSZ2scda 
+ |d  IDSZ2zbzswk201504p 
+ |e  IDSZ2scda 
+
+ 900 
+
+ |a  IDSZ5zieg 
+
+ 900 
+
+ |a  IDSZ1Z01erara 
+
+ 900 
+
+ |a  IDSZ5GPM 
+
+ 900 
+
+ |a  IDSZ5BSO 
+
+ 900 
+
+ |a  IDSIxunikat 
+
+ 949 
+
+ |c  GSM 
+ |p  70 
+ |j  GR Reichenau I, 12 
+ |b  Z02 
+ |9  (41SLSP_UZB)990104129170205508 
+
+ 965 
+
+ |a  Ansicht [Formschlagwort Sondersammlungen] 
+ |2  uzb-ZG 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990104129170205508 
+
+ 965 
+
+ |a  Aquatinta [Formschlagwort Sondersammlungen] 
+ |2  uzb-ZG 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990104129170205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990104129170205508 
+ |9  (41SLSP_UZB)990104129170205508 
+
+ 993 
+
+ |a  000012183_2 
+ |x  uzb-ZG 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990104129170205508 
+
+ AVD 
+ 0 
+
+ |b  12462991660005508 
+ |u  https://slsp-uzb.alma.exlibrisgroup.com/view/delivery/41SLSP_UZB/12462991660005508/13463005820005508 
+ |e  Vorschaubild 
+ |s  1 file/s (jpg) 
+ |m  2020-11-09 13:05:08 
+ |g  Z02 
+ |i  VIEW 
+ |d  https://slsp-uzb.alma.exlibrisgroup.com/view/delivery/thumbnail/41SLSP_UZB/12462991660005508 
+ |n  2020-11-09 13:05:24 
+ |k  System 
+ |l  System 
+ |c  https://slsp-uzb.alma.exlibrisgroup.com/discovery/delivery/41SLSP_UZB:UZB/12462991660005508 
+ |9  (41SLSP_UZB)990104129170205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Angaben zum Objekt 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Graphische Sammlung , GR Reichenau I, 12 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Aquatinta 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Digitalisat: 
+
+ Online via e-rara.ch ; Volltext 
+
+ Vorschaubild , 1 file/s (jpg) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Das Schloss Reichenau von der Churer-Strasse gesehen : = Le chateau de Reichenau vue depuis la route de Coire / J.J. Meyer del. ; C. Rordorf sc. 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ [Schweiz] , [Verlag nicht ermittelbar] , [zwischen 1812 und 1847?] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Druckgraphik : Aquatinta ; Bild 14,3 x 19,3 cm, Platte 17,5 x 22,5 cm, Blatt 21,3 x 29,9 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Person: 
+
+ VorbesitzerIn 
+
+ Ziegler, Leonhard (1749-1800) GND 
+
+ (weitere ohne Rolle) 
+
+ Meyer, Johann Jakob (1787-1858) GND 
+
+ Rordorf, Conrad Caspar (1800-1847) GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ [Schweiz] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alternativtitel: 
+
+ Le chateau de Reichenau vue depuis la route de Coire 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Sachbegriff: 
+
+ Gedeckte Holzbrücke GND 
+
+ Floß GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Schloss Reichenau (Tamins) 
+
+ Schloss Reichenau , Reichenau, Graubünden GND 
+
+ Rhein GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Bildliche Darstellung 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Ansicht [Formschlagwort Sondersammlungen] 
+
+ Aquatinta [Formschlagwort Sondersammlungen] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Inhalt und innere Ordnung
+
+ Inhalt: 
+
+ Blick auf den Rhein mit Rheinbrücke und Schloss Reichenau. Auf dem Rhein ist ein Floss dargestellt. Die Staffage zeigt Wanderer und einen Hund 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Anmerkungen
+
+ Allgemeine Anmerkung: 
+
+ Das Blatt ist aufgeführt in: Leonhard Ziegler: "Catalogus Schweizerischer Prospecten und Landskarten", S. 258 
+
+ Nummer oben rechts: "2." 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sprache, Schrift: 
+
+ Kein sprachlicher Inhalt 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Angaben zum Objekt
+
+ Anmerkungen zum Exemplar: 
+
+ Aus der Sammlung Leonhard Ziegler zum Egli (1782-1854); Nummerierung Zieglers unten rechts: "11782" 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991160158799705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)200645722-41slsp_network 
+
+ 200645722 
+
+ (NEBIS)010412917EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991160158799705501 
+
+ (41SLSP_UZB)990104129170205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Digital Object Identifier: 
+
+ 10.3931/e-rara-37338 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Angaben zum Objekt 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen
