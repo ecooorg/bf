@@ -4463,6 +4463,18 @@
       "lastCheckedAt": "2026-12-02T04:18:41.377Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-02cc819a1fd9486a",
+      "localityId": "chur",
+      "name": "2 : Vorstandssitzungen (1978-2007)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522817705501/HierarchyTree?recordID=991170522817705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T04:19:35.473Z",
+      "lastCheckedAt": "2026-12-02T04:19:35.473Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
