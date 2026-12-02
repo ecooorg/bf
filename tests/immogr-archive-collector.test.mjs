@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES } from '../server/immogr/archive-locality-config.ts';
 
 test('archive collector skips retry cooldown records without starving configured localities',()=>{
@@ -389,4 +389,21 @@ test('current tourism candidate reconciliation removes group listings and off-lo
  assert.equal(isValidCurrentTourismPropertyRecord(guestHouse,'chur'),false);
  assert.equal(isValidCurrentTourismPropertyRecord(hotelApartment,'chur'),true);
  assert.equal(isValidCurrentTourismPropertyRecord(historical,'tschiertschen'),true);
+});
+
+test('current tourism queues exclude unrelated attractions while retaining accommodation catalogues',()=>{
+ assert.equal(isIrrelevantCurrentTourismSource('current_tourism_catalogues','Klettern und Bouldern','https://www.chur.graubuenden.ch/de/aktivitaeten/klettern-bouldern'),true);
+ assert.equal(isIrrelevantCurrentTourismSource('current_tourism_catalogues','Hotels','https://www.chur.graubuenden.ch/en/booking/accommodation/hotels'),true);
+ assert.equal(isIrrelevantCurrentTourismSource('current_tourism_catalogues','Holiday apartments','https://www.chur.graubuenden.ch/en/booking/accommodation/holiday-apartments'),false);
+ assert.equal(isIrrelevantCurrentTourismSource('current_tourism_catalogues','Broschüren','https://www.chur.graubuenden.ch/de/service/broschueren'),false);
+ assert.equal(isIrrelevantCurrentTourismSource('current_tourism_catalogues','Chur guest-card accommodation partners directory','https://www.chur.graubuenden.ch/de/angebot/gaestekarte-chur'),false);
+ const locality=ARCHIVE_LOCALITIES.find(x=>x.id==='chur')||ARCHIVE_LOCALITIES[0];
+ const result=prepareArchiveQueue([
+  {locality:locality.id,family:'current_tourism_catalogues',title:'Klettern und Bouldern',url:'https://www.chur.graubuenden.ch/de/aktivitaeten/klettern-bouldern',period:'2023',fullCaptureStatus:'pending'},
+  {locality:locality.id,family:'current_tourism_catalogues',title:'Holiday apartments Chur',url:'https://www.chur.graubuenden.ch/en/booking/accommodation/holiday-apartments',period:'2023',fullCaptureStatus:'pending'}
+ ]);
+ assert.equal(result.records.length,1);
+ assert.equal(result.records[0].title,'Holiday apartments Chur');
+ assert.equal(result.rejectedJunk,1);
+ assert.equal(isArchiveJunkDocument({sourceFamily:'current_tourism_catalogues',title:'Klettern und Bouldern',url:'https://www.chur.graubuenden.ch/de/aktivitaeten/klettern-bouldern'},locality.id),true);
 });
