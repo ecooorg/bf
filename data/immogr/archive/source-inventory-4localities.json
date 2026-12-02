@@ -33629,10 +33629,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/journals/wel-005?lang=en",
       "period": "Discovered as a linked public archive/document from Hydrosuisse Journal : Journal für Wasserkraft, Wasserbau und Ökologie = journal pour force hydraulique, protection contre les crues, écologie Neu Zuletzt ergänz",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals/wel-005"
+      "discoveredFrom": "https://www.e-periodica.ch/journals/wel-005",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:21:33.016Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/wel-005?lang=en",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:21:33.016Z"
     },
     {
       "recordId": "src-71f5f61ca43e54d1",
@@ -221723,7 +221728,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T09:21:02.120Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T09:21:33.016Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
