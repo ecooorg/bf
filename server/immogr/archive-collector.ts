@@ -495,7 +495,7 @@ async function fetchCatalogueLeadBatch(locality:any,provider:'e_periodica'|'swis
 }
 function waybackSlug(value:string):string{return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 function escapeArchiveRegex(value:string):string{return [...value].map(char=>'.*+?^${}()|[]\\'.includes(char)?'\\'+char:char).join('');}
-async function discoverNextWaybackLeads():Promise<Record<string,unknown>>{
+async function discoverNextArchiveSources():Promise<Record<string,unknown>>{
   if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
   const ref=await apiRequest('/git/ref/heads/main');const parentSha=String(ref?.object?.sha||'');
   if(!/^[a-f0-9]{40}$/i.test(parentSha))throw new Error('INVALID_MAIN_REF');
@@ -535,7 +535,7 @@ async function discoverNextWaybackLeads():Promise<Record<string,unknown>>{
   const added:any[]=[];
   for(const outcome of outcomes){
     const task=inventory.discoveryTasks.find((item:any)=>item.locality===outcome.locality);
-    if(task){task.lastProbedAt=now;task.lastProvider='wayback_e_periodica_swisscollections';task.lastProviderStatuses=outcome.providers;task.lastStatus=outcome.leads.length?'leads_added':'probed';task.ePeriodicaNextPage=outcome.ePeriodicaNextPage;task.swissCollectionsNextPage=outcome.swissCollectionsNextPage;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
+    if(task){task.lastProbedAt=now;task.lastProvider='wayback_e_periodica_swisscollections';task.lastProviderStatuses=outcome.providers;task.lastStatus=outcome.leads.length?'leads_added':Object.values(outcome.providers).some((status:any)=>String(status).startsWith('error')||String(status).startsWith('http_'))?'provider_error':'probed_no_candidates';task.lastErrorProviders=Object.entries(outcome.providers).filter(([,status]:any)=>String(status).startsWith('error')||String(status).startsWith('http_'));task.ePeriodicaNextPage=outcome.ePeriodicaNextPage;task.swissCollectionsNextPage=outcome.swissCollectionsNextPage;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
     else inventory.discoveryTasks.push({locality:outcome.locality,lastProbedAt:now,lastProvider:'wayback_e_periodica_swisscollections',lastProviderStatuses:outcome.providers,lastStatus:'probed',ePeriodicaNextPage:outcome.ePeriodicaNextPage,swissCollectionsNextPage:outcome.swissCollectionsNextPage,leadsAdded:outcome.leads.length});
     for(const lead of outcome.leads){if(!inventory.records.some((row:any)=>row.url===lead.url&&row.locality===lead.locality)){added.push(lead);}}
   }
@@ -549,7 +549,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
   batchInFlight=true;const started=Date.now();const results:Record<string,unknown>[]=[];const skipUrls:string[]=[];
   try{
     let discovery:Record<string,unknown>={status:'not_run'};
-    try{discovery=await discoverNextWaybackLeads();}catch(error){discovery={status:'error',reason:String((error as Error)?.message||error).slice(0,180)};console.warn('[ImmoGRArchive] Wayback discovery failed',discovery.reason);}
+    try{discovery=await discoverNextWaybackLeads();}catch(error){discovery={status:'error',reason:String((error as Error)?.message||error).slice(0,180)};console.warn('[ImmoGRArchive] archive source discovery failed',discovery.reason);}
     for(let i=0;i<ARCHIVE_BATCH_SIZE&&Date.now()-started<ARCHIVE_BATCH_BUDGET_MS;i++){
       const result=await runArchiveCollectionSingleCycle(skipUrls);results.push(result);
       const status=String(result.status||'');
