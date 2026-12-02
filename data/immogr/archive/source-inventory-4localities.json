@@ -30142,10 +30142,15 @@
       "title": "Inhaltsverzeichnis 1",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=TableOfContent&f:journal=bmb-002",
       "period": "Discovered as a linked public archive/document from Bündner Monatsblatt : Zeitschrift für Bündner Geschichte, Landeskunde und Baukultur 106",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=bmb-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=bmb-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:02:17.572Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=TableOfContent&f:journal=bmb-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:02:17.572Z"
     },
     {
       "recordId": "src-5e83c3e15ced4171",
@@ -100437,6 +100442,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Group&f:author=Biblioteca%20nazionale%20svizzera"
+    },
+    {
+      "recordId": "src-76e3b5675c4b2d32",
+      "sourceId": "src-76e3b5675c4b2d32",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=TableOfContent&q=tschiertschen&lang=de&f:journal=bmb-002",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=TableOfContent&f:journal=bmb-002"
+    },
+    {
+      "recordId": "src-db36d51d99e46b1d",
+      "sourceId": "src-db36d51d99e46b1d",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=TableOfContent&q=tschiertschen&lang=fr&f:journal=bmb-002",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=TableOfContent&f:journal=bmb-002"
+    },
+    {
+      "recordId": "src-112357635bab514e",
+      "sourceId": "src-112357635bab514e",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=TableOfContent&q=tschiertschen&lang=en&f:journal=bmb-002",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=TableOfContent&f:journal=bmb-002"
+    },
+    {
+      "recordId": "src-c6cc5a4d7ed08d43",
+      "sourceId": "src-c6cc5a4d7ed08d43",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Verein für Bündner Kulturforschung 1",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=TableOfContent&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bmb-002",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=TableOfContent&f:journal=bmb-002"
+    },
+    {
+      "recordId": "src-35a1f0d5e02a7c15",
+      "sourceId": "src-35a1f0d5e02a7c15",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Geschichte, Geografie 1",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:type=TableOfContent&f:journal=bmb-002",
+      "period": "Discovered as a linked public archive/document from Inhaltsverzeichnis 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=TableOfContent&f:journal=bmb-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -100457,7 +100527,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T02:02:06.978Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T02:02:17.572Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
