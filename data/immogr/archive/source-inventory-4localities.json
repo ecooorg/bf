@@ -34407,10 +34407,15 @@
       "title": "Beiheft zum Bündner Monatsblatt 1",
       "url": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001",
       "period": "Discovered as a linked public archive/document from Verein für Bündner Kulturforschung 45",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:48:20.975Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:48:20.975Z"
     },
     {
       "recordId": "src-f5f93d0c926e6dc4",
@@ -142845,6 +142850,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991170432931305501/HierarchyTree?recordID=991170432931305501"
+    },
+    {
+      "recordId": "src-dc6e8d058d5d646a",
+      "sourceId": "src-dc6e8d058d5d646a",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=de&f:journal=bbm-001",
+      "period": "Discovered as a linked public archive/document from Beiheft zum Bündner Monatsblatt 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001"
+    },
+    {
+      "recordId": "src-bb0da0ce0a128232",
+      "sourceId": "src-bb0da0ce0a128232",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=fr&f:journal=bbm-001",
+      "period": "Discovered as a linked public archive/document from Beiheft zum Bündner Monatsblatt 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001"
+    },
+    {
+      "recordId": "src-f06b311969b61005",
+      "sourceId": "src-f06b311969b61005",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=en&f:journal=bbm-001",
+      "period": "Discovered as a linked public archive/document from Beiheft zum Bündner Monatsblatt 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001"
+    },
+    {
+      "recordId": "src-2d802665edb316ee",
+      "sourceId": "src-2d802665edb316ee",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Herausgeber Verein für Bündner Kulturforschung",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:journal=bbm-001",
+      "period": "Discovered as a linked public archive/document from Beiheft zum Bündner Monatsblatt 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001"
+    },
+    {
+      "recordId": "src-fc3f82144e7647ee",
+      "sourceId": "src-fc3f82144e7647ee",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Hitz, Florian 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Hitz,%20Florian&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001",
+      "period": "Discovered as a linked public archive/document from Beiheft zum Bündner Monatsblatt 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001"
+    },
+    {
+      "recordId": "src-efb7484209528a14",
+      "sourceId": "src-efb7484209528a14",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Geschichte, Geografie 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001",
+      "period": "Discovered as a linked public archive/document from Beiheft zum Bündner Monatsblatt 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -142865,7 +142948,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T03:48:06.472Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T03:48:20.975Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

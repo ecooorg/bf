@@ -5339,6 +5339,18 @@
       "lastCheckedAt": "2026-12-02T03:45:57.674Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-76d91a19fc4728cf",
+      "localityId": "praden",
+      "name": "Beiheft zum Bündner Monatsblatt 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung&f:journal=bbm-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:48:20.975Z",
+      "lastCheckedAt": "2026-12-02T03:48:20.975Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
