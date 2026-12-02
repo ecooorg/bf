@@ -13934,6 +13934,71 @@
       "finalUrl": "https://swisscollections.ch/Record/991060264509705501?sid=268738439",
       "captureReason": null,
       "capturedAt": "2026-12-02T22:05:20.945Z"
+    },
+    {
+      "recordId": "src-055f956310b6f5a4",
+      "locality": "trin-mulin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Mulin: Eine Gesandtschaftsreise junger Zürcher nach Venedig 1608",
+      "url": "https://www.e-periodica.ch/view/zut-001/1914/37/41",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3320fc3e6e614c0a",
+      "locality": "trin-mulin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Mulin: /view/zut-001/1914/37/53",
+      "url": "https://www.e-periodica.ch/view/zut-001/1914/37/53",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-4c72f84f26f773fe",
+      "locality": "trin-mulin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Mulin: /view/zut-001/1914/37/78",
+      "url": "https://www.e-periodica.ch/view/zut-001/1914/37/78",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-13a50a397403320a",
+      "locality": "trin-mulin",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trin Mulin: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
+      "url": "https://swisscollections.ch/Record/991060264509705501?sid=268738581",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Mulin%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-85af0f02a2510520",
+      "locality": "trin-mulin",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trin Mulin: Position de Trins entre Reichnau & Ilans dans la vallée du Rhin antérieur dans le canton des Grisons 1832 1 Manuskriptplan Kein Massstab angegeben ; E 9°17'-E 9°21'44\"/N 46°50'53\"-N 46°48'06\" Basel, Universitätsbibliothek , UBH Kartenslg Schw D 35b",
+      "url": "https://swisscollections.ch/Record/991098050309705501?sid=268738581",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Mulin%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14673,11 +14738,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T19:33:26.899Z",
-      "leadsAdded": 13,
+      "lastProbedAt": "2026-12-02T22:08:51.423Z",
+      "leadsAdded": 18,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
@@ -14686,17 +14751,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:33:26.899Z"
@@ -15698,7 +15759,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "trin-digg",
-  "lastDiscoveryAt": "2026-12-02T22:05:15.811Z",
+  "discoveryCursorLocality": "trin-mulin",
+  "lastDiscoveryAt": "2026-12-02T22:08:51.423Z",
   "propertyProcessingCursorLocality": "rhazuns"
 }
