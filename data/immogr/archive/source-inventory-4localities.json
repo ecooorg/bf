@@ -7011,10 +7011,15 @@
       "title": ". — Volksempfinden und Einbildungskraft als gestaltende Kräfte der Örtlichkeitsnamen: Beispiele aus Praden",
       "url": "https://www.e-periodica.ch/view/bmb-002/1992/0/184",
       "period": "Discovered as a linked public archive/document from Bibliographie 5",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=ReferenceList&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=ReferenceList&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:17:19.112Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-002/1992/0/184",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:17:19.112Z"
     },
     {
       "recordId": "src-cb35704680da85d4",
@@ -7659,7 +7664,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T10:14:49.525Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T10:17:19.112Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
