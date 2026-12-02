@@ -10386,10 +10386,15 @@
       "title": "login",
       "url": "https://www.chur.ch/_rtr/profile",
       "period": "Discovered as a linked public archive/document from Fotoalben",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/fotoalbum"
+      "discoveredFrom": "https://www.chur.ch/fotoalbum",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T00:32:36.572Z",
+      "lastError": "TOO_MANY_REDIRECTS",
+      "nextAttemptAt": "2026-12-02T00:37:38.854Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-b6901e27e89c9d3b",
@@ -68558,7 +68563,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:32:26.471Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:32:36.572Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
