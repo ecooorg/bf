@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-02T17:37:57.094Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-50c1472cb49a0839",
+      "localityId": "zizers",
+      "name": "SwissCollections record for Zizers: [Höhere Fachschule für Sozialpädagogik - Zizers] [Dokumentensammlung] 2015- Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 1167",
+      "canonicalUrl": "https://swisscollections.ch/Record/991012109039705501?sid=268732294",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T19:45:11.500Z",
+      "lastCheckedAt": "2026-12-02T19:45:11.500Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
