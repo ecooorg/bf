@@ -4,4 +4,4 @@ Archive contents are locality-scoped. The button searches only committed archive
 
 
 ## Collection throughput
-The Render collector now runs every 3–4 minutes and processes up to 20 pending sources per callback (4-minute work budget), round-robin across the four target localities. Search adapters continue through bounded catalogue pages; transient failures use 5/10/20-minute retry cooldowns. Text-only research extracts for sources without verified open reuse rights are capped at 2,000 characters. This is a throughput increase, not a guarantee that every repository or non-digitized archive has been exhausted.
+The Render collector runs in bounded batches across Tschiertschen, Praden, Passugg and Chur. It drains already admitted downloads before expanding the queue, requires whole-word locality evidence before admission, and rejects known navigation/foreign-title noise. Owner-supplied PDFs are extracted locally and fed into the same property-candidate processor; candidates remain review-required until independently verified. Original binaries remain subject to their recorded reuse rights. Collection is resumable and does not imply complete 2006–2026 coverage.
