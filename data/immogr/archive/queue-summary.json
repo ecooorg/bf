@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T19:10:04.811Z",
+  "generatedAt": "2026-12-02T19:10:10.413Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -2418,8 +2418,8 @@
     },
     "reichenau": {
       "queue": {
-        "total": 7,
-        "pending": 1,
+        "total": 6,
+        "pending": 0,
         "captured": 5,
         "metadata_only": 0,
         "manual_review": 1,
@@ -2446,13 +2446,13 @@
           "total": 1
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 1,
+          "pending": 0,
           "captured": 4,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 5
+          "total": 4
         }
       },
       "documents": 5,
