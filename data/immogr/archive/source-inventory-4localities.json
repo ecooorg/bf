@@ -24840,10 +24840,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/search?f:type=Advertising&lang=en&q=chur",
       "period": "Discovered as a linked public archive/document from Werbung 20’567",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:17:25.678Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:17:25.678Z"
     },
     {
       "recordId": "src-60bc185689a4f808",
@@ -108000,7 +108005,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T02:17:12.874Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T02:17:25.678Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
