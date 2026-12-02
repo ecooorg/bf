@@ -3719,6 +3719,18 @@
       "lastCheckedAt": "2026-12-02T03:06:55.973Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d948de2590eb6a8e",
+      "localityId": "chur",
+      "name": "MM. 34",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=MM.&f:journal=swo-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:07:46.571Z",
+      "lastCheckedAt": "2026-12-02T03:07:46.571Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
