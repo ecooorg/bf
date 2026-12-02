@@ -1,0 +1,418 @@
+Predigten zu Chur in Graubünden 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Predigten zu Chur in Graubünde... 
+
+ Predigten zu Chur in Graubünden
+
+ Winning, Wilhelm Heinrich 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Predigten zu Chur in Graubünden / gehalten von Wilhelm Heinrich Winning - Zürich und Chur , 1767 
+
+ 4 ungezählte Blätter, 376 Seiten : 19 cm (8°) 
+
+ Zürich, ZB, Alte Drucke und Rara , TT 559 
+
+ LEADER 
+ 00000nam a2200000 c 4500 
+
+ 001 
+ 991073942089705501 
+
+ 005 
+ 20211228130450.0 
+
+ 008 
+ 990903s1767 sz 0|| | ger d 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 035 
+
+ |a  (swissbib)151247315-41slsp_network 
+
+ 035 
+
+ |a  151247315 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)003481588EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991073942089705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990034815880205508 
+ |9  (41SLSP_UZB)990034815880205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+ |b  ger 
+ |e  rda 
+
+ 100 
+ 1 
+
+ |a  Winning, Wilhelm Heinrich 
+ |d  1736-1789 
+ |0  (DE-588)124531741 
+ |4  aut 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Predigten zu Chur in Graubünden 
+ |c  gehalten von Wilhelm Heinrich Winning 
+
+ 264 
+
+ 1 
+
+ |a  Zürich und Chur 
+ |b  bei Orell, Gessner, Walser und Comp. 
+ |c  1767 
+
+ 300 
+
+ |a  4 ungezählte Blätter, 376 Seiten 
+ |c  19 cm (8°) 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 590 
+
+ |a  Letztes Blatt defekt 
+
+ 710 
+ 2 
+
+ |a  Orell, Geßner, Walser und Comp. 
+ |0  (DE-588)1070920703 
+ |4  prt 
+
+ 751 
+
+ |a  Zürich 
+ |0  (DE-588)4068038-1 
+ |4  pup 
+
+ 751 
+
+ |a  Chur 
+ |0  (DE-588)4010189-7pup 
+
+ 852 
+ 4 
+
+ |b  Z06 
+ |c  RAM 
+ |j  TT 559 
+ |9  (41SLSP_UZB)990034815880205508 
+
+ 900 
+
+ |a  IDSZ1ZH 
+
+ 900 
+
+ |a  IDSZ2zbzaad200608e 
+ |c  IDSZ2kelr 
+
+ 900 
+
+ |a  IDSZ3adzh 
+
+ 900 
+
+ |a  IDSZRMedeaZBZ 
+ |b  IDSZRSWK 
+
+ 900 
+
+ |a  IDSZDEOD 
+
+ 900 
+
+ |a  IDSIxunikat 
+
+ 949 
+
+ |c  RAM 
+ |p  12 
+ |j  TT 559 
+ |b  Z06 
+ |9  (41SLSP_UZB)990034815880205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990034815880205508 
+ |9  (41SLSP_UZB)990034815880205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Angaben zum Objekt 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Alte Drucke und Rara , TT 559 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Alte Drucke und Rara 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Predigten zu Chur in Graubünden / gehalten von Wilhelm Heinrich Winning 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Zürich und Chur , bei Orell, Gessner, Walser und Comp. , 1767 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 4 ungezählte Blätter, 376 Seiten ; 19 cm (8°) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Person: 
+
+ VerfasserIn 
+
+ Winning, Wilhelm Heinrich (1736-1789) GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Körperschaft: 
+
+ DruckerIn 
+
+ Orell, Geßner, Walser und Comp. GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort (normiert): 
+
+ Zürich , pup GND 
+
+ Chur GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ Zürich und Chur 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Angaben zum Objekt
+
+ Anmerkungen zum Exemplar: 
+
+ Letztes Blatt defekt 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991073942089705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)151247315-41slsp_network 
+
+ 151247315 
+
+ (NEBIS)003481588EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991073942089705501 
+
+ (41SLSP_UZB)990034815880205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Angaben zum Objekt 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen
