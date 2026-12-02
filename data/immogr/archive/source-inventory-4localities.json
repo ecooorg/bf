@@ -31563,10 +31563,15 @@
       "title": "Sozialwissenschaften 1",
       "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:author=Sprecher,%20F.",
       "period": "Discovered as a linked public archive/document from Sprecher, F. 5",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F."
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:50:40.579Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:author=Sprecher,%20F.",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:50:40.579Z"
     },
     {
       "recordId": "src-6c1727aae0411741",
@@ -120748,6 +120753,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/view/bmb-002/2004/0/255"
+    },
+    {
+      "recordId": "src-8ca5ea09a17e2fd1",
+      "sourceId": "src-8ca5ea09a17e2fd1",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:topic=social+sciences&q=praden&f:author=Sprecher%2C+F.&lang=de",
+      "period": "Discovered as a linked public archive/document from Sozialwissenschaften 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:author=Sprecher,%20F."
+    },
+    {
+      "recordId": "src-a460580cc4b50ac8",
+      "sourceId": "src-a460580cc4b50ac8",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:topic=social+sciences&q=praden&f:author=Sprecher%2C+F.&lang=fr",
+      "period": "Discovered as a linked public archive/document from Sozialwissenschaften 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:author=Sprecher,%20F."
+    },
+    {
+      "recordId": "src-31aca5591493c9d0",
+      "sourceId": "src-31aca5591493c9d0",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:topic=social+sciences&q=praden&f:author=Sprecher%2C+F.&lang=en",
+      "period": "Discovered as a linked public archive/document from Sozialwissenschaften 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:author=Sprecher,%20F."
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -120768,7 +120812,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T02:50:28.679Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T02:50:40.579Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
