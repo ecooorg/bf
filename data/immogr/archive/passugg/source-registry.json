@@ -5447,6 +5447,18 @@
       "lastCheckedAt": "2026-12-02T04:12:59.571Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a45b3ccdb12b4c8a",
+      "localityId": "passugg",
+      "name": "Rubrik 62",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=Group",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:13:52.384Z",
+      "lastCheckedAt": "2026-12-02T04:13:52.384Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
