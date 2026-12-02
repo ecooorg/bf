@@ -4075,6 +4075,18 @@
       "lastCheckedAt": "2026-12-02T01:11:22.572Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6e10cfb32d621997",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1034, Ed. 1957 : Kreuzlingen (1957)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991047580919705501/HierarchyTree?recordID=991047580919705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:12:00.673Z",
+      "lastCheckedAt": "2026-12-02T01:12:00.673Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

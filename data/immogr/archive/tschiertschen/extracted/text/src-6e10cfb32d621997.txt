@@ -1,0 +1,200 @@
+Kreuzlingen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Kreuzlingen 
+
+ Kreuzlingen
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Kreuzlingen / Wabern , 1957 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1034 Ed 1957 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991047580919705501 
+
+ 005 
+ 20260702133559.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 030929s1957 sz | | ger 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0090608 
+ |e  E0092020 
+ |f  N0474455 
+ |g  N0473814 
+
+ 035 
+
+ |a  (swissbib)16135209X-41slsp_network 
+
+ 035 
+
+ |a  16135209X 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)004951503EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991047580919705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990049515030205508 
+ |9  (41SLSP_UZB)990049515030205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Kreuzlingen 
+
+ 255 
+
+ |a  1:25 000 
+ |b  winkeltreue schiefachsige Zylinderprojektion 
+ |c  E 9°06'08"-E 9°20'20"/N 47°44'55"-N 47°38'14" 
+
+ 264 
+
+ 1 
+
+ |a  Wabern 
+ |b  Eidg. Landestopographie 
+ |c  1957 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  48 x 70 cm, gef. 19 x 13 cm 
+
+ 490 
+ 1 
+
+ |a  Landeskarte der Schweiz 1:25 000 
+ |v  Bl. 1034, Ed. 1957 
+
+ 500 
+
+ |a  "Erste Ausgabe 1957" 
+
+ 595 
+
+ |d  725 000 
+ |e  742 500 
+ |f  290 000 
+ |g  278 000 
+
+ 650 
+
+ 7 
+
+ |a  KREUZLINGEN, BEZIRK (KANTON THURGAU) 
+ |9  ger 
+ |0  (ETHUDK)000005430 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  TOPOGRAPHISCHE KARTEN 
+ |9  ger 
+ |0  (ETHUDK)000036772 
+ |2  ethudk 
+
+ 651 
+
+ 7 
+
+ |a  Konstanz 
+ |2  idszbzzk 
+
+ 690 
+
+ |a  202 
+ |d  Schweiz: Kartographie, Vermessung 
+ |2  uzb-UJ 
+
+ 690 
+
+ |a  912(4).CH 
+ |d  Kartenmate

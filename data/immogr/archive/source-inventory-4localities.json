@@ -26918,10 +26918,15 @@
       "title": "Bl. 1034, Ed. 1957 : Kreuzlingen (1957)",
       "url": "https://swisscollections.ch/Record/991047580919705501/HierarchyTree?recordID=991047580919705501",
       "period": "Discovered as a linked public archive/document from Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz 2024 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&#039;56&q",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991171889617505501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991171889617505501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:12:00.673Z",
+      "finalUrl": "https://swisscollections.ch/Record/991047580919705501/HierarchyTree?recordID=991047580919705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:12:00.673Z"
     },
     {
       "recordId": "src-15ef2d4d2a28c239",
@@ -77167,6 +77172,32 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=jbl-002&expand=type"
+    },
+    {
+      "recordId": "src-5e59939933048669",
+      "sourceId": "src-5e59939933048669",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Kreuzlingen",
+      "url": "https://swisscollections.ch/Record/991047580919705501",
+      "period": "Discovered as a linked public archive/document from Bl. 1034, Ed. 1957 : Kreuzlingen (1957)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991047580919705501/HierarchyTree?recordID=991047580919705501"
+    },
+    {
+      "recordId": "src-e1099801fb9b0020",
+      "sourceId": "src-e1099801fb9b0020",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991047580919705501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1034, Ed. 1957 : Kreuzlingen (1957)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991047580919705501/HierarchyTree?recordID=991047580919705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -77187,7 +77218,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:11:54.372Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:12:00.673Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
