@@ -4411,6 +4411,18 @@
       "lastCheckedAt": "2026-12-02T01:32:59.279Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ae8fdaafe2abd64f",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1034, Ed. 2021 : Kreuzlingen (2021)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170710526605501/HierarchyTree?recordID=991170710526605501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:33:45.872Z",
+      "lastCheckedAt": "2026-12-02T01:33:45.872Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

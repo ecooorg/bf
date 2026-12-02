@@ -1,0 +1,180 @@
+Kreuzlingen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Kreuzlingen 
+
+ Kreuzlingen: Konstanz - Mainau - Meersburg
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Kreuzlingen : Konstanz - Mainau - Meersburg - [Wabern] , 2021 
+
+ 1 Karte : farbig ; 48 x 70 cm, auf Blatt 57 x 88 cm, gefaltet 19 x 12 cm 
+
+ Solothurn, Zentralbibliothek , ZBS FH G 29/1034 
+
+ Luzern, ZHB , RK 30226 2021 
+
+ Bern, UB Speichermagazin , BeM KAF 537 
+
+ Bern, UB Geografie , GIUB TK 1034 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1034 Ed 2021 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1034:2021 ( Plano )
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991170710526605501 
+
+ 005 
+ 20230808114253.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 931104t20212021sz ||||| c f| | ||ger|| 
+
+ 020 
+
+ |a  9783302010342 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0090608 
+ |e  E0092020 
+ |f  N0474455 
+ |g  N0473814 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170710526605501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972553596705504 
+ |9  (41SLSP_UBS)9972553596705504 
+
+ 035 
+
+ |a  (41SLSP_UZB)99117027318705508 
+ |9  (41SLSP_UZB)99117027318705508 
+
+ 035 
+
+ |a  (41SLSP_UBE)99117258028905511 
+ |9  (41SLSP_UBE)99117258028905511 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914321785705505 
+ |9  (41SLSP_RZS)9914321785705505 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9972356707705528 
+ |9  (41SLSP_ZBS)9972356707705528 
+
+ 040 
+
+ |a  CH-ZuSLS UZB ZB 
+ |b  ger 
+ |e  rda 
+
+ 072 
+
+ 7 
+
+ |a  622 
+ |2  IDS LU 
+
+ 082 
+ 7 
+ 4 
+
+ |a  912 
+ |2  23sdnb 
+
+ 084 
+
+ |a  RK 30226 
+ |2  rvk 
+
+ 110 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |0  (DE-588)1084574-4 
+ |e  Kartograf 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Kreuzlingen 
+ |b  Konstanz - Mainau - Meersburg 
+
+ 250 
