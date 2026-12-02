@@ -2243,6 +2243,18 @@
       "lastCheckedAt": "2026-12-02T00:08:07.971Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b821448c55093bcb",
+      "localityId": "passugg",
+      "name": "Bibliographischer Eintrag (196&#039;730)",
+      "canonicalUrl": "https://swisscollections.ch/Search/Results?type=AllFields&filter[]=format_hierarchy_str_mv%3A0%2FBE%2F",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:08:49.686Z",
+      "lastCheckedAt": "2026-12-02T00:08:49.686Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
