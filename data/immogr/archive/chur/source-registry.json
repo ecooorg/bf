@@ -2495,6 +2495,18 @@
       "lastCheckedAt": "2026-12-02T12:01:51.243Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-132a9813e05190e0",
+      "localityId": "chur",
+      "name": "Museums and Galleries",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/en/attractions",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T12:02:02.852Z",
+      "lastCheckedAt": "2026-12-02T12:02:02.852Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
