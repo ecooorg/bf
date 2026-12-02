@@ -6551,6 +6551,18 @@
       "lastCheckedAt": "2026-12-02T09:35:48.427Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-452d46396a4b823c",
+      "localityId": "chur",
+      "name": "H.E. 30",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=H.E.&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:37:00.322Z",
+      "lastCheckedAt": "2026-12-02T09:37:00.322Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
