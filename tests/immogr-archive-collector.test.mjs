@@ -341,9 +341,13 @@ test('current four-locality inventory rejects search listings and off-locality l
  const inventory=JSON.parse(await readFile(new URL('../data/immogr/archive/source-inventory-4localities.json',import.meta.url),'utf8'));
  const raw=Array.isArray(inventory.records)?inventory.records:[];
  const prepared=prepareArchiveQueue(raw);
- assert.ok(prepared.rejectedJunk>0);
- assert.ok(prepared.rejectedIrrelevant>0);
- assert.ok(prepared.records.length<raw.length);
  assert.ok(prepared.records.every(row=>isRelevantArchiveLead(row)));
  assert.ok(prepared.records.every(row=>!isArchiveSearchListingUrl(row.url)&&!isArchiveJunkTitle(String(row.title||''))));
+ const synthetic=prepareArchiveQueue([
+  {locality:'praden',title:'Search Praden',url:'https://api.memobase.ch/record/search?q=Praden',fullCaptureStatus:'pending'},
+  {locality:'chur',title:'Unrelated regional index',url:'https://example.org/archive',fullCaptureStatus:'pending'}
+ ]);
+ assert.equal(synthetic.rejectedJunk,1);
+ assert.equal(synthetic.rejectedIrrelevant,1);
+ assert.equal(synthetic.records.length,0);
 });
