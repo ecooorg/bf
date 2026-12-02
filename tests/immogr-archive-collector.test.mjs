@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 
 test('archive collector skips retry cooldown records without starving configured localities',()=>{
@@ -487,4 +487,14 @@ test('E-Periodica and SwissCollections catalogue discovery extracts only direct 
  const s=extractArchiveCatalogueLinks('<a href="/Record/991123555019705501?sid=123">Umgebungskarte von Passugg</a><a href="/Search/Results?lookfor=Passugg">Search</a>','https://swisscollections.ch/Search/Results?lookfor=Passugg','/Record/');
  assert.equal(s.length,1);
  assert.match(s[0].url,/swisscollections\.ch\/Record\/991123555019705501/);
+});
+
+test('Internet Archive catalogue metadata parser keeps only records with identifiers',()=>{
+ const parsed=parseInternetArchiveSearchResponse(JSON.stringify({response:{docs:[
+  {identifier:'graubuenden-guide-2012',title:'Graubünden and Chur',date:'2012',mediatype:'texts',description:['Historical directory','Chur']},
+  {title:'Missing identifier',date:'2010'}
+ ]}}));
+ assert.equal(parsed.length,1);
+ assert.equal(parsed[0].identifier,'graubuenden-guide-2012');
+ assert.match(parsed[0].description,/Chur/);
 });
