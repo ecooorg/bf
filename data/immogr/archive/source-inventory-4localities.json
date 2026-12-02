@@ -14225,6 +14225,71 @@
       "finalUrl": "https://swisscollections.ch/Record/991037196629705501?sid=268740802",
       "captureReason": null,
       "capturedAt": "2026-12-02T22:56:03.052Z"
+    },
+    {
+      "recordId": "src-fea23183830fb11e",
+      "locality": "pratval",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Pratval: Bündner Chronik",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1975/17/195",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Pratval%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3664e89fa57d5323",
+      "locality": "pratval",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Pratval: /view/bjb-002/1975/17/196",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1975/17/196",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Pratval%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a20932a9df411951",
+      "locality": "pratval",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Pratval: /view/bjb-002/1975/17/197",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1975/17/197",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Pratval%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-605a98d85cae1f29",
+      "locality": "pratval",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Pratval: [Ansichten von Burgen und Schlössern in den Kantonen Graubünden und St. Gallen] [Johann Rudolf Rahn] 1857 / 1865 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 1",
+      "url": "https://swisscollections.ch/Record/991083234919705501?sid=268741151",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Pratval%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-9f87ee02a6403a77",
+      "locality": "pratval",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Pratval: Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] 2011 5 Pläne auf 1 Blatt 1:12 500 ; E 9°21'-E 9°28'/N 46°50'-N 46°40' Zürich, ZB, Kartensammlung , 16 Jh 09: 46",
+      "url": "https://swisscollections.ch/Record/991037386339705501?sid=268741151",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Pratval%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15544,11 +15609,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T20:25:39.050Z",
-      "leadsAdded": 15,
+      "lastProbedAt": "2026-12-02T23:06:09.032Z",
+      "leadsAdded": 20,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
@@ -15557,17 +15622,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:25:39.050Z"
@@ -15933,7 +15994,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "parpan",
-  "lastDiscoveryAt": "2026-12-02T23:02:47.498Z",
+  "discoveryCursorLocality": "pratval",
+  "lastDiscoveryAt": "2026-12-02T23:06:09.032Z",
   "propertyProcessingCursorLocality": "untervaz"
 }
