@@ -457,6 +457,9 @@ function mergeManifestAfterConflict(latestText:string,proposedText:string,docsTe
   const latest=JSON.parse(latestText||'{}');const proposed=JSON.parse(proposedText||'{}');
   const docs=parseJsonl(docsText||'');const registry=JSON.parse(registryText||'{"sources":[]}');const sources=Array.isArray(registry)?registry:(registry.sources||[]);
   const manifest={...latest,...proposed,totals:{...(latest.totals||{}),...(proposed.totals||{})}};
+  const latestProcessing=latest.processing||{},proposedProcessing=proposed.processing||{};
+  const latestProcessedAt=Date.parse(String(latestProcessing.lastProcessedAt||'')),proposedProcessedAt=Date.parse(String(proposedProcessing.lastProcessedAt||''));
+  if(Number.isFinite(latestProcessedAt)||Number.isFinite(proposedProcessedAt))manifest.processing=latestProcessedAt>=proposedProcessedAt?latestProcessing:proposedProcessing;
   manifest.totals.documents=docs.length;manifest.totals.sources=sources.length;
   manifest.totals.pages=docs.reduce((n:number,d:any)=>n+Number(d.pageCount||0),0);
   manifest.totals.propertyRecords=Number(latest.totals?.propertyRecords??proposed.totals?.propertyRecords??0);
