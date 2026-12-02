@@ -16,7 +16,7 @@ function extract(doc,loc){
  const matches=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
  return matches.flatMap(m=>{
   const title=m[2].trim().replace(/[,:;]+$/,''), quote=(title+' — '+m[3].trim()).replace(/\s+/g,' ');
-  if(title.length<2||!/ferien|unterkunft|vermiet|miet|apartment|wohnung|chalet|holiday|rental|zimmer|haus/i.test(quote))return[];
+  if(title.length<2||(!/ferien|unterkunft|vermiet|miet|apartment|wohnung|chalet|holiday|rental|zimmer|haus/i.test(quote)&&!/historical_accommodation_catalogues|current_tourism_catalogues/.test(family)))return[];
   const years=[...String(doc.publishedAt||doc.title||text.slice(0,500)).matchAll(/\b(?:19|20)\d{2}\b/g)].map(x=>+x[0]).filter(y=>y>=2006&&y<=2026),year=years[0]||null;
   const rooms=quote.match(/\b(\d+(?:[.,]\d+)?)\s*(?:zimmer|rooms?|pièces?|pieces?|camere)\b/i);
   const area=quote.match(/\b(\d{1,4})\s*(?:m²|m2|qm)\b/i), map=quote.match(/\bmap\s*([A-Z]\d{1,2})\b/i);
