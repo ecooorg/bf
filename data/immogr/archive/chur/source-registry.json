@@ -4247,6 +4247,18 @@
       "lastCheckedAt": "2026-12-02T03:51:56.972Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a10aef38c59af2e6",
+      "localityId": "chur",
+      "name": "Firmenarchiv Usego",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170430965405501/HierarchyTree?recordID=991170430965405501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:52:49.675Z",
+      "lastCheckedAt": "2026-12-02T03:52:49.675Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

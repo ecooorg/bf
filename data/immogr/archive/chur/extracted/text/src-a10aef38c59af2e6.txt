@@ -1,0 +1,152 @@
+Firmenarchiv Usego 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Firmenarchiv Usego 
+
+ Firmenarchiv Usego
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Firmenarchiv Usego / 1907-2006 
+
+ Ca. 30 Laufmeter 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA PA 526 
+
+ LEADER 
+ 00000npmaa2200000 c 4500 
+
+ 001 
+ 991170430965405501 
+
+ 005 
+ 20260910161943.0 
+
+ 008 
+ 060516m19072006xx und d 
+
+ 019 
+
+ |a  Exemplarspezifische Aufnahme, gesperrt für Veränderungen und das Anhängen von Signaturen. 
+ |5  HAN/11.11.2020/bmt 
+
+ 035 
+
+ |a  (HAN)000118886DSV05 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170430965405501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972407128605504 
+ |9  (41SLSP_UBS)9972407128605504 
+
+ 040 
+
+ |a  CH-001880-7 
+ |b  ger 
+ |e  HAN-Katalogisierungsregeln 
+
+ 046 
+
+ |a  m 
+ |c  1907 
+ |e  2006 
+
+ 110 
+ 2 
+
+ |a  Usego AG 
+ |0  (DE-588)1085788873 
+ |e  Aktenbildner 
+ |4  cre 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Firmenarchiv Usego 
+
+ 264 
+
+ 0 
+
+ |c  1907-2006 
+
+ 300 
+
+ |a  Ca. 30 Laufmeter 
+
+ 336 
+
+ |b  xxx 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nz 
+ |2  rdacarrier 
+
+ 351 
+
+ |a  Der Bestand vereint die Geschichten von acht verschiedenen Gesellschaften, die zwischen 1907 und 2006 mit der Usego in Verbindung standen. Eine erste Verzeichnungsebene ergibt sich durch die Aufteilung in diese acht Gesellschaften, was durch die Grossbuchstaben A bis H angezeigt wird: A, Usego (1907-1985; bis 1969 Genossenschaft und danach Aktiengesellschaft). B, Usego-Trimerco Holdung AG (1971-1995). C, Usego Hofer Curti AG (1996-1999). D, Bon Appétit Group AG (2000-2003). E, Rewe Schweiz AG (2003-2005). F, WARO (1971-1986). G, Pick Pay (1976-2005). H, Prodega (1964-1998). J, Rechtsdienst Bon Appéti
