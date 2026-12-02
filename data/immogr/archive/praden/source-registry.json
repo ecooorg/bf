@@ -5099,6 +5099,18 @@
       "lastCheckedAt": "2026-12-02T03:26:25.281Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-14423e3765e72dda",
+      "localityId": "praden",
+      "name": "Français",
+      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=Lehrpersonen+Graub%C3%BCnden&lang=fr&q=praden",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:27:30.673Z",
+      "lastCheckedAt": "2026-12-02T03:27:30.673Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
