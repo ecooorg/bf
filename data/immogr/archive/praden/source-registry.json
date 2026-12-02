@@ -2987,6 +2987,18 @@
       "lastCheckedAt": "2026-12-02T00:54:18.775Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-55140f129e5e4e9b",
+      "localityId": "praden",
+      "name": "Hier gibts den Talon zum selber Ausdrucken",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2025/07/250704_wettbewerb_bueel_talon.pdf",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-02T00:55:01.775Z",
+      "lastCheckedAt": "2026-12-02T00:55:01.775Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

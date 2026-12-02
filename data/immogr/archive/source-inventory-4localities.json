@@ -21733,10 +21733,15 @@
       "title": "Hier gibts den Talon zum selber Ausdrucken",
       "url": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2025/07/250704_wettbewerb_bueel_talon.pdf",
       "period": "Discovered as a linked public archive/document from mehr...",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://pro-tschiertschen-praden.ch/fotowettbewerb-aussichten"
+      "discoveredFrom": "https://pro-tschiertschen-praden.ch/fotowettbewerb-aussichten",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:55:01.775Z",
+      "finalUrl": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2025/07/250704_wettbewerb_bueel_talon.pdf",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:55:01.775Z"
     },
     {
       "recordId": "src-64f045fbdd5f0562",
@@ -73139,7 +73144,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:54:50.681Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:55:01.775Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
