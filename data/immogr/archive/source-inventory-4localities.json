@@ -10728,11 +10728,17 @@
       "title": "SwissCollections record for Landquart: [Bündner Weinbauverein - Graubünden Wein - Landquart] [Dokumentensammlung] 2009- Basel, Schweiz. Wirtschaftsarchiv , SWA Bv Aa 548",
       "url": "https://swisscollections.ch/Record/991119521719705501?sid=268723746",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Landquart%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-2bce75dad454aab2",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:22:45.361Z",
+      "finalUrl": "https://swisscollections.ch/Record/991119521719705501?sid=268723746",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:22:45.361Z"
     },
     {
       "recordId": "src-668d6e4b228ebeb3",
@@ -11608,8 +11614,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "haldenstein",
-  "lastCollectionAt": "2026-12-02T17:22:40.668Z",
+  "collectionCursorLocality": "landquart",
+  "lastCollectionAt": "2026-12-02T17:22:45.361Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

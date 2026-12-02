@@ -1,0 +1,476 @@
+[Bündner Weinbauverein - Graubünden Wein - Landquart] 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ [Bündner Weinbauverein - Graub... 
+
+ [Bündner Weinbauverein - Graubünden Wein - Landquart]
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ [Bündner Weinbauverein - Graubünden Wein - Landquart] / 2009- 
+
+ 1 Mappe 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA Bv Aa 548 
+
+ LEADER 
+ 00000npc a2200000 c 4500 
+
+ 001 
+ 991119521719705501 
+
+ 005 
+ 20261005105431.0 
+
+ 008 
+ 141023i20099999sz 00| | ger 
+
+ 035 
+
+ |a  (swissbib)066963516-41slsp_network 
+
+ 035 
+
+ |a  066963516 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)006307592DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991119521719705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9963075920105504 
+ |9  (41SLSP_UBS)9963075920105504 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A125 
+ |b  ger 
+ |e  rda 
+ |d  CH-ZuSLS 
+
+ 082 
+ 1 
+ 4 
+
+ |a  330 
+ |2  15 
+
+ 110 
+ 2 
+
+ |a  Bündner Weinbauverein 
+ |0  (DE-588)5182171-0 
+
+ 245 
+ 1 
+ 0 
+
+ |a  [Bündner Weinbauverein - Graubünden Wein - Landquart] 
+ |p  [Dokumentensammlung] 
+
+ 264 
+
+ 0 
+
+ |c  2009- 
+
+ 300 
+
+ |a  1 Mappe 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 337 
+
+ |b  c 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 338 
+
+ |b  cr 
+ |2  rdacarrier 
+
+ 520 
+
+ |a  Profile; Broschüren sowie Darstellungen zu Geschichte, Struktur und Organisation des Verbandes (2009-); elektronische Zeitungsausschnitte (2019-) [Landwirtschaft/Interessenvertretung/Interessenpolitik/Verbandspolitik/Verband/Verein/Agrarproduktion/Obstbau/Obst/Obstverwertung/Weinbau/Wein/Winzer Schweiz (Graubünden/Kanton)] 
+ |5  IDSBB/23.10.2014/UB - Wirtschaft/SWA/op 
+
+ 650 
+
+ 7 
+
+ |a  Interessenvertretung 
+ |0  (DE-STW)10984-3 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Landwirtschaft 
+ |0  (DE-STW)12945-3 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Pflanzenbau 
+ |0  (DE-STW)12949-2 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Weinbau 
+ |0  (DE-STW)12958-1 
+ |2  stw 
+
+ 651 
+
+ 7 
+
+ |a  Deutsche Schweiz 
+ |0  (DE-588)4070352-6 
+ |2  gnd 
+
+ 690 
+
+ |a  Interessenvertretung 
+ |2  ubs-FC 
+
+ 690 
+
+ |a  Landwirtschaft 
+ |z  Deutsche Schweiz 
+ |2  ubs-FC 
+
+ 690 
+
+ |a  Pflanzenbauprodukt 
+ |2  ubs-FC 
+
+ 690 
+
+ |a  Wein 
+ |2  ubs-FC 
+
+ 852 
+ 4 
+
+ |b  A125 
+ |c  125DO 
+ |j  SWA Bv Aa 548 
+ |9  (41SLSP_UBS)9963075920105504 
+
+ 856 
+
+ |u  https://ub-zas.ub.unibas.ch/popup?popupid=9963075920105504 
+ |z  Onlinezugriff auf Volltext der einzelnen Zeitungsausschnitte, archiviert von Basel UB Wirtschaft - SWA 
+
+ 900 
+
+ |a  IDSIxunikat 
+
+ 900 
+
+ |a  IDSIxhybrid-el 
+
+ 947 
+
+ |a  https://ub-zas.ub.unibas.ch/popup?popupid=9963075920105504 
+ |b  A125 
+ |c  Elektronische / digitalisierte Zeitungsartikel 
+ |u  https://slsp-ubs.primo.exlibrisgroup.com/discovery/openurl?institution=41SLSP_UBS&vid=41SLSP_UBS:live&?u.ignore_date_coverage=true&rft.mms_id=9963075920105504 
+ |9  (41SLSP_UBS)9963075920105504 
+
+ 949 
+
+ |c  125DO 
+ |p  12 
+ |j  SWA Bv Aa 548 
+ |b  A125 
+ |9  (41SLSP_UBS)9963075920105504 
+
+ 986 
+
+ |a  (41SLSP_UBS)9963075920105504 
+ |9  (41SLSP_UBS)9963075920105504 
+
+ 990 
+
+ |f  doksF 
+ |9  local 
+ |9  (41SLSP_UBS)9963075920105504 
+
+ 990 
+
+ |f  doksEZS 
+ |9  local 
+ |9  (41SLSP_UBS)9963075920105504 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA Bv Aa 548 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Firmen und Organisationen 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Link: 
+
+ Elektronische / digitalisierte Zeitungsartikel 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ [Bündner Weinbauverein - Graubünden Wein - Landquart] 
+
+ [Dokumentensammlung] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Entstehungsangaben: 
+
+ 2009- 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Mappe 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Körperschaft: 
+
+ Bündner Weinbauverein GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Sachbegriff: 
+
+ Interessenvertretung 
+
+ Landwirtschaft 
+
+ Pflanzenbau 
+
+ Weinbau 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Deutsche Schweiz GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Inhalt und innere Ordnung
+
+ Inhalt: 
+
+ Profile; Broschüren sowie Darstellungen zu Geschichte, Struktur und Organisation des Verbandes (2009-); elektronische Zeitungsausschnitte (2019-) [Landwirtschaft/Interessenvertretung/Interessenpolitik/Verbandspolitik/Verband/Verein/Agrarproduktion/Obstbau/Obst/Obstverwertung/Weinbau/Wein/Winzer Schweiz (Graubünden/Kanton)] ; IDSBB/23.10.2014/UB - Wirtschaft/SWA/op 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991119521719705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)066963516-41slsp_network 
+
+ 066963516 
+
+ (IDSBB)006307592DSV01 
+
+ (EXLNZ-41SLSP_NETWORK)991119521719705501 
+
+ (41SLSP_UBS)9963075920105504 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

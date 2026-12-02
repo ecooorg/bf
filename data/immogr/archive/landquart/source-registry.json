@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-02T17:12:16.060Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2bce75dad454aab2",
+      "localityId": "landquart",
+      "name": "SwissCollections record for Landquart: [Bündner Weinbauverein - Graubünden Wein - Landquart] [Dokumentensammlung] 2009- Basel, Schweiz. Wirtschaftsarchiv , SWA Bv Aa 548",
+      "canonicalUrl": "https://swisscollections.ch/Record/991119521719705501?sid=268723746",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T17:22:45.361Z",
+      "lastCheckedAt": "2026-12-02T17:22:45.361Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
