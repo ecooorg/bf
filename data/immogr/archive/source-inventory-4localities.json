@@ -44448,10 +44448,15 @@
       "title": "Zeige 45 mehr",
       "url": "https://www.e-periodica.ch/search?q=praden&expand=journal&page=10",
       "period": "Discovered as a linked public archive/document from 10",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=10"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=10",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:28:56.730Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&expand=journal&page=10",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:28:56.730Z"
     },
     {
       "recordId": "src-5e97e2164eed33eb",
@@ -211124,6 +211129,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=4"
+    },
+    {
+      "recordId": "src-a033ad3ce463e482",
+      "sourceId": "src-a033ad3ce463e482",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&expand=journal&page=10&lang=de",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=journal&page=10"
+    },
+    {
+      "recordId": "src-329fde3c073f267d",
+      "sourceId": "src-329fde3c073f267d",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&expand=journal&page=10&lang=fr",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=journal&page=10"
+    },
+    {
+      "recordId": "src-6951a7a3dae8d43c",
+      "sourceId": "src-6951a7a3dae8d43c",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&expand=journal&page=10&lang=en",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=journal&page=10"
+    },
+    {
+      "recordId": "src-061eab9822065b4e",
+      "sourceId": "src-061eab9822065b4e",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Zeige 45 mehr",
+      "url": "https://www.e-periodica.ch/search?q=praden&expand=author,journal&page=10",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=journal&page=10"
+    },
+    {
+      "recordId": "src-66cd7d4cda9081d0",
+      "sourceId": "src-66cd7d4cda9081d0",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Zeige 45 mehr",
+      "url": "https://www.e-periodica.ch/search?q=praden&expand=editor,journal&page=10",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=journal&page=10"
+    },
+    {
+      "recordId": "src-7baf1e563960a0f8",
+      "sourceId": "src-7baf1e563960a0f8",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Zeige 5 mehr",
+      "url": "https://www.e-periodica.ch/search?q=praden&expand=topic,journal&page=10",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=journal&page=10"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -211144,7 +211227,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T08:28:39.229Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T08:28:56.730Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
