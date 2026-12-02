@@ -364,3 +364,12 @@ test('official tourism catalogues parse locality-specific unnumbered apartments 
  assert.equal(hotelApartment.length,1);
  assert.equal(hotelApartment[0].unitType,'apartment');
 });
+
+test('regional accommodation listings join the locality line to the property entry before assignment',()=>{
+ const locality=ARCHIVE_LOCALITIES.find(x=>x.id==='praden')||ARCHIVE_LOCALITIES[0];
+ const doc={documentId:'praden-regional-directory',sourceId:'praden-regional-directory',localityId:locality.id,sourceFamily:'current_tourism_catalogues',title:'Praden entries in the regional Tschiertschen accommodation directory',url:'https://shop.churtourismus.ch/Tschiertschen/ukv',publishedAt:'2026-01-01'};
+ const candidates=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},'Unterkünfte\nFerienwohnung Tobelmatte\nPraden\nTobelmatte 175\nTel. 081 000 00 00\nDetails\nLiliane&#039;s Walserhaus\nPraden\nInner Praden 30\nTel. 081 000 00 00\nDetails\nFerienhaus Aegerta\nTschiertschen\nAegerta 18\nDetails','2026-12-02T00:00:00.000Z');
+ assert.equal(candidates.length,2);
+ assert.deepEqual(candidates.map(x=>x.displayName),['Ferienwohnung Tobelmatte','Liliane&#039;s Walserhaus']);
+ assert.ok(candidates.every(x=>x.evidenceQuote.includes('Praden')));
+});

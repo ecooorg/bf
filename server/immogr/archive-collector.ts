@@ -440,9 +440,10 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
   const rows:any[]=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
   if(/owner_supplied_public_exports|current_tourism_catalogues|historical_accommodation_catalogues/.test(family)){
     const known=new Set(rows.map((match:any)=>String(match[2]||'').trim().toLowerCase()));
-    const lines=text.split(/(?:\\n|\r?\n)/).map(value=>value.trim());
+    const lines=text.split(/(?:\\n|\r?\n)/).map(value=>value.trim()).filter(Boolean);
     let residentialSection=false;
-    for(const line of lines){
+    for(let lineIndex=0;lineIndex<lines.length;lineIndex++){
+      const line=lines[lineIndex];
       const isShortHeading=line.length<150&&!line.includes(',')&&!/\d/.test(line);
       if(isShortHeading&&/ferienwohnungen|holiday apartments|holiday flats|ferienhauser|holiday homes|appartements/i.test(line)){
         residentialSection=true;
@@ -453,13 +454,24 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
         continue;
       }
       const codedRow=line.match(/^\s*[A-Za-z]\s+(.{3,90}?)(?:,\s*|$)/);
-      const explicitResidential=/ferienwohnung|ferienhaus|apartment|appartement|wohnung|chalet|studio/i.test(line);
-      const hotelOrGroup=/\b(?:hotel|pension|gasthof|gasthaus|hostel|camping|gruppenunterkunft|zimmer|room|bett|bed)\b/i.test(line);
-      const contextualResidential=residentialSection&&hasLocalitySignal(locality.id,line)&&!hotelOrGroup;
-      if(line.length<18||line.length>600||(!explicitResidential&&!contextualResidential)||(!explicitResidential&&hotelOrGroup)||/museum/i.test(line))continue;
+      const explicitResidential=/ferienwohnung|ferienhaus|apartment|appartement|wohnung|chalet|studio|walserhaus/i.test(line);
+      const hotelOrGroup=/\b(?:hotel|pension|gasthof|gasthaus|hostel|guest\s*house|bnb|camping|gruppenunterkunft|zimmer|room|bett|bed)\b/i.test(line);
+      if(line.length<12||line.length>600||/museum/i.test(line)||(!explicitResidential&&(!residentialSection||!codedRow))||(!explicitResidential&&hotelOrGroup))continue;
+      const blockLines=[line];
+      for(let nextIndex=lineIndex+1;nextIndex<Math.min(lines.length,lineIndex+9);nextIndex++){
+        const next=lines[nextIndex];
+        if(/^details\b/i.test(next))break;
+        const nextIsHeading=next.length<150&&!next.includes(',')&&!/\d/.test(next)&&/ferienwohnungen|holiday apartments|holiday flats|ferienhauser|holiday homes|appartements|hotels?|pensionen?|gasthauser?|gasthofe?|camping|hostels?/i.test(next);
+        if(nextIsHeading||/ferienwohnung|ferienhaus|apartment|appartement|wohnung|chalet|studio|walserhaus/i.test(next)||/^\s*[A-Za-z]\s+.{3,90}(?:,\s*|$)/.test(next))break;
+        blockLines.push(next);
+      }
+      const quote=blockLines.join(' — ');
+      const blockHasLocality=hasLocalitySignal(locality.id,quote);
+      const contextualResidential=residentialSection&&Boolean(codedRow)&&blockHasLocality&&!hotelOrGroup;
+      if(!explicitResidential&&!contextualResidential)continue;
+      if(regionalManual&&!blockHasLocality)continue;
       const titleSource=codedRow?.[1]||line.split(/[—–:|,;]/)[0];
       const title=titleSource.replace(/^[-•*\d.)\s]+/,'').trim().slice(0,90);
-      const quote=contextualResidential&&!explicitResidential?'Ferienwohnungen — '+line:line;
       if(title.length>=3&&!known.has(title.toLowerCase())){rows.push([null,null,title,quote]);known.add(title.toLowerCase());}
     }
   }
