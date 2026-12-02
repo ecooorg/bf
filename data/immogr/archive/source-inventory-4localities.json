@@ -14024,11 +14024,17 @@
       "title": "E-Periodica record for Untervaz: /view/bmb-002/2010/0/386",
       "url": "https://www.e-periodica.ch/view/bmb-002/2010/0/386",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-73788986dfdffc38",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T22:21:44.846Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-002/2010/0/386",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T22:21:44.846Z"
     },
     {
       "recordId": "src-813319b90cbc5919",
@@ -14069,82 +14075,17 @@
       "capturedAt": "2026-12-02T22:18:25.854Z"
     },
     {
-      "recordId": "src-f134317c9939ebae",
-      "locality": "domleschg",
+      "recordId": "src-f154e99944fc852b",
+      "sourceId": "src-f154e99944fc852b",
+      "locality": "untervaz",
       "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Domleschg: Beitrag zur Kenntnis der Schmetterlingsfauna des Domleschgs und Heinzenbergs, Kanton Graubünden , Schweiz (Lepidoptera)",
-      "url": "https://www.e-periodica.ch/view/enh-003/2006/56/9",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "title": "Zeitschrift Bündner Monatsblatt : Zeitschrift für Bündner Geschichte, Landeskunde und Baukultur",
+      "url": "https://www.e-periodica.ch/journals/bmb-002",
+      "period": "Discovered as a linked public archive/document from E-Periodica record for Untervaz: /view/bmb-002/2010/0/386",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domleschg%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-5c2e94659b8df1c0",
-      "locality": "domleschg",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Domleschg: /view/enh-003/2006/56/10",
-      "url": "https://www.e-periodica.ch/view/enh-003/2006/56/10",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domleschg%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-5dc2b336306e6724",
-      "locality": "domleschg",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Domleschg: /view/enh-003/2006/56/432",
-      "url": "https://www.e-periodica.ch/view/enh-003/2006/56/432",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domleschg%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-675e2121771f6f25",
-      "locality": "domleschg",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Domleschg: Sarganserland, Chur-Domleschg : Velokarte mit den offiziellen Routen \"Veloland Schweiz\" in Zusammenarb. mit: Verkehrs-Club der Schweiz VCS 2005 1 Karte 1:60 000 ; E 9°09'-E 9°38'/N 47°11'-N 46°39' ; winkeltreue, schiefachsige Zylinderprojektion Zürich, ZB, Kartensammlung , 16 Hb 88: 2: 13 Ed 2005",
-      "url": "https://swisscollections.ch/Record/991077991239705501?sid=268739031",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-ac52b4483afce923",
-      "locality": "domleschg",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Domleschg: Sargans, Chur, Domleschg : Velokarte mit Mountain-Bike-Routen = carte cycliste avec routes VTT Hrsg.: Verkehrs-Club der Schweiz (VCS) 1995 1 Karte 1:60 000 ; E 9°09'-E 9°38'/N 47°11'-N 46°39' Zürich, ZB, Kartensammlung , 16 Hb 88: 2: 17 Ed 1995",
-      "url": "https://swisscollections.ch/Record/991014480699705501?sid=268739031",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-4ef687e106be919d",
-      "locality": "domleschg",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Domleschg: Thusis, Heinzenberg, Domleschg : Wanderkarte Kartogr. Bearbeitung: Orell Füssli Kartographie AG, Zürich ; Hrsg.: Tourismusforum Heinzenberg-Domleschg, in Zusammenarbeit mit BAW Bündner Wanderwege [2003] 1 Karte in 2 Teilen 1:25 000 ; E 9°18'-E 9°32'/N 46°51'-N 46°35' Zürich, ZB, Kartensammlung , 16 Jh 49: 54",
-      "url": "https://swisscollections.ch/Record/991110517109705501?sid=268739031",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-002/2010/0/386"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14172,8 +14113,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "cazis",
-  "lastCollectionAt": "2026-12-02T22:18:31.853Z",
+  "collectionCursorLocality": "untervaz",
+  "lastCollectionAt": "2026-12-02T22:21:44.846Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
