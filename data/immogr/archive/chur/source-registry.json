@@ -4043,6 +4043,18 @@
       "lastCheckedAt": "2026-12-02T03:32:36.975Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c74e0b82752811e1",
+      "localityId": "chur",
+      "name": "4/1910 : Splügen (1910)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991019226219705501/HierarchyTree?recordID=991019226219705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:33:30.274Z",
+      "lastCheckedAt": "2026-12-02T03:33:30.274Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

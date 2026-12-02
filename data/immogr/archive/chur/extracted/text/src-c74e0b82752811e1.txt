@@ -1,0 +1,209 @@
+Splügen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Splügen 
+
+ Splügen
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Splügen / Bern , 1910 
+
+ 1 Karte : mehrfarbig ; 53 x 76 cm, gef. 19 x 13 cm 
+
+ Solothurn, Zentralbibliothek , ZBS GB 89/12 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991019226219705501 
+
+ 005 
+ 20260701163251.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 201011s1910 sz | | ger 
+
+ 019 
+
+ |a  Konversion aus Toporama-Daten. Autopsie der Vorlage und Ausbau auf IDS-Normalniveau erwünscht. Feld 019 nach Ausbau bitte löschen. Anhängen von Exemplaren erwünscht. 
+ |5  NEBIS/04.10.2012/ETH-BIB/SUZO 
+
+ 019 
+
+ |a  Datenkonversion ZB Solothurn 
+ |5  IDSBB/28.08.2016/blu 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  100000 
+ |d  E0085932 
+ |e  E0094730 
+ |f  N0464152 
+ |g  N0455954 
+
+ 035 
+
+ |a  (swissbib)230217265-41slsp_network 
+
+ 035 
+
+ |a  230217265 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)004832078DSV01 
+
+ 035 
+
+ |a  (NEBIS)007526634EBI01 
+
+ 035 
+
+ |a  (RERO)R007248864-41slsp 
+
+ 035 
+
+ |a  (IDSBB)006584485DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991019226219705501 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9965844850105528 
+ |9  (41SLSP_ZBS)9965844850105528 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A198 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 044 
+
+ |a  sz 
+ |c  ch-be 
+
+ 072 
+
+ 7 
+
+ |a  go 
+ |2  rero 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Splügen 
+
+ 250 
+
+ |a  Ueberdruck 1910 
+
+ 255 
+
+ |a  Echelle 1:100 000 
+
+ 255 
+
+ |a  1:100 000 
+ |c  E 8°59'32"-E 9°47'30"/N 46°41'52"-N 45°59'54" 
+
+ 264 
+
+ 1 
+
+ |a  Bern 
+ |b  Eidg. Landestopographie 
+ |c  1910 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  53 x 76 cm, gef. 19 x 13 cm 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 338 
+
+ |b  nc 
+ 
