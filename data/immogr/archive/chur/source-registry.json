@@ -2579,6 +2579,18 @@
       "lastCheckedAt": "2026-12-02T10:34:44.262Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-510cd967c3c7067c",
+      "localityId": "chur",
+      "name": ". Erica Pedretti. Fremd genug, Chur , Bündner Kunstmuseum, 22.02.2020-26.07.2020. Markus Kägi- Leben",
+      "canonicalUrl": "https://www.e-periodica.ch/view/ran-001/2020/107/44",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:45:40.115Z",
+      "lastCheckedAt": "2026-12-02T10:45:40.115Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
