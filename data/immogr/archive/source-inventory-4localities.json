@@ -12526,11 +12526,17 @@
       "title": "SwissCollections record for Chur: Rekursschrift gegen das Gesetz betreffend Ausgabe von Banknoten in Graubünden, 1877/78, (An den h. Bundesrath der schweiz. Eidgenossenschaft [gerichtet durch den] Verwaltungsrath der) Bank für Graubünden in Chur. 1878 Chur : Gengel Aarau, Aargauer Kantonsbibliothek , AKB BrQ 36/1",
       "url": "https://swisscollections.ch/Record/991171257555905501?sid=268728787",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-522249b1d3d89362",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T18:22:50.882Z",
+      "finalUrl": "https://swisscollections.ch/Record/991171257555905501?sid=268728787",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T18:22:50.882Z"
     },
     {
       "recordId": "src-538048543f78fafe",
@@ -12597,8 +12603,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T18:22:41.986Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T18:22:50.882Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
