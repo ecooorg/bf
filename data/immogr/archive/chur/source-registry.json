@@ -1871,6 +1871,18 @@
       "lastCheckedAt": "2026-12-02T00:22:16.871Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-86419c2940688ada",
+      "localityId": "chur",
+      "name": "2 Personal, Pensionsversicherung, Unfallversicherung",
+      "canonicalUrl": "https://www.chur.ch/index.php/gesetzeskapitel",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:23:13.676Z",
+      "lastCheckedAt": "2026-12-02T00:23:13.676Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

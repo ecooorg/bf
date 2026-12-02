@@ -8605,10 +8605,15 @@
       "title": "2 Personal, Pensionsversicherung, Unfallversicherung",
       "url": "https://www.chur.ch/index.php/gesetzeskapitel",
       "period": "Discovered as a linked public archive/document from Feuerwehr Einsatzberichte Archiv",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/einsatzberichtearchiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/einsatzberichtearchiv",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:23:13.676Z",
+      "finalUrl": "https://www.chur.ch/index.php/gesetzeskapitel/kapitel/88",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:23:13.676Z"
     },
     {
       "recordId": "src-5e18f1b285016d6c",
@@ -66278,7 +66283,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:22:57.275Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:23:13.676Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
