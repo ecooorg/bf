@@ -2507,6 +2507,18 @@
       "lastCheckedAt": "2026-12-02T00:30:59.274Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4c36f9435daba19e",
+      "localityId": "passugg",
+      "name": "1 : USA, N. J.: Swiss Tavern - Paterson-Hamburg Turnpike, Pompton Lakes, route 202 (1980-1990)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432973805501/HierarchyTree?recordID=991170432973805501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:31:43.882Z",
+      "lastCheckedAt": "2026-12-02T00:31:43.882Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
