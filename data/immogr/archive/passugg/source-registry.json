@@ -2351,6 +2351,18 @@
       "lastCheckedAt": "2026-12-02T00:19:07.773Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1e15001531bf991b",
+      "localityId": "passugg",
+      "name": "Archiv Schweizerische Hotel-Treuhand-Gesellschaft SHTG",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170431330305501/HierarchyTree?recordID=991170431330305501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:21:01.690Z",
+      "lastCheckedAt": "2026-12-02T00:21:01.690Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
