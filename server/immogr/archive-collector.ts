@@ -229,7 +229,7 @@ async function buildArchiveQueueSummary(inventory:any,entries:any[],now:string,u
  return JSON.stringify(summary,null,2)+'\n';
 }
 
-function emptyManifest(id:string,name:string,now:string):any{return {schemaVersion:1,archiveType:'immogr-locality-historical-archive',localityId:id,localityName:name,canton:'GR',researchPeriod:{from:id==='tschiertschen'?2006:2006,to:2026},createdAt:now,updatedAt:now,status:'collecting',sourceFamilies:[],totals:{sources:0,documents:0,pages:0,entries:0,propertyRecords:0},completeness:{assessedAt:null,complete:false,unresolvedFamilies:['source_discovery','historical_catalogues','municipal_archives','museum_and_photo_collections','newspapers_and_classifieds','wayback_snapshots','common_crawl'],notes:['Automated source-only collection is in progress; property extraction is disabled.']}};}
+function emptyManifest(id:string,name:string,now:string):any{return {schemaVersion:1,archiveType:'immogr-locality-historical-archive',localityId:id,localityName:name,canton:'GR',researchPeriod:{from:id==='tschiertschen'?2006:2006,to:2026},createdAt:now,updatedAt:now,status:'collecting',sourceFamilies:[],totals:{sources:0,documents:0,pages:0,entries:0,propertyRecords:0},completeness:{assessedAt:null,complete:false,unresolvedFamilies:['source_discovery','historical_catalogues','municipal_archives','museum_and_photo_collections','newspapers_and_classifieds','wayback_snapshots','common_crawl'],notes:['Automated source collection and dated residential candidate extraction are enabled; candidates remain review-required and archive completeness is not asserted.']}};}
 async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Record<string,unknown>>{
    let activeLead:Lead|undefined;
   try{
@@ -495,8 +495,14 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
     const manifestPath=base+'/manifest.json';
     const coverageManifest=JSON.parse(String(updates[manifestPath]||await readExistingBlobFromTree(entries,manifestPath)||'{}'));
     const yearCoverage=buildArchiveYearCoverage(allDocs,[...byId.values()]);
-    if(JSON.stringify(coverageManifest.yearCoverage||{})!==JSON.stringify(yearCoverage)||Number(coverageManifest.processing?.manualDocuments||0)!==manualDocs.length){
+    const candidateNote='Dated residential accommodation entries are extracted into needs_review candidates; hotel/group accommodation and pre-period records are not residential property cards.';
+    const currentNotes=Array.isArray(coverageManifest.completeness?.notes)?coverageManifest.completeness.notes:[];
+    const nextNotes=currentNotes.filter((note:any)=>!String(note).toLowerCase().includes('property extraction is disabled'));
+    if(!nextNotes.includes(candidateNote))nextNotes.push(candidateNote);
+    const notesChanged=JSON.stringify(currentNotes)!==JSON.stringify(nextNotes);
+    if(JSON.stringify(coverageManifest.yearCoverage||{})!==JSON.stringify(yearCoverage)||Number(coverageManifest.processing?.manualDocuments||0)!==manualDocs.length||notesChanged){
       coverageManifest.yearCoverage=yearCoverage;
+      coverageManifest.completeness={...(coverageManifest.completeness||{}),complete:false,notes:nextNotes};
       coverageManifest.totals={...(coverageManifest.totals||{}),documents:docs.length+manualDocs.length,propertyRecords:byId.size};
       coverageManifest.processing={...(coverageManifest.processing||{}),manualDocuments:manualDocs.length,documentsScanned:allDocs.length};
       coverageManifest.updatedAt=now;updates[manifestPath]=JSON.stringify(coverageManifest,null,2)+'\n';
