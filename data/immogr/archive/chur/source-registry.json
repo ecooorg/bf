@@ -4775,6 +4775,18 @@
       "lastCheckedAt": "2026-12-02T05:03:09.981Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-109d7e7ddfc65977",
+      "localityId": "chur",
+      "name": "«L'objectif subjectif. Collections de photographies ethno-historiques en Suisse. Das subjektive Objektiv. Sammlungen historisch-ethnographischer Photographien i",
+      "canonicalUrl": "https://foto-ch.ch/literature/detail/214",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T05:04:07.574Z",
+      "lastCheckedAt": "2026-12-02T05:04:07.574Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
