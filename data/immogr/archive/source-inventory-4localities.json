@@ -13263,10 +13263,15 @@
       "title": "2",
       "url": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002&page=2",
       "period": "Discovered as a linked public archive/document from Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 518",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:04:02.072Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002&page=2",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:04:02.072Z"
     },
     {
       "recordId": "src-56f70bfe6ae4d811",
@@ -61658,6 +61663,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=TableOfContent&expand=type"
+    },
+    {
+      "recordId": "src-11bb6ce72b1cb425",
+      "sourceId": "src-11bb6ce72b1cb425",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=2&lang=de&f:journal=sha-002",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002&page=2"
+    },
+    {
+      "recordId": "src-17ed64d56f129158",
+      "sourceId": "src-17ed64d56f129158",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=2&lang=fr&f:journal=sha-002",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002&page=2"
+    },
+    {
+      "recordId": "src-760c291e3d04bb26",
+      "sourceId": "src-760c291e3d04bb26",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=2&lang=en&f:journal=sha-002",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-002&page=2"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -61678,7 +61722,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:03:50.882Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:04:02.072Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
