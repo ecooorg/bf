@@ -23873,10 +23873,15 @@
       "title": "IIIF",
       "url": "https://www.e-periodica.ch/iiif/bjb-002:1978:20::29/manifest",
       "period": "Discovered as a linked public archive/document from Beziehung bildet Passugg einen Sonderfall. Im Jahre 1941 wurde die Rhäziinser Mineralquelle der Passugger Heilquellen AG einverleibt. Diese Quelle wurde erstmal",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/view/bjb-002/1978/20/178"
+      "discoveredFrom": "https://www.e-periodica.ch/view/bjb-002/1978/20/178",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T05:04:50.074Z",
+      "finalUrl": "https://www.e-periodica.ch/iiif/bjb-002:1978:20::29/manifest",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T05:04:50.074Z"
     },
     {
       "recordId": "src-62202d71d43f87a1",
@@ -167984,6 +167989,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:journal=szf-003"
+    },
+    {
+      "recordId": "src-5af35333349eecfc",
+      "sourceId": "src-5af35333349eecfc",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Book catalogue: https://www.e-periodica.ch/iiif/bjb-002:1978:20::30/canvas",
+      "url": "https://books.google.com/books?id=https%3A%2F%2Fwww.e-periodica.ch%2Fiiif%2Fbjb-002%3A1978%3A20%3A%3A30%2Fcanvas",
+      "period": "Discovered as a linked public archive/document from IIIF",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/iiif/bjb-002:1978:20::29/manifest"
+    },
+    {
+      "recordId": "src-fe6aa695f23149b5",
+      "sourceId": "src-fe6aa695f23149b5",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Book catalogue: https://www.e-periodica.ch/iiif/bjb-002:1978:20::31/canvas",
+      "url": "https://books.google.com/books?id=https%3A%2F%2Fwww.e-periodica.ch%2Fiiif%2Fbjb-002%3A1978%3A20%3A%3A31%2Fcanvas",
+      "period": "Discovered as a linked public archive/document from IIIF",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/iiif/bjb-002:1978:20::29/manifest"
+    },
+    {
+      "recordId": "src-99c765d7df57f2ff",
+      "sourceId": "src-99c765d7df57f2ff",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Book catalogue: https://www.e-periodica.ch/iiif/bjb-002:1978:20::32/canvas",
+      "url": "https://books.google.com/books?id=https%3A%2F%2Fwww.e-periodica.ch%2Fiiif%2Fbjb-002%3A1978%3A20%3A%3A32%2Fcanvas",
+      "period": "Discovered as a linked public archive/document from IIIF",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/iiif/bjb-002:1978:20::29/manifest"
+    },
+    {
+      "recordId": "src-04ef3ea3672adec4",
+      "sourceId": "src-04ef3ea3672adec4",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Book catalogue: https://www.e-periodica.ch/iiif/bjb-002:1978:20::33/canvas",
+      "url": "https://books.google.com/books?id=https%3A%2F%2Fwww.e-periodica.ch%2Fiiif%2Fbjb-002%3A1978%3A20%3A%3A33%2Fcanvas",
+      "period": "Discovered as a linked public archive/document from IIIF",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/iiif/bjb-002:1978:20::29/manifest"
+    },
+    {
+      "recordId": "src-a09ac7e7f1a2232c",
+      "sourceId": "src-a09ac7e7f1a2232c",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Book catalogue: https://www.e-periodica.ch/iiif/bjb-002:1978:20::34/canvas",
+      "url": "https://books.google.com/books?id=https%3A%2F%2Fwww.e-periodica.ch%2Fiiif%2Fbjb-002%3A1978%3A20%3A%3A34%2Fcanvas",
+      "period": "Discovered as a linked public archive/document from IIIF",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/iiif/bjb-002:1978:20::29/manifest"
+    },
+    {
+      "recordId": "src-583f7e7b5e30c4bb",
+      "sourceId": "src-583f7e7b5e30c4bb",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Book catalogue: https://www.e-periodica.ch/iiif/bjb-002:1978:20::35/canvas",
+      "url": "https://books.google.com/books?id=https%3A%2F%2Fwww.e-periodica.ch%2Fiiif%2Fbjb-002%3A1978%3A20%3A%3A35%2Fcanvas",
+      "period": "Discovered as a linked public archive/document from IIIF",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/iiif/bjb-002:1978:20::29/manifest"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -168004,7 +168087,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T05:04:36.081Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T05:04:50.074Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
