@@ -22776,10 +22776,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/search?f:topic=technology&lang=en&q=passugg",
       "period": "Discovered as a linked public archive/document from Technik 218",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:12:59.571Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:12:59.571Z"
     },
     {
       "recordId": "src-a45b3ccdb12b4c8a",
@@ -150711,6 +150716,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&expand=editor"
+    },
+    {
+      "recordId": "src-2d6cf1f2198d03d4",
+      "sourceId": "src-2d6cf1f2198d03d4",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "10",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&page=10",
+      "period": "Discovered as a linked public archive/document from English",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:topic=technology&lang=en&q=passugg"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -150731,7 +150749,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T04:12:45.880Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T04:12:59.571Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

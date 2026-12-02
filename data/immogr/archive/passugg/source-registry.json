@@ -5435,6 +5435,18 @@
       "lastCheckedAt": "2026-12-02T04:12:07.174Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5c3d62dd5f2b8131",
+      "localityId": "passugg",
+      "name": "English",
+      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=technology&lang=en&q=passugg",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:12:59.571Z",
+      "lastCheckedAt": "2026-12-02T04:12:59.571Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
