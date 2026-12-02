@@ -1,0 +1,183 @@
+Erläuterungen zur geologischen Karte von Basel 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Erläuterungen zur geologischen... 
+
+ Erläuterungen zur geologischen Karte von Basel
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Erläuterungen zur geologischen Karte von Basel / von A. Gutzwiller und E. Greppin - Bern , 1916-1917 
+
+ 1 Atlas (2 Bände) : Karten 
+
+ Zürich, ZB, Kartensammlung , Kart 4277: 18-19 , Alternativsignatur: Kart 4277: 19 B , Bd. 2 
+
+ Zürich, ZB, Kartensammlung , Kart 4277: 18-19 , Alternativsignatur: Kart 4277: 18 , Bd. 1 
+
+ LEADER 
+ 00000nem a22000002c 4500 
+
+ 001 
+ 991108978139705501 
+
+ 005 
+ 20260707145718.0 
+
+ 008 
+ 930419m19161917sz | | ger d 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+
+ 035 
+
+ |a  (swissbib)173852041-41slsp_network 
+
+ 035 
+
+ |a  173852041 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)006396508EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991108978139705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990063965080205508 
+ |9  (41SLSP_UZB)990063965080205508 
+
+ 040 
+
+ |a  SzZuIDS BS/BE B452 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Erläuterungen zur geologischen Karte von Basel 
+ |c  von A. Gutzwiller und E. Greppin 
+
+ 255 
+
+ |a  1:25 000 
+
+ 264 
+
+ 1 
+
+ |a  Bern 
+ |b  Francke (Kommissionsverlag) 
+ |c  1916-1917 
+
+ 300 
+
+ |a  1 Atlas (2 Bände) 
+ |b  Karten 
+ |e  Erläuterungen 
+
+ 490 
+ 1 
+
+ |a  Geologische Karte der Schweiz. Erläuterungen 
+ |v  No. 18/19 
+
+ 505 
+ 0 
+ 0 
+
+ |g  Bd. 1 
+ |t  Gempenlateau und unteres Birstal 
+
+ 505 
+ 0 
+ 0 
+
+ |g  Bd. 2 
+ |t  SW-Hügelland mit Birsigtal 
+
+ 655 
+
+ 7 
+
+ |a  Atlas 
+ |2  gnd-content 
+
+ 690 
+
+ |a  Birsigtal 
+ |2  uzb-Z9 
+
+ 690 
+
+ |a  Birstal 
+ |2  uzb-Z9 
+
+ 690 
+
+ |a  Gempenplateau 
+ |2
