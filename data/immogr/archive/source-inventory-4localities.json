@@ -33431,10 +33431,15 @@
       "title": "Buchbesprechung 1",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=BookReview&f:editor=F.%20Pieth",
       "period": "Discovered as a linked public archive/document from F. Pieth 83",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=F.%20Pieth"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=F.%20Pieth",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:21:29.671Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=BookReview&f:editor=F.%20Pieth",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:21:29.671Z"
     },
     {
       "recordId": "src-3423971da2f5d0b5",
@@ -133433,6 +133438,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=de&q=tschiertschen"
+    },
+    {
+      "recordId": "src-61b1bc825b6392db",
+      "sourceId": "src-61b1bc825b6392db",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=BookReview&q=praden&f:editor=F.+Pieth&lang=de",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=BookReview&f:editor=F.%20Pieth"
+    },
+    {
+      "recordId": "src-1f76962ef6ff50b4",
+      "sourceId": "src-1f76962ef6ff50b4",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=BookReview&q=praden&f:editor=F.+Pieth&lang=fr",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=BookReview&f:editor=F.%20Pieth"
+    },
+    {
+      "recordId": "src-c4d36aeb8448bfa5",
+      "sourceId": "src-c4d36aeb8448bfa5",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=BookReview&q=praden&f:editor=F.+Pieth&lang=en",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=BookReview&f:editor=F.%20Pieth"
+    },
+    {
+      "recordId": "src-b68d36fc950f1073",
+      "sourceId": "src-b68d36fc950f1073",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Geschichte, Geografie 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:type=BookReview&f:editor=F.%20Pieth",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=BookReview&f:editor=F.%20Pieth"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -133453,7 +133510,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T03:21:17.076Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T03:21:29.671Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

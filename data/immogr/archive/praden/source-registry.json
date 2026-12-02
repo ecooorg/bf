@@ -5027,6 +5027,18 @@
       "lastCheckedAt": "2026-12-02T03:20:38.672Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f97a5de302b29bae",
+      "localityId": "praden",
+      "name": "Buchbesprechung 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=BookReview&f:editor=F.%20Pieth",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:21:29.671Z",
+      "lastCheckedAt": "2026-12-02T03:21:29.671Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
