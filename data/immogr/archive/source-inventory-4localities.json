@@ -10796,6 +10796,201 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Trin%22%20OR%20description%3A%22Trin%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
       "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-9f026e05c00e6541",
+      "locality": "trin-digg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Digg: Ein erfolgreicher Bündner im Ausland",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1980/22/85",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Digg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-279c9402b2693cd5",
+      "locality": "trin-digg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Digg: /view/bjb-002/1980/22/89",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1980/22/89",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Digg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-69b9ec82cd2abeba",
+      "locality": "trin-digg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Digg: /view/bjb-002/1980/22/91",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1980/22/91",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Digg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-1d233f13c03feb1b",
+      "locality": "trin-digg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trin Digg: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
+      "url": "https://swisscollections.ch/Record/991060264509705501?sid=268724319",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Digg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-055f956310b6f5a4",
+      "locality": "trin-mulin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Mulin: Eine Gesandtschaftsreise junger Zürcher nach Venedig 1608",
+      "url": "https://www.e-periodica.ch/view/zut-001/1914/37/41",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3320fc3e6e614c0a",
+      "locality": "trin-mulin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Mulin: /view/zut-001/1914/37/53",
+      "url": "https://www.e-periodica.ch/view/zut-001/1914/37/53",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-4c72f84f26f773fe",
+      "locality": "trin-mulin",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trin Mulin: /view/zut-001/1914/37/78",
+      "url": "https://www.e-periodica.ch/view/zut-001/1914/37/78",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5a8d6b0831941519",
+      "locality": "trin-mulin",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trin Mulin: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
+      "url": "https://swisscollections.ch/Record/991060264509705501?sid=268724320",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Mulin%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-7f8518af8c2223aa",
+      "locality": "trin-mulin",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trin Mulin: Position de Trins entre Reichnau & Ilans dans la vallée du Rhin antérieur dans le canton des Grisons 1832 1 Manuskriptplan Kein Massstab angegeben ; E 9°17'-E 9°21'44\"/N 46°50'53\"-N 46°48'06\" Basel, Universitätsbibliothek , UBH Kartenslg Schw D 35b",
+      "url": "https://swisscollections.ch/Record/991098050309705501?sid=268724320",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Mulin%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-0ae5fcc3b2627ab6",
+      "locality": "untervaz",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Untervaz: Die Fundstellen Untervaz -Haselboden und -Haselbodensenke : Forschungen zur Wirtschaftsgeschichte jungsteinzeitlicher Trockenbodensiedlungen Graubündens",
+      "url": "https://www.e-periodica.ch/view/bmb-002/2010/0/381",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-8ab6ff2dd880197a",
+      "locality": "untervaz",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Untervaz: /view/bmb-002/2010/0/382",
+      "url": "https://www.e-periodica.ch/view/bmb-002/2010/0/382",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a11504c874e644ca",
+      "locality": "untervaz",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Untervaz: /view/bmb-002/2010/0/383",
+      "url": "https://www.e-periodica.ch/view/bmb-002/2010/0/383",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-4db631b3b60659b9",
+      "locality": "untervaz",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Untervaz: [Kieswerk Untervaz] [Dokumentensammlung] 1965-1968 Basel, Schweiz. Wirtschaftsarchiv , SWA Urprod. Ac 318",
+      "url": "https://swisscollections.ch/Record/991150483259705501?sid=268724321",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Untervaz%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a2887a9b414b6f00",
+      "locality": "untervaz",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Untervaz: [Holcim (Schweiz) AG - Zementwerk Untervaz (Zementfabrik) - Untervaz] [Dokumentensammlung] 1957- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bc 34",
+      "url": "https://swisscollections.ch/Record/991105264459705501?sid=268724321",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Untervaz%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e3d23eafb3565f59",
+      "locality": "untervaz",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Untervaz: [Griston Holding (Kieswerk) - Untervaz] [Dokumentensammlung] 1996- Basel, Schweiz. Wirtschaftsarchiv , SWA Urprod. Ac 324",
+      "url": "https://swisscollections.ch/Record/991150217539705501?sid=268724321",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Untervaz%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -11399,8 +11594,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T16:53:33.168Z",
+      "leadsAdded": 4,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "no_results",
+        "openalex": "no_results"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "trin-mulin",
@@ -11414,8 +11629,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T16:53:33.168Z",
+      "leadsAdded": 5,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "no_results",
+        "openalex": "no_results"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "tschiertschen",
@@ -11444,8 +11679,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T16:53:33.168Z",
+      "leadsAdded": 6,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "no_results",
+        "openalex": "no_local_matches"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "zizers",
@@ -11793,6 +12048,6 @@
       "leadsAdded": 0
     }
   ],
-  "discoveryCursorLocality": "trin",
-  "lastDiscoveryAt": "2026-12-02T16:51:44.345Z"
+  "discoveryCursorLocality": "untervaz",
+  "lastDiscoveryAt": "2026-12-02T16:53:33.168Z"
 }
