@@ -2723,6 +2723,18 @@
       "lastCheckedAt": "2026-12-02T01:51:38.082Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-220d15c933207ed1",
+      "localityId": "chur",
+      "name": "Müller, Iso 216",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Article&f:author=M%C3%BCller,%20Iso",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:52:22.871Z",
+      "lastCheckedAt": "2026-12-02T01:52:22.871Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
