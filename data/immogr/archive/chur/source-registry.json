@@ -2207,6 +2207,18 @@
       "lastCheckedAt": "2026-12-02T00:49:50.672Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-57f9ed3e4a315641",
+      "localityId": "chur",
+      "name": "Chur 1988-1997 Dossier=File Basel, Schweiz. Wirtschaftsarchiv , SWA PA 535 C 5 ( Benutzung eingeschränkt )",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522814505501?sid=268671766",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:50:49.272Z",
+      "lastCheckedAt": "2026-12-02T00:50:49.272Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
