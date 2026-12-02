@@ -456,7 +456,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       const explicitResidential=/ferienwohnung|ferienhaus|apartment|appartement|wohnung|chalet|studio/i.test(line);
       const hotelOrGroup=/\\b(?:hotel|pension|gasthof|gasthaus|hostel|camping|gruppenunterkunft|zimmer|room|bett|bed)\\b/i.test(line);
       const contextualResidential=residentialSection&&hasLocalitySignal(locality.id,line)&&!hotelOrGroup;
-      if(line.length<18||line.length>600||(!explicitResidential&&!contextualResidential)||hotelOrGroup||/museum/i.test(line))continue;
+      if(line.length<18||line.length>600||(!explicitResidential&&!contextualResidential)||(!explicitResidential&&hotelOrGroup)||/museum/i.test(line))continue;
       const titleSource=codedRow?.[1]||line.split(/[—–:|,;]/)[0];
       const title=titleSource.replace(/^[-•*\\d.)\\s]+/,'').trim().slice(0,90);
       const quote=contextualResidential&&!explicitResidential?'Ferienwohnungen — '+line:line;
@@ -466,7 +466,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
   return rows.flatMap((match:any)=>{
     const title=String(match[2]||'').trim().replace(/[,:;]+$/,'');
     const quote=(title+' — '+String(match[3]||'').trim()).replace(/\s+/g,' ');
-    const regionalManual=/owner_supplied_public_exports|current_tourism_catalogues|historical_accommodation_catalogues/.test(family)&&/guide|sommer|winter|region|brosch|directory|unterkunftsverzeichnis|gastgeberverzeichnis|sales[_ -]?manual/i.test(String(doc.title||''));
+    const regionalManual=/owner_supplied_public_exports|current_tourism_catalogues|historical_accommodation_catalogues/.test(family)&&(inferLocalityFromText([doc.title,doc.url,text.slice(0,18000)].filter(Boolean).join(' '))!==locality.id||/guide|sommer|winter|region|directory|unterkunftsverzeichnis|gastgeberverzeichnis|sales[_ -]?manual/i.test(String(doc.title||'')));
     if(regionalManual&&!hasLocalitySignal(locality.id,quote))return [];
     if(family==='owner_supplied_public_exports'&&!/ferienwohnung|ferienhaus|unterkunft|gastgeber|apartment|appartement|wohnung|chalet/i.test(quote))return [];
     if(title.length<2||(!/ferien|unterkunft|vermiet|miet|apartment|wohnung|chalet|holiday|rental|zimmer|haus/i.test(quote)&&!/historical_accommodation_catalogues|current_tourism_catalogues/.test(family)))return [];

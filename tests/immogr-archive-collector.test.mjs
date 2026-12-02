@@ -360,4 +360,7 @@ test('official tourism catalogues parse locality-specific unnumbered apartments 
  assert.equal(candidates[0].displayName,'Ferienwohnung Caluori');
  const wrongLocality=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},'Ferienwohnungen\nFerienwohnung Bergblick, 7064 Tschiertschen, 3 Zimmer','2026-12-02T00:00:00.000Z');
  assert.equal(wrongLocality.length,0);
+ const hotelApartment=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},'Ferienwohnungen\nHotel Alpenrose, self-contained Ferienwohnung, 7000 Chur, 2 Zimmer\nHotels\nHotel City, 20 Zimmer, 40 Betten','2026-12-02T00:00:00.000Z');
+ assert.equal(hotelApartment.length,1);
+ assert.equal(hotelApartment[0].unitType,'apartment');
 });
