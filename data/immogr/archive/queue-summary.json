@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:00:59.460Z",
+  "generatedAt": "2026-12-02T17:04:06.164Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3328,8 +3328,8 @@
     "trin-mulin": {
       "queue": {
         "total": 3,
-        "pending": 1,
-        "captured": 1,
+        "pending": 2,
+        "captured": 0,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -3346,8 +3346,8 @@
           "total": 1
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 1,
-          "captured": 1,
+          "pending": 2,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -3469,10 +3469,10 @@
     "untervaz": {
       "queue": {
         "total": 5,
-        "pending": 3,
+        "pending": 4,
         "captured": 1,
         "metadata_only": 0,
-        "manual_review": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -3487,10 +3487,10 @@
           "total": 1
         },
         "swiss_newspapers_discovery": {
-          "pending": 0,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
-          "manual_review": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -3619,10 +3619,10 @@
     "zizers": {
       "queue": {
         "total": 5,
-        "pending": 3,
+        "pending": 4,
         "captured": 1,
         "metadata_only": 0,
-        "manual_review": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -3637,10 +3637,10 @@
           "total": 1
         },
         "swiss_newspapers_discovery": {
-          "pending": 0,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
-          "manual_review": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -3778,10 +3778,10 @@
     "cazis": {
       "queue": {
         "total": 6,
-        "pending": 4,
+        "pending": 5,
         "captured": 1,
         "metadata_only": 0,
-        "manual_review": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -3796,10 +3796,10 @@
           "total": 1
         },
         "swiss_newspapers_discovery": {
-          "pending": 0,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
-          "manual_review": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -3937,10 +3937,10 @@
     "domleschg": {
       "queue": {
         "total": 3,
-        "pending": 1,
+        "pending": 2,
         "captured": 1,
         "metadata_only": 0,
-        "manual_review": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -3955,10 +3955,10 @@
           "total": 1
         },
         "swiss_newspapers_discovery": {
-          "pending": 0,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
-          "manual_review": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -4086,11 +4086,11 @@
     },
     "flasch": {
       "queue": {
-        "total": 5,
-        "pending": 3,
+        "total": 9,
+        "pending": 8,
         "captured": 1,
         "metadata_only": 0,
-        "manual_review": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -4105,24 +4105,33 @@
           "total": 1
         },
         "swiss_newspapers_discovery": {
-          "pending": 0,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "e_periodica_discovery": {
-          "pending": 2,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 2
+          "total": 1
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         },
         "swisscollections_bibliographic_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        },
+        "internet_archive_discovery": {
           "pending": 1,
           "captured": 0,
           "metadata_only": 0,
@@ -4245,11 +4254,11 @@
     },
     "flims": {
       "queue": {
-        "total": 2,
-        "pending": 0,
+        "total": 11,
+        "pending": 10,
         "captured": 1,
         "metadata_only": 0,
-        "manual_review": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -4264,13 +4273,40 @@
           "total": 1
         },
         "swiss_newspapers_discovery": {
-          "pending": 0,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
-          "manual_review": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        },
+        "swisscollections_bibliographic_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        },
+        "internet_archive_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 1,
@@ -4386,11 +4422,11 @@
     },
     "grusch": {
       "queue": {
-        "total": 2,
-        "pending": 0,
+        "total": 8,
+        "pending": 7,
         "captured": 1,
         "metadata_only": 0,
-        "manual_review": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -4405,13 +4441,31 @@
           "total": 1
         },
         "swiss_newspapers_discovery": {
-          "pending": 0,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
-          "manual_review": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        },
+        "swisscollections_bibliographic_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 1,

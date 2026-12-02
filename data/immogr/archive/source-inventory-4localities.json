@@ -10143,15 +10143,11 @@
       "title": "Swiss newspaper archive search: Untervaz",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Untervaz",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
-      "sourceType": "public_archive_search_query",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-02T17:00:30.070Z",
-      "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "sourceType": "public_archive_search_query"
     },
     {
       "recordId": "swiss-press-zizers",
@@ -10160,15 +10156,11 @@
       "title": "Swiss newspaper archive search: Zizers",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Zizers",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
-      "sourceType": "public_archive_search_query",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-02T17:00:35.061Z",
-      "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "sourceType": "public_archive_search_query"
     },
     {
       "recordId": "swiss-press-cazis",
@@ -10177,15 +10169,11 @@
       "title": "Swiss newspaper archive search: Cazis",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Cazis",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
-      "sourceType": "public_archive_search_query",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-02T17:00:40.169Z",
-      "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "sourceType": "public_archive_search_query"
     },
     {
       "recordId": "swiss-press-domleschg",
@@ -10194,15 +10182,11 @@
       "title": "Swiss newspaper archive search: Domleschg",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Domleschg",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
-      "sourceType": "public_archive_search_query",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-02T17:00:44.460Z",
-      "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "sourceType": "public_archive_search_query"
     },
     {
       "recordId": "swiss-press-flasch",
@@ -10211,15 +10195,11 @@
       "title": "Swiss newspaper archive search: Fläsch",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Fl%C3%A4sch",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
-      "sourceType": "public_archive_search_query",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-02T17:00:49.571Z",
-      "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "sourceType": "public_archive_search_query"
     },
     {
       "recordId": "swiss-press-flims",
@@ -10228,15 +10208,11 @@
       "title": "Swiss newspaper archive search: Flims",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Flims",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
-      "sourceType": "public_archive_search_query",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-02T17:00:54.369Z",
-      "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "sourceType": "public_archive_search_query"
     },
     {
       "recordId": "swiss-press-grusch",
@@ -10245,15 +10221,11 @@
       "title": "Swiss newspaper archive search: Grüsch",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Gr%C3%BCsch",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
-      "sourceType": "public_archive_search_query",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-02T17:00:59.460Z",
-      "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "sourceType": "public_archive_search_query"
     },
     {
       "recordId": "swiss-press-jenins",
@@ -10885,17 +10857,11 @@
       "title": "SwissCollections record for Trin Mulin: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
       "url": "https://swisscollections.ch/Record/991060264509705501?sid=268724320",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Mulin%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record",
-      "sourceId": "src-5a8d6b0831941519",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-02T17:00:24.167Z",
-      "finalUrl": "https://swisscollections.ch/Record/991060264509705501?sid=268724320",
-      "captureReason": null,
-      "capturedAt": "2026-12-02T17:00:24.167Z"
+      "sourceType": "public_catalogue_record"
     },
     {
       "recordId": "src-7f8518af8c2223aa",
@@ -11080,16 +11046,263 @@
       "sourceType": "public_catalogue_record"
     },
     {
-      "recordId": "src-72b9c3effed23d5e",
+      "recordId": "src-d5b3735723e87b76",
+      "locality": "flasch",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Fläsch: /view/mgd-002/1979/36/233",
+      "url": "https://www.e-periodica.ch/view/mgd-002/1979/36/233",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Fl%C3%A4sch%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-516bad29f3dde5cf",
       "locality": "flasch",
       "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Fläsch: Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins : Ortsplan 2008 3 Pläne auf 1 Blatt Versch. Massstäbe ; E 9°20'-E 9°35'/N 47°02'-N 46°53' Zürich, ZB, Kartensammlung , 16 Jh 09: 31",
-      "url": "https://swisscollections.ch/Record/991112841319705501?sid=268724736",
+      "title": "SwissCollections record for Fläsch: Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins : Ortsplan [1998] 3 Pläne auf 1 Blatt [Ca. 1:12 000] ; E 9°26'-E 9°33'/N 47°01'-N 46°54' Zürich, ZB, Kartensammlung , 16 Jh 08: 21",
+      "url": "https://swisscollections.ch/Record/991098724949705501?sid=268724934",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Fl%C3%A4sch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-4b7c91917ce17679",
+      "locality": "flasch",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Fläsch: Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins : Ortsplan 2003 3 Pläne auf 1 Blatt [Ca. 1:12 000] ; E 9°25'-E 9°35'/N 47°02'-N 46°51' Zürich, ZB, Kartensammlung , 16 Jh 09: 12",
+      "url": "https://swisscollections.ch/Record/991100825339705501?sid=268724934",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Fl%C3%A4sch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-0381a4c0778086b8",
+      "locality": "flasch",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Fläsch: Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins : Ortsplan 2008 3 Pläne auf 1 Blatt Versch. Massstäbe ; E 9°20'-E 9°35'/N 47°02'-N 46°53' Zürich, ZB, Kartensammlung , 16 Jh 09: 31",
+      "url": "https://swisscollections.ch/Record/991112841319705501?sid=268724934",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Fl%C3%A4sch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-4e683f52bf36b76b",
+      "locality": "flasch",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Fläsch: Philatelica Hu. 1980 91",
+      "url": "https://archive.org/details/philatelica-hu.-1980-91",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Fl%C3%A4sch%22%20OR%20description%3A%22Fl%C3%A4sch%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-a33de8a76c927472",
+      "locality": "flims",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Flims: Eigenständig und lebensfähig : Ausstellung \"Werdende Wahrzeichen. Architektur- und Landschaftsprojekte für Graubünden \" in Flims",
+      "url": "https://www.e-periodica.ch/view/wbw-004/2006/93/166",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-91b6ea91552981f6",
+      "locality": "flims",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Flims: /view/wbw-004/2006/93/167",
+      "url": "https://www.e-periodica.ch/view/wbw-004/2006/93/167",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-8943a8d24e74b8c0",
+      "locality": "flims",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Flims: Sportanlagen und Gemeinde : Aufwendung für Bau, Betrieb und Unterhalt im gesamtschweizerischen Vergleich 1970 bis 1974",
+      "url": "https://www.e-periodica.ch/view/mgd-002/1979/36/231",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2704cb7a21643798",
+      "locality": "flims",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Flims: Flims, Graubünden Schweiz Ca. 1920 Dokument=Item=Pièce Basel, Schweiz. Wirtschaftsarchiv , SWA PA 618 HAS 056.1.7017.1-4",
+      "url": "https://swisscollections.ch/Record/991170496926505501?sid=268724935",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Flims%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-18a54424a45a3a3d",
+      "locality": "flims",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Flims: Flims, Graubünden, Schweiz : [Vogelschaukarte] [gemalt von] M. Bieder [1974?] 1 Vogelschaukarte Nicht massstabgetreu ; E 9°00'-E 9°23'/N 47°00'-N 46°45' Zürich, ZB, Kartensammlung , 16 Jh 08: 30",
+      "url": "https://swisscollections.ch/Record/991115702239705501?sid=268724935",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Flims%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-1e7213f96d6aa9cf",
+      "locality": "flims",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Flims: Flims : Flurnamenkarte Entwurf: H. Anliker 1958 ; Zeichnung: M. Niklaus und G. Grosjean 1960 [2006] 1 Karte 1:25 000 ; E 9°13'-E 9°21'/N 46°53'-N 46°48'",
+      "url": "https://swisscollections.ch/Record/991107202369705501?sid=268724935",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Flims%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a5c33b6fd026c61c",
+      "locality": "flims",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Flims: Off Season - Hors saison (1992) De Daniel Schmid ( 1992) – Trailer",
+      "url": "https://archive.org/details/hors-saison-de-daniel-schmid-1992-trailer",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-a567b6962f80f650",
+      "locality": "flims",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Flims: Hecate (1982) Cinema Suisse 360p Trailer",
+      "url": "https://archive.org/details/hecate-cinema-suisse-360p-trailer",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-88c80e696b480dd2",
+      "locality": "flims",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Flims: Beresina (or The Last Days Of Switzerland) 1999 360p Trailer",
+      "url": "https://archive.org/details/beresina-or-the-last-days-of-switzerland-1999-360p-trailer",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-3c4e622d8faaea35",
+      "locality": "grusch",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Grüsch: Katastrophen in Graubünden",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/97",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Gr%C3%BCsch%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d69a624b7d41260a",
+      "locality": "grusch",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Grüsch: /view/bjb-002/1983/25/100",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/100",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Gr%C3%BCsch%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-73bcc5b559dec699",
+      "locality": "grusch",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Grüsch: /view/bjb-002/1983/25/101",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/101",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Gr%C3%BCsch%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-03a5a5c659a7a4b3",
+      "locality": "grusch",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Grüsch: [Krankenkasse - Grüsch Dokumentensammlung] 1914 Basel, Schweiz. Wirtschaftsarchiv , SWA Versicherungen C III 130",
+      "url": "https://swisscollections.ch/Record/991123180999705501?sid=268724936",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Gr%C3%BCsch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5743793e17b7f6da",
+      "locality": "grusch",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Grüsch: [Bergbahnen Grüsch-Danusa - Grüsch] [Dokumentensammlung] 1970- Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 660",
+      "url": "https://swisscollections.ch/Record/991160443939705501?sid=268724936",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Gr%C3%BCsch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c4e5f164ae9928c3",
+      "locality": "grusch",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Grüsch: [Drahtseilbahn Grüsch-Pardisla-Seewis (Projekt)] [Dokumentensammlung] 1912-1915 Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 415",
+      "url": "https://swisscollections.ch/Record/991144456149705501?sid=268724936",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Gr%C3%BCsch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
     }
   ],
@@ -11118,8 +11331,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "grusch",
-  "lastCollectionAt": "2026-12-02T17:00:59.460Z",
+  "collectionCursorLocality": "trin-digg",
+  "lastCollectionAt": "2026-12-02T16:57:32.957Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
@@ -11909,7 +12122,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:00:18.764Z",
+      "lastProbedAt": "2026-12-02T17:04:06.164Z",
       "leadsAdded": 7,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
@@ -11944,11 +12157,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:00:18.764Z",
+      "lastProbedAt": "2026-12-02T17:04:06.164Z",
       "leadsAdded": 9,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "http_503",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "leads_added",
@@ -11958,7 +12171,7 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "http_503"
         ]
       ],
       "ePeriodicaNextPage": 2,
@@ -11979,7 +12192,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:00:18.764Z",
+      "lastProbedAt": "2026-12-02T17:04:06.164Z",
       "leadsAdded": 6,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
@@ -12259,5 +12472,5 @@
     }
   ],
   "discoveryCursorLocality": "grusch",
-  "lastDiscoveryAt": "2026-12-02T17:00:18.764Z"
+  "lastDiscoveryAt": "2026-12-02T17:04:06.164Z"
 }
