@@ -91587,10 +91587,15 @@
       "title": "5",
       "url": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=5",
       "period": "Discovered as a linked public archive/document from Moynier, Gustave 129",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:48:09.420Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=5",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:48:09.420Z"
     },
     {
       "recordId": "src-a13ea32d2d143714",
@@ -213830,6 +213835,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/journals/nwg-001"
+    },
+    {
+      "recordId": "src-e08ce752239dcb82",
+      "sourceId": "src-e08ce752239dcb82",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier%2C+Gustave&page=5&lang=de",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=5"
+    },
+    {
+      "recordId": "src-b6452504b6c528c0",
+      "sourceId": "src-b6452504b6c528c0",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier%2C+Gustave&page=5&lang=fr",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=5"
+    },
+    {
+      "recordId": "src-465a0026918f4e19",
+      "sourceId": "src-465a0026918f4e19",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier%2C+Gustave&page=5&lang=en",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=5"
+    },
+    {
+      "recordId": "src-a1f8d51f9e215f2b",
+      "sourceId": "src-a1f8d51f9e215f2b",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "(Londres). Baptist missionary Herald (Londres). Church missionary Intelligencer and Record (Londres... Missionary (New-York). Chronicle of the London Missionary",
+      "url": "https://www.e-periodica.ch/view/aec-001/1888/9/365",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=5"
+    },
+    {
+      "recordId": "src-0b75e0545eeabe75",
+      "sourceId": "src-0b75e0545eeabe75",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "missionary Herald (Londres). Church missionary Intelligencer and Record (Londres). Regions Beyond (Londres...). Chronicle of the London Missionary Society (Lond",
+      "url": "https://www.e-periodica.ch/view/aec-001/1888/9/474",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=5"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -213850,7 +213920,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T08:47:53.321Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T08:48:09.420Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
