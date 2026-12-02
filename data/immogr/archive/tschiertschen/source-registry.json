@@ -3679,6 +3679,18 @@
       "lastCheckedAt": "2026-12-02T00:45:44.277Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-eda82cafdb4d6d47",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1012, Ed. 2004 : Singen (2004)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991050850299705501/HierarchyTree?recordID=991050850299705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:47:06.871Z",
+      "lastCheckedAt": "2026-12-02T00:47:06.871Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
