@@ -7019,6 +7019,18 @@
       "lastCheckedAt": "2026-12-02T07:31:15.969Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f22f515059bb6e26",
+      "localityId": "passugg",
+      "name": "Prospekt durch BIORGA AG 8344 Baretswil Tel 01&#x2F;939 19 29 Kur und Kneipphofel Passugg CH 7062 Passugg",
+      "canonicalUrl": "https://www.e-periodica.ch/view/vgn-002/1984/41/69",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:32:19.165Z",
+      "lastCheckedAt": "2026-12-02T07:32:19.165Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

@@ -27923,10 +27923,15 @@
       "title": "Prospekt durch BIORGA AG 8344 Baretswil Tel 01&#x2F;939 19 29 Kur und Kneipphofel Passugg CH 7062 Passugg",
       "url": "https://www.e-periodica.ch/view/vgn-002/1984/41/69",
       "period": "Discovered as a linked public archive/document from 9",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&page=9"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&page=9",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T07:32:19.165Z",
+      "finalUrl": "https://www.e-periodica.ch/view/vgn-002/1984/41/69",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T07:32:19.165Z"
     },
     {
       "recordId": "src-402aace829082694",
@@ -201036,6 +201041,32 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=editor&page=6"
+    },
+    {
+      "recordId": "src-062e44cb513534ff",
+      "sourceId": "src-062e44cb513534ff",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Gesundheitsnachrichten / A. Vogel",
+      "url": "https://www.e-periodica.ch/journals/vgn-002",
+      "period": "Discovered as a linked public archive/document from Prospekt durch BIORGA AG 8344 Baretswil Tel 01&#x2F;939 19 29 Kur und Kneipphofel Passugg CH 7062 Passugg",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/vgn-002/1984/41/69"
+    },
+    {
+      "recordId": "src-63c421d31d53e405",
+      "sourceId": "src-63c421d31d53e405",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/vgn-002:1984:41/manifest",
+      "period": "Discovered as a linked public archive/document from Prospekt durch BIORGA AG 8344 Baretswil Tel 01&#x2F;939 19 29 Kur und Kneipphofel Passugg CH 7062 Passugg",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/vgn-002/1984/41/69"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -201056,7 +201087,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T07:32:02.767Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T07:32:19.165Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
