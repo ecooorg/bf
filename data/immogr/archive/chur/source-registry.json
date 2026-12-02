@@ -4379,6 +4379,18 @@
       "lastCheckedAt": "2026-12-02T04:06:09.577Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0e84fa8a7ed62aac",
+      "localityId": "chur",
+      "name": "1 : JB 1913, 1915-1926 (1914 fehlt) (1913-1926)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522723905501/HierarchyTree?recordID=991170522723905501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T04:07:21.283Z",
+      "lastCheckedAt": "2026-12-02T04:07:21.283Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
