@@ -89023,10 +89023,15 @@
       "title": "Français",
       "url": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=M%C3%BCller%2C+Iso",
       "period": "Discovered as a linked public archive/document from Müller, Iso 224",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=M%C3%BCller,%20Iso"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=M%C3%BCller,%20Iso",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T07:34:45.273Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=M%C3%BCller,%20Iso",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T07:34:45.273Z"
     },
     {
       "recordId": "src-90d01bde5014d778",
@@ -201828,6 +201833,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=editor&page=9"
+    },
+    {
+      "recordId": "src-98a30d020ea1d3da",
+      "sourceId": "src-98a30d020ea1d3da",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Wald hier gemeint ist, verrät uns das Churer Ämterbuch Anfang des 15. Jahrhunderts, das einen tegan..., oder J. G. Mayer, Geschichte des Bistums Chur , 1 (1907)",
+      "url": "https://www.e-periodica.ch/view/szg-006/1964/14/206",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=M%C3%BCller%2C+Iso"
+    },
+    {
+      "recordId": "src-153591c0c79fc313",
+      "sourceId": "src-153591c0c79fc313",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Statistik des Bistums Chur (Zeitschrift f. Schweizerische Kirchengeschichte, 38 (1944), 283—284). 202",
+      "url": "https://www.e-periodica.ch/view/szg-006/1964/14/222",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=M%C3%BCller%2C+Iso"
+    },
+    {
+      "recordId": "src-9eb4fd9b345d4c57",
+      "sourceId": "src-9eb4fd9b345d4c57",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": ", wovon eines im bischöflichen Archiv zu Chur (Mappe 39) und eines im Stiftsarchiv St. Gallen, Abteilung... folgen in der Hauptsache dem Churer Exemplar. Datier",
+      "url": "https://www.e-periodica.ch/view/bmb-001/1949/0/240",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=M%C3%BCller%2C+Iso"
+    },
+    {
+      "recordId": "src-804dc54777f40769",
+      "sourceId": "src-804dc54777f40769",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Pfäfers 1850, Nr. 93. Mayer J. G., Geschichte des Bistums Chur 1 (igo7), Seite 248.",
+      "url": "https://www.e-periodica.ch/view/bmb-001/1949/0/255",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=M%C3%BCller%2C+Iso"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -201848,7 +201905,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T07:34:30.474Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T07:34:45.273Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
