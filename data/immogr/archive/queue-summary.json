@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T12:06:10.637Z",
+  "generatedAt": "2026-12-02T12:06:23.539Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -706,8 +706,8 @@
     "chur": {
       "queue": {
         "total": 264,
-        "pending": 3,
-        "captured": 217,
+        "pending": 2,
+        "captured": 218,
         "metadata_only": 7,
         "manual_review": 37,
         "error": 0,
@@ -841,8 +841,8 @@
           "total": 17
         },
         "current_tourism_catalogues": {
-          "pending": 3,
-          "captured": 26,
+          "pending": 2,
+          "captured": 27,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -850,7 +850,7 @@
           "total": 29
         }
       },
-      "documents": 205,
+      "documents": 206,
       "manualDocuments": 0,
       "propertyCandidates": 5,
       "yearCoverage": {
