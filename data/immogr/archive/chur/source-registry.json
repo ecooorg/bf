@@ -2303,6 +2303,18 @@
       "lastCheckedAt": "2026-12-02T11:19:08.778Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-95a010f413054b6e",
+      "localityId": "chur",
+      "name": "https://www.chur.ch/_docn/2012882/Churer_Fotografie_Tafeln.pdf",
+      "canonicalUrl": "https://www.chur.ch/_docn/2012882/Churer_Fotografie_Tafeln.pdf",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T11:25:10.941Z",
+      "lastCheckedAt": "2026-12-02T11:25:10.941Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
