@@ -7679,6 +7679,18 @@
       "lastCheckedAt": "2026-12-02T08:43:22.860Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9a63b49ec0b623f5",
+      "localityId": "praden",
+      "name": "Bund Schweizerischer Frauenvereine 11",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bund%20Schweizerischer%20Frauenvereine",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:45:29.425Z",
+      "lastCheckedAt": "2026-12-02T08:45:29.425Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

@@ -44986,10 +44986,15 @@
       "title": "Bund Schweizerischer Frauenvereine 11",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bund%20Schweizerischer%20Frauenvereine",
       "period": "Discovered as a linked public archive/document from Deutsch",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=praden"
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=praden",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:45:29.425Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bund%20Schweizerischer%20Frauenvereine",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:45:29.425Z"
     },
     {
       "recordId": "src-dd0630e4fa511532",
@@ -213377,6 +213382,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=2"
+    },
+    {
+      "recordId": "src-0054200734a528fd",
+      "sourceId": "src-0054200734a528fd",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:editor=Bund+Schweizerischer+Frauenvereine&lang=de",
+      "period": "Discovered as a linked public archive/document from Bund Schweizerischer Frauenvereine 11",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bund%20Schweizerischer%20Frauenvereine"
+    },
+    {
+      "recordId": "src-9eb73f8d38a07ca4",
+      "sourceId": "src-9eb73f8d38a07ca4",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:editor=Bund+Schweizerischer+Frauenvereine&lang=fr",
+      "period": "Discovered as a linked public archive/document from Bund Schweizerischer Frauenvereine 11",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bund%20Schweizerischer%20Frauenvereine"
+    },
+    {
+      "recordId": "src-5da94f9806eed06d",
+      "sourceId": "src-5da94f9806eed06d",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:editor=Bund+Schweizerischer+Frauenvereine&lang=en",
+      "period": "Discovered as a linked public archive/document from Bund Schweizerischer Frauenvereine 11",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bund%20Schweizerischer%20Frauenvereine"
+    },
+    {
+      "recordId": "src-01f964dbfc40bcdb",
+      "sourceId": "src-01f964dbfc40bcdb",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Typ Heft",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:editor=Bund%20Schweizerischer%20Frauenvereine",
+      "period": "Discovered as a linked public archive/document from Bund Schweizerischer Frauenvereine 11",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bund%20Schweizerischer%20Frauenvereine"
+    },
+    {
+      "recordId": "src-5b3e9473991292ae",
+      "sourceId": "src-5b3e9473991292ae",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "2",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bund%20Schweizerischer%20Frauenvereine&page=2",
+      "period": "Discovered as a linked public archive/document from Bund Schweizerischer Frauenvereine 11",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bund%20Schweizerischer%20Frauenvereine"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -213397,7 +213467,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T08:45:11.725Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T08:45:29.425Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
