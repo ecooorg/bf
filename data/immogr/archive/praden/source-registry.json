@@ -4451,6 +4451,18 @@
       "lastCheckedAt": "2026-12-02T02:36:18.274Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6372f898f9ee82e0",
+      "localityId": "praden",
+      "name": "Bündner Jahrbuch : Zeitschrift für Kunst, Kultur und Geschichte Graubündens 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Maissen,%20Felici&f:journal=bjb-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:37:05.778Z",
+      "lastCheckedAt": "2026-12-02T02:37:05.778Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
