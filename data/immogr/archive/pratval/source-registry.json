@@ -71,6 +71,18 @@
       "lastCheckedAt": "2026-12-02T20:36:00.116Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-605a98d85cae1f29",
+      "localityId": "pratval",
+      "name": "SwissCollections record for Pratval: [Ansichten von Burgen und Schlössern in den Kantonen Graubünden und St. Gallen] [Johann Rudolf Rahn] 1857 / 1865 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 1",
+      "canonicalUrl": "https://swisscollections.ch/Record/991083234919705501?sid=268741151",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T23:06:13.451Z",
+      "lastCheckedAt": "2026-12-02T23:06:13.451Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
