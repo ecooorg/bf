@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T16:54:19.562Z",
+  "generatedAt": "2026-12-02T16:56:51.868Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3627,8 +3627,8 @@
     },
     "zizers": {
       "queue": {
-        "total": 2,
-        "pending": 1,
+        "total": 9,
+        "pending": 8,
         "captured": 1,
         "metadata_only": 0,
         "manual_review": 0,
@@ -3646,6 +3646,33 @@
           "total": 1
         },
         "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        },
+        "swisscollections_bibliographic_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        },
+        "internet_archive_discovery": {
           "pending": 1,
           "captured": 0,
           "metadata_only": 0,
@@ -3768,8 +3795,8 @@
     },
     "cazis": {
       "queue": {
-        "total": 2,
-        "pending": 1,
+        "total": 11,
+        "pending": 10,
         "captured": 1,
         "metadata_only": 0,
         "manual_review": 0,
@@ -3794,6 +3821,33 @@
           "error": 0,
           "other": 0,
           "total": 1
+        },
+        "wayback_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        },
+        "swisscollections_bibliographic_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 1,
@@ -3846,7 +3900,7 @@
           "propertyCandidates": 0
         },
         "2015": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -3866,7 +3920,7 @@
           "propertyCandidates": 0
         },
         "2019": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -3881,7 +3935,7 @@
           "propertyCandidates": 0
         },
         "2022": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -3909,8 +3963,8 @@
     },
     "domleschg": {
       "queue": {
-        "total": 2,
-        "pending": 1,
+        "total": 9,
+        "pending": 8,
         "captured": 1,
         "metadata_only": 0,
         "manual_review": 0,
@@ -3928,6 +3982,33 @@
           "total": 1
         },
         "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "e_periodica_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        },
+        "swisscollections_bibliographic_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        },
+        "internet_archive_discovery": {
           "pending": 1,
           "captured": 0,
           "metadata_only": 0,

@@ -10893,6 +10893,305 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=1",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e96136b95694c12a",
+      "locality": "zizers",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Zizers: Das Überführwerk Zizers , Graubündens grösste Strassenbrücke",
+      "url": "https://www.e-periodica.ch/view/sbz-002/1960/78/2518",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Zizers%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-fb851b28115e5c81",
+      "locality": "zizers",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Zizers: /view/sbz-002/1960/78/2519",
+      "url": "https://www.e-periodica.ch/view/sbz-002/1960/78/2519",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Zizers%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-459d80dda917b147",
+      "locality": "zizers",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Zizers: /view/sbz-002/1960/78/2521",
+      "url": "https://www.e-periodica.ch/view/sbz-002/1960/78/2521",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Zizers%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-569206365d2dfbb5",
+      "locality": "zizers",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Zizers: [Höhere Fachschule für Sozialpädagogik - Zizers] [Dokumentensammlung] 2015- Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 1167",
+      "url": "https://swisscollections.ch/Record/991012109039705501?sid=268724540",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Zizers%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-6ee05c2cf02de3f1",
+      "locality": "zizers",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Zizers: [Stiftung Gott hilft - Zizers] [Dokumentensammlung] 2016- Basel, Schweiz. Wirtschaftsarchiv , SWA Soz. Inst. 569",
+      "url": "https://swisscollections.ch/Record/991131082519705501?sid=268724540",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Zizers%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-154b83e17a91ee5c",
+      "locality": "zizers",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Zizers: Landquart, Igis, Mastrils, Trimmis, Zizers, Says, Untervaz : Ortsplan [1998] 2 Pläne auf 1 Blatt [Ca. 1:11 500] ; E 9°31'-E 9°35'/N 46°58'-N 46°53' Zürich, ZB, Kartensammlung , 16 Jh 08: 20",
+      "url": "https://swisscollections.ch/Record/991083435699705501?sid=268724540",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Zizers%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-1f9e0aca4eb7e999",
+      "locality": "zizers",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Zizers: Räuberleben",
+      "url": "https://archive.org/details/raeuberleben_2013",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Zizers%22%20OR%20description%3A%22Zizers%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-3c7cc28bacf2cf36",
+      "locality": "cazis",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Cazis: /de/Betrieb/Kulturarchiv--Bibliothek",
+      "url": "https://web.archive.org/web/20150915215853id_/http://www.cazis.ch:80/de/Betrieb/Kulturarchiv--Bibliothek",
+      "period": "Wayback CDX capture 2015",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.cazis.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-63eb4a3a1d27005e",
+      "locality": "cazis",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/",
+      "url": "https://web.archive.org/web/20220523090423id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/",
+      "period": "Wayback CDX capture 2022",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.cazis.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-ecdb7aef148ecb7b",
+      "locality": "cazis",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/Kulturarchiv/",
+      "url": "https://web.archive.org/web/20190722124232id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/",
+      "period": "Wayback CDX capture 2019",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.cazis.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-2d1a5ea2a962452e",
+      "locality": "cazis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Cazis: Bronzezeitliche Mahlsteine von Mutta/Fellers und Cresta/ Cazis (Kanton Graubünden )",
+      "url": "https://www.e-periodica.ch/view/jas-002/1944/35/143",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Cazis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f4bfef63f62639fc",
+      "locality": "cazis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Cazis: /view/jas-002/1944/35/144",
+      "url": "https://www.e-periodica.ch/view/jas-002/1944/35/144",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Cazis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-4002daa60a264128",
+      "locality": "cazis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Cazis: Ein neuer Lehrgang erweitert die Sozialberufe um den Gemeindeanimator : ein Mann, der animiert und vernetzt",
+      "url": "https://www.e-periodica.ch/view/cuv-008/2020/91/330",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Cazis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-bd4374452ebb3df8",
+      "locality": "cazis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Cazis: Das Dominikanerinnenkloster Cazis : Vorgeschichte des ältesten Klosters im Bündnerland (700-1647) : Professliste des Dominikanerinnenklosters (1647-1978) [Lea Blöchlinger] [1980] Cazis : Dominikanerinnenkloster Frauenfeld, Kantonsbibliothek Thurgau , CC 642",
+      "url": "https://swisscollections.ch/Record/KBTG572561?sid=268724541",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Cazis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-9d8fcaee1e65db05",
+      "locality": "cazis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Cazis: [Edelobstkulturen Cresta AG - Cazis] [Dokumentensammlung] 1924 Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 341",
+      "url": "https://swisscollections.ch/Record/991090694109705501?sid=268724541",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Cazis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a611d6f8240f3cbf",
+      "locality": "cazis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Cazis: [AVM - Abfallbewirtschaftungs-Verband Mittelbünden - Cazis] [Dokumentensammlung] 1999- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bz 78",
+      "url": "https://swisscollections.ch/Record/991115820959705501?sid=268724541",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Cazis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f134317c9939ebae",
+      "locality": "domleschg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domleschg: Beitrag zur Kenntnis der Schmetterlingsfauna des Domleschgs und Heinzenbergs, Kanton Graubünden , Schweiz (Lepidoptera)",
+      "url": "https://www.e-periodica.ch/view/enh-003/2006/56/9",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domleschg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5c2e94659b8df1c0",
+      "locality": "domleschg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domleschg: /view/enh-003/2006/56/10",
+      "url": "https://www.e-periodica.ch/view/enh-003/2006/56/10",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domleschg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5dc2b336306e6724",
+      "locality": "domleschg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domleschg: /view/enh-003/2006/56/432",
+      "url": "https://www.e-periodica.ch/view/enh-003/2006/56/432",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domleschg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b587666c5c2e6060",
+      "locality": "domleschg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domleschg: Sarganserland, Chur-Domleschg : Velokarte mit den offiziellen Routen \"Veloland Schweiz\" in Zusammenarb. mit: Verkehrs-Club der Schweiz VCS 2005 1 Karte 1:60 000 ; E 9°09'-E 9°38'/N 47°11'-N 46°39' ; winkeltreue, schiefachsige Zylinderprojektion Zürich, ZB, Kartensammlung , 16 Hb 88: 2: 13 Ed 2005",
+      "url": "https://swisscollections.ch/Record/991077991239705501?sid=268724542",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-bfe52ed3b9dd3c48",
+      "locality": "domleschg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domleschg: Sargans, Chur, Domleschg : Velokarte mit Mountain-Bike-Routen = carte cycliste avec routes VTT Hrsg.: Verkehrs-Club der Schweiz (VCS) 1995 1 Karte 1:60 000 ; E 9°09'-E 9°38'/N 47°11'-N 46°39' Zürich, ZB, Kartensammlung , 16 Hb 88: 2: 17 Ed 1995",
+      "url": "https://swisscollections.ch/Record/991014480699705501?sid=268724542",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-04d273cd43130e54",
+      "locality": "domleschg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domleschg: Thusis, Heinzenberg, Domleschg : Wanderkarte Kartogr. Bearbeitung: Orell Füssli Kartographie AG, Zürich ; Hrsg.: Tourismusforum Heinzenberg-Domleschg, in Zusammenarbeit mit BAW Bündner Wanderwege [2003] 1 Karte in 2 Teilen 1:25 000 ; E 9°18'-E 9°32'/N 46°51'-N 46°35' Zürich, ZB, Kartensammlung , 16 Jh 49: 54",
+      "url": "https://swisscollections.ch/Record/991110517109705501?sid=268724542",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-80ba133fe0aea31a",
+      "locality": "domleschg",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Domleschg: Manifestation Internationale Stop 5G - Episode1 Reportage Exclusif",
+      "url": "https://archive.org/details/youtube-UBwUdMWrokk",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Domleschg%22%20OR%20description%3A%22Domleschg%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -11616,8 +11915,23 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T16:56:51.868Z",
+      "leadsAdded": 7,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "no_candidates",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "leads_added",
+        "openalex": "no_local_matches"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "cazis",
@@ -11631,8 +11945,23 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T16:56:51.868Z",
+      "leadsAdded": 9,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "leads_added",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "no_results",
+        "openalex": "no_results"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "domleschg",
@@ -11646,8 +11975,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T16:56:51.868Z",
+      "leadsAdded": 7,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
+        "internet_archive": "leads_added",
+        "openalex": "no_local_matches"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
+      "openAlexCursor": "*",
+      "openAlexPages": 0
     },
     {
       "locality": "flasch",
@@ -11950,6 +12299,6 @@
       "leadsAdded": 0
     }
   ],
-  "discoveryCursorLocality": "untervaz",
-  "lastDiscoveryAt": "2026-12-02T16:53:33.168Z"
+  "discoveryCursorLocality": "domleschg",
+  "lastDiscoveryAt": "2026-12-02T16:56:51.868Z"
 }
