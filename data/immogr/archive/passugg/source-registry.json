@@ -2363,6 +2363,18 @@
       "lastCheckedAt": "2026-12-02T00:21:01.690Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1c1528b30728109d",
+      "localityId": "passugg",
+      "name": "A : Planarchiv (1942-1945)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170431406105501/HierarchyTree?recordID=991170431406105501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:22:06.175Z",
+      "lastCheckedAt": "2026-12-02T00:22:06.175Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
