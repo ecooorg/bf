@@ -34223,10 +34223,15 @@
       "title": "Français",
       "url": "https://www.e-periodica.ch/search?f:editor=Verein+f%C3%BCr+B%C3%BCndner+Kulturforschung&lang=fr&q=praden",
       "period": "Discovered as a linked public archive/document from Verein für Bündner Kulturforschung 45",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:38:56.878Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:38:56.878Z"
     },
     {
       "recordId": "src-99d9f8176e070fe9",
@@ -139273,7 +139278,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T03:38:44.973Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T03:38:56.878Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
