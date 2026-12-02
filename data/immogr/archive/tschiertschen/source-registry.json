@@ -3607,6 +3607,18 @@
       "lastCheckedAt": "2026-12-02T00:40:47.371Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e5639e3cfdc5a8bb",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1012, Ed. 1972 : Singen (1975)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991033374759705501/HierarchyTree?recordID=991033374759705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:41:25.472Z",
+      "lastCheckedAt": "2026-12-02T00:41:25.472Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
