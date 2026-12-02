@@ -13986,11 +13986,17 @@
       "title": "E-Periodica record for Untervaz: /view/bmb-002/2010/0/384",
       "url": "https://www.e-periodica.ch/view/bmb-002/2010/0/384",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-073f47c81ed01603",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T22:12:04.541Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-002/2010/0/384",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T22:12:04.541Z"
     },
     {
       "recordId": "src-928348547389fb12",
@@ -14044,8 +14050,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin-mulin",
-  "lastCollectionAt": "2026-12-02T22:11:58.451Z",
+  "collectionCursorLocality": "untervaz",
+  "lastCollectionAt": "2026-12-02T22:12:04.541Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
