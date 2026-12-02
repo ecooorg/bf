@@ -14295,6 +14295,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rodels%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-0bf805cfea153aab",
+      "locality": "rothenbrunnen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Rothenbrunnen: Totentafel",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/186",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rothenbrunnen%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-501ce73c6ddd5ae9",
+      "locality": "rothenbrunnen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Rothenbrunnen: /view/bjb-002/1985/27/187",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/187",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rothenbrunnen%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-fb2d3f659e3efa95",
+      "locality": "rothenbrunnen",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Rothenbrunnen: /view/bjb-002/1985/27/190",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/190",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rothenbrunnen%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-9768bbd9d2280075",
+      "locality": "rothenbrunnen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Rothenbrunnen: Bad Rothenbrunnen in Graubünden Christian Tarnuzzer 1897 Zürich : Orell Füssli Zürich, ZB, Weitere Sammlungen , DU 1690",
+      "url": "https://swisscollections.ch/Record/991053461359705501?sid=268741473",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rothenbrunnen%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-20cf4ae43dc47991",
+      "locality": "rothenbrunnen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Rothenbrunnen: Bad Rothenbrunnen in Graubünden von Christian Tarnuzzer 1897 Zürich : Orell Füssli Luzern, ZHB , Bro.28179.8",
+      "url": "https://swisscollections.ch/Record/991069672379705501?sid=268741473",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rothenbrunnen%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-bf18d9f95df04b88",
+      "locality": "rothenbrunnen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Rothenbrunnen: Hotel und Kurhaus Rothenbrunnen, Kanton Graubünden - Station der Rhätischen Bahn : Altberühmtes Mineralbad, 620 Meter über dem Meeresspiegel [18--?] Chur Basel, Universitätsbibliothek , UBH hw V 68:1 Basel, Universitätsbibliothek , UBH MHB B 179:6 ( In Sammelmappe \"Schweizer Heilbäder\" )",
+      "url": "https://swisscollections.ch/Record/991142724969705501?sid=268741473",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rothenbrunnen%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15686,11 +15764,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T20:35:54.423Z",
-      "leadsAdded": 18,
+      "lastProbedAt": "2026-12-02T23:13:41.896Z",
+      "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
@@ -15699,17 +15777,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:35:54.423Z"
@@ -15995,7 +16069,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "rodels",
-  "lastDiscoveryAt": "2026-12-02T23:09:52.203Z",
+  "discoveryCursorLocality": "rothenbrunnen",
+  "lastDiscoveryAt": "2026-12-02T23:13:41.896Z",
   "propertyProcessingCursorLocality": "untervaz"
 }
