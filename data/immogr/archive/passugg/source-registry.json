@@ -2387,6 +2387,18 @@
       "lastCheckedAt": "2026-12-02T00:22:57.275Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-dae67075d43de4bc",
+      "localityId": "passugg",
+      "name": "2 : Légendes avec symboles graphiques (1943)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522957205501/HierarchyTree?recordID=991170522957205501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:23:43.271Z",
+      "lastCheckedAt": "2026-12-02T00:23:43.271Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

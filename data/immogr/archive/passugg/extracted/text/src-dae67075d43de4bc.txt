@@ -1,0 +1,178 @@
+Légendes avec symboles graphiques 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Légendes avec symboles graphiq... 
+
+ Légendes avec symboles graphiques
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Légendes avec symboles graphiques / 1943-1943 
+
+ Mappe 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA PA 554 A 2 ( Band-Nr. 1 )
+
+ LEADER 
+ 00000npmaa2200000 c 4500 
+
+ 001 
+ 991170522957205501 
+
+ 005 
+ 20240904191945.0 
+
+ 008 
+ 170119m19431943xx und d 
+
+ 019 
+
+ |a  Exemplarspezifische Aufnahme, gesperrt für Veränderungen und das Anhängen von Signaturen. 
+ |5  HAN/11.11.2020/bmt 
+
+ 035 
+
+ |a  (HAN)000302452DSV05 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170522957205501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972438166505504 
+ |9  (41SLSP_UBS)9972438166505504 
+
+ 040 
+
+ |a  CH-001880-7 
+ |b  ger 
+ |e  HAN-Katalogisierungsregeln 
+
+ 046 
+
+ |a  m 
+ |c  1943 
+ |e  1943 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Légendes avec symboles graphiques 
+
+ 264 
+
+ 0 
+
+ |c  1943-1943 
+
+ 300 
+
+ |a  Mappe 
+
+ 336 
+
+ |b  xxx 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nz 
+ |2  rdacarrier 
+
+ 351 
+
+ |c  Dossier=File 
+
+ 490 
+ 1 
+
+ |a  Archiv Schweizerische Hotel-Treuhand-Gesellschaft. A, Planarchiv 
+ |v  2 
+
+ 506 
+
+ |a  Die Benutzungsbestimmungen richten sich nach dem Archivgesetz des Kantons Basel-Stadt. Für diese Unterlagen bestehen keine Schutzfristen mehr. 
+
+ 583 
+ 0 
+
+ |b  Verzeichnung=Description=Inventaire 
+ |c  19.01.2017 
+ |i  Automatisiert nach HAN-Import 
+
+ 583 
+ 0 
+
+ |b  Verzeichnung=Description=Inventaire 
+ |f  ISAD(G) / HAN Katalogisierungsregeln für Archivbestände 
+ |i  Detailliert 
+
+ 830 
+
+ 0 
+
+ |a  Archiv Schweizerische Hotel-Treuhand-Gesellschaft. A, Planarchiv 
+ |v  2 
+ |w  (HAN
