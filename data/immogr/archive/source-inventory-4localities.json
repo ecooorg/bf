@@ -10436,11 +10436,15 @@
       "title": "Swiss newspaper archive search: Valbella",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Valbella",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
-      "sourceType": "public_archive_search_query"
+      "sourceType": "public_archive_search_query",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T16:52:21.135Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-8f8727f0692f51a3",
@@ -10819,8 +10823,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "thusis",
-  "lastCollectionAt": "2026-12-02T16:52:12.742Z",
+  "collectionCursorLocality": "valbella",
+  "lastCollectionAt": "2026-12-02T16:52:21.135Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
