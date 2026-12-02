@@ -2255,6 +2255,18 @@
       "lastCheckedAt": "2026-12-02T01:01:39.077Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-786650552795f721",
+      "localityId": "chur",
+      "name": "Foto Gross",
+      "canonicalUrl": "https://foto-ch.ch/persons/detail/23203",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T01:02:22.382Z",
+      "lastCheckedAt": "2026-12-02T01:02:22.382Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
