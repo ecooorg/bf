@@ -25,30 +25,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-01ee25d98fc507cd",
-      "localityId": "rothenbrunnen",
-      "name": "SwissCollections record for Rothenbrunnen: Bad Rothenbrunnen in Graubünden Christian Tarnuzzer 1897 Zürich : Orell Füssli Zürich, ZB, Weitere Sammlungen , DU 1690",
-      "canonicalUrl": "https://swisscollections.ch/Record/991053461359705501?sid=268728070",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T18:19:23.284Z",
-      "lastCheckedAt": "2026-12-02T18:19:23.284Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-9132d347090f03dc",
-      "localityId": "rothenbrunnen",
-      "name": "SwissCollections record for Rothenbrunnen: Bad Rothenbrunnen in Graubünden von Christian Tarnuzzer 1897 Zürich : Orell Füssli Luzern, ZHB , Bro.28179.8",
-      "canonicalUrl": "https://swisscollections.ch/Record/991069672379705501?sid=268728070",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T18:19:45.186Z",
-      "lastCheckedAt": "2026-12-02T18:19:45.186Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-e0c267bb6e8304ad",
       "localityId": "rothenbrunnen",
       "name": "SwissCollections record for Rothenbrunnen: Hotel und Kurhaus Rothenbrunnen, Kanton Graubünden - Station der Rhätischen Bahn : Altberühmtes Mineralbad, 620 Meter über dem Meeresspiegel [18--?] Chur Basel, Universitätsbibliothek , UBH hw V 68:1 Basel, Universitätsbibliothek , UBH MHB B 179:6 ( In Sammelmappe \"Schweizer Heilbäder\" )",
@@ -57,30 +33,6 @@
       "sourceFamily": "swisscollections_bibliographic_discovery",
       "firstSeenAt": "2026-12-02T18:23:00.792Z",
       "lastCheckedAt": "2026-12-02T18:23:00.792Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-858d23b7fa83f942",
-      "localityId": "rothenbrunnen",
-      "name": "SwissCollections record for Rothenbrunnen: Bad Rothenbrunnen in Graubünden Christian Tarnuzzer 1897 Zürich : Orell Füssli Zürich, ZB, Weitere Sammlungen , DU 1690",
-      "canonicalUrl": "https://swisscollections.ch/Record/991053461359705501?sid=268734475",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T20:56:27.015Z",
-      "lastCheckedAt": "2026-12-02T20:56:27.015Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-84a0696dd5dacad2",
-      "localityId": "rothenbrunnen",
-      "name": "SwissCollections record for Rothenbrunnen: Bad Rothenbrunnen in Graubünden von Christian Tarnuzzer 1897 Zürich : Orell Füssli Luzern, ZHB , Bro.28179.8",
-      "canonicalUrl": "https://swisscollections.ch/Record/991069672379705501?sid=268734475",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T21:03:42.020Z",
-      "lastCheckedAt": "2026-12-02T21:03:42.020Z",
       "rightsStatus": "pending",
       "status": "captured_text"
     },

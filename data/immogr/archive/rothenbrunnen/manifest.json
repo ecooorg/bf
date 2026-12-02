@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-02T21:14:13.322Z",
+  "updatedAt": "2026-12-02T21:38:35.996Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -121,8 +121,8 @@
       "label": "SwissCollections bibliographic catalogue discovery",
       "priority": 2,
       "status": "not_started",
-      "sourceCount": 7,
-      "documentCount": 7
+      "sourceCount": 3,
+      "documentCount": 3
     },
     {
       "id": "openalex_discovery",
@@ -230,8 +230,8 @@
     }
   ],
   "totals": {
-    "sources": 8,
-    "documents": 8,
+    "sources": 4,
+    "documents": 4,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0
@@ -274,15 +274,41 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T17:32:39.470Z",
-    "documentsScanned": 1,
+    "lastProcessedAt": "2026-12-02T21:38:35.996Z",
+    "documentsScanned": 4,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
-    "removedJunkDocuments": 1,
+    "removedJunkDocuments": 4,
     "manualDocuments": 0,
-    "reviewRequired": 0
+    "reviewRequired": 0,
+    "documentExtraction": {
+      "doc-234b3513c4c5175e": {
+        "parserVersion": 6,
+        "textSha256": "7c531513675d87d66ab735b55164ad22a74d127cdb32989cb6fa6906aff4d20a",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T21:38:35.996Z"
+      },
+      "doc-3b626a070363b870": {
+        "parserVersion": 6,
+        "textSha256": "94db8fca20551133dd9b84bfc55fa31cf734d51263974803b657e0c86abd0583",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T21:38:35.996Z"
+      },
+      "doc-e0c267bb6e8304ad": {
+        "parserVersion": 6,
+        "textSha256": "94db8fca20551133dd9b84bfc55fa31cf734d51263974803b657e0c86abd0583",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T21:38:35.996Z"
+      },
+      "doc-ad33e5670252eb95": {
+        "parserVersion": 6,
+        "textSha256": "94db8fca20551133dd9b84bfc55fa31cf734d51263974803b657e0c86abd0583",
+        "candidateCount": 0,
+        "processedAt": "2026-12-02T21:38:35.996Z"
+      }
+    }
   },
   "yearCoverage": {
     "2006": {
