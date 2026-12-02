@@ -2447,6 +2447,18 @@
       "lastCheckedAt": "2026-12-02T00:27:08.972Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0411e9ccac92ac62",
+      "localityId": "passugg",
+      "name": "7 : Leere Erhebungsbögen (deutsch und französisch) (1943)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522956705501/HierarchyTree?recordID=991170522956705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:27:48.475Z",
+      "lastCheckedAt": "2026-12-02T00:27:48.475Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
