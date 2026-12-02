@@ -2891,6 +2891,18 @@
       "lastCheckedAt": "2026-12-02T00:56:30.972Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-93665de960858059",
+      "localityId": "passugg",
+      "name": "7",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-002&page=7",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T00:57:14.172Z",
+      "lastCheckedAt": "2026-12-02T00:57:14.172Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

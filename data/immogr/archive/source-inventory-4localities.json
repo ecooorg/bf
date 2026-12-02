@@ -16682,10 +16682,15 @@
       "title": "7",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-002&page=7",
       "period": "Discovered as a linked public archive/document from Hotel-Revue 276",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:57:14.172Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-002&page=7",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:57:14.172Z"
     },
     {
       "recordId": "src-70370f59eaf1a859",
@@ -73448,6 +73453,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991170522955505501/HierarchyTree?recordID=991170522955505501"
+    },
+    {
+      "recordId": "src-1dd00b5396fd1369",
+      "sourceId": "src-1dd00b5396fd1369",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&page=7&lang=de&f:journal=htr-002",
+      "period": "Discovered as a linked public archive/document from 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-002&page=7"
+    },
+    {
+      "recordId": "src-51dd2d0c67cc5c58",
+      "sourceId": "src-51dd2d0c67cc5c58",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&page=7&lang=fr&f:journal=htr-002",
+      "period": "Discovered as a linked public archive/document from 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-002&page=7"
+    },
+    {
+      "recordId": "src-0bb329b8c5bfdaae",
+      "sourceId": "src-0bb329b8c5bfdaae",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&page=7&lang=en&f:journal=htr-002",
+      "period": "Discovered as a linked public archive/document from 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-002&page=7"
+    },
+    {
+      "recordId": "src-c6204815c38ab574",
+      "sourceId": "src-c6204815c38ab574",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "11",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-002&page=11",
+      "period": "Discovered as a linked public archive/document from 7",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-002&page=7"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -73468,7 +73525,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T00:56:59.871Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T00:57:14.172Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
