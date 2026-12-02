@@ -2843,6 +2843,18 @@
       "lastCheckedAt": "2026-12-02T00:44:29.474Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6ebbe8533ac0663c",
+      "localityId": "praden",
+      "name": "Pro Tschiertschen-Praden Mitteilungen 18/2020",
+      "canonicalUrl": "https://pro-tschiertschen-praden.ch/wp-content/uploads/2020/06/2006_proTschP_mitteilungen_18.pdf",
+      "canonicalDomain": "pro-tschiertschen-praden.ch",
+      "sourceFamily": "local_associations_and_directories",
+      "firstSeenAt": "2026-12-02T00:45:10.472Z",
+      "lastCheckedAt": "2026-12-02T00:45:10.472Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
