@@ -1,0 +1,11 @@
+IIIF
+https://www.e-periodica.ch/iiif/htr-005:2018:0::56/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2018:0::57/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2018:0::58/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2018:0::59/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2018:0::60/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2018:0::61/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2018:0::62/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2018:0::63/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2018:0::64/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2018:0::65/canvas |  |  | 
