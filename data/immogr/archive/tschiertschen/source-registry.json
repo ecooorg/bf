@@ -3667,6 +3667,18 @@
       "lastCheckedAt": "2026-12-02T00:44:59.079Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-62bd4d9f5ed57269",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1012, Ed. 1998 : Singen (1998)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991034808529705501/HierarchyTree?recordID=991034808529705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:45:44.277Z",
+      "lastCheckedAt": "2026-12-02T00:45:44.277Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
