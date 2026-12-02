@@ -81381,10 +81381,15 @@
       "title": "File:The neume (IA neume1924newe).pdf | Public domain | Student yearbook.\n \n Subjects: New England Conservatory of Music--Students--Yearbooks",
       "url": "https://commons.wikimedia.org/wiki/File:The_neume_(IA_neume1924newe).pdf",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "Public domain",
-      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C"
+      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T05:25:08.478Z",
+      "lastError": "Invalid PDF structure.",
+      "nextAttemptAt": "2026-12-02T05:30:09.110Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-4374250ce3d89fff",
@@ -172548,7 +172553,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T05:24:52.775Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T05:25:08.478Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
