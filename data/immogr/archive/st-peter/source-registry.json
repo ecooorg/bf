@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-03b379d3c15c212d",
+      "localityId": "st-peter",
+      "name": "Internet Archive record for St. Peter: 100 journeys for the spirit : sacred, inspiring, mysterious, enlightening",
+      "canonicalUrl": "https://archive.org/details/100journeysforsp0000unse",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T17:22:17.966Z",
+      "lastCheckedAt": "2026-12-02T17:22:17.966Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }

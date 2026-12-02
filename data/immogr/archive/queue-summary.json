@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:22:12.563Z",
+  "generatedAt": "2026-12-02T17:22:17.966Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -6415,8 +6415,8 @@
     "st-peter": {
       "queue": {
         "total": 3,
-        "pending": 2,
-        "captured": 0,
+        "pending": 1,
+        "captured": 1,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -6433,8 +6433,8 @@
           "total": 1
         },
         "internet_archive_discovery": {
-          "pending": 2,
-          "captured": 0,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -6442,7 +6442,7 @@
           "total": 2
         }
       },
-      "documents": 0,
+      "documents": 1,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {
