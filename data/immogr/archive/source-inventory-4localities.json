@@ -15540,10 +15540,15 @@
       "title": "5 : Ägypten, Kairo: Shepheard's Hotel (1930-1940)",
       "url": "https://swisscollections.ch/Record/991170432973405501/HierarchyTree?recordID=991170432973405501",
       "period": "Discovered as a linked public archive/document from Passugg: Fontes Helvetia Ca. 1940-ca. 1960 Teilserie=Sub-series=Sous-série Basel, Schweiz. Wirtschaftsarchiv , SWA PA 601 HAS 001.1.397",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991170432940005501?sid=268670759"
+      "discoveredFrom": "https://swisscollections.ch/Record/991170432940005501?sid=268670759",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:38:31.273Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170432973405501/HierarchyTree?recordID=991170432973405501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:38:31.273Z"
     },
     {
       "recordId": "src-001a6b53549c4aa4",
@@ -69622,6 +69627,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991128060219705501/HierarchyTree?recordID=991128060219705501"
+    },
+    {
+      "recordId": "src-e85b6766b1bbff93",
+      "sourceId": "src-e85b6766b1bbff93",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Ägypten, Kairo: Shepheard&#039;s Ho...",
+      "url": "https://swisscollections.ch/Record/991170432973405501",
+      "period": "Discovered as a linked public archive/document from 5 : Ägypten, Kairo: Shepheard's Hotel (1930-1940)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170432973405501/HierarchyTree?recordID=991170432973405501"
+    },
+    {
+      "recordId": "src-e2aa5196ac80ce1a",
+      "sourceId": "src-e2aa5196ac80ce1a",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991170432973405501/https&",
+      "period": "Discovered as a linked public archive/document from 5 : Ägypten, Kairo: Shepheard's Hotel (1930-1940)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170432973405501/HierarchyTree?recordID=991170432973405501"
+    },
+    {
+      "recordId": "src-71bf7854ee8f7575",
+      "sourceId": "src-71bf7854ee8f7575",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991170432973405501/&",
+      "period": "Discovered as a linked public archive/document from 5 : Ägypten, Kairo: Shepheard's Hotel (1930-1940)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170432973405501/HierarchyTree?recordID=991170432973405501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -69642,7 +69686,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T00:38:22.273Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T00:38:31.273Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

@@ -2603,6 +2603,18 @@
       "lastCheckedAt": "2026-12-02T00:37:12.771Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-17d5862d60ae4163",
+      "localityId": "passugg",
+      "name": "5 : Ägypten, Kairo: Shepheard's Hotel (1930-1940)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432973405501/HierarchyTree?recordID=991170432973405501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:38:31.273Z",
+      "lastCheckedAt": "2026-12-02T00:38:31.273Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
