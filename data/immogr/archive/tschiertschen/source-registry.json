@@ -3691,6 +3691,18 @@
       "lastCheckedAt": "2026-12-02T00:47:06.871Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7ea0e832e354b0a7",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1012, Ed. 2009 : Singen (2009)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991000828719705501/HierarchyTree?recordID=991000828719705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:47:51.871Z",
+      "lastCheckedAt": "2026-12-02T00:47:51.871Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
