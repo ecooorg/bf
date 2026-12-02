@@ -36280,10 +36280,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/search?f:topic=social+sciences&lang=en&q=praden",
       "period": "Discovered as a linked public archive/document from Sozialwissenschaften 1’060",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:30:14.174Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:30:14.174Z"
     },
     {
       "recordId": "src-4959dfc0c364258d",
@@ -155559,7 +155564,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T04:28:47.580Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T04:30:14.174Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
