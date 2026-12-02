@@ -5075,6 +5075,18 @@
       "lastCheckedAt": "2026-12-02T03:24:35.478Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b96e9850a91106a4",
+      "localityId": "praden",
+      "name": "Zeige 20 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:editor=F.%20Pieth&expand=author",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:25:30.572Z",
+      "lastCheckedAt": "2026-12-02T03:25:30.572Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
