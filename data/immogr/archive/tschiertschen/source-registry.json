@@ -4183,6 +4183,18 @@
       "lastCheckedAt": "2026-12-02T01:18:07.273Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cfd59d20625565a6",
+      "localityId": "tschiertschen",
+      "name": "Geologische Karte der Schweiz",
+      "canonicalUrl": "https://swisscollections.ch/Record/991132775289705501/HierarchyTree?recordID=991132775289705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:18:52.471Z",
+      "lastCheckedAt": "2026-12-02T01:18:52.471Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -1,0 +1,186 @@
+Geologische Karte der Schweiz 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Geologische Karte der Schweiz 
+
+ Geologische Karte der Schweiz
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Geologische Karte der Schweiz / Geologische Kommission der Schweiz. Naturforschenden Gesellschaft - Basel , 1862- 
+
+ Karten : mehrfarbig ; versch. Formate 
+
+ Zürich, ZB, Kartensammlung , 
+
+ Zürich, ZB, Kartensammlung , Kart 4277 B 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991132775289705501 
+
+ 005 
+ 20240314003822.0 
+
+ 008 
+ 880218m18629999sz || | | ||ger|d 
+
+ 019 
+
+ |a  Übergeordnete Aufnahme = Niveau supérieur = Livello superiore 
+ |5  SLSP/2020 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.3931/e-rara-34749 
+ |2  doi 
+
+ 034 
+ 3 
+
+ |a  a 
+ |b  25000 
+ |b  100000 
+ |d  E0055700 
+ |e  E0103000 
+ |f  N0474800 
+ |g  N0454800 
+
+ 035 
+
+ |a  (swissbib)130484601-41slsp_network 
+
+ 035 
+
+ |a  130484601 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)000430625EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991132775289705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990004306250205508 
+ |9  (41SLSP_UZB)990004306250205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |d  CH-ZuSLS 
+
+ 041 
+ 0 
+
+ |a  ger 
+ |a  fre 
+ |a  ita 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Geologische Karte der Schweiz 
+ |p  Spezialkarten 
+ |c  Geologische Kommission der Schweiz. Naturforschenden Gesellschaft 
+
+ 246 
+ 1 
+ 3 
+
+ |a  Geologische Spezialkarte [Schweiz] 
+
+ 250 
+
+ |a  [Versch. Aufl.] 
+
+ 255 
+
+ |a  Versch. Massstäbe 
+ |c  E 5°57'-E 10°30'/N 47°48'-N 45°48' 
+
+ 264 
+
+ 1 
+
+ |a  Basel 
+ |b  C. Detloff 
+ |c  1862- 
+
+ 300 
+
+ |a  Karten 
+ |b  mehrfarbig 
+ |c  versch. Formate 
+ |e  Erläuterungen 
+
+ 500 
+
+ |a  Impressum wechsel
