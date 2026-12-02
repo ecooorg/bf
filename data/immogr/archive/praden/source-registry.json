@@ -4439,6 +4439,18 @@
       "lastCheckedAt": "2026-12-02T02:35:29.672Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bd0568fe2652caba",
+      "localityId": "praden",
+      "name": "Igl Ischi : organ della Romania (Societat de Students Romontschs) 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Maissen,%20Felici&f:journal=igi-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:36:18.274Z",
+      "lastCheckedAt": "2026-12-02T02:36:18.274Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
