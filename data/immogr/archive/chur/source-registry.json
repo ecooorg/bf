@@ -5507,6 +5507,18 @@
       "lastCheckedAt": "2026-12-02T07:26:24.570Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bf6a9c78daf7e8ee",
+      "localityId": "chur",
+      "name": "Verhandlungen der Schweizerischen Naturforschenden Gesellschaft = Actes de la Société Helvétique des Sciences Naturelles = Atti della Società Elvetica di Scienz",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=sng-005",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:27:27.467Z",
+      "lastCheckedAt": "2026-12-02T07:27:27.467Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
