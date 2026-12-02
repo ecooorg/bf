@@ -4883,6 +4883,18 @@
       "lastCheckedAt": "2026-12-02T05:48:37.106Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e1b9bbae0c67af9b",
+      "localityId": "chur",
+      "name": "Sonstiges 148",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Miscellaneous&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:56:36.507Z",
+      "lastCheckedAt": "2026-12-02T05:56:36.507Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
