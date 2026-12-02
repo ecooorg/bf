@@ -1,3 +1,7 @@
+## C132 — P132.15: catalogue room and area normalization (2026-12-02)
+- Parse both “4 rooms” and “rooms 4” catalogue layouts and handle Swiss m² notation when extracting floor area, preventing duplicate cards for separate units with repeated building names.
+- Synchronize package metadata to 132.15.
+
 ## C132 — P132.14: correct catalogue row parsing (2026-12-02)
 - Correct escaped newline, whitespace and Unicode-normalization patterns in the scheduled catalogue extractor. The first production pass completed safely but returned zero candidates because the row regex was over-escaped; this patch enables the intended numbered-entry extraction.
 - Synchronize package metadata to 132.14.
