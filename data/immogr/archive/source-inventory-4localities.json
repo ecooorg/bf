@@ -43593,10 +43593,15 @@
       "title": "Aus der Geschichte der Gemeinde Peist",
       "url": "https://www.e-periodica.ch/view/bmb-001/1946/0/274",
       "period": "Discovered as a linked public archive/document from 8",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=8"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=8",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:07:42.884Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-001/1946/0/274",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:07:42.884Z"
     },
     {
       "recordId": "src-b44659b8f25da9db",
@@ -206891,6 +206896,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&expand=author&page=6"
+    },
+    {
+      "recordId": "src-9e3753503cc6a922",
+      "sourceId": "src-9e3753503cc6a922",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1946:0/manifest",
+      "period": "Discovered as a linked public archive/document from Aus der Geschichte der Gemeinde Peist",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1946/0/274"
+    },
+    {
+      "recordId": "src-f259816efbbbe0bc",
+      "sourceId": "src-f259816efbbbe0bc",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1946:0::440/manifest",
+      "period": "Discovered as a linked public archive/document from Aus der Geschichte der Gemeinde Peist",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1946/0/274"
+    },
+    {
+      "recordId": "src-11dfcba15d2ac716",
+      "sourceId": "src-11dfcba15d2ac716",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1946:0::441/manifest",
+      "period": "Discovered as a linked public archive/document from Aus der Geschichte der Gemeinde Peist",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1946/0/274"
+    },
+    {
+      "recordId": "src-5b1bd4ea4f66ae99",
+      "sourceId": "src-5b1bd4ea4f66ae99",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1946:0::442/manifest",
+      "period": "Discovered as a linked public archive/document from Aus der Geschichte der Gemeinde Peist",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1946/0/274"
+    },
+    {
+      "recordId": "src-6ad9ce78e1290ac1",
+      "sourceId": "src-6ad9ce78e1290ac1",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-001:1946:0::443/manifest",
+      "period": "Discovered as a linked public archive/document from Aus der Geschichte der Gemeinde Peist",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1946/0/274"
+    },
+    {
+      "recordId": "src-6b86ff7883c2169e",
+      "sourceId": "src-6b86ff7883c2169e",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Artikel Briefe des Pfarrers Matthias Conradi an die Bündner Regierung 1821 bis 1826 Pieth, F.",
+      "url": "https://www.e-periodica.ch/view/bmb-001/1946/0/32",
+      "period": "Discovered as a linked public archive/document from Aus der Geschichte der Gemeinde Peist",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1946/0/274"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -206911,7 +206994,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T08:07:26.280Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T08:07:42.884Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
