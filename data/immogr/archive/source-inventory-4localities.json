@@ -9425,10 +9425,15 @@
       "title": "https://www.chur.ch/_docn/2012882/Churer_Fotografie_Tafeln.pdf",
       "url": "https://www.chur.ch/_docn/2012882/Churer_Fotografie_Tafeln.pdf",
       "period": "Discovered as a linked public archive/document from Mathis, Katarzyna: Anfänge der Churer Fotografie [Ausstellungstafeln, online] , Chur: Stadtarchiv, 2019 [Onlinezugriff Juni 2023]: https://www.chur.ch/_docn/201",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/literature/detail/26606"
+      "discoveredFrom": "https://foto-ch.ch/literature/detail/26606",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T11:16:54.570Z",
+      "lastError": "The operation was aborted due to timeout",
+      "nextAttemptAt": "2026-12-02T11:22:03.793Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-2009832deecafa00",
@@ -10294,7 +10299,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:15:37.595Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T11:16:54.570Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
