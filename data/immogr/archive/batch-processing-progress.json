@@ -40,9 +40,10 @@
     "mastrils",
     "parpan",
     "pratval",
-    "rodels"
+    "rodels",
+    "rothenbrunnen"
   ],
-  "currentLocality": "rothenbrunnen",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -424,8 +425,18 @@
       "processedLocalities": [
         "rodels"
       ]
+    },
+    {
+      "localityId": "rothenbrunnen",
+      "status": "completed",
+      "commitSha": "bbac8fb47aeea5eb683d4fe05660dbf2c14e1e14",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "rothenbrunnen"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:38:34.548Z"
+  "updatedAt": "2026-12-02T21:38:41.535Z"
 }
