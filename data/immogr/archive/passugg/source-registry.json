@@ -2399,6 +2399,18 @@
       "lastCheckedAt": "2026-12-02T00:23:43.271Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a6edede5a1948a81",
+      "localityId": "passugg",
+      "name": "3 : Einheitsschema für die Raumbezeichnung der Inventarisierungspläne (Beilage Nr. 7) (1943)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522957105501/HierarchyTree?recordID=991170522957105501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:24:24.373Z",
+      "lastCheckedAt": "2026-12-02T00:24:24.373Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
