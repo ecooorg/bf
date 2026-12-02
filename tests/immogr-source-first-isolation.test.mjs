@@ -32,6 +32,7 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
 
   assert.ok(ui.includes("fetch('/api/immogr/search'"));
   assert.ok(ui.includes("'Новый поиск'"));
+  assert.ok(ui.includes('Каталог жилых объектов'));
   assert.ok(ui.includes('immogr-archive-coverage'));
   assert.ok(ui.includes('immogr-archive-documents'));
   assert.match(ui, /<details data-testid="immogr-archive-documents"/);
