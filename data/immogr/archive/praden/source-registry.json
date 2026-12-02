@@ -2687,6 +2687,18 @@
       "lastCheckedAt": "2026-12-02T00:34:09.477Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-efc1a9ad751fa233",
+      "localityId": "praden",
+      "name": "Kodi Archive and Support File",
+      "canonicalUrl": "https://archive.org/details/kodi_archive",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:34:50.476Z",
+      "lastCheckedAt": "2026-12-02T00:34:50.476Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
