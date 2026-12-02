@@ -10699,11 +10699,17 @@
       "title": "OpenAlex scholarly record for Reichenau: Francia, Bd. 46 (2019)",
       "url": "https://openalex.org/W2969407141",
       "period": "Scholarly catalogue record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://api.openalex.org/works?search=Reichenau%20Graub%C3%BCnden%20Switzerland%20accommodation%20history&per-page=20&cursor=*",
-      "sourceType": "public_scholarly_catalogue_record"
+      "sourceType": "public_scholarly_catalogue_record",
+      "sourceId": "src-6998665b1dec1cff",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T16:57:07.465Z",
+      "finalUrl": "https://openalex.org/works/W2969407141",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T16:57:07.465Z"
     },
     {
       "recordId": "src-fef1c18ed5ef8cee",
@@ -11017,8 +11023,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "malix",
-  "lastCollectionAt": "2026-12-02T16:57:01.458Z",
+  "collectionCursorLocality": "reichenau",
+  "lastCollectionAt": "2026-12-02T16:57:07.465Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

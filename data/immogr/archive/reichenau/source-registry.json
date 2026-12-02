@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-6998665b1dec1cff",
+      "localityId": "reichenau",
+      "name": "OpenAlex scholarly record for Reichenau: Francia, Bd. 46 (2019)",
+      "canonicalUrl": "https://openalex.org/W2969407141",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-02T16:57:07.465Z",
+      "lastCheckedAt": "2026-12-02T16:57:07.465Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
