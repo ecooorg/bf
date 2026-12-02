@@ -2303,6 +2303,18 @@
       "lastCheckedAt": "2026-12-02T00:16:28.973Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9c94f8705a256392",
+      "localityId": "passugg",
+      "name": "Musikaufnahme (92&#039;983)",
+      "canonicalUrl": "https://swisscollections.ch/Search/Results?type=AllFields&filter[]=format_hierarchy_str_mv%3A0%2FMR%2F",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:17:09.780Z",
+      "lastCheckedAt": "2026-12-02T00:17:09.780Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

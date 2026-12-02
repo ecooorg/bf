@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:24:22.104Z",
-  "updatedAt": "2026-12-02T00:16:28.973Z",
+  "updatedAt": "2026-12-02T00:17:09.780Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -97,8 +97,8 @@
       "label": "swisscollections_bibliographic_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 27,
-      "documentCount": 27
+      "sourceCount": 28,
+      "documentCount": 28
     },
     {
       "id": "graubunden_open_data_discovery",
@@ -110,8 +110,8 @@
     }
   ],
   "totals": {
-    "sources": 192,
-    "documents": 191,
+    "sources": 193,
+    "documents": 192,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0
