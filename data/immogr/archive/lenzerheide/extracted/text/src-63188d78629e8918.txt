@@ -1,0 +1,706 @@
+Filisur 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Filisur 
+
+ Filisur
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Filisur / Wabern , 2011 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1216 Ed 2011 
+
+ Bern, UB Speichermagazin , BeM ZB AL 549 f : 1216:2011 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1216:2011 ( Plano )
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991065717589705501 
+
+ 005 
+ 20260706155134.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 201011s2011 sz | | ger d 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0093146 
+ |e  E0094545 
+ |f  N0464612 
+ |g  N0463927 
+
+ 035 
+
+ |a  (swissbib)212541277-41slsp_network 
+
+ 035 
+
+ |a  212541277 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)005669056DSV01 
+
+ 035 
+
+ |a  (NEBIS)006570103EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991065717589705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9956690560105504 
+ |9  (41SLSP_UBS)9956690560105504 
+
+ 035 
+
+ |a  (41SLSP_UBE)99116864829605511 
+ |9  (41SLSP_UBE)99116864829605511 
+
+ 035 
+
+ |a  (41SLSP_UZB)990065701030205508 
+ |9  (41SLSP_UZB)990065701030205508 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A198 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  gg 
+ |2  SzZuIDS BS/BE 
+
+ 082 
+ 0 
+ 4 
+
+ |a  912 
+ |2  22 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Filisur 
+
+ 250 
+
+ |a  Stand des Karteninhaltes: 2009, [Ausg.] 2011 
+
+ 255 
+
+ |a  1:25 000 
+ |b  winkeltreue schiefachsige Zylinderprojektion 
+ |c  E 9°31'46"-E 9°45'45"/N 46°46'12"-N 46°39'27" 
+
+ 264 
+
+ 1 
+
+ |a  Wabern 
+ |b  Bundesamt für Landestopografie swisstopo 
+ |c  2011 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  48 x 70 cm, gef. 19 x 13 cm 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 490 
+ 1 
+
+ |a  Landeskarte der Schweiz 1:25 000 
+ |v  Bl. 1216, Ed. 2011 
+
+ 500 
+
+ |a  Rückseite: Zeichenerklärung und kartenkundliche Angaben 
+
+ 595 
+
+ |d  760 000 
+ |e  777 500 
+ |f  182 000 
+ |g  170 000 
+
+ 650 
+
+ 7 
+
+ |a  ALVASCHEIN, ORT UND EHEMALIGER KREIS (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000039760 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  AROSER ROTHORN (PLESSURALPEN) 
+ |9  ger 
+ |0  (ETHUDK)000000561 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  BELFORT, EHEMALIGER KREIS (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000005168 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  BERGÜN FILISUR, ORT UND EHEMALIGER KREIS BERGÜN (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000005169 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  LENZERHEIDE-VALBELLA (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000066353 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  LENZERHORN (PLESSURALPEN) 
+ |9  ger 
+ |0  (ETHUDK)000000564 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  TOPOGRAPHISCHE KARTEN 
+ |9  ger 
+ |0  (ETHUDK)000036772 
+ |2  ethudk 
+
+ 651 
+
+ 7 
+
+ |a  Filisur (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Lenzerheide (Tal, Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 655 
+
+ 7 
+
+ |a  Karte 
+ |2  gnd-content 
+
+ 690 
+
+ |a  202 
+ |d  Schweiz: Kartographie, Vermessung 
+ |2  uzb-UJ 
+
+ 710 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |0  (DE-588)1084574-4 
+
+ 830 
+
+ 0 
+
+ |a  Landeskarte der Schweiz 1:25 000 
+ |v  1216/2011 
+ |w  (IDSBB)001020812DSV01 
+
+ 852 
+ 4 
+
+ |b  Z04 
+ |c  KL 
+ |j  4 Hb 98: 1: 1216 Ed 2011 
+ |9  (41SLSP_UZB)990065701030205508 
+
+ 852 
+ 4 
+
+ |b  B400 
+ |c  400F3 
+ |j  BeM ZB AL 549 f : 1216:2011 
+ |9  (41SLSP_UBE)99116864829605511 
+
+ 852 
+ 4 
+
+ |b  A100 
+ |c  100KS 
+ |j  UBH Kartenslg Schw A 45:1216:2011 
+ |9  (41SLSP_UBS)9956690560105504 
+
+ 900 
+
+ |a  IDSZ2zbzkar201108e 
+ |c  IDSZ2oehr 
+ |d  IDSZ2zbzswk201108c 
+ |e  IDSZ2oehr 
+
+ 900 
+
+ |a  IDSE5E57ANH-2011 
+
+ 900 
+
+ |a  IDSE5E43ANH-2011 
+
+ 900 
+
+ |a  IDSE5E08ANH-2011 
+
+ 949 
+
+ |c  KL 
+ |p  68 
+ |j  4 Hb 98: 1: 1216 Ed 2011 
+ |b  Z04 
+ |9  (41SLSP_UZB)990065701030205508 
+
+ 949 
+
+ |c  400F3 
+ |p  04 
+ |j  BeM ZB AL 549 f : 1216:2011 
+ |b  B400 
+ |9  (41SLSP_UBE)99116864829605511 
+
+ 949 
+
+ |c  100KS 
+ |z  Plano 
+ |p  12 
+ |j  UBH Kartenslg Schw A 45:1216:2011 
+ |b  A100 
+ |9  (41SLSP_UBS)9956690560105504 
+
+ 965 
+
+ |a  Topographische Karte [Formschlagwort Sondersammlungen] 
+ |2  uzb-ZK 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990065701030205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990065701030205508 
+ |9  (41SLSP_UZB)990065701030205508 
+
+ 986 
+
+ |a  (41SLSP_UBE)99116864829605511 
+ |9  (41SLSP_UBE)99116864829605511 
+
+ 986 
+
+ |a  (41SLSP_UBS)9956690560105504 
+ |9  (41SLSP_UBS)9956690560105504 
+
+ 990 
+
+ |a  ZB912 
+ |2  Z01 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990065701030205508 
+
+ 990 
+
+ |a  159 
+ |2  E01-20111010 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990065701030205508 
+
+ 990 
+
+ |a  E57900 
+ |2  20110922 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990065701030205508 
+
+ 990 
+
+ |a  E07-20111003 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990065701030205508 
+
+ 990 
+
+ |a  E43-20110923 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990065701030205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Hierarchie / Kontext (aufklappbar) 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1216 Ed 2011 
+
+ Bern, UB Speichermagazin , BeM ZB AL 549 f : 1216:2011 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1216:2011 ( Plano )
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Karte ; Gedruckte Karte 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Filisur 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Wabern , Bundesamt für Landestopografie swisstopo , 2011 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Auflage / Ausgabenvermerk /Entstehungsstufe: 
+
+ Stand des Karteninhaltes: 2009, [Ausg.] 2011 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Kartendaten und Karteninformationen: 
+
+ 1:25 000 ; winkeltreue schiefachsige Zylinderprojektion ; E 9°31&#039;46"-E 9°45&#039;45"/N 46°46&#039;12"-N 46°39&#039;27" 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Serie: 
+
+ Landeskarte der Schweiz 1:25 000 ; Bl. 1216, Ed. 2011 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Körperschaft: 
+
+ Schweiz , Bundesamt für Landestopografie GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ Wabern 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Sachbegriff: 
+
+ ALVASCHEIN, ORT UND EHEMALIGER KREIS (KANTON GRAUBÜNDEN) 
+
+ AROSER ROTHORN (PLESSURALPEN) 
+
+ BELFORT, EHEMALIGER KREIS (KANTON GRAUBÜNDEN) 
+
+ BERGÜN FILISUR, ORT UND EHEMALIGER KREIS BERGÜN (KANTON GRAUBÜNDEN) 
+
+ LENZERHEIDE-VALBELLA (KANTON GRAUBÜNDEN) 
+
+ LENZERHORN (PLESSURALPEN) 
+
+ TOPOGRAPHISCHE KARTEN 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Filisur (Graubünden, Schweiz) 
+
+ Lenzerheide (Tal, Graubünden, Schweiz) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Karte 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Topographische Karte [Formschlagwort Sondersammlungen] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Hierarchie / Kontext (aufklappbar)
+
+ Alle Felder 
+ Titel 
+
+ Ihre Suche erzielte keine Treffer.
+
+ Ihr Suche ergab zu viele Treffer, um die gesamte Hierarchie anzeigen zu können. Es werden nur the ersten 100 Treffer angezeigt.
+
+ Wird geladen …
+
+ Wird geladen...
+
+ Gesamte Hierarchie anzeigen 
+
+ Hierarchie zuklappen 
+
+ Anmerkungen
+
+ Allgemeine Anmerkung: 
+
+ Rückseite: Zeichenerklärung und kartenkundliche Angaben 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991065717589705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)212541277-41slsp_network 
+
+ 212541277 
+
+ (IDSBB)005669056DSV01 
+
+ (NEBIS)006570103EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991065717589705501 
+
+ (41SLSP_UBS)9956690560105504 
+
+ (41SLSP_UBE)99116864829605511 
+
+ (41SLSP_UZB)990065701030205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Hierarchie / Kontext (aufklappbar) 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

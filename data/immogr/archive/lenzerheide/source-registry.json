@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-02T20:12:48.017Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-63188d78629e8918",
+      "localityId": "lenzerheide",
+      "name": "SwissCollections record for Lenzerheide: Filisur 2011 1 Karte 1:25 000 ; E 9°31'46\"-E 9°45'45\"/N 46°46'12\"-N 46°39'27\" ; winkeltreue schiefachsige Zylinderprojektion Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1216 Ed 2011 Bern, UB Speichermagazin , BeM ZB AL 549 f : 1216:2011 Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1216:2011 ( Plano )",
+      "canonicalUrl": "https://swisscollections.ch/Record/991065717589705501?sid=268740285",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T22:45:11.348Z",
+      "lastCheckedAt": "2026-12-02T22:45:11.348Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

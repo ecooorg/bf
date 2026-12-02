@@ -14190,82 +14190,23 @@
       "sourceType": "public_catalogue_record"
     },
     {
-      "recordId": "src-87216f2c83c98d72",
-      "locality": "lenzerheide",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Lenzerheide: Kulturgeographischer Strukturwandel auf der Lenzerheide : Gemeinde Vaz/Obervaz im Kanton Graubünden",
-      "url": "https://www.e-periodica.ch/view/ghl-003/1967/22/357",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Lenzerheide%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-799bacbb8a2e658b",
-      "locality": "lenzerheide",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Lenzerheide: /view/ghl-003/1967/22/359",
-      "url": "https://www.e-periodica.ch/view/ghl-003/1967/22/359",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Lenzerheide%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-77aaef31ac9606e8",
-      "locality": "lenzerheide",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Lenzerheide: /view/ghl-003/1967/22/360",
-      "url": "https://www.e-periodica.ch/view/ghl-003/1967/22/360",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Lenzerheide%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-e52e1be46942fb6f",
-      "locality": "lenzerheide",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Lenzerheide: Filisur 1999 1 Karte 1:25 000 ; E 9°31'46\"-E 9°45'45\"/N 46°46'12\"-N 46°39'27\" ; winkeltreue schiefachsige Zylinderprojektion Bern, UB Speichermagazin , BeM ZB AL 549 f : 1216:1999 Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1216 Ed 1999 Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1216:1999",
-      "url": "https://swisscollections.ch/Record/991049920829705501?sid=268740285",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Lenzerheide%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-158feefade44ee03",
-      "locality": "lenzerheide",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Lenzerheide: Filisur 1993 1 Karte 1:25 000 ; E 9°31'46\"-E 9°45'45\"/N 46°46'12\"-N 46°39'27\" ; winkeltreue schiefachsige Zylinderprojektion Bern, UB Speichermagazin , BeM ZB AL 549 f : 1216:1991 Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1216 Ed 1991",
-      "url": "https://swisscollections.ch/Record/991105758479705501?sid=268740285",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Lenzerheide%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-63188d78629e8918",
       "locality": "lenzerheide",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Lenzerheide: Filisur 2011 1 Karte 1:25 000 ; E 9°31'46\"-E 9°45'45\"/N 46°46'12\"-N 46°39'27\" ; winkeltreue schiefachsige Zylinderprojektion Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1216 Ed 2011 Bern, UB Speichermagazin , BeM ZB AL 549 f : 1216:2011 Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1216:2011 ( Plano )",
       "url": "https://swisscollections.ch/Record/991065717589705501?sid=268740285",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Lenzerheide%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-63188d78629e8918",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T22:45:11.348Z",
+      "finalUrl": "https://swisscollections.ch/Record/991065717589705501?sid=268740285",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T22:45:11.348Z"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14293,8 +14234,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "laax",
-  "lastCollectionAt": "2026-12-02T22:39:28.547Z",
+  "collectionCursorLocality": "lenzerheide",
+  "lastCollectionAt": "2026-12-02T22:45:11.348Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
