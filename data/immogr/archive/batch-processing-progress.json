@@ -36,7 +36,7 @@
     "laax",
     "lenzerheide"
   ],
-  "currentLocality": null,
+  "currentLocality": "maienfeld",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -359,5 +359,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:37:09.408Z"
+  "updatedAt": "2026-12-02T21:37:10.953Z"
 }
