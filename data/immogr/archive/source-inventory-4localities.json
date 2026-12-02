@@ -46827,10 +46827,15 @@
       "title": "2",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001&page=2",
       "period": "Discovered as a linked public archive/document from Schweizerisches Handelsamtsblatt = Feuille officielle suisse du commerce = Foglio ufficiale svizzero di commercio 284",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:27:10.929Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001&page=2",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:27:10.929Z"
     },
     {
       "recordId": "src-22a8b0f23e82c36a",
@@ -222636,6 +222641,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Group&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom"
+    },
+    {
+      "recordId": "src-02f452ed3bbf510b",
+      "sourceId": "src-02f452ed3bbf510b",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&page=2&lang=de&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001&page=2"
+    },
+    {
+      "recordId": "src-58c436c259c5d0ba",
+      "sourceId": "src-58c436c259c5d0ba",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&page=2&lang=fr&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001&page=2"
+    },
+    {
+      "recordId": "src-9d5f6c53a4871993",
+      "sourceId": "src-9d5f6c53a4871993",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&page=2&lang=en&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001&page=2"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -222656,7 +222700,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T09:26:52.426Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T09:27:10.929Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
