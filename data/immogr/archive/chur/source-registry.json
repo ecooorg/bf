@@ -2819,6 +2819,18 @@
       "lastCheckedAt": "2026-12-02T01:58:07.081Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-78d2e89097db0fa6",
+      "localityId": "chur",
+      "name": "Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun 2’309",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Group&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:58:53.571Z",
+      "lastCheckedAt": "2026-12-02T01:58:53.571Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
