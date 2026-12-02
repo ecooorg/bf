@@ -7391,6 +7391,18 @@
       "lastCheckedAt": "2026-12-02T08:19:29.789Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7b49ddbad69227b6",
+      "localityId": "passugg",
+      "name": "Minaria Helvetica : Zeitschrift der Schweizerischen Gesellschaft für historische Bergbauforschung = bulletin de la Société suisse des mines = bollettino della S",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/min-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:20:35.791Z",
+      "lastCheckedAt": "2026-12-02T08:20:35.791Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

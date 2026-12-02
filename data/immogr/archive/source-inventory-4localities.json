@@ -29327,10 +29327,15 @@
       "title": "Minaria Helvetica : Zeitschrift der Schweizerischen Gesellschaft für historische Bergbauforschung = bulletin de la Société suisse des mines = bollettino della S",
       "url": "https://www.e-periodica.ch/journals/min-001",
       "period": "Discovered as a linked public archive/document from Français",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=fr"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=fr",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:20:35.791Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/min-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:20:35.791Z"
     },
     {
       "recordId": "src-e4c9957f9950d0e0",
@@ -209475,6 +209480,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/view/bmb-001/1951/0/49"
+    },
+    {
+      "recordId": "src-80d15c6cf82bd4f9",
+      "sourceId": "src-80d15c6cf82bd4f9",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/min-001?lang=de",
+      "period": "Discovered as a linked public archive/document from Minaria Helvetica : Zeitschrift der Schweizerischen Gesellschaft für historische Bergbauforschung = bulletin de la Société suisse des mines = bollettino della S",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/min-001"
+    },
+    {
+      "recordId": "src-3b75b2b0fe8429c1",
+      "sourceId": "src-3b75b2b0fe8429c1",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/min-001?lang=fr",
+      "period": "Discovered as a linked public archive/document from Minaria Helvetica : Zeitschrift der Schweizerischen Gesellschaft für historische Bergbauforschung = bulletin de la Société suisse des mines = bollettino della S",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/min-001"
+    },
+    {
+      "recordId": "src-a2770d3d28ac2185",
+      "sourceId": "src-a2770d3d28ac2185",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/min-001?lang=en",
+      "period": "Discovered as a linked public archive/document from Minaria Helvetica : Zeitschrift der Schweizerischen Gesellschaft für historische Bergbauforschung = bulletin de la Société suisse des mines = bollettino della S",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/min-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -209495,7 +209539,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:20:19.389Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:20:35.791Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
