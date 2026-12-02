@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:24:22.104Z",
-  "updatedAt": "2026-12-02T09:53:06.613Z",
+  "updatedAt": "2026-12-02T09:59:36.790Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -114,7 +114,7 @@
     "documents": 679,
     "pages": 0,
     "entries": 0,
-    "propertyRecords": 5
+    "propertyRecords": 0
   },
   "completeness": {
     "assessedAt": null,
@@ -129,18 +129,20 @@
       "common_crawl"
     ],
     "notes": [
-      "Automated source-only collection is in progress; property extraction is disabled."
+      "Property-candidate extraction is enabled for dated residential accommodation entries. Candidates remain needs_review until locality and independent-unit evidence is verified.",
+      "Five false-locality candidates generated from the Rätisches Museum JB24 report were removed: the cited catalogue entries identify Malix, not Passugg. The report is no longer routed by issue number alone."
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T09:53:06.613Z",
-    "documentsScanned": 680,
-    "extractedCandidates": 5,
-    "newCards": 5,
+    "lastProcessedAt": "2026-12-02T09:59:36.781Z",
+    "documentsScanned": 679,
+    "extractedCandidates": 0,
+    "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
     "removedJunkDocuments": 0,
-    "manualDocuments": 1,
-    "reviewRequired": 5
+    "manualDocuments": 0,
+    "reviewRequired": 0,
+    "removedWrongLocalityManualCandidates": 5
   }
 }
