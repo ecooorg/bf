@@ -515,9 +515,13 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     const docs:any[]=[];const removedDocs:any[]=[];const extractedTextByDocumentId=new Map<string,string>();
     for(const doc of storedDocs){
       let extractedText=String(doc.extractedText||'');
-      if(!extractedText&&doc.textPath)extractedText=await readExistingBlobFromTree(entries,String(doc.textPath)).catch(()=> '');
+      const metadataEvidence=[doc.title,doc.publisherTitle,archiveUrlEvidence(doc.url||doc.sourceUrl),doc.period,doc.sourcePeriod,doc.publishedAt].filter(Boolean).join(' ');
+      const metadataAlreadyRejects=isArchiveJunkTitle(String(doc.title||''))||isArchiveJunkTitle(String(doc.publisherTitle||''))||isArchiveSearchListingUrl(doc.url||doc.sourceUrl)||isOutsideArchivePeriod(locality.id,metadataEvidence);
+      if(!metadataAlreadyRejects&&!hasLocalitySignal(locality.id,metadataEvidence)&&!extractedText&&doc.textPath){
+        extractedText=await readExistingBlobFromTree(entries,String(doc.textPath)).catch(()=> '');
+      }
       if(isArchiveJunkDocument({...doc,extractedText},locality.id))removedDocs.push(doc);
-      else {docs.push(doc);extractedTextByDocumentId.set(String(doc.documentId||''),extractedText);}
+      else {docs.push(doc);if(extractedText)extractedTextByDocumentId.set(String(doc.documentId||''),extractedText);}
     }
     const manualDocs=await readManualUploadDocuments(locality.id);
     const allDocs=[...docs,...manualDocs];
