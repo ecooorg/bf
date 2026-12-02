@@ -11885,11 +11885,17 @@
       "title": "SwissCollections record for Landquart: Geschäftsbericht Rückversicherungs-Verband der Oeffentlichen Krankenkassen RVG Landquart : Rückversicherungsverband der Oeffentlichen Krankenkassen Basel, Schweiz. Wirtschaftsarchiv , SWA Bv K 35 ( Bei der Bestellung den gesuchten Band/Jahrgang als 'Anmerkung' erfassen )",
       "url": "https://swisscollections.ch/Record/991093818379705501?sid=268727129",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Landquart%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-fb59425bc6327097",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:43:35.446Z",
+      "finalUrl": "https://swisscollections.ch/Record/991093818379705501?sid=268727129",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:43:35.446Z"
     },
     {
       "recordId": "src-13f8e3dfb18b664f",
@@ -11995,8 +12001,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "haldenstein",
-  "lastCollectionAt": "2026-12-02T17:43:30.547Z",
+  "collectionCursorLocality": "landquart",
+  "lastCollectionAt": "2026-12-02T17:43:35.446Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
