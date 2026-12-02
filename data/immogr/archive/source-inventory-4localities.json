@@ -13837,14 +13837,10 @@
       "title": "Digitalisat in e-manuscripta",
       "url": "https://swisscollections.ch/Record/http&",
       "period": "Discovered as a linked public archive/document from SwissCollections record for Haldenstein: Haldenstein [anonym] ; [nach Bullinger] 1757 / 1790 1 Zeichnung Zürich, ZB, Graphische Sammlung , STF Bullinger, Johann Balthasar XVII, 136",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991093657799705501?sid=268736636",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-02T21:37:47.942Z",
-      "lastError": "SOURCE_HTTP_404",
-      "failureClass": "access_restricted_or_not_found"
+      "discoveredFrom": "https://swisscollections.ch/Record/991093657799705501?sid=268736636"
     },
     {
       "recordId": "src-d079ed24947d60c1",
@@ -13858,38 +13854,6 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991093657799705501?sid=268736636"
-    },
-    {
-      "recordId": "src-f87fc03311962e0b",
-      "locality": "maladers",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Maladers: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:12 500] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 26",
-      "url": "https://swisscollections.ch/Record/991057426449705501?sid=268737304",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record",
-      "sourceId": "src-f87fc03311962e0b",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-02T21:37:42.151Z",
-      "finalUrl": "https://swisscollections.ch/Record/991057426449705501?sid=268737304",
-      "captureReason": null,
-      "capturedAt": "2026-12-02T21:37:42.151Z"
-    },
-    {
-      "recordId": "src-c13882752a0b1176",
-      "locality": "maladers",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Maladers: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:12 500 ; E 9°24'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 44",
-      "url": "https://swisscollections.ch/Record/991116601799705501?sid=268737304",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13918,7 +13882,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "haldenstein",
-  "lastCollectionAt": "2026-12-02T21:37:47.942Z",
+  "lastCollectionAt": "2026-12-02T21:31:03.342Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
@@ -14261,11 +14225,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T21:37:32.331Z",
-      "leadsAdded": 24,
+      "lastProbedAt": "2026-12-02T18:59:36.916Z",
+      "leadsAdded": 18,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "cooldown_24h",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
@@ -14274,13 +14238,17 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:59:36.916Z"
@@ -15682,7 +15650,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "maladers",
-  "lastDiscoveryAt": "2026-12-02T21:37:32.331Z",
+  "discoveryCursorLocality": "landquart",
+  "lastDiscoveryAt": "2026-12-02T21:30:38.252Z",
   "propertyProcessingCursorLocality": "maladers"
 }
