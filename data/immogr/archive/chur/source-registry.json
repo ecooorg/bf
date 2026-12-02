@@ -4451,6 +4451,18 @@
       "lastCheckedAt": "2026-12-02T04:14:05.072Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-89e8b8225ae695b8",
+      "localityId": "chur",
+      "name": "1 : Vorstand (1986-2007)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522817805501/HierarchyTree?recordID=991170522817805501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T04:18:41.377Z",
+      "lastCheckedAt": "2026-12-02T04:18:41.377Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
