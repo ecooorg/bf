@@ -79456,10 +79456,15 @@
       "title": "Bestand Foto Gross Stadtarchiv Stein am Rhein 1920-1990",
       "url": "https://foto-ch.ch/fonds/detail/3577",
       "period": "Discovered as a linked public archive/document from Foto Gross",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203"
+      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:50:33.186Z",
+      "finalUrl": "https://foto-ch.ch/fonds/detail/3577",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:50:33.186Z"
     },
     {
       "recordId": "src-bc090049f8638b24",
@@ -164272,6 +164277,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-001&expand=topic"
+    },
+    {
+      "recordId": "src-0178401bb31fd4ed",
+      "sourceId": "src-0178401bb31fd4ed",
+      "locality": "chur",
+      "family": "historical_photo_catalogue",
+      "title": "Stadtarchiv Stein am Rhein",
+      "url": "https://foto-ch.ch/organisations/detail/275",
+      "period": "Discovered as a linked public archive/document from Bestand Foto Gross Stadtarchiv Stein am Rhein 1920-1990",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://foto-ch.ch/fonds/detail/3577"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -164292,7 +164310,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T04:50:18.673Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T04:50:33.186Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

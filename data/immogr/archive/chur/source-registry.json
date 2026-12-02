@@ -4655,6 +4655,18 @@
       "lastCheckedAt": "2026-12-02T04:49:36.683Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f07e09bc45840d6b",
+      "localityId": "chur",
+      "name": "Bestand Foto Gross Stadtarchiv Stein am Rhein 1920-1990",
+      "canonicalUrl": "https://foto-ch.ch/fonds/detail/3577",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T04:50:33.186Z",
+      "lastCheckedAt": "2026-12-02T04:50:33.186Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
