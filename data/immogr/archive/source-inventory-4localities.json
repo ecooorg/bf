@@ -127800,10 +127800,14 @@
       "title": "Bestellen in swisscovery",
       "url": "https://swisscollections.ch/Record/991053454039705501/https&",
       "period": "Discovered as a linked public archive/document from 1899 : Ordnungen und Bräuche eines Ehrs. Handwerks der Tischmacheren in der Stadt Chur (1899)",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991053454039705501/HierarchyTree?recordID=991053454039705501"
+      "discoveredFrom": "https://swisscollections.ch/Record/991053454039705501/HierarchyTree?recordID=991053454039705501",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T11:10:40.626Z",
+      "lastError": "SOURCE_HTTP_404",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-c46401229e2ba811",
@@ -168959,7 +168963,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:10:21.823Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T11:10:40.626Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

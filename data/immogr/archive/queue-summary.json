@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T11:10:21.823Z",
+  "generatedAt": "2026-12-02T11:10:40.626Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1066,10 +1066,10 @@
     "chur": {
       "queue": {
         "total": 2743,
-        "pending": 8,
+        "pending": 7,
         "captured": 210,
         "metadata_only": 14,
-        "manual_review": 2511,
+        "manual_review": 2512,
         "error": 0,
         "other": 0
       },
@@ -1264,10 +1264,10 @@
           "total": 34
         },
         "historical_local_history": {
-          "pending": 2,
+          "pending": 1,
           "captured": 5,
           "metadata_only": 0,
-          "manual_review": 4,
+          "manual_review": 5,
           "error": 0,
           "other": 0,
           "total": 11
