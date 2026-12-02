@@ -12954,19 +12954,6 @@
       "finalUrl": "https://swisscollections.ch/Record/991060264509705501?sid=268731586",
       "captureReason": null,
       "capturedAt": "2026-12-02T19:30:33.496Z"
-    },
-    {
-      "recordId": "src-d079ed24947d60c1",
-      "sourceId": "src-d079ed24947d60c1",
-      "locality": "trin-digg",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "Über swisscollections",
-      "url": "https://swisscollections.ch/About",
-      "period": "Discovered as a linked public archive/document from SwissCollections record for Trin Digg: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991060264509705501?sid=268731586"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12995,7 +12982,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "trin-digg",
-  "lastCollectionAt": "2026-12-02T19:30:33.496Z",
+  "lastCollectionAt": "2026-12-02T19:30:39.597Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
