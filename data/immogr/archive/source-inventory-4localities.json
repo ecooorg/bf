@@ -9941,10 +9941,15 @@
       "title": "IIIF",
       "url": "https://www.e-periodica.ch/iiif/son-006:2014:108::334/manifest",
       "period": "Discovered as a linked public archive/document from engagierte Wirken zugunsten der Genossenschaft Fontana Passugg und das erfolgreiche Erreichen der neuen... Passugg erscheinende Chronik wenn möglich mit Spenden",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/view/son-006/2014/108/157"
+      "discoveredFrom": "https://www.e-periodica.ch/view/son-006/2014/108/157",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:37:46.308Z",
+      "finalUrl": "https://www.e-periodica.ch/iiif/son-006:2014:108::334/manifest",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:37:46.308Z"
     },
     {
       "recordId": "src-8ac400ad67ff4350",
@@ -10553,6 +10558,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:37:35.815Z",
+  "lastCollectionAt": "2026-12-02T11:37:46.308Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
