@@ -15265,10 +15265,15 @@
       "title": "Chur [Johann Rudolf Rahn] Rahn, Johann Rudolf 1860 / 1910 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn La, 39",
       "url": "https://swisscollections.ch/Record/991121922049705501?sid=268671766",
       "period": "Discovered as a linked public archive/document from Swisscollections national library/archive catalogue search: Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur&type=AllFields&limit=50"
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur&type=AllFields&limit=50",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:42:45.273Z",
+      "finalUrl": "https://swisscollections.ch/Record/991121922049705501?sid=268671766",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:42:45.273Z"
     },
     {
       "recordId": "src-9d02721c422faaa0",
@@ -70322,7 +70327,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:42:35.178Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:42:45.273Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

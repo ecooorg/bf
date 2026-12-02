@@ -1,0 +1,196 @@
+Chur 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Chur 
+
+ Chur
+
+ Rahn, Johann Rudolf 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: graphik@zb.uzh.ch 
+
+ Kurzformat 
+
+ Chur / [Johann Rudolf Rahn] - [Schweiz] , [zwischen 1860 und 1910] 
+
+ 1 Zeichnung : Bleistift ; 20,4 x 12,9 cm - Papier 
+
+ Zürich, ZB, Graphische Sammlung , Rahn La, 39 
+
+ LEADER 
+ 00000nkm a2200000 c 4500 
+
+ 001 
+ 991121922049705501 
+
+ 005 
+ 20201126052040.0 
+
+ 007 
+ cr ||||||||||| 
+
+ 007 
+ kd ||| 
+
+ 008 
+ 160112q18601910sz ||| | i|zxx d 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.7891/e-manuscripta-45908 
+ |2  doi 
+
+ 035 
+
+ |a  (swissbib)20256830X-41slsp_network 
+
+ 035 
+
+ |a  20256830X 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)010648126EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991121922049705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990106481260205508 
+ |9  (41SLSP_UZB)990106481260205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |b  ger 
+ |e  rda 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Rahn, Johann Rudolf 
+ |d  1841-1912 
+ |0  (DE-588)118833561 
+ |e  Künstler 
+ |4  art 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Chur 
+ |c  [Johann Rudolf Rahn] 
+
+ 264 
+
+ 0 
+
+ |a  [Schweiz] 
+ |c  [zwischen 1860 und 1910] 
+
+ 300 
+
+ |a  1 Zeichnung 
+ |b  Bleistift 
+ |c  20,4 x 12,9 cm 
+
+ 336 
+
+ |b  sti 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 337 
+
+ |b  c 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 338 
+
+ |b  cr 
+ |2  rdacarrier 
+
+ 340 
+
+ |a  Papier 
+
+ 500 
+
+ |a  Zeichnung gehört zu einem Konvolut von 287 Zeichnungen, das aus dem Nachlass Johann Rudolf Rahns stammt und von Friedrich O. Pestalozzi 1929-1931 nicht katalogisiert wurde 
+
+ 561 
+
+ |a  Aus dem Nachlass Johann Rudolf Rahn 
+ |5  Exemplar de
