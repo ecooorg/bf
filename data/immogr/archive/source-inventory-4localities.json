@@ -14378,6 +14378,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Scharans%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-858a453787bcb946",
+      "locality": "sils-im-domleschg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Sils im Domleschg: Erinnerungen an Fürstenau",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/29",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Sils%20im%20Domleschg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d6baf2c928be7613",
+      "locality": "sils-im-domleschg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Sils im Domleschg: /view/bjb-002/1989/31/30",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/30",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Sils%20im%20Domleschg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-806ae8e0cebf0867",
+      "locality": "sils-im-domleschg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Sils im Domleschg: /view/bjb-002/1989/31/31",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1989/31/31",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Sils%20im%20Domleschg%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2c0587dc9603c664",
+      "locality": "sils-im-domleschg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Sils im Domleschg: Sils-Domleschg Ehrenfels R Rahn 1891 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 54",
+      "url": "https://swisscollections.ch/Record/991154508359705501?sid=268741998",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Sils%20im%20Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-90aed655abbc5ec2",
+      "locality": "sils-im-domleschg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Sils im Domleschg: Ruines de Realta [Charles-Rodolphe Weibel-Comtesse] = Hoch-Realta 1840 1 Lithographie Zürich, ZB, Graphische Sammlung , Realta GR I, 4",
+      "url": "https://swisscollections.ch/Record/991106555259705501?sid=268741998",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Sils%20im%20Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-20f8573454f0f8bb",
+      "locality": "sils-im-domleschg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Sils im Domleschg: Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] 2011 5 Pläne auf 1 Blatt 1:12 500 ; E 9°21'-E 9°28'/N 46°50'-N 46°40' Zürich, ZB, Kartensammlung , 16 Jh 09: 46",
+      "url": "https://swisscollections.ch/Record/991037386339705501?sid=268741998",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Sils%20im%20Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15877,11 +15955,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T20:46:30.784Z",
-      "leadsAdded": 18,
+      "lastProbedAt": "2026-12-02T23:23:44.741Z",
+      "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
@@ -15890,17 +15968,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "http_503"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:46:30.784Z"
@@ -16066,7 +16140,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "scharans",
-  "lastDiscoveryAt": "2026-12-02T23:20:32.578Z",
+  "discoveryCursorLocality": "sils-im-domleschg",
+  "lastDiscoveryAt": "2026-12-02T23:23:44.741Z",
   "propertyProcessingCursorLocality": "zizers"
 }
