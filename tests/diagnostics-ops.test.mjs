@@ -115,7 +115,7 @@ test('Railway deployment configuration and runtime hooks stay retired', () => {
   }
 });
 
-test('Only provider-free Core CI runs on main pushes; all other workflows stay manual-only', () => {
+test('Provider-free Core CI and scoped ImmoGR archive regression run on main pushes; other workflows stay manual-only', () => {
   const workflowDir = path.join(root, '.github/workflows');
   const workflowFiles = readdirSync(workflowDir).filter((name) => name.endsWith('.yml') || name.endsWith('.yaml'));
   assert.ok(workflowFiles.includes('core-ci.yml'), 'minimal Core CI must exist');
@@ -137,6 +137,12 @@ test('Only provider-free Core CI runs on main pushes; all other workflows stay m
       assert.match(source, /npm run test:core/);
       assert.match(source, /npm run build/);
       assert.ok(!source.includes('SERPER_API_KEY') && !source.includes('GEMINI_API_KEY') && !source.includes('/api/immogr/search'));
+    } else if (name === 'immogr-archive.yml') {
+      assert.deepEqual(events, ['push', 'workflow_dispatch']);
+      assert.ok(source.includes('branches: [main]'));
+      assert.ok(source.includes("'server/immogr/**'"));
+      assert.ok(source.includes("'tests/immogr-archive-collector.test.mjs'"));
+      assert.doesNotMatch(source, /SERPER_API_KEY|GEMINI_API_KEY|\/api\/immogr\/search/);
     } else assert.deepEqual(events, ['workflow_dispatch'], name + ' must remain manual-only');
   }
 });
