@@ -1,0 +1,167 @@
+Schéma uniforme pour la désignation des locaux dans les plans d&#039;inventaire (annexe 4) 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Schéma uniforme pour la désign... 
+
+ Schéma uniforme pour la désignation des locaux dans les plans d&#039;inventaire (annexe 4)
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Schéma uniforme pour la désignation des locaux dans les plans d&#039;inventaire (annexe 4) / 1943-1943 
+
+ Mappe 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA PA 554 A 4 ( Band-Nr. 1 )
+
+ LEADER 
+ 00000npmaa2200000 c 4500 
+
+ 001 
+ 991170522957005501 
+
+ 005 
+ 20240904191944.0 
+
+ 008 
+ 170119m19431943xx und d 
+
+ 019 
+
+ |a  Exemplarspezifische Aufnahme, gesperrt für Veränderungen und das Anhängen von Signaturen. 
+ |5  HAN/11.11.2020/bmt 
+
+ 035 
+
+ |a  (HAN)000302454DSV05 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170522957005501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972438169405504 
+ |9  (41SLSP_UBS)9972438169405504 
+
+ 040 
+
+ |a  CH-001880-7 
+ |b  ger 
+ |e  HAN-Katalogisierungsregeln 
+
+ 046 
+
+ |a  m 
+ |c  1943 
+ |e  1943 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Schéma uniforme pour la désignation des locaux dans les plans d'inventaire (annexe 4) 
+
+ 264 
+
+ 0 
+
+ |c  1943-1943 
+
+ 300 
+
+ |a  Mappe 
+
+ 336 
+
+ |b  xxx 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nz 
+ |2  rdacarrier 
+
+ 351 
+
+ |c  Dossier=File 
+
+ 490 
+ 1 
+
+ |a  Archiv Schweizerische Hotel-Treuhand-Gesellschaft. A, Planarchiv 
+ |v  4 
+
+ 506 
+
+ |a  Die Benutzungsbestimmungen richten sich nach dem Archivgesetz des Kantons Basel-Stadt. Für diese Unterlagen bestehen keine Schutzfristen mehr. 
+
+ 583 
+ 0 
+
+ |b  Verzeichnung=Description=Inventaire 
+ |c  19.01.2017 
+ |i  Automatisiert nach HAN-Import 
+
+ 583 
+ 0 
+

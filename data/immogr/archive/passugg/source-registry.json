@@ -2411,6 +2411,18 @@
       "lastCheckedAt": "2026-12-02T00:24:24.373Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fca47300bf2c4d75",
+      "localityId": "passugg",
+      "name": "4 : Schéma uniforme pour la désignation des locaux dans les plans d'inventaire (annexe 4) (1943)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522957005501/HierarchyTree?recordID=991170522957005501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:25:05.171Z",
+      "lastCheckedAt": "2026-12-02T00:25:05.171Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
