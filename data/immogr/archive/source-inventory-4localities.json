@@ -30480,10 +30480,15 @@
       "title": "Imboden Scanvetg Schanfigg Plür Plurs&#x2F;Piuro Scharons Scharans Prada Praden Sched Scheid Pralung Langwies",
       "url": "https://www.e-periodica.ch/view/ann-001/2000/113/331",
       "period": "Discovered as a linked public archive/document from Collenberg, Adolf 6",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:32:31.471Z",
+      "finalUrl": "https://www.e-periodica.ch/view/ann-001/2000/113/331",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:32:31.471Z"
     },
     {
       "recordId": "src-29aae56672c44167",
@@ -114407,6 +114412,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-638ca3d710c5886f",
+      "sourceId": "src-638ca3d710c5886f",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Annalas da la Societad Retorumantscha",
+      "url": "https://www.e-periodica.ch/journals/ann-001",
+      "period": "Discovered as a linked public archive/document from Imboden Scanvetg Schanfigg Plür Plurs&#x2F;Piuro Scharons Scharans Prada Praden Sched Scheid Pralung Langwies",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/ann-001/2000/113/331"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -114427,7 +114445,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T02:32:19.278Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T02:32:31.471Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

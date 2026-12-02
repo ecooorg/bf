@@ -4391,6 +4391,18 @@
       "lastCheckedAt": "2026-12-02T02:31:44.170Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-583404e13f481fe8",
+      "localityId": "praden",
+      "name": "Imboden Scanvetg Schanfigg Plür Plurs&#x2F;Piuro Scharons Scharans Prada Praden Sched Scheid Pralung Langwies",
+      "canonicalUrl": "https://www.e-periodica.ch/view/ann-001/2000/113/331",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:32:31.471Z",
+      "lastCheckedAt": "2026-12-02T02:32:31.471Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
