@@ -143,6 +143,18 @@
       "lastCheckedAt": "2026-12-02T21:41:04.242Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1c27a3fee8c4808e",
+      "localityId": "maladers",
+      "name": "SwissCollections record for Maladers: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:12 500 ; E 9°24'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 44",
+      "canonicalUrl": "https://swisscollections.ch/Record/991116601799705501?sid=268737456",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T21:44:54.544Z",
+      "lastCheckedAt": "2026-12-02T21:44:54.544Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
