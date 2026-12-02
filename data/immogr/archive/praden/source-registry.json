@@ -4235,6 +4235,18 @@
       "lastCheckedAt": "2026-12-02T02:20:20.272Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d5572473f2ce7aba",
+      "localityId": "praden",
+      "name": "Staatsarchiv Graubünden 8",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:21:06.792Z",
+      "lastCheckedAt": "2026-12-02T02:21:06.792Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

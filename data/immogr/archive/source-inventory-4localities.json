@@ -29861,10 +29861,15 @@
       "title": "Staatsarchiv Graubünden 8",
       "url": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden",
       "period": "Discovered as a linked public archive/document from Saulle Hippenmeyer, Immacolata 8",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle%20Hippenmeyer,%20Immacolata"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle%20Hippenmeyer,%20Immacolata",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:21:06.792Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:21:06.792Z"
     },
     {
       "recordId": "src-fc86c66a7bf80f92",
@@ -109753,6 +109758,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:author=%5Bs.n.%5D"
+    },
+    {
+      "recordId": "src-a20891736a422436",
+      "sourceId": "src-a20891736a422436",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle+Hippenmeyer%2C+Immacolata&f:editor=Staatsarchiv+Graub%C3%BCnden&lang=de",
+      "period": "Discovered as a linked public archive/document from Staatsarchiv Graubünden 8",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-7f38edb8208b0842",
+      "sourceId": "src-7f38edb8208b0842",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle+Hippenmeyer%2C+Immacolata&f:editor=Staatsarchiv+Graub%C3%BCnden&lang=fr",
+      "period": "Discovered as a linked public archive/document from Staatsarchiv Graubünden 8",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-e91e96e62462e202",
+      "sourceId": "src-e91e96e62462e202",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle+Hippenmeyer%2C+Immacolata&f:editor=Staatsarchiv+Graub%C3%BCnden&lang=en",
+      "period": "Discovered as a linked public archive/document from Staatsarchiv Graubünden 8",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-f5832d54f39742e4",
+      "sourceId": "src-f5832d54f39742e4",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Autor Saulle Hippenmeyer, Immacolata",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:editor=Staatsarchiv%20Graub%C3%BCnden",
+      "period": "Discovered as a linked public archive/document from Staatsarchiv Graubünden 8",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-071f6f5136a91708",
+      "sourceId": "src-071f6f5136a91708",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Geschichte, Geografie 8",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden",
+      "period": "Discovered as a linked public archive/document from Staatsarchiv Graubünden 8",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -109773,7 +109843,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T02:20:54.980Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T02:21:06.792Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
