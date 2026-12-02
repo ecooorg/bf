@@ -6775,6 +6775,18 @@
       "lastCheckedAt": "2026-12-02T04:50:45.777Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ba0f5bfe8ae961b9",
+      "localityId": "tschiertschen",
+      "name": "Rubrik 129",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=social%20sciences&f:type=Group",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T04:51:41.877Z",
+      "lastCheckedAt": "2026-12-02T04:51:41.877Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
