@@ -3683,6 +3683,18 @@
       "lastCheckedAt": "2026-12-02T01:47:47.973Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-21db7e847ec8fc23",
+      "localityId": "passugg",
+      "name": "F. Pieth 10",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=F.%20Pieth",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:49:15.375Z",
+      "lastCheckedAt": "2026-12-02T01:49:15.375Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

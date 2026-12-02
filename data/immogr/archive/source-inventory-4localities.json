@@ -18538,10 +18538,15 @@
       "title": "F. Pieth 10",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=F.%20Pieth",
       "period": "Discovered as a linked public archive/document from Coaz, C. 11",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C."
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:49:15.375Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=F.%20Pieth",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:49:15.375Z"
     },
     {
       "recordId": "src-e887d8504e0121dc",
@@ -93607,6 +93612,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal,%20F.&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-96b61e3bdbf1b15c",
+      "sourceId": "src-96b61e3bdbf1b15c",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz%2C+C.&f:editor=F.+Pieth&lang=de",
+      "period": "Discovered as a linked public archive/document from F. Pieth 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=F.%20Pieth"
+    },
+    {
+      "recordId": "src-ed814cf7a9d7477a",
+      "sourceId": "src-ed814cf7a9d7477a",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz%2C+C.&f:editor=F.+Pieth&lang=fr",
+      "period": "Discovered as a linked public archive/document from F. Pieth 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=F.%20Pieth"
+    },
+    {
+      "recordId": "src-a460406bb676eb4d",
+      "sourceId": "src-a460406bb676eb4d",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz%2C+C.&f:editor=F.+Pieth&lang=en",
+      "period": "Discovered as a linked public archive/document from F. Pieth 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=F.%20Pieth"
+    },
+    {
+      "recordId": "src-9b6160b6580092ba",
+      "sourceId": "src-9b6160b6580092ba",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Autor Coaz, C.",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:editor=F.%20Pieth",
+      "period": "Discovered as a linked public archive/document from F. Pieth 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=F.%20Pieth"
+    },
+    {
+      "recordId": "src-5304b8f4207f99f4",
+      "sourceId": "src-5304b8f4207f99f4",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Geschichte, Geografie 10",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=history,%20geography&f:author=Coaz,%20C.&f:editor=F.%20Pieth",
+      "period": "Discovered as a linked public archive/document from F. Pieth 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Coaz,%20C.&f:editor=F.%20Pieth"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -93627,7 +93697,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T01:49:03.572Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T01:49:15.375Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
