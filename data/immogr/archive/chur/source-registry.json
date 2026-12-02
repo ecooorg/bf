@@ -2603,6 +2603,18 @@
       "lastCheckedAt": "2026-12-02T12:05:41.144Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ffe880f52ca9ae24",
+      "localityId": "chur",
+      "name": "Mehr anzeigen",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/de/uebersicht-ausflugsziele/raetisches-museum",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T12:05:56.150Z",
+      "lastCheckedAt": "2026-12-02T12:05:56.150Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
