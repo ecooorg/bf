@@ -3515,6 +3515,18 @@
       "lastCheckedAt": "2026-12-02T01:36:45.082Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3596121f9b37cbf1",
+      "localityId": "passugg",
+      "name": "HTR Hotel-Revue 22",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&f:journal=htr-005",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:37:32.180Z",
+      "lastCheckedAt": "2026-12-02T01:37:32.180Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

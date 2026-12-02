@@ -18070,10 +18070,15 @@
       "title": "HTR Hotel-Revue 22",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&f:journal=htr-005",
       "period": "Discovered as a linked public archive/document from hotelleriesuisse 22",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:37:32.180Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&f:journal=htr-005",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:37:32.180Z"
     },
     {
       "recordId": "src-783d9cb76010316b",
@@ -88023,6 +88028,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Article&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-d01f439596613a98",
+      "sourceId": "src-d01f439596613a98",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&lang=de&f:journal=htr-005",
+      "period": "Discovered as a linked public archive/document from HTR Hotel-Revue 22",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&f:journal=htr-005"
+    },
+    {
+      "recordId": "src-dceeef1878a368e8",
+      "sourceId": "src-dceeef1878a368e8",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&lang=fr&f:journal=htr-005",
+      "period": "Discovered as a linked public archive/document from HTR Hotel-Revue 22",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&f:journal=htr-005"
+    },
+    {
+      "recordId": "src-d3b289dbeb54d470",
+      "sourceId": "src-d3b289dbeb54d470",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&lang=en&f:journal=htr-005",
+      "period": "Discovered as a linked public archive/document from HTR Hotel-Revue 22",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&f:journal=htr-005"
+    },
+    {
+      "recordId": "src-f5c7b1fd159460cc",
+      "sourceId": "src-f5c7b1fd159460cc",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "hotelleriesuisse 22",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&f:editor=hotelleriesuisse&f:journal=htr-005",
+      "period": "Discovered as a linked public archive/document from HTR Hotel-Revue 22",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&f:journal=htr-005"
+    },
+    {
+      "recordId": "src-b46aa0dfaa9004a2",
+      "sourceId": "src-b46aa0dfaa9004a2",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 22",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:author=hotelleriesuisse&f:journal=htr-005",
+      "period": "Discovered as a linked public archive/document from HTR Hotel-Revue 22",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&f:journal=htr-005"
+    },
+    {
+      "recordId": "src-49b066016ea7118f",
+      "sourceId": "src-49b066016ea7118f",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&f:journal=htr-005&page=2",
+      "period": "Discovered as a linked public archive/document from HTR Hotel-Revue 22",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&f:journal=htr-005"
+    },
+    {
+      "recordId": "src-02b8168bbc05deec",
+      "sourceId": "src-02b8168bbc05deec",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "3",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&f:journal=htr-005&page=3",
+      "period": "Discovered as a linked public archive/document from HTR Hotel-Revue 22",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=hotelleriesuisse&f:journal=htr-005"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -88043,7 +88139,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T01:37:21.771Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T01:37:32.180Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
