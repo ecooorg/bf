@@ -6091,6 +6091,18 @@
       "lastCheckedAt": "2026-12-02T03:39:48.379Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8c97e4f6f4be1a98",
+      "localityId": "tschiertschen",
+      "name": "Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde 186",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=F.%20Pieth&f:journal=bmb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T03:41:18.472Z",
+      "lastCheckedAt": "2026-12-02T03:41:18.472Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
