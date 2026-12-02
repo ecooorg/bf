@@ -62,7 +62,7 @@ async function persistProgress(progress: ImmoGRBatchProgress): Promise<void> {
     else if (currentResponse.status !== 404) throw new Error('GITHUB_PROGRESS_READ_' + currentResponse.status);
     const response = await fetch(API + '/repos/' + REPOSITORY + '/contents/' + PROGRESS_PATH, {
       method: 'PUT', headers: headers(true), signal: AbortSignal.timeout(20000),
-      body: JSON.stringify({ message: 'ImmoGR: checkpoint 45-locality batch processing', content: encoded, branch: 'main', ...(sha ? { sha } : {}) })
+      body: JSON.stringify({ message: 'ImmoGR: checkpoint 45-locality batch processing [skip render]', content: encoded, branch: 'main', ...(sha ? { sha } : {}) })
     });
     if (response.ok) return;
     if (![409, 422].includes(response.status) || attempt === 4) throw new Error('GITHUB_PROGRESS_WRITE_' + response.status + ':' + (await response.text()).slice(0, 250));
