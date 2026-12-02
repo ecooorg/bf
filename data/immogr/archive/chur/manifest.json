@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-02T04:45:47.571Z",
+  "updatedAt": "2026-12-02T04:46:41.676Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -121,8 +121,8 @@
       "label": "historical_photo_catalogue",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 10,
-      "documentCount": 10
+      "sourceCount": 11,
+      "documentCount": 11
     },
     {
       "id": "historical_local_history",
@@ -134,8 +134,8 @@
     }
   ],
   "totals": {
-    "sources": 384,
-    "documents": 369,
+    "sources": 385,
+    "documents": 370,
     "pages": 158,
     "entries": 0,
     "propertyRecords": 0

@@ -4607,6 +4607,18 @@
       "lastCheckedAt": "2026-12-02T04:45:47.571Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fab35872e1d42de7",
+      "localityId": "chur",
+      "name": "Im Churer Untergrund. Eine Abwasser-Geschichte Chur, Stadtgalerie, Stadtarchiv",
+      "canonicalUrl": "https://foto-ch.ch/exhibitions/detail/19820",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T04:46:41.676Z",
+      "lastCheckedAt": "2026-12-02T04:46:41.676Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
