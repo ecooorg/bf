@@ -2867,6 +2867,18 @@
       "lastCheckedAt": "2026-12-02T02:01:21.577Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fa78db5e4d2b60c1",
+      "localityId": "chur",
+      "name": "Biblioteca nazionale svizzera 6",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Group&f:author=Biblioteca%20nazionale%20svizzera",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:02:06.978Z",
+      "lastCheckedAt": "2026-12-02T02:02:06.978Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
