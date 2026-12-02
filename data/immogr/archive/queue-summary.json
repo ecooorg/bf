@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T18:39:08.736Z",
+  "generatedAt": "2026-12-02T18:41:01.536Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1246,10 +1246,10 @@
     "churwalden": {
       "queue": {
         "total": 11,
-        "pending": 1,
+        "pending": 2,
         "captured": 7,
         "metadata_only": 0,
-        "manual_review": 3,
+        "manual_review": 2,
         "error": 0,
         "other": 0
       },
@@ -1273,10 +1273,10 @@
           "total": 1
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 1,
+          "pending": 2,
           "captured": 6,
           "metadata_only": 0,
-          "manual_review": 2,
+          "manual_review": 1,
           "error": 0,
           "other": 0,
           "total": 9
@@ -1396,8 +1396,8 @@
     "domat-ems": {
       "queue": {
         "total": 11,
-        "pending": 2,
-        "captured": 6,
+        "pending": 3,
+        "captured": 5,
         "metadata_only": 0,
         "manual_review": 3,
         "error": 0,
@@ -1423,8 +1423,8 @@
           "total": 1
         },
         "wayback_discovery": {
-          "pending": 1,
-          "captured": 3,
+          "pending": 2,
+          "captured": 2,
           "metadata_only": 0,
           "manual_review": 2,
           "error": 0,
