@@ -6311,6 +6311,18 @@
       "lastCheckedAt": "2026-12-02T09:09:29.117Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-15d3318ba0dbc793",
+      "localityId": "chur",
+      "name": "Heft 28’188",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:10:34.424Z",
+      "lastCheckedAt": "2026-12-02T09:10:34.424Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
