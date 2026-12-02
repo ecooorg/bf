@@ -11629,11 +11629,17 @@
       "title": "SwissCollections record for Tschiertschen: Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:10 500 und 1:14 000 ; E 9°34'-E 9°43'/N 46°51'-N 46°45' Zürich, ZB, Kartensammlung , 16 Jh 09: 45",
       "url": "https://swisscollections.ch/Record/991062654079705501?sid=268726201",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-60509ccc106e84e9",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:30:24.857Z",
+      "finalUrl": "https://swisscollections.ch/Record/991062654079705501?sid=268726201",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:30:24.857Z"
     },
     {
       "recordId": "src-943c71817cd3c31f",
@@ -11765,8 +11771,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "thusis",
-  "lastCollectionAt": "2026-12-02T17:30:19.164Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T17:30:24.857Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
