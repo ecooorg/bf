@@ -5639,6 +5639,18 @@
       "lastCheckedAt": "2026-12-02T07:44:29.530Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6f1f7c79cd75fd44",
+      "localityId": "chur",
+      "name": "Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde 41",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=M%C3%BCller,%20Iso&f:journal=bmb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:46:48.612Z",
+      "lastCheckedAt": "2026-12-02T07:46:48.612Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
