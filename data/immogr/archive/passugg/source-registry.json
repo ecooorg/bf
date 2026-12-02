@@ -5087,6 +5087,18 @@
       "lastCheckedAt": "2026-12-02T03:35:05.377Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c6fccca5e5f7f5cd",
+      "localityId": "passugg",
+      "name": "Schweizer Hotel-Revue = Revue suisse des hotels 388",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:journal=htr-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:36:36.571Z",
+      "lastCheckedAt": "2026-12-02T03:36:36.571Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
