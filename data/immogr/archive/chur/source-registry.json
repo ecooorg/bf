@@ -3911,6 +3911,18 @@
       "lastCheckedAt": "2026-12-02T03:21:56.579Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-9d9f91ef7bce4a07",
+      "localityId": "chur",
+      "name": "book imports,",
+      "canonicalUrl": "https://openalex.org/keywords/book-imports",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-02T03:23:17.873Z",
+      "lastCheckedAt": "2026-12-02T03:23:17.873Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
