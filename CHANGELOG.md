@@ -298,9 +298,29 @@ C: parsePrice accepts 2850.- CHF and ab CHF 1'790. F: formatPriceLine / UI show 
 
 package.patch format 129.1 (P127.11 regex). Stronger seeker detection (Suche/Wer hat/zu mieten); Nestoria-style list URLs rejected; skipHosts nestoria/immowelt.
 
+## P129.0.1 — CI: P128.3 wave pin + docs allowlist
+
+P128.3 runPipeline uses wave=priority so search_queries stays 1 under commune rotation (full mode allCommunes was double-counting). Removed docs/C129_QUALITY_SEARCH.md (not on prose allowlist); C129 ops notes live in docs/EXPERIMENTS.md.
+
 ## P129.0 — C129 Quality Search — commune carousel
 
 Phase shift: searcher construction closed; quality programme opens (carousel profile, 2 communes/tick, Serper+LLM extract, catalogues skipped on carousel). Settings profile carousel|burst, carouselCommunesPerRun; UI + main-screen Carousel tick; docs/C129_QUALITY_SEARCH.md + EXP-IMMO-3.
+
+## P128.21.4 — Listing cards + lint:copy CI
+
+CI red was lint:copy only (ImmoFinder Stage-1 help >24 words); shortened. Cards (UI, Drive sheet, Docs, email/Telegram): first line place · price · rooms ·… Change: Scope: src/ImmoFinder.tsx, server/immofinderDelivery.ts…
+
+## P128.21.3 — Search early-stop too aggressive; rank in-zone SERP first
+
+Search consecutive non-keep stop raised 12→48 (catalogues stay ~14). pickItems ranks whitelist-commune hits before unknown/outside so good private… Scope: server/immofinderDiscovery.ts, server/immofinderPipeline.ts, CHANGELOG.md, TECHNICAL_REPORT.md.
+
+## P128.21.2 — CI: package-lock patch + P128.1 empty-source contract
+
+package-lock.json patch 128.20→128.21 (P127.11). P128.1 disables discovery in the empty-catalogue fixture so source_no_candidates is asserted without discovery_skipped ordering noise.
+
+## P128.21.1 — Fix ImmoFinder tests + search-first priority (EXP-IMMO-2)
+
+Fix full-mode double-run of the same discovery queries (search_queries inflated); restore progress text Searching:. Priority wave runs web search first (highest in-zone private yield), then…
 
 ## P128.21 — ImmoFinder priority stages, early geo, contact quality (EXP-IMMO-2)
 
@@ -370,10 +390,6 @@ Settings panel on the ImmoFinder page: automatic search (manual only / every 3, 
 
 The server stores live progress of a running search (migration 022): step, current page or query, counters and… Screen: one big "New search" button; while running a live panel with spinner, step "1 of 3 /…
 
-## [129.0.1] - CI: P128.3 wave pin + docs allowlist
-
-P128.3 runPipeline uses wave=priority so search_queries stays 1 under commune rotation (full mode allCommunes was double-counting). Removed docs/C129_QUALITY_SEARCH.md (not on prose allowlist); C129 ops notes live in docs/EXPERIMENTS.md.
-
 ## P128.3 — EXPERIMENT: ImmoFinder web-search discovery per commune (EXP-IMMO-1)
 
 New stage after catalogue sources: Serper (Google, CH/de) queries per whitelist commune, 5 communes per run in rotation… Facebook, Instagram, Airbnb, Booking, Vrbo, Homegate, ImmoScout24, Comparis, Anibis…
@@ -385,10 +401,6 @@ HappyHoliday: one index page per whitelist commune, only Graubünden object URLs
 ## P128.1a — MAINTENANCE: ImmoFinder GR module — documentation and preparation
 
 Owner-approved ImmoFinder GR (private short-term-rental owners in Graubünden → long-term lease drafts) is specified; cycle C128 starts. Add spec/roadmap/architecture/API/data/security/decision/experiment entries and config/immofinder.json (whitelist, stop-list, sources); no runtime code.
-
-## [128.21.2] - CI: package-lock patch + P128.1 empty-source contract
-
-package-lock.json patch 128.20→128.21 (P127.11). P128.1 disables discovery in the empty-catalogue fixture so source_no_candidates is asserted without discovery_skipped ordering noise.
 
 ## P128.1 — EXPERIMENT: ImmoFinder GR Phase 1 backend, UI and scheduler (EXP-IMMO-1)
 
@@ -577,15 +589,3 @@ Added project-scoped inventory of all immutable artifact versions. The archive c
 ## P127.6 — Project continuation
 
 Added POST /api/projects/:projectId/code/continue for continuing work from an existing verified ZIP artifact. The archive contains no further detail for this entry.
-
-## [128.21.4] - Listing cards + lint:copy CI
-
-CI red was lint:copy only (ImmoFinder Stage-1 help >24 words); shortened. Cards (UI, Drive sheet, Docs, email/Telegram): first line place · price · rooms ·… Change: Scope: src/ImmoFinder.tsx, server/immofinderDelivery.ts…
-
-## [128.21.3] - Search early-stop too aggressive; rank in-zone SERP first
-
-Search consecutive non-keep stop raised 12→48 (catalogues stay ~14). pickItems ranks whitelist-commune hits before unknown/outside so good private… Scope: server/immofinderDiscovery.ts, server/immofinderPipeline.ts, CHANGELOG.md, TECHNICAL_REPORT.md.
-
-## [128.21.1] - Fix ImmoFinder tests + search-first priority (EXP-IMMO-2)
-
-Fix full-mode double-run of the same discovery queries (search_queries inflated); restore progress text Searching:. Priority wave runs web search first (highest in-zone private yield), then…
