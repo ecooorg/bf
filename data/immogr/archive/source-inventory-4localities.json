@@ -34894,10 +34894,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/search?f:editor=B%C3%BCndnerischer+Lehrerverein&lang=en&q=praden",
       "period": "Discovered as a linked public archive/document from Bündnerischer Lehrerverein 44",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:54:06.676Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:54:06.676Z"
     },
     {
       "recordId": "src-0a37cfc66e3a88f3",
@@ -144863,7 +144868,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T03:53:53.875Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T03:54:06.676Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
