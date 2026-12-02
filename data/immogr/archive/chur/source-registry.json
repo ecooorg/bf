@@ -5603,6 +5603,18 @@
       "lastCheckedAt": "2026-12-02T07:40:49.233Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5db88554e00d68ad",
+      "localityId": "chur",
+      "name": "Nachruf 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Obituary&f:author=M%C3%BCller,%20Iso",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:41:56.633Z",
+      "lastCheckedAt": "2026-12-02T07:41:56.633Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
