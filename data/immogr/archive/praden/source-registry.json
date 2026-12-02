@@ -4379,6 +4379,18 @@
       "lastCheckedAt": "2026-12-02T02:30:55.280Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8ba8f5ddd097ac91",
+      "localityId": "praden",
+      "name": "Geschichte, Geografie 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:author=Collenberg,%20Adolf",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:31:44.170Z",
+      "lastCheckedAt": "2026-12-02T02:31:44.170Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

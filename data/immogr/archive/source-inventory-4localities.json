@@ -30452,10 +30452,15 @@
       "title": "Geschichte, Geografie 1",
       "url": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:author=Collenberg,%20Adolf",
       "period": "Discovered as a linked public archive/document from Collenberg, Adolf 6",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:31:44.170Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:author=Collenberg,%20Adolf",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:31:44.170Z"
     },
     {
       "recordId": "src-583404e13f481fe8",
@@ -114153,6 +114158,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:author=Coaz%2C+C."
+    },
+    {
+      "recordId": "src-8732202c50a01470",
+      "sourceId": "src-8732202c50a01470",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&q=praden&f:author=Collenberg%2C+Adolf&lang=de",
+      "period": "Discovered as a linked public archive/document from Geschichte, Geografie 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:author=Collenberg,%20Adolf"
+    },
+    {
+      "recordId": "src-574b4209811df700",
+      "sourceId": "src-574b4209811df700",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&q=praden&f:author=Collenberg%2C+Adolf&lang=fr",
+      "period": "Discovered as a linked public archive/document from Geschichte, Geografie 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:author=Collenberg,%20Adolf"
+    },
+    {
+      "recordId": "src-3f368ae26d0f2b0c",
+      "sourceId": "src-3f368ae26d0f2b0c",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&q=praden&f:author=Collenberg%2C+Adolf&lang=en",
+      "period": "Discovered as a linked public archive/document from Geschichte, Geografie 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:author=Collenberg,%20Adolf"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -114173,7 +114217,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T02:31:32.574Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T02:31:44.170Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
