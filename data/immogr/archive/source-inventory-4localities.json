@@ -10557,11 +10557,17 @@
       "title": "SwissCollections record for Bonaduz: Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] 2011 5 Pläne auf 1 Blatt 1:12 500 ; E 9°21'-E 9°28'/N 46°50'-N 46°40' Zürich, ZB, Kartensammlung , 16 Jh 09: 46",
       "url": "https://swisscollections.ch/Record/991037386339705501?sid=268723309",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Bonaduz%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-8f8727f0692f51a3",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:11:51.272Z",
+      "finalUrl": "https://swisscollections.ch/Record/991037386339705501?sid=268723309",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:11:51.272Z"
     },
     {
       "recordId": "src-2907e7ad1df91e3a",
@@ -11353,8 +11359,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "thusis",
-  "lastCollectionAt": "2026-12-02T17:11:46.963Z",
+  "collectionCursorLocality": "bonaduz",
+  "lastCollectionAt": "2026-12-02T17:11:51.272Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
