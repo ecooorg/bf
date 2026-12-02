@@ -6467,6 +6467,18 @@
       "lastCheckedAt": "2026-12-02T05:56:06.803Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-aa123d866f9322f9",
+      "localityId": "praden",
+      "name": "Kapitel 33",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Chapter&expand=topic",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:57:07.609Z",
+      "lastCheckedAt": "2026-12-02T05:57:07.609Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
