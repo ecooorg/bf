@@ -368,7 +368,7 @@ async function buildArchiveQueueSummary(inventory:any,entries:any[],now:string,u
 }
 
 function emptyManifest(id:string,name:string,now:string):any{const period=archivePeriodForLocality(id);return {schemaVersion:1,archiveType:'immogr-locality-historical-archive',localityId:id,localityName:name,canton:'GR',researchPeriod:period,createdAt:now,updatedAt:now,status:'collecting',sourceFamilies:ARCHIVE_SOURCE_FAMILIES.map(([family,label,priority])=>({id:family,label,priority,status:'not_started',sourceCount:0,documentCount:0})),totals:{sources:0,documents:0,pages:0,entries:0,propertyRecords:0},completeness:{assessedAt:null,complete:false,unresolvedFamilies:ARCHIVE_SOURCE_FAMILIES.map(([family])=>family),notes:['Locality workspace initialized. Source coverage and rental-property completeness are not asserted until evidence is independently discovered and captured.']}};}
-async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Record<string,unknown>>{
+async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untracked'):Promise<Record<string,unknown>>{
    let activeLead:Lead|undefined;
   try{
     if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
@@ -480,9 +480,9 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[]):Promise<Rec
     if(textPath)updates[textPath]=capture.text;
     if(originalPath&&capture.originalBase64)updates[originalPath]={base64:capture.originalBase64};
     const result=await persistArchiveChanges({parentSha,entries,inventory,updates,now,leadUrl:lead.url});
-    console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'archive-collector',event:'source_archived',localityId:locality,sourceId,title:String(lead.title||'').slice(0,180),sourceFamily:lead.family,captureStatus:capture.status,contentType:capture.contentType,textChars:capture.text.length,textBytes:Buffer.byteLength(capture.text,'utf8'),pageCount:capture.pageCount||0,discoveredLinks:(capture.discoveredLinks||[]).length,storedText:Boolean(textPath),storedOriginal:Boolean(originalPath),documentPath:docPath,registryPath,manifestPath,textPath:textPath||null,originalPath:originalPath||null,archiveBytes:result.archiveBytes,commitSha:result.commitSha}));
+    console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'archive-collector',event:'source_archived',runId,localityId:locality,sourceId,title:String(lead.title||'').slice(0,180),sourceFamily:lead.family,captureStatus:capture.status,contentType:capture.contentType,textChars:capture.text.length,textBytes:Buffer.byteLength(capture.text,'utf8'),pageCount:capture.pageCount||0,discoveredLinks:(capture.discoveredLinks||[]).length,storedText:Boolean(textPath),storedOriginal:Boolean(originalPath),documentPath:docPath,registryPath,manifestPath,textPath:textPath||null,originalPath:originalPath||null,archiveBytes:result.archiveBytes,commitSha:result.commitSha}));
     return {status:'captured',locality,sourceId,title:lead.title,captureStatus:capture.status,contentType:capture.contentType,textChars:capture.text.length,pageCount:capture.pageCount||0,commitSha:result.commitSha,archiveBytes:result.archiveBytes};
-  }catch(error){console.error('[ImmoGRArchive] cycle failed',String((error as Error)?.message||error).slice(0,220));return {status:'error',url:activeLead?.url,locality:activeLead?.locality,reason:String((error as Error)?.message||error).slice(0,220)};}
+  }catch(error){const reason=String((error as Error)?.message||error).slice(0,220);console.error('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'archive-collector',event:'source_capture_failed',runId,localityId:activeLead?.locality||null,sourceId:activeLead?stableArchiveId(activeLead.url):null,sourceFamily:activeLead?.family||null,errorCode:reason}));return {status:'error',url:activeLead?.url,locality:activeLead?.locality,reason};}
 }
 export function parseWaybackCdxResponse(payload:string):Array<{original:string;timestamp:string;statuscode:string;mimetype:string;digest:string}>{
   let rows:any;try{rows=JSON.parse(payload);}catch{return [];}
@@ -615,7 +615,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
     let discovery:Record<string,unknown>={status:'not_run'};
     try{discovery=await discoverNextArchiveSources();}catch(error){discovery={status:'error',reason:String((error as Error)?.message||error).slice(0,180)};console.warn('[ImmoGRArchive] archive source discovery failed',discovery.reason);}
     for(let i=0;i<ARCHIVE_BATCH_SIZE&&Date.now()-started<ARCHIVE_BATCH_BUDGET_MS;i++){
-      const result=await runArchiveCollectionSingleCycle(skipUrls);results.push(result);
+      const result=await runArchiveCollectionSingleCycle(skipUrls,runId);results.push(result);
       const status=String(result.status||'');
       if(status==='error'){const failedUrl=String(result.url||'');if(failedUrl){skipUrls.push(failedUrl);continue;}break;}if(status==='idle'||status==='blocked'||status==='skipped')break;
     }
@@ -623,7 +623,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
     const errors=results.filter(x=>x.status==='source_error'||x.status==='error').length;
     const byLocality:Record<string,number>={};for(const row of results){const loc=String(row.locality||'');if(loc&&row.status==='captured')byLocality[loc]=(byLocality[loc]||0)+1;}
     const report={status:results.length?'batch_completed':'idle',runId,discovery,processed:results.length,captured,errors,byLocality,durationMs:Date.now()-started,results};
-    console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'archive-collector',event:'collection_cycle_completed',runId,status:report.status,discoveryStatus:discovery.status,processed:results.length,captured,errors,byLocality,durationMs:report.durationMs,memory:memory()}));
+    console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'archive-collector',event:'collection_cycle_completed',runId,status:report.status,discovery,processed:results.length,captured,errors,byLocality,durationMs:report.durationMs,memory:memory()}));
     return report;
   }finally{batchInFlight=false;}
 }

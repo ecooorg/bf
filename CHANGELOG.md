@@ -1,3 +1,5 @@
+# BiForge — Changelog
+
 ## 2026-12-02 — P132.31 — bound ImmoGR memory and add end-to-end diagnostics
 
 ### Change record
@@ -14,7 +16,6 @@
 
 **Runtime scope:** All 45 locality archives remain enabled; each cycle processes one locality and advances the in-process cursor. The archive-first search contract and existing collection schedule remain unchanged.
 
-# BiForge — Changelog
 
 ## 2026-12-02 — P132.30 — enable scheduled collection across all 45 ImmoGR localities
 
