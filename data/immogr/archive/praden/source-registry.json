@@ -3215,6 +3215,18 @@
       "lastCheckedAt": "2026-12-02T01:09:11.971Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e6ef43cede7c1379",
+      "localityId": "praden",
+      "name": "Bl. 1032, Ed. 1957 : Diessenhofen (1957)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991116455749705501/HierarchyTree?recordID=991116455749705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:09:56.574Z",
+      "lastCheckedAt": "2026-12-02T01:09:56.574Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
