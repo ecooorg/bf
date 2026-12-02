@@ -1,0 +1,487 @@
+Flims, Laax, Falera 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Flims, Laax, Falera 
+
+ Flims, Laax, Falera
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Flims, Laax, Falera / [Chur?] , 2026 
+
+ 1 Vogelschaukarte : farbig ; 30 x 62 cm, auf Blatt 40 x 63 cm, gefaltet 10 x 11 cm 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 49: 94 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991173081939905501 
+
+ 005 
+ 20260821165232.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 931104s2026 sz |||||| a | 0 ||ger|d 
+
+ 034 
+ 0 
+
+ |a  a 
+ |d  E0090800 
+ |e  E0092700 
+ |f  N0465400 
+ |g  N0464400 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991173081939905501 
+
+ 035 
+
+ |a  (41SLSP_UZB)99118339980905508 
+ |9  (41SLSP_UZB)99118339980905508 
+
+ 040 
+
+ |a  CH-ZuSLS UZB ZB 
+ |b  ger 
+ |e  rda 
+
+ 041 
+ 1 
+
+ |a  ger 
+ |a  eng 
+
+ 082 
+ 7 
+ 4 
+
+ |a  912 
+ |2  23sdnb 
+
+ 082 
+ 7 
+ 4 
+
+ |a  914.94 
+ |2  23sdnb 
+
+ 110 
+ 2 
+
+ |a  Graubünden Ferien 
+ |0  (DE-588)2178828-5 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Flims, Laax, Falera 
+
+ 246 
+ 1 
+ 4 
+
+ |a  Bikertrails Flims, Laax 
+
+ 246 
+ 1 
+ 4 
+
+ |a  Flims, Laax, Falera Bike Guide 
+
+ 255 
+
+ |a  nicht massstabsgetreu 
+ |c  E 9°08'-E 9°27'/N 46°54'-N 46°44' 
+
+ 264 
+
+ 1 
+
+ |a  [Chur?] 
+ |b  [Graubünden Ferien?] 
+ |c  2026 
+
+ 300 
+
+ |a  1 Vogelschaukarte 
+ |b  farbig 
+ |c  30 x 62 cm, auf Blatt 40 x 63 cm, gefaltet 10 x 11 cm 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 500 
+
+ |a  Angaben zu Bikertrails in Flims und Laax, so wie E-Bike-Touren 
+
+ 500 
+
+ |a  Mit Legende 
+
+ 500 
+
+ |a  Rückseite: 1 Nebenkarte: Tech- & Styletrails ; Informationen rund ums Biken ; farbige Fotos 
+
+ 546 
+
+ |a  Texte und Legende in Deutsch und Englisch 
+
+ 650 
+
+ 7 
+
+ |a  Mountainbiking 
+ |2  gnd 
+ |0  (DE-588)4198578-3 
+
+ 651 
+
+ 7 
+
+ |a  Flims 
+ |2  gnd 
+ |0  (DE-588)4017562-5 
+
+ 651 
+
+ 7 
+
+ |a  Laax 
+ |2  gnd 
+ |0  (DE-588)4125722-4 
+
+ 651 
+
+ 7 
+
+ |a  Falera 
+ |2  gnd 
+ |0  (DE-588)4266571-1 
+
+ 655 
+
+ 7 
+
+ |a  Vogelschaukarte 
+ |2  gnd-content 
+
+ 852 
+ 4 
+
+ |b  Z04 
+ |c  KM05 
+ |j  16 Jh 49: 94 
+ |9  (41SLSP_UZB)99118339980905508 
+
+ 900 
+
+ |a  Stoppsignal FRED 
+ |x  UZB/Z01/202608/prin 
+
+ 949 
+
+ |c  KM05 
+ |p  68 
+ |j  16 Jh 49: 94 
+ |b  Z04 
+ |9  (41SLSP_UZB)99118339980905508 
+
+ 986 
+
+ |a  (41SLSP_UZB)99118339980905508 
+ |9  (41SLSP_UZB)99118339980905508 
+
+ 990 
+
+ |a  Z01FE202608eprin 
+ |9  local 
+ |9  (41SLSP_UZB)99118339980905508 
+
+ 990 
+
+ |d  Z01SE202608bprin 
+ |9  local 
+ |9  (41SLSP_UZB)99118339980905508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 49: 94 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Gedruckte Karte 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Flims, Laax, Falera 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ [Chur?] , [Graubünden Ferien?] , 2026 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Kartendaten und Karteninformationen: 
+
+ nicht massstabsgetreu ; E 9°08&#039;-E 9°27&#039;/N 46°54&#039;-N 46°44&#039; 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Vogelschaukarte : farbig ; 30 x 62 cm, auf Blatt 40 x 63 cm, gefaltet 10 x 11 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Körperschaft: 
+
+ KartografIn 
+
+ Graubünden Ferien GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ [Chur?] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alternativtitel: 
+
+ Bikertrails Flims, Laax 
+
+ Flims, Laax, Falera Bike Guide 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Sachbegriff: 
+
+ Mountainbiking GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Flims GND 
+
+ Laax GND 
+
+ Falera GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Vogelschaukarte 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Allgemeine Anmerkung: 
+
+ Angaben zu Bikertrails in Flims und Laax, so wie E-Bike-Touren 
+
+ Mit Legende 
+
+ Rückseite: 1 Nebenkarte: Tech- & Styletrails ; Informationen rund ums Biken ; farbige Fotos 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sprache, Schrift: 
+
+ Texte und Legende in Deutsch und Englisch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991173081939905501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (EXLNZ-41SLSP_NETWORK)991173081939905501 
+
+ (41SLSP_UZB)99118339980905508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

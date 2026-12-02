@@ -83,6 +83,18 @@
       "lastCheckedAt": "2026-12-02T18:12:13.187Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-36b9fe7ad4f057bf",
+      "localityId": "laax",
+      "name": "SwissCollections record for Laax: Flims, Laax, Falera Graubünden Ferien 2026 1 Vogelschaukarte nicht massstabsgetreu ; E 9°08'-E 9°27'/N 46°54'-N 46°44' Zürich, ZB, Kartensammlung , 16 Jh 49: 94",
+      "canonicalUrl": "https://swisscollections.ch/Record/991173081939905501?sid=268732936",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T20:02:24.117Z",
+      "lastCheckedAt": "2026-12-02T20:02:24.117Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
