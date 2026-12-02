@@ -11482,11 +11482,17 @@
       "title": "SwissCollections record for Scharans: Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] 2011 5 Pläne auf 1 Blatt 1:12 500 ; E 9°21'-E 9°28'/N 46°50'-N 46°40' Zürich, ZB, Kartensammlung , 16 Jh 09: 46",
       "url": "https://swisscollections.ch/Record/991037386339705501?sid=268725777",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Scharans%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-5ef345b3e6b5d679",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:30:02.869Z",
+      "finalUrl": "https://swisscollections.ch/Record/991037386339705501?sid=268725777",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:30:02.869Z"
     },
     {
       "recordId": "src-27b5ed39ec19da2e",
@@ -11760,8 +11766,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-02T17:29:56.567Z",
+  "collectionCursorLocality": "scharans",
+  "lastCollectionAt": "2026-12-02T17:30:02.869Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
