@@ -5639,6 +5639,18 @@
       "lastCheckedAt": "2026-12-02T04:35:15.385Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-712d58d85d6caede",
+      "localityId": "passugg",
+      "name": "Rubrik 12",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:type=Group",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:36:07.770Z",
+      "lastCheckedAt": "2026-12-02T04:36:07.770Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
