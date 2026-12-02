@@ -347,6 +347,33 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
       for(const candidate of extractArchivedRentalCandidates(doc,locality,text,now)){
         extracted++;
         const values=[...byId.values()];
+        if(candidate.unitType==='house'&&candidate.mapReference&&candidate.rooms!=null&&candidate.areaSqm!=null){
+          const componentUnits=values.filter((item:any)=>item.unitType==='apartment'&&normalizePropertyIdentity(item.displayName).startsWith(normalizePropertyIdentity(candidate.displayName)+' ')&&item.mapReference===candidate.mapReference&&item.rooms!=null&&item.areaSqm!=null);
+          const componentRooms=componentUnits.reduce((sum:number,item:any)=>sum+Number(item.rooms),0);
+          const componentArea=componentUnits.reduce((sum:number,item:any)=>sum+Number(item.areaSqm),0);
+          if(componentUnits.length>=2&&Math.abs(componentRooms-Number(candidate.rooms))<=0.5&&Math.abs(componentArea-Number(candidate.areaSqm))<=5){
+            for(const unit of componentUnits){
+              const evidence=[...(unit.evidence||[])];
+              for(const item of candidate.evidence||[]){
+                const wholeEvidence={...item,entry:String(candidate.displayName)+' (whole house)',scope:'whole_property'};
+                if(!evidence.some((other:any)=>other.documentId===wholeEvidence.documentId&&other.entry===wholeEvidence.entry&&other.url===wholeEvidence.url&&other.quote===wholeEvidence.quote))evidence.push(wholeEvidence);
+              }
+              const rentalEpisodes=[...(unit.rentalEpisodes||[])];
+              for(const episode of candidate.rentalEpisodes||[]){
+                const incoming={...episode,scope:'whole_property',format:'whole-house holiday rental listing; unit-specific rental not established'};
+                const current=rentalEpisodes.find((item:any)=>String(item.from||'')===String(incoming.from||''));
+                if(!current)rentalEpisodes.push(incoming);
+                else current.evidenceIds=[...new Set([...(current.evidenceIds||[]),...(incoming.evidenceIds||[])])];
+              }
+              if(evidence.length!==(unit.evidence||[]).length||rentalEpisodes.length!==(unit.rentalEpisodes||[]).length){
+                byId.set(String(unit.propertyId),{...unit,evidence,rentalEpisodes,updatedAt:now});updated++;
+              }
+            }
+            const wholeHouseDuplicate=values.find((item:any)=>item.extraction?.method==='scheduled_archive_catalogue_parser'&&normalizePropertyIdentity(item.displayName)===normalizePropertyIdentity(candidate.displayName)&&item.mapReference===candidate.mapReference&&item.rooms===candidate.rooms&&item.areaSqm===candidate.areaSqm);
+            if(wholeHouseDuplicate){byId.delete(String(wholeHouseDuplicate.propertyId));deduplicated++;}
+            continue;
+          }
+        }
         const byIdMatch=byId.get(candidate.propertyId);
         const matchesIdentity=(item:any,allowBuildingPrefix:boolean)=>{
           const existingName=normalizePropertyIdentity(item.displayName),candidateName=normalizePropertyIdentity(candidate.displayName);
