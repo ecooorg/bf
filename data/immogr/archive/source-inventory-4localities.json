@@ -28426,10 +28426,15 @@
       "title": "Sozialwissenschaften 44",
       "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:journal=jbl-001",
       "period": "Discovered as a linked public archive/document from Jahresbericht des Bündnerischen Lehrervereins 44",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:52:51.981Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:journal=jbl-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:52:51.981Z"
     },
     {
       "recordId": "src-122ecba33f2da659",
@@ -95483,6 +95488,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Gl%C3%A4ttli,%20L.&f:journal=slz-002"
+    },
+    {
+      "recordId": "src-8ce2384b849aa9bd",
+      "sourceId": "src-8ce2384b849aa9bd",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:topic=social+sciences&q=praden&lang=de&f:journal=jbl-001",
+      "period": "Discovered as a linked public archive/document from Sozialwissenschaften 44",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-dd7cbc6505f24b19",
+      "sourceId": "src-dd7cbc6505f24b19",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:topic=social+sciences&q=praden&lang=fr&f:journal=jbl-001",
+      "period": "Discovered as a linked public archive/document from Sozialwissenschaften 44",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-bde5c3bd700a60e4",
+      "sourceId": "src-bde5c3bd700a60e4",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:topic=social+sciences&q=praden&lang=en&f:journal=jbl-001",
+      "period": "Discovered as a linked public archive/document from Sozialwissenschaften 44",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-75e96e808cf5d1a8",
+      "sourceId": "src-75e96e808cf5d1a8",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "2",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:journal=jbl-001&page=2",
+      "period": "Discovered as a linked public archive/document from Sozialwissenschaften 44",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-f1d07948cda97164",
+      "sourceId": "src-f1d07948cda97164",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "3",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:journal=jbl-001&page=3",
+      "period": "Discovered as a linked public archive/document from Sozialwissenschaften 44",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-60603c5851acb386",
+      "sourceId": "src-60603c5851acb386",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "4",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:journal=jbl-001&page=4",
+      "period": "Discovered as a linked public archive/document from Sozialwissenschaften 44",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-298cd33af04f0c4c",
+      "sourceId": "src-298cd33af04f0c4c",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "5",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:journal=jbl-001&page=5",
+      "period": "Discovered as a linked public archive/document from Sozialwissenschaften 44",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:journal=jbl-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -95503,7 +95599,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T01:52:40.577Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T01:52:51.981Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
