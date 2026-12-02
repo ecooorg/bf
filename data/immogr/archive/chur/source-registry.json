@@ -6035,6 +6035,18 @@
       "lastCheckedAt": "2026-12-02T08:35:39.853Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3283e6edb115d38c",
+      "localityId": "chur",
+      "name": "L'Afrique explorée et civilisée 129",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&f:journal=aec-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:36:42.356Z",
+      "lastCheckedAt": "2026-12-02T08:36:42.356Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
