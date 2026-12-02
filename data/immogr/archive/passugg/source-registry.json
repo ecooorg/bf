@@ -6215,6 +6215,18 @@
       "lastCheckedAt": "2026-12-02T05:40:43.609Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f1db27bc78e386a0",
+      "localityId": "passugg",
+      "name": "engagierte Wirken zugunsten der Genossenschaft Fontana Passugg und das erfolgreiche Erreichen der neuen... Passugg erscheinende Chronik wenn möglich mit Spenden",
+      "canonicalUrl": "https://www.e-periodica.ch/view/son-006/2014/108/157",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:42:33.410Z",
+      "lastCheckedAt": "2026-12-02T05:42:33.410Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
