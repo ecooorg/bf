@@ -1,0 +1,75 @@
+Zenodo (CERN European Organization for Nuclear Research) | OpenAlex Product Help 
+ Pricing About Jobs Log in Get started 
+
+ Source
+
+ Add to collection 
+
+ Zenodo (CERN European Organization for Nuclear Research)
+
+ Details 
+ Harvest (beta) 
+
+ Homepage: zenodo.org 
+
+ Source type: repository 
+
+ Full text for all works: Yes 
+
+ OpenAlex ID: S4306400562 
+
+ Works count: 5,522,000 
+
+ Citation count: 1,854,000 
+
+ H-index: 269 
+
+ I10-index: 29,040 
+
+ 2yr mean citedness: 0.09 
+
+ Year 
+
+ Topic 
+
+ Type 
+
+ Nonprofit 
+ Open Data 
+ Open Source 
+
+ Product
+ Search 
+ Compare 
+ Pricing 
+ Repositories 
+ Unpaywall 
+ Unsub 
+
+ Developers
+ API docs 
+ Data snapshot 
+ Status 
+ Source code 
+
+ Organization
+ About 
+ Team 
+ Testimonials 
+ Brand 
+ Jobs 
+
+ Community
+ Help center 
+ Contact 
+ Events 
+ Blog 
+ Mailing list 
+ Get updates 
+ Supporters 
+
+ Legal
+ Privacy 
+ Accessibility 
+ Terms 
+ Security

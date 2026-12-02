@@ -35866,10 +35866,15 @@
       "title": "Zenodo (CERN European Organization for Nuclear Research)",
       "url": "https://openalex.org/sources/S4306400562",
       "period": "Discovered as a linked public archive/document from Research catalogue: Vielfalt der Totholkäferfauna in obersubalpinen Lärchen-Arvenwäldern im Avers (Graubünden)",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://openalex.org/W4381706134"
+      "discoveredFrom": "https://openalex.org/W4381706134",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:19:22.274Z",
+      "finalUrl": "https://openalex.org/sources/S4306400562",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:19:22.274Z"
     },
     {
       "recordId": "src-b34bcee599a9679a",
@@ -132506,7 +132511,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T03:19:10.373Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T03:19:22.274Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
