@@ -1,3 +1,16 @@
+## 2026-12-02 — P132.39 — separate historical-directory context from current regional listings
+
+### Change record
+
+Refine locality scoping: historical accommodation brochures often list owners' postal addresses outside the village, so the locality is established from the selected archive document's opening context rather than each owner address. Current tourism catalogues retain strict per-entry locality reconciliation, including rejection of off-locality listings. Parser version 5 reprocesses the prior checkpoint set once.
+
+### Technical record
+
+- **Parser:** Apply the locality-header rule only to historical accommodation catalogues; preserve the existing regional/current tourism locality inference and entry-level filter.
+- **Regression:** Test the committed Tschiertschen 2015 directory against the real parser, while retaining off-locality current-catalogue rejection tests.
+- **Reprocessing:** Bump parser version to 5; unchanged documents are skipped on the next repeat run.
+- **VERIFY:** ImmoGR self-test workflow and Render deployment status pending.
+
 ## 2026-12-02 — P132.38 — respect locality-scoped archive context when extracting historic entries
 
 ### Change record
