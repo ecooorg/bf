@@ -1,51 +1,101 @@
-# ImmoGR — Research Workflow Contract
+{
+  "name": "biforge",
+  "description": "BiForge",
+  "private": true,
+  "version": "132",
+  "patch": "132.11",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "node scripts/write-build-stamp.mjs && vite build && npm run build:server",
+    "start": "node scripts/start.mjs",
+    "clean": "rm -rf dist",
+    "lint": "node --stack-size=4000 node_modules/typescript/bin/tsc --noEmit",
+    "lint:copy": "node scripts/lint-copy.mjs",
+    "typecheck": "node --stack-size=4000 node_modules/typescript/bin/tsc --noEmit",
+    "architecture:map": "node scripts/architectureGenerateModuleMap.mjs",
+    "architecture:check": "node scripts/architectureCheckBoundaries.mjs",
+    "architecture:impact": "node scripts/architectureChangeImpact.mjs",
+    "verify:change": "node scripts/architectureVerifyChange.mjs",
+    "verify:connections": "tsx scripts/verify-connections.mjs",
+    "db:migrate": "node --import dotenv/config scripts/migrate.mjs",
+    "patch:pack": "node scripts/pack-simple.mjs",
+    "eval:golden": "tsx scripts/golden-eval.mjs --fake",
+    "build:server": "node --stack-size=4000 node_modules/typescript/bin/tsc -p tsconfig.server.json && node scripts/copy-server-config.mjs",
+    "monitor:connections": "tsx scripts/monitor-connections.mjs",
+    "evidence:collect": "node scripts/evidence-collect.mjs",
+    "gate:eval": "node scripts/gate-eval.mjs",
+    "ops:backup-check": "tsx scripts/backup-restore-check.mjs",
+    "smoke:immogr:source-first": "node --import tsx scripts/immogr-public-smoke.mjs",
+    "test:core": "MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/immogr-acquisition-contract.test.mjs tests/immogr-page-fetcher.test.mjs tests/immogr-source-first.test.mjs tests/immogr-source-first-isolation.test.mjs tests/immogr-archive-budget.test.mjs tests/immogr-archive-collector.test.mjs tests/immogr-run-diagnostics.test.mjs tests/governance-repo.test.mjs tests/agents-contract.test.mjs tests/diagnostics-ops.test.mjs tests/project-mode-contract.test.mjs tests/search-retrieval.test.mjs tests/security-headers.test.mjs tests/security-redact.test.mjs tests/governance-workflow-pins.test.mjs tests/providers-router-policy.test.mjs tests/providers-fallback.test.mjs && MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/conversation-simple-direct.test.mjs && MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/search-decoupling.test.mjs && MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/fact-path-contracts.test.mjs && MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/project-resume-lease.test.mjs && MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/project-builder-recovery.test.mjs && MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/project-user-value-live.test.mjs && MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/project-standalone.test.mjs",
+    "test:app-builder": "MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/project-builder-recovery.test.mjs tests/project-user-value-live.test.mjs",
+    "test:security": "node --import tsx --test --test-timeout=60000 tests/security-headers.test.mjs tests/security-redact.test.mjs",
+    "test:answer-quality": "node --import tsx --test --test-timeout=60000 tests/search-retrieval.test.mjs tests/conversation-simple-direct.test.mjs tests/fact-path-contracts.test.mjs",
+    "test:agents": "node --import tsx --test tests/agents-contract.test.mjs",
+    "test:governance": "node --import tsx --test tests/governance-repo.test.mjs tests/governance-workflow-pins.test.mjs",
+    "test:diagnostics": "node --import tsx --test tests/diagnostics-ops.test.mjs",
+    "test:project": "MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/project-mode-contract.test.mjs tests/project-resume-lease.test.mjs tests/project-builder-recovery.test.mjs tests/project-user-value-live.test.mjs tests/project-standalone.test.mjs",
+    "test:project-diagnostics": "node --import tsx --test tests/diagnostics-ops.test.mjs",
+    "immogr:probe-batch": "node --import tsx scripts/immogr-local-probe-batch.mjs",
+    "scripts:integrity": "node scripts/scripts-integrity.mjs",
+    "eval:baseline": "node scripts/baseline-eval.mjs",
+    "test:project-user-value": "node scripts/project-user-value-eval.mjs",
+    "test:project-user-value-live": "node scripts/project-user-value-live.mjs",
+    "check": "node scripts/run-dag.mjs --profile check",
+    "test": "npm run test:core",
+    "version:sync": "node scripts/version-metadata.mjs --write",
+    "version:check": "node scripts/version-metadata.mjs",
+    "docs:integrity": "node scripts/docs-integrity.mjs && node scripts/docs-reference-integrity.mjs && node scripts/docs-env-example-check.mjs && node scripts/scripts-integrity.mjs",
+    "test:models": "MODEL_MIN_INTERVAL_MS=0 node --import tsx --test --test-timeout=60000 tests/providers-models.test.mjs",
+    "docs:check": "node scripts/docsCheckInventories.mjs",
+    "docs:generate": "node scripts/docsGenerateInventories.mjs",
+    "carousel:ops": "node scripts/carousel-ops-probe.mjs",
+    "carousel:search": "node --import tsx scripts/carousel-search-smoke.mjs",
+    "carousel:render": "node scripts/carousel-render-probe.mjs",
+    "test:carousel": "node --import tsx --test tests/providers-models.test.mjs --test-name-pattern=carousel|Carousel|allowlist || node --test tests/governance-repo.test.mjs",
+    "carousel:live": "node --import tsx scripts/carousel-live-smoke.mjs",
+    "test:search-heuristics": "node --import tsx --test --test-timeout=60000 tests/search-retrieval.test.mjs tests/search-decoupling.test.mjs",
+    "workflow:preflight": "node scripts/workflow-preflight.mjs",
+    "test:immogr-source-first": "node --import tsx --test --test-timeout=60000 tests/immogr-page-fetcher.test.mjs tests/immogr-source-first.test.mjs tests/immogr-source-first-isolation.test.mjs",
+    "immogr:independent-benchmark": "node --import tsx scripts/immogr-independent-benchmark.mjs",
+    "immogr:archive-budget": "node scripts/immogr-archive-budget.mjs",
+    "immogr:process-archive": "node scripts/immogr-process-archive.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "dejavu-fonts-ttf": "^2.37.3",
+    "docx": "^9.9.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "jszip": "^3.10.2",
+    "lucide-react": "^0.546.0",
+    "pdfkit": "^0.20.2",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "unpdf": "^1.8.1",
+    "vite": "^8.3.0",
+    "zod": "^4.6.6",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "@types/pdfkit": "^0.17.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "playwright": "^1.63.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.8.2",
+    "tsx": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=22.12 <25"
+  }
+}
 
-## Current product contract
-ImmoGR builds a direct-to-owner rental prospect register. It discovers independent residential units with rental history in the selected locality and identifies owners/landlords and public direct contact routes. Historical tourist/seasonal rental evidence is a primary discovery path. A current listing is not required.
 
-## Required sequence
-1. Build the locality profile and address-history map.
-2. Discover local historical source families independently. Generated discovery queries target accommodation directories, brochures, public PDFs, municipal/tourism archives, old owner websites, classified archives, web archives, and historical rental offers. They must not default to portal/aggregator inventories.
-3. Inventory every relevant brochure/catalogue issue, public PDF, archive, municipal/tourism source, owner site, and local classified source.
-4. Fully enumerate every catalogue/document page and every individual property entry.
-5. Resolve each entry to an independent residential unit and verify exact locality.
-6. Attach dated rental episodes and exact source evidence.
-7. Investigate owner/landlord identity and public direct contacts, distinguishing hosts, managers, agencies, and platforms.
-8. Deduplicate properties and offers separately.
-9. Assess current public marketing only as a bounded observation; historical-only prospects remain valid.
-10. Report property cards first, then owner/contact metrics, source coverage, gaps, and pending work.
+## Scheduled archive property processing
 
-## Retired approaches
-- Current portal/aggregator-first crawling is not the ImmoGR method.
-- Agency and platform inventories are supporting sources, not the desired result.
-- No Surface A / Surface B split exists.
-- No monthly rent, CHF price, room-count, availability, or current-detail-page admission gate exists.
-- Benchmark manifests and existing property lists are never search inputs.
-
-## Implementation boundary
-An earlier source-first crawler or endpoint is not proof that this workflow is implemented. Inspect current code and report each phase as implemented, partial, or not implemented. Complete method: `docs/IMMOGR_MISSION_AND_METHOD.md`.
-
-
-## PATCH 2 — locality profile and historical-source query generation
-The runtime derives a profile from the selected canonical locality, optional aliases, explicit excluded localities, and research-period bounds. It generates independent search seeds for the historical/local source families above. A generated search URL is only a discovery seed—not source evidence or a property card. Search-result pages are processed under the same locality containment and public-fetch rules as all other sources. The profile boundary is canonical-locality-only unless verified aliases are supplied; adjacent localities are exclusions, not fallback targets.
-
-This is only a first discovery layer. Search-engine availability, exhaustive archive inventory, page/entry coverage accounting, source validation, and archive-specific adapters remain incomplete.
-
-## PATCH 3 — document and catalogue coverage ledger
-
-Each fetched observation now reports the extraction coverage class (`html_text`, `pdf_text`, or `pdf_partial`), and PDFs report detected page count plus locality-filtered entry candidates. Run summaries aggregate catalogue pages, PDF documents/pages, extracted entry candidates, pages with text, partial PDFs, and pages that produced cards. PDF text extraction page ceiling is raised from 40 to 80 pages; larger files remain explicitly unsupported rather than silently appearing complete. These are retrieval/extraction coverage indicators, not a claim that the catalogue has been exhaustively enumerated or OCR-complete.
-
-
-## PATCH 4 — property identity and rental episodes
-
-A deterministic property identity candidate groups normalized accommodation names within the exact locality, while source URLs remain attached. Rental episodes are separate source observations: observed date, historical/seasonal label if explicitly present, rental format, price and period, and a bounded source quote. This identity heuristic is not address-level verification; ambiguous matches must remain unresolved. Migration 059 adds independent property, episode, and evidence tables. The source-first run now emits `propertyCandidates` for review and diagnostics; database persistence/owner resolution remain follow-up work.
-
-
-## PATCH 5 — public contact evidence and role separation
-
-Public email/phone candidates are extracted only from retrieved public source text and linked only to properties whose evidence source URL matches. Role labels require textual evidence: owner/landlord, host, manager, agency, platform, tourism office, or source publisher. The contact record retains its source URL, source ID, observed timestamp, and contextual quote. An unclassified public contact is not promoted to an owner lead. A catalogue-wide tourism office contact remains an intermediary, not a direct owner contact. Migration 060 adds a public-contact evidence table; the run currently emits candidates, while automatic database persistence and contact-page crawling remain pending.
-
-
-## PATCH 6 — prospect register UI
-
-The ImmoGR UI now renders property identity candidates as a separate prospect register with rental episodes, period/format/price evidence, source links, public contacts, explicit owner/landlord-vs-intermediary role labels, and filters for direct owner contact, intermediary, historical rental, and no-contact records. It shows counts for properties, rental episodes, explicit owner-role contacts, intermediaries, historical prospects, and contact gaps. The UI does not claim that heuristic identity or a public contact has been verified. The candidate registry remains run-report based; database persistence is not wired yet.
+The production ImmoGR runtime performs an initial local-archive property-processing pass after startup and then repeats it every 10 minutes. It reads the latest GitHub main archive using the existing server credential. Source acquisition remains independent on the existing 3–4 minute KeepAlive cycle. Only numbered entries in explicit accommodation-catalogue source families become candidate cards; generated cards retain source URL and quotation and remain marked for review. Existing verified cards are preserved, and concurrent archive writes are merged by property ID.
