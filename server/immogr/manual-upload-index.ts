@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { inferLocalityFromText } from './archive-locality-config.ts';
+import { ARCHIVE_LOCALITY_IDS, inferLocalityFromText } from './archive-locality-config.ts';
 import { readdir, readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 
@@ -80,7 +80,7 @@ async function loadOne(localityId: string, filename: string): Promise<ManualUplo
 }
 
 export async function readManualUploadDocuments(localityId: string): Promise<ManualUploadDocument[]> {
-  if (!Object.hasOwn(LOCALITY_ALIASES, localityId)) throw new Error('UNKNOWN_LOCALITY');
+  if (!ARCHIVE_LOCALITY_IDS.includes(localityId)) throw new Error('UNKNOWN_LOCALITY');
   let filenames: string[];
   try { filenames = (await readdir(ROOT)).sort((a, b) => a.localeCompare(b, 'de-CH')); }
   catch (error) {
