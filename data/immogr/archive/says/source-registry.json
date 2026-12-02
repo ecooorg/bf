@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-02T18:11:36.383Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7d2c73e801c21fb9",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: Swiss ink deal with Moderna for 4.5M doses of COVID vaccine",
+      "canonicalUrl": "https://archive.org/details/A63_20200807130036205",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T18:15:02.884Z",
+      "lastCheckedAt": "2026-12-02T18:15:02.884Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
