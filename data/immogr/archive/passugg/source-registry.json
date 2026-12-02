@@ -7475,6 +7475,18 @@
       "lastCheckedAt": "2026-12-02T08:29:14.636Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b7091ac9826a952d",
+      "localityId": "passugg",
+      "name": "Travaux de la Société botanique de Genève New Last added 29.06.2026 1952-1967",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/sau-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:31:31.858Z",
+      "lastCheckedAt": "2026-12-02T08:31:31.858Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
