@@ -5951,6 +5951,18 @@
       "lastCheckedAt": "2026-12-02T05:04:50.074Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3c2e3f66faad203a",
+      "localityId": "passugg",
+      "name": "Zeitschrift Gehörlosen-Zeitung",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/son-005",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:06:31.472Z",
+      "lastCheckedAt": "2026-12-02T05:06:31.472Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
