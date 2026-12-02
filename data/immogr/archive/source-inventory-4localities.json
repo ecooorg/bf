@@ -33692,10 +33692,15 @@
       "title": "Staatsarchiv Graubünden 9",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden",
       "period": "Discovered as a linked public archive/document from Saulle Hippenmeyer, Immacolata 9",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Saulle%20Hippenmeyer,%20Immacolata"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Saulle%20Hippenmeyer,%20Immacolata",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:04:31.673Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:04:31.673Z"
     },
     {
       "recordId": "src-d987bc0022a0082f",
@@ -126334,6 +126339,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:journal=swo-001"
+    },
+    {
+      "recordId": "src-950d9a5b02654a75",
+      "sourceId": "src-950d9a5b02654a75",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Saulle+Hippenmeyer%2C+Immacolata&f:editor=Staatsarchiv+Graub%C3%BCnden&lang=de",
+      "period": "Discovered as a linked public archive/document from Staatsarchiv Graubünden 9",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-9177039ce5cd82cd",
+      "sourceId": "src-9177039ce5cd82cd",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Saulle+Hippenmeyer%2C+Immacolata&f:editor=Staatsarchiv+Graub%C3%BCnden&lang=fr",
+      "period": "Discovered as a linked public archive/document from Staatsarchiv Graubünden 9",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-5a3e5ab76304dec2",
+      "sourceId": "src-5a3e5ab76304dec2",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Saulle+Hippenmeyer%2C+Immacolata&f:editor=Staatsarchiv+Graub%C3%BCnden&lang=en",
+      "period": "Discovered as a linked public archive/document from Staatsarchiv Graubünden 9",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-ffc306628026319f",
+      "sourceId": "src-ffc306628026319f",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Autor Saulle Hippenmeyer, Immacolata",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Staatsarchiv%20Graub%C3%BCnden",
+      "period": "Discovered as a linked public archive/document from Staatsarchiv Graubünden 9",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden"
+    },
+    {
+      "recordId": "src-4ab8e24d76e59732",
+      "sourceId": "src-4ab8e24d76e59732",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Geschichte, Geografie 9",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden",
+      "period": "Discovered as a linked public archive/document from Staatsarchiv Graubünden 9",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Saulle%20Hippenmeyer,%20Immacolata&f:editor=Staatsarchiv%20Graub%C3%BCnden"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -126354,7 +126424,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T03:04:14.272Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T03:04:31.673Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
