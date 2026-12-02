@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-02T10:34:03.462Z",
+  "updatedAt": "2026-12-02T10:35:03.459Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -107,8 +107,8 @@
       "label": "Owner-supplied permitted public-source exports",
       "priority": 5,
       "status": "not_started",
-      "sourceCount": 2,
-      "documentCount": 2,
+      "sourceCount": 0,
+      "documentCount": 0,
       "note": "None supplied."
     },
     {
@@ -314,7 +314,7 @@
     }
   ],
   "totals": {
-    "sources": 136,
+    "sources": 134,
     "documents": 120,
     "pages": 48,
     "entries": 237,
