@@ -13972,6 +13972,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Mulin%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-073f47c81ed01603",
+      "locality": "untervaz",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Untervaz: /view/bmb-002/2010/0/384",
+      "url": "https://www.e-periodica.ch/view/bmb-002/2010/0/384",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-928348547389fb12",
+      "locality": "untervaz",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Untervaz: /view/bmb-002/2010/0/385",
+      "url": "https://www.e-periodica.ch/view/bmb-002/2010/0/385",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-73788986dfdffc38",
+      "locality": "untervaz",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Untervaz: /view/bmb-002/2010/0/386",
+      "url": "https://www.e-periodica.ch/view/bmb-002/2010/0/386",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-974ad0ed6e5a0574",
+      "locality": "untervaz",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Untervaz: [Kieswerk Untervaz] [Dokumentensammlung] 1965-1968 Basel, Schweiz. Wirtschaftsarchiv , SWA Urprod. Ac 318",
+      "url": "https://swisscollections.ch/Record/991150483259705501?sid=268738663",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Untervaz%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b2355c95438eb220",
+      "locality": "untervaz",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Untervaz: [Holcim (Schweiz) AG - Zementwerk Untervaz (Zementfabrik) - Untervaz] [Dokumentensammlung] 1957- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bc 34",
+      "url": "https://swisscollections.ch/Record/991105264459705501?sid=268738663",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Untervaz%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a1c6261f4f01fd56",
+      "locality": "untervaz",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Untervaz: [Griston Holding (Kieswerk) - Untervaz] [Dokumentensammlung] 1996- Basel, Schweiz. Wirtschaftsarchiv , SWA Urprod. Ac 324",
+      "url": "https://swisscollections.ch/Record/991150217539705501?sid=268738663",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Untervaz%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14787,11 +14865,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T19:42:01.369Z",
-      "leadsAdded": 15,
+      "lastProbedAt": "2026-12-02T22:11:53.900Z",
+      "leadsAdded": 21,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
@@ -14800,17 +14878,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:42:01.369Z"
@@ -15732,7 +15806,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "trin-mulin",
-  "lastDiscoveryAt": "2026-12-02T22:08:51.423Z",
+  "discoveryCursorLocality": "untervaz",
+  "lastDiscoveryAt": "2026-12-02T22:11:53.900Z",
   "propertyProcessingCursorLocality": "rhazuns"
 }
