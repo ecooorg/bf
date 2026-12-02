@@ -1,3 +1,7 @@
+## C132 — P132.17: merge generated catalogue candidates into unit cards (2026-12-02)
+- When a previous candidate card shares a building label with a better-matched unit record, merge its evidence into the unit-level card and remove the duplicate candidate. This also repairs duplicates if an earlier deployment ran before the unit-matching correction.
+- Synchronize package metadata to 132.17.
+
 ## C132 — P132.16: preserve unit-level identity during catalogue matching (2026-12-02)
 - Match a building-level catalogue label to an existing unit card only when map reference, rooms and area distinguish exactly that unit. This links repeated Sunnegga catalogue entries to their separate apartment cards without merging upper/lower Montalin units into one record.
 - Synchronize package metadata to 132.16.
