@@ -6647,6 +6647,18 @@
       "lastCheckedAt": "2026-12-02T09:46:38.327Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-952be722f6fd9907",
+      "localityId": "chur",
+      "name": "Nachruf 883",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Obituary&f:editor=Verlags-AG%20der%20akademischen%20technischen%20Vereine",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:47:44.817Z",
+      "lastCheckedAt": "2026-12-02T09:47:44.817Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
