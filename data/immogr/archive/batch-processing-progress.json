@@ -41,9 +41,10 @@
     "parpan",
     "pratval",
     "rodels",
-    "rothenbrunnen"
+    "rothenbrunnen",
+    "says"
   ],
-  "currentLocality": "says",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -435,8 +436,18 @@
       "processedLocalities": [
         "rothenbrunnen"
       ]
+    },
+    {
+      "localityId": "says",
+      "status": "completed",
+      "commitSha": "8036213c69bb0863a156602e951a6f834339ce00",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "says"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:38:42.860Z"
+  "updatedAt": "2026-12-02T21:38:49.349Z"
 }
