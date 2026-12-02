@@ -11915,10 +11915,10 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-01T23:56:47.478Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-02T00:01:59.279Z",
       "lastError": "SOURCE_HTTP_400",
-      "nextAttemptAt": "2026-12-02T00:01:48.447Z",
+      "nextAttemptAt": "2026-12-02T00:12:00.104Z",
       "failureClass": "transient"
     },
     {
@@ -60853,7 +60853,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T00:01:49.371Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T00:01:59.279Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
