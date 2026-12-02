@@ -8051,6 +8051,18 @@
       "lastCheckedAt": "2026-12-02T09:37:53.032Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-601f8116eb12b213",
+      "localityId": "passugg",
+      "name": "3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&page=3",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:39:42.529Z",
+      "lastCheckedAt": "2026-12-02T09:39:42.529Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
