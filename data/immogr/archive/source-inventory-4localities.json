@@ -81193,10 +81193,15 @@
       "title": "Original image: File:Angelica Kauffmann - a biography (IA angelicakauffman00gera 0).pdf",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Angelica_Kauffmann_-_a_biography_%28IA_angelicakauffman00gera_0%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "Public domain",
-      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C"
+      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T05:11:57.985Z",
+      "lastError": "SOURCE_TOO_LARGE",
+      "nextAttemptAt": "2026-12-02T05:16:58.171Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-a14685b0501f08a2",
@@ -169903,7 +169908,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T05:11:44.275Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T05:11:57.985Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
