@@ -5039,6 +5039,18 @@
       "lastCheckedAt": "2026-12-02T03:21:29.671Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3423971da2f5d0b5",
+      "localityId": "praden",
+      "name": "Pieth, Friedrich 4",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Pieth,%20Friedrich&f:editor=F.%20Pieth",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:22:53.175Z",
+      "lastCheckedAt": "2026-12-02T03:22:53.175Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
