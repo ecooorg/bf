@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:26:28.462Z",
+  "generatedAt": "2026-12-02T17:29:46.366Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -279,8 +279,8 @@
     },
     "praden": {
       "queue": {
-        "total": 108,
-        "pending": 0,
+        "total": 111,
+        "pending": 3,
         "captured": 96,
         "metadata_only": 3,
         "manual_review": 9,
@@ -370,13 +370,13 @@
           "total": 4
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 2,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 3
+          "total": 6
         },
         "e_periodica_discovery": {
           "pending": 0,
@@ -510,8 +510,8 @@
     },
     "passugg": {
       "queue": {
-        "total": 54,
-        "pending": 0,
+        "total": 57,
+        "pending": 3,
         "captured": 39,
         "metadata_only": 3,
         "manual_review": 12,
@@ -583,13 +583,13 @@
           "total": 3
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 3,
           "metadata_only": 0,
           "manual_review": 5,
           "error": 0,
           "other": 0,
-          "total": 8
+          "total": 11
         }
       },
       "documents": 35,
@@ -705,8 +705,8 @@
     },
     "chur": {
       "queue": {
-        "total": 242,
-        "pending": 0,
+        "total": 249,
+        "pending": 7,
         "captured": 198,
         "metadata_only": 7,
         "manual_review": 37,
@@ -796,31 +796,31 @@
           "total": 7
         },
         "internet_archive_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 12,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 12
+          "total": 15
         },
         "openalex_discovery": {
-          "pending": 0,
+          "pending": 1,
           "captured": 12,
           "metadata_only": 4,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 16
+          "total": 17
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 9,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 10
+          "total": 13
         },
         "historical_local_history": {
           "pending": 0,
