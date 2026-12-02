@@ -5483,6 +5483,18 @@
       "lastCheckedAt": "2026-12-02T04:03:30.774Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-116e60df5347e6a1",
+      "localityId": "praden",
+      "name": "Sozialwissenschaften 44",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:editor=B%C3%BCndnerischer%20Lehrerverein",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:04:49.083Z",
+      "lastCheckedAt": "2026-12-02T04:04:49.083Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
