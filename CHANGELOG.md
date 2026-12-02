@@ -1,5 +1,15 @@
 # BiForge — Changelog
 
+## 2026-12-02 — P132.28 — reject numbered archive UI controls
+
+### Change record
+
+**Summary:** Reject every `Zeige N mehr` pagination/control title, rather than only the literal `Zeige 5 mehr`, so E-Periodica interface fragments cannot remain in locality queues or be captured as archive documents.
+
+### Technical record
+
+**Implementation:** Apply a numeric-pattern junk-title filter before queue selection and during stored-document cleanup. Extend the existing ImmoGR archive collector regression suite for counts 4, 12 and 45, including queue removal; register that suite in `docs/TEST_MAP.md`. Preserve the existing locality, date, rights and pending-queue gates. Hosted CI and Render verification are recorded after this commit.
+
 ## 2026-12-02 — P132.27 — restore and harden ImmoGR archive collector
 
 ### Change record
