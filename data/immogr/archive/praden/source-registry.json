@@ -5003,6 +5003,18 @@
       "lastCheckedAt": "2026-12-02T03:18:55.777Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-39ea05ddc5e9acf7",
+      "localityId": "praden",
+      "name": "Register 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Index&f:editor=F.%20Pieth",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:19:48.080Z",
+      "lastCheckedAt": "2026-12-02T03:19:48.080Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
