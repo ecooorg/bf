@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-326febac1764925e",
+      "localityId": "churwalden",
+      "name": "Official municipality portal: Churwalden",
+      "canonicalUrl": "https://www.churwalden.ch/",
+      "canonicalDomain": "www.churwalden.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:06:06.707Z",
+      "lastCheckedAt": "2026-12-02T16:06:06.707Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
