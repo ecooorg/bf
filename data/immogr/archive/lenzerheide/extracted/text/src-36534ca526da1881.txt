@@ -1,0 +1,428 @@
+Lenzerheide 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Lenzerheide 
+
+ Lenzerheide: mit Wandervorschlägen / Winterwege
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Lenzerheide : mit Wandervorschlägen / Winterwege / Kartographie und Druck: Orell Füssli Kartographie AG, Zürich - Lenzerheide , [2013] 
+
+ 1 Karte : mehrfarbig ; 83 x 62 cm, gef. 17 x 11 cm 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 49: 59 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991088004429705501 
+
+ 005 
+ 20201229194540.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 130814s2013 sz | | ger 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0092700 
+ |e  E0094100 
+ |f  N0465100 
+ |g  N0463900 
+
+ 035 
+
+ |a  (swissbib)196638607-41slsp_network 
+
+ 035 
+
+ |a  196638607 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)009927133EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991088004429705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990099271330205508 
+ |9  (41SLSP_UZB)990099271330205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Lenzerheide 
+ |b  mit Wandervorschlägen / Winterwege 
+ |c  Kartographie und Druck: Orell Füssli Kartographie AG, Zürich 
+
+ 255 
+
+ |a  1:25 000 
+ |c  E 9°27'-E 9°41'/N 46°51'-N 46°39' 
+
+ 264 
+
+ 1 
+
+ |a  Lenzerheide 
+ |b  Lenzerheide Marketing und Support AG 
+ |c  [2013] 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  83 x 62 cm, gef. 17 x 11 cm 
+
+ 500 
+
+ |a  "Kartengrundlage: Landeskarte 1:25 000, reproduziert mit Bewilligung von swisstopo (596-D/091111)" 
+
+ 500 
+
+ |a  Nachführungsstand: 2007/2008/2009 
+
+ 500 
+
+ |a  Grundlagen Wanderwegnetz: Fachstelle für Langsamverkehr des Kantons Graubünden 
+
+ 500 
+
+ |a  Rückseite: 4 Panoramen (Wandern Panorama Ost; Wandern Panorama West; Winterwandern Ost; Winterwandern West), Wandervorschläge mit Marschzeiten; Abb. 
+
+ 650 
+
+ 7 
+
+ |a  Wandern 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Lenzerheide (Tal, Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 710 
+ 2 
+
+ |a  Orell Füssli Kartographie 
+ |0  (DE-588)1076106722 
+
+ 852 
+ 4 
+
+ |b  Z04 
+ |c  KM05 
+ |j  16 Jh 49: 59 
+ |9  (41SLSP_UZB)990099271330205508 
+
+ 900 
+
+ |a  IDSZ1ZH 
+
+ 900 
+
+ |a  IDSZ2zbzkar201308e 
+ |c  IDSZ2gern 
+ |d  IDSZ2zbzswk201308c 
+
+ 949 
+
+ |c  KM05 
+ |p  68 
+ |j  16 Jh 49: 59 
+ |b  Z04 
+ |9  (41SLSP_UZB)990099271330205508 
+
+ 965 
+
+ |a  Thematische Karte [Formschlagwort Sondersammlungen] 
+ |2  uzb-ZK 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990099271330205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990099271330205508 
+ |9  (41SLSP_UZB)990099271330205508 
+
+ 990 
+
+ |a  ZB912 
+ |2  Z01 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990099271330205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 49: 59 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Gedruckte Karte 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Lenzerheide : mit Wandervorschlägen / Winterwege / Kartographie und Druck: Orell Füssli Kartographie AG, Zürich 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Lenzerheide , Lenzerheide Marketing und Support AG , [2013] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Kartendaten und Karteninformationen: 
+
+ 1:25 000 ; E 9°27&#039;-E 9°41&#039;/N 46°51&#039;-N 46°39&#039; 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Karte : mehrfarbig ; 83 x 62 cm, gef. 17 x 11 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Körperschaft: 
+
+ Orell Füssli Kartographie GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ Lenzerheide 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Sachbegriff: 
+
+ Wandern 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Lenzerheide (Tal, Graubünden, Schweiz) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Thematische Karte [Formschlagwort Sondersammlungen] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Allgemeine Anmerkung: 
+
+ "Kartengrundlage: Landeskarte 1:25 000, reproduziert mit Bewilligung von swisstopo (596-D/091111)" 
+
+ Nachführungsstand: 2007/2008/2009 
+
+ Grundlagen Wanderwegnetz: Fachstelle für Langsamverkehr des Kantons Graubünden 
+
+ Rückseite: 4 Panoramen (Wandern Panorama Ost; Wandern Panorama West; Winterwandern Ost; Winterwandern West), Wandervorschläge mit Marschzeiten; Abb. 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991088004429705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)196638607-41slsp_network 
+
+ 196638607 
+
+ (NEBIS)009927133EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991088004429705501 
+
+ (41SLSP_UZB)990099271330205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen
