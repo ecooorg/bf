@@ -5771,6 +5771,18 @@
       "lastCheckedAt": "2026-12-02T08:03:37.281Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bfb6cae48b1fb296",
+      "localityId": "chur",
+      "name": "Hochparterre : Zeitschrift für Architektur und Design 134",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=hoc-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:05:38.303Z",
+      "lastCheckedAt": "2026-12-02T08:05:38.303Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
