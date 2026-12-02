@@ -5939,6 +5939,18 @@
       "lastCheckedAt": "2026-12-02T04:50:05.081Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5512aec0c2673e8a",
+      "localityId": "praden",
+      "name": "Bündner Jahrbuch : Zeitschrift für Kunst, Kultur und Geschichte Graubündens 23",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:journal=bjb-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:51:00.082Z",
+      "lastCheckedAt": "2026-12-02T04:51:00.082Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
