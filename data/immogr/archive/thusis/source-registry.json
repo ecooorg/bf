@@ -73,18 +73,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-866a75b68233952a",
-      "localityId": "thusis",
-      "name": "SwissCollections record for Thusis: Die eisenhaltige Gypstherme von Pignieu-Andeer oberhalb Thusis an der Splügenstrasse [Fr. Goll] 1882 Zuerich : Buchdr. Orell Fuessli Zürich, ZB, Weitere Sammlungen , DE 1052",
-      "canonicalUrl": "https://swisscollections.ch/Record/991134016429705501?sid=268728592",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T18:19:37.180Z",
-      "lastCheckedAt": "2026-12-02T18:19:37.180Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-f72ac1a09afc970c",
       "localityId": "thusis",
       "name": "SwissCollections record for Thusis: Die eisenhaltige Gypstherme von Pignieu-Andeer oberhalb Thusis an der Splügenstrasse : 3290 Fuss über Meer [Fr. Goll] 1882 Zürich : Orell, Füssli & Co. Luzern, ZHB , Bro.15987.8 Basel, Universitätsbibliothek , UBH hw IV 38:26",
@@ -105,18 +93,6 @@
       "sourceFamily": "swisscollections_bibliographic_discovery",
       "firstSeenAt": "2026-12-02T20:56:20.620Z",
       "lastCheckedAt": "2026-12-02T20:56:20.620Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
-      "sourceId": "src-eed1e66d5f546e2a",
-      "localityId": "thusis",
-      "name": "SwissCollections record for Thusis: Die eisenhaltige Gypstherme von Pignieu-Andeer oberhalb Thusis an der Splügenstrasse [Fr. Goll] 1882 Zuerich : Buchdr. Orell Fuessli Zürich, ZB, Weitere Sammlungen , DE 1052",
-      "canonicalUrl": "https://swisscollections.ch/Record/991134016429705501?sid=268735448",
-      "canonicalDomain": "swisscollections.ch",
-      "sourceFamily": "swisscollections_bibliographic_discovery",
-      "firstSeenAt": "2026-12-02T20:59:45.217Z",
-      "lastCheckedAt": "2026-12-02T20:59:45.217Z",
       "rightsStatus": "pending",
       "status": "captured_text"
     },
