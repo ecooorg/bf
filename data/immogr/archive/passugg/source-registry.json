@@ -5879,6 +5879,18 @@
       "lastCheckedAt": "2026-12-02T04:55:05.579Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b6fbb8d77a19e6cd",
+      "localityId": "passugg",
+      "name": "IIIF",
+      "canonicalUrl": "https://www.e-periodica.ch/iiif/bjb-002:1978:20::4/manifest",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:56:00.380Z",
+      "lastCheckedAt": "2026-12-02T04:56:00.380Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

@@ -23783,10 +23783,15 @@
       "title": "IIIF",
       "url": "https://www.e-periodica.ch/iiif/bjb-002:1978:20::4/manifest",
       "period": "Discovered as a linked public archive/document from Beziehung bildet Passugg einen Sonderfall. Im Jahre 1941 wurde die Rhäziinser Mineralquelle der Passugger Heilquellen AG einverleibt. Diese Quelle wurde erstmal",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/view/bjb-002/1978/20/178"
+      "discoveredFrom": "https://www.e-periodica.ch/view/bjb-002/1978/20/178",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:56:00.380Z",
+      "finalUrl": "https://www.e-periodica.ch/iiif/bjb-002:1978:20::4/manifest",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:56:00.380Z"
     },
     {
       "recordId": "src-0aea4153b0e3de91",
@@ -166708,7 +166713,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T04:55:47.377Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T04:56:00.380Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
