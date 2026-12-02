@@ -165,7 +165,7 @@ export function startKeepAlive(options: { onScheduledVisit?: () => Promise<void>
     timer.unref?.();
   };
 
-  console.log(`[KeepAlive] started, target: ${baseUrl}, cadence 3–4 min (health + scheduled 20-source ImmoGR archive batch)`);
+  console.log(`[KeepAlive] started, target: ${baseUrl}, cadence 3–4 min (health + scheduled 8-source ImmoGR archive batch)`);
   schedule(rnd(FIRST_PING_MIN_MS, FIRST_PING_MAX_MS));
 
   return () => {
