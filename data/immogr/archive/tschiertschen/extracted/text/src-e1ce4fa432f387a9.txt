@@ -1,0 +1,193 @@
+Eine Erinnerung am Prof. G[ottfried] L[udwig] Theobald 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Eine Erinnerung am Prof. G[ott... 
+
+ Eine Erinnerung am Prof. G[ottfried] L[udwig] Theobald: Vortrag
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Eine Erinnerung am Prof. G[ottfried] L[udwig] Theobald : Vortrag - [Erscheinungsort nicht ermittelbar] , [1881] 
+
+ 1 Bd. 
+
+ LEADER 
+ 00000naa a22000002c 4500 
+
+ 001 
+ 991105119619705501 
+
+ 005 
+ 20201223015817.0 
+
+ 008 
+ 100609s1881 sz 00| | ger 
+
+ 035 
+
+ |a  (swissbib)005748747-41slsp_network 
+
+ 035 
+
+ |a  005748747 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSLU)000894242ILU01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991105119619705501 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914316262105505 
+ |9  (41SLSP_RZS)9914316262105505 
+
+ 040 
+
+ |a  SzZuIDS LU LUZHB 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  <<Eine>> Erinnerung am Prof. G[ottfried] L[udwig] Theobald 
+ |b  Vortrag 
+
+ 264 
+
+ 1 
+
+ |a  [Erscheinungsort nicht ermittelbar] 
+ |c  [1881] 
+
+ 300 
+
+ |a  1 Bd. 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 500 
+
+ |a  Name des Verfassers: Truog, ? 
+
+ 773 
+ 0 
+
+ |t  Bündnerisches Monatsblatt 
+ |g  1881 
+ |g  yr:1881 
+ |g  no:1881 
+ |q  1881 
+ |w  (IDSLU)000247891ILU01 
+
+ 986 
+
+ |a  (41SLSP_RZS)9914316262105505 
+ |9  (41SLSP_RZS)9914316262105505 
+
+ 990 
+
+ |f  medea 519785 
+ |9  LOCAL 
+ |9  (41SLSP_RZS)9914316262105505 
+
+ 998 
+
+ |a  no_inventory_analytical 
+ |9  local 
+ |9  (41SLSP_RZS)9914316262105505 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Hierarchie / Kontext (aufklappbar) 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Ba

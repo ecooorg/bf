@@ -24812,10 +24812,15 @@
       "title": "1881 : Eine Erinnerung am Prof. G[ottfried] L[udwig] Theobald (1881)",
       "url": "https://swisscollections.ch/Record/991105119619705501/HierarchyTree?recordID=991105119619705501",
       "period": "Discovered as a linked public archive/document from Stiftungsurkunde der &quot;ewigen Mess&quot; zu Tschiertschen vom Jahre 1488 1899 [Erscheinungsort nicht ermittelbar]",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991103690689705501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991103690689705501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:06:43.477Z",
+      "finalUrl": "https://swisscollections.ch/Record/991105119619705501/HierarchyTree?recordID=991105119619705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:06:43.477Z"
     },
     {
       "recordId": "src-a41d0b277a4a15ac",
@@ -75732,6 +75737,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001&page=8"
+    },
+    {
+      "recordId": "src-ad6973b16302e47d",
+      "sourceId": "src-ad6973b16302e47d",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Eine Erinnerung am Prof. G[ott...",
+      "url": "https://swisscollections.ch/Record/991105119619705501",
+      "period": "Discovered as a linked public archive/document from 1881 : Eine Erinnerung am Prof. G[ottfried] L[udwig] Theobald (1881)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991105119619705501/HierarchyTree?recordID=991105119619705501"
+    },
+    {
+      "recordId": "src-0869c8ddaacb790c",
+      "sourceId": "src-0869c8ddaacb790c",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991105119619705501/https&",
+      "period": "Discovered as a linked public archive/document from 1881 : Eine Erinnerung am Prof. G[ottfried] L[udwig] Theobald (1881)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991105119619705501/HierarchyTree?recordID=991105119619705501"
+    },
+    {
+      "recordId": "src-eea5d7683a2a7c8f",
+      "sourceId": "src-eea5d7683a2a7c8f",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991105119619705501/&",
+      "period": "Discovered as a linked public archive/document from 1881 : Eine Erinnerung am Prof. G[ottfried] L[udwig] Theobald (1881)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991105119619705501/HierarchyTree?recordID=991105119619705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -75752,7 +75796,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:06:29.772Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:06:43.477Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

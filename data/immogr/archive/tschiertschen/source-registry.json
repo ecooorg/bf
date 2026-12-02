@@ -3991,6 +3991,18 @@
       "lastCheckedAt": "2026-12-02T01:05:38.672Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e1ce4fa432f387a9",
+      "localityId": "tschiertschen",
+      "name": "1881 : Eine Erinnerung am Prof. G[ottfried] L[udwig] Theobald (1881)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991105119619705501/HierarchyTree?recordID=991105119619705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:06:43.477Z",
+      "lastCheckedAt": "2026-12-02T01:06:43.477Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
