@@ -45009,10 +45009,15 @@
       "title": "Bildungsdirektion Kanton Zürich 9",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bildungsdirektion%20Kanton%20Z%C3%BCrich",
       "period": "Discovered as a linked public archive/document from Deutsch",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=praden"
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=praden",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:46:34.924Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bildungsdirektion%20Kanton%20Z%C3%BCrich",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:46:34.924Z"
     },
     {
       "recordId": "src-c58aa92107802315",
@@ -213540,6 +213545,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Moynier,%20Gustave&page=3"
+    },
+    {
+      "recordId": "src-eb2c7eb1343796f0",
+      "sourceId": "src-eb2c7eb1343796f0",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:editor=Bildungsdirektion+Kanton+Z%C3%BCrich&lang=de",
+      "period": "Discovered as a linked public archive/document from Bildungsdirektion Kanton Zürich 9",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bildungsdirektion%20Kanton%20Z%C3%BCrich"
+    },
+    {
+      "recordId": "src-c588a9a2c5f7490d",
+      "sourceId": "src-c588a9a2c5f7490d",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:editor=Bildungsdirektion+Kanton+Z%C3%BCrich&lang=fr",
+      "period": "Discovered as a linked public archive/document from Bildungsdirektion Kanton Zürich 9",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bildungsdirektion%20Kanton%20Z%C3%BCrich"
+    },
+    {
+      "recordId": "src-8d23b27298780bb8",
+      "sourceId": "src-8d23b27298780bb8",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=praden&f:editor=Bildungsdirektion+Kanton+Z%C3%BCrich&lang=en",
+      "period": "Discovered as a linked public archive/document from Bildungsdirektion Kanton Zürich 9",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bildungsdirektion%20Kanton%20Z%C3%BCrich"
+    },
+    {
+      "recordId": "src-e99f96380f93566a",
+      "sourceId": "src-e99f96380f93566a",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Typ Heft",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:editor=Bildungsdirektion%20Kanton%20Z%C3%BCrich",
+      "period": "Discovered as a linked public archive/document from Bildungsdirektion Kanton Zürich 9",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bildungsdirektion%20Kanton%20Z%C3%BCrich"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -213560,7 +213617,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T08:46:18.332Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T08:46:34.924Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

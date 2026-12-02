@@ -7691,6 +7691,18 @@
       "lastCheckedAt": "2026-12-02T08:45:29.425Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-dd0630e4fa511532",
+      "localityId": "praden",
+      "name": "Bildungsdirektion Kanton Zürich 9",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bildungsdirektion%20Kanton%20Z%C3%BCrich",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:46:34.924Z",
+      "lastCheckedAt": "2026-12-02T08:46:34.924Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
