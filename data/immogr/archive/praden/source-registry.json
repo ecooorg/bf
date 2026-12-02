@@ -3995,6 +3995,18 @@
       "lastCheckedAt": "2026-12-02T02:00:56.279Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5473fc96c5ec3f4b",
+      "localityId": "praden",
+      "name": "Bündner Monatsblatt : Zeitschrift für Bündner Geschichte, Landeskunde und Baukultur 44",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:journal=bmb-002&expand=journal",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:01:44.871Z",
+      "lastCheckedAt": "2026-12-02T02:01:44.871Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
