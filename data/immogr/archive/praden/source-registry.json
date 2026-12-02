@@ -5303,6 +5303,18 @@
       "lastCheckedAt": "2026-12-02T03:43:16.373Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e5fb48a7a94e4dba",
+      "localityId": "praden",
+      "name": "Kapitel 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Chapter&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:44:05.284Z",
+      "lastCheckedAt": "2026-12-02T03:44:05.284Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
