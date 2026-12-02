@@ -13620,6 +13620,123 @@
       "finalUrl": "https://swisscollections.ch/Record/991114874039705501?sid=268735889",
       "captureReason": null,
       "capturedAt": "2026-12-02T21:10:46.021Z"
+    },
+    {
+      "recordId": "src-b32094b552199640",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Chur: Protokoll der Delegiertenversammlung des Verbandes Lehrerinnen und Lehrer Graubünden : vom 26. September 2003, 13.30 Uhr an der PFH Chur",
+      "url": "https://www.e-periodica.ch/view/jbl-002/2003/65/178",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Chur%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-05adf0b9f18005a2",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Chur: /view/jbl-002/2003/65/182",
+      "url": "https://www.e-periodica.ch/view/jbl-002/2003/65/182",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Chur%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a79935af0781bc32",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Chur: Die Churer Fleischtorte : ein Kochrezept aus dem Kanton Graubünden",
+      "url": "https://www.e-periodica.ch/view/hoc-001/1994/7/74",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Chur%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-dff31e49bfde27bc",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Chur: Conzession des Kantons Graubünden für den Bau einer Eisenbahn von Chur bis zur Kantonsgrenze auf dem Lukmanier [der Kleine Rath des Kantons Graubünden] 1857 Schweiz : [Verlag nicht ermittelbar] Aarau, Aargauer Kantonsbibliothek , AKB Br 40/0",
+      "url": "https://swisscollections.ch/Record/991171271701305501?sid=268735995",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-50a90972512f7bc2",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Chur: Graubünden singt : = Cantica raetica : Volkslieder aus den drei Sprachkulturen Rätiens : Walserdeutsch, Quarta Lingua, Valli [1975] [Savognin] : Ediziuns Canzuns Popularas Zürich, ZB, Musikabteilung , Ton A 1248",
+      "url": "https://swisscollections.ch/Record/991136209039705501?sid=268735995",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-192edfdb577664af",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Chur: Reisekarte Graubünden : = Carta turistica dei Grigioni = Carte de voyage des Grisons = Tourist map of the Grisons Red.: Eduard Imhof ; hrsg. von der Rhätischen Bahn 1990 1 Karte 1:250 000 Zürich, ZB, Kartensammlung , 16 Jh 48: 49",
+      "url": "https://swisscollections.ch/Record/991019635419705501?sid=268735995",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Chur%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-fd02a5de6485326d",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Geschichte der Republik der drei Bünde (Graubünden) im achtzehnten Jahrhundert. 2",
+      "url": "https://archive.org/details/11316091bsb",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-6475508e49bee1a2",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Swiss authorities ban fireworks as heatwave parches Europe",
+      "url": "https://archive.org/details/A63_20180726124816379",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-9e9e0795c7d53995",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Kleine deutsch-italienisch-romanische Wörtersammlung: zum Gebrauch in den romanischen Landschulen des Kantons Graubünden",
+      "url": "https://archive.org/details/11280165bsb",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13663,32 +13780,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T18:22:25.971Z",
-      "leadsAdded": 16,
+      "lastProbedAt": "2026-12-02T21:13:59.098Z",
+      "leadsAdded": 25,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "leads_added",
-        "openalex": "http_401"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
+          "error:The operation was aborted due to timeout"
         ],
         [
           "openalex",
-          "http_401"
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
-      "openAlexPages": 0
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-02T21:13:59.098Z"
     },
     {
       "locality": "araschgen",
@@ -15443,7 +15561,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "passugg",
-  "lastDiscoveryAt": "2026-12-02T21:10:33.213Z",
+  "discoveryCursorLocality": "chur",
+  "lastDiscoveryAt": "2026-12-02T21:13:59.098Z",
   "propertyProcessingCursorLocality": "maladers"
 }

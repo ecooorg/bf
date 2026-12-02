@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T21:11:09.629Z",
+  "generatedAt": "2026-12-02T21:13:59.098Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -705,8 +705,8 @@
     },
     "chur": {
       "queue": {
-        "total": 251,
-        "pending": 0,
+        "total": 260,
+        "pending": 9,
         "captured": 207,
         "metadata_only": 7,
         "manual_review": 37,
@@ -796,13 +796,13 @@
           "total": 7
         },
         "internet_archive_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 18,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 18
+          "total": 21
         },
         "openalex_discovery": {
           "pending": 0,
@@ -814,13 +814,13 @@
           "total": 17
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 11,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 12
+          "total": 15
         },
         "historical_local_history": {
           "pending": 0,
@@ -832,13 +832,13 @@
           "total": 9
         },
         "e_periodica_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 17,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 17
+          "total": 20
         },
         "current_tourism_catalogues": {
           "pending": 0,
