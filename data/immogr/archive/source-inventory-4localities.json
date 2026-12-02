@@ -29867,10 +29867,15 @@
       "title": "Saussurea : journal de la Société botanique de Genève New Last added 29.06.2026 1970-ff.",
       "url": "https://www.e-periodica.ch/journals/sau-004",
       "period": "Discovered as a linked public archive/document from English",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=en"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=en",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:29:14.636Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/sau-004",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:29:14.636Z"
     },
     {
       "recordId": "src-b7091ac9826a952d",
@@ -211207,6 +211212,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=journal&page=10"
+    },
+    {
+      "recordId": "src-7cb4e33996a49cc2",
+      "sourceId": "src-7cb4e33996a49cc2",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/sau-004?lang=de",
+      "period": "Discovered as a linked public archive/document from Saussurea : journal de la Société botanique de Genève New Last added 29.06.2026 1970-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sau-004"
+    },
+    {
+      "recordId": "src-a51863f5a7778322",
+      "sourceId": "src-a51863f5a7778322",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/sau-004?lang=fr",
+      "period": "Discovered as a linked public archive/document from Saussurea : journal de la Société botanique de Genève New Last added 29.06.2026 1970-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sau-004"
+    },
+    {
+      "recordId": "src-1407fd5c5218059c",
+      "sourceId": "src-1407fd5c5218059c",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/sau-004?lang=en",
+      "period": "Discovered as a linked public archive/document from Saussurea : journal de la Société botanique de Genève New Last added 29.06.2026 1970-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sau-004"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -211227,7 +211271,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:28:56.730Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:29:14.636Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
