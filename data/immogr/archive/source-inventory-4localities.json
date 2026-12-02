@@ -79088,10 +79088,15 @@
       "title": "Mathis, Katarzyna: Anfänge der Churer Fotografie [Ausstellungstafeln, online] , Chur: Stadtarchiv, 2019 [Onlinezugriff Juni 2023]: https://www.chur.ch/_docn/201",
       "url": "https://foto-ch.ch/literature/detail/26606",
       "period": "Discovered as a linked public archive/document from Stadtarchiv Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350"
+      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:42:19.276Z",
+      "finalUrl": "https://foto-ch.ch/literature/detail/26606",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:42:19.276Z"
     },
     {
       "recordId": "src-61f3013c0d5c7a31",
@@ -160758,6 +160763,32 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?lang=fr&q=passugg&expand=topic"
+    },
+    {
+      "recordId": "src-95a010f413054b6e",
+      "sourceId": "src-95a010f413054b6e",
+      "locality": "chur",
+      "family": "historical_photo_catalogue",
+      "title": "https://www.chur.ch/_docn/2012882/Churer_Fotografie_Tafeln.pdf",
+      "url": "https://www.chur.ch/_docn/2012882/Churer_Fotografie_Tafeln.pdf",
+      "period": "Discovered as a linked public archive/document from Mathis, Katarzyna: Anfänge der Churer Fotografie [Ausstellungstafeln, online] , Chur: Stadtarchiv, 2019 [Onlinezugriff Juni 2023]: https://www.chur.ch/_docn/201",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://foto-ch.ch/literature/detail/26606"
+    },
+    {
+      "recordId": "src-2009832deecafa00",
+      "sourceId": "src-2009832deecafa00",
+      "locality": "chur",
+      "family": "historical_photo_catalogue",
+      "title": "Anfänge der Churer Fotografie Chur, Rathaus [Ausstellung in den Schaufenstern]",
+      "url": "https://foto-ch.ch/exhibitions/detail/24870",
+      "period": "Discovered as a linked public archive/document from Mathis, Katarzyna: Anfänge der Churer Fotografie [Ausstellungstafeln, online] , Chur: Stadtarchiv, 2019 [Onlinezugriff Juni 2023]: https://www.chur.ch/_docn/201",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://foto-ch.ch/literature/detail/26606"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -160778,7 +160809,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T04:42:05.871Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T04:42:19.276Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
