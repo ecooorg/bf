@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:56:03.052Z",
+  "generatedAt": "2026-12-02T22:56:08.452Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4650,8 +4650,8 @@
     },
     "laax": {
       "queue": {
-        "total": 14,
-        "pending": 1,
+        "total": 13,
+        "pending": 0,
         "captured": 12,
         "metadata_only": 0,
         "manual_review": 1,
@@ -4678,13 +4678,13 @@
           "total": 1
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 1,
+          "pending": 0,
           "captured": 6,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 7
+          "total": 6
         },
         "internet_archive_discovery": {
           "pending": 0,
@@ -4715,7 +4715,7 @@
           "propertyCandidates": 0
         },
         "2007": {
-          "sourcePeriodClaims": 1,
+          "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
