@@ -34897,10 +34897,15 @@
       "title": "open archives,",
       "url": "https://openalex.org/keywords/open-archives",
       "period": "Discovered as a linked public archive/document from Research catalogue: Erschliessungskonzept Staatsarchiv Graubünden. Überlegungen zur Erstellung eines Erschliessungskonzepts",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://openalex.org/W2369227375"
+      "discoveredFrom": "https://openalex.org/W2369227375",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:18:28.979Z",
+      "finalUrl": "https://openalex.org/keywords/open-archives",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-02T03:18:28.979Z"
     },
     {
       "recordId": "src-429289605bcbb579",
@@ -132096,7 +132101,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T03:18:16.573Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T03:18:28.979Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
