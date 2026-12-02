@@ -3443,6 +3443,18 @@
       "lastCheckedAt": "2026-12-02T01:31:42.278Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9ec5c85fafd92d4e",
+      "localityId": "passugg",
+      "name": "Zeige 34 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&expand=journal",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:32:36.471Z",
+      "lastCheckedAt": "2026-12-02T01:32:36.471Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
