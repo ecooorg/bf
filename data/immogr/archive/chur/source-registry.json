@@ -4007,6 +4007,18 @@
       "lastCheckedAt": "2026-12-02T03:29:43.282Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e657ec69e0a3a0d4",
+      "localityId": "chur",
+      "name": "Bl. 1, Ed. 1917 : Zürich (1917)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991160123369705501/HierarchyTree?recordID=991160123369705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:30:33.872Z",
+      "lastCheckedAt": "2026-12-02T03:30:33.872Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

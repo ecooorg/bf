@@ -1,0 +1,203 @@
+Zürich 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Zürich 
+
+ Zürich
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Zürich / Bern , 1917 
+
+ 1 Karte 
+
+ Solothurn, Zentralbibliothek , ZBS GB 89/15 
+
+ LEADER 
+ 00000nem a22000002c 4500 
+
+ 001 
+ 991160123369705501 
+
+ 005 
+ 20260708100722.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 201012s1917 sz | | und 
+
+ 019 
+
+ |a  Konversion aus Toporama-Daten. Autopsie der Vorlage und Ausbau auf IDS-Normalniveau erwünscht. Feld 019 nach Ausbau bitte löschen. Anhängen von Exemplaren erwünscht. 
+ |5  NEBIS/04.10.2012/ETH-BIB/SUZO 
+
+ 019 
+
+ |a  Datenkonversion ZB Solothurn 
+ |5  IDSBB/28.08.2016/blu 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  100000 
+ |d  E0080936 
+ |e  E0090859 
+ |f  N0473818 
+ |g  N0470726 
+
+ 035 
+
+ |a  (swissbib)235347906-41slsp_network 
+
+ 035 
+
+ |a  235347906 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)007526547EBI01 
+
+ 035 
+
+ |a  (IDSBB)006593478DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991160123369705501 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9965934780105528 
+ |9  (41SLSP_ZBS)9965934780105528 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Zürich 
+
+ 255 
+
+ |a  1:100 000 
+ |c  E 8°09'36"-E 9°08'59"/N 47°38'18"-N 47°07'26" 
+
+ 264 
+
+ 1 
+
+ |a  Bern 
+ |b  Eidg. Landestopographie 
+ |c  1917 
+
+ 300 
+
+ |a  1 Karte 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 490 
+ 1 
+
+ |a  Topographische Karte der Schweiz 1:100 000 
+ |v  Bl. 1, Ed. 1917 
+
+ 655 
+
+ 7 
+
+ |a  Karte 
+ |2  gnd-content 
+
+ 830 
+
+ 0 
+
+ |a  Topographische Karte der Schweiz 1:100 000 
+ |p  Ueberdruck 
+ |v  1/1917 
+ |w  (NEBIS)000464575EBI01 
+
+ 852 
+ 4 
+
+ |b  A150 
+ |c  150MV 
+ |j  ZBS GB 89/15 
+ |9  (41SLSP_ZBS)996593
