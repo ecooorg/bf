@@ -7319,6 +7319,18 @@
       "lastCheckedAt": "2026-12-02T08:12:20.382Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1c184afd25766ad6",
+      "localityId": "passugg",
+      "name": "Zeitschrift für schweizerische Statistik = Journal de statistique suisse Nouveau Dernier ajout 09.09.2026 1865-1915",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/sje-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:13:29.888Z",
+      "lastCheckedAt": "2026-12-02T08:13:29.888Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
