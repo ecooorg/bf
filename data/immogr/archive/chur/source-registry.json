@@ -3455,6 +3455,18 @@
       "lastCheckedAt": "2026-12-02T02:47:06.074Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-24089ae31f03275c",
+      "localityId": "chur",
+      "name": "Sonstiges 3’809",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Miscellaneous&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:47:52.483Z",
+      "lastCheckedAt": "2026-12-02T02:47:52.483Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
