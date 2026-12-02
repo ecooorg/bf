@@ -523,7 +523,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
     const addressParts=detailQuote.split(/[,;—–|]/).map(value=>value.trim()).filter(Boolean);
     const localityPartIndex=addressParts.reduce((found,value,index)=>value.toLowerCase().includes(locality.name.toLowerCase())?index:found,-1);
     const addressPartPattern=/^[\p{L}][\p{L}\p{N}.'’/-]*(?:\s+[\p{L}][\p{L}\p{N}.'’/-]*){0,3}\s+\d{1,4}[A-Za-z]?$/u;
-    const isAddressPart=(value:string)=>addressPartPattern.test(value)&&! /^(?:rooms?|zimmer|contact|address|adresse|kontakt|tel|telephone|phone|fax|map|karte)\b/i.test(value);
+    const isAddressPart=(value:string)=>addressPartPattern.test(value)&&! /^(?:rooms?|zimmer|beds?|betten|guests?|persons?|people|sleeping|capacity|places|plätze|contact|address|adresse|kontakt|tel|telephone|phone|fax|map|karte)\b/i.test(value);
     const samePartAddress=localityPartIndex>=0&&isAddressPart(addressParts[localityPartIndex])?addressParts[localityPartIndex]:null;
     const addressBefore=localityPartIndex>=0?addressParts.slice(0,localityPartIndex).reverse().find(isAddressPart):null;
     const addressAfter=localityPartIndex>=0?addressParts.slice(localityPartIndex+1).find(isAddressPart):null;
