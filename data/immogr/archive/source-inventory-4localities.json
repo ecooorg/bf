@@ -14449,10 +14449,15 @@
       "title": "Lincoln Collection",
       "url": "https://archive.org/details/lincolncollection",
       "period": "Discovered as a linked public archive/document from Internet Archive: Cho Praden Khao Den 14 Mar 2018",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://archive.org/details/ChoPradenKhaoDen14Mar2018"
+      "discoveredFrom": "https://archive.org/details/ChoPradenKhaoDen14Mar2018",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:38:22.273Z",
+      "finalUrl": "https://archive.org/details/lincolncollection",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:38:22.273Z"
     },
     {
       "recordId": "src-4117c1cf8fb37126",
@@ -69637,7 +69642,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:37:31.472Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:38:22.273Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

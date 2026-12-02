@@ -2735,6 +2735,18 @@
       "lastCheckedAt": "2026-12-02T00:37:03.478Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-155b63c419a8874a",
+      "localityId": "praden",
+      "name": "Lincoln Collection",
+      "canonicalUrl": "https://archive.org/details/lincolncollection",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:38:22.273Z",
+      "lastCheckedAt": "2026-12-02T00:38:22.273Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
