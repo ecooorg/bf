@@ -3,9 +3,22 @@
   "runId": "37663fa4-ad95-4844-b27c-91044785efbf",
   "status": "running",
   "totalLocalities": 45,
-  "completedLocalities": [],
-  "currentLocality": "tschiertschen",
-  "results": [],
+  "completedLocalities": [
+    "tschiertschen"
+  ],
+  "currentLocality": null,
+  "results": [
+    {
+      "localityId": "tschiertschen",
+      "status": "completed",
+      "commitSha": "2326a46b1dbfb4b95614b144383ed9c0b52c05e3",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "tschiertschen"
+      ]
+    }
+  ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:23:05.181Z"
+  "updatedAt": "2026-12-02T21:23:16.764Z"
 }
