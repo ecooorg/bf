@@ -44586,10 +44586,15 @@
       "title": "14",
       "url": "https://www.e-periodica.ch/search?q=praden&page=14",
       "period": "Discovered as a linked public archive/document from 10",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=10"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=10",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:42:18.649Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&page=14",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:42:18.649Z"
     },
     {
       "recordId": "src-5fa779dce95a45ee",
@@ -212804,6 +212809,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:topic=social%20sciences&f:author=Moynier,%20Gustave"
+    },
+    {
+      "recordId": "src-4fb026bf9df3d84b",
+      "sourceId": "src-4fb026bf9df3d84b",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?lang=de&q=praden&page=14",
+      "period": "Discovered as a linked public archive/document from 14",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=14"
+    },
+    {
+      "recordId": "src-e8f765c749861d5c",
+      "sourceId": "src-e8f765c749861d5c",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?lang=fr&q=praden&page=14",
+      "period": "Discovered as a linked public archive/document from 14",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=14"
+    },
+    {
+      "recordId": "src-bf534a598c0c0579",
+      "sourceId": "src-bf534a598c0c0579",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?lang=en&q=praden&page=14",
+      "period": "Discovered as a linked public archive/document from 14",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=14"
+    },
+    {
+      "recordId": "src-d0169430c5b8b9b4",
+      "sourceId": "src-d0169430c5b8b9b4",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Zeige 45 mehr",
+      "url": "https://www.e-periodica.ch/search?q=praden&expand=journal&page=14",
+      "period": "Discovered as a linked public archive/document from 14",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=14"
+    },
+    {
+      "recordId": "src-600a0717dbd36599",
+      "sourceId": "src-600a0717dbd36599",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Zeige 45 mehr",
+      "url": "https://www.e-periodica.ch/search?q=praden&expand=author&page=14",
+      "period": "Discovered as a linked public archive/document from 14",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=14"
+    },
+    {
+      "recordId": "src-ca253e942c278ed9",
+      "sourceId": "src-ca253e942c278ed9",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Zeige 45 mehr",
+      "url": "https://www.e-periodica.ch/search?q=praden&expand=editor&page=14",
+      "period": "Discovered as a linked public archive/document from 14",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=14"
+    },
+    {
+      "recordId": "src-b4d74b759d5f1a52",
+      "sourceId": "src-b4d74b759d5f1a52",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "18",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=18",
+      "period": "Discovered as a linked public archive/document from 14",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=14"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -212824,7 +212920,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T08:42:01.154Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T08:42:18.649Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
