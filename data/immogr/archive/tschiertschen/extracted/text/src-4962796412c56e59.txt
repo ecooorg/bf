@@ -1,0 +1,199 @@
+Singen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Singen 
+
+ Singen
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Singen / Wabern , [1980] 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1012 Ed 1978 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991119460049705501 
+
+ 005 
+ 20201228190942.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 030929s1980 sz | | ger 
+
+ 019 
+
+ |a  Erscheinungsjahr nach Schweizer Buch (1980) Nr. 11690 
+ |5  NEBIS/ZBZ 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0083820 
+ |e  E0085231 
+ |f  N0475144 
+ |g  N0474506 
+
+ 035 
+
+ |a  (swissbib)16150714X-41slsp_network 
+
+ 035 
+
+ |a  16150714X 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)004950732EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991119460049705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990049507320205508 
+ |9  (41SLSP_UZB)990049507320205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Singen 
+
+ 250 
+
+ |a  Gesamtnachführung 1978 
+
+ 255 
+
+ |a  1:25 000 
+ |b  winkeltreue schiefachsige Zylinderprojektion 
+ |c  E 8°38'20"-E 8°52'31"/N 47°51'44"-N 47°45'06" 
+
+ 264 
+
+ 1 
+
+ |a  Wabern 
+ |b  Bundesamt für Landestopographie 
+ |c  [1980] 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  48 x 70 cm, gef. 19 x 13 cm 
+
+ 490 
+ 1 
+
+ |a  Landeskarte der Schweiz 1:25 000 
+ |v  Bl. 1012, Ed. 1978 
+
+ 595 
+
+ |d  690 000 
+ |e  707 500 
+ |f  302 000 
+ |g  290 000 
+
+ 650 
+
+ 7 
+
+ |a  SINGEN (DEUTSCHLAND) 
+ |9  ger 
+ |0  (ETHUDK)000002395 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  TOPOGRAPHISCHE KARTEN 
+ |9  ger 
+ |0  (ETHUDK)000036772 
+ |2  ethudk 
+
+ 651 
+
+ 7 
+
+ |a  Singen (Hohentwiel) 
+ |2  idszbzzk 
+
+ 690 
+
+ |a  202 
+ |d  Schweiz: Kartograph
