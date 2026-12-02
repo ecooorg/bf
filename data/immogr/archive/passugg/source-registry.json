@@ -4679,6 +4679,18 @@
       "lastCheckedAt": "2026-12-02T03:03:08.875Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-023ea6eeee5e36d7",
+      "localityId": "passugg",
+      "name": "Schmid, M. 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid,%20M.&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:04:01.280Z",
+      "lastCheckedAt": "2026-12-02T03:04:01.280Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
