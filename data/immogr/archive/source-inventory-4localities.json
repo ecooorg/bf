@@ -20248,10 +20248,15 @@
       "title": "T.G. 2",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=T.G.&f:editor=Schweizer%20Hotelier-Verein",
       "period": "Discovered as a linked public archive/document from Schweizer Hotelier-Verein 686",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizer%20Hotelier-Verein"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizer%20Hotelier-Verein",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:30:17.871Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=T.G.&f:editor=Schweizer%20Hotelier-Verein",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:30:17.871Z"
     },
     {
       "recordId": "src-c9ad714db1378097",
@@ -113533,6 +113538,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=language&f:author=Collenberg,%20Adolf"
+    },
+    {
+      "recordId": "src-29542c49225069ba",
+      "sourceId": "src-29542c49225069ba",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=T.G.&f:editor=Schweizer+Hotelier-Verein&lang=de",
+      "period": "Discovered as a linked public archive/document from T.G. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=T.G.&f:editor=Schweizer%20Hotelier-Verein"
+    },
+    {
+      "recordId": "src-3c6526fb2cdae100",
+      "sourceId": "src-3c6526fb2cdae100",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=T.G.&f:editor=Schweizer+Hotelier-Verein&lang=fr",
+      "period": "Discovered as a linked public archive/document from T.G. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=T.G.&f:editor=Schweizer%20Hotelier-Verein"
+    },
+    {
+      "recordId": "src-61755db767a797a2",
+      "sourceId": "src-61755db767a797a2",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=T.G.&f:editor=Schweizer+Hotelier-Verein&lang=en",
+      "period": "Discovered as a linked public archive/document from T.G. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=T.G.&f:editor=Schweizer%20Hotelier-Verein"
+    },
+    {
+      "recordId": "src-4ea082c30bb30152",
+      "sourceId": "src-4ea082c30bb30152",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:author=T.G.&f:editor=Schweizer%20Hotelier-Verein",
+      "period": "Discovered as a linked public archive/document from T.G. 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=T.G.&f:editor=Schweizer%20Hotelier-Verein"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -113553,7 +113610,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T02:30:03.671Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T02:30:17.871Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
