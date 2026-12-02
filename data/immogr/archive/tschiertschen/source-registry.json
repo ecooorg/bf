@@ -6463,6 +6463,18 @@
       "lastCheckedAt": "2026-12-02T04:21:32.080Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2fdb099ee97a7b16",
+      "localityId": "tschiertschen",
+      "name": "Artikel 87",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Article&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T04:22:23.177Z",
+      "lastCheckedAt": "2026-12-02T04:22:23.177Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
