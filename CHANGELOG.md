@@ -1,3 +1,7 @@
+## C132 — P132.23: persist whole-house episode evidence merges (2026-12-02)
+- Detect evidence-ID additions to an existing rental episode even when the episode count is unchanged, ensuring new whole-house source references are committed to each affected unit card.
+- Synchronize package metadata to 132.23.
+
 ## C132 — P132.22: reconcile whole-house listings with unit cards (2026-12-02)
 - When a whole-house catalogue entry's rooms and area equal the combined footprint of two or more independently listed apartments at the same map reference, attach whole-property evidence to those unit cards instead of creating a duplicate building-level rental card.
 - Synchronize package metadata to 132.22.
