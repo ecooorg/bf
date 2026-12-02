@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:26:14.561Z",
+  "generatedAt": "2026-12-02T17:26:19.771Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4968,8 +4968,8 @@
     },
     "maienfeld": {
       "queue": {
-        "total": 4,
-        "pending": 2,
+        "total": 3,
+        "pending": 1,
         "captured": 1,
         "metadata_only": 0,
         "manual_review": 1,
@@ -4996,13 +4996,13 @@
           "total": 1
         },
         "internet_archive_discovery": {
-          "pending": 2,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 2
+          "total": 1
         }
       },
       "documents": 1,
