@@ -12711,19 +12711,6 @@
       "failureClass": "access_restricted_or_not_found"
     },
     {
-      "recordId": "src-d079ed24947d60c1",
-      "sourceId": "src-d079ed24947d60c1",
-      "locality": "churwalden",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "Über swisscollections",
-      "url": "https://swisscollections.ch/About",
-      "period": "Discovered as a linked public archive/document from SwissCollections record for Churwalden: Churwalden : klimatischer Höhenkurort, Ct. Graubünden, Schweiz [189-] Aarau : Atelier artistique Müller & Co Zürich, ZB, Weitere Sammlungen , A Bro 4940",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991081534819705501?sid=268729296"
-    },
-    {
       "recordId": "src-f0badfef3d69d74f",
       "locality": "domat-ems",
       "family": "wayback_discovery",
@@ -12809,84 +12796,6 @@
       "finalUrl": "https://swisscollections.ch/Record/991093657799705501?sid=268729999",
       "captureReason": null,
       "capturedAt": "2026-12-02T18:45:26.633Z"
-    },
-    {
-      "recordId": "src-af0c56bb2a648c4b",
-      "locality": "igis",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Igis: Über die Mundart der Davoser",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1975/17/127",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Igis%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-1878464b8d5fa0e6",
-      "locality": "igis",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Igis: /view/bjb-002/1975/17/128",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1975/17/128",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Igis%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-261aa62aa868db8f",
-      "locality": "igis",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Igis: /view/bjb-002/1975/17/129",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1975/17/129",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Igis%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-0073d77a822f3369",
-      "locality": "igis",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Igis: [Darlehenskasse - Igis] [Dokumentensammlung] 1921 Basel, Schweiz. Wirtschaftsarchiv , SWA Banken 865",
-      "url": "https://swisscollections.ch/Record/991006471549705501?sid=268730114",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Igis%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-490a9c6f13830c5e",
-      "locality": "igis",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Igis: [Baugenossenschaft Igis - Landquart] [Dokumentensammlung] 1919 Basel, Schweiz. Wirtschaftsarchiv , SWA H + I H 407",
-      "url": "https://swisscollections.ch/Record/991002618459705501?sid=268730114",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Igis%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-311569d7642b3f48",
-      "locality": "igis",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Igis: [Landqart AG - Igis/Landquart] [Dokumentensammlung] 1918- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Be 48",
-      "url": "https://swisscollections.ch/Record/991141214149705501?sid=268730114",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Igis%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12914,8 +12823,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "haldenstein",
-  "lastCollectionAt": "2026-12-02T18:45:26.633Z",
+  "collectionCursorLocality": "churwalden",
+  "lastCollectionAt": "2026-12-02T18:48:10.059Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
