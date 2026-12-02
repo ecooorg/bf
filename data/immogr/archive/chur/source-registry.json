@@ -5591,6 +5591,18 @@
       "lastCheckedAt": "2026-12-02T07:36:29.066Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-815672dc82f48170",
+      "localityId": "chur",
+      "name": "Buchbesprechung 4",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:author=M%C3%BCller,%20Iso",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:40:49.233Z",
+      "lastCheckedAt": "2026-12-02T07:40:49.233Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

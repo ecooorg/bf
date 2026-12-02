@@ -89089,10 +89089,15 @@
       "title": "Buchbesprechung 4",
       "url": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:author=M%C3%BCller,%20Iso",
       "period": "Discovered as a linked public archive/document from Müller, Iso 224",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=M%C3%BCller,%20Iso"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=M%C3%BCller,%20Iso",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T07:40:49.233Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:author=M%C3%BCller,%20Iso",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T07:40:49.233Z"
     },
     {
       "recordId": "src-5db88554e00d68ad",
@@ -202115,6 +202120,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/view/ihz-001/1922/38/35"
+    },
+    {
+      "recordId": "src-a76b874fda7293ca",
+      "sourceId": "src-a76b874fda7293ca",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=BookReview&q=chur&f:author=M%C3%BCller%2C+Iso&lang=de",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:author=M%C3%BCller,%20Iso"
+    },
+    {
+      "recordId": "src-eaf616af2007d744",
+      "sourceId": "src-eaf616af2007d744",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=BookReview&q=chur&f:author=M%C3%BCller%2C+Iso&lang=fr",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:author=M%C3%BCller,%20Iso"
+    },
+    {
+      "recordId": "src-861cb1fa7ec3688e",
+      "sourceId": "src-861cb1fa7ec3688e",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=BookReview&q=chur&f:author=M%C3%BCller%2C+Iso&lang=en",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:author=M%C3%BCller,%20Iso"
+    },
+    {
+      "recordId": "src-e74fa7c4fb5fc3f8",
+      "sourceId": "src-e74fa7c4fb5fc3f8",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Schweizerische Zeitschrift für Geschichte = Revue suisse d'histoire = Rivista storica svizzera 4",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:author=M%C3%BCller,%20Iso&f:journal=szg-006",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:author=M%C3%BCller,%20Iso"
+    },
+    {
+      "recordId": "src-289fc3c81e5985ae",
+      "sourceId": "src-289fc3c81e5985ae",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Schweizerische Gesellschaft für Geschichte 4",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:author=M%C3%BCller,%20Iso&f:editor=Schweizerische%20Gesellschaft%20f%C3%BCr%20Geschichte",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:author=M%C3%BCller,%20Iso"
+    },
+    {
+      "recordId": "src-356cd96eb8f74bb4",
+      "sourceId": "src-356cd96eb8f74bb4",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Geschichte, Geografie 4",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:topic=history,%20geography&f:type=BookReview&f:author=M%C3%BCller,%20Iso",
+      "period": "Discovered as a linked public archive/document from Buchbesprechung 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=BookReview&f:author=M%C3%BCller,%20Iso"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -202135,7 +202218,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T07:39:35.444Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T07:40:49.233Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
