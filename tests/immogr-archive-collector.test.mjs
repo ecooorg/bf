@@ -152,6 +152,13 @@ test('archive cards expose supporting manual upload documents in the user interf
 test('archive admission rejects known noise and requires whole-phrase locality signals',()=>{
  const locality=ARCHIVE_LOCALITIES[0];
  assert.equal(isArchiveJunkTitle('Zeige 5 mehr'),true);
+ assert.equal(isArchiveJunkTitle('Zeige 4 mehr'),true);
+ assert.equal(isArchiveJunkTitle('Zeige 12 mehr'),true);
+ assert.equal(isArchiveJunkTitle('Zeige 45 mehr'),true);
+ const noisyRows=['Zeige 4 mehr','Zeige 12 mehr','Zeige 45 mehr'].map((title,index)=>({recordId:'noise-'+index,locality:'praden',title,url:'https://www.e-periodica.ch/search?q=praden',fullCaptureStatus:'pending'}));
+ const cleanedNoise=prepareArchiveQueue(noisyRows);
+ assert.equal(cleanedNoise.records.length,0);
+ assert.equal(cleanedNoise.rejectedJunk,3);
  assert.equal(isArchiveJunkTitle('Deutsch'),true);
  assert.equal(isArchiveJunkTitle('Les cahiers des Musées de Môtiers'),true);
  assert.equal(isArchiveJunkTitle('Vayson de Pradenne'),true);
