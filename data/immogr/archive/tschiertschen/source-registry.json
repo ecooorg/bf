@@ -3091,6 +3091,18 @@
       "lastCheckedAt": "2026-12-02T00:03:01.173Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-23ab442ec37c6176",
+      "localityId": "tschiertschen",
+      "name": "Inhaltsverzeichnis 37",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=TableOfContent&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T00:03:50.882Z",
+      "lastCheckedAt": "2026-12-02T00:03:50.882Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
