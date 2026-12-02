@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:24:22.104Z",
-  "updatedAt": "2026-12-02T09:52:08.574Z",
+  "updatedAt": "2026-12-02T09:53:06.613Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -114,7 +114,7 @@
     "documents": 679,
     "pages": 0,
     "entries": 0,
-    "propertyRecords": 0
+    "propertyRecords": 5
   },
   "completeness": {
     "assessedAt": null,
@@ -131,5 +131,16 @@
     "notes": [
       "Automated source-only collection is in progress; property extraction is disabled."
     ]
+  },
+  "processing": {
+    "lastProcessedAt": "2026-12-02T09:53:06.613Z",
+    "documentsScanned": 680,
+    "extractedCandidates": 5,
+    "newCards": 5,
+    "updatedCards": 0,
+    "deduplicatedCards": 0,
+    "removedJunkDocuments": 0,
+    "manualDocuments": 1,
+    "reviewRequired": 5
   }
 }
