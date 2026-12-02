@@ -291,6 +291,91 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
     return {status:results.length?'batch_completed':'idle',processed:results.length,captured,errors,byLocality,durationMs:Date.now()-started,results};
   }finally{batchInFlight=false;}
 }
+
+const PROPERTY_LOCALITIES = [{id:'tschiertschen',name:'Tschiertschen'},{id:'praden',name:'Praden'},{id:'passugg',name:'Passugg'},{id:'chur',name:'Chur'}];
+function normalizePropertyIdentity(value:string):string {
+  return String(value||'').normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/ß/g,'ss').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+}
+function extractArchivedRentalCandidates(doc:any,locality:{id:string;name:string},text:string,now:string):any[] {
+  const family=String(doc.sourceFamily||'');
+  if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds/.test(family))return [];
+  if(String(doc.localityId||'')!==locality.id&&!normalizePropertyIdentity(text.slice(0,18000)).includes(normalizePropertyIdentity(locality.name)))return [];
+  const rows=[...text.matchAll(/(?:^|\\n)\\s*(\\d{1,3})[.)]\\s*([^\\n—–-]{2,90}?)\\s*[—–-]\\s*([^\\n]{8,600})/g)];
+  return rows.flatMap((match:any)=>{
+    const title=String(match[2]||'').trim().replace(/[,:;]+$/,'');
+    const quote=(title+' — '+String(match[3]||'').trim()).replace(/\\s+/g,' ');
+    if(title.length<2||(!/ferien|unterkunft|vermiet|miet|apartment|wohnung|chalet|holiday|rental|zimmer|haus/i.test(quote)&&!/historical_accommodation_catalogues|current_tourism_catalogues/.test(family)))return [];
+    const years=[...String(doc.publishedAt||doc.sourcePeriod||doc.title||text.slice(0,500)).matchAll(/\\b(?:19|20)\\d{2}\\b/g)].map((item:any)=>Number(item[0])).filter((year:number)=>year>=2006&&year<=2026);
+    const year=years[0]||null;
+    const rooms=quote.match(/\\b(\\d+(?:[.,]\\d+)?)\\s*(?:zimmer|rooms?|pièces?|pieces?|camere)\\b/i);
+    const area=quote.match(/\\b(\\d{1,4})\\s*(?:m²|m2|qm)\\b/i);
+    const map=quote.match(/\\bmap\\s*([A-Z]\\d{1,2})\\b/i);
+    const unitType=/wohnung|apartment|appartement/i.test(quote)?'apartment':/chalet/i.test(quote)?'chalet':/haus|house/i.test(quote)?'house':/zimmer|room/i.test(quote)?'room':'unknown';
+    const propertyId='rental-'+createHash('sha256').update([locality.id,doc.documentId||doc.url,normalizePropertyIdentity(title)].join('|')).digest('hex').slice(0,18);
+    return [{propertyId,localityId:locality.id,displayName:title,unitType,address:null,aliases:[],
+      description:'Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.',
+      rentalEpisodes:year?[{from:String(year),to:null,format:'catalogue publication; exact rental dates unverified',evidenceIds:[doc.documentId].filter(Boolean)}]:[],
+      roles:[],contacts:[],mapReference:map?map[1]:null,rooms:rooms?Number(rooms[1].replace(',','.')):null,areaSqm:area?Number(area[1]):null,
+      evidence:[{sourceId:doc.sourceId||'',documentId:doc.documentId||'',url:doc.url||'',title:doc.title||'',entry:title,quote:quote.slice(0,500),publishedAt:doc.publishedAt||null,retrievedAt:doc.retrievedAt||now,confidence:'medium'}],
+      status:'needs_review',updatedAt:now,extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:family,publicationYear:year}}];
+  });
+}
+/** Process already captured locality documents into evidence-linked rental candidates. */
+export async function runArchivePropertyProcessingCycle():Promise<Record<string,unknown>> {
+  if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
+  const now=new Date().toISOString();
+  const ref=await apiRequest('/git/ref/heads/main');
+  const parentSha=String(ref?.object?.sha||'');
+  if(!/^[a-f0-9]{40}$/i.test(parentSha))throw new Error('INVALID_MAIN_REF');
+  const commit=await apiRequest('/git/commits/'+parentSha);
+  const tree=await apiRequest('/git/trees/'+commit.tree.sha+'?recursive=1');
+  if(tree.truncated)throw new Error('GITHUB_TREE_TRUNCATED');
+  const entries=tree.tree||[];
+  const inventory=JSON.parse(await readExistingBlobFromTree(entries,INVENTORY_PATH)||'{}');
+  const updates:Record<string,any>={},byLocality:Record<string,any>={};
+  for(const locality of PROPERTY_LOCALITIES){
+    const base='data/immogr/archive/'+locality.id;
+    const docs=parseJsonl(await readExistingBlobFromTree(entries,base+'/documents.jsonl')||'');
+    const properties=parseJsonl(await readExistingBlobFromTree(entries,base+'/properties.jsonl')||'');
+    const byId=new Map<string,any>(properties.map((item:any)=>[String(item.propertyId),item]));
+    let extracted=0,added=0,updated=0;
+    for(const doc of docs){
+      let text=String(doc.extractedText||'');
+      if(!text&&doc.textPath)text=await readExistingBlobFromTree(entries,String(doc.textPath)).catch(()=> '');
+      if(!text)continue;
+      for(const candidate of extractArchivedRentalCandidates(doc,locality,text,now)){
+        extracted++;
+        const values=[...byId.values()];
+        const match=byId.get(candidate.propertyId)||values.find((item:any)=>{
+          if(normalizePropertyIdentity(item.displayName)!==normalizePropertyIdentity(candidate.displayName))return false;
+          if(candidate.mapReference&&item.mapReference!==candidate.mapReference)return false;
+          if(candidate.rooms!==null&&candidate.rooms!==undefined&&item.rooms!==candidate.rooms)return false;
+          if(candidate.areaSqm!==null&&candidate.areaSqm!==undefined&&item.areaSqm!==candidate.areaSqm)return false;
+          const sameNameAndMap=values.filter((other:any)=>normalizePropertyIdentity(other.displayName)===normalizePropertyIdentity(candidate.displayName)&&(!candidate.mapReference||other.mapReference===candidate.mapReference));
+          return (candidate.rooms!=null||candidate.areaSqm!=null||sameNameAndMap.length===1);
+        });
+        if(!match){byId.set(candidate.propertyId,candidate);added++;continue;}
+        const evidence=[...(match.evidence||[])];let changed=false;
+        for(const item of candidate.evidence||[])if(!evidence.some((other:any)=>other.documentId===item.documentId&&other.entry===item.entry&&other.url===item.url)){evidence.push(item);changed=true;}
+        if(changed){byId.set(String(match.propertyId),{...match,evidence,status:['verified','cross_checked_historical_current'].includes(match.status)?match.status:'needs_review',updatedAt:now});updated++;}
+      }
+    }
+    if(added||updated){
+      const finalProperties=[...byId.values()].sort((a:any,b:any)=>String(a.displayName).localeCompare(String(b.displayName),'de-CH'));
+      updates[base+'/properties.jsonl']=jsonl(finalProperties);
+      const manifest=JSON.parse(await readExistingBlobFromTree(entries,base+'/manifest.json')||'{}');
+      manifest.totals={...(manifest.totals||{}),propertyRecords:finalProperties.length};
+      manifest.processing={lastProcessedAt:now,documentsScanned:docs.length,extractedCandidates:extracted,newCards:added,updatedCards:updated,reviewRequired:finalProperties.filter((item:any)=>item.status==='needs_review').length};
+      manifest.updatedAt=now;updates[base+'/manifest.json']=JSON.stringify(manifest,null,2)+'\\n';
+    }
+    byLocality[locality.id]={documents:docs.length,existingCards:properties.length,candidates:extracted,newCards:added,updatedCards:updated,totalCards:byId.size};
+  }
+  const changedPaths=Object.keys(updates);
+  if(!changedPaths.length)return {status:'idle',reason:'no_new_property_evidence',byLocality};
+  const saved=await persistArchiveChanges({parentSha,entries,inventory,updates,now,leadUrl:'immogr-property-processing'});
+  return {status:'completed',commitSha:saved.commitSha,archiveBytes:saved.archiveBytes,changedPaths,byLocality};
+}
+
 const ARCHIVE_ROOT_PATH='data/immogr/archive/';
 export function mergeArchiveRecords(base:any[],incoming:any[],keyFields:string[]):any[] {
   const keyOf=(record:any)=>keyFields.map(field=>String(record?.[field]||'')).find(Boolean)||'';
