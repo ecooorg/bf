@@ -5075,6 +5075,18 @@
       "lastCheckedAt": "2026-12-02T06:21:40.530Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d389c85f99a71676",
+      "localityId": "chur",
+      "name": "[s.n.] 359",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=sbz-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:28:05.480Z",
+      "lastCheckedAt": "2026-12-02T06:28:05.480Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
