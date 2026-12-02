@@ -4331,6 +4331,18 @@
       "lastCheckedAt": "2026-12-02T02:27:16.175Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cf42c706b27886b4",
+      "localityId": "praden",
+      "name": "Societad Retorumantscha 5",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Collenberg,%20Adolf&f:editor=Societad%20Retorumantscha",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:28:06.971Z",
+      "lastCheckedAt": "2026-12-02T02:28:06.971Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
