@@ -52,9 +52,13 @@ function archiveUrlEvidence(value:any):string {
   try { const url=new URL(raw); return url.hostname+' '+url.pathname; } catch { return raw; }
 }
 export function isArchiveSearchListingUrl(value:any):boolean {
-  try { const url=new URL(String(value||'')); const pathname=url.pathname.toLowerCase(); const queryKeys=[...url.searchParams.keys()].map(key=>key.toLowerCase()); return pathname.split('/').includes('search')||(pathname.endsWith('/results')&&queryKeys.some(key=>['lookfor','q','query'].includes(key)))||pathname.includes('/cdx/search/cdx'); } catch { return false; }
-    const pathname=new URL(String(value||'')).pathname.toLowerCase();
-    return pathname.endsWith('/search')||pathname.endsWith('/search/');
+  try {
+    const url=new URL(String(value||''));
+    const pathname=url.pathname.toLowerCase();
+    const queryKeys=[...url.searchParams.keys()].map(key=>key.toLowerCase());
+    return pathname.split('/').includes('search')||
+      (pathname.endsWith('/results')&&queryKeys.some(key=>['lookfor','q','query'].includes(key)))||
+      pathname.includes('/cdx/search/cdx');
   } catch { return false; }
 }
 export function isRelevantArchiveLead(lead:Lead):boolean {
