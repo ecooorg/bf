@@ -63,8 +63,9 @@ export function prepareArchiveQueue(records:Lead[]):{records:Lead[];rejectedJunk
  const retained:Lead[]=[];let rejectedJunk=0;let manualReviewCount=0;
  for(const row of records){
   if(isArchiveJunkTitle(String(row.title||''))){rejectedJunk++;continue;}
+  if(isArchiveSearchListingUrl(row.url)){retained.push({...row,fullCaptureStatus:'manual_review',manualReviewReason:'Search listing pages are discovery-only and are not archived as locality documents'});manualReviewCount++;continue;}
   const pending=row.fullCaptureStatus==='pending'||!row.fullCaptureStatus;
-  if(pending&&!isRelevantArchiveLead(row)){retained.push({...row,fullCaptureStatus:'manual_review',manualReviewReason:'Missing whole-word locality signal in title, URL, period or parent source context'});manualReviewCount++;continue;}
+  if(pending&&!isRelevantArchiveLead(row)){retained.push({...row,fullCaptureStatus:'manual_review',manualReviewReason:'Missing whole-word locality signal in title, URL path, period or parent source context'});manualReviewCount++;continue;}
   retained.push(row);
  }
  return {records:retained,rejectedJunk,manualReviewCount};
