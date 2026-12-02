@@ -5311,6 +5311,18 @@
       "lastCheckedAt": "2026-12-02T02:38:54.475Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-471d13ff524f3af8",
+      "localityId": "tschiertschen",
+      "name": "Naturwissenschaften 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=sciences&f:author=Coaz,%20C.",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T02:39:43.175Z",
+      "lastCheckedAt": "2026-12-02T02:39:43.175Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
