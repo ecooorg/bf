@@ -1673,6 +1673,18 @@
       "lastCheckedAt": "2026-12-02T10:53:09.910Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ffcc7f21fc2e49e9",
+      "localityId": "tschiertschen",
+      "name": "IIIF",
+      "canonicalUrl": "https://www.e-periodica.ch/iiif/bjb-002:2013:55/manifest",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T10:54:04.222Z",
+      "lastCheckedAt": "2026-12-02T10:54:04.222Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
