@@ -5987,6 +5987,18 @@
       "lastCheckedAt": "2026-12-02T04:53:57.477Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-abc79f0fe9892697",
+      "localityId": "praden",
+      "name": "Rubrik 44",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Group",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:54:51.776Z",
+      "lastCheckedAt": "2026-12-02T04:54:51.776Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
