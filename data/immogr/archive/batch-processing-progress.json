@@ -34,9 +34,10 @@
     "grusch",
     "jenins",
     "laax",
-    "lenzerheide"
+    "lenzerheide",
+    "maienfeld"
   ],
-  "currentLocality": "maienfeld",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -356,8 +357,18 @@
       "processedLocalities": [
         "lenzerheide"
       ]
+    },
+    {
+      "localityId": "maienfeld",
+      "status": "completed",
+      "commitSha": "ae4e4341feb431a705a0702fe53ff99cdf4b3268",
+      "newCards": 1,
+      "totalCards": 1,
+      "processedLocalities": [
+        "maienfeld"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:37:10.953Z"
+  "updatedAt": "2026-12-02T21:37:16.581Z"
 }
