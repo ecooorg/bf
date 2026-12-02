@@ -156,7 +156,7 @@
 4. Conversational Mode is out of scope for C122. Shared components may be touched only when strictly necessary for Expert reliability and with demonstrated backward compatibility.
 5. Existing architecture is preserved unless a demonstrated defect requires change. Refactoring is incremental, evidence-based, and minimal.
 6. Every C122 patch must eliminate a demonstrated defect, improve a measurable Expert capability, improve reliability/integrity of expert data or conclusions, improve the user's ability to complete a decision process, or provide evidence that an existing capability works under realistic conditions.
-7. Documentation integration: C122 mandate content is distributed into TECHNICAL_SPECIFICATION.md (normative contract and requirements), ROADMAP.md (control section and sequence), this file (decision record), TESTING_AND_ACCEPTANCE.md, USER_VALUE_EVALUATION.md, CHANGELOG.md, and CHANGELOG.md as applicable. No new top-level documentation files.
+7. Documentation integration: C122 mandate content is distributed into TECHNICAL_SPECIFICATION.md (normative contract and requirements), ROADMAP.md (control section and sequence), this file (decision record), TESTING_AND_ACCEPTANCE.md, USER_VALUE_EVALUATION.md, and CHANGELOG.md as applicable. No new top-level documentation files.
 8. Delivery remains minimal-diff ZIPs of only changed/added repository files; AGENTS.md Hard Gates apply.
 9. C122 is not complete after four technical patches if real analytical results remain mediocre. Both deterministic tests and real-model evaluation scenarios are required.
 
@@ -211,7 +211,7 @@
 3. Superseded prose documents are deleted once their current rules are consolidated. History in `CHANGELOG.md` is preserved, not rewritten.
 4. `scripts/docs-integrity.mjs` enforces this topology and the markers above.
 
-**Provenance note:** The original texts of D-2026-10-30-01 through -03 were dropped from this file during the C122 rewrite (P122.x), which broke `docs:integrity`. They were restored in P122.4 from the content recorded in `AGENTS.md`, `CHANGELOG.md`, `CHANGELOG.md`, and `scripts/docs-integrity.mjs`. If the original wording is needed verbatim, take it from the repository history of this file.
+**Provenance note:** The original texts of D-2026-10-30-01 through -03 were dropped from this file during the C122 rewrite (P122.x), which broke `docs:integrity`. They were restored in P122.4 from the content recorded in `AGENTS.md`, `CHANGELOG.md`, and `scripts/docs-integrity.mjs`. If the original wording is needed verbatim, take it from the repository history of this file.
 
 
 ## ADR-C123-001 — Model carousel and organisational key pool (2026-11-01)
