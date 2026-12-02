@@ -2183,6 +2183,18 @@
       "lastCheckedAt": "2026-12-02T00:04:15.971Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a95266648e53e24d",
+      "localityId": "passugg",
+      "name": "Eingabe und Liste Mitte 2. - Mitte 1. Jh. v. Chr. Ägypten Basel, Universitätsbibliothek , UBH P.Bas. 29",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522732305501?sid=268671537",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:04:59.375Z",
+      "lastCheckedAt": "2026-12-02T00:04:59.375Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
