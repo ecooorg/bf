@@ -10000,11 +10000,15 @@
       "title": "Swiss newspaper archive search: Trin Mulin",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Trin%20Mulin",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
-      "sourceType": "public_archive_search_query"
+      "sourceType": "public_archive_search_query",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T16:41:59.200Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "swiss-press-untervaz",
@@ -10487,8 +10491,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin-digg",
-  "lastCollectionAt": "2026-12-02T16:41:55.000Z",
+  "collectionCursorLocality": "trin-mulin",
+  "lastCollectionAt": "2026-12-02T16:41:59.200Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
