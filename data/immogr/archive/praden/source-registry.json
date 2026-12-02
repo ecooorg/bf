@@ -5999,6 +5999,18 @@
       "lastCheckedAt": "2026-12-02T04:54:51.776Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d1053fe0ed26418e",
+      "localityId": "praden",
+      "name": "Artikel 25",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Article",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:55:47.377Z",
+      "lastCheckedAt": "2026-12-02T04:55:47.377Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
