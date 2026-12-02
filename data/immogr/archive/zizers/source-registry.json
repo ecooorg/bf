@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-02T17:26:00.160Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1f9e0aca4eb7e999",
+      "localityId": "zizers",
+      "name": "Internet Archive record for Zizers: Räuberleben",
+      "canonicalUrl": "https://archive.org/details/raeuberleben_2013",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T17:37:57.094Z",
+      "lastCheckedAt": "2026-12-02T17:37:57.094Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
