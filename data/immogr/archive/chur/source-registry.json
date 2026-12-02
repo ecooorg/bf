@@ -2555,6 +2555,18 @@
       "lastCheckedAt": "2026-12-02T01:39:53.071Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7ec373a70754d66d",
+      "localityId": "chur",
+      "name": "Religion 13’848",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:topic=religion",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:40:52.575Z",
+      "lastCheckedAt": "2026-12-02T01:40:52.575Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
