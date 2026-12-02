@@ -81354,11 +81354,11 @@
       "url": "https://commons.wikimedia.org/wiki/File:Angelica_Kauffmann_-_a_biography_(IA_angelicakauffman00gera_0).pdf",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Public domain",
       "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-02T05:17:57.473Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-02T05:28:13.178Z",
       "lastError": "Invalid PDF structure.",
       "nextAttemptAt": "2026-12-02T05:27:57.773Z",
       "failureClass": "transient"
@@ -173499,7 +173499,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T05:27:58.281Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T05:28:13.178Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
