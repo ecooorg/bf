@@ -5207,6 +5207,18 @@
       "lastCheckedAt": "2026-12-02T03:34:49.477Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ca93d3c955cac7b0",
+      "localityId": "praden",
+      "name": "A.S. 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=A.S.&f:editor=Lehrpersonen%20Graub%C3%BCnden",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:36:23.477Z",
+      "lastCheckedAt": "2026-12-02T03:36:23.477Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
