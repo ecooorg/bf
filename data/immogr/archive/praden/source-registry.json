@@ -3491,6 +3491,18 @@
       "lastCheckedAt": "2026-12-02T01:26:35.973Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6e1f699c900e9580",
+      "localityId": "praden",
+      "name": "Inhaltsverzeichnis 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=TableOfContent&f:journal=bmb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:27:20.378Z",
+      "lastCheckedAt": "2026-12-02T01:27:20.378Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
