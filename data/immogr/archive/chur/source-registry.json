@@ -4259,6 +4259,18 @@
       "lastCheckedAt": "2026-12-02T03:52:49.675Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-033c9f059efd59a7",
+      "localityId": "chur",
+      "name": "A : Usego (1907-1985) (1907-2002)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432019605501/HierarchyTree?recordID=991170432019605501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:53:41.077Z",
+      "lastCheckedAt": "2026-12-02T03:53:41.077Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
