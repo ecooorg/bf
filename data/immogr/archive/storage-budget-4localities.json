@@ -19,8 +19,8 @@
   "enforcement": "automated aggregate byte cap enforced before each archive commit; Git history excluded from working-tree measurement",
   "measurement": {
     "measured": true,
-    "bytes": 35517751,
-    "measuredAt": "2026-12-02T05:15:53.672Z"
+    "bytes": 35517748,
+    "measuredAt": "2026-12-02T05:17:57.473Z"
   },
   "policies": [
     "This cap applies to the four archive folders and their source metadata/text/originals combined.",
