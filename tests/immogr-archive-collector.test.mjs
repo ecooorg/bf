@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText } from '../server/immogr/archive-collector.ts';
-import { ARCHIVE_LOCALITIES } from '../server/immogr/archive-locality-config.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse } from '../server/immogr/archive-collector.ts';
+import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 
 test('archive collector skips retry cooldown records without starving configured localities',()=>{
  const [first,second]=ARCHIVE_LOCALITIES;
@@ -458,4 +458,22 @@ test('IIIF stubs and E-Periodica navigation shells are not treated as full archi
  const result=prepareArchiveQueue([{locality:locality.id,family:'e_periodica_discovery',title:'IIIF',url:'https://www.e-periodica.ch/iiif/son-006:2014:108/manifest',period:'2014',fullCaptureStatus:'pending'}]);
  assert.equal(result.records.length,0);
  assert.equal(result.rejectedJunk,1);
+});
+
+test('locality matching prefers the longest exact locality phrase when names overlap',()=>{
+ assert.equal(inferLocalityFromText('Trin Digg Ferienwohnungen'), 'trin-digg');
+ assert.equal(inferLocalityFromText('Sils im Domleschg historical directory'), 'sils-im-domleschg');
+ assert.equal(inferLocalityFromText('Trin municipality archive'), 'trin');
+});
+
+test('Wayback CDX discovery parser keeps only successful public captures',()=>{
+ const rows=parseWaybackCdxResponse(JSON.stringify([
+  ['original','timestamp','statuscode','mimetype','digest'],
+  ['https://www.chur.ch/archiv','20201231120000','200','text/html','abc'],
+  ['https://www.chur.ch/missing','20201231120000','404','text/html','def'],
+  ['https://www.chur.ch/scan.pdf','20200101000000','200','application/pdf','ghi']
+ ]));
+ assert.equal(rows.length,2);
+ assert.equal(rows[0].original,'https://www.chur.ch/archiv');
+ assert.equal(rows[1].mimetype,'application/pdf');
 });

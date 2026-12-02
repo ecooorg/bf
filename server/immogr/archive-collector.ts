@@ -491,7 +491,7 @@ async function discoverNextWaybackLeads():Promise<Record<string,unknown>>{
   const leads:any[]=[];
   for(const row of cdx){
     if(leads.length>=8)break;
-    const year=Number(String(row.timestamp).slice(0,4));if(!Number.isInteger(year)||year<locality.period.from||year>locality.period.to)continue;
+    const year=Number(String(row.timestamp).slice(0,4));const period=archivePeriodForLocality(locality.id);if(!Number.isInteger(year)||year<period.from||year>period.to)continue;
     let original:URL;try{original=new URL(row.original);}catch{continue;}
     if(original.hostname!==domain&&!original.hostname.endsWith('.'+domain))continue;
     if(!domainProfile.localitySpecific&&!waybackSlug(original.pathname).includes(slug))continue;
