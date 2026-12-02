@@ -1,3 +1,17 @@
+## 2026-12-02 — P132.37 — improve historical directory extraction and add autonomous ImmoGR verification
+
+### Change record
+
+Expand historical accommodation parsing to support numbered directory entries whose titles and details are split across OCR lines and do not use a dash separator. Bump the parser version so already archived documents are reconsidered once. Add a dedicated GitHub Actions workflow for automatic/manual ImmoGR regression tests and production build verification.
+
+### Technical record
+
+- **Parser:** Recognize numbered title/detail blocks only for historical accommodation directory-like sources; do not reinterpret arbitrary SwissCollections or Internet Archive catalogue records as properties.
+- **Reprocessing:** Parser version 3 causes previously checkpointed documents, including zero-candidate documents, to be evaluated once by the corrected parser. Subsequent runs still skip unchanged documents.
+- **Tests:** Add regression fixture for OCR-style numbered entries, and a focused `npm run test:immogr:archive` command.
+- **Workflow:** Run focused archive tests and production build on relevant pushes, daily, and manual dispatch. Workflow uses read-only permissions and no production secrets.
+- **VERIFY:** CI workflow run and Render deployment status to be checked after commit.
+
 ## 2026-12-02 — P132.36 — make New search process the selected locality archive
 
 ### Change record
