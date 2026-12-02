@@ -34960,10 +34960,15 @@
       "title": "Deutsch",
       "url": "https://www.e-periodica.ch/search?f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=de&q=tschiertschen",
       "period": "Discovered as a linked public archive/document from Staatssekretariat für Wirtschaft 1’165",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:21:17.076Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:21:17.076Z"
     },
     {
       "recordId": "src-39e6a25b31801a81",
@@ -133415,6 +133420,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://openalex.org/topics/T14386"
+    },
+    {
+      "recordId": "src-6890cd3b6141aab4",
+      "sourceId": "src-6890cd3b6141aab4",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "10",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=10",
+      "period": "Discovered as a linked public archive/document from Deutsch",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:editor=Staatssekretariat+f%C3%BCr+Wirtschaft&lang=de&q=tschiertschen"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -133435,7 +133453,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T03:21:03.879Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T03:21:17.076Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
