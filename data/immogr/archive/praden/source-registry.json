@@ -6143,6 +6143,18 @@
       "lastCheckedAt": "2026-12-02T05:12:21.878Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-44058aaf49b3b03c",
+      "localityId": "praden",
+      "name": "Artikel 24",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=arts,%20architecture&f:type=Article",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:13:13.577Z",
+      "lastCheckedAt": "2026-12-02T05:13:13.577Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
