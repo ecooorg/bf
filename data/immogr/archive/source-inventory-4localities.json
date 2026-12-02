@@ -10638,10 +10638,10 @@
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.domat-ems.ch",
       "sourceType": "public_archive_snapshot",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-02T17:22:34.367Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-02T17:34:08.472Z",
       "lastError": "Invalid PDF structure.",
-      "nextAttemptAt": "2026-12-02T17:27:36.766Z",
+      "nextAttemptAt": "2026-12-02T17:44:10.268Z",
       "failureClass": "transient"
     },
     {
@@ -11840,8 +11840,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "churwalden",
-  "lastCollectionAt": "2026-12-02T17:34:04.064Z",
+  "collectionCursorLocality": "domat-ems",
+  "lastCollectionAt": "2026-12-02T17:34:08.472Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
