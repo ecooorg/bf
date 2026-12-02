@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, safeUrl, isArchiveJunkTitle, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES } from '../server/immogr/archive-locality-config.ts';
 
 test('archive collector skips retry cooldown records without starving configured localities',()=>{
@@ -256,4 +256,15 @@ test('P132.27 manual PDFs are counted separately from committed documents',async
  assert.ok(collector.includes('sources:sourceRowsForManifest.length+manualDocs.length,documents:docs.length,pages:docs.reduce'));
  assert.ok(collector.includes('manualDocuments:manualDocs.length'));
  assert.ok(collector.includes('manualDocuments:manualDocs.length'));
+});
+
+test('e-periodica search result pages are discovery-only and never archived as documents',()=>{
+ const searchUrl='https://www.e-periodica.ch/search?q=praden&f:type=Issue';
+ const searchLead={locality:'praden',title:'Sozialwissenschaften 11',url:searchUrl,period:'Discovered as a linked public archive/document from Schweizer Frauenblatt 11',discoveredFrom:searchUrl,fullCaptureStatus:'pending'};
+ assert.equal(isArchiveSearchListingUrl(searchUrl),true);
+ assert.equal(isRelevantArchiveLead(searchLead),false);
+ const prepared=prepareArchiveQueue([searchLead]);
+ assert.equal(prepared.records[0].fullCaptureStatus,'manual_review');
+ assert.equal(isArchiveJunkDocument({title:'E–Periodica - Ein Service der ETH-Bibliothek.',publisherTitle:'Sozialwissenschaften 11',url:searchUrl}),true);
+ assert.equal(isRelevantArchiveLead({locality:'praden',title:'Unterkunftsverzeichnis',url:'https://example.org/praden/unterkunftsverzeichnis.pdf',fullCaptureStatus:'pending'}),true);
 });
