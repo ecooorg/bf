@@ -3787,6 +3787,18 @@
       "lastCheckedAt": "2026-12-02T00:53:10.271Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-216b1d37fe117e23",
+      "localityId": "tschiertschen",
+      "name": "11 : Ascona: Pensione Basilea (1944)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522955905501/HierarchyTree?recordID=991170522955905501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:53:51.278Z",
+      "lastCheckedAt": "2026-12-02T00:53:51.278Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
