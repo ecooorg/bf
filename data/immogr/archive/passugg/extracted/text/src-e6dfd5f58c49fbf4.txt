@@ -1,0 +1,9 @@
+IIIF
+https://www.e-periodica.ch/iiif/htr-005:2014:0::310/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2014:0::311/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2014:0::312/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2014:0::313/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2014:0::314/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2014:0::315/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2014:0::316/canvas |  |  | 
+https://www.e-periodica.ch/iiif/htr-005:2014:0::317/canvas |  |  | 
