@@ -1,0 +1,92 @@
+Shifting Paradigms in First-Line Treatment of EGFR-Mutated NSCLC | OpenAlex Product Help 
+ Pricing About Jobs Log in Get started 
+
+ Work
+
+ Add to collection 
+
+ Shifting Paradigms in First-Line Treatment of EGFR-Mutated NSCLC
+
+ HTML PDF 
+
+ Details 
+ Locations 
+
+ Year: 2025 
+
+ Type: article 
+
+ Abstract: The therapeutic landscape for epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC) is rapidly advancing, with novel combination therapies emerging as potentially transformative approaches. This mini review article provides an overview of current first-line treatment options, including tyrosine kinase inhibitors (TKIs) and bispecific antibodies, and highlights the latest evidence from major trials investigating novel therapeutic combinations in EGFR-mutated NSCLC, including MARIPOSA, COCOON, SKIPPirr, PALOMA-3, FLAURA and FLAURA 2 trials. As the field advances, ongoing research is investigating various combination strategies, including the integration of immunotherapy and novel targeted agents, to further improve outcomes in patients with EGFR-mutated NSCLC. PEER REVIEWED ARTICLE Received on April 21, 2025; accepted after peer review on September 16, 2025; published on October 10, 2025. **Peer reviewers:** PD Dr Michael Mark, Division of Oncology and Hematology, Cantonal Hospital Graubünden, Chur, Switzerland One anonymous peer reviewer 
+ more 
+ Source: healthbook TIMES Oncology Hematology 
+
+ DOI: 10.36000/hbt.oh.2025.24.185 
+ Authors: Maxime Borgeaud, Annapaola Mariniello, Alfredo Addeo 
+
+ Institution: University Hospital of Geneva 
+
+ Language: English 
+
+ Topic: Lung Cancer Treatments and Mutations 
+
+ Subfield: Pulmonary and Respiratory Medicine 
+
+ Field: Medicine 
+
+ Domain: Health Sciences 
+
+ Keywords: EGFR-mutant non-small cell lung cancer, first-line therapy, tyrosine kinase inhibitors, bispecific antibodies, combination therapy, FLAURA trial, combination immunotherapy, targeted therapy 
+ show all 8 
+ SDG: Good health and well-being 
+
+ Open Access status: diamond 
+
+ OpenAlex ID: W4415464681 
+
+ FWCI: 0.396 
+
+ Cites: 25 
+
+ Cited by: 1 
+
+ Related to: 10 
+
+ Nonprofit 
+ Open Data 
+ Open Source 
+
+ Product
+ Search 
+ Compare 
+ Pricing 
+ Repositories 
+ Unpaywall 
+ Unsub 
+
+ Developers
+ API docs 
+ Data snapshot 
+ Status 
+ Source code 
+
+ Organization
+ About 
+ Team 
+ Testimonials 
+ Brand 
+ Jobs 
+
+ Community
+ Help center 
+ Contact 
+ Events 
+ Blog 
+ Mailing list 
+ Get updates 
+ Supporters 
+
+ Legal
+ Privacy 
+ Accessibility 
+ Terms 
+ Security

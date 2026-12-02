@@ -11808,11 +11808,17 @@
       "title": "OpenAlex scholarly record for Chur: Shifting Paradigms in First-Line Treatment of EGFR-Mutated NSCLC",
       "url": "https://openalex.org/W4415464681",
       "period": "Scholarly catalogue record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://api.openalex.org/works?search=Chur%20Graub%C3%BCnden%20Switzerland%20accommodation%20history&per-page=20&cursor=*",
-      "sourceType": "public_scholarly_catalogue_record"
+      "sourceType": "public_scholarly_catalogue_record",
+      "sourceId": "src-fa1d1cdff5f67c88",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:57:29.165Z",
+      "finalUrl": "https://openalex.org/works/W4415464681",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:57:29.165Z"
     },
     {
       "recordId": "src-af31dab2c1a5cd3a",
@@ -12060,8 +12066,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "laax",
-  "lastCollectionAt": "2026-12-02T17:57:24.747Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T17:57:29.165Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
