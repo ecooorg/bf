@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { lookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
+import { readManualUploadDocuments } from './manual-upload-index.ts';
 
 const API = 'https://api.github.com/repos';
 const REPOSITORY = process.env.IMMOGR_GITHUB_REPOSITORY || 'ecooorg/bf';
@@ -319,12 +320,21 @@ function normalizePropertyIdentity(value:string):string {
 }
 function extractArchivedRentalCandidates(doc:any,locality:{id:string;name:string},text:string,now:string):any[] {
   const family=String(doc.sourceFamily||'');
-  if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds/.test(family))return [];
+  if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds|owner_supplied_public_exports/.test(family))return [];
   if(String(doc.localityId||'')!==locality.id&&!normalizePropertyIdentity(text.slice(0,18000)).includes(normalizePropertyIdentity(locality.name)))return [];
-  const rows=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
+  const rows:any[]=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
+  if(family==='owner_supplied_public_exports'){
+    const known=new Set(rows.map((match:any)=>String(match[2]||'').trim().toLowerCase()));
+    for(const line of text.split(/\r?\n/).map(value=>value.trim())){
+      if(line.length<18||line.length>600||!/ferienwohnung|ferienhaus|unterkunft|gastgeber|apartment|appartement|wohnung|chalet/i.test(line)||/hotel|pension|museum/i.test(line))continue;
+      const title=line.split(/[—–:|,;]/)[0].trim().slice(0,90);
+      if(title.length>=3&&!known.has(title.toLowerCase())){rows.push([null,null,title,line]);known.add(title.toLowerCase());}
+    }
+  }
   return rows.flatMap((match:any)=>{
     const title=String(match[2]||'').trim().replace(/[,:;]+$/,'');
     const quote=(title+' — '+String(match[3]||'').trim()).replace(/\s+/g,' ');
+    if(family==='owner_supplied_public_exports'&&!/ferienwohnung|ferienhaus|unterkunft|gastgeber|apartment|appartement|wohnung|chalet/i.test(quote))return [];
     if(title.length<2||(!/ferien|unterkunft|vermiet|miet|apartment|wohnung|chalet|holiday|rental|zimmer|haus/i.test(quote)&&!/historical_accommodation_catalogues|current_tourism_catalogues/.test(family)))return [];
     const years=[...String(doc.publishedAt||doc.sourcePeriod||doc.title||text.slice(0,500)).matchAll(/\b(?:19|20)\d{2}\b/g)].map((item:any)=>Number(item[0])).filter((year:number)=>year>=2006&&year<=2026);
     const year=years[0]||null;
@@ -356,12 +366,14 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
   const updates:Record<string,any>={},byLocality:Record<string,any>={};
   for(const locality of PROPERTY_LOCALITIES){
     const base='data/immogr/archive/'+locality.id;
-    const docs=parseJsonl(await readExistingBlobFromTree(entries,base+'/documents.jsonl')||'');
+    const storedDocs=parseJsonl(await readExistingBlobFromTree(entries,base+'/documents.jsonl')||'');
+    const manualDocs=await readManualUploadDocuments(locality.id);
+    const docs=[...storedDocs,...manualDocs];
     const properties=parseJsonl(await readExistingBlobFromTree(entries,base+'/properties.jsonl')||'');
     const byId=new Map<string,any>(properties.map((item:any)=>[String(item.propertyId),item]));
     let extracted=0,added=0,updated=0,deduplicated=0;
     for(const doc of docs){
-      if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds/.test(String(doc.sourceFamily||'')))continue;
+      if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds|owner_supplied_public_exports/.test(String(doc.sourceFamily||'')))continue;
       let text=String(doc.extractedText||'');
       if(!text&&doc.textPath)text=await readExistingBlobFromTree(entries,String(doc.textPath)).catch(()=> '');
       if(!text)continue;
