@@ -32,6 +32,10 @@ test('existing KeepAlive callback is wired to archive collection without touchin
  const keepAlive=await readFile(new URL('../server/keepAlive.ts',import.meta.url),'utf8');
  const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
  assert.match(routes,/runArchiveCollectionCycle\(\)/);
+ assert.match(routes,/propertyRetryTimer/);
+ assert.match(routes,/result\.status === 'skipped' && result\.reason === 'archive_collection_in_flight'/);
+ assert.match(routes,/property processing deferred while archive batch is running; retry in 45s/);
+ assert.match(routes,/}, 45_000\)/);
  assert.match(routes,/return async \(\) => \{ const result = await runArchiveCollectionCycle\(\)/);
  assert.match(keepAlive,/onScheduledVisit\(\)/);
  assert.match(collector,/message:'\[skip render\] \[skip ci\] ImmoGR archive capture/);
