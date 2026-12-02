@@ -13469,11 +13469,17 @@
       "title": "SwissCollections record for Sils im Domleschg: Ruines de Realta [Charles-Rodolphe Weibel-Comtesse] = Hoch-Realta 1840 1 Lithographie Zürich, ZB, Graphische Sammlung , Realta GR I, 4",
       "url": "https://swisscollections.ch/Record/991106555259705501?sid=268734968",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Sils%20im%20Domleschg%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-2b38e4a583961d1e",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T21:06:47.620Z",
+      "finalUrl": "https://swisscollections.ch/Record/991106555259705501?sid=268734968",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T21:06:47.620Z"
     },
     {
       "recordId": "src-0fad3afc19334520",
@@ -13559,63 +13565,11 @@
       "capturedAt": "2026-12-02T21:03:33.919Z"
     },
     {
-      "recordId": "src-fdde7f33c15f2a5d",
-      "locality": "praden",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Praden: Verkehrsorganisation in Rätien zur Karolingerzeit",
-      "url": "https://www.e-periodica.ch/view/szg-006/1955/5/19",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Praden%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-cf2a1c9ddfbbcd71",
-      "locality": "praden",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Praden: /view/szg-006/1955/5/29",
-      "url": "https://www.e-periodica.ch/view/szg-006/1955/5/29",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Praden%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-87d69d7b9c917c62",
-      "locality": "praden",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Praden: /view/szg-006/1955/5/33",
-      "url": "https://www.e-periodica.ch/view/szg-006/1955/5/33",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Praden%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-d58355641fbb90f0",
       "locality": "praden",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Praden: Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:10 500 und 1:14 000 ; E 9°34'-E 9°43'/N 46°51'-N 46°45' Zürich, ZB, Kartensammlung , 16 Jh 09: 45",
       "url": "https://swisscollections.ch/Record/991062654079705501?sid=268735783",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Praden%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-1fe43a8302816b7d",
-      "locality": "praden",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Praden: Arosa, Langwies, Peist, Molinis, St. Peter, Pagig, Lüen, Castiel, Calfreisen, Praden, Tschiertschen : Ortsplan 2005 2 Pläne und 4 Vogelschaukarten auf 1 Bl. [Ca. 1:10 750 und ca. 1:14 100] ; E 9°34'-E 9°42'/N 46°51'-N 46°46' Zürich, ZB, Kartensammlung , 16 Jh 09: 20",
-      "url": "https://swisscollections.ch/Record/991063682719705501?sid=268735783",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
@@ -13662,8 +13616,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rothenbrunnen",
-  "lastCollectionAt": "2026-12-02T21:03:42.020Z",
+  "collectionCursorLocality": "sils-im-domleschg",
+  "lastCollectionAt": "2026-12-02T21:06:47.620Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
