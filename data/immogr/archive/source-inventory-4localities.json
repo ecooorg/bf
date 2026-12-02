@@ -12107,6 +12107,227 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Malans%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-dd503db477152602",
+      "locality": "parpan",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Parpan: Autorenspiegel",
+      "url": "https://www.e-periodica.ch/view/bjb-002/2013/55/167",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Parpan%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f32cf0a631988f38",
+      "locality": "parpan",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Parpan: /view/bjb-002/2013/55/168",
+      "url": "https://www.e-periodica.ch/view/bjb-002/2013/55/168",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Parpan%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5af73baeea4933b0",
+      "locality": "parpan",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Parpan: Fünfzig Jahre Frauenspital Fontana",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1967/9/208",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Parpan%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-983aa06070e17b4c",
+      "locality": "parpan",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Parpan: Parpan : Graubünden, Schweiz Layout und Vogelschaukarte: Hausamann & Brun Kur- und Verkehrsverein Parpan [zwischen 1970 und 1980?] 1 Vogelschaukarte nicht massstabsgetreu ; E 9°29'-E 9°36'/N 46°47'-N 46°43' Zürich, ZB, Kartensammlung , 16 Jh 48: 221",
+      "url": "https://swisscollections.ch/Record/991171345163605501?sid=268727977",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Parpan%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-4d77e0e47c2963d7",
+      "locality": "parpan",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Parpan: Kurort Parpan hrsg. vom Kurverein Parpan [ca. 1904] 1 Karte 1:25 000 ; E 9°30'-E 9°37'/N 46°47'-N 46°43' Zürich, ZB, Kartensammlung , 17 Jh 47: 1",
+      "url": "https://swisscollections.ch/Record/991073656469705501?sid=268727977",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Parpan%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-79939dd37d144b2b",
+      "locality": "parpan",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Parpan: Exkursionskarte von Parpan und Umgebung bearbeitet durch das Ingenieurbüro Robert Wildberger ; Herausgeber: Kur- und Verkehrsverein Parpan [1935] 1 Karte 1:20 000 ; E 9°30'-E 9°37'/N 46°49'-N 46°43' Zürich, ZB, Kartensammlung , 16 Jh 47: 62",
+      "url": "https://swisscollections.ch/Record/991134891079705501?sid=268727977",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Parpan%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-369b96ccb17b27f8",
+      "locality": "pratval",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Pratval: Phanerogamae : Blütenpflanzen [Fortsetzung]",
+      "url": "https://www.e-periodica.ch/view/gbi-001/1932/7/400",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Pratval%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-8a61fa3a279e9c8f",
+      "locality": "pratval",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Pratval: /view/gbi-001/1932/7/408",
+      "url": "https://www.e-periodica.ch/view/gbi-001/1932/7/408",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Pratval%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-60d1f8b8f9cccef9",
+      "locality": "pratval",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Pratval: /view/gbi-001/1932/7/412",
+      "url": "https://www.e-periodica.ch/view/gbi-001/1932/7/412",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Pratval%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-5d66526730c761c2",
+      "locality": "pratval",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Pratval: [Ansichten von Burgen und Schlössern in den Kantonen Graubünden und St. Gallen] [Johann Rudolf Rahn] 1857 / 1865 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 1",
+      "url": "https://swisscollections.ch/Record/991083234919705501?sid=268727978",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Pratval%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-004f4cbcf6848de1",
+      "locality": "pratval",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Pratval: Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] 2011 5 Pläne auf 1 Blatt 1:12 500 ; E 9°21'-E 9°28'/N 46°50'-N 46°40' Zürich, ZB, Kartensammlung , 16 Jh 09: 46",
+      "url": "https://swisscollections.ch/Record/991037386339705501?sid=268727978",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Pratval%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-985b904aebf58fd1",
+      "locality": "rodels",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Rodels: Die Sammlungen in den Pfarreien und kleinere Vergabungen",
+      "url": "https://www.e-periodica.ch/view/ims-005/1950/87/93",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rodels%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-6fe2cd7e7e1fa385",
+      "locality": "rodels",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Rodels: /view/ims-005/1950/87/94",
+      "url": "https://www.e-periodica.ch/view/ims-005/1950/87/94",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rodels%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-cdfcfb448d46eeba",
+      "locality": "rodels",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Rodels: /view/ims-005/1950/87/95",
+      "url": "https://www.e-periodica.ch/view/ims-005/1950/87/95",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rodels%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-4ecd6bbf98d19370",
+      "locality": "rodels",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Rodels: Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] 2011 5 Pläne auf 1 Blatt 1:12 500 ; E 9°21'-E 9°28'/N 46°50'-N 46°40' Zürich, ZB, Kartensammlung , 16 Jh 09: 46",
+      "url": "https://swisscollections.ch/Record/991037386339705501?sid=268727979",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rodels%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3e89626d3f045d9b",
+      "locality": "rodels",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Rodels: Notariatsprotokoll von Peter Raschèr (Petrus Rasinus) Raschèr, Peter 1569 - 1578; enthält Streudaten: 1595 Dokument=Item=Pièce Zürich, ZB, Handschriftenabteilung , Ms Z IV 306 ( 1 Arbeitstag Bestellfrist )",
+      "url": "https://swisscollections.ch/Record/ZBCc359585f47034e0ab947d00c43a63cc6?sid=268727979",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rodels%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-81258d4b5a088d88",
+      "locality": "rodels",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Rodels: Rahn, Johann Rudolf (1841-1912) : Nachlass 1853 - 1911 Bestand=Fonds Zürich, ZB, Graphische Sammlung , Rahn ( 1 Arbeitstag Bestellfrist )",
+      "url": "https://swisscollections.ch/Record/ZBCec08048bd706473192dbceaf0eda255d?sid=268727979",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rodels%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13480,25 +13701,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:15:11.564Z",
-      "leadsAdded": 6,
+      "lastProbedAt": "2026-12-02T18:09:39.861Z",
+      "leadsAdded": 12,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -13515,25 +13740,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:15:11.564Z",
-      "leadsAdded": 5,
+      "lastProbedAt": "2026-12-02T18:09:39.861Z",
+      "leadsAdded": 10,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -13550,25 +13779,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:15:11.564Z",
-      "leadsAdded": 6,
+      "lastProbedAt": "2026-12-02T18:09:39.861Z",
+      "leadsAdded": 12,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_local_matches",
-        "openalex": "no_results"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -13849,6 +14082,6 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "mastrils",
-  "lastDiscoveryAt": "2026-12-02T18:08:49.174Z"
+  "discoveryCursorLocality": "rodels",
+  "lastDiscoveryAt": "2026-12-02T18:09:39.861Z"
 }
