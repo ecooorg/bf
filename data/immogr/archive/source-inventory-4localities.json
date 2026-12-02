@@ -20851,10 +20851,15 @@
       "title": "Anhang 33",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:editor=hotelleriesuisse",
       "period": "Discovered as a linked public archive/document from hotelleriesuisse 208",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=hotelleriesuisse"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=hotelleriesuisse",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:46:53.283Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:editor=hotelleriesuisse",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:46:53.283Z"
     },
     {
       "recordId": "src-ce323fe842d67b2f",
@@ -119015,6 +119020,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:journal=ngg-002"
+    },
+    {
+      "recordId": "src-d66ff974671a4452",
+      "sourceId": "src-d66ff974671a4452",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Appendix&q=passugg&f:editor=hotelleriesuisse&lang=de",
+      "period": "Discovered as a linked public archive/document from Anhang 33",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:editor=hotelleriesuisse"
+    },
+    {
+      "recordId": "src-da27253b53f0ed13",
+      "sourceId": "src-da27253b53f0ed13",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Appendix&q=passugg&f:editor=hotelleriesuisse&lang=fr",
+      "period": "Discovered as a linked public archive/document from Anhang 33",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:editor=hotelleriesuisse"
+    },
+    {
+      "recordId": "src-c98564677e6f091d",
+      "sourceId": "src-c98564677e6f091d",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Appendix&q=passugg&f:editor=hotelleriesuisse&lang=en",
+      "period": "Discovered as a linked public archive/document from Anhang 33",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:editor=hotelleriesuisse"
+    },
+    {
+      "recordId": "src-016d9e721f8432b9",
+      "sourceId": "src-016d9e721f8432b9",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 33",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:type=Appendix&f:editor=hotelleriesuisse",
+      "period": "Discovered as a linked public archive/document from Anhang 33",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:editor=hotelleriesuisse"
+    },
+    {
+      "recordId": "src-8bf2e8f7d8191cf5",
+      "sourceId": "src-8bf2e8f7d8191cf5",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "2",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:editor=hotelleriesuisse&page=2",
+      "period": "Discovered as a linked public archive/document from Anhang 33",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:editor=hotelleriesuisse"
+    },
+    {
+      "recordId": "src-a6c55c005af912fb",
+      "sourceId": "src-a6c55c005af912fb",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "3",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:editor=hotelleriesuisse&page=3",
+      "period": "Discovered as a linked public archive/document from Anhang 33",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:editor=hotelleriesuisse"
+    },
+    {
+      "recordId": "src-b2c1d233afad8e1f",
+      "sourceId": "src-b2c1d233afad8e1f",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "4",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:editor=hotelleriesuisse&page=4",
+      "period": "Discovered as a linked public archive/document from Anhang 33",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Appendix&f:editor=hotelleriesuisse"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -119035,7 +119131,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T02:46:17.272Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T02:46:53.283Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
