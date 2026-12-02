@@ -7439,6 +7439,18 @@
       "lastCheckedAt": "2026-12-02T08:24:25.856Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7bf9a043fd540073",
+      "localityId": "passugg",
+      "name": "Der klare Blick Nouveau Dernier ajout 29.06.2026 1960-1968",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/zbi-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:25:30.558Z",
+      "lastCheckedAt": "2026-12-02T08:25:30.558Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

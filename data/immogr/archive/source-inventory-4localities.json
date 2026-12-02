@@ -29399,10 +29399,15 @@
       "title": "Der klare Blick Nouveau Dernier ajout 29.06.2026 1960-1968",
       "url": "https://www.e-periodica.ch/journals/zbi-001",
       "period": "Discovered as a linked public archive/document from Français",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=fr"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=fr",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:25:30.558Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/zbi-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:25:30.558Z"
     },
     {
       "recordId": "src-8cbd9739f60ebe1a",
@@ -210699,6 +210704,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Faure,%20Charles&page=2"
+    },
+    {
+      "recordId": "src-fd05d4191faf55ed",
+      "sourceId": "src-fd05d4191faf55ed",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/zbi-001?lang=de",
+      "period": "Discovered as a linked public archive/document from Der klare Blick Nouveau Dernier ajout 29.06.2026 1960-1968",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/zbi-001"
+    },
+    {
+      "recordId": "src-5da6a1699ad421ac",
+      "sourceId": "src-5da6a1699ad421ac",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/zbi-001?lang=fr",
+      "period": "Discovered as a linked public archive/document from Der klare Blick Nouveau Dernier ajout 29.06.2026 1960-1968",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/zbi-001"
+    },
+    {
+      "recordId": "src-2192b8ce85bef423",
+      "sourceId": "src-2192b8ce85bef423",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/zbi-001?lang=en",
+      "period": "Discovered as a linked public archive/document from Der klare Blick Nouveau Dernier ajout 29.06.2026 1960-1968",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/zbi-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -210719,7 +210763,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:25:15.154Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:25:30.558Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
