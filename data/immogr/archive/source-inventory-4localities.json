@@ -81588,10 +81588,15 @@
       "title": "Zeitschrift HTR Hotel-Revue",
       "url": "https://www.e-periodica.ch/journals/htr-005",
       "period": "Discovered as a linked public archive/document from AG Passugg Hofer Jürgen Region Solothurn Tourismus Solothurn Küng Manuel Schwöb AG Burgdorf Hofmann",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/view/htr-005/2018/0/707"
+      "discoveredFrom": "https://www.e-periodica.ch/view/htr-005/2018/0/707",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:56:01.418Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/htr-005",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:56:01.418Z"
     },
     {
       "recordId": "src-b1b7fafda1166320",
@@ -182802,7 +182807,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T10:55:45.212Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T10:56:01.418Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

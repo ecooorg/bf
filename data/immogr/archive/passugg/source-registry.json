@@ -1343,6 +1343,18 @@
       "lastCheckedAt": "2026-12-02T10:55:10.417Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e0e5039c5833b1d4",
+      "localityId": "passugg",
+      "name": "Zeitschrift HTR Hotel-Revue",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/htr-005",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:56:01.418Z",
+      "lastCheckedAt": "2026-12-02T10:56:01.418Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
