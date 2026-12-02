@@ -75056,10 +75056,15 @@
       "title": "11/1910 : Luzern (1910)",
       "url": "https://swisscollections.ch/Record/991144100129705501/HierarchyTree?recordID=991144100129705501",
       "period": "Discovered as a linked public archive/document from Chur 1949 1 Karte 1:100 000 ; E 8°53&#039;25&quot;-E 9°54&#039;17&quot;/N 47°08&#039;28&quot;-N 46°38&#039;50&quot; Bern, UB Speichermagazin , BeM RAD 24389 ( M",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991130646719705501?sid=268671766"
+      "discoveredFrom": "https://swisscollections.ch/Record/991130646719705501?sid=268671766",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:34:23.373Z",
+      "finalUrl": "https://swisscollections.ch/Record/991144100129705501/HierarchyTree?recordID=991144100129705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:34:23.373Z"
     },
     {
       "recordId": "src-53f017410557ea40",
@@ -137642,6 +137647,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:type=Appendix"
+    },
+    {
+      "recordId": "src-c3e79e8c1a4de969",
+      "sourceId": "src-c3e79e8c1a4de969",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Luzern",
+      "url": "https://swisscollections.ch/Record/991144100129705501",
+      "period": "Discovered as a linked public archive/document from 11/1910 : Luzern (1910)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991144100129705501/HierarchyTree?recordID=991144100129705501"
+    },
+    {
+      "recordId": "src-a0ce565322d39a69",
+      "sourceId": "src-a0ce565322d39a69",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991144100129705501/https&",
+      "period": "Discovered as a linked public archive/document from 11/1910 : Luzern (1910)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991144100129705501/HierarchyTree?recordID=991144100129705501"
+    },
+    {
+      "recordId": "src-7c543b0f5ab362f0",
+      "sourceId": "src-7c543b0f5ab362f0",
+      "locality": "chur",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991144100129705501/&",
+      "period": "Discovered as a linked public archive/document from 11/1910 : Luzern (1910)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991144100129705501/HierarchyTree?recordID=991144100129705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -137662,7 +137706,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T03:34:10.273Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T03:34:23.373Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

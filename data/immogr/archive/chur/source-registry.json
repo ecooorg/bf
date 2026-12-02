@@ -4055,6 +4055,18 @@
       "lastCheckedAt": "2026-12-02T03:33:30.274Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-296a542803054c94",
+      "localityId": "chur",
+      "name": "11/1910 : Luzern (1910)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991144100129705501/HierarchyTree?recordID=991144100129705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:34:23.373Z",
+      "lastCheckedAt": "2026-12-02T03:34:23.373Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
