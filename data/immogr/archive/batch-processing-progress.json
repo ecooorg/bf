@@ -8,9 +8,10 @@
     "praden",
     "passugg",
     "chur",
-    "araschgen"
+    "araschgen",
+    "bonaduz"
   ],
-  "currentLocality": "bonaduz",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -62,8 +63,18 @@
       "processedLocalities": [
         "araschgen"
       ]
+    },
+    {
+      "localityId": "bonaduz",
+      "status": "completed",
+      "commitSha": "cf65fc7ec7ad685ff90ef8c889459608f32847ed",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "bonaduz"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:23:51.399Z"
+  "updatedAt": "2026-12-02T21:23:57.149Z"
 }
