@@ -5159,6 +5159,18 @@
       "lastCheckedAt": "2026-12-02T06:37:36.366Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c8a691b6148ad30e",
+      "localityId": "chur",
+      "name": "Inhaltsverzeichnis 385",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=TableOfContent&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:40:20.263Z",
+      "lastCheckedAt": "2026-12-02T06:40:20.263Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
