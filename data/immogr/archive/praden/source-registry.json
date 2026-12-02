@@ -8195,6 +8195,18 @@
       "lastCheckedAt": "2026-12-02T09:40:36.423Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-14bafdc37729146c",
+      "localityId": "praden",
+      "name": "Schweizerischer Lehrerverein 16",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Schweizerischer%20Lehrerverein&f:journal=slz-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:41:57.120Z",
+      "lastCheckedAt": "2026-12-02T09:41:57.120Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
