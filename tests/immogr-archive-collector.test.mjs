@@ -272,6 +272,9 @@ test('e-periodica search result pages are discovery-only and never archived as d
  const searchUrl='https://www.e-periodica.ch/search?q=praden&f:type=Issue';
  const searchLead={locality:'praden',title:'Sozialwissenschaften 11',url:searchUrl,period:'Discovered as a linked public archive/document from Schweizer Frauenblatt 11',discoveredFrom:searchUrl,fullCaptureStatus:'pending'};
  assert.equal(isArchiveSearchListingUrl(searchUrl),true);
+ assert.equal(isArchiveSearchListingUrl('https://swisscollections.ch/Search/Results?lookfor=praden'),true);
+ assert.equal(isArchiveSearchListingUrl('https://web.archive.org/cdx/search/cdx?url=example.org'),true);
+ assert.equal(isArchiveSearchListingUrl('https://api.memobase.ch/record/search?q=praden'),true);
  assert.equal(isRelevantArchiveLead(searchLead),false);
  const prepared=prepareArchiveQueue([searchLead]);
  assert.equal(prepared.records[0].fullCaptureStatus,'manual_review');
