@@ -8315,6 +8315,18 @@
       "lastCheckedAt": "2026-12-02T10:07:17.660Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cfe0d6608ae4ad5c",
+      "localityId": "praden",
+      "name": "Poschiavo, val GR. Geologie&#x2F;Wanderkarte 7770, 2478 Praden GR. Regionalentwicklung 2224",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bib-003/2000/76/418",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:08:53.433Z",
+      "lastCheckedAt": "2026-12-02T10:08:53.433Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
