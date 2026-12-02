@@ -12507,11 +12507,17 @@
       "title": "SwissCollections record for Passugg: Die Heilquellen von Passugg bei Chur von Dr. Ad. v. Planta-Reichenau 1867 Chur : Druck der Offizin von J.A. Pradella Zürich, ZB, Alte Drucke und Rara , Md L 493 Zürich, ZB, Alte Drucke und Rara , Md U 218: a , _",
       "url": "https://swisscollections.ch/Record/991114874039705501?sid=268728788",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Passugg%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-7b12dc84217f31cd",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T18:22:41.986Z",
+      "finalUrl": "https://swisscollections.ch/Record/991114874039705501?sid=268728788",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T18:22:41.986Z"
     },
     {
       "recordId": "src-522249b1d3d89362",
@@ -12591,8 +12597,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T18:22:32.079Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T18:22:41.986Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
