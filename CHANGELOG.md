@@ -1,5 +1,23 @@
 # BiForge — Changelog
 
+## 2026-12-02 — P132.30 — enable scheduled collection across all 45 ImmoGR localities
+
+### Change record
+
+**Summary:** Complete the expansion from the four pilot localities to all 45 configured localities and run the existing scheduled archive-first collector continuously. Record every implementation, configuration and documentation change in this changelog and synchronize the package patch metadata.
+
+### Technical record
+
+- **45 locality workspaces:** Confirm 45 unique locality IDs in `data/immogr/archive/locality-index.json`, retain the four pilot archives, enable the additional 41 targets, create each locality's manifest/source registry/document/property files, and assign stable unique round-robin priorities. Regression tests assert the 45-target count and unique priorities.
+- **Source inventory:** Seed the expansion with official municipality entrypoints and exact-locality Swiss newspaper archive queries; the expansion snapshot contains 591 inventory records (525 pilot records, 25 official municipal entrypoints and 41 newspaper query leads). Leads remain unverified until independently captured evidence confirms locality relevance.
+- **Scheduled discovery:** Reuse the production Render KeepAlive callback, which runs every 3–4 minutes. Each successful callback probes three locality profiles in round-robin order against Wayback CDX, E-Periodica, SwissCollections, Internet Archive and OpenAlex. Parent-municipality candidates are constrained to exact locality-name paths. Discovery leads are not treated as property evidence.
+- **Capture and processing:** Each collector callback is bounded to an eight-source batch and a four-minute time budget. The separate property-card processor starts after five minutes and then runs every ten minutes, with a 45-second retry when collection overlap blocks processing. GitHub API rate-limit responses now trigger a cooldown rather than rapid repeated writes; text tree writes and cached raw GitHub reads reduce API request volume.
+- **Regression and documentation:** Add Internet Archive metadata-parser coverage and 45-locality priority assertions; align collector tests with the eight-source batch and inline text-tree writes. Update `AGENTS.md`, archive README, storage/method documentation and scheduler diagnostics to describe the actual 45-locality schedule and active providers. Correct the stale KeepAlive callback comment and the former 20-source documentation limit.
+- **Verification before this metadata-only release update:** GitHub ImmoGR archive regression run 46924675215 and Core CI run 46924675260 passed for commit `ac2d2a8293bf06202d19a6cf6a110888b6213850`; Render deployment `dep-dc84ajp6ehos73a497dg` was LIVE for that commit. This P132.30 changelog/package/documentation update triggers a fresh verification run; final status is recorded after it completes.
+
+**Runtime scope:** The scheduled collector archives public source metadata and permitted captures; empty locality folders remain pending work, not a finding that no rental properties exist. No automated outreach is performed. The archive search button remains local-GitHub-only.
+
+
 ## 2026-12-02 — P132.29 — retry property processing after archive overlap
 
 ### Change record
