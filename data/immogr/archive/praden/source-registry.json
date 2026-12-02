@@ -2783,6 +2783,18 @@
       "lastCheckedAt": "2026-12-02T00:40:15.871Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-af0e71e8c292fae7",
+      "localityId": "praden",
+      "name": "Government Documents",
+      "canonicalUrl": "https://archive.org/details/government-documents",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:40:57.472Z",
+      "lastCheckedAt": "2026-12-02T00:40:57.472Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
