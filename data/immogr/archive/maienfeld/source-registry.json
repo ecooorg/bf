@@ -71,6 +71,18 @@
       "lastCheckedAt": "2026-12-02T20:16:30.216Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bd2ef1aaadbc74d9",
+      "localityId": "maienfeld",
+      "name": "Internet Archive record for Maienfeld: Heidis Lehr- und Wanderjahre",
+      "canonicalUrl": "https://archive.org/details/heidis_lehrjahre_0710",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T20:22:37.812Z",
+      "lastCheckedAt": "2026-12-02T20:22:37.812Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
