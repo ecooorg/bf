@@ -65,3 +65,12 @@ Do not mark a phase complete without code inspection, regression tests and a run
 - **IMPLEMENTED:** separate property prospect register; rental episode history and evidence; source links; contact role/directness display; counts; filters for owner-role direct contact, intermediary, historical, and no-contact.
 - **PARTIAL:** UI reads candidates from the latest run report; durable database-backed prospect list and status editing are not yet wired.
 - **NOT_IMPLEMENTED:** outreach CRM, follow-up state, verified owner contact status, coverage map.
+
+## PATCH 7 — owner-authorized archive collection and manual PDF candidates (2026-12-02)
+
+- **IMPLEMENTED in code:** restored the full ImmoGR collector; locality evidence and known-noise filtering before queue admission; drain pending downloads before queue expansion; multi-attempt GitHub fast-forward conflict recovery; source-error continuation within a bounded batch.
+- **IMPLEMENTED in code:** queue summary generation by locality and source family, with pending/captured/metadata-only/manual-review counts and separate source-period claims vs explicit publication-year/property-candidate coverage for 2006–2026.
+- **IMPLEMENTED in code:** locality-routed owner PDFs are extracted in full for the personal archive and dated residential catalogue entries become needs_review candidates with evidence. Hotel/group accommodation, pre-period entries, unassigned PDFs, and regional-guide entries without the target locality/postcode are excluded.
+- **PARTIAL / NOT YET VERIFIED:** Chur and Praden still require locality-specific historical accommodation directories; Passugg currently has no verified private residential catalogue. Five previous Passugg candidates from a Rätisches Museum report were removed because their evidence placed them in Malix. No claim of full 2006–2026 coverage is made.
+- **NOT_IMPLEMENTED:** OCR for image-only PDFs, complete page/entry coverage ledger, verified unit/address resolution, owner/landlord attribution, and confirmation of all four locality catalogues.
+- **Acceptance:** green Core CI and a live Render deployment of the exact main HEAD are required before declaring the collector release complete.
