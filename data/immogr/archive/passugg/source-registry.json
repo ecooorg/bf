@@ -5819,6 +5819,18 @@
       "lastCheckedAt": "2026-12-02T04:50:18.673Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3352447e3ab2d5de",
+      "localityId": "passugg",
+      "name": "Nebelspalter : das Humor- und Satire-Magazin 368",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:journal=neb-001&expand=topic",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:51:14.180Z",
+      "lastCheckedAt": "2026-12-02T04:51:14.180Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
