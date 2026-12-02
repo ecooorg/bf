@@ -5399,6 +5399,18 @@
       "lastCheckedAt": "2026-12-02T07:07:24.626Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-af89dac7db1401e9",
+      "localityId": "chur",
+      "name": "Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 4’817",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-002&expand=journal",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:08:47.026Z",
+      "lastCheckedAt": "2026-12-02T07:08:47.026Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

@@ -86871,10 +86871,15 @@
       "title": "Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 4’817",
       "url": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-002&expand=journal",
       "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&expand=journal"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&expand=journal",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T07:08:47.026Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-002&expand=journal",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T07:08:47.026Z"
     },
     {
       "recordId": "src-13e586a0e0302002",
@@ -196790,6 +196795,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=topic&page=8"
+    },
+    {
+      "recordId": "src-126c158cac0d621b",
+      "sourceId": "src-126c158cac0d621b",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=chur&expand=journal&lang=de&f:journal=sha-002",
+      "period": "Discovered as a linked public archive/document from Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 4’817",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-002&expand=journal"
+    },
+    {
+      "recordId": "src-8638518fd3baf7d4",
+      "sourceId": "src-8638518fd3baf7d4",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=chur&expand=journal&lang=fr&f:journal=sha-002",
+      "period": "Discovered as a linked public archive/document from Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 4’817",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-002&expand=journal"
+    },
+    {
+      "recordId": "src-67bac88056b13e2a",
+      "sourceId": "src-67bac88056b13e2a",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=chur&expand=journal&lang=en&f:journal=sha-002",
+      "period": "Discovered as a linked public archive/document from Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 4’817",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-002&expand=journal"
+    },
+    {
+      "recordId": "src-929d0169bf1fff6b",
+      "sourceId": "src-929d0169bf1fff6b",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Anhang 13",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:type=Appendix&f:journal=sha-002&expand=journal",
+      "period": "Discovered as a linked public archive/document from Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 4’817",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-002&expand=journal"
+    },
+    {
+      "recordId": "src-f43e2b4c6f63eeaa",
+      "sourceId": "src-f43e2b4c6f63eeaa",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "[s.n.] 13",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=%5Bs.n.%5D&f:journal=sha-002&expand=journal",
+      "period": "Discovered as a linked public archive/document from Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 4’817",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-002&expand=journal"
+    },
+    {
+      "recordId": "src-6e499d8c9055eba0",
+      "sourceId": "src-6e499d8c9055eba0",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Staatssekretariat für Wirtschaft 4’817",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&f:journal=sha-002&expand=journal",
+      "period": "Discovered as a linked public archive/document from Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 4’817",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-002&expand=journal"
+    },
+    {
+      "recordId": "src-6c1030fcf09b44b4",
+      "sourceId": "src-6c1030fcf09b44b4",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 4’817",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:topic=social%20sciences&f:journal=sha-002&expand=journal",
+      "period": "Discovered as a linked public archive/document from Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 4’817",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sha-002&expand=journal"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -196810,7 +196906,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T07:08:32.224Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T07:08:47.026Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
