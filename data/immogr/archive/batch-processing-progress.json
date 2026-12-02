@@ -39,9 +39,10 @@
     "malans",
     "mastrils",
     "parpan",
-    "pratval"
+    "pratval",
+    "rodels"
   ],
-  "currentLocality": "rodels",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -413,8 +414,18 @@
       "processedLocalities": [
         "pratval"
       ]
+    },
+    {
+      "localityId": "rodels",
+      "status": "completed",
+      "commitSha": "12af6b8d5af2a4700dce1390b657c46d69225086",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "rodels"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:38:26.915Z"
+  "updatedAt": "2026-12-02T21:38:32.972Z"
 }
