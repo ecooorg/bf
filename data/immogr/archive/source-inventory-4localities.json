@@ -7561,10 +7561,15 @@
       "title": "Dienstleistungen",
       "url": "https://www.chur.ch/index.php/dienstleistungen",
       "period": "Discovered as a linked public archive/document from Polizei Einsatzberichte Archiv",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/polizeinewsarchiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/polizeinewsarchiv",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:15:57.375Z",
+      "finalUrl": "https://www.chur.ch/index.php/dienstleistungen",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:15:57.375Z"
     },
     {
       "recordId": "src-f25b5e2c09b2a039",
@@ -64104,7 +64109,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:15:46.181Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:15:57.375Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

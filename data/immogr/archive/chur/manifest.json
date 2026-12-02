@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-02T00:15:14.272Z",
+  "updatedAt": "2026-12-02T00:15:57.375Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -17,8 +17,8 @@
       "label": "municipal_and_tourism_archives",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 86,
-      "documentCount": 80
+      "sourceCount": 87,
+      "documentCount": 81
     },
     {
       "id": "public_documents_and_maps",
@@ -126,8 +126,8 @@
     }
   ],
   "totals": {
-    "sources": 146,
-    "documents": 138,
+    "sources": 147,
+    "documents": 139,
     "pages": 2,
     "entries": 0,
     "propertyRecords": 0

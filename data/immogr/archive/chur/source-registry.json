@@ -1751,6 +1751,18 @@
       "lastCheckedAt": "2026-12-02T00:15:14.272Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-371f9b7003608e93",
+      "localityId": "chur",
+      "name": "Dienstleistungen",
+      "canonicalUrl": "https://www.chur.ch/index.php/dienstleistungen",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:15:57.375Z",
+      "lastCheckedAt": "2026-12-02T00:15:57.375Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
