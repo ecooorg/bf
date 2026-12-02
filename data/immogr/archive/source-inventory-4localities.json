@@ -13902,6 +13902,84 @@
       "finalUrl": "https://swisscollections.ch/Record/991171637257505501?sid=268737930",
       "captureReason": null,
       "capturedAt": "2026-12-02T21:52:41.848Z"
+    },
+    {
+      "recordId": "src-c7d47fa7180e4c58",
+      "locality": "trimmis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trimmis: Unsere Kunstdenkmälerseite : eine Trinitätsdarstellung aus Trimmis , Graubünden",
+      "url": "https://www.e-periodica.ch/view/bmb-002/1968/0/321",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trimmis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-9b0cd5151c346900",
+      "locality": "trimmis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trimmis: /view/bmb-002/1968/0/323",
+      "url": "https://www.e-periodica.ch/view/bmb-002/1968/0/323",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trimmis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-99d1fc4fd3e22985",
+      "locality": "trimmis",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Trimmis: /view/bmb-002/1968/0/324",
+      "url": "https://www.e-periodica.ch/view/bmb-002/1968/0/324",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trimmis%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d739453da164879c",
+      "locality": "trimmis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trimmis: Landquart, Igis, Mastrils, Trimmis, Zizers, Says, Untervaz : Ortsplan [1998] 2 Pläne auf 1 Blatt [Ca. 1:11 500] ; E 9°31'-E 9°35'/N 46°58'-N 46°53' Zürich, ZB, Kartensammlung , 16 Jh 08: 20",
+      "url": "https://swisscollections.ch/Record/991083435699705501?sid=268738187",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trimmis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2a245ac960570828",
+      "locality": "trimmis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trimmis: Kanton Graubünden Ettlinger, Elisabeth 1954-1996 Dossier=File Basel, Universitätsbibliothek , UBH NL 374 : A:16",
+      "url": "https://swisscollections.ch/Record/991170525714205501?sid=268738187",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trimmis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-38b8c33ad302af9f",
+      "locality": "trimmis",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Trimmis: [Bizerba Busch AG (Waagenfabrik) - Chur/Trimmis] [Dokumentensammlung] 1952- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bg 311",
+      "url": "https://swisscollections.ch/Record/991095796219705501?sid=268738187",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trimmis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14533,11 +14611,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T19:22:01.375Z",
-      "leadsAdded": 18,
+      "lastProbedAt": "2026-12-02T21:58:52.034Z",
+      "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
@@ -14546,17 +14624,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:22:01.375Z"
@@ -15678,7 +15752,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "tamins",
-  "lastDiscoveryAt": "2026-12-02T21:55:51.218Z",
+  "discoveryCursorLocality": "trimmis",
+  "lastDiscoveryAt": "2026-12-02T21:58:52.034Z",
   "propertyProcessingCursorLocality": "reichenau"
 }
