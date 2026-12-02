@@ -31289,10 +31289,15 @@
       "title": "Français",
       "url": "https://www.e-periodica.ch/journals/bwo-002?lang=fr",
       "period": "Discovered as a linked public archive/document from Die Berner Woche Neu Zuletzt ergänzt 30.11.2026 1938-1948",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-002"
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:57:36.521Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/bwo-002?lang=fr",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:57:36.521Z"
     },
     {
       "recordId": "src-854703f6ee1553d0",
@@ -216338,6 +216343,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&page=6"
+    },
+    {
+      "recordId": "src-50d216fe9bcfdeee",
+      "sourceId": "src-50d216fe9bcfdeee",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Volume&nbsp;38 (1948) 26 cahiers",
+      "url": "https://www.e-periodica.ch/view/bwo-002/1948/38",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-002?lang=fr"
+    },
+    {
+      "recordId": "src-dfb8f1588a82e0b7",
+      "sourceId": "src-dfb8f1588a82e0b7",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Volume&nbsp;37 (1947) 52 cahiers",
+      "url": "https://www.e-periodica.ch/view/bwo-002/1947/37",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-002?lang=fr"
+    },
+    {
+      "recordId": "src-16e8a9e0c7458a02",
+      "sourceId": "src-16e8a9e0c7458a02",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Volume&nbsp;36 (1946) 52 cahiers",
+      "url": "https://www.e-periodica.ch/view/bwo-002/1946/36",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-002?lang=fr"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -216358,7 +216402,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:57:20.128Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:57:36.521Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
