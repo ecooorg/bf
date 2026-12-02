@@ -2711,6 +2711,18 @@
       "lastCheckedAt": "2026-12-02T11:05:09.125Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d257f3910f00d586",
+      "localityId": "chur",
+      "name": "Transporte Chur GmbH, in Chur , CH 350.4.001.939-4, Kasernenstrasse 97, 7000 Chur , Gesellschaft mit...&#x27;000. Publikationsorgan: SHAB. Eingetragene Personen",
+      "canonicalUrl": "https://www.e-periodica.ch/view/sha-002/2006/124/7974",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T11:06:02.622Z",
+      "lastCheckedAt": "2026-12-02T11:06:02.622Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

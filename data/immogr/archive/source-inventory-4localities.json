@@ -86498,10 +86498,15 @@
       "title": "Transporte Chur GmbH, in Chur , CH 350.4.001.939-4, Kasernenstrasse 97, 7000 Chur , Gesellschaft mit...&#x27;000. Publikationsorgan: SHAB. Eingetragene Personen",
       "url": "https://www.e-periodica.ch/view/sha-002/2006/124/7974",
       "period": "Discovered as a linked public archive/document from Shab.ch : schweizerisches Handelsamtsblatt = Fosc.ch : feuille officielle suisse du commerce = Fusc.ch : foglio ufficiale svizzero di commercio 4’804",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&f:journal=sha-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&f:journal=sha-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:06:02.622Z",
+      "finalUrl": "https://www.e-periodica.ch/view/sha-002/2006/124/7974",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:06:02.622Z"
     },
     {
       "recordId": "src-c8c16fab0e833c55",
@@ -168896,7 +168901,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:05:46.324Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T11:06:02.622Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
