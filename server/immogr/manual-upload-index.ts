@@ -18,6 +18,7 @@ export type ManualUploadDocument = {
   accessStatus: 'owner_supplied_local_file';
   rightsStatus: 'owner_supplied_rights_not_independently_assessed';
   manualUpload: true;
+  publishedAt?: string;
 };
 
 const ROOT = path.resolve(process.cwd(), 'data/immogr/archive/manual_uploads');
@@ -66,6 +67,9 @@ async function loadOne(localityId: string, filename: string): Promise<ManualUplo
   const sha256 = createHash('sha256').update(bytes).digest('hex');
   const { text, pages } = await extractPdf(bytes);
   const stem = path.basename(filename, path.extname(filename));
+  const namedYear=stem.match(/(?:^|[^0-9])(20[0-2][0-9])(?:[^0-9]|$)/)?.[1];
+  const reportYear=stem.match(/JB(0[6-9]|1[0-9]|2[0-6])/i)?.[1];
+  const publicationYear=namedYear?Number(namedYear):reportYear?2000+Number(reportYear):null;
   const documentId = `manual-${sha256.slice(0, 16)}`;
   const document: ManualUploadDocument = {
     documentId,
@@ -82,7 +86,8 @@ async function loadOne(localityId: string, filename: string): Promise<ManualUplo
     sha256,
     accessStatus: 'owner_supplied_local_file',
     rightsStatus: 'owner_supplied_rights_not_independently_assessed',
-    manualUpload: true
+    manualUpload: true,
+    ...(publicationYear?{publishedAt:`${publicationYear}-01-01`}: {})
   };
   CACHE.set(key, { mtimeMs: info.mtimeMs, size: info.size, document });
   return document;
