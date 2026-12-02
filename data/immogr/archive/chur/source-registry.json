@@ -2519,6 +2519,18 @@
       "lastCheckedAt": "2026-12-02T12:02:15.451Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-362d2745aa7c7fdf",
+      "localityId": "chur",
+      "name": "Holiday apartments",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/en/booking/accommodation/holiday-apartments",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T12:02:27.454Z",
+      "lastCheckedAt": "2026-12-02T12:02:27.454Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
