@@ -79621,10 +79621,15 @@
       "title": "Alghisi, Giuliano et al. (Hg.): Grazie a voi. Ricordi e Stima - Fotografien zur italienischen Migration in der Schweiz , Zürich: Limmat Verlag 2016.",
       "url": "https://foto-ch.ch/literature/detail/15919",
       "period": "Discovered as a linked public archive/document from Foto Gross",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203"
+      "discoveredFrom": "https://foto-ch.ch/persons/detail/23203",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:55:18.871Z",
+      "finalUrl": "https://foto-ch.ch/literature/detail/15919",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:55:18.871Z"
     },
     {
       "recordId": "src-7c9008f3463e4c84",
@@ -166335,6 +166340,32 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/iiif/bjb-002:1978:20/manifest"
+    },
+    {
+      "recordId": "src-fb7009f81bedba00",
+      "sourceId": "src-fb7009f81bedba00",
+      "locality": "chur",
+      "family": "historical_photo_catalogue",
+      "title": "Archiv für Frauen-, Geschlechter- und Sozialgeschichte Ostschweiz",
+      "url": "https://foto-ch.ch/organisations/detail/747",
+      "period": "Discovered as a linked public archive/document from Alghisi, Giuliano et al. (Hg.): Grazie a voi. Ricordi e Stima - Fotografien zur italienischen Migration in der Schweiz , Zürich: Limmat Verlag 2016.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://foto-ch.ch/literature/detail/15919"
+    },
+    {
+      "recordId": "src-c8fefd98d54ba7f5",
+      "sourceId": "src-c8fefd98d54ba7f5",
+      "locality": "chur",
+      "family": "historical_photo_catalogue",
+      "title": "Ricordi e stima - Fotografien und Geschichten zur italienischen Migration in der Schweiz St. Gallen SG, Historisches und Völkerkundemuseum St. Gallen Kreuzlinge",
+      "url": "https://foto-ch.ch/exhibitions/detail/15429",
+      "period": "Discovered as a linked public archive/document from Alghisi, Giuliano et al. (Hg.): Grazie a voi. Ricordi e Stima - Fotografien zur italienischen Migration in der Schweiz , Zürich: Limmat Verlag 2016.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://foto-ch.ch/literature/detail/15919"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -166355,7 +166386,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T04:55:05.579Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T04:55:18.871Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
