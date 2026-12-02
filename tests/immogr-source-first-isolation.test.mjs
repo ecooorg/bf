@@ -17,7 +17,7 @@ test('ImmoGR button searches only the checked-in locality archive', async () => 
  assert.match(server,/registerImmoGRRoutes\(app, \{ appAuthEnabled: APP_AUTH_ENABLED, authenticated \}\)/); assert.doesNotMatch(server,/runImmoGRProviderSearch/);
  assert.equal(manifest.localityId,'tschiertschen'); assert.equal(manifest.completeness.complete,false);
  // Source/document totals are asserted below against the current archive snapshot.
- assert.equal(properties.filter(p=>p.status==='cross_checked_historical_current').length,12); assert.equal(properties.filter(p=>p.status==='provisional_historical_candidate').length,20);
+ assert.equal(properties.filter(p=>p.status==='cross_checked_historical_current').length,12); assert.equal(properties.filter(p=>p.status==='provisional_historical_candidate').length,10); assert.equal(properties.filter(p=>p.status==='needs_review').length,10);
  assert.match(ui,/Исторический кандидат · не проверен/); assert.match(ui,/Историческая и текущая запись · владелец не подтверждён/);
  assert.ok(manifest.sourceFamilies.some(f=>f.status==='partially_collected' || f.status==='sources_discovered'));
  assert.equal(manifest.totals.propertyRecords,32); assert.equal(properties.length,32);
