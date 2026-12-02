@@ -27,6 +27,18 @@ test('historical accommodation parser extracts numbered directory entries withou
  assert.equal(candidates[1].unitType,'house');
 });
 
+test('self-test parses the committed Tschiertschen historical directory into individual homes',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const archive=await readFile(new URL('../data/immogr/archive/tschiertschen/documents.jsonl',import.meta.url),'utf8');
+ const doc=archive.split(/\\r?\\n/).filter(Boolean).map(line=>JSON.parse(line)).find(item=>item.documentId==='doc-tsch-2015-directory');
+ assert.ok(doc,'calibration archive document must exist');
+ const locality=ARCHIVE_LOCALITIES.find(item=>item.id==='tschiertschen');
+ const candidates=extractArchivedRentalCandidates(doc,{id:'tschiertschen',name:locality.canonicalName},doc.extractedText,'2026-12-02T00:00:00.000Z');
+ assert.ok(candidates.length>=25,'historical directory should yield at least 25 individual property candidates');
+ assert.ok(candidates.some(item=>item.displayName==='Aegerta'));
+ assert.ok(candidates.some(item=>item.displayName==='Bächli'));
+});
+
 test('saved historical run cards are merged into locality archive cards and deduplicated by source URL',async()=>{
  const {mergeSavedImmoGRCardsIntoArchiveResults}=await import('../server/immogr/locality-archive.ts');
  const archiveCard={id:'property-1',title:'Bergblick',url:'https://example.org/flat',locality:'Chur',evidence:[{sourceId:'archive',url:'https://example.org/flat',title:'Archive'}],roles:[],contacts:[],rentalEpisodes:[]};
