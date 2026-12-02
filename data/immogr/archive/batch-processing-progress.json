@@ -8,7 +8,7 @@
     "praden",
     "passugg"
   ],
-  "currentLocality": null,
+  "currentLocality": "chur",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -42,5 +42,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:23:36.345Z"
+  "updatedAt": "2026-12-02T21:23:37.688Z"
 }
