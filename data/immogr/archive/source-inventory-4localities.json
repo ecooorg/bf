@@ -45055,10 +45055,15 @@
       "title": "Geschichte, Geografie 3",
       "url": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:type=Issue",
       "period": "Discovered as a linked public archive/document from Deutsch",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=praden"
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=praden",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:48:39.621Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:type=Issue",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:48:39.621Z"
     },
     {
       "recordId": "src-ddd01d1a35446a7d",
@@ -214009,6 +214014,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&expand=type&page=9"
+    },
+    {
+      "recordId": "src-2dea425e18c6b757",
+      "sourceId": "src-2dea425e18c6b757",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&f:type=Issue&q=praden&lang=de",
+      "period": "Discovered as a linked public archive/document from Geschichte, Geografie 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:type=Issue"
+    },
+    {
+      "recordId": "src-ad6feb005835519c",
+      "sourceId": "src-ad6feb005835519c",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&f:type=Issue&q=praden&lang=fr",
+      "period": "Discovered as a linked public archive/document from Geschichte, Geografie 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:type=Issue"
+    },
+    {
+      "recordId": "src-5c1774e4266a00a6",
+      "sourceId": "src-5c1774e4266a00a6",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:topic=history%2C+geography&f:type=Issue&q=praden&lang=en",
+      "period": "Discovered as a linked public archive/document from Geschichte, Geografie 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:type=Issue"
+    },
+    {
+      "recordId": "src-806563061b6052ae",
+      "sourceId": "src-806563061b6052ae",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Anzeiger für schweizerische Geschichte = Indicateur de l'histoire suisse 3",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:type=Issue&f:journal=szg-004",
+      "period": "Discovered as a linked public archive/document from Geschichte, Geografie 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=history,%20geography&f:type=Issue"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -214029,7 +214086,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T08:48:24.723Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T08:48:39.621Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
