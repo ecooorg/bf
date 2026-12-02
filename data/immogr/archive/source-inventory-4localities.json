@@ -6409,10 +6409,15 @@
       "title": "Lorenz. Er wurde 1867 in seiner Heimatgemeinde Praden geboren. Die technische Ausbildung erwarb er sich",
       "url": "https://www.e-periodica.ch/view/bmb-001/1935/0/430",
       "period": "Discovered as a linked public archive/document from [s.n.] 21",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=bmb-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=bmb-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:10:10.049Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-001/1935/0/430",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:10:10.049Z"
     },
     {
       "recordId": "src-bc724a09430c18ff",
@@ -7629,7 +7634,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T10:09:54.653Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T10:10:10.049Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

@@ -8327,6 +8327,18 @@
       "lastCheckedAt": "2026-12-02T10:08:53.433Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-38a2f03515e6bcbf",
+      "localityId": "praden",
+      "name": "Lorenz. Er wurde 1867 in seiner Heimatgemeinde Praden geboren. Die technische Ausbildung erwarb er sich",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bmb-001/1935/0/430",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:10:10.049Z",
+      "lastCheckedAt": "2026-12-02T10:10:10.049Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
