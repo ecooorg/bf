@@ -2183,6 +2183,18 @@
       "lastCheckedAt": "2026-12-02T00:47:42.180Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e9fd1713e2fa2915",
+      "localityId": "chur",
+      "name": "Chur Ca. 1950-1975 Teilserie=Sub-series=Sous-série Basel, Schweiz. Wirtschaftsarchiv , SWA PA 618 5",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432915405501?sid=268671766",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:48:28.176Z",
+      "lastCheckedAt": "2026-12-02T00:48:28.176Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
