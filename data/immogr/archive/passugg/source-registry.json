@@ -2267,6 +2267,18 @@
       "lastCheckedAt": "2026-12-02T00:09:34.581Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0cf2292ff7b43c74",
+      "localityId": "passugg",
+      "name": "Dokumentensammlung (42&#039;797)",
+      "canonicalUrl": "https://swisscollections.ch/Search/Results?type=AllFields&filter[]=format_hierarchy_str_mv%3A0%2FDS%2F",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:10:17.478Z",
+      "lastCheckedAt": "2026-12-02T00:10:17.478Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
