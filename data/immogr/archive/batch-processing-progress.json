@@ -19,9 +19,10 @@
     "maladers",
     "malix",
     "reichenau",
-    "rhazuns"
+    "rhazuns",
+    "tamins"
   ],
-  "currentLocality": "tamins",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -191,8 +192,18 @@
       "processedLocalities": [
         "rhazuns"
       ]
+    },
+    {
+      "localityId": "tamins",
+      "status": "completed",
+      "commitSha": "b07ce3521a4c1d24ad5b0fdfbf2bf377130f4bf1",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "tamins"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:31:49.386Z"
+  "updatedAt": "2026-12-02T21:31:55.741Z"
 }
