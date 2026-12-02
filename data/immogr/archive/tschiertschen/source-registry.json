@@ -6991,6 +6991,18 @@
       "lastCheckedAt": "2026-12-02T05:14:29.675Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0d7ff7c29065a87a",
+      "localityId": "tschiertschen",
+      "name": "Jahresbericht der Historisch-Antiquarischen Gesellschaft von Graubünden 39",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:journal=jgr-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T05:15:22.675Z",
+      "lastCheckedAt": "2026-12-02T05:15:22.675Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
