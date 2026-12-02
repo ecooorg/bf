@@ -1595,6 +1595,18 @@
       "lastCheckedAt": "2026-12-02T00:00:45.771Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1428f9c1a61514a5",
+      "localityId": "chur",
+      "name": "Parteien",
+      "canonicalUrl": "https://www.chur.ch/index.php/parteien",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:01:29.271Z",
+      "lastCheckedAt": "2026-12-02T00:01:29.271Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
