@@ -7471,6 +7471,18 @@
       "lastCheckedAt": "2026-12-02T06:13:54.951Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-636b12a4774a1cb4",
+      "localityId": "tschiertschen",
+      "name": "Heft 1’553",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&expand=topic",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T06:15:25.801Z",
+      "lastCheckedAt": "2026-12-02T06:15:25.801Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
