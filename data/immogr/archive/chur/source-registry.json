@@ -2579,6 +2579,18 @@
       "lastCheckedAt": "2026-12-02T01:41:35.679Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d5550d28a8727876",
+      "localityId": "chur",
+      "name": ", Regens am Priesterseminar in Chur , das Gnadenbild unter dem grossen Jubel des Volkes in die neue",
+      "canonicalUrl": "https://www.e-periodica.ch/view/ims-004/1949/86/45",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:42:18.172Z",
+      "lastCheckedAt": "2026-12-02T01:42:18.172Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
