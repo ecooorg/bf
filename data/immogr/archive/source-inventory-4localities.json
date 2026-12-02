@@ -29551,10 +29551,15 @@
       "title": "Glättli, L. 1",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Gl%C3%A4ttli,%20L.&f:journal=slz-002",
       "period": "Discovered as a linked public archive/document from Schweizerische Lehrerzeitung 184",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=slz-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=slz-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:52:40.577Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Gl%C3%A4ttli,%20L.&f:journal=slz-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:52:40.577Z"
     },
     {
       "recordId": "src-8f946c1a8beacf35",
@@ -95400,6 +95405,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Article&f:author=M%C3%BCller,%20Iso"
+    },
+    {
+      "recordId": "src-5ae2c840d007054f",
+      "sourceId": "src-5ae2c840d007054f",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Gl%C3%A4ttli%2C+L.&lang=de&f:journal=slz-002",
+      "period": "Discovered as a linked public archive/document from Glättli, L. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Gl%C3%A4ttli,%20L.&f:journal=slz-002"
+    },
+    {
+      "recordId": "src-7a0e9872f9a9242f",
+      "sourceId": "src-7a0e9872f9a9242f",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Gl%C3%A4ttli%2C+L.&lang=fr&f:journal=slz-002",
+      "period": "Discovered as a linked public archive/document from Glättli, L. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Gl%C3%A4ttli,%20L.&f:journal=slz-002"
+    },
+    {
+      "recordId": "src-92146690e8f667c9",
+      "sourceId": "src-92146690e8f667c9",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Gl%C3%A4ttli%2C+L.&lang=en&f:journal=slz-002",
+      "period": "Discovered as a linked public archive/document from Glättli, L. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Gl%C3%A4ttli,%20L.&f:journal=slz-002"
+    },
+    {
+      "recordId": "src-7fee151eb20e7ef7",
+      "sourceId": "src-7fee151eb20e7ef7",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Zeitschrift Schweizerische Lehrerzeitung",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Gl%C3%A4ttli,%20L.",
+      "period": "Discovered as a linked public archive/document from Glättli, L. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Gl%C3%A4ttli,%20L.&f:journal=slz-002"
+    },
+    {
+      "recordId": "src-6e6be054a8d60fbc",
+      "sourceId": "src-6e6be054a8d60fbc",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Schweizerischer Lehrerverein 1",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Gl%C3%A4ttli,%20L.&f:editor=Schweizerischer%20Lehrerverein&f:journal=slz-002",
+      "period": "Discovered as a linked public archive/document from Glättli, L. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Gl%C3%A4ttli,%20L.&f:journal=slz-002"
+    },
+    {
+      "recordId": "src-9c1c76e5398424bb",
+      "sourceId": "src-9c1c76e5398424bb",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Sozialwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=social%20sciences&f:author=Gl%C3%A4ttli,%20L.&f:journal=slz-002",
+      "period": "Discovered as a linked public archive/document from Glättli, L. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Gl%C3%A4ttli,%20L.&f:journal=slz-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -95420,7 +95503,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:52:22.871Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:52:40.577Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
