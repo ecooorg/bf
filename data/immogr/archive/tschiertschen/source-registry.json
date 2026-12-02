@@ -5515,6 +5515,18 @@
       "lastCheckedAt": "2026-12-02T02:53:51.081Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cc5f08e1f36b3a60",
+      "localityId": "tschiertschen",
+      "name": "Artikel 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Article&f:author=Daum,%20Marlise",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T02:54:39.182Z",
+      "lastCheckedAt": "2026-12-02T02:54:39.182Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
