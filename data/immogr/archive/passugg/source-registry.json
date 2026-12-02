@@ -7403,6 +7403,18 @@
       "lastCheckedAt": "2026-12-02T08:20:35.791Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e4c9957f9950d0e0",
+      "localityId": "passugg",
+      "name": "Jahresbericht / Schweizerisches Idiotikon : Schweizerdeutsches Wörterbuch Nouveau Dernier ajout 08.07.2026 2013-ff.",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/idi-008",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:21:41.588Z",
+      "lastCheckedAt": "2026-12-02T08:21:41.588Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
