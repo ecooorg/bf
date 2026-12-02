@@ -7355,6 +7355,18 @@
       "lastCheckedAt": "2026-12-02T08:16:06.493Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-51cbe216572337d8",
+      "localityId": "passugg",
+      "name": "Archithese : Zeitschrift in Form einer Schriftenreihe Nouveau Dernier ajout 18.08.2026 1971-1976",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/ath-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:17:13.989Z",
+      "lastCheckedAt": "2026-12-02T08:17:13.989Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

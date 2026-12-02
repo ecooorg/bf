@@ -29273,10 +29273,15 @@
       "title": "Archithese : Zeitschrift in Form einer Schriftenreihe Nouveau Dernier ajout 18.08.2026 1971-1976",
       "url": "https://www.e-periodica.ch/journals/ath-002",
       "period": "Discovered as a linked public archive/document from Français",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=fr"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=fr",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:17:13.989Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/ath-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:17:13.989Z"
     },
     {
       "recordId": "src-9007acacf96e277c",
@@ -208401,6 +208406,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=author&page=9"
+    },
+    {
+      "recordId": "src-cc4995c32022dcf8",
+      "sourceId": "src-cc4995c32022dcf8",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/ath-002?lang=de",
+      "period": "Discovered as a linked public archive/document from Archithese : Zeitschrift in Form einer Schriftenreihe Nouveau Dernier ajout 18.08.2026 1971-1976",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/ath-002"
+    },
+    {
+      "recordId": "src-5aada94d888b9525",
+      "sourceId": "src-5aada94d888b9525",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/ath-002?lang=fr",
+      "period": "Discovered as a linked public archive/document from Archithese : Zeitschrift in Form einer Schriftenreihe Nouveau Dernier ajout 18.08.2026 1971-1976",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/ath-002"
+    },
+    {
+      "recordId": "src-8e5b61e3b42b61b3",
+      "sourceId": "src-8e5b61e3b42b61b3",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/ath-002?lang=en",
+      "period": "Discovered as a linked public archive/document from Archithese : Zeitschrift in Form einer Schriftenreihe Nouveau Dernier ajout 18.08.2026 1971-1976",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/ath-002"
+    },
+    {
+      "recordId": "src-293a117c788a3915",
+      "sourceId": "src-293a117c788a3915",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "https://de.wikipedia.org/w/index.php?title=Archithese&oldid=264143033",
+      "url": "https://de.wikipedia.org/w/index.php?title=Archithese&oldid=264143033",
+      "period": "Discovered as a linked public archive/document from Archithese : Zeitschrift in Form einer Schriftenreihe Nouveau Dernier ajout 18.08.2026 1971-1976",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/ath-002"
+    },
+    {
+      "recordId": "src-72787269be4f0920",
+      "sourceId": "src-72787269be4f0920",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Werk-Archithese",
+      "url": "https://www.e-periodica.ch/digbib/volumes?UID=wbw-003",
+      "period": "Discovered as a linked public archive/document from Archithese : Zeitschrift in Form einer Schriftenreihe Nouveau Dernier ajout 18.08.2026 1971-1976",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/ath-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -208421,7 +208491,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:16:57.890Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:17:13.989Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
