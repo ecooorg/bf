@@ -89902,10 +89902,15 @@
       "title": "Walks. Eine Galerie des Gehens, Chur , Bündner Kunstmuseum, 22.6.-6.11.2016. Künstlerfreunde: Tinguely",
       "url": "https://www.e-periodica.ch/view/ran-001/2016/103/101",
       "period": "Discovered as a linked public archive/document from Biblioteca nazionale svizzera 6",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Group&f:author=Biblioteca%20nazionale%20svizzera"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=Group&f:author=Biblioteca%20nazionale%20svizzera",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:46:50.008Z",
+      "finalUrl": "https://www.e-periodica.ch/view/ran-001/2016/103/101",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:46:50.008Z"
     },
     {
       "recordId": "src-389b477a3106598e",
@@ -182717,7 +182722,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T10:46:33.010Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T10:46:50.008Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

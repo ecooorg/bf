@@ -2591,6 +2591,18 @@
       "lastCheckedAt": "2026-12-02T10:45:40.115Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bf91618e872fb7fa",
+      "localityId": "chur",
+      "name": "Walks. Eine Galerie des Gehens, Chur , Bündner Kunstmuseum, 22.6.-6.11.2016. Künstlerfreunde: Tinguely",
+      "canonicalUrl": "https://www.e-periodica.ch/view/ran-001/2016/103/101",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:46:50.008Z",
+      "lastCheckedAt": "2026-12-02T10:46:50.008Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
