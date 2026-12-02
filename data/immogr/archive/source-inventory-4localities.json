@@ -14328,11 +14328,17 @@
       "title": "SwissCollections record for Rothenbrunnen: Hotel und Kurhaus Rothenbrunnen, Kanton Graubünden - Station der Rhätischen Bahn : Altberühmtes Mineralbad, 620 Meter über dem Meeresspiegel [18--?] Chur Basel, Universitätsbibliothek , UBH hw V 68:1 Basel, Universitätsbibliothek , UBH MHB B 179:6 ( In Sammelmappe \"Schweizer Heilbäder\" )",
       "url": "https://swisscollections.ch/Record/991142724969705501?sid=268741473",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rothenbrunnen%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-bf18d9f95df04b88",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T23:23:53.946Z",
+      "finalUrl": "https://swisscollections.ch/Record/991142724969705501?sid=268741473",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T23:23:53.946Z"
     },
     {
       "recordId": "src-9ba0e7931208799c",
@@ -14450,8 +14456,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "sils-im-domleschg",
-  "lastCollectionAt": "2026-12-02T23:23:49.256Z",
+  "collectionCursorLocality": "rothenbrunnen",
+  "lastCollectionAt": "2026-12-02T23:23:53.946Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
