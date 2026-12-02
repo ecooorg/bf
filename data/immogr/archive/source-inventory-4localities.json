@@ -13076,11 +13076,17 @@
       "title": "Wayback snapshot candidate for Fläsch: /aktuelles/mid/435/details/4628/title/amtliche-publikationen",
       "url": "https://web.archive.org/web/20251008044104id_/https://www.flaesch.ch/aktuelles/mid/435/details/4628/title/amtliche-publikationen",
       "period": "Wayback CDX capture 2025",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.flaesch.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-62bd9259a937bafc",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T19:58:36.800Z",
+      "finalUrl": "https://web.archive.org/web/20251008044104id_/https://www.flaesch.ch/aktuelles/mid/435/details/4628/title/amtliche-publikationen",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T19:58:36.800Z"
     },
     {
       "recordId": "src-0db1279ccbd85147",
@@ -13093,84 +13099,6 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Fl%C3%A4sch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-48a86923df15eb74",
-      "locality": "grusch",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Grüsch: Aus der Praxis - für die Praxis",
-      "url": "https://www.e-periodica.ch/view/ihz-001/1930/46/1019",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Gr%C3%BCsch%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-19dcc898b6eb98be",
-      "locality": "grusch",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Grüsch: /view/ihz-001/1930/46/1020",
-      "url": "https://www.e-periodica.ch/view/ihz-001/1930/46/1020",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Gr%C3%BCsch%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-0131f516c83262bf",
-      "locality": "grusch",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Grüsch: Band 11 (1969)",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1969/11/246",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Gr%C3%BCsch%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-1a89e3bc85bd0b6b",
-      "locality": "grusch",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Grüsch: [Krankenkasse - Grüsch Dokumentensammlung] 1914 Basel, Schweiz. Wirtschaftsarchiv , SWA Versicherungen C III 130",
-      "url": "https://swisscollections.ch/Record/991123180999705501?sid=268732773",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Gr%C3%BCsch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-714033e47bda8b0a",
-      "locality": "grusch",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Grüsch: [Bergbahnen Grüsch-Danusa - Grüsch] [Dokumentensammlung] 1970- Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 660",
-      "url": "https://swisscollections.ch/Record/991160443939705501?sid=268732773",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Gr%C3%BCsch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-00cb3a667d678188",
-      "locality": "grusch",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Grüsch: [Drahtseilbahn Grüsch-Pardisla-Seewis (Projekt)] [Dokumentensammlung] 1912-1915 Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 415",
-      "url": "https://swisscollections.ch/Record/991144456149705501?sid=268732773",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Gr%C3%BCsch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
     }
   ],
@@ -13200,7 +13128,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "flasch",
-  "lastCollectionAt": "2026-12-02T19:55:16.237Z",
+  "lastCollectionAt": "2026-12-02T19:58:36.800Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
