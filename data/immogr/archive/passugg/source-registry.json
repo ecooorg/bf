@@ -3935,6 +3935,18 @@
       "lastCheckedAt": "2026-12-02T02:05:39.181Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-146085af44a6b69f",
+      "localityId": "passugg",
+      "name": "Sozialwissenschaften 5",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:author=Jenny,%20Georg",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:06:29.479Z",
+      "lastCheckedAt": "2026-12-02T02:06:29.479Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
