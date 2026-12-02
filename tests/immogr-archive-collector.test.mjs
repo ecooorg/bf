@@ -166,3 +166,20 @@ test('P132.27 owner-supplied PDFs enter property extraction and use the full arc
  assert.match(collector,/readManualUploadDocuments\(locality\.id\)/);
  assert.match(collector,/owner_supplied_public_exports/);
 });
+
+test('P132.27 queue summary exposes locality/family statuses and 2006–2026 coverage',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
+ assert.match(collector,/QUEUE_SUMMARY_PATH/);
+ assert.match(collector,/buildArchiveYearCoverage/);
+ assert.match(collector,/sourcePeriodClaims/);
+ assert.match(collector,/publishedDocuments/);
+ assert.match(collector,/propertyCandidates/);
+});
+test('P132.27 GitHub fast-forward conflicts retry and a source error does not abort the batch',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
+ assert.match(collector,/for\(let attempt=0;attempt<4;attempt\+\+\)/);
+ assert.match(collector,/skipUrls\.push\(failedUrl\)/);
+ assert.match(collector,/if\(status==='error'\)/);
+});
