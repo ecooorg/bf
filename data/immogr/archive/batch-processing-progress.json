@@ -31,7 +31,7 @@
     "domleschg",
     "flasch"
   ],
-  "currentLocality": null,
+  "currentLocality": "flims",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -304,5 +304,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:36:32.673Z"
+  "updatedAt": "2026-12-02T21:36:34.031Z"
 }
