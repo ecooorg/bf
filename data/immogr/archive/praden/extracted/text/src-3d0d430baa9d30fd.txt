@@ -1,0 +1,212 @@
+Diessenhofen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Diessenhofen 
+
+ Diessenhofen
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Diessenhofen / Wabern , [1986] 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1032 Ed 1984 
+
+ Bern, UB Speichermagazin , BeM ZB AL 549 f : 1032:1984 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991013182719705501 
+
+ 005 
+ 20260323113646.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 201012s1986 sz | | ger d 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0083811 
+ |e  E0085220 
+ |f  N0474516 
+ |g  N0473838 
+
+ 035 
+
+ |a  (swissbib)238848663-41slsp_network 
+
+ 035 
+
+ |a  238848663 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)004128179DSV01 
+
+ 035 
+
+ |a  (NEBIS)004950865EBI01 
+
+ 035 
+
+ |a  (RERO)1133894-41slsp 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991013182719705501 
+
+ 035 
+
+ |a  (41SLSP_UBE)99116884057305511 
+ |9  (41SLSP_UBE)99116884057305511 
+
+ 035 
+
+ |a  (41SLSP_UZB)990049508650205508 
+ |9  (41SLSP_UZB)990049508650205508 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A198 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  gg 
+ |2  SzZuIDS BS/BE 
+
+ 072 
+
+ 7 
+
+ |a  go 
+ |2  rero 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Diessenhofen 
+
+ 250 
+
+ |a  Gesamtnachführung 1984 
+
+ 255 
+
+ |a  1:25 000 
+ |b  winkeltreue schiefachsige Zylinderprojektion 
+ |c  E 8°38'11"-E 8°52'20"/N 47°45'16"-N 47°38'38" 
+
+ 264 
+
+ 1 
+
+ |a  Wabern 
+ |b  Bundesamt für Landestopographie 
+ |c  [1986] 
+
+ 264 
+
+ 4 
+
+ |c  © 1986 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  48 x 70 cm, gef. 19 x 13 cm 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 490 
+ 1 
+
+ |a  Landeskarte der Schweiz 1:25 000 
