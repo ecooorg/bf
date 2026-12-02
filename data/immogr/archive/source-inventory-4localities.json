@@ -9037,10 +9037,15 @@
       "title": "Leben in Chur",
       "url": "https://www.chur.ch/index.php/lebeninchur",
       "period": "Discovered as a linked public archive/document from Amtsblatt Archiv",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/amtsblattarchiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/amtsblattarchiv",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:31:09.573Z",
+      "finalUrl": "https://www.chur.ch/index.php/einwohnerdienste",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:31:09.573Z"
     },
     {
       "recordId": "src-a55e3f7e1c12a2a9",
@@ -68154,7 +68159,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:30:59.274Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:31:09.573Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

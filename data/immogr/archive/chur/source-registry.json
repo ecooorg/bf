@@ -1991,6 +1991,18 @@
       "lastCheckedAt": "2026-12-02T00:30:28.972Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f16fe8a229265694",
+      "localityId": "chur",
+      "name": "Leben in Chur",
+      "canonicalUrl": "https://www.chur.ch/index.php/lebeninchur",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:31:09.573Z",
+      "lastCheckedAt": "2026-12-02T00:31:09.573Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
