@@ -29975,10 +29975,15 @@
       "title": "Swiss pioneers of economics and technology New Last added 29.06.2026 1957-ff.",
       "url": "https://www.e-periodica.ch/journals/pie-001",
       "period": "Discovered as a linked public archive/document from English",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=en"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=en",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:42:34.848Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/pie-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:42:34.848Z"
     },
     {
       "recordId": "src-3cdbfa619cd3ce48",
@@ -212900,6 +212905,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=14"
+    },
+    {
+      "recordId": "src-7d2c2ca5faae0bc4",
+      "sourceId": "src-7d2c2ca5faae0bc4",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/pie-001?lang=de",
+      "period": "Discovered as a linked public archive/document from Swiss pioneers of economics and technology New Last added 29.06.2026 1957-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/pie-001"
+    },
+    {
+      "recordId": "src-ae6b305878bed0cc",
+      "sourceId": "src-ae6b305878bed0cc",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/pie-001?lang=fr",
+      "period": "Discovered as a linked public archive/document from Swiss pioneers of economics and technology New Last added 29.06.2026 1957-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/pie-001"
+    },
+    {
+      "recordId": "src-d80529529797cd3c",
+      "sourceId": "src-d80529529797cd3c",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/pie-001?lang=en",
+      "period": "Discovered as a linked public archive/document from Swiss pioneers of economics and technology New Last added 29.06.2026 1957-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/pie-001"
+    },
+    {
+      "recordId": "src-14453b12df2bc6af",
+      "sourceId": "src-14453b12df2bc6af",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Pionniers suisses de l'éconoime et de la technique",
+      "url": "https://www.e-periodica.ch/digbib/volumes?UID=pif-001",
+      "period": "Discovered as a linked public archive/document from Swiss pioneers of economics and technology New Last added 29.06.2026 1957-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/pie-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -212920,7 +212977,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:42:18.649Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:42:34.848Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

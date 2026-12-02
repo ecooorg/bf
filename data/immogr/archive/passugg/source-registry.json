@@ -7535,6 +7535,18 @@
       "lastCheckedAt": "2026-12-02T08:41:30.761Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8afc0a1412879a30",
+      "localityId": "passugg",
+      "name": "Swiss pioneers of economics and technology New Last added 29.06.2026 1957-ff.",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/pie-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:42:34.848Z",
+      "lastCheckedAt": "2026-12-02T08:42:34.848Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
