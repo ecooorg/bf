@@ -12020,10 +12020,10 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Reichenau%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
       "sourceType": "public_catalogue_record",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-02T17:53:59.350Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-02T18:01:08.656Z",
       "lastError": "fetch failed",
-      "nextAttemptAt": "2026-12-02T17:58:59.474Z",
+      "nextAttemptAt": "2026-12-02T18:11:08.856Z",
       "failureClass": "transient"
     },
     {
@@ -12089,8 +12089,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "domat-ems",
-  "lastCollectionAt": "2026-12-02T18:01:04.350Z",
+  "collectionCursorLocality": "reichenau",
+  "lastCollectionAt": "2026-12-02T18:01:08.656Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
