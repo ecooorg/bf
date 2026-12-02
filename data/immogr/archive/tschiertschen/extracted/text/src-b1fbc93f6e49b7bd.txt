@@ -1,0 +1,6 @@
+IIIF
+https://www.e-periodica.ch/iiif/bmb-001:1899:4::10/canvas |  |  | 
+https://www.e-periodica.ch/iiif/bmb-001:1899:4::11/canvas |  |  | 
+https://www.e-periodica.ch/iiif/bmb-001:1899:4::12/canvas |  |  | 
+https://www.e-periodica.ch/iiif/bmb-001:1899:4::13/canvas |  |  | 
+https://www.e-periodica.ch/iiif/bmb-001:1899:4::14/canvas |  |  | 
