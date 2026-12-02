@@ -4319,6 +4319,18 @@
       "lastCheckedAt": "2026-12-02T02:35:40.474Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-09d9e56783c871f3",
+      "localityId": "passugg",
+      "name": "Sozialwissenschaften 332",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:36:30.779Z",
+      "lastCheckedAt": "2026-12-02T02:36:30.779Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
