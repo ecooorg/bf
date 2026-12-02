@@ -274,6 +274,26 @@ test('catalogue parser extracts only locality-linked address and public contacts
  assert.ok(candidates[0].contacts.every(contact=>contact.directness==='historical_public_listing'));
 });
 
+test('catalogue parser does not borrow a following hotel address or contact',()=>{
+ const locality=ARCHIVE_LOCALITIES.find(item=>item.id==='chur');
+ const doc={documentId:'chur-guide-2023',sourceId:'chur-guide-2023',localityId:'chur',sourceFamily:'current_tourism_catalogues',title:'Chur_Summer_Guide_2023',url:'https://example.org/chur-guide.pdf',publishedAt:'2023-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};
+ const text='Solution-Grischun Apartments — self-contained apartment — Hotel ABC — Ottostrasse 8, Hotels in Chur — abc@hotelabc.ch — +41 81 254 13 13';
+ const candidates=extractArchivedRentalCandidates(doc,{id:'chur',name:locality.canonicalName},text,'2026-12-02T00:00:00.000Z');
+ assert.equal(candidates.length,1);
+ assert.equal(candidates[0].address,null);
+ assert.equal(candidates[0].contacts.length,0);
+ assert.ok(!candidates[0].evidence[0].quote.includes('Hotel ABC'));
+});
+
+test('catalogue parser does not treat a room count as a street address',()=>{
+ const locality=ARCHIVE_LOCALITIES.find(item=>item.id==='tschiertschen');
+ const doc={documentId:'tsch-room-2015',sourceId:'tsch-room-2015',localityId:'tschiertschen',sourceFamily:'historical_accommodation_catalogues',title:'Tschiertschen_Accommodation_2015',url:'https://example.org/tsch.pdf',publishedAt:'2015-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};
+ const text='Bächlistall — rooms 3 — 7064 Tschiertschen — Tel +41 81 373 11 06';
+ const candidates=extractArchivedRentalCandidates(doc,{id:'tschiertschen',name:locality.canonicalName},text,'2026-12-02T00:00:00.000Z');
+ assert.equal(candidates.length,1);
+ assert.equal(candidates[0].address,null);
+});
+
 test('manual brochure section headings classify coded holiday-apartment entries but not hotel rows',()=>{
  const locality=ARCHIVE_LOCALITIES[0];
  const doc={documentId:'manual-guide-2023',sourceId:'manual-guide-2023',localityId:locality.id,sourceFamily:'owner_supplied_public_exports',title:'Example_Sommer_Guide_2023',url:'https://example.org/guide.pdf',publishedAt:'2023-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};
