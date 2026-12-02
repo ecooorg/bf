@@ -12129,10 +12129,15 @@
       "title": "Kopie einer Vereinbarung über den Verzicht auf eine Strafrechtsverfolgung Nach dem 8. August 155 Arsinoites/Fayum Basel, Universitätsbibliothek , UBH P.Bas. 6",
       "url": "https://swisscollections.ch/Record/991170522845505501?sid=268671537",
       "period": "Discovered as a linked public archive/document from Stichwortsuche",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results"
+      "discoveredFrom": "https://swisscollections.ch/Search/Results",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:05:43.475Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170522845505501?sid=268671537",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:05:43.475Z"
     },
     {
       "recordId": "src-d1933ccede594a97",
@@ -62152,7 +62157,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T00:05:32.272Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T00:05:43.475Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

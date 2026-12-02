@@ -1,0 +1,181 @@
+Kopie einer Vereinbarung über den Verzicht auf eine Strafrechtsverfolgung 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Kopie einer Vereinbarung über... 
+
+ Kopie einer Vereinbarung über den Verzicht auf eine Strafrechtsverfolgung
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Bestellen via eBooks on Demand (EOD). Basel, Universitätsbibliothek 
+
+ Kurzformat 
+
+ Kopie einer Vereinbarung über den Verzicht auf eine Strafrechtsverfolgung / Arsinoites/Fayum , Nach dem 8. August 155 
+
+ 1 Blatt (Fragment) : 15,5 x 6,1 cm - Papyrus 
+
+ Basel, Universitätsbibliothek , UBH P.Bas. 6 
+
+ LEADER 
+ 00000ntmaa22000007c 4500 
+
+ 001 
+ 991170522845505501 
+
+ 005 
+ 20251208080535.0 
+
+ 007 
+ cr#||||||||||| 
+
+ 008 
+ 150130s0155 ua 00| | grc d 
+
+ 019 
+
+ |a  Rekatalogisierungsgrad teil 
+ |5  HAN 
+
+ 019 
+
+ |a  Exemplarspezifische Aufnahme, gesperrt für Veränderungen und das Anhängen von Signaturen. 
+ |5  HAN/11.11.2020/bmt 
+
+ 024 
+ 7 
+
+ |a  10.7891/e-manuscripta-188300 
+ |2  doi 
+
+ 035 
+
+ |a  (HAN)000225840DSV05 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170522845505501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972437962505504 
+ |9  (41SLSP_UBS)9972437962505504 
+
+ 040 
+
+ |a  CH-001880-7 
+ |b  ger 
+ |e  HAN-Katalogisierungsregeln 
+
+ 046 
+
+ |a  s 
+ |c  0155 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Kopie einer Vereinbarung über den Verzicht auf eine Strafrechtsverfolgung 
+
+ 264 
+
+ 0 
+
+ |a  Arsinoites/Fayum 
+ |c  Nach dem 8. August 155 
+
+ 300 
+
+ |a  1 Blatt (Fragment) 
+ |c  15,5 x 6,1 cm 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 337 
+
+ |b  c 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 338 
+
+ |b  cr 
+ |2  rdacarrier 
+
+ 340 
+
+ |a  Papyrus 
+
+ 490 
+ 1 
+
+ |a  Abteilung P.Bas.: Papyri 
+ |v  6 
+
+ 50
