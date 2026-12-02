@@ -10775,11 +10775,17 @@
       "title": "SwissCollections record for Maladers: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:12 500 ; E 9°24'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 44",
       "url": "https://swisscollections.ch/Record/991116601799705501?sid=268723744",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-ecddaf3c96be34cf",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:12:21.362Z",
+      "finalUrl": "https://swisscollections.ch/Record/991116601799705501?sid=268723744",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:12:21.362Z"
     },
     {
       "recordId": "src-6998665b1dec1cff",
@@ -11364,8 +11370,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "landquart",
-  "lastCollectionAt": "2026-12-02T17:12:16.060Z",
+  "collectionCursorLocality": "maladers",
+  "lastCollectionAt": "2026-12-02T17:12:21.362Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
