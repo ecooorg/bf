@@ -7331,6 +7331,18 @@
       "lastCheckedAt": "2026-12-02T08:13:29.888Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-826bcc47b0a64236",
+      "localityId": "passugg",
+      "name": "Landtechnik Schweiz Nouveau Dernier ajout 03.09.2026 1972-ff.",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/sln-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:15:02.587Z",
+      "lastCheckedAt": "2026-12-02T08:15:02.587Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

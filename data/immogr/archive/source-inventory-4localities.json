@@ -29237,10 +29237,15 @@
       "title": "Landtechnik Schweiz Nouveau Dernier ajout 03.09.2026 1972-ff.",
       "url": "https://www.e-periodica.ch/journals/sln-003",
       "period": "Discovered as a linked public archive/document from Français",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=fr"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=fr",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:15:02.587Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/sln-003",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:15:02.587Z"
     },
     {
       "recordId": "src-12f98ca78897d0b6",
@@ -208114,6 +208119,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=type&page=9"
+    },
+    {
+      "recordId": "src-f974e12e2be32e44",
+      "sourceId": "src-f974e12e2be32e44",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/sln-003?lang=de",
+      "period": "Discovered as a linked public archive/document from Landtechnik Schweiz Nouveau Dernier ajout 03.09.2026 1972-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sln-003"
+    },
+    {
+      "recordId": "src-f6e921bddced5831",
+      "sourceId": "src-f6e921bddced5831",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/sln-003?lang=fr",
+      "period": "Discovered as a linked public archive/document from Landtechnik Schweiz Nouveau Dernier ajout 03.09.2026 1972-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sln-003"
+    },
+    {
+      "recordId": "src-0017746d0173c2de",
+      "sourceId": "src-0017746d0173c2de",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/sln-003?lang=en",
+      "period": "Discovered as a linked public archive/document from Landtechnik Schweiz Nouveau Dernier ajout 03.09.2026 1972-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sln-003"
+    },
+    {
+      "recordId": "src-9eee6b9d33e10b3c",
+      "sourceId": "src-9eee6b9d33e10b3c",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "1938 &ndash; 1955",
+      "url": "https://www.e-periodica.ch/journals/sln-001",
+      "period": "Discovered as a linked public archive/document from Landtechnik Schweiz Nouveau Dernier ajout 03.09.2026 1972-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sln-003"
+    },
+    {
+      "recordId": "src-6cb21f8180b909b5",
+      "sourceId": "src-6cb21f8180b909b5",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "1956 &ndash; 1971",
+      "url": "https://www.e-periodica.ch/journals/sln-002",
+      "period": "Discovered as a linked public archive/document from Landtechnik Schweiz Nouveau Dernier ajout 03.09.2026 1972-ff.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sln-003"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -208134,7 +208204,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:14:47.181Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:15:02.587Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
