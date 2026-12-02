@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-02T16:45:18.706Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-47d82798db5806ef",
+      "localityId": "flasch",
+      "name": "E-Periodica record for Fläsch: Nirgendwo ansässig zwischen Wartau und Buchs : ein Original : Martin Marugg, Fläsch , Kanton Graubünden",
+      "canonicalUrl": "https://www.e-periodica.ch/view/wej-001/2013/26/319",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T17:15:46.066Z",
+      "lastCheckedAt": "2026-12-02T17:15:46.066Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
