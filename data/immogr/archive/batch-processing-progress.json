@@ -36,9 +36,10 @@
     "laax",
     "lenzerheide",
     "maienfeld",
-    "malans"
+    "malans",
+    "mastrils"
   ],
-  "currentLocality": "mastrils",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -378,8 +379,19 @@
       "processedLocalities": [
         "malans"
       ]
+    },
+    {
+      "localityId": "mastrils",
+      "status": "idle",
+      "reason": "no_new_property_evidence",
+      "commitSha": "5487b42d89cf65823712326993a51f71ec08c74a",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "mastrils"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:37:25.214Z"
+  "updatedAt": "2026-12-02T21:37:27.737Z"
 }
