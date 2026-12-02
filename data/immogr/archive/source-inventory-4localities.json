@@ -25823,10 +25823,15 @@
       "title": "1896 : Mitteilungen über die kirchl. Organisation des Bistums Chur im XV. Jahrhundert (1896)",
       "url": "https://swisscollections.ch/Record/991053453989705501/HierarchyTree?recordID=991053453989705501",
       "period": "Discovered as a linked public archive/document from Stiftungsurkunde der &quot;ewigen Mess&quot; zu Tschiertschen vom Jahre 1488 1899 [Erscheinungsort nicht ermittelbar]",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991103690689705501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991103690689705501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:37:53.874Z",
+      "finalUrl": "https://swisscollections.ch/Record/991053453989705501/HierarchyTree?recordID=991053453989705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:37:53.874Z"
     },
     {
       "recordId": "src-910a2e9e7b742c66",
@@ -116220,6 +116225,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=2"
+    },
+    {
+      "recordId": "src-ddf24770a00b8311",
+      "sourceId": "src-ddf24770a00b8311",
+      "locality": "chur",
+      "family": "historical_local_history",
+      "title": "Mitteilungen über die kirchl....",
+      "url": "https://swisscollections.ch/Record/991053453989705501",
+      "period": "Discovered as a linked public archive/document from 1896 : Mitteilungen über die kirchl. Organisation des Bistums Chur im XV. Jahrhundert (1896)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991053453989705501/HierarchyTree?recordID=991053453989705501"
+    },
+    {
+      "recordId": "src-f441492192090d92",
+      "sourceId": "src-f441492192090d92",
+      "locality": "chur",
+      "family": "historical_local_history",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991053453989705501/https&",
+      "period": "Discovered as a linked public archive/document from 1896 : Mitteilungen über die kirchl. Organisation des Bistums Chur im XV. Jahrhundert (1896)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991053453989705501/HierarchyTree?recordID=991053453989705501"
+    },
+    {
+      "recordId": "src-7b6c03f91e25c0dd",
+      "sourceId": "src-7b6c03f91e25c0dd",
+      "locality": "chur",
+      "family": "historical_local_history",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991053453989705501/&",
+      "period": "Discovered as a linked public archive/document from 1896 : Mitteilungen über die kirchl. Organisation des Bistums Chur im XV. Jahrhundert (1896)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991053453989705501/HierarchyTree?recordID=991053453989705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -116240,7 +116284,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T02:37:41.274Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T02:37:53.874Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

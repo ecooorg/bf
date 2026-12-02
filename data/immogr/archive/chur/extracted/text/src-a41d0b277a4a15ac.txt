@@ -1,0 +1,180 @@
+Mitteilungen über die kirchl. Organisation des Bistums Chur im XV. Jahrhundert 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Mitteilungen über die kirchl.... 
+
+ Mitteilungen über die kirchl. Organisation des Bistums Chur im XV. Jahrhundert
+
+ Muoth, Giachen Caspar 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Mitteilungen über die kirchl. Organisation des Bistums Chur im XV. Jahrhundert / [Erscheinungsort nicht ermittelbar] , [1896] 
+
+ 1 Bd. 
+
+ LEADER 
+ 00000naa a22000002c 4500 
+
+ 001 
+ 991053453989705501 
+
+ 005 
+ 20201223015018.0 
+
+ 008 
+ 100526s1896 sz 00| | ger 
+
+ 035 
+
+ |a  (swissbib)005748739-41slsp_network 
+
+ 035 
+
+ |a  005748739 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSLU)000882923ILU01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991053453989705501 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914316147405505 
+ |9  (41SLSP_RZS)9914316147405505 
+
+ 040 
+
+ |a  SzZuIDS LU LUZHB 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Muoth, Giachen Caspar 
+ |d  1844-1906 
+ |0  (DE-588)122349520 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Mitteilungen über die kirchl. Organisation des Bistums Chur im XV. Jahrhundert 
+
+ 264 
+
+ 1 
+
+ |a  [Erscheinungsort nicht ermittelbar] 
+ |b  [Verlag nicht ermittelbar] 
+ |c  [1896] 
+
+ 300 
+
+ |a  1 Bd. 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 773 
+ 0 
+
+ |t  Bündnerisches Monatsblatt 
+ |g  1896 
+ |g  yr:1896/98 
+ |g  no:1896/98 
+ |q  1896 
+ |w  (IDSLU)000247891ILU01 
+
+ 986 
+
+ |a  (41SLSP_RZS)9914316147405505 
+ |9  (41SLSP_RZS)9914316147405505 
+
+ 990 
+
+ |f  medea 490063 
+ |9  LOCAL 
+ |9  (41SLSP_RZS)9914316147405505 
+
+ 998 
+
+ |a  no_inventory_analytical 
+ |9  local 
+ |9  (41SLSP_RZS)9914316147405505 
+
+ EndNote/Citavi 
+
+ En

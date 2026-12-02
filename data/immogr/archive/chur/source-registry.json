@@ -3323,6 +3323,18 @@
       "lastCheckedAt": "2026-12-02T02:36:42.582Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a41d0b277a4a15ac",
+      "localityId": "chur",
+      "name": "1896 : Mitteilungen über die kirchl. Organisation des Bistums Chur im XV. Jahrhundert (1896)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991053453989705501/HierarchyTree?recordID=991053453989705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T02:37:53.874Z",
+      "lastCheckedAt": "2026-12-02T02:37:53.874Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
