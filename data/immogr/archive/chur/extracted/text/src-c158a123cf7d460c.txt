@@ -1,0 +1,218 @@
+Bern 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Bern 
+
+ Bern
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Bern / Bern , 1907 
+
+ 1 Karte : schwarz-weiss ; 53 x 76 cm 
+
+ Solothurn, Zentralbibliothek , ZBS GB 89/3 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991133420689705501 
+
+ 005 
+ 20201222234501.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 201011s1907 sz |||||| | | ||ger d 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  100000 
+ |d  E0065836 
+ |e  E0075847 
+ |f  N0471240 
+ |g  N0464402 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  100000 
+ |d  E0065839 
+ |e  E0075851 
+ |f  N0471245 
+ |g  N0464407 
+
+ 035 
+
+ |a  (swissbib)229307973-41slsp_network 
+
+ 035 
+
+ |a  229307973 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)011407135EBI01 
+
+ 035 
+
+ |a  (IDSBB)007202314DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991133420689705501 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9972023140105528 
+ |9  (41SLSP_ZBS)9972023140105528 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |b  ger 
+ |e  rda 
+ |d  CH-ZuSLS 
+
+ 110 
+ 2 
+
+ |a  Eidgenössische Landestopographie 
+ |0  (DE-588)1014447-X 
+ |e  Kartograf 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Bern 
+
+ 250 
+
+ |a  Ueberdruck 1907 
+
+ 255 
+
+ |a  1:100 000 
+ |c  E 6°58'36"-E 7°58'47"/N 47°12'40"-N 46°44'02" 
+
+ 255 
+
+ |a  1:100 000 
+ |c  E 6°58'39"-E 7°58'51"/N 47°12'45"-N 46°44'07" 
+
+ 264 
+
+ 1 
+
+ |a  Bern 
+ |b  Schweizerische Landestopographie 
+ |c  1907 
+
+ 300 
+
+ |a  1 Karte 
+ |b  schwarz-weiss 
+ |c  53 x 76 cm 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 490 
+ 1 
+
+ |a  Topographische Karte der Schweiz 1:100 000 
+ |v  Bl. 20, Ed.1907 
+
+ 500 
+
+ |a  "Ueberdruck 1907" 
+
+ 500 
+
+ |a  Auf Titelblatt: "Überdruck" 
+
+ 500 
+
+ |a  Ohne Blattzählung 
+
+ 650 
+
+ 7 
+
+ |a  BERNER 

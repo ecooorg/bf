@@ -4079,6 +4079,18 @@
       "lastCheckedAt": "2026-12-02T03:35:58.877Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c158a123cf7d460c",
+      "localityId": "chur",
+      "name": "Bl. 20, Ed.1907 : Bern (1907)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991133420689705501/HierarchyTree?recordID=991133420689705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:36:49.374Z",
+      "lastCheckedAt": "2026-12-02T03:36:49.374Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
