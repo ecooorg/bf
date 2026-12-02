@@ -1,0 +1,201 @@
+Beggingen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Beggingen 
+
+ Beggingen
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Beggingen / Wabern , [1973] 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1011 Ed 1971 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991058102199705501 
+
+ 005 
+ 20260702122407.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 030417s1973 sz | | ger 
+
+ 019 
+
+ |a  Erscheinungsjahr nach Schweizer Buch (1973) Nr. 1770 
+ |5  NEBIS/ZBZ 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0082420 
+ |e  E0083829 
+ |f  N0475152 
+ |g  N0474516 
+
+ 035 
+
+ |a  (swissbib)158516710-41slsp_network 
+
+ 035 
+
+ |a  158516710 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)004591734EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991058102199705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990045917340205508 
+ |9  (41SLSP_UZB)990045917340205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Beggingen 
+
+ 250 
+
+ |a  Gesamtnachführung 1971 
+
+ 255 
+
+ |a  1:25 000 
+ |b  winkeltreue schiefachsige Zylinderprojektion 
+ |c  E 8°24'20"-E 8°38'29"/N 47°51'52"-N 47°45'16" 
+
+ 264 
+
+ 1 
+
+ |a  Wabern 
+ |b  Eidg. Landestopographie 
+ |c  [1973] 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  48 x 70 cm, gef. 19 x 13 cm 
+
+ 490 
+ 1 
+
+ |a  Landeskarte der Schweiz 1:25 000 
+ |v  Bl. 1011, Ed. 1971 
+
+ 595 
+
+ |d  672 500 
+ |e  690 000 
+ |f  302 000 
+ |g  290 000 
+
+ 650 
+
+ 7 
+
+ |a  BEGGINGEN (KANTON SCHAFFHAUSEN) 
+ |9  ger 
+ |0  (ETHUDK)000056140 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  TOPOGRAPHISCHE KARTEN 
+ |9  ger 
+ |0  (ETHUDK)000036772 
+ |2  ethudk 
+
+ 651 
+
+ 7 
+
+ |a  Randen 
+ |0  (DE-588)4116906-2 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Beggi

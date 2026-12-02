@@ -20666,10 +20666,15 @@
       "title": "Bl. 1011, Ed. 1971 : Beggingen (1973)",
       "url": "https://swisscollections.ch/Record/991058102199705501/HierarchyTree?recordID=991058102199705501",
       "period": "Discovered as a linked public archive/document from Arosa : Churwalden - Tschiertschen - Schanfigg Schweiz 2024 1 Karte 1:25 000 ; E 9°32&#039;01&quot;-E 9°46&#039;02&quot;/N 46°52&#039;40&quot;-N 46°45&#039;56&q",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991171889617505501?sid=268671152"
+      "discoveredFrom": "https://swisscollections.ch/Record/991171889617505501?sid=268671152",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:32:06.379Z",
+      "finalUrl": "https://swisscollections.ch/Record/991058102199705501/HierarchyTree?recordID=991058102199705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:32:06.379Z"
     },
     {
       "recordId": "src-c0281c9795cfed63",
@@ -68341,6 +68346,32 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991170432973805501/HierarchyTree?recordID=991170432973805501"
+    },
+    {
+      "recordId": "src-c229f95f212f5b78",
+      "sourceId": "src-c229f95f212f5b78",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "Beggingen",
+      "url": "https://swisscollections.ch/Record/991058102199705501",
+      "period": "Discovered as a linked public archive/document from Bl. 1011, Ed. 1971 : Beggingen (1973)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991058102199705501/HierarchyTree?recordID=991058102199705501"
+    },
+    {
+      "recordId": "src-42da7488825c6042",
+      "sourceId": "src-42da7488825c6042",
+      "locality": "tschiertschen",
+      "family": "historical_local_history",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991058102199705501/&",
+      "period": "Discovered as a linked public archive/document from Bl. 1011, Ed. 1971 : Beggingen (1973)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991058102199705501/HierarchyTree?recordID=991058102199705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -68361,7 +68392,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T00:31:53.974Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T00:32:06.379Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

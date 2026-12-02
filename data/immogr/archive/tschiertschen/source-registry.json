@@ -3463,6 +3463,18 @@
       "lastCheckedAt": "2026-12-02T00:31:22.172Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9bbc76bc138d0c5d",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1011, Ed. 1971 : Beggingen (1973)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991058102199705501/HierarchyTree?recordID=991058102199705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:32:06.379Z",
+      "lastCheckedAt": "2026-12-02T00:32:06.379Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
