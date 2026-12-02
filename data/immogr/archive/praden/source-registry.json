@@ -6287,6 +6287,18 @@
       "lastCheckedAt": "2026-12-02T05:29:29.232Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-434ddc5f50f7daea",
+      "localityId": "praden",
+      "name": "Rubrik 15",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=sciences&f:type=Group",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:31:27.674Z",
+      "lastCheckedAt": "2026-12-02T05:31:27.674Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
