@@ -6751,6 +6751,18 @@
       "lastCheckedAt": "2026-12-02T04:48:55.371Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-dc958176b2045479",
+      "localityId": "tschiertschen",
+      "name": "Heft 1’545",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=social%20sciences&f:type=Issue",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T04:49:51.471Z",
+      "lastCheckedAt": "2026-12-02T04:49:51.471Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
