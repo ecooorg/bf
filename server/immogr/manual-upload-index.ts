@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { inferLocalityFromText } from './archive-locality-config.ts';
 import { readdir, readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 
@@ -27,23 +28,8 @@ const MAX_EXTRACTED_CHARS = 1_500_000;
 const MAX_FILES_PER_LOCALITY = 100;
 const CACHE = new Map<string, { mtimeMs: number; size: number; document: ManualUploadDocument }>();
 
-const LOCALITY_ALIASES: Record<string, string[]> = {
-  tschiertschen: ['tschiertschen', 'tschierschen'],
-  praden: ['praden'],
-  passugg: ['passugg'],
-  chur: ['chur']
-};
-
 export function localityForFilename(name: string): string | null {
-  const normalized = name.toLowerCase().replaceAll('ä','a').replaceAll('ö','o').replaceAll('ü','u').replaceAll('é','e').replaceAll('è','e').replaceAll('ê','e').replaceAll('ô','o').replaceAll('à','a').replaceAll('ç','c').replace(/[^a-z0-9]+/g, ' ').trim();
-  const padded = ' ' + normalized + ' ';
-  for (const [locality, aliases] of Object.entries(LOCALITY_ALIASES)) {
-    if (aliases.some(alias => padded.includes(' ' + alias + ' '))) return locality;
-  }
-  // Regional museum reports are not locality-specific merely because they mention
-  // a locality somewhere in the issue. Require an explicit locality token in the
-  // filename so they cannot be misrouted into a property's evidence archive.
-  return null;
+  return inferLocalityFromText(name);
 }
 
 async function extractPdf(bytes: Uint8Array): Promise<{ text: string; pages: number }> {

@@ -3,6 +3,8 @@ import { lookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
+import { ARCHIVE_LOCALITIES, ARCHIVE_LOCALITY_IDS, hasLocalitySignal, inferLocalityFromText } from './archive-locality-config.ts';
+export { hasLocalitySignal } from './archive-locality-config.ts';
 
 const API = 'https://api.github.com/repos';
 const REPOSITORY = process.env.IMMOGR_GITHUB_REPOSITORY || 'ecooorg/bf';
@@ -10,7 +12,7 @@ const TOKEN = process.env.IMMOGR_GITHUB_TOKEN || '';
 const INVENTORY_PATH = 'data/immogr/archive/source-inventory-4localities.json';
 const BUDGET_PATH = 'data/immogr/archive/storage-budget-4localities.json';
 const QUEUE_SUMMARY_PATH = 'data/immogr/archive/queue-summary.json';
-const LOCALITIES = ['tschiertschen', 'praden', 'passugg', 'chur'] as const;
+const LOCALITIES = ARCHIVE_LOCALITY_IDS;
 const MAX_RESPONSE_BYTES = 15 * 1024 * 1024;
 const MAX_TEXT_CHARS = 100_000;
 const MAX_UNLICENSED_EXTRACT_CHARS = MAX_TEXT_CHARS; // Owner-directed personal archive; original binary rights gate remains in force
@@ -28,7 +30,7 @@ export function mayStoreArchiveOriginal(rightsReview:string|undefined):boolean {
   return value.includes('public domain')||value.includes('cc0')||value.includes('creative commons attribution')||value.includes('cc by')||value.includes('cc-by')||value.includes('open government data');
 }
 function updateByteLength(value:any):number {return typeof value==='string'?Buffer.byteLength(value,'utf8'):Buffer.from(String(value?.base64||''),'base64').byteLength;}
-export function archiveLocalityPriority(id:string):number { const i=LOCALITIES.indexOf(id as typeof LOCALITIES[number]); return i<0?999:i; }
+export function archiveLocalityPriority(id:string):number { const i=LOCALITIES.indexOf(id); return i<0?999:i; }
 export function selectNextArchiveLead(records:Lead[],cursorLocality?:string,skipUrls:string[]=[]):Lead|null {
   const start=LOCALITIES.indexOf(cursorLocality as typeof LOCALITIES[number]);
   for(let offset=1;offset<=LOCALITIES.length;offset++){
@@ -40,18 +42,13 @@ export function selectNextArchiveLead(records:Lead[],cursorLocality?:string,skip
 }
 export function stableArchiveId(url:string):string { return 'src-'+createHash('sha256').update(url).digest('hex').slice(0,16); }
 
-export function hasLocalitySignal(locality:string,value:string):boolean {
-  const words=String(value||'').toLowerCase().replaceAll('ä','a').replaceAll('ö','o').replaceAll('ü','u').replaceAll('é','e').replaceAll('è','e').replaceAll('ê','e').replaceAll('ô','o').replaceAll('à','a').replaceAll('ç','c').replace(/[^a-z0-9]+/g,' ').split(' ').filter(Boolean);
-  const aliases:Record<string,string[]>={tschiertschen:['tschiertschen','tschierschen','7064'],praden:['praden','7063'],passugg:['passugg','7062'],chur:['chur','7000']};
-  return (aliases[locality]||[locality]).some(token=>words.includes(token));
-}
 export function isArchiveJunkTitle(value:string):boolean {
   const text=String(value||'').toLowerCase().replaceAll('é','e').replaceAll('è','e').replaceAll('ê','e').replaceAll('ë','e').replaceAll('ô','o').replaceAll('ö','o').replaceAll('à','a').replaceAll('ä','a').replaceAll('ù','u').replaceAll('û','u').replaceAll('ü','u').replaceAll('ç','c').replace(/[^a-z0-9]+/g,' ').trim();
   return text==='deutsch'||text==='francais'||text==='english'||text==='italiano'||text==='rumantsch'||text==='romansh'||text.includes('zeige 5 mehr')||text.includes('les cahiers des musees de motiers')||text.includes('vayson de pradenne');
 }
 export function isRelevantArchiveLead(lead:Lead):boolean {
   const locality=String(lead.locality||'');
-  return LOCALITIES.includes(locality as typeof LOCALITIES[number])&&!isArchiveJunkTitle(String(lead.title||''))&&hasLocalitySignal(locality,[lead.title,lead.url,lead.period,lead.discoveredFrom].join(' '));
+  return LOCALITIES.includes(locality)&&!isArchiveJunkTitle(String(lead.title||''))&&hasLocalitySignal(locality,[lead.title,lead.url,lead.period,lead.discoveredFrom].join(' '));
 }
 export function prepareArchiveQueue(records:Lead[]):{records:Lead[];rejectedJunk:number;manualReviewCount:number}{
  const retained:Lead[]=[];let rejectedJunk=0;let manualReviewCount=0;
@@ -98,7 +95,7 @@ export function normalizeArchiveDiscoveredLinks(links:Array<{url:string;label:st
   return result;
 }
 export function inferArchiveLinkLocality(label:string,url:string,parentLocality:string):string {
-  const text=(label+' '+url).toLowerCase();const matches=LOCALITIES.filter(locality=>new RegExp('(^|[^a-z])'+locality+'([^a-z]|$)').test(text));return matches.length===1?matches[0]:parentLocality;
+  return inferLocalityFromText(label+' '+url)||parentLocality;
 }
 export function extractArchiveHtml(html:string):{title:string;text:string;links:Array<{url:string;label:string}>} {
   const title=String(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]||html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1]||'').replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim().slice(0,240);
@@ -362,7 +359,7 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
   }finally{batchInFlight=false;}
 }
 
-const PROPERTY_LOCALITIES = [{id:'tschiertschen',name:'Tschiertschen'},{id:'praden',name:'Praden'},{id:'passugg',name:'Passugg'},{id:'chur',name:'Chur'}];
+const PROPERTY_LOCALITIES = ARCHIVE_LOCALITIES.map(locality=>({id:locality.id,name:locality.canonicalName}));
 function normalizePropertyIdentity(value:string):string {
   return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 }

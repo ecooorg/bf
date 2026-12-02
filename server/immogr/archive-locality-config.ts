@@ -1,0 +1,62 @@
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
+
+export type ArchiveLocalityProfile = {
+  id: string;
+  canonicalName: string;
+  aliases: string[];
+  postcodes: string[];
+  archivePriority?: number;
+  archiveState: string;
+};
+
+const LOCALITY_INDEX_PATH = path.resolve(process.cwd(), 'data/immogr/archive/locality-index.json');
+
+function loadArchiveLocalities(): ArchiveLocalityProfile[] {
+  const index = JSON.parse(readFileSync(LOCALITY_INDEX_PATH, 'utf8'));
+  const targets = Array.isArray(index.targets) ? index.targets : [];
+  return targets
+    .filter((target: any) => target && target.archiveState === 'collecting' && target.id && target.canonicalName)
+    .map((target: any) => ({
+      id: String(target.id),
+      canonicalName: String(target.canonicalName),
+      aliases: Array.isArray(target.aliases) ? target.aliases.map(String) : [],
+      postcodes: Array.isArray(target.postcodes) ? target.postcodes.map(String) : [],
+      archivePriority: Number.isFinite(Number(target.archivePriority)) ? Number(target.archivePriority) : undefined,
+      archiveState: String(target.archiveState)
+    }))
+    .sort((a: ArchiveLocalityProfile, b: ArchiveLocalityProfile) =>
+      (a.archivePriority ?? Number.MAX_SAFE_INTEGER) - (b.archivePriority ?? Number.MAX_SAFE_INTEGER)
+    );
+}
+
+export const ARCHIVE_LOCALITIES = loadArchiveLocalities();
+export const ARCHIVE_LOCALITY_IDS = ARCHIVE_LOCALITIES.map(locality => locality.id);
+
+export function normalizeLocalityText(value: string): string {
+  return String(value || '')
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/ß/g, 'ss')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function includesWholePhrase(value: string, phrase: string): boolean {
+  const haystack = ' ' + normalizeLocalityText(value) + ' ';
+  const needle = ' ' + normalizeLocalityText(phrase) + ' ';
+  return needle.length > 2 && haystack.includes(needle);
+}
+
+export function hasLocalitySignal(localityId: string, value: string): boolean {
+  const profile = ARCHIVE_LOCALITIES.find(locality => locality.id === localityId);
+  if (!profile) return false;
+  const signals = [profile.id, profile.canonicalName, ...profile.aliases, ...profile.postcodes];
+  return signals.some(signal => includesWholePhrase(value, signal));
+}
+
+export function inferLocalityFromText(value: string): string | null {
+  const matches = ARCHIVE_LOCALITIES.filter(locality => hasLocalitySignal(locality.id, value));
+  return matches.length === 1 ? matches[0].id : null;
+}

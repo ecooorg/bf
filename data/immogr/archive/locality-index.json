@@ -9,14 +9,24 @@
       "aliases": [
         "Chur"
       ],
-      "postcodes": [],
+      "postcodes": [
+        "7000",
+        "7001",
+        "7002",
+        "7003",
+        "7004",
+        "7005",
+        "7006",
+        "7007"
+      ],
       "boundaryReview": "pending",
       "period": {
-        "from": 2007,
+        "from": 2006,
         "to": 2026
       },
-      "archiveState": "empty_not_researched",
-      "profileStatus": "canonical_name_only"
+      "archiveState": "collecting",
+      "profileStatus": "seeded_partial",
+      "archivePriority": 4
     },
     {
       "id": "araschgen",
@@ -196,14 +206,17 @@
       "aliases": [
         "Passugg"
       ],
-      "postcodes": [],
+      "postcodes": [
+        "7062"
+      ],
       "boundaryReview": "pending",
       "period": {
-        "from": 2007,
+        "from": 2006,
         "to": 2026
       },
-      "archiveState": "empty_not_researched",
-      "profileStatus": "canonical_name_only"
+      "archiveState": "collecting",
+      "profileStatus": "seeded_partial",
+      "archivePriority": 3
     },
     {
       "id": "praden",
@@ -213,14 +226,17 @@
       "aliases": [
         "Praden"
       ],
-      "postcodes": [],
+      "postcodes": [
+        "7063"
+      ],
       "boundaryReview": "pending",
       "period": {
-        "from": 2007,
+        "from": 2006,
         "to": 2026
       },
-      "archiveState": "empty_not_researched",
-      "profileStatus": "canonical_name_only"
+      "archiveState": "collecting",
+      "profileStatus": "seeded_partial",
+      "archivePriority": 2
     },
     {
       "id": "reichenau",
@@ -347,16 +363,20 @@
       "canton": "GR",
       "group": 1,
       "aliases": [
-        "Tschiertschen"
+        "Tschiertschen",
+        "Tschierschen"
       ],
-      "postcodes": [],
+      "postcodes": [
+        "7064"
+      ],
       "boundaryReview": "pending",
       "period": {
         "from": 2006,
         "to": 2026
       },
       "archiveState": "collecting",
-      "profileStatus": "seeded_partial"
+      "profileStatus": "seeded_partial",
+      "archivePriority": 1
     },
     {
       "id": "untervaz",
