@@ -47395,10 +47395,15 @@
       "title": "Historische Aufarbeitung (ausgewählt)",
       "url": "https://www.chur.ch/index.php/historischeaufarbeitung",
       "period": "Discovered as a linked public archive/document from Historische Aufarbeitung",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/geschichtechur/91847"
+      "discoveredFrom": "https://www.chur.ch/index.php/geschichtechur/91847",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:27:57.682Z",
+      "finalUrl": "https://www.chur.ch/index.php/historischeaufarbeitung",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:27:57.682Z"
     },
     {
       "recordId": "src-769a23862ee433eb",
@@ -135572,7 +135577,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T03:27:44.782Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T03:27:57.682Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

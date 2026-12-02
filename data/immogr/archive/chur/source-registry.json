@@ -3971,6 +3971,18 @@
       "lastCheckedAt": "2026-12-02T03:27:01.683Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-750b64a325d1d5b6",
+      "localityId": "chur",
+      "name": "Historische Aufarbeitung (ausgewählt)",
+      "canonicalUrl": "https://www.chur.ch/index.php/historischeaufarbeitung",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T03:27:57.682Z",
+      "lastCheckedAt": "2026-12-02T03:27:57.682Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
