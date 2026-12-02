@@ -3791,6 +3791,18 @@
       "lastCheckedAt": "2026-12-02T01:46:53.273Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4a5c56af0e3d5847",
+      "localityId": "praden",
+      "name": "G. S. 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=G.%20S.&f:journal=jbl-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:47:37.874Z",
+      "lastCheckedAt": "2026-12-02T01:47:37.874Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
