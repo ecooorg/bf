@@ -19006,10 +19006,15 @@
       "title": "Schweizerische Entomologische Gesellschaft 4",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:editor=Schweizerische%20Entomologische%20Gesellschaft",
       "period": "Discovered as a linked public archive/document from Allenspach, V. 5",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V."
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:00:13.174Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:editor=Schweizerische%20Entomologische%20Gesellschaft",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:00:13.174Z"
     },
     {
       "recordId": "src-59b42b4b3ba091a9",
@@ -99152,6 +99157,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-002&expand=journal"
+    },
+    {
+      "recordId": "src-eeaa2d4dac82a0ba",
+      "sourceId": "src-eeaa2d4dac82a0ba",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach%2C+V.&f:editor=Schweizerische+Entomologische+Gesellschaft&lang=de",
+      "period": "Discovered as a linked public archive/document from Schweizerische Entomologische Gesellschaft 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:editor=Schweizerische%20Entomologische%20Gesellschaft"
+    },
+    {
+      "recordId": "src-6f0710193db60592",
+      "sourceId": "src-6f0710193db60592",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach%2C+V.&f:editor=Schweizerische+Entomologische+Gesellschaft&lang=fr",
+      "period": "Discovered as a linked public archive/document from Schweizerische Entomologische Gesellschaft 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:editor=Schweizerische%20Entomologische%20Gesellschaft"
+    },
+    {
+      "recordId": "src-f67ea391e3a7ef49",
+      "sourceId": "src-f67ea391e3a7ef49",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach%2C+V.&f:editor=Schweizerische+Entomologische+Gesellschaft&lang=en",
+      "period": "Discovered as a linked public archive/document from Schweizerische Entomologische Gesellschaft 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:editor=Schweizerische%20Entomologische%20Gesellschaft"
+    },
+    {
+      "recordId": "src-5e39156b65903536",
+      "sourceId": "src-5e39156b65903536",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Autor Allenspach, V.",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:editor=Schweizerische%20Entomologische%20Gesellschaft",
+      "period": "Discovered as a linked public archive/document from Schweizerische Entomologische Gesellschaft 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:editor=Schweizerische%20Entomologische%20Gesellschaft"
+    },
+    {
+      "recordId": "src-e373181c03b56907",
+      "sourceId": "src-e373181c03b56907",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Naturwissenschaften 4",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:author=Allenspach,%20V.&f:editor=Schweizerische%20Entomologische%20Gesellschaft",
+      "period": "Discovered as a linked public archive/document from Schweizerische Entomologische Gesellschaft 4",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:editor=Schweizerische%20Entomologische%20Gesellschaft"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -99172,7 +99242,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T02:00:02.073Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T02:00:13.174Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

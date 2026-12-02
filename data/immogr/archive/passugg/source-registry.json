@@ -3851,6 +3851,18 @@
       "lastCheckedAt": "2026-12-02T01:59:25.979Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c9714d1cbb378fef",
+      "localityId": "passugg",
+      "name": "Schweizerische Entomologische Gesellschaft 4",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:editor=Schweizerische%20Entomologische%20Gesellschaft",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:00:13.174Z",
+      "lastCheckedAt": "2026-12-02T02:00:13.174Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
