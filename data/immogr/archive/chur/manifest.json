@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-02T10:31:39.365Z",
+  "updatedAt": "2026-12-02T10:34:03.462Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -49,8 +49,8 @@
       "label": "commons_image_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 13,
-      "documentCount": 13
+      "sourceCount": 10,
+      "documentCount": 10
     },
     {
       "id": "wikidata_discovery",
@@ -65,8 +65,8 @@
       "label": "e_periodica_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 6,
-      "documentCount": 5
+      "sourceCount": 2,
+      "documentCount": 2
     },
     {
       "id": "internet_archive_discovery",
@@ -81,8 +81,8 @@
       "label": "openalex_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 26,
-      "documentCount": 26
+      "sourceCount": 25,
+      "documentCount": 25
     },
     {
       "id": "memobase_audiovisual_discovery",
@@ -97,8 +97,8 @@
       "label": "swisscollections_bibliographic_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 57,
-      "documentCount": 57
+      "sourceCount": 12,
+      "documentCount": 12
     },
     {
       "id": "graubunden_open_data_discovery",
@@ -121,16 +121,16 @@
       "label": "historical_photo_catalogue",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 26,
-      "documentCount": 26
+      "sourceCount": 19,
+      "documentCount": 19
     },
     {
       "id": "historical_local_history",
       "label": "historical_local_history",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 4,
-      "documentCount": 4
+      "sourceCount": 3,
+      "documentCount": 3
     },
     {
       "id": "owner_supplied_public_exports",
@@ -142,9 +142,9 @@
     }
   ],
   "totals": {
-    "sources": 275,
-    "documents": 260,
-    "pages": 368,
+    "sources": 214,
+    "documents": 200,
+    "pages": 256,
     "entries": 0,
     "propertyRecords": 0
   },
@@ -165,13 +165,13 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T10:31:39.365Z",
-    "documentsScanned": 260,
+    "lastProcessedAt": "2026-12-02T10:34:03.462Z",
+    "documentsScanned": 200,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
-    "removedJunkDocuments": 214,
+    "removedJunkDocuments": 60,
     "manualDocuments": 0,
     "reviewRequired": 0
   },

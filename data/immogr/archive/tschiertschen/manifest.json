@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-02T10:31:39.365Z",
+  "updatedAt": "2026-12-02T10:34:03.462Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -17,8 +17,8 @@
       "label": "Historical accommodation catalogues and brochures",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 4,
-      "documentCount": 4,
+      "sourceCount": 1,
+      "documentCount": 1,
       "note": "2015/16 transcription plus pre-period archive/catalogue leads; original and issue coverage incomplete."
     },
     {
@@ -26,8 +26,8 @@
       "label": "Municipal and tourist-office archives",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 20,
-      "documentCount": 17,
+      "sourceCount": 19,
+      "documentCount": 16,
       "note": "Brochure index, Guest ABC and history index identified; issue downloads not enumerated."
     },
     {
@@ -44,8 +44,8 @@
       "label": "Historical newspapers and local classifieds",
       "priority": 2,
       "status": "partially_collected",
-      "sourceCount": 3,
-      "documentCount": 3,
+      "sourceCount": 2,
+      "documentCount": 2,
       "note": "Not searched."
     },
     {
@@ -107,8 +107,8 @@
       "label": "Owner-supplied permitted public-source exports",
       "priority": 5,
       "status": "not_started",
-      "sourceCount": 0,
-      "documentCount": 0,
+      "sourceCount": 2,
+      "documentCount": 2,
       "note": "None supplied."
     },
     {
@@ -116,8 +116,8 @@
       "label": "museum and photo archives",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 38,
-      "documentCount": 35,
+      "sourceCount": 7,
+      "documentCount": 2,
       "note": "Metadata-only capture; full source enumeration and rights/OCR review pending."
     },
     {
@@ -125,40 +125,40 @@
       "label": "historical geography and topography",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 2,
-      "documentCount": 1
+      "sourceCount": 1,
+      "documentCount": 0
     },
     {
       "id": "historical_demography_and_social_history",
       "label": "historical demography and social history",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 2,
-      "documentCount": 1
+      "sourceCount": 1,
+      "documentCount": 0
     },
     {
       "id": "archaeology_and_historical_findings",
       "label": "archaeology and historical findings",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 2,
-      "documentCount": 1
+      "sourceCount": 1,
+      "documentCount": 0
     },
     {
       "id": "historical_municipal_documents",
       "label": "historical municipal documents",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 2,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "historical_municipal_archives",
       "label": "historical municipal archives",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 2,
-      "documentCount": 2
+      "sourceCount": 1,
+      "documentCount": 1
     },
     {
       "id": "ecclesiastical_archives",
@@ -173,16 +173,16 @@
       "label": "education and school archives",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "public_statistics",
       "label": "public statistics",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 2,
-      "documentCount": 3
+      "sourceCount": 1,
+      "documentCount": 2
     },
     {
       "id": "historical_cartography",
@@ -205,16 +205,16 @@
       "label": "state archive catalogues",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "historical_local_history",
       "label": "historical local history",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 30,
-      "documentCount": 29
+      "sourceCount": 12,
+      "documentCount": 11
     },
     {
       "id": "built_heritage_history",
@@ -237,16 +237,16 @@
       "label": "periodical archives",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 415,
-      "documentCount": 43
+      "sourceCount": 15,
+      "documentCount": 15
     },
     {
       "id": "bibliographic_catalogues",
       "label": "bibliographic catalogues",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
-      "documentCount": 1
+      "sourceCount": 0,
+      "documentCount": 0
     },
     {
       "id": "commons_image_discovery",
@@ -285,15 +285,15 @@
       "label": "openalex_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 10,
-      "documentCount": 9
+      "sourceCount": 9,
+      "documentCount": 8
     },
     {
       "id": "memobase_audiovisual_discovery",
       "label": "memobase_audiovisual_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 1,
+      "sourceCount": 0,
       "documentCount": 0
     },
     {
@@ -301,8 +301,8 @@
       "label": "swisscollections_bibliographic_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 72,
-      "documentCount": 72
+      "sourceCount": 37,
+      "documentCount": 37
     },
     {
       "id": "graubunden_open_data_discovery",
@@ -314,9 +314,9 @@
     }
   ],
   "totals": {
-    "sources": 635,
-    "documents": 249,
-    "pages": 58,
+    "sources": 136,
+    "documents": 120,
+    "pages": 48,
     "entries": 237,
     "propertyRecords": 32
   },
@@ -359,13 +359,13 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T10:31:39.365Z",
-    "documentsScanned": 251,
+    "lastProcessedAt": "2026-12-02T10:34:03.462Z",
+    "documentsScanned": 122,
     "extractedCandidates": 28,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
-    "removedJunkDocuments": 371,
+    "removedJunkDocuments": 129,
     "manualDocuments": 2,
     "reviewRequired": 10
   },
@@ -421,7 +421,7 @@
       "propertyCandidates": 32
     },
     "2016": {
-      "sourcePeriodClaims": 24,
+      "sourcePeriodClaims": 8,
       "publishedDocuments": 0,
       "propertyCandidates": 0
     },
@@ -461,7 +461,7 @@
       "propertyCandidates": 0
     },
     "2024": {
-      "sourcePeriodClaims": 24,
+      "sourcePeriodClaims": 7,
       "publishedDocuments": 2,
       "propertyCandidates": 0
     },

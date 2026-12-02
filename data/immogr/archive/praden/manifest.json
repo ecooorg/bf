@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:11:52.408Z",
-  "updatedAt": "2026-12-02T10:31:39.365Z",
+  "updatedAt": "2026-12-02T10:34:03.462Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -65,8 +65,8 @@
       "label": "e_periodica_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 33,
-      "documentCount": 32
+      "sourceCount": 5,
+      "documentCount": 5
     },
     {
       "id": "internet_archive_discovery",
@@ -97,8 +97,8 @@
       "label": "swisscollections_bibliographic_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 44,
-      "documentCount": 44
+      "sourceCount": 13,
+      "documentCount": 13
     },
     {
       "id": "graubunden_open_data_discovery",
@@ -118,8 +118,8 @@
     }
   ],
   "totals": {
-    "sources": 180,
-    "documents": 178,
+    "sources": 121,
+    "documents": 120,
     "pages": 332,
     "entries": 0,
     "propertyRecords": 0
@@ -248,13 +248,13 @@
     }
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T10:31:39.365Z",
-    "documentsScanned": 179,
+    "lastProcessedAt": "2026-12-02T10:34:03.462Z",
+    "documentsScanned": 121,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
-    "removedJunkDocuments": 376,
+    "removedJunkDocuments": 58,
     "manualDocuments": 1,
     "reviewRequired": 0
   }
