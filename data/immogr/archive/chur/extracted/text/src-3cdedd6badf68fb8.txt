@@ -1,0 +1,205 @@
+Chur 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Chur 
+
+ Chur
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: graphik@zb.uzh.ch 
+
+ Kurzformat 
+
+ Chur / [Zürich] , [1893] 
+
+ 1 Druckgrafik : Photochromdruck ; 16,4 x 22,5 cm - Papier 
+
+ Zürich, ZB, Graphische Sammlung , Photochrom CH GR 018 
+
+ LEADER 
+ 00000ckm a2200000 c 4500 
+
+ 001 
+ 991052196049705501 
+
+ 005 
+ 20240902151530.0 
+
+ 007 
+ ki#co# 
+
+ 007 
+ cr#||||||||||| 
+
+ 008 
+ 201109s1893 sz nnn| ||0| i|zxx d 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.3931/e-rara-137964 
+ |2  doi 
+
+ 035 
+
+ |a  (swissbib)171616375-41slsp_network 
+
+ 035 
+
+ |a  171616375 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)006134733EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991052196049705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990061347330205508 
+ |9  (41SLSP_UZB)990061347330205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |b  ger 
+ |e  rda 
+ |d  CH-ZuSLS 
+
+ 082 
+ 7 
+ 4 
+
+ |a  760 
+ |2  23sdnb 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Chur 
+
+ 264 
+
+ 1 
+
+ |a  [Zürich] 
+ |b  [Photochrom Zürich] 
+ |c  [1893] 
+
+ 300 
+
+ |a  1 Druckgrafik 
+ |b  Photochromdruck 
+ |c  16,4 x 22,5 cm 
+
+ 336 
+
+ |b  sti 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 340 
+
+ |a  Papier 
+ |b  16,4 x 22,5 cm 
+
+ 500 
+
+ |a  Anonyme/r Fotograf/in 
+
+ 500 
+
+ |a  Photochrom-Nummer "1488 P.Z." -- unten links in Gold 
+
+ 500 
+
+ |a  Photochrom Nr. 1488_2 ist nicht das gleiche Bild 
+
+ 500 
+
+ |a  Stempel "Photochrom" auf der Rückseite 
+
+ 500 
+
+ |a  Datierung gemäss Dokumentation der Firma Photoglob AG, 2012 
+
+ 590 
+
+ |a  Ecken bestossen 
+ |5  Exemplar der Zentralbibliothek Zürich, Graphische Sammlung und Fotoarchiv 
+
+ 651 
+
+ 7 
+
+ |a  Chur

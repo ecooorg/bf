@@ -2099,6 +2099,18 @@
       "lastCheckedAt": "2026-12-02T00:40:35.080Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3cdedd6badf68fb8",
+      "localityId": "chur",
+      "name": "Chur 1893 1 Druckgrafik Zürich, ZB, Graphische Sammlung , Photochrom CH GR 018",
+      "canonicalUrl": "https://swisscollections.ch/Record/991052196049705501?sid=268671766",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:41:16.671Z",
+      "lastCheckedAt": "2026-12-02T00:41:16.671Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
