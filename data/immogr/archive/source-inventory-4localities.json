@@ -12956,56 +12956,23 @@
       "capturedAt": "2026-12-02T19:30:33.496Z"
     },
     {
-      "recordId": "src-6cb843598be8f7d1",
-      "locality": "trin-mulin",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Trin Mulin: Der Flimser Bergsturz als Staudamm",
-      "url": "https://www.e-periodica.ch/view/vsp-003/2005/10/37",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-1e6f0a82d3b7e537",
-      "locality": "trin-mulin",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Trin Mulin: /view/vsp-003/2005/10/38",
-      "url": "https://www.e-periodica.ch/view/vsp-003/2005/10/38",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-3ecd1516a33c1569",
-      "locality": "trin-mulin",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Trin Mulin: /view/vsp-003/2005/10/39",
-      "url": "https://www.e-periodica.ch/view/vsp-003/2005/10/39",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Trin%20Mulin%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-e6b087a00ee45741",
       "locality": "trin-mulin",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Trin Mulin: Laax, Flims : Ortspläne = location maps [2007] 5 Pläne auf 1 Bl. [Ca. 1:10 000] ; E 9°13'21\"-E 9°21'55\"/N 46°50'48\"-N 46°47'11\" Zürich, ZB, Kartensammlung , 16 Jh 09: 30",
       "url": "https://swisscollections.ch/Record/991060264509705501?sid=268731750",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Mulin%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-e6b087a00ee45741",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T19:33:32.305Z",
+      "finalUrl": "https://swisscollections.ch/Record/991060264509705501?sid=268731750",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T19:33:32.305Z"
     },
     {
       "recordId": "src-7eb5659f3265e570",
@@ -13046,8 +13013,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin-digg",
-  "lastCollectionAt": "2026-12-02T19:30:39.597Z",
+  "collectionCursorLocality": "trin-mulin",
+  "lastCollectionAt": "2026-12-02T19:33:32.305Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
