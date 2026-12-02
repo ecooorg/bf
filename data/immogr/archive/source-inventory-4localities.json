@@ -45078,10 +45078,15 @@
       "title": "Technik 1",
       "url": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Issue",
       "period": "Discovered as a linked public archive/document from Deutsch",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=praden"
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=praden",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:50:17.324Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Issue",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:50:17.324Z"
     },
     {
       "recordId": "src-88d2bf31e74f19a3",
@@ -214237,6 +214242,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&expand=journal&page=9"
+    },
+    {
+      "recordId": "src-0e6945b3c2cf3995",
+      "sourceId": "src-0e6945b3c2cf3995",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:topic=technology&f:type=Issue&q=praden&lang=de",
+      "period": "Discovered as a linked public archive/document from Technik 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Issue"
+    },
+    {
+      "recordId": "src-d4d6e61b84ae8dee",
+      "sourceId": "src-d4d6e61b84ae8dee",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:topic=technology&f:type=Issue&q=praden&lang=fr",
+      "period": "Discovered as a linked public archive/document from Technik 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Issue"
+    },
+    {
+      "recordId": "src-a020904e10019990",
+      "sourceId": "src-a020904e10019990",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:topic=technology&f:type=Issue&q=praden&lang=en",
+      "period": "Discovered as a linked public archive/document from Technik 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Issue"
+    },
+    {
+      "recordId": "src-1d788fbeadc32ad7",
+      "sourceId": "src-1d788fbeadc32ad7",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Blätter für Krankenpflege = Bulletin des gardes-malades 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Issue&f:journal=bkp-001",
+      "period": "Discovered as a linked public archive/document from Technik 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Issue"
+    },
+    {
+      "recordId": "src-301b15fb3a33177d",
+      "sourceId": "src-301b15fb3a33177d",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Schweizerisches Rotes Kreuz 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Issue&f:editor=Schweizerisches%20Rotes%20Kreuz",
+      "period": "Discovered as a linked public archive/document from Technik 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Issue"
+    },
+    {
+      "recordId": "src-b28679f013b54267",
+      "sourceId": "src-b28679f013b54267",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "konnten. J. Lehrbrief für Gaudentz Liass gebürtig ab Praden in Pündten de Ao. 1750. Ich Meinradt... vorkomt, das vorgedachter Jüngling Gaudentz Liass Liassen Eh",
+      "url": "https://www.e-periodica.ch/view/bkp-001/1926/19/126",
+      "period": "Discovered as a linked public archive/document from Technik 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Issue"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -214257,7 +214340,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T08:50:00.521Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T08:50:17.324Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

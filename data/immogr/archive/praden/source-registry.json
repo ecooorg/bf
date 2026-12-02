@@ -7727,6 +7727,18 @@
       "lastCheckedAt": "2026-12-02T08:48:39.621Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ddd01d1a35446a7d",
+      "localityId": "praden",
+      "name": "Technik 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=technology&f:type=Issue",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:50:17.324Z",
+      "lastCheckedAt": "2026-12-02T08:50:17.324Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
