@@ -531,15 +531,17 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
         if(changed){byId.set(String(match.propertyId),{...match,evidence,rentalEpisodes,status:['verified','cross_checked_historical_current'].includes(match.status)?match.status:'needs_review',updatedAt:now});updated++;}
       }
     }
+    const registryBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{"sources":[]}');
+    const rowsBefore=Array.isArray(registryBefore)?registryBefore:(registryBefore.sources||[]);
+    const removedSearchSources=rowsBefore.filter((row:any)=>isArchiveSearchListingUrl(row.canonicalUrl||row.url)).length;
     if(added||updated||deduplicated||removedDocs.length||removedSearchSources){
-      const registry=JSON.parse(await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{"sources":[]}');
-      const rows=Array.isArray(registry)?registry:(registry.sources||[]);
+      const rows=rowsBefore;
       const removedIds=new Set(removedDocs.map((doc:any)=>String(doc.sourceId||'')));
       const retainedIds=new Set(docs.map((doc:any)=>String(doc.sourceId||'')));
       const nextRows=rows.filter((row:any)=>(!removedIds.has(String(row.sourceId||''))||retainedIds.has(String(row.sourceId||'')))&&!isArchiveSearchListingUrl(row.canonicalUrl||row.url));
-      const removedSearchSources=rows.length-nextRows.length;
+      const removedSearchSourcesAfter=rows.length-nextRows.length;
       if(removedDocs.length)updates[base+'/documents.jsonl']=jsonl(docs);
-      if(removedDocs.length||removedSearchSources)updates[base+'/source-registry.json']=JSON.stringify({sources:nextRows},null,2)+'\n';
+      if(removedDocs.length||removedSearchSourcesAfter)updates[base+'/source-registry.json']=JSON.stringify({sources:nextRows},null,2)+'\n';
       const retainedPaths=new Set(docs.map((doc:any)=>String(doc.textPath||'')).filter(Boolean));
       for(const doc of removedDocs){const path=String(doc.textPath||'');if(path&&!retainedPaths.has(path))updates[path]=null;}
       const finalProperties=[...byId.values()].sort((a:any,b:any)=>String(a.displayName).localeCompare(String(b.displayName),'de-CH'));
