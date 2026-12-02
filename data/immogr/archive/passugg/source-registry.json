@@ -5315,6 +5315,18 @@
       "lastCheckedAt": "2026-12-02T03:56:24.979Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e8232ba12970e860",
+      "localityId": "passugg",
+      "name": "Rubrik 82",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=history,%20geography&f:type=Group",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:57:15.682Z",
+      "lastCheckedAt": "2026-12-02T03:57:15.682Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
