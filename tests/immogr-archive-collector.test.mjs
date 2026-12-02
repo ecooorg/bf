@@ -280,6 +280,9 @@ test('e-periodica search result pages are discovery-only and never archived as d
  assert.equal(prepared.records[0].fullCaptureStatus,'manual_review');
  const previouslyCaptured=prepareArchiveQueue([{...searchLead,fullCaptureStatus:'captured_text'}]);
  assert.equal(previouslyCaptured.records[0].fullCaptureStatus,'manual_review');
+ assert.equal(isArchiveSearchListingUrl('https://example.org/results?lookfor=ferienwohnung'),true);
+ assert.equal(isArchiveSearchListingUrl('https://web.archive.org/cdx/search/cdx?url=example.org'),true);
+ assert.equal(isArchiveSearchListingUrl('https://example.org/files/unterkunftsverzeichnis.pdf'),false);
  assert.equal(isArchiveJunkDocument({title:'E–Periodica - Ein Service der ETH-Bibliothek.',publisherTitle:'Sozialwissenschaften 11',url:searchUrl}),true);
  assert.equal(isRelevantArchiveLead({locality:'praden',title:'Unterkunftsverzeichnis',url:'https://example.org/praden/unterkunftsverzeichnis.pdf',fullCaptureStatus:'pending'}),true);
 });

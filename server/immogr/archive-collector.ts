@@ -53,8 +53,12 @@ function archiveUrlEvidence(value:any):string {
 }
 export function isArchiveSearchListingUrl(value:any):boolean {
   try {
-    const pathname=new URL(String(value||'')).pathname.toLowerCase();
-    return pathname.split('/').includes('search')||pathname.includes('/cdx/search/cdx');
+    const url=new URL(String(value||''));
+    const pathname=url.pathname.toLowerCase();
+    const query=url.search.toLowerCase();
+    return pathname.split('/').includes('search')||
+      (pathname.endsWith('/results')&&['lookfor=','q=','query='].some(key=>query.includes(key)))||
+      pathname.includes('/cdx/search/cdx');
   } catch { return false; }
 }
 export function isRelevantArchiveLead(lead:Lead):boolean {
