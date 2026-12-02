@@ -12620,19 +12620,6 @@
       "capturedAt": "2026-12-02T18:27:03.565Z"
     },
     {
-      "recordId": "src-4ddf801b25ee986c",
-      "sourceId": "src-4ddf801b25ee986c",
-      "locality": "chur",
-      "family": "internet_archive_discovery",
-      "title": "Graphic Violence",
-      "url": "https://archive.org/login?referer=https%3A%2F%2Farchive.org%2Fdetails%2Fratier-actonimpulse-2010",
-      "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Rätier - Act on Impulse (2010)",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/details/ratier-actonimpulse-2010"
-    },
-    {
       "recordId": "src-05c21880bdd2e6b1",
       "locality": "bonaduz",
       "family": "swisscollections_bibliographic_discovery",
@@ -12677,8 +12664,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "bonaduz",
-  "lastCollectionAt": "2026-12-02T18:30:35.679Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T18:30:41.788Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
