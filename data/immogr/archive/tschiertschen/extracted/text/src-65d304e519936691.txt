@@ -1,0 +1,182 @@
+Geologische Karte der Umgebung von Brugg (Aargau) 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Geologische Karte der Umgebung... 
+
+ Geologische Karte der Umgebung von Brugg (Aargau)
+
+ Moesch, Casimir 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Geologische Karte der Umgebung von Brugg (Aargau) / von C. Moesch - Neuenburg , [1867] 
+
+ 1 Karte : mehrfarbig ; 40 x 29 cm 
+
+ Zürich, ZB, Kartensammlung , 4 Ja 16: 1 ( Alte Sign.: S.Aa 1.0.0.10/4 )
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991131115519705501 
+
+ 005 
+ 20231025111738.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 900125s1867 sz | | ger|d 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.3931/e-rara-20793 
+ |2  doi 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0081008 
+ |e  E0081547 
+ |f  N0473205 
+ |g  N0472712 
+
+ 035 
+
+ |a  (swissbib)131555308-41slsp_network 
+
+ 035 
+
+ |a  131555308 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)000526496EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991131115519705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990005264960205508 
+ |9  (41SLSP_UZB)990005264960205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Moesch, Casimir 
+ |d  1827-1898 
+ |0  (DE-588)101193831 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Geologische Karte der Umgebung von Brugg (Aargau) 
+ |c  von C. Moesch 
+
+ 255 
+
+ |a  1:25 000 
+ |c  E 8°10'08"-E 8°15'47"/N 47°32'05"-N 47°27'12" 
+
+ 264 
+
+ 1 
+
+ |a  Neuenburg 
+ |b  Lith. v. H. Furrer 
+ |c  [1867] 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  40 x 29 cm 
+
+ 490 
+ 1 
+
+ |a  [Geologische Karte der Schweiz. Spezialkarten] 
+ |v  [No. 2] 
+
+ 500 
+
+ |a  Mit 10 Profilen 
+
+ 500 
+
+ |a  Koordinaten am linken Kartenrand falsch

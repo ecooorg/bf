@@ -4219,6 +4219,18 @@
       "lastCheckedAt": "2026-12-02T01:20:17.771Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-65d304e519936691",
+      "localityId": "tschiertschen",
+      "name": "[No. 2] : Geologische Karte der Umgebung von Brugg (Aargau) / von C. Moesch (1867)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991131115519705501/HierarchyTree?recordID=991131115519705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:21:00.971Z",
+      "lastCheckedAt": "2026-12-02T01:21:00.971Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
