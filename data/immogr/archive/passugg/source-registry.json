@@ -5099,6 +5099,18 @@
       "lastCheckedAt": "2026-12-02T03:36:36.571Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-eb3393d902b18dd1",
+      "localityId": "passugg",
+      "name": "Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun 190",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=social%20sciences&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:37:27.871Z",
+      "lastCheckedAt": "2026-12-02T03:37:27.871Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
