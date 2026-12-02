@@ -27333,10 +27333,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/search?lang=en&q=chur&f:journal=swo-001",
       "period": "Discovered as a linked public archive/document from The Swiss observer : the journal of the Federation of Swiss Societies in the UK 12’444",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=swo-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=swo-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:02:26.671Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:journal=swo-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:02:26.671Z"
     },
     {
       "recordId": "src-b0d5abfbceff85cc",
@@ -125581,7 +125586,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T03:02:13.472Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T03:02:26.671Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
