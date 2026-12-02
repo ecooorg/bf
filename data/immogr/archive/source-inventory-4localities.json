@@ -11831,6 +11831,240 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Churwalden%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c22af2f06f211064",
+      "locality": "domat-ems",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domat/Ems: Band 120 (1952)",
+      "url": "https://www.e-periodica.ch/view/skz-004/1952/120/333",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domat%2FEms%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-6f5eae4fad49ce96",
+      "locality": "domat-ems",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domat/Ems: /view/skz-004/1952/120/342",
+      "url": "https://www.e-periodica.ch/view/skz-004/1952/120/342",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domat%2FEms%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b0f5a87bb5eee1ec",
+      "locality": "domat-ems",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domat/Ems: Band 121 (1953)",
+      "url": "https://www.e-periodica.ch/view/skz-004/1953/121/269",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domat%2FEms%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f0b6141f85068a68",
+      "locality": "domat-ems",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domat/Ems: Domat / Ems, Felsberg, Tamins : Ortsplan mit Strassenverzeichnis [2006] 1 Plan 1:11 000 ; E 9°24'-E 9°29'/N 46°51'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 22",
+      "url": "https://swisscollections.ch/Record/991009221999705501?sid=268726932",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-be00bbd97df69384",
+      "locality": "domat-ems",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domat/Ems: [Ems-Chemie Holding - Domat-Ems] [Dokumentensammlung] 1962- Basel, Schweiz. Wirtschaftsarchiv , SWA Banken 1763",
+      "url": "https://swisscollections.ch/Record/991056234889705501?sid=268726932",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-dd9e033563ad5efa",
+      "locality": "domat-ems",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domat/Ems: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:12 500] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 26",
+      "url": "https://swisscollections.ch/Record/991057426449705501?sid=268726932",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-628642afc6bf6635",
+      "locality": "felsberg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Felsberg: Totentafel",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1995/37/185",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-8e7f75646f61c5b5",
+      "locality": "felsberg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Felsberg: /view/bjb-002/1995/37/186",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1995/37/186",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-20995c8ac038bd69",
+      "locality": "felsberg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Felsberg: /view/bjb-002/1995/37/187",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1995/37/187",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f1b4749aaa155a4f",
+      "locality": "felsberg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Felsberg: Felsberg [Johann Rudolf Rahn] 1904 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 57",
+      "url": "https://swisscollections.ch/Record/991050885559705501?sid=268726931",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Felsberg%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e2094191710f2f26",
+      "locality": "felsberg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Felsberg: Felsberg [Johann Rudolf Rahn] 1904 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 56",
+      "url": "https://swisscollections.ch/Record/991041113849705501?sid=268726931",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Felsberg%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-13e90ae3a868ec4d",
+      "locality": "felsberg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Felsberg: Volkstümliches Graubünden : = Grischun popular = Grigione popolare [1983] ©1983 Aesch BL : Electromusic Zürich, ZB, Musikabteilung , Ton A 5834: 18",
+      "url": "https://swisscollections.ch/Record/991012015939705501?sid=268726931",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Felsberg%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2b293a72befd0fcb",
+      "locality": "haldenstein",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Haldenstein: Der Untergang des Freistaates gemeiner drei Bünde [Fortsetzung]",
+      "url": "https://www.e-periodica.ch/view/bjb-002/2000/42/98",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Haldenstein%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-e15b5f443292f580",
+      "locality": "haldenstein",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Haldenstein: /view/bjb-002/2000/42/103",
+      "url": "https://www.e-periodica.ch/view/bjb-002/2000/42/103",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Haldenstein%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-01b2d81bfd92830f",
+      "locality": "haldenstein",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Haldenstein: Theodor Hartmann : die Umwertung der Churer Altstadt",
+      "url": "https://www.e-periodica.ch/view/bjb-002/2000/42/204",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Haldenstein%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d4f6d02c7486ec08",
+      "locality": "haldenstein",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Haldenstein: Haldenstein [anonym] ; [nach Bullinger] 1757 / 1790 1 Zeichnung Zürich, ZB, Graphische Sammlung , STF Bullinger, Johann Balthasar XVII, 136",
+      "url": "https://swisscollections.ch/Record/991093657799705501?sid=268726933",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Haldenstein%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-7255e92021a14808",
+      "locality": "haldenstein",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Haldenstein: Gemeinde Haldenstein : Flurnamen durch Lorenz Gasser und Mithelfer in den Jahren 1986/87 zusammengetragen [1992] 1 Karte 1:10 000 ; E 9°27'-E 9°33'/N 46°54'-N 46°51' Zürich, ZB, Kartensammlung , 5 Jh 38: 1",
+      "url": "https://swisscollections.ch/Record/991010945149705501?sid=268726933",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Haldenstein%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d204faf9f21d0cb3",
+      "locality": "haldenstein",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Haldenstein: [Graubünden] Hrsg. BAW-Bündner Wanderwege ; Verkehrsvereine [1990]-[1992] 2 Karten 1:40 000 Zürich, ZB, Kartensammlung , 16 Jh 88: 2",
+      "url": "https://swisscollections.ch/Record/991026430609705501?sid=268726933",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Haldenstein%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12018,20 +12252,25 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T16:41:39.904Z",
-      "leadsAdded": 9,
+      "lastProbedAt": "2026-12-02T17:37:39.359Z",
+      "leadsAdded": 15,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
-        "wayback": "leads_added",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
         "openalex": "no_local_matches"
       },
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -12048,8 +12287,8 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T16:41:39.904Z",
-      "leadsAdded": 6,
+      "lastProbedAt": "2026-12-02T17:37:39.359Z",
+      "leadsAdded": 12,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
@@ -12065,8 +12304,8 @@
           "error:The operation was aborted due to timeout"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -12083,8 +12322,8 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T16:41:39.904Z",
-      "leadsAdded": 6,
+      "lastProbedAt": "2026-12-02T17:37:39.359Z",
+      "leadsAdded": 12,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
@@ -12100,8 +12339,8 @@
           "error:The operation was aborted due to timeout"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -13425,6 +13664,6 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "churwalden",
-  "lastDiscoveryAt": "2026-12-02T17:33:42.763Z"
+  "discoveryCursorLocality": "haldenstein",
+  "lastDiscoveryAt": "2026-12-02T17:37:39.359Z"
 }
