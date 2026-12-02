@@ -2219,6 +2219,18 @@
       "lastCheckedAt": "2026-12-02T00:06:29.872Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-34c78e3d1fab7169",
+      "localityId": "passugg",
+      "name": "Alte Drucke und Rara (1&#039;581&#039;105)",
+      "canonicalUrl": "https://swisscollections.ch/Search/Results?type=AllFields&filter[]=format_hierarchy_str_mv%3A0%2FPR%2F",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:07:22.772Z",
+      "lastCheckedAt": "2026-12-02T00:07:22.772Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
