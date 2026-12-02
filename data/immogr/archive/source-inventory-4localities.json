@@ -79154,10 +79154,15 @@
       "title": "Erinnerungen fürs Fotoalbum. Bilder aus dem Nachlass des Churer Studiofotografen Walter Goetz (1897–1971) Chur, Stadtgalerie, Stadtarchiv",
       "url": "https://foto-ch.ch/exhibitions/detail/19818",
       "period": "Discovered as a linked public archive/document from Stadtarchiv Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350"
+      "discoveredFrom": "https://foto-ch.ch/organisations/detail/350",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T04:44:48.180Z",
+      "finalUrl": "https://foto-ch.ch/exhibitions/detail/19818",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T04:44:48.180Z"
     },
     {
       "recordId": "src-f0b8fba8bc1532e7",
@@ -161624,7 +161629,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T04:44:35.179Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T04:44:48.180Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

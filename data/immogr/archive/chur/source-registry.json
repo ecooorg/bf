@@ -4583,6 +4583,18 @@
       "lastCheckedAt": "2026-12-02T04:43:14.974Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a2753d906b35bbb1",
+      "localityId": "chur",
+      "name": "Erinnerungen fürs Fotoalbum. Bilder aus dem Nachlass des Churer Studiofotografen Walter Goetz (1897–1971) Chur, Stadtgalerie, Stadtarchiv",
+      "canonicalUrl": "https://foto-ch.ch/exhibitions/detail/19818",
+      "canonicalDomain": "foto-ch.ch",
+      "sourceFamily": "historical_photo_catalogue",
+      "firstSeenAt": "2026-12-02T04:44:48.180Z",
+      "lastCheckedAt": "2026-12-02T04:44:48.180Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
