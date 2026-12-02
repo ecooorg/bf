@@ -35,7 +35,7 @@
     "jenins",
     "laax"
   ],
-  "currentLocality": null,
+  "currentLocality": "lenzerheide",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -348,5 +348,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:37:01.501Z"
+  "updatedAt": "2026-12-02T21:37:02.996Z"
 }
