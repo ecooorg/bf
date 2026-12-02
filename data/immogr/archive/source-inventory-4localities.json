@@ -84701,10 +84701,15 @@
       "title": "Roš, M. 10",
       "url": "https://www.e-periodica.ch/search?q=chur&f:author=Ro%C5%A1,%20M.&f:journal=sbz-002",
       "period": "Discovered as a linked public archive/document from Schweizerische Bauzeitung 9’247",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sbz-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=sbz-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T06:33:02.375Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Ro%C5%A1,%20M.&f:journal=sbz-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T06:33:02.375Z"
     },
     {
       "recordId": "src-8f497810ff5cbe13",
@@ -188484,6 +188489,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/view/bmb-002/2017/0/185"
+    },
+    {
+      "recordId": "src-f6f9edf6e21ac060",
+      "sourceId": "src-f6f9edf6e21ac060",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Ro%C5%A1%2C+M.&lang=de&f:journal=sbz-002",
+      "period": "Discovered as a linked public archive/document from Roš, M. 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Ro%C5%A1,%20M.&f:journal=sbz-002"
+    },
+    {
+      "recordId": "src-691447e2ab60015b",
+      "sourceId": "src-691447e2ab60015b",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Ro%C5%A1%2C+M.&lang=fr&f:journal=sbz-002",
+      "period": "Discovered as a linked public archive/document from Roš, M. 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Ro%C5%A1,%20M.&f:journal=sbz-002"
+    },
+    {
+      "recordId": "src-cda27ae1ce370d5b",
+      "sourceId": "src-cda27ae1ce370d5b",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Ro%C5%A1%2C+M.&lang=en&f:journal=sbz-002",
+      "period": "Discovered as a linked public archive/document from Roš, M. 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Ro%C5%A1,%20M.&f:journal=sbz-002"
+    },
+    {
+      "recordId": "src-0e1c73a15ff9540e",
+      "sourceId": "src-0e1c73a15ff9540e",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Schweizerische Bauzeitung",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Ro%C5%A1,%20M.",
+      "period": "Discovered as a linked public archive/document from Roš, M. 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Ro%C5%A1,%20M.&f:journal=sbz-002"
+    },
+    {
+      "recordId": "src-9cb74e9aefd9ee9e",
+      "sourceId": "src-9cb74e9aefd9ee9e",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Verlags-AG der akademischen technischen Vereine 10",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Ro%C5%A1,%20M.&f:editor=Verlags-AG%20der%20akademischen%20technischen%20Vereine&f:journal=sbz-002",
+      "period": "Discovered as a linked public archive/document from Roš, M. 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Ro%C5%A1,%20M.&f:journal=sbz-002"
+    },
+    {
+      "recordId": "src-073d1618f02e7518",
+      "sourceId": "src-073d1618f02e7518",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Technik 10",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:topic=technology&f:author=Ro%C5%A1,%20M.&f:journal=sbz-002",
+      "period": "Discovered as a linked public archive/document from Roš, M. 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Ro%C5%A1,%20M.&f:journal=sbz-002"
+    },
+    {
+      "recordId": "src-07cf72d7fe16b31a",
+      "sourceId": "src-07cf72d7fe16b31a",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Künste, Architektur 10",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:topic=arts,%20architecture&f:author=Ro%C5%A1,%20M.&f:journal=sbz-002",
+      "period": "Discovered as a linked public archive/document from Roš, M. 10",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Ro%C5%A1,%20M.&f:journal=sbz-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -188504,7 +188600,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T06:32:48.172Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T06:33:02.375Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
