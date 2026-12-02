@@ -98,7 +98,7 @@ export function isIrrelevantCurrentTourismSource(family:string,title:string,url=
   if(String(family||'')!=='current_tourism_catalogues')return false;
   const evidence=String(title||'')+' '+String(url||'');
   const residentialHint=/ferienwohnung|ferienhaus|holiday apartment|holiday home|unterkunft|accommodation|gastgeber|rental|apartment|appartement|chalet|studio|walserhaus|ukv|brochure|brosch/i.test(evidence);
-  const nonResidential=/klettern|bouldern|stadtplan|touren|museen?|museum|cultural|guided[ -]?city|day[ -]?trips?|culinary|rail[ -]?travel|newsletter|anmelden|partner|hotels?|restaurant|caf[eé]|bar|active[ -]?offers|sports?/i.test(evidence);
+  const nonResidential=/klettern|bouldern|stadtplan|touren|museen?|museum|cultural|guided[ -]?city|day[ -]?trips?|culinary|rail[ -]?travel|newsletter|anmelden|hotels?|restaurant|caf[eé]|bar|active[ -]?offers|sports?/i.test(evidence);
   return !residentialHint||nonResidential;
 }
 
