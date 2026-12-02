@@ -3407,6 +3407,18 @@
       "lastCheckedAt": "2026-12-02T01:29:33.672Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f7f94b010d307f81",
+      "localityId": "passugg",
+      "name": "Bündner Monatsblatt : Zeitschrift für Bündner Geschichte, Landeskunde und Baukultur 32",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=%5Bs.n.%5D&f:journal=bmb-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:30:17.977Z",
+      "lastCheckedAt": "2026-12-02T01:30:17.977Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
