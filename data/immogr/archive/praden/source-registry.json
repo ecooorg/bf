@@ -6215,6 +6215,18 @@
       "lastCheckedAt": "2026-12-02T05:22:45.774Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bee7d91121fd1eb6",
+      "localityId": "praden",
+      "name": "Nebelspalter : das Humor- und Satire-Magazin 15",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=arts,%20architecture&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:23:37.773Z",
+      "lastCheckedAt": "2026-12-02T05:23:37.773Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
