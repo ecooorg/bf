@@ -89813,10 +89813,15 @@
       "title": "Histoire des Alpes = Storia delle Alpi = Geschichte der Alpen 1",
       "url": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=hda-001",
       "period": "Discovered as a linked public archive/document from Gantenbein, Köbi 148",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:10:26.481Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=hda-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:10:26.481Z"
     },
     {
       "recordId": "src-8b45069200978562",
@@ -207376,6 +207381,97 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/journals/nik-002"
+    },
+    {
+      "recordId": "src-5627c8cc11687f8b",
+      "sourceId": "src-5627c8cc11687f8b",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein%2C+K%C3%B6bi&lang=de&f:journal=hda-001",
+      "period": "Discovered as a linked public archive/document from Histoire des Alpes = Storia delle Alpi = Geschichte der Alpen 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=hda-001"
+    },
+    {
+      "recordId": "src-2a1d8b39a3694d68",
+      "sourceId": "src-2a1d8b39a3694d68",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein%2C+K%C3%B6bi&lang=fr&f:journal=hda-001",
+      "period": "Discovered as a linked public archive/document from Histoire des Alpes = Storia delle Alpi = Geschichte der Alpen 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=hda-001"
+    },
+    {
+      "recordId": "src-15fabb8f5e23ad0a",
+      "sourceId": "src-15fabb8f5e23ad0a",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein%2C+K%C3%B6bi&lang=en&f:journal=hda-001",
+      "period": "Discovered as a linked public archive/document from Histoire des Alpes = Storia delle Alpi = Geschichte der Alpen 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=hda-001"
+    },
+    {
+      "recordId": "src-594f29bc88adb925",
+      "sourceId": "src-594f29bc88adb925",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Autor Gantenbein, Köbi",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:journal=hda-001",
+      "period": "Discovered as a linked public archive/document from Histoire des Alpes = Storia delle Alpi = Geschichte der Alpen 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=hda-001"
+    },
+    {
+      "recordId": "src-7ce22207213b7386",
+      "sourceId": "src-7ce22207213b7386",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Association Internationale pour l'Histoire des Alpes 1",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:editor=Association%20Internationale%20pour%20l%27Histoire%20des%20Alpes&f:journal=hda-001",
+      "period": "Discovered as a linked public archive/document from Histoire des Alpes = Storia delle Alpi = Geschichte der Alpen 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=hda-001"
+    },
+    {
+      "recordId": "src-59b7894fdcc28c24",
+      "sourceId": "src-59b7894fdcc28c24",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:topic=social%20sciences&f:author=Gantenbein,%20K%C3%B6bi&f:journal=hda-001",
+      "period": "Discovered as a linked public archive/document from Histoire des Alpes = Storia delle Alpi = Geschichte der Alpen 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=hda-001"
+    },
+    {
+      "recordId": "src-38ec732f108ef4bb",
+      "sourceId": "src-38ec732f108ef4bb",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "Geschichte, Geografie 1",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:topic=history,%20geography&f:author=Gantenbein,%20K%C3%B6bi&f:journal=hda-001",
+      "period": "Discovered as a linked public archive/document from Histoire des Alpes = Storia delle Alpi = Geschichte der Alpen 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&f:journal=hda-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -207396,7 +207492,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T08:10:09.686Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T08:10:26.481Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
