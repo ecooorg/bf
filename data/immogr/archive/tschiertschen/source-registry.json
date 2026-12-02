@@ -3847,6 +3847,18 @@
       "lastCheckedAt": "2026-12-02T00:56:47.473Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-296697dfb4e5eb4e",
+      "localityId": "tschiertschen",
+      "name": "16 : Ascona: Casa Andrea Christoforo (1944)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522955305501/HierarchyTree?recordID=991170522955305501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:57:30.780Z",
+      "lastCheckedAt": "2026-12-02T00:57:30.780Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
