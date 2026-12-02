@@ -1,3 +1,7 @@
+## C132 — P132.25a: align archive snapshot regression counts (2026-12-02)
+- Update the ImmoGR archive contract test for the current 10 provisional and 10 review-required records; preserve all 32 property records and their statuses.
+- Synchronize package metadata to 132.25a.
+
 ## C132 — P132.25: preserve processing timestamps across archive writes (2026-12-02)
 - During concurrent archive-collector manifest merges, retain the processing summary with the newest lastProcessedAt timestamp so a source-download commit cannot roll back the ten-minute property-processing status.
 - Synchronize package metadata to 132.25.
