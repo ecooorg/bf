@@ -70,7 +70,6 @@ async function persistProgress(progress: ImmoGRBatchProgress): Promise<void> {
   }
 }
 async function execute(progress: ImmoGRBatchProgress): Promise<void> {
-  if (active) return;
   active = true;
   try {
     const ids = [...ARCHIVE_LOCALITY_IDS];
