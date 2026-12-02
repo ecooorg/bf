@@ -12981,11 +12981,30 @@
       "title": "SwissCollections record for Trin Mulin: Position de Trins entre Reichnau & Ilans dans la vallée du Rhin antérieur dans le canton des Grisons 1832 1 Manuskriptplan Kein Massstab angegeben ; E 9°17'-E 9°21'44\"/N 46°50'53\"-N 46°48'06\" Basel, Universitätsbibliothek , UBH Kartenslg Schw D 35b",
       "url": "https://swisscollections.ch/Record/991098050309705501?sid=268731750",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Mulin%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-7eb5659f3265e570",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T19:33:38.299Z",
+      "finalUrl": "https://swisscollections.ch/Record/991098050309705501?sid=268731750",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T19:33:38.299Z"
+    },
+    {
+      "recordId": "src-d079ed24947d60c1",
+      "sourceId": "src-d079ed24947d60c1",
+      "locality": "trin-mulin",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Über swisscollections",
+      "url": "https://swisscollections.ch/About",
+      "period": "Discovered as a linked public archive/document from SwissCollections record for Trin Mulin: Position de Trins entre Reichnau & Ilans dans la vallée du Rhin antérieur dans le canton des Grisons 1832 1 Manuskriptplan Kein Massstab angegeben ; E 9°17'-E 9°21'44\"/N 46°50'53\"-N 46°48'06\" Basel, Universitätsbibliothek , UBH Kartenslg Schw D 35b",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Trin%20Mulin%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "discoveredFrom": "https://swisscollections.ch/Record/991098050309705501?sid=268731750"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13014,7 +13033,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "trin-mulin",
-  "lastCollectionAt": "2026-12-02T19:33:32.305Z",
+  "lastCollectionAt": "2026-12-02T19:33:38.299Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
