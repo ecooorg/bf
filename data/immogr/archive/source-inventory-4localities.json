@@ -11892,6 +11892,240 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-1bed0a95c83a2497",
+      "locality": "malix",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Malix: Walliser-Söldner aus Vorarlberg in Churrätien",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1973/15/102",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Malix%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-fda73060c992ef8e",
+      "locality": "malix",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Malix: /view/bjb-002/1973/15/112",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1973/15/112",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Malix%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d50d545463cbf11d",
+      "locality": "malix",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Malix: /view/bjb-002/1973/15/113",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1973/15/113",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Malix%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-539e278e4f30f050",
+      "locality": "malix",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Malix: Luzius Raschein von Malix : Mitglied des Grossen und Kleinen Rates von Graubünden [...] Geboren den 25. September 1831, gestorben den 9. November 1899 1907 1 Druckgrafik Zürich, ZB, Graphische Sammlung , Raschein, Luzius I, 1",
+      "url": "https://swisscollections.ch/Record/991011767389705501?sid=268727249",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Malix%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-edfb2d45075b8452",
+      "locality": "malix",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Malix: Notariatsprotokoll von Peter Raschèr (Petrus Rasinus) Raschèr, Peter 1569 - 1578; enthält Streudaten: 1595 Dokument=Item=Pièce Zürich, ZB, Handschriftenabteilung , Ms Z IV 306 ( 1 Arbeitstag Bestellfrist )",
+      "url": "https://swisscollections.ch/Record/ZBCc359585f47034e0ab947d00c43a63cc6?sid=268727249",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Malix%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-174c3a48e6cba6cd",
+      "locality": "malix",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Malix: Rahn, Johann Rudolf (1841-1912) : Nachlass 1853 - 1911 Bestand=Fonds Zürich, ZB, Graphische Sammlung , Rahn ( 1 Arbeitstag Bestellfrist )",
+      "url": "https://swisscollections.ch/Record/ZBCec08048bd706473192dbceaf0eda255d?sid=268727249",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Malix%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-01b2d81bfd92830f",
+      "locality": "reichenau",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Reichenau: Theodor Hartmann : die Umwertung der Churer Altstadt",
+      "url": "https://www.e-periodica.ch/view/bjb-002/2000/42/204",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Reichenau%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-a57d6dc0dec420f2",
+      "locality": "reichenau",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Reichenau: /view/bjb-002/2000/42/206",
+      "url": "https://www.e-periodica.ch/view/bjb-002/2000/42/206",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Reichenau%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-31816bd3d5a8688a",
+      "locality": "reichenau",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Reichenau: /view/bjb-002/2000/42/208",
+      "url": "https://www.e-periodica.ch/view/bjb-002/2000/42/208",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Reichenau%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-0e2a0f0f1f8dfe50",
+      "locality": "reichenau",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Reichenau: Das Schloss Reichenau von der Churer-Strasse gesehen : = Le chateau de Reichenau vue depuis la route de Coire J.J. Meyer del. ; C. Rordorf sc. 1812 / 1847 1 Druckgraphik Zürich, ZB, Graphische Sammlung , GR Reichenau I, 12",
+      "url": "https://swisscollections.ch/Record/991160158799705501?sid=268727248",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Reichenau%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-38ff0516817bddba",
+      "locality": "reichenau",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Reichenau: Prospekt, nach welchem die Herrschaft von Reichenau und Damins schon seit dem 2ten Aprill des Jahrs 1793 eine Erziehungs- und Schul-Anstalt in ihrem Schlosse Reichenau, in der Republik Graubünden eröfnet ... hat [1795?] [Erscheinungsort nicht ermittelbar] : [Verlag nicht ermittelbar] Basel, Universitätsbibliothek , UBH Falk 2949:10",
+      "url": "https://swisscollections.ch/Record/991095237759705501?sid=268727248",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Reichenau%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-90e247ec4b627907",
+      "locality": "reichenau",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Reichenau: [Obrecht AG., Sägewerk und Holzhandel (Holzverwertung/Sägerei) - Reichenau] [Dokumentensammlung] 1972- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bc 498",
+      "url": "https://swisscollections.ch/Record/991066303749705501?sid=268727248",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Reichenau%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-7d167a583c05178d",
+      "locality": "rhazuns",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Rhäzüns: Unsere Rechnungen : 1. Januar bis 31. Dezember 1942",
+      "url": "https://www.e-periodica.ch/view/ims-004/1942/79/191",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f4e698f279dde3bc",
+      "locality": "rhazuns",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Rhäzüns: /view/ims-004/1942/79/192",
+      "url": "https://www.e-periodica.ch/view/ims-004/1942/79/192",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2130c000f6652c9b",
+      "locality": "rhazuns",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Rhäzüns: /view/ims-004/1942/79/193",
+      "url": "https://www.e-periodica.ch/view/ims-004/1942/79/193",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3818a2fae03cf73d",
+      "locality": "rhazuns",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Rhäzüns: Rhaezuens. Canton Graubünden Gez. v. L. Rohbock.; Stahlst. v. Joh. Poppel Rohbock, Ludwig 1852 1 Druckgrafik Zürich, ZB, Graphische Sammlung , Feh D 387",
+      "url": "https://swisscollections.ch/Record/991171637257505501?sid=268727250",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-7cf5d526c3d67a42",
+      "locality": "rhazuns",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Rhäzüns: [Auslandschweizer-Ferienheim - Rhäzüns] [Dokumentensammlung] 1926-1927 Basel, Schweiz. Wirtschaftsarchiv , SWA H + I E 327",
+      "url": "https://swisscollections.ch/Record/991110921679705501?sid=268727250",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-0bb58b88794a13cd",
+      "locality": "rhazuns",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Rhäzüns: [Luftseilbahn Rhäzüns-Feldis AG (LRF) - Rhäzüns] [Dokumentensammlung] 1955- Basel, Schweiz. Wirtschaftsarchiv , SWA Verkehr B 611",
+      "url": "https://swisscollections.ch/Record/991040054299705501?sid=268727250",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12289,8 +12523,8 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T16:49:00.301Z",
-      "leadsAdded": 6,
+      "lastProbedAt": "2026-12-02T17:42:40.249Z",
+      "leadsAdded": 12,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
@@ -12306,8 +12540,8 @@
           "error:The operation was aborted due to timeout"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -12402,26 +12636,30 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T16:49:00.301Z",
-      "leadsAdded": 8,
+      "lastProbedAt": "2026-12-02T17:42:40.249Z",
+      "leadsAdded": 14,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
-        "internet_archive": "leads_added",
-        "openalex": "leads_added"
+        "internet_archive": "no_local_matches",
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
     },
@@ -12437,21 +12675,30 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T16:49:00.301Z",
-      "leadsAdded": 8,
+      "lastProbedAt": "2026-12-02T17:42:40.249Z",
+      "leadsAdded": 14,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "leads_added",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
-        "internet_archive": "leads_added",
-        "openalex": "no_local_matches"
+        "internet_archive": "no_local_matches",
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
+          "openalex",
+          "http_429"
+        ]
+      ],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
     },
@@ -13491,6 +13738,6 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "maladers",
-  "lastDiscoveryAt": "2026-12-02T17:40:56.163Z"
+  "discoveryCursorLocality": "rhazuns",
+  "lastDiscoveryAt": "2026-12-02T17:42:40.249Z"
 }
