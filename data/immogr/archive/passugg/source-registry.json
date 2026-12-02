@@ -5603,6 +5603,18 @@
       "lastCheckedAt": "2026-12-02T04:32:19.670Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a7874805cb15e4e9",
+      "localityId": "passugg",
+      "name": "Vereinsnachrichten 14",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=sciences&f:type=AssociationNews",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:33:11.683Z",
+      "lastCheckedAt": "2026-12-02T04:33:11.683Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
