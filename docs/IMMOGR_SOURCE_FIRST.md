@@ -29,7 +29,24 @@ ImmoGR builds a locality-specific register of independent residential units with
 
 ## Current completeness boundary
 
-The four locality archives exist, but that does not establish complete 2006–2026 coverage. Tschiertschen has the only populated property register at the last verified snapshot; Praden, Passugg and Chur still require suitable residential accommodation evidence and entry-level processing. Current counts must be read from `data/immogr/archive/queue-summary.json` and each locality's `manifest.json`; do not reuse stale counts from older reports.
+Verified snapshot, 2026-12-02:
+
+| Locality | Property records | Current result |
+|---|---:|---|
+| Tschiertschen | 32 | Existing historical accommodation brochure candidates, principally 2015/16 |
+| Praden | 3 | Three locality-specific entries from the regional accommodation directory |
+| Passugg | 0 | No independent residential rental catalogue or eligible unit-level evidence found |
+| Chur | 5 | Five candidates from the 2023, 2023/24 and 2024 accommodation guides |
+
+The eight Praden/Chur additions are `needs_review`, not verified homes. The source queue was drained at the latest verified pass; a zero pending count is not proof of complete coverage.
+
+The configured 2006–2026 period is not yet covered end-to-end:
+- **Tschiertschen:** the 2015/16 brochure provides the principal historical catalogue evidence; the remaining years still need issues/directories.
+- **Praden:** the current regional directory has three Praden-specific entries. The 2015/16 regional brochure inspected did not contain Praden entries. The local-history page says holiday apartments were historically offered in village houses, but it does not identify individual units.
+- **Chur:** the 2023 Summer Guide, 2023/24 Winter Guide and 2024 guide yield five candidates. Earlier editions and historical accommodation directories remain missing. Dynamic directory pages may expose only navigation text rather than listing content.
+- **Passugg:** the inspected archive material is mainly Fontana/SSTH institutional history and hotel-industry material. The 21 retained E-Periodica article texts were extracted to the 100,000-character ceiling; none contained residential rental terms. No public independent-residential catalogue was identified.
+
+The local extraction ceiling is 100,000 characters (owner PDFs: 1,500,000). The former 2,000-character local cap is absent. Some E-Periodica pages return only a short navigation shell; those are not treated as full text. IIIF manifests expose scanned-page canvases, not OCR text. Full text for image-only sources still requires OCR or an owner-supplied text-layer PDF.
 
 Owner/landlord resolution, direct-contact attribution, historical address reconciliation, complete rental-episode verification and OCR remain incomplete. Candidate counts must never be presented as verified homes or confirmed owners.
 
