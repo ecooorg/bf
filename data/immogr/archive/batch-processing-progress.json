@@ -42,9 +42,10 @@
     "pratval",
     "rodels",
     "rothenbrunnen",
-    "says"
+    "says",
+    "scharans"
   ],
-  "currentLocality": "scharans",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -446,8 +447,18 @@
       "processedLocalities": [
         "says"
       ]
+    },
+    {
+      "localityId": "scharans",
+      "status": "completed",
+      "commitSha": "0bf84e119751d55c801d4d710232ad8f1b534732",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "scharans"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:38:51.037Z"
+  "updatedAt": "2026-12-02T21:38:56.761Z"
 }
