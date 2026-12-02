@@ -13898,19 +13898,6 @@
       "capturedAt": "2026-12-02T21:44:54.544Z"
     },
     {
-      "recordId": "src-49861e4fc49a7336",
-      "locality": "reichenau",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Reichenau: Betrachtungen zu den Fundmünzen des Kantons Thurgau : geografische Herkunft und Nominalstruktur",
-      "url": "https://www.e-periodica.ch/view/smb-001/2022/72/30",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Reichenau%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-67f281c528c10b8e",
       "locality": "reichenau",
       "family": "e_periodica_discovery",
@@ -13934,45 +13921,6 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=Reichenau%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-539e776f210b3149",
-      "locality": "reichenau",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Reichenau: Reichenau [1968] 1 Karte 1:25 000 ; E 9°18'16\"-E 9°32'16\"/N 46°52'55\"-N 46°46'12\" ; winkeltreue schiefachsige Zylinderprojektion Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1195 Ed 1966",
-      "url": "https://swisscollections.ch/Record/991063495969705501?sid=268737782",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Reichenau%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-2a2455d5598a0819",
-      "locality": "reichenau",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Reichenau: Reichenau [1981] 1 Karte 1:25 000 ; E 9°18'16\"-E 9°32'16\"/N 46°52'55\"-N 46°46'12\" ; winkeltreue schiefachsige Zylinderprojektion Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1195 Ed 1978",
-      "url": "https://swisscollections.ch/Record/991133946559705501?sid=268737782",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Reichenau%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-3628c04951cdad74",
-      "locality": "reichenau",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Reichenau: Reichenau 2005 1 Karte 1:25 000 ; E 9°18'16\"-E 9°32'16\"/N 46°52'55\"-N 46°46'12\" ; winkeltreue schiefachsige Zylinderprojektion Bern, UB Speichermagazin , BeM ZB AL 549 f : 1195:2005 Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1195 Ed 2005 Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1195:2005 ( Plano )",
-      "url": "https://swisscollections.ch/Record/991135391649705501?sid=268737782",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Reichenau%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
     }
   ],
@@ -14001,8 +13949,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "malix",
-  "lastCollectionAt": "2026-12-02T21:44:59.944Z",
+  "collectionCursorLocality": "reichenau",
+  "lastCollectionAt": "2026-12-02T21:48:48.355Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
