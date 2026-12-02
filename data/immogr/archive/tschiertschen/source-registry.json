@@ -7591,6 +7591,18 @@
       "lastCheckedAt": "2026-12-02T06:37:50.871Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d8b5658af7cd7474",
+      "localityId": "tschiertschen",
+      "name": "Zeitschrift Bündnerisches Monatsblatt : Zeitschrift für bündnerische Geschichte, Landes- und Volkskunde",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/bmb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T06:40:36.666Z",
+      "lastCheckedAt": "2026-12-02T06:40:36.666Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
