@@ -5807,6 +5807,18 @@
       "lastCheckedAt": "2026-12-02T04:49:21.485Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f812e5140542e470",
+      "localityId": "passugg",
+      "name": "Schweizer Hotel-Revue = Revue suisse des hotels 388",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:journal=htr-001&expand=topic",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:50:18.673Z",
+      "lastCheckedAt": "2026-12-02T04:50:18.673Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
