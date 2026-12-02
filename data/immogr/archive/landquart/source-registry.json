@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-4428d68a416bbdb5",
+      "localityId": "landquart",
+      "name": "Official municipality portal: Landquart",
+      "canonicalUrl": "https://www.landquart.ch/",
+      "canonicalDomain": "www.landquart.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:38:49.901Z",
+      "lastCheckedAt": "2026-12-02T16:38:49.901Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
