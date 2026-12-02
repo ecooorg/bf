@@ -5123,6 +5123,18 @@
       "lastCheckedAt": "2026-12-02T03:38:19.271Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-363a1cfc525056ff",
+      "localityId": "passugg",
+      "name": "Deutsch",
+      "canonicalUrl": "https://www.e-periodica.ch/search?f:topic=arts%2C+architecture&lang=de&q=passugg",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:39:09.874Z",
+      "lastCheckedAt": "2026-12-02T03:39:09.874Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
