@@ -26,7 +26,7 @@
     "trin-digg",
     "trin-mulin"
   ],
-  "currentLocality": null,
+  "currentLocality": "untervaz",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -249,5 +249,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:35:55.556Z"
+  "updatedAt": "2026-12-02T21:35:57.125Z"
 }
