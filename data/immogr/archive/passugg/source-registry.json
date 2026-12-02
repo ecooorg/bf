@@ -5363,6 +5363,18 @@
       "lastCheckedAt": "2026-12-02T04:03:45.378Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-462ce12297d97c3c",
+      "localityId": "passugg",
+      "name": "Zeige 7 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=history,%20geography&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:05:03.273Z",
+      "lastCheckedAt": "2026-12-02T04:05:03.273Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
