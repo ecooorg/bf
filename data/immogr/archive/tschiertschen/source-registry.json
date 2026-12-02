@@ -6271,6 +6271,18 @@
       "lastCheckedAt": "2026-12-02T03:56:49.679Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-38b3df95c802beab",
+      "localityId": "tschiertschen",
+      "name": "5",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Schweizerischer%20Lehrerverein&page=5",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T03:58:58.570Z",
+      "lastCheckedAt": "2026-12-02T03:58:58.570Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
