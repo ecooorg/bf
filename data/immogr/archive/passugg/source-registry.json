@@ -7559,6 +7559,18 @@
       "lastCheckedAt": "2026-12-02T08:43:39.951Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ce4a530b1f12c85d",
+      "localityId": "passugg",
+      "name": "Infokara : Fachzeitschrift der Schweizerischen Gesellschaft für palliative Medizin, Pflege und Begleitung New Last added 29.06.2026 1996-2002",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/pav-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:45:45.023Z",
+      "lastCheckedAt": "2026-12-02T08:45:45.023Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

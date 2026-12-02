@@ -30011,10 +30011,15 @@
       "title": "Infokara : Fachzeitschrift der Schweizerischen Gesellschaft für palliative Medizin, Pflege und Begleitung New Last added 29.06.2026 1996-2002",
       "url": "https://www.e-periodica.ch/journals/pav-002",
       "period": "Discovered as a linked public archive/document from English",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=en"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=en",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:45:45.023Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/pav-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:45:45.023Z"
     },
     {
       "recordId": "src-859c6ba7c49b839a",
@@ -213447,6 +213452,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Bund%20Schweizerischer%20Frauenvereine"
+    },
+    {
+      "recordId": "src-65c3964dd5732309",
+      "sourceId": "src-65c3964dd5732309",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/pav-002?lang=de",
+      "period": "Discovered as a linked public archive/document from Infokara : Fachzeitschrift der Schweizerischen Gesellschaft für palliative Medizin, Pflege und Begleitung New Last added 29.06.2026 1996-2002",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/pav-002"
+    },
+    {
+      "recordId": "src-f8e80e82b522662b",
+      "sourceId": "src-f8e80e82b522662b",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/pav-002?lang=fr",
+      "period": "Discovered as a linked public archive/document from Infokara : Fachzeitschrift der Schweizerischen Gesellschaft für palliative Medizin, Pflege und Begleitung New Last added 29.06.2026 1996-2002",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/pav-002"
+    },
+    {
+      "recordId": "src-078f60919998d342",
+      "sourceId": "src-078f60919998d342",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/pav-002?lang=en",
+      "period": "Discovered as a linked public archive/document from Infokara : Fachzeitschrift der Schweizerischen Gesellschaft für palliative Medizin, Pflege und Begleitung New Last added 29.06.2026 1996-2002",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/pav-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -213467,7 +213511,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:45:29.425Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:45:45.023Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
