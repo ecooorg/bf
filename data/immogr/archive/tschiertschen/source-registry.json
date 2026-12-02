@@ -5395,6 +5395,18 @@
       "lastCheckedAt": "2026-12-02T02:45:18.871Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5f6a9a0c0f97533b",
+      "localityId": "tschiertschen",
+      "name": "Artikel 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Article&f:author=Berther,%20Norbert",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T02:46:05.276Z",
+      "lastCheckedAt": "2026-12-02T02:46:05.276Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
