@@ -1643,6 +1643,18 @@
       "lastCheckedAt": "2026-12-02T00:03:40.874Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-02bbcb9190be8247",
+      "localityId": "chur",
+      "name": "Abstimmungen &amp; Wahlen",
+      "canonicalUrl": "https://www.chur.ch/index.php/abstimmungen/informationen",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:04:26.075Z",
+      "lastCheckedAt": "2026-12-02T00:04:26.075Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
