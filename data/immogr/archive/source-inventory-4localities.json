@@ -29721,10 +29721,15 @@
       "title": "Deutsch",
       "url": "https://www.e-periodica.ch/search?lang=de&q=praden&f:author=Saulle+Hippenmeyer%2C+Immacolata",
       "period": "Discovered as a linked public archive/document from Saulle Hippenmeyer, Immacolata 8",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle%20Hippenmeyer,%20Immacolata"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle%20Hippenmeyer,%20Immacolata",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:16:08.671Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Saulle%20Hippenmeyer,%20Immacolata",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:16:08.671Z"
     },
     {
       "recordId": "src-189f2fb8db64084e",
@@ -107450,7 +107455,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T02:15:56.277Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T02:16:08.671Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
