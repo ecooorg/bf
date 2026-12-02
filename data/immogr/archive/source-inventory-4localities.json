@@ -13676,10 +13676,15 @@
       "title": "5",
       "url": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-001&page=5",
       "period": "Discovered as a linked public archive/document from Schweizerisches Handelsamtsblatt = Feuille officielle suisse du commerce = Foglio ufficiale svizzero di commercio 284",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:18:58.175Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-001&page=5",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:18:58.175Z"
     },
     {
       "recordId": "src-297b5b8d10c100e0",
@@ -65136,6 +65141,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:journal=sha-001"
+    },
+    {
+      "recordId": "src-1833982ec99fb79d",
+      "sourceId": "src-1833982ec99fb79d",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=5&lang=de&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-001&page=5"
+    },
+    {
+      "recordId": "src-598ebf34b0adba8b",
+      "sourceId": "src-598ebf34b0adba8b",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=5&lang=fr&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-001&page=5"
+    },
+    {
+      "recordId": "src-9ce19ae2be0ca8f0",
+      "sourceId": "src-9ce19ae2be0ca8f0",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&page=5&lang=en&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-001&page=5"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -65156,7 +65200,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:18:48.483Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:18:58.175Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
