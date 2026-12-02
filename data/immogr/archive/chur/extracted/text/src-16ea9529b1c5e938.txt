@@ -1,0 +1,181 @@
+Topographische Karte der Schweiz 1:100 000 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Topographische Karte der Schwe... 
+
+ Topographische Karte der Schweiz 1:100 000
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Topographische Karte der Schweiz 1:100 000 / Bern , 1898-1936 
+
+ 26 Karten : schwarz-weiss oder mehrfarbig ; je 53 x 76 cm 
+
+ Zürich, ZB, Kartensammlung , 16 Hb 96: 2 
+
+ LEADER 
+ 00000nem a2200000uc 4500 
+
+ 001 
+ 991029692249705501 
+
+ 005 
+ 20240321234718.0 
+
+ 008 
+ 880219m18981936sz u || | | ||ger|d 
+
+ 019 
+
+ |a  Übergeordnete Aufnahme = Niveau supérieur = Livello superiore 
+ |5  SLSP/2020 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  100000 
+ |d  E0054500 
+ |e  E0103000 
+ |f  N0475000 
+ |g  N0454000 
+
+ 035 
+
+ |a  (swissbib)130726117-41slsp_network 
+
+ 035 
+
+ |a  130726117 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)000464575EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991029692249705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990004645750205508 
+ |9  (41SLSP_UZB)990004645750205508 
+
+ 040 
+
+ |a  ETH-BIB 
+ |b  ger 
+ |e  ETHICS-ISBD 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Topographische Karte der Schweiz 1:100 000 
+ |p  Ueberdruck 
+
+ 246 
+ 1 
+
+ |a  [Dufourkarte] 1:100 000. Überdruck 
+
+ 250 
+
+ |a  [Versch. Aufl.] 
+
+ 255 
+
+ |a  1:100 000 
+ |c  E 5°45'-E 10°30'/N 47°50'-N 45°40' 
+
+ 264 
+
+ 1 
+
+ |a  Bern 
+ |b  Eidg. Landestopographie 
+ |c  1898-1936 
+
+ 300 
+
+ |a  26 Karten 
+ |b  schwarz-weiss oder mehrfarbig 
+ |c  je 53 x 76 cm 
+
+ 500 
+
+ |a  Ein-, zwei- und dreifarbige Zusammensetzungen der Dufourkarte 
+
+ 650 
+
+ 7 
+
+ |a  SCHWEIZ (MITTELEUROPA). SCHWEIZERISCHE EIDGENOSSENSCHAFT 
+ |9  ger 
+ |0  (ETHUDK)000004571 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  TOPOGRAPHISCHE KARTEN 
+ |9  ger 
+ |0  (ETHUDK)000

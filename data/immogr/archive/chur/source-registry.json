@@ -3995,6 +3995,18 @@
       "lastCheckedAt": "2026-12-02T03:28:50.371Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-16ea9529b1c5e938",
+      "localityId": "chur",
+      "name": "Topographische Karte der Schweiz 1:100 000",
+      "canonicalUrl": "https://swisscollections.ch/Record/991029692249705501/HierarchyTree?recordID=991029692249705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:29:43.282Z",
+      "lastCheckedAt": "2026-12-02T03:29:43.282Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
