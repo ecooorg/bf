@@ -2447,6 +2447,18 @@
       "lastCheckedAt": "2026-12-02T01:32:47.481Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a6523fb28f07b702",
+      "localityId": "chur",
+      "name": "Federation of Swiss Societies in the United Kingdom 12’444",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:33:34.678Z",
+      "lastCheckedAt": "2026-12-02T01:33:34.678Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
