@@ -4319,6 +4319,18 @@
       "lastCheckedAt": "2026-12-02T03:57:28.981Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1dd8836f7c951ae8",
+      "localityId": "chur",
+      "name": "4 : Beteiligungen (1942-1972)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432019405501/HierarchyTree?recordID=991170432019405501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:59:39.883Z",
+      "lastCheckedAt": "2026-12-02T03:59:39.883Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
