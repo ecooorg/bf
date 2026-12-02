@@ -16004,10 +16004,14 @@
       "title": "Wikipedia: Paul Gleirscher",
       "url": "https://de.wikipedia.org/wiki/Paul_Gleirscher",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Chur+Graub%C3%BCnden+history&srnamespace=0&srlimit=20&format=json&sroffset=20&continue=-%7C%7C"
+      "discoveredFrom": "https://de.wikipedia.org/w/api.php?action=query&list=search&srsearch=Chur+Graub%C3%BCnden+history&srnamespace=0&srlimit=20&format=json&sroffset=20&continue=-%7C%7C",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T00:58:12.073Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-2d161dc13757953e",
@@ -73661,7 +73665,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:58:01.171Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:58:12.073Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
