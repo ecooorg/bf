@@ -3863,6 +3863,18 @@
       "lastCheckedAt": "2026-12-02T02:00:13.174Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-59b42b4b3ba091a9",
+      "localityId": "passugg",
+      "name": "Entomologische Gesellschaft Basel 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:editor=Entomologische%20Gesellschaft%20Basel",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:01:09.571Z",
+      "lastCheckedAt": "2026-12-02T02:01:09.571Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
