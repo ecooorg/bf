@@ -3947,6 +3947,18 @@
       "lastCheckedAt": "2026-12-02T03:25:02.983Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9d31b8d4676dc25c",
+      "localityId": "chur",
+      "name": "Neu in Chur",
+      "canonicalUrl": "https://www.chur.ch/index.php/neuinchur",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T03:25:57.276Z",
+      "lastCheckedAt": "2026-12-02T03:25:57.276Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
