@@ -1703,6 +1703,18 @@
       "lastCheckedAt": "2026-12-02T00:07:32.976Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cac25438d2c96cf8",
+      "localityId": "chur",
+      "name": "Departemente",
+      "canonicalUrl": "https://www.chur.ch/index.php/departemente",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:09:00.775Z",
+      "lastCheckedAt": "2026-12-02T00:09:00.775Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
