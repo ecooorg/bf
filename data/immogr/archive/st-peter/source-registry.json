@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-02T17:22:17.966Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d402fd08297d0f15",
+      "localityId": "st-peter",
+      "name": "Internet Archive record for St. Peter: WIA News 2025-07-06",
+      "canonicalUrl": "https://archive.org/details/wia-news_2025-07-06",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T18:15:26.283Z",
+      "lastCheckedAt": "2026-12-02T18:15:26.283Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
