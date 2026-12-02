@@ -1,5 +1,16 @@
 # BiForge — Changelog
 
+## 2026-12-02 — P132.34 — distinguish extracted-text hashes from source-file hashes
+
+### Change record
+
+Use only the extracted-text SHA-256 as the unchanged-document checkpoint key; manual PDF source-file checksums must not cause the same extracted text to be parsed on every cycle.
+
+### Technical record
+
+- **CHANGE:** Removed the source-binary checksum fallback from extraction checkpoint comparison; regression test asserts the text-hash field only.
+- **VERIFY:** CI and Render deployment remain NOT_RUN.
+
 ## 2026-12-02 — P132.33 — persist ImmoGR processing cursor across restarts
 
 ### Change record

@@ -543,6 +543,7 @@ test('P132.32 unchanged archive documents are not re-parsed and saved cards load
  const cards=collector.indexOf("const storedProperties=parseJsonl(await readExistingBlobFromTree(entries,base+'/properties.jsonl')");
  const docs=collector.indexOf("const storedDocs=parseJsonl(await readExistingBlobFromTree(entries,base+'/documents.jsonl')");
  assert.ok(cards>=0&&docs>cards);
+ assert.match(collector,/knownTextSha=String\(doc\.textSha256\|\|''\)/);
  assert.match(collector,/priorExtraction\?\.parserVersion===PROPERTY_EXTRACTION_PARSER_VERSION/);
  assert.match(collector,/documentExtraction:documentExtractionState/);
  assert.match(collector,/skippedUnchangedDocuments/);

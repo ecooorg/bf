@@ -822,7 +822,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
     for(const doc of allDocs){
       if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds|owner_supplied_public_exports/.test(String(doc.sourceFamily||'')))continue;
       const documentId=String(doc.documentId||doc.sourceId||'');
-      const knownTextSha=String(doc.textSha256||doc.sha256||'');
+      const knownTextSha=String(doc.textSha256||'');
       const priorExtraction=documentExtractionState[documentId];
       if(priorExtraction?.parserVersion===PROPERTY_EXTRACTION_PARSER_VERSION&&knownTextSha&&priorExtraction.textSha256===knownTextSha){skippedUnchangedDocuments++;continue;}
       let text=String(doc.extractedText||extractedTextByDocumentId.get(documentId)||'');
