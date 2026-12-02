@@ -11224,11 +11224,17 @@
       "title": "SwissCollections record for Lenzerheide: Lenzerheide : mit Wandervorschlägen / Winterwege Kartographie und Druck: Orell Füssli Kartographie AG, Zürich [2013] 1 Karte 1:25 000 ; E 9°27'-E 9°41'/N 46°51'-N 46°39' Zürich, ZB, Kartensammlung , 16 Jh 49: 59",
       "url": "https://swisscollections.ch/Record/991088004429705501?sid=268725123",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Lenzerheide%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-4cf16e76add82b3b",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:08:05.961Z",
+      "finalUrl": "https://swisscollections.ch/Record/991088004429705501?sid=268725123",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:08:05.961Z"
     },
     {
       "recordId": "src-3db85f917904f451",
@@ -11269,8 +11275,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "laax",
-  "lastCollectionAt": "2026-12-02T17:08:01.566Z",
+  "collectionCursorLocality": "lenzerheide",
+  "lastCollectionAt": "2026-12-02T17:08:05.961Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
