@@ -4895,6 +4895,18 @@
       "lastCheckedAt": "2026-12-02T05:56:36.507Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c7d297076c83ee51",
+      "localityId": "chur",
+      "name": "Zeige 6 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:journal=neb-001&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:57:36.309Z",
+      "lastCheckedAt": "2026-12-02T05:57:36.309Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
