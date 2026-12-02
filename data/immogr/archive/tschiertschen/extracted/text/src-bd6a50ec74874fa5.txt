@@ -1,0 +1,172 @@
+Karte vom Canton Basel 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Karte vom Canton Basel 
+
+ Karte vom Canton Basel
+
+ Müller, Albrecht 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Karte vom Canton Basel / entworfen von Andreas Kündig im Verlag von C. Detloff in Basel ; geologisch aufgenommen u. dargestellt von Albr. Müller in Basel 1862 - Winterthur , 1862 
+
+ 1 Karte auf 4 Bl. : mehrfarbig ; 67 x 77 cm auf Bl. 41 x 51 cm 
+
+ Zürich, ZB, Kartensammlung , 5 Jc 16: 1 ( Zu 1 Karte zusammenmontiert )
+
+ Zürich, ZB, Kartensammlung , 3 Jc 16:1 
+
+ LEADER 
+ 00000nem a2200000uc 4500 
+
+ 001 
+ 991088616229705501 
+
+ 005 
+ 20260706173818.0 
+
+ 007 
+ aj#||||| 
+
+ 007 
+ cr#||||||||||| 
+
+ 008 
+ 900125s1862 sz | | ger|d 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.3931/e-rara-20792 
+ |2  doi 
+
+ 024 
+ 7 
+
+ |a  10.3931/e-rara-34602 
+ |2  doi 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  50000 
+ |d  E0073100 
+ |e  E0080100 
+ |f  N0473600 
+ |g  N0471800 
+
+ 035 
+
+ |a  (swissbib)131509861-41slsp_network 
+
+ 035 
+
+ |a  131509861 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)000526485EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991088616229705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990005264850205508 
+ |9  (41SLSP_UZB)990005264850205508 
+
+ 040 
+
+ |a  ETH-BIB 
+ |b  ger 
+ |e  ETHICS-ISBD 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Müller, Albrecht 
+ |d  1819-1890 
+ |0  (DE-588)11756995X 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Karte vom Canton Basel 
+ |c  entworfen von Andreas Kündig im Verlag von C. Detloff in Basel ; geologisch aufgenommen u. dargestellt von Albr. Müller in Basel 1862 
+
+ 246 
+ 1 
+ 4 
+
+ |a  Geologische Karte des Basler Jura 
+
+ 255 
+
+ |a  1:50 000 

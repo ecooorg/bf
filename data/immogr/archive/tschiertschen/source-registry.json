@@ -4207,6 +4207,18 @@
       "lastCheckedAt": "2026-12-02T01:19:35.681Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bd6a50ec74874fa5",
+      "localityId": "tschiertschen",
+      "name": "[No. 1] : Karte vom Canton Basel / entworfen von Andreas Kündig im Verlag von C. Detloff in Basel ;...",
+      "canonicalUrl": "https://swisscollections.ch/Record/991088616229705501/HierarchyTree?recordID=991088616229705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:20:17.771Z",
+      "lastCheckedAt": "2026-12-02T01:20:17.771Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
