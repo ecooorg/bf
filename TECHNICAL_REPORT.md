@@ -1,19 +1,1460 @@
 # BiForge — технический отчёт
 
-Техническая история проекта, восстановленная из действующего отчёта и распакованного архива `docs/LOG/`. Идентификаторы и хронологический порядок согласованы с `CHANGELOG.md`. Сохранены технические детали, результаты проверок, ограничения и непроверенные состояния. Повторяющиеся копии объединены; приблизительные даты помечены.
+Техническая история проекта, восстановленная из действующего отчёта и распакованного архива `docs/LOG/`. Идентификаторы и хронологический порядок согласованы с `CHANGELOG.md`. Сохранены технические детали, результаты проверок, ограничения и непроверенные состояния. Для работ без отдельной технической записи восстановлена краткая сводка из `CHANGELOG.md` и это явно отмечено. Приблизительные даты помечены.
 
-## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.10 — Checks (local)
+## 2026-10-10 (ориентировочно; день восстановлен по версии) — P19 — Unreleased
 
-- **NOT_RUN:** # CURRENT EVIDENCE NOTE — P121.0.10 AGENTS hard gates, 2026-10-30 > Additive. Prior notes retained.
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- P19: BX-21.b. `model_patch` executor (gated by CODE_EXECUTOR=model_patch): structured patch schema, validateModelPatch (protected paths, size, allowed_paths), createModelPatchExecutor; ADR-10 remains interim. Repository: ARCHIVE/ (historical SPECs and reports) and CONCEPTS/ (future drafts); AGENTS.md and START_HERE updated. Packer: `scripts/pack-simple.mjs` replaces the previous patch:pack path (timeout-safe, no hanging children). Simple Mode unchanged.
+- 
+- P18: BX-21.a. CodeExecutor interface and the `manual` executor (`server/codeExecutor.ts`, `server/codeTaskService.ts`, migration 010: `code_tasks`). A human starts a run with a Task Package, takes `PACKAGE.md` (artifact, no secrets, deterministic) to any tool and returns a PR, a branch or a unified diff; results are validated (10 files / 400 lines, `allowed_paths`, protected paths, text only, no modes, symlinks or renames) and a refused result is `BLOCKED` with violation codes. Diff upload is applied through the Git Data API as one commit on `biforge/<task_id>` plus a PR, only with `GITHUB_DIFF_UPLOAD=true`; no merge, no `main`. PR found by webhook or `refresh`. `max_code_tasks` is checked at start; `model_patch` is unavailable until P19. Seven routes under `/api/projects/:projectId/tasks/:taskId/code`, human session only. Simple Mode unchanged.
+- P13b (build process): the ZIP is created and validated before long-running tests; independent stages use timeouts, forced process-group termination, and streaming logs; report `PARTIAL` for errors, timeouts, blockers, and checks that did not start. Critical preflight still blocks delivery. Agent stop rules, report and CI clarified; test and PostgreSQL time limits added.
+- 
+- Process (documents only): TZ 16.3.2 and 16.4.4, patches P13a and P13b in the plan, Navigator / AI Assistant terms and AGENTS.md section 3.1, `docs/NEXT.md`. No program code changed.
+- 
+- P13a: BX-28. Process automation (TZ 16.3.2): `npm run patch:pack` builds the cumulative archive (changed and new files, no manifest) and a report with only the commands actually run; the preflight refuses a manifest, nested or new top-level folders, possible secrets and changes to `tests/acceptance/**`; `ci.yml` writes a one-line CI result and the first failed test (job summary and annotation). Scripts `patch-tools.mjs`, `patch-pack.mjs`, `ci-summary.mjs`. No product code changed; Simple Mode unchanged.
+- P14: BX-17.b. Full Artifact Registry: any file as an artifact (unknown format = binary), type from content, manifest per version (migration 008, older versions backfilled), tamper and missing-object detection on every read, limits (5 MB, 200 versions, 1000 artifacts, file name), executables flagged and never run, inspect, preview (text), diff, ZIP name listing without unpacking, project manifest export; ADR-05, ADR-08; `check:docs` now requires `server/`, `tests/` and `test:*` scripts in `docs/REPO_MAP.md`. No routes, no UI; Simple Mode unchanged.
+- P13: BX-16 (domain part). Budgets on project/task/run (calls, tokens, units, wall clock, attempts, code tasks) checked before every model call, over budget -> Task BLOCKED(budget) plus one approval request, only a human raises a budget; Task Graph v1 (validator: no cycles, known dependencies, at most 12 tasks, total within the project limit; static template; a plan runs only after human approval); `approvals` table, modes supervised/manual (no autonomous); at most 2 Runs per project. Migration 007; `server/planMachine.ts`, `server/planService.ts`. No routes, no UI, worker not started from server.ts; Simple Mode unchanged.
+- P12: BX-15.b. Job queue and worker (server/queueMachine.ts, server/queueService.ts, server/worker.ts, migration 006: jobs): FOR UPDATE SKIP LOCKED claim, lease and heartbeat, expired lease -> Run ABANDONED and Task BLOCKED(recovery), recovery pass on worker start, a lost worker never becomes PASS; enqueueTask creates the job and finishRun closes it. Worker is not started from server.ts; Simple Mode and S1 untouched.
+- P11: BX-15.a. Task/Run state machine (server/taskMachine.ts, server/taskService.ts, migration 005: tasks, runs, task_events): strict transitions, optimistic versions, an event per transition, idempotent createTask/enqueueTask by key and input fingerprint, PASS only with recorded validation and evidence, a lost or failed run never becomes PASS (ABANDONED -> BLOCKED(recovery)), changed input invalidates PASS. No routes or UI; Simple Mode and S1 untouched.
+- P10: BX-14. Golden-eval: 18 RU/EN tasks (10 analysis, 8 verify with injected defects and clean controls), deterministic scoring, runner on fake adapters, Markdown report docs/GOLDEN-EVAL-REPORT.md (quality, units, shadow cost, provisional quality_class suggestions), ADR-04 draft (cross_model decision belongs to the owner; report is a hypothesis). Simple Mode and Router untouched.
+- P09: BX-13.b. Fallback matrix rows implemented and tested (deadline-aware retry, cooldown until reset via retryAfterMs, provider disable with audit event and 6 h expiry, category system, escalate human), model_health table and hydration, quota windows restored from the ledger, daily cap per project with 80 %/100 % levels. Simple Mode untouched.
+- P08: BX-13.a. Router v1 (`server/router.ts`): candidate order by quality class, cost tier (`self_hosted` < `free` < `paid`) and registry order; paid models only with explicit approval; sensitivity filter (`high` admits only `paid`/`self_hosted` data policies); context, input-budget and quota-window checks (rpm/tpm/rpd/tpd) before the call; output capped by the model limit; per-run budget in units (30 by default) checked before every call, `blocked` instead of overspending. New `server/budget.ts` (units formula `units-v1`, quota tracker, shadow cost), `server/routeDecisions.ts`, migration `003_route_decisions.sql` (`route_decisions`, `usage_ledger.units`); ledger rows carry `route_decision_id`, units and shadow cost. Registry: `costTier`, `limits`, `pricing`, `self_hosted` data policy. `tests/p08-acceptance.test.mjs` (owner-approved, protected) added to `check`. ADR-07 accepted. Simple Mode untouched.
+- P07: BX-12.a. `server/openaiCompatAdapter.ts` (universal Chat Completions adapter), Groq in the registry (`openai/gpt-oss-120b` active, two others disabled; Free-plan limits and budgets recorded), `groq` in `connectors.yaml` and `verify:connections` (Bearer auth, JSON content check), manual workflow `verify-groq.yml`. `verify:connections --only groq` returned OK on 10 October 2026.
+- TZ: Appendix G (monitoring of free and limited provider capacity; planned after G2 as reserve patches P15a/P15b, steps BX-27.a/b), ADR-11, risk R-21, pointer in 7.5. Documentation only.
+- P06: BX-09.a part 2 and BX-09.b (slice S1, TZ 18.0). `server/contextBuilder.ts` (instruction + State slice by relevance within a token limit + decisions and requirements always + referenced artifacts + task; unverified and rejected items excluded; chat history only with a recorded reason; tokens measured per block); `server/analysisService.ts` (passport must be confirmed -> Router-min -> patch pipeline as `proposed` -> `analysis.md` artifact -> ledger rows with `run_id`; human confirm/reject; decisions human only); routes `POST /api/projects/:id/analyze`, `/items/review`, `/decisions`, `GET .../artifacts`, `.../artifacts/:artifactId`, `.../ledger`; Project Mode panel (task, proposed items with Confirm/Reject, decision form, artifacts, model calls with tokens). Simple Mode untouched. UI and code name "Bifurcation Engine" replaced with "BiForge" everywhere. Tests `context-builder.test.mjs`, `analysis-live.test.mjs`.
+- P05: BX-09.a part 1. `server/statePipeline.ts` (State items schema, patch pipeline schema -> policy -> apply, atomic; model items always `proposed`; decisions human only; fact without `ref` is `unverified`; one rule-based confirmation: artifact ref + quote; deterministic compaction that never touches decisions, requirements and open high risks); `server/stateService.ts` (applies a patch or compaction as a new State version with audit events); `updateProjectState` refuses `actor: agent` without the pipeline; State with invalid `items` is refused. Not wired to any route or to Simple Mode. Tests `state-pipeline.test.mjs`, `state-pipeline-live.test.mjs`.
+- P04: BX-17.a and BX-10.b. Migration `002_artifacts_ledger.sql` (`artifacts`, `usage_ledger`, `connection_checks`); `server/artifactRepository.ts` (text artifacts, versions, SHA-256, same content is not duplicated, hash checked on read); `server/ledger.ts` and an `onCall` hook in Router-min (every call is reported); `connectors.yaml` in manifest format v1 (gemini, postgres); `npm run verify:connections` (`scripts/verify-connections.mjs`); `docs/CONNECTIONS.md` rewritten (rules R1-R7, A-01/A-02 console checks); tests `connections.test.mjs`, `artifacts-live.test.mjs`. Simple Mode untouched.
+- P03: BX-10.a part 2 and BX-11. Added `server/geminiAdapter.ts`, `server/fakeProvider.ts`, `server/router.ts` (Router-min, fallback by TZ 7.4), `tests/conformance.test.mjs`, `docs/ADR-02-gemini-adapter.md`. `generate()` and Simple Mode untouched (not switched).
+- P02: BX-10.a part 1 (no switching). Added `server/adapter.ts` (provider error classes, fallback matrix as data, `ProviderAdapter` contract, normalized response schema) and `server/modelRegistry.ts` (registry schema, Gemini seed, capability and 90-day checks); `tests/model-layer.test.mjs`. `generate()` and Simple Mode untouched; the registry is not stored in the database yet.
+- P00: documentation only. Added `docs/START_HERE.md`, `docs/REPO_MAP.md`, `docs/CURRENT_STATE.md`, `docs/PATCH_TEMPLATE.md`, `docs/BX-07-REPORT.md`; one specification name `docs/BiForge_TZ_v3.md`; TZ status approved, section "How to read" and 16.3.1 (actual process); `AGENTS.md` aligned with the real process; `scripts/check-docs.mjs` also checks backticked paths; environment variables documented; removed root clutter files and `BIFORGE-STATE.json`.
+- P00b: deleted historical step specs, reports and audits (BX-01…BX-05, BF-01, QA diagnostic of 9 October 2026, `AUDIT_REPORT_RU.md`); references updated.
+- Patch A: `/health`, `/ready`, `/api/health` return `commit` (RAILWAY_GIT_COMMIT_SHA).
+- Patch B: TZ updated (language rule 6.1.1, step rules in 16.3, BX-07 narrowed); CHANGELOG.md added.
+- BX-07.a: `updateProjectState` requires a non-empty `sourceRef`; `project.created` event records `source_ref`; live test checks provenance on versions and events.
+- BX-07.b: live test that Project State and history survive a service restart and the version counter continues.
+- BX-07.c (part 1): `/project` UI (src/ProjectMode.tsx) is English; test text updated. Simple Mode (src/ui.ts, src/App.tsx) is still Russian — next part.
+- BX-07.c: UI is English only (TZ 6.1.1). Removed the Russian UI dictionary and DOM translation from `src/ui.ts` (`installUiLanguage` is now a no-op), Russian variants of error/status messages (`src/errors.ts`, `attachments.ts`, `ConversationFiles.tsx`, `App.tsx`, `libraryExport.ts`), and the Russian model-unavailable fallback reply (`server.ts`). Kept on purpose: Russian number words and keyword lists (recognition logic), crisis phrases, transliteration table, language detection, and Russian test inputs. Generated document labels still follow the dialogue language.
+- TZ: section 16.4 reworked into a patch-based delivery plan (P01-P25); UI shows only 'BiForge' (6.1.1 rule 4); 16.3 rule 6 and 16.5 updated.
 
-## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.13 — Browser black-screen diagnostics
+## 2026-10-11 (ориентировочно; день восстановлен по версии) — P13B — 1.6.0 — cumulative P13b + P15 patch
 
-- **NOT_RUN:** . The patch does not claim the black screen is fixed.
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Wired Task Graph plan/approval/task routes and Project Mode controls.
+- Started queue worker in configured Project Mode and connected task model calls to pre-call budget guards, Run-linked ledger, and Artifact Registry.
+- Added P15 static acceptance checks and truthful report/ADR-10 pending record.
+- Live G2/E-01 remain unverified; no `model_patch` execution or deployment approval is implied.
 
-## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.21 — Verification
+## 2026-10-12 — P15A — 2026-10-12
 
-- **NOT_RUN:** . - Do not report Neon initialized until the workflow finishes green and the app successfully creates/reads a project. --- # CURRENT EVIDENCE NOTE — P121.0.21 legacy Architect result-shape crash guard, 2026-10-30 - Source evidence: `publicJob()` in `server/appBuilderAdapter.ts` returns… Removed fabricated `codeTask`…
-- **BLOCKED:** . Report generation and artifact upload use `always()` so failures still produce the single report. - Local checks: workflow contract tests 2/2 PASS; Node syntax checks PASS; YAML parse PASS; version metadata check PASS; synthetic dependency-failure run produced one report with dependent checks…
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **P15a (BX-27.a):** provider connection and quota monitoring (Appendix G S1–S2). Migration `014_provider_snapshots`, pure evaluators, CLI `monitor:connections`, weekly GitHub Actions workflow, ADR-11.
+- Instruction track **PI-01 / PI-02 / PI-03final** recorded as complete in CURRENT_STATE.
+- Security foundation for P23: `docs/THREAT_MODEL.md`, `docs/RIGHTS_REVIEW.md`, injection corpus fixtures, `server/redact.ts` + tests.
+- 
+- # Changelog
+- PI-01: Simple Mode conversation prompt gets the uncertainty contract (TZ-INSTRUCTIONS-01 P1): best available result of a marked kind instead of a repeated limitation, no invented numbers, no claimed search. No schema or post-processing change; test `tests/pi01.test.mjs`. Product version label `PI-01`.
+- P22: BX-23 Repair Loop — classify failure, at most two repair packages, stop on limit / identical diff / identical error / no progress / budget with a diagnostic artifact; one flaky CI restart. Product version 22.
+- P21: BX-22.b pilot — structured reviewer findings on DELIVERED code tasks; human decision accept/repair/reject; review gate evidence; product version 21.
+- 
+- Format: newest first. Behavior changes must update tests and this file in the same step (TZ 16.3).
+- 
+- P20b: Task PASS blocked unless gates Release Candidate is PASS/WAIVED when a code head exists; `POST .../gates/:gate/approve` for requirements/spec/review.
+- P20: brief_writer package drafts; human package approval; Test Integrity package baseline; optional commit of approved package to `biforge/<task_id>` (writes gated). Product version 20.
+
+## 2026-10-12 (ориентировочно; день восстановлен по версии) — P16 — GitHub integration foundation
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added least-privilege GitHub App connection verification and signed webhook ingress for `pull_request` / `check_run` events. Event processing and Code Delivery remain disabled pending owner decisions.
+- 
+- Model pool: removed deprecated aliases gemini-3.7-flash and gemini-3.5-flash (routed by Google to 3.8 / 3.6). A quota error from one model no longer aborts the whole request: the model is parked for 30 min (`llm_quota` log) and the next one is tried; `GEMINI_QUOTA` is returned only when every model is out of quota. Defaults: LLM_CALL_TIMEOUT_MS 25000, LLM_TOTAL_DEADLINE_MS 70000.
+- 
+- Documents (12 October 2026): TZ section 16.7 added (step-by-step plan to G4: stages A-F, owner and agent roles, PASS criteria, branch on E-01, recommended Railway Variables, after-G4 work); 16.4.1 and 16.4.2.a brought to the actual state (P01-P24 done); `docs/NEXT.md`, `docs/CURRENT_STATE.md`, `docs/START_HERE.md`, `AGENTS.md`, `DEPLOY_RAILWAY.md`, `docs/REPO_MAP.md` updated. No program code changed.
+
+## 2026-10-12 (ориентировочно; день восстановлен по версии) — P17 — Gate Engine and CI evidence (BX-20)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Gate Engine (`server/gateEngine.ts`, `server/gateService.ts`, migration 009: `gate_evidence`, `gate_waivers`, `task_heads`). PASS only from registered evidence bound to the head commit; model statements rejected; evidence of another commit or invalidated evidence is ignored; a new head SHA invalidates earlier evidence; changes under `tests/acceptance/**` are FAIL, an unreadable diff is BLOCKED; WAIVED only by a human with a reason, audited; Release Candidate is derived and has a manifest.
+- `/api/webhooks/github` now registers evidence for `check_run` and `pull_request` events of `biforge/<task_id>` branches (typed fields only, idempotent); invalid signatures still 401. Routes `GET /api/projects/:projectId/tasks/:taskId/gates` and `POST .../gates/:gate/waive`.
+- P16 completion: read of PRs, PR files and check runs; Task Package commit helper limited to `biforge/<task_id>` and Task Package paths, off unless writes are enabled, no merge operation.
+- Fix: `connectors.yaml` github block (literal `\n`) and `github` row in `docs/CONNECTIONS.md`; `docs/CURRENT_STATE.md` rebuilt (the archive copy held a script); `docs/REPO_MAP.md` rows separated.
+
+## 2026-10-12 — P23 — 2026-10-12
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **P23 (BX-24):** security evidence — formal threat model, injection corpus CI assertions, redaction, rights review, audit completeness (login fail, project delete, settings change).
+- Product version **23**.
+
+## 2026-10-12 — P24 — 2026-10-12
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **P24 (BX-25):** authenticated `/ops` and `/api/ops` metrics, `ops:backup-check`, ADR-09 (RPO/RTO), OPS_ROLLBACK procedure.
+
+## 2026-10-14 (ориентировочно; день восстановлен по версии) — P26 — Docs — agent queue snapshot
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `docs/CURRENT_STATE.md` rewritten: done / partial / open gates for the next AI Assistant.
+- `docs/NEXT.md`: **Unified queue** table (G4 + P26 in one order).
+- `docs/START_HERE.md`, `AGENTS.md`: pointers to snapshot and queue; do not re-do closed P26a/P26b core.
+
+## 2026-10-14 (ориентировочно; день восстановлен по версии) — P26A — .2 — tar/folder ingest and workspace storage/context
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added POSIX tar + gzip-tar reader (PAX/GNU long names), folder-ingest helper, IndexedDB store, privacy-gated WORKSPACE context, safe file reads/search and bounded model follow-up contract.
+- Added `test:p26a2` to `npm run check`.
+- AC-04 Simple/Expert UI + fake-Gemini end-to-end remains NOT_RUN; this slice provides the core helpers but does not yet wire them into the chat UI.
+
+## 2026-10-14 (ориентировочно; день восстановлен по версии) — P26B — Workspace ChangeSet and export
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- changeset.ts / exportZip.ts / diff.ts; test:p26b; docs P26b-SPEC/REPORT.
+
+## 2026-10-14 (ориентировочно; день восстановлен по версии) — P27 — Docs — agent patches from P27
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **Next agent patch** pointer in `docs/CURRENT_STATE.md` (current: **P27**).
+- `docs/P27-SPEC.md`: Simple Mode workspace attach UI (~½ session scope).
+- `docs/NEXT.md`: schedule **P27–P34+**; owner `RM-*` separated from agent patches.
+- `docs/START_HERE.md`, `AGENTS.md`: “next patch” = pointer + SPEC only.
+- Supersedes unfinished naming P26a.2 UI / P26b-UI (work moves to P27–P29).
+
+## 2026-10-15 (ориентировочно; день восстановлен по версии) — P34 — Universal Workspace MVP
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- WorkspacePanel is available in the shared Simple/Expert application surface and supports individual/multiple files in addition to archives and folders.
+- After explicit privacy acknowledgement, bounded readable text and safe metadata are attached to agent requests; secret-flagged files are excluded. Unsupported binary formats remain preserved but are not claimed to be decoded.
+- Fixed Workspace persistence to accept content-addressed SHA-256 blobs produced by ingest; added P34 ingest/persistence/byte-integrity tests.
+- Automated checks were NOT RUN: dependency installation timed out in the patch environment. CI must run `npm run test:p27`, `npm run test:p34`, `npm run check`, and `npm run build`.
+- 
+- # Changelog
+
+## 2026-10-15 (ориентировочно; день восстановлен по версии) — P35 — Universal File Analysis
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Shared `FileContentExtractor` (`src/workspace/extract.ts`): PDF via `unpdf`, DOCX/XLSX/PPTX via `jszip`+XML, CSV/TSV/JSON/text via pure JS. No new npm dependencies.
+- Office zip packages classified as `office` by extension. `readWorkspaceFile` / WorkspacePanel attachments use extracted text with DATA markers (D-07); images and undecodable binaries stay metadata-only.
+- Secrets remain excluded without explicit approval; original blobs are never mutated.
+- `npm run test:p35`; product version 35.
+
+## 2026-10-15 (ориентировочно; день восстановлен по версии) — P36 — Workspace ChangeSet UI
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Human confirmation card for agent ChangeSet: unified diff, Apply / Reject / Rollback.
+- Version never advances until Apply; validate re-checks baseSha256; rollback commits a new version.
+- `parseChangeSetFromText` extracts ChangeSet from agent JSON fences; App surfaces it to WorkspacePanel.
+- Docs: parallel TZ rules + “later green CI closes earlier gates” in `docs/BiForge_TZ_P26.md` §15.
+- `npm run test:p36`; product version 36.
+
+## 2026-10-15 (ориентировочно; день восстановлен по версии) — P37 — Unified Workspace attach
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- One primary **Attach** button: a single zip/tar is unpacked into the workspace tree; other files are stored as entries. Optional Folder on desktop.
+- Composer drag-and-drop / `be:attach-files` routes into the same workspace (agent-visible place after privacy ack).
+- Clearer status copy: file count and “say what to do in your message”.
+- Product version 37. Export remains the next planned capability (P38 in the file-work plan).
+
+## 2026-10-15 (ориентировочно; день восстановлен по версии) — P38 — Workspace export UI
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Workspace card: Download all (.zip), Changes only, Text diff (when version ≥ 2).
+- Uses existing `exportWorkspace` (byte-identical full export).
+- `test:p38`; product version 39.
+
+## 2026-10-15 (ориентировочно; день восстановлен по версии) — P40 — Mandatory patch delivery contract
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Documented `bf-PNN.zip` as the required primary artifact; `.patch`/`.diff` cannot substitute for the ZIP.
+- Required independent archive read-back/content verification and explicit `DELIVERY BLOCKED` when a verified ZIP cannot be produced.
+- `patch:pack` now defaults to `bf-PNN.zip`; added a regression guard for the contract. Process-only; product behavior/version unchanged.
+- 
+- # P39 — file-work security
+- 
+- TAR ingestion now keeps the first occurrence of an exact duplicate path and reports later duplicates as skipped.
+
+## 2026-10-15 (ориентировочно; день восстановлен по версии) — P41 — UI1 mode start screen
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added explicit Simple, Expert, and Project start cards. Project shows an explicit disabled state when unavailable; selecting a mode is user-driven and does not auto-switch later.
+- Recorded the existing folder-picker-to-menu behavior (`PICK_FOLDER_EVENT`) in the patch journal.
+- Corrected STATUS sequencing to UI1 → QA1 → MANUAL1 and removed the resolved UX1 feedback question.
+
+## 2026-10-15 (ориентировочно; день восстановлен по версии) — P42 — QA1 cross-mode automated checks
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added offline QA1 suite (`tests/qa1.test.mjs`) covering Simple classification and soft-fail, Expert/Project instruction isolation, UI start cards, shared honesty core, triage wiring and integrity of prior mode regressions.
+- Wired `npm run test:qa1` into package scripts; product runtime behaviour unchanged.
+- STATUS next gate advanced to MANUAL1 after offline QA1.
+
+## 2026-10-15 (ориентировочно; день восстановлен по версии) — P43 — RM-C3 close: authorize `model_patch`
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Owner command closed checklist **RM-C3**: `CODE_EXECUTOR=model_patch` authorized after accepted ADR-10 / E-01.
+- Process/docs only: STATUS, OWNER_OPS, DELEGATION, `.env.example` updated; runtime still requires the environment variable.
+- GitHub App write permissions and `GITHUB_DIFF_UPLOAD` remain deferred (ADR-06).
+- Regression: `tests/p43-rm-c3.test.mjs`.
+
+## 2026-10-15 (ориентировочно; день восстановлен по версии) — P44 — CI hotfix for P42/P43
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `docs/REPO_MAP.md`: describe `tests/qa1.test.mjs`, `tests/p43-rm-c3.test.mjs`, `test:qa1`, `test:p43`.
+- `tests/p41-ui1.test.mjs`: keep UI1 → QA1 → MANUAL1 marker order requirements with clearer asserts.
+- `package.json`: `test:qa1` uses `node --import tsx --test` so TypeScript server modules load in CI.
+- `docs/STATUS.md`: restore `**UI1**` marker ahead of `**QA1**` / `**MANUAL1**`.
+
+## 2026-10-15 (ориентировочно; день восстановлен по версии) — P45 — UI1 start screen on prod + ui-check
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Confirmed production bundle lacked `chooseStartMode` / start cards; ship `src/App.tsx` with explicit Simple / Expert / Project start screen after sign-in.
+- More menu: **Change mode** returns to the start screen (clears session selection).
+- `tests/ui-check.mjs`: click Simple on the mode start screen before waiting for `.header-actions` (fixes ui-check red).
+
+## 2026-10-15 (ориентировочно; день восстановлен по версии) — P46 — Return to mode cards from Simple/Expert
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Header **Modes** button (and More → Change mode) clears `biforge-start-mode` and shows the three-card start screen again.
+- Stale `Project` session on `/` no longer skips the start screen.
+- Project workspace «Back» links clear session and go to mode selection (symmetric with chat).
+
+## 2026-10-15 (ориентировочно; день восстановлен по версии) — P47 — Mode controls only in More menu
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Removed top-level **Expert method / Simple chat** and **Modes** header buttons.
+- Mode changes only via **More**: Mode selection (three cards), Switch to Expert/Simple, Project workspace.
+
+## 2026-10-17 (ориентировочно; день восстановлен по версии) — P53 — Project scope «analysis + ZIP», GitHub read-only
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `CODE_EXECUTOR=model_patch` no longer implies GitHub write; `GITHUB_DIFF_UPLOAD=true` is the only write switch.
+- `/api/session` reports capability booleans to a signed-in person; the Project page shows what is available on this server.
+- ADR-06 Amendment 1.
+
+## 2026-10-17 (ориентировочно; день восстановлен по версии) — P54 — Project Delivery tab: gates and manual Code Delivery
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- New tab **Delivery**: hand-off task, package, result, checks, review, decision, repair, close. GitHub stays read-only.
+- New `POST /api/projects/:projectId/code/manual`, `GET /api/projects/:projectId/code`; `expectedBranch` on code tasks.
+
+## 2026-10-18 (ориентировочно; день восстановлен по версии) — P55 — First test round: Drive, Decision brief, More menu
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Google Drive: files from every mode go to BiForge / Simple | Expert | Project; every save or refusal is shown; files attached before Connect are saved after it.
+- Project: Drive buttons (connect, save all, save file, save ZIP).
+- «Decision brief» is readable text in a proper dialog.
+- The More menu is closed by default at every width.
+
+## 2026-10-18 (ориентировочно; день восстановлен по версии) — P56 — Regression guard and test hygiene
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- No product change. All test files now run in CI; a guard test fails when a route, module, control or check disappears.
+- Documents synchronised; spec coverage audit added.
+
+## 2026-10-20 (ориентировочно; день восстановлен по версии) — P57 — Conversation latency, no product version change
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `conversation_timing` log line per turn: time spent before the model, in the main call, in the quality retry and in the verifier.
+- The quality retry is skipped when the turn has already taken longer than `QUALITY_RETRY_MAX_ELAPSED_MS` (default 12000 ms); the first draft is returned. `0` restores the earlier behaviour.
+- The optional Groq verifier waits `EPISTEMIC_TIMEOUT_MS` (default 5000 ms, was 12000 ms); the reply never depends on it.
+- Assistant messages older than the last two messages are cut to `OLDER_ASSISTANT_MAX_CHARS` (default 2500) in the model input; user messages, the latest exchange and the durable state are unchanged. `0` restores the earlier behaviour.
+- New `server/latencyPolicy.ts`; tests in `tests/conversation-turn.test.mjs`.
+
+## 2026-10-21 (ориентировочно; день восстановлен по версии) — P58 — Start-file consolidation, no product change
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `AGENTS.md` is now the only start file: a STATE zone rewritten by every patch, the map, run commands and the frozen RULES.
+- Merged into it and removed: `docs/START_HERE.md`, `docs/STATUS.md`, `docs/DEPLOY.md` (moved to `docs/08` §8.10), `docs/README.md`, root `README.md`.
+- Removed unreferenced files: `APPLY.sh`, `docs/AUDIT_EVIDENCE.json`, `docs/ROUTE-CATALOG.csv` (71 of 74 line numbers were already wrong; routes are guarded by `tests/feature-manifest.json`).
+- `scripts/check-docs.mjs` checks paths in `AGENTS.md` only; `tests/security.test.mjs` reads `AGENTS.md` instead of the removed status file.
+- Product version unchanged.
+
+## 2026-10-21 (ориентировочно; день восстановлен по версии) — P59 — Expert screen: one history, one step list, one files block
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Expert: the conversation that existed before the method steps is one collapsed line («Earlier conversation» + the first question). Only messages written after that appear in the open dialogue at the bottom; the question and the answer are no longer shown three times.
+- One files block (Attach files, Download / save reply) instead of two; the full-review save option moved into it. The mode banner and the attach hint are hidden in Expert.
+- One step list: five loops, the detailed steps of the current loop open inside it. Wide screens: left column. Narrow screens (900 px and below): one line at the bottom with five segments and the current step; tapping a reachable segment goes back to that loop.
+- New `src/ExpertNav.tsx`, `src/expertNav.ts`, `src/expertHistory.ts`; tests in `tests/core.test.mjs`. Server, API and data unchanged.
+- Test change: `tests/core.test.mjs` (package C static checks) used to require the number 360 in `src/App.tsx`, which was the length cap of the removed answer preview. It now requires `expert-history`.
+
+## 2026-10-21 (ориентировочно; день восстановлен по версии) — P60 — Interface-copy rules
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `src/uiTerms.ts`: one vocabulary for the five loops (Understand, Explore, Challenge, Check, Learn). The Expert navigation now shows these names instead of the internal ids (EXPAND, ATTACK, VERIFY), matching the formula text.
+- `scripts/lint-copy.mjs`: besides the legacy phrases it now fails visible text that contains internal jargon (kill criteria, locked card, fingerprint, waive, hand-off, gates, scaffold, passport, developer data, raw JSON, model_patch) or is longer than 24 words. Existing violations are recorded per file as allowances that may only go down; P61–P63 remove them.
+- `AGENTS.md` RULES: new §9 "Screens and interface text" (title and one action, hints up to 12 words, no internals, one name per thing, no control without a job, never point at what is not on screen, visible fields, check at 1200 and 390 px). Old §9 is now §10.
+- Tests in `tests/core.test.mjs`: vocabulary equals the formula text and the navigation; the copy lint passes plain text and fails jargon, long text and legacy phrases.
+- No screen layout change besides the loop names in the Expert navigation.
+
+## 2026-10-22 (ориентировочно; день восстановлен по версии) — P61 — Expert screens
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Every step has a title and a one-line hint at the top (`STEP_TITLE` in `src/uiTerms.ts`). The unused `ExpertStageIntro` component and its long texts are removed.
+- Content starts at the top: the page no longer centres vertically (`margin:auto` on the content in a tall grid row). Step cards, history and dialogue share one width.
+- Input fields that had no style (Decide, Synthesis, Learn and others) now look like fields: `AutoTextarea` gets the `auto-input` class unless a class is passed.
+- Quick check: result shown only after something is ticked; five statements with the same meaning («Tick what applies»); Attach / Download no longer shown there.
+- Download / save reply is hidden when there is nothing to save (empty Your story). Under a disabled Continue a short reason is shown (Test, Decide).
+- Sidebar footer («Understand → Explore → …», «Your decision: not yet») removed: it repeated the list above.
+- Texts shortened and jargon removed (kill criteria, locked card, "two-way door", "Section 11", hand-off). Copy-lint allowance for `App.tsx` lowered from 21 to 4; `ConversationFiles.tsx` removed from the list. The lint no longer counts code fragments as text.
+- Test: `STEP_TITLE` covers every step; hints are at most 12 words.
+
+## 2026-10-22 (ориентировочно; день восстановлен по версии) — P62 — Project interface cleanup
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Simplified the Project start screen and removed repeated scope copy.
+- Show workspace file controls only after a project or builder path is active.
+- Keep the project list available while a project is open; provide a clear return to all projects and hide the create form in the open-project view.
+- Renamed the developer-data entry to “Advanced” and shortened the budget labels.
+- Lowered `scripts/lint-copy.mjs` allowances for Project Mode copy that no longer violates the rules.
+- Validation: `npm run lint:copy` and `npm run check:docs` passed. `npm run check` was BLOCKED at typecheck because `vite/client` type definitions were unavailable. `npm ci` timed out; build and browser acceptance were not run.
+
+## 2026-10-22 (ориентировочно; день восстановлен по версии) — P63 — Simple empty screen, mobile header and guide
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Simple empty state now has one primary action; optional file controls are disclosed separately and no longer refer to a missing message box.
+- Mobile header keeps short navigation labels visible and adds accessible names to icon actions.
+- Shortened the User Guide consistently in the in-app view and its new-tab view, covering Simple, Expert and Project.
+- Lowered `scripts/lint-copy.mjs` allowances for the cleaned Project and guide copy; no allowance was increased.
+- Validation: `npm run lint:copy` and `npm run check:docs` passed. `npm run typecheck` was BLOCKED by missing `vite/client` types; `npm run test:core` was BLOCKED because `tsx` was absent. Browser checks and production build were not run.
+
+## 2026-10-22 (ориентировочно; день восстановлен по версии) — P64 — Restore Project scope copy and remove administrator wording
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Restored the P53 Project scope sentence inside the existing collapsed capability details; shortened it to stay within the interface-copy limit.
+- Removed “administrator” from user-facing unavailable-state and guide copy.
+- Reduced the `projectCapabilities.ts` long-copy allowance from one to zero.
+- Validation: `npm run lint:copy` PASS; `npm run check:docs` PASS. `npm run test:project` BLOCKED because the supplied `node_modules/tsx` package is empty. Full CI/browser acceptance not confirmed.
+
+## 2026-10-22 (ориентировочно; день восстановлен по версии) — P65 — Header tap targets ≥44px on mobile/tablet
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Raised header action `min-height` from 38px to 44px under `@media (max-width: 900px)` so Mode, Drive, History and More meet the 44px tap-area rule in `tests/ui-check.mjs`.
+- Fixes CI `test:ui` failures at 360, 414 and 768 px viewports (height was 38px).
+- Validation: CSS-only change. Browser/`npm run test:ui` not re-run here (Playwright chromium deps not installed in this environment).
+
+## 2026-10-22 (ориентировочно; день восстановлен по версии) — P66 — Cross-mode UI audit
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added `docs/18-UI-Cross-Mode-Audit.md`: confirmed defects across Simple, Expert and Project (labels, competing actions, controls without a job, inconsistent states), with priorities and source evidence.
+- No application code or product logic changed.
+- Next fix order recorded in AGENTS STATE: P67 labels (Delivery / Passport / Advanced), P68 Delivery copy, P69+ hierarchy and shared states.
+- Validation: docs-only. `npm run check:docs` not re-run here (no new broken links expected; path registered in AGENTS.md).
+
+## 2026-10-22 (ориентировочно; день восстановлен по версии) — P67 — Project labels and quieter lists
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Tab **Delivery** → **Code package**; heading and suggested path aligned; **Open in Code package**.
+- Notices and status: **Passport** → description language (`Description confirmed/saved`, status «confirmed» / «not confirmed yet»).
+- Advanced: one tab name **Advanced** (was «Data · developers»).
+- Default lists no longer show task ids, plan ids, or file content hashes; build result omits machine ids and raw statusReason.
+- `tests/feature-manifest.json` updated for the new strings.
+- `scripts/lint-copy.mjs`: ProjectMode passport debt cleared; projectAppBuilder allowances lowered to match measured zero.
+- Validation: `npm run lint:copy` PASS. No product logic or API change.
+
+## 2026-10-22 (ориентировочно; день восстановлен по версии) — P68 — Code package copy and primary actions
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- User-facing **hand-off / waive / gates / fingerprint** removed from Code package UI and related labels (coding task, Skip check, Skipped by you, Advanced check details, Work in your tool).
+- One primary control per step: New/Create task, Download or Approve package, Send result, Refresh from GitHub, Run review, Accept, Request repair.
+- Package line no longer shows a content fingerprint; status is «approved» / «not approved yet».
+- `projectCapabilities` and `projectDeliveryModel` plain labels aligned; lint debt for those jargon rules cleared on Delivery files.
+- Tests and `feature-manifest.json` updated for the new strings (including P67 Code package expectations).
+- Validation: `npm run lint:copy` PASS. No API or state-machine change.
+
+## 2026-10-22 (ориентировочно; день восстановлен по версии) — P69 — Plan and Results hierarchy
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Results: **Run analysis** is the primary action; **Create a small program** moved under optional details; last-run token/model stats under «Last run details».
+- Plan: **Create a simple plan**, **Approve**, **Start task**, and **Mark as passed** use primary styling; **Open in Code package** is secondary.
+- Files: removed duplicate «Files» heading; **Model request history** collapsed by default.
+- Open project title is the project name (no second «Project workspace» heading).
+- Validation: `npm run lint:copy` PASS. No API or product-logic change.
+
+## 2026-10-22 (ориентировочно; день восстановлен по версии) — P69.1 — Fix CI lint:copy failure
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- CI `check-and-build` failed at `lint:copy`: `src/projectAppBuilder.ts` had 3 × internal term «scaffold» and 6 × text over 24 words (allowance 0).
+- Reworded the stack build hints, success criteria, goal line and manual deploy steps (step 5 split in two, steps renumbered). No allowance raised; no logic or API change.
+- Model prompt text is slightly shorter; the README requirements in the goal are unchanged in meaning.
+- Validation: `lint:copy` PASS, `typecheck` PASS, `test:project` 75/75, `test:regression` 8/8. Full `npm run check` and `test:ui` not run.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P70 — Close the UI cross-mode audit
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- New `src/uiStates.tsx`: one `StateNotice` for empty / loading / unavailable / error / done in Simple, Expert and Project, plus `BusyHint` (reason next to paused buttons) and one wording for Drive («Drive off / Drive / Drive on») and History («History / History off»). Docs: `docs/06` §6.8.
+- New `src/projectLabels.ts`: plan, approval and task values in plain words. Removed plan ids from notices, the project version counter, «units», and `kind: id` from approvals.
+- Simple: mode banner removed; header button is «New conversation».
+- Project: capability block lists only what is not available; one «Next:» line replaces the five-step path; Results link reads «Open the pull request»; empty project panel no longer repeats the page title; shorter leave/return dialogs.
+- Copy: all remaining long strings and the last «scaffold» fixed (App, Delivery, ProjectMode, Wizard, PathChooser, WorkspacePanel, driveMirror, en). `DEBT` in `scripts/lint-copy.mjs` is now empty. Contract strings kept: «Project Mode is disabled», «BiForge never merges», «file access was not granted».
+- `docs/18` got §7 with the status of every finding. No API, state-machine or product-logic change; `tests/feature-manifest.json` unchanged.
+- Tests: P70 block added to `tests/project-mode.test.mjs`.
+- Validation: full `npm run check` PASS; `test:database` ran only its non-live tests (no PostgreSQL). Browser `test:ui` and the 1200 px / 390 px look were not run (no Chromium download here).
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P71 — Phase 0 forensic audit
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Completed static Phase 0 audit of the v70 baseline; no application source, SQL, tests or runtime configuration modified.
+- Added `docs/phase0/BiForge-v70-Phase0-Audit.md` with module sizes, confirmed import cycles (`taskService` ↔ `gateService` ↔ `codeTaskService`), route/ENV/migration/test inventories, coarse capability map and prioritized risk register.
+- Supporting artifacts: `module-inventory.csv`, `dependency-graph.json`, `literal-route-inventory.csv`, `environment-variable-inventory.csv`, `migration-inventory.csv`, `test-inventory.csv`.
+- Updated `AGENTS.md` status, `DOCUMENTATION-INDEX.md` and `DOCUMENTATION-BASELINE.md` to point at Phase 0 results.
+- Runtime `npm run check`, database, browser and live suites were not executed in the audit environment (BLOCKED / NOT RUN).
+- Next: p72 Phase 1 mechanical guardrails after Navigator accepts this baseline.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P72 — Phase 1 mechanical guardrails
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added architecture tooling under `scripts/architecture/`: module-map generation, cycle/boundary check with ratchet, change-impact analysis, and `verify:change` orchestrator.
+- Config: `docs/phase1/boundary-rules.json`, `docs/phase1/known-violations.json` (two known cycles from Phase 0).
+- Docs: `docs/phase1/PHASE1-GUARDRAILS.md`; generated reports under `docs/phase1/generated/`.
+- npm scripts: `architecture:map`, `architecture:check`, `architecture:impact`, `verify:change`.
+- No application source, SQL, tests or runtime behaviour changed. Ratchet holds on current tree (`architecture:check` PASSED).
+- Full `npm run check` not required for this infrastructure-only patch; `check:docs` PASSED via `verify:change`.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P73 — Phase 2a: split server.ts route groups
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Extracted HTTP route groups from `server.ts` without behaviour change:
+-   - `server/authRoutes.ts` — `/api/session`, `/api/login`, `/api/logout`
+-   - `server/projectRoutes.ts` — Project Mode boundary middleware and all `/api/projects/*` routes (incl. code tasks, artifacts, ledger)
+-   - `server/opsRoutes.ts` — `/api/ops`, `/ops`
+- `server.ts` retains bootstrap, body parsers, CSRF/origin checks, GitHub webhook, auth middleware, AI and conversation helpers, static/SPA, and `start()`.
+- Registration order and security middleware chain preserved.
+- No SQL, client, or test changes. Full runtime suite not executed in patch environment (BLOCKED/NOT_RUN).
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P74 — Phase 2b: App.tsx modularization + cycle break
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Split `src/App.tsx` (~2947 → ~641 lines) without UI behaviour change:
+-   - `src/appApi.ts` — `api`, `sessionStatus`, `loginWithPassword`, `stageIndex`
+-   - `src/ErrorBoundary.tsx` — screen error boundary
+-   - `src/AppHeader.tsx` — `Header`, `MethodGuide`
+-   - `src/ExpertStepScreens.tsx` — triage through learn step screens and brief panel
+- Broke static import cycle `taskService` ↔ `gateService` ↔ `codeTaskService` by replacing the static `gateService` → `codeTaskService` import with a dynamic `import()` at the PR-sync call site.
+- Updated `docs/phase1/known-violations.json` (known cycles empty). `architecture:check` reports 0 cycles.
+- No SQL, route contract, or intentional product behaviour changes. Full `npm run check` / UI viewport not executed in patch environment (NOT_RUN).
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P75 — Phase 3 start: typing infrastructure and naming conventions
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added `server/domainIds.ts`: branded `ProjectId`, `TaskId`, `CodeTaskId`, `RunId` (Zod parse helpers) and `DbRow`.
+- `taskService`: shared `idSchema` from `contracts.ts`; `Db` rows and mappers use `DbRow` instead of `any`.
+- `codeTaskService` / `artifactRepository`: row mappers and helpers prefer `DbRow` over `any`.
+- `tsconfig.server.json`: `noImplicitReturns`, `noFallthroughCasesInSwitch`, `forceConsistentCasingInFileNames` (full `strict: true` still false — gradual).
+- Documented policy: `docs/phase3/TYPING-AND-NAMING.md` (verb dictionary, boundary rules, rename targets).
+- No intentional API, SQL schema, or product behaviour changes. Full typecheck/suite NOT_RUN in patch environment if dependencies unavailable.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P75.1 — CI red fix after Phase 2–3 patches
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `src/AppHeader.tsx`: import `ModeMenu` and `PICK_FOLDER_EVENT` (were missing after p74 extract — broke Mode menu at runtime and P51 static checks).
+- `src/App.tsx`: import `StepTitle` and `isBriefWorthShowing` from `ExpertStepScreens` (typecheck errors).
+- `tests/core.test.mjs` (P51): assert ModeMenu markup in `AppHeader.tsx`; keep handler wiring asserts on `App.tsx`.
+- `server/projectRoutes.ts`: add missing `getPool` import (P54 live gates endpoint returned 500 → `gates.data` undefined).
+- Revert premature `DbRow`/`unknown` row typing in `taskService`, `codeTaskService`, `artifactRepository` that produced ~100 typecheck errors under `tsc --noEmit`. Keep `server/domainIds.ts` for later gradual adoption.
+- No intentional product behaviour change beyond restoring broken paths.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P75.2 — CI red fix (module-split follow-up)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Source: `appApi` imports `getStoredUiLanguage` from `ui.ts`; `App` imports `SharedConversationContext`; `AppHeader` imports `isFolderPickerSupported`; `projectRoutes` dynamic import path `./codeExecutor.ts` (not `./server/...`).
+- Tests: `tests/_sources.mjs` aggregates `server.ts` + route modules and App + extracted UI for static contract tests; project-mode / models / core P52 / pipeline updated to use it.
+- Preflight allows `docs/phaseN/` and `docs/phaseN/generated/`.
+- `tests/feature-manifest.json` UI needles updated for AppHeader / ExpertStepScreens.
+- P56: architecture/verify scripts listed as separate CI steps.
+- No intentional product behaviour change.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P75.3 — CI red fix (typecheck, tests, preflight)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `tsconfig.server.json`: `noImplicitReturns` off again (was failing Express handlers with early `return res.status...`).
+- Preflight: allow `scripts/architecture/*` nested path.
+- Static tests: no bare `await import` inside sync `test()` callbacks (async tests / top-level imports); package-c shell uses `appSources()` so `/Retry/` is found after App split.
+- P56 orphans: ignore `tests/_*.mjs` helper modules.
+- No intentional product behaviour change.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P75.4 — CI red fix (project-mode static scopes)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `tests/project-mode.test.mjs`: import `serverSources` in P20b / P21 / P22 blocks (was ReferenceError); program-creation static test reads aggregated server sources after route split.
+- No product code changes. Prior stages already green (typecheck, core, models, pipeline, regression, live DB).
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P75.5 — CI: gitleaks false positive in CHANGELOG
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Reworded `AI/conversation` → `AI and conversation` in the p73 CHANGELOG line (gitleaks `generic-api-key` false positive after `auth middleware`).
+- All `npm run check` stages, live DB, Project Mode API, and client build were already green.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P75.6 — stabilize flaky live lease-loss test
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `tests/database.test.mjs`: worker lease-loss case no longer races heartbeat `FOR UPDATE` vs `recoverExpired` `SKIP LOCKED` (empty recovery → flaky CI). Long `heartbeatMs` + short retry loop.
+- Product code unchanged. Full check stages and gitleaks were already green.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P75.7 — fix lease-loss test timing constraint
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- p75.6 set `heartbeatMs: 60_000` with `leaseMs: 1000`, which violates `heartbeatMs * 2 <= leaseMs` → `INVALID_TIMING` in live CI.
+- Now `leaseMs: 2000`, `heartbeatMs: 1000` (valid); recovery still runs before the first heartbeat; short retry kept for SKIP LOCKED races.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P76 — Phase 3 closed + Phase 4/5 roadmap
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Phase 3 completion: `docs/phase3/PHASE3-COMPLETE.md` (what shipped, what is deferred).
+- Roadmap for next session: `docs/phase4-5-ROADMAP.md` (**p77** doc generators, **p78** acceptance package) with copy-paste bootstrap prompts.
+- Code: `taskOfProject` parses path ids via `domainIds` (`parseProjectId` / `parseTaskId`); `codeTaskService` shares `idSchema` from `contracts.ts`.
+- Docs: AGENTS, AI-TRANSFORMATION-SPEC, DOCUMENTATION-INDEX, TYPING-AND-NAMING updated.
+- No intentional product behaviour or SQL changes. Optional full `strict: true` remains post-acceptance.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P76.1 — restore P43 AGENTS product facts
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `AGENTS.md`: re-added `model_patch` executor note and deferred **GitHub write** (ADR-06) required by `tests/security.test.mjs` P43; transformation status (p76 / roadmap) kept.
+- No code changes.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P77 — Phase 4 documentation generators
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Generators: `scripts/docs/generate-inventories.mjs` → `docs/phase1/generated/{route,env,migration}-inventory.json` (75 routes, 54 env names, 14 migrations in this tree).
+- Check: `scripts/docs/check-inventories.mjs`; npm scripts `docs:generate`, `docs:check`.
+- `verify:change` runs inventory generate + check; preflight allows `scripts/docs/`.
+- Docs: `docs/phase4/PHASE4-GENERATORS.md`, INDEX / AGENTS / roadmap / SPEC updated.
+- No application behaviour or SQL changes.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P78 — Phase 5 acceptance package
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `docs/phase5/ACCEPTANCE.md` — evidence checklist, structural vs behavioural equivalence, residual risks, rollback, Navigator decision block.
+- `scripts/acceptance-report.mjs` + `npm run acceptance:report` → `docs/phase5/generated/acceptance-summary.json` (static gates only).
+- AGENTS / SPEC / INDEX / roadmap updated: transformation track packaged; formal accept is Tier 3 (Navigator).
+- No application behaviour or SQL changes.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P78.1 — Navigator Accept (Tier 3) recorded
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `docs/phase5/ACCEPTANCE.md`: Decision **ACCEPT**, date 2026-10-23, commit `2232cb9` (green CI).
+- AGENTS / AI-TRANSFORCE-SPEC status: transformation track **accepted**; next focus product issues (UI long busy state), not new phases 0–5.
+- No application code changes in this documentation-only record.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P79 — CI ui-check: stop 20+ min Playwright apt install
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Root cause of “UI runs 20–25 minutes”: GitHub Actions job `ui` stuck on `npx playwright install --with-deps chromium` (apt packages), before `npm run test:ui`.
+- `.github/workflows/ui-check.yml`: cache `~/.cache/ms-playwright`; run `--with-deps` only on cache miss; on hit only `playwright install chromium`; job `timeout-minutes: 20`.
+- No product application code changes.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P80 — Flatten docs/scripts; archive phase history
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Removed nested `docs/phase0…phase5` and `scripts/architecture|docs/`.
+- Active flat docs: `architecture-guardrails.md`, `architecture-boundary-rules.json`, `architecture-known-violations.json`, `typing-and-naming.md`, `generated-*.json`.
+- Scripts with prefixes: `architecture*.mjs`, `docsGenerateInventories.mjs`, `docsCheckInventories.mjs`, `acceptanceReport.mjs`.
+- Historical copies in `archive/` (flat filenames) + `archive/README.md`.
+- AGENTS / INDEX / package.json / preflight updated. No product behaviour change.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P80.1 — Fix CI preflight for flat historical archive
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `scripts/patch-tools.mjs`: include the existing lowercase `archive/` in allowed top-level folders. Keeps nested-folder, unsafe-path, secret and protected-acceptance checks unchanged.
+- `tests/models.test.mjs`: cover flat archive paths, reject nested archive paths, and preserve archive paths when reading ZIPs.
+- No product runtime behavior changes.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P81 — Dependency Intelligence and P82–P84 approved roadmap
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added read-only `context:plan` with one-hop static imports/importers, explicit env/SQL/manifest evidence, test hints and uncertainties. No claim of exhaustive cross-layer dependencies.
+- Captured reproducible static pre-P81 v80 metrics in `docs/context-baseline-v80.json`; source-line costs are proxies, not measured agent tokens.
+- Added context-planner regression tests and documented approved P82–P84 scopes, verification gates, metrics and stop conditions in `docs/AI-NATIVE-ROADMAP-P81-P84.md`.
+- No product runtime or security policy changes; no deletions.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P82 — Context Locality
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Extracted `BriefScreen`, `ConversationScreen`, `SharedConversationContext`, `SafetyBox` and conversation helpers into `src/ConversationScreens.tsx`; updated `App.tsx`, aggregated source tests and the feature manifest. No intended UI or state behavior change.
+- Extracted `/api/analyze-full`, `/api/radar-legacy` and `/api/evpi` into `server/compatibilityRoutes.ts`; registration remains at the prior position in `server.ts` to preserve middleware and route order.
+- `context:plan` now reports the `server.ts` import and registration lines for the recognized route-registration pattern instead of listing the entire entry point as routine context.
+- `docs/context-locality-p82.json` records before/after static evidence. Conversation/brief one-hop proxy: 37 files / 7,376 lines → 15 files / 3,400 lines (53.9% fewer candidate lines; not token measurements).
+- Focused planner tests (5/5), `check:docs`, `architecture:check` and `docs:generate` passed. `npm ci` timed out; full check, typecheck, build, behavioral/UI checks and GitHub CI are **NOT RUN / BLOCKED**. No deletions.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P83 — Contract & Verification Integrity
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added authoritative Zod query-string schemas in `server/contracts.ts` for Project Mode project listing and state-version pagination. The HTTP boundary now validates query values before repository calls rather than relying on repository validation after `Number(...)` coercion; existing 400 validation response, defaults (100/50), range (1–200), and successful response shapes are preserved.
+- Added negative tests for malformed, fractional, exponent, whitespace-padded, array, zero, negative and out-of-range query values, including default and boundary cases.
+- `context:plan` now adds explicit contract/test evidence for Project Mode route/schema targets and suggests focused test suites.
+- `docs/contracts-verification-p83.json` inventories selected contracts, consumers, guarantees, reviewed structural tests, risks and verification status. No auth/approval gates, SQL schema, persisted data format, model-output contract or generated artifact was changed.
+- P83 focused tests and full CI are pending in this patch; do not treat P82's reported green CI as P83 verification.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P84 — AI-Native Context Benchmark
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added a read-only deterministic benchmark harness (`scripts/contextBenchmark.mjs`, `scripts/contextBenchmarkLib.mjs`) and a six-scenario curated gold-set file covering Expert conversation UI, Project Mode API contracts, task-state/database, environment configuration, generated route artifacts and localized compatibility routes.
+- The harness compares the same scenario intent against a pinned v80 + p80.1 tree and the current tree, recording gold-set recall, false-positive candidate rate, candidate source-line cost, source graph size, planner uncertainties and suggested verification commands with explicit `not-run` status. It does not execute application code.
+- Added `npm run benchmark:context` and `npm run test:context-benchmark`; the benchmark fixture test is included in `npm run check`. No metric threshold or regression gate is enabled until a maintainer reviews the gold set and repeatability is established.
+- Initial static result: 6 scenarios; 35,221 → 23,551 summed candidate source lines (−33.1%) and comparable-gold recall 83.3% → 86.1% over the 36 dependencies present in both trees (non-comparable all-available-gold summaries are 83.3% → 83.8%). These are non-deduplicated static proxies, not tokens or agent completion-time measurements. The generated-route-artifact scenario has 0 recall, showing the generator-to-artifact relationship is currently missed; the lower aggregate line cost must not be read as an unconditional improvement.
+- Gold-set status is author-curated and requires maintainer confirmation. AI token use and implementation touched-file counts are unavailable/not measured. `docs/context-benchmark-verification-p84.json` records local command durations/statuses: focused checks passed, `npm run check` is blocked at typecheck by missing `vite/client` definitions, build was not run, and GitHub CI is pending. No product runtime code changed.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P84.1 — AI-native roadmap for P85–P91
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added `docs/AI-NATIVE-ROADMAP-P85-P91.md`, a detailed implementation plan for task-aware context planning, change-impact and generator lineage, verification planning, real-task AI benchmarking, task contracts, incremental refresh, and context-completeness guards.
+- Documented patch dependencies, scope boundaries, implementation steps, acceptance gates, stop conditions, measurement rules, cross-patch verification checklist, and a reusable bootstrap prompt for the next AI implementation session.
+- Updated `AGENTS.md`, `docs/DOCUMENTATION-INDEX.md`, and the P81–P84 roadmap to record that the Navigator reports P84 CI green after the P56 check-chain fix and to point to the next roadmap.
+- Documentation-only patch: no product runtime, package scripts, test behavior, security gates, or generated inventories changed. The roadmap does not authorize automatic merges, deployment, or bypassing mandatory CI.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P84.2 — VIX-integrated human-simplicity roadmap
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Revised `docs/AI-NATIVE-ROADMAP-P85-P91.md` to selectively incorporate the VIX principles most useful to current BiForge: intent before edits, explicit invariants, counterexample-oriented verification, concise intent diff, honest uncertainty, and traceability from request to verification evidence.
+- Made total human effort per safely completed change the north-star metric. Every future patch must state human work removed, safety/evidence added, complexity introduced, and how net benefit will be evaluated.
+- Adjusted P85–P91 to avoid a parallel VIX subsystem, mandatory manual task forms, duplicate sources of truth, noisy warnings, and optimization infrastructure without measured benefit. Added a cross-patch human-simplicity acceptance gate.
+- Documentation-only patch: no product runtime, package scripts, tests, security gates, or generated inventories changed. P85–P91 remain future work; each patch requires separate review and green CI before the next begins.
+- Added `docs/VIX-CONCEPT.md`, a Markdown edition preserving the broader long-term VIX architecture with source attribution and CC BY 4.0 notice. Added it to the documentation index. This is a conceptual reference, not a commitment to implement every target component.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P84.3 — Project Mode diagnostics roadmap
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added `docs/PROJECT-MODE-DIAGNOSTICS-ROADMAP.md` describing proposed structured operation logs, Project Mode stage correlation, archive/source validation, artifact save/readback verification, download-transfer evidence, bounded/redacted diagnostic export, and system diagnostics.
+- Integrated diagnostics as a cross-cutting, incremental workstream across P85–P91: task context (P85), generator/artifact lineage (P86), counterexample-oriented tests (P87), real-task measurements (P88), optional artifact intent criteria (P89), evidence-driven refresh (P90), and uncertainty guards against false success (P91).
+- Documented candidate More-menu entries (`Download diagnostic logs`, `Run system diagnostics`, `View recent operations`) as future proposals, not existing features. No runtime, UI, API, package, test, security gate, or persisted format changed.
+- Human-simplicity goal: reduce repeated manual diagnosis and prevent a download link from being mistaken for proof of successful delivery. Measurement ideas include stage-localization rate, false-success rate, diagnosis time and rework; no savings are claimed before measurement.
+
+## 2026-10-23 (ориентировочно; день восстановлен по версии) — P85 — Task-aware context engine
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added read-only `context:task` CLI and deterministic task-to-file suggestions layered on P81 static context planning.
+- Added provenance labels, explicit partial/unknown evidence, Project Mode artifact observability gaps and focused tests integrated into `npm run check`.
+- No runtime API, UI, database or generator changes; benchmark improvement and full CI not claimed.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P86 — Change impact graph and generator lineage
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added read-only `impact:lineage` reporting static import impact and typed, provenance-labelled relationships for generated route, environment, migration and module-map artifacts.
+- Closed the known route-inventory lineage gap with explicit `docsGenerateInventories.mjs` output mapping, known consumers, route registration records and suggested verification commands.
+- Added limited artifact health checks and a concise intent diff that marks suggested tests as not run and preserves uncertainty for dynamic imports, missing generators, stale metadata and unknown lineage.
+- Added nine focused tests for generator outputs, generated-file edits, multiple consumers, missing generators, stale metadata, source relationships, import cycles, dynamic imports and false filename-based inference. Integrated `test:impact-lineage` into `npm run check`.
+- No product runtime/API/UI/database behavior or generated inventory contents changed. Full CI is pending; no benchmark recall improvement or time savings are claimed.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P87 — Verification Planner
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added read-only `verification:plan` CLI with explicit task/file rules, existing-script validation, fast/targeted/full tiers, required `check`/build/hosted-CI gates, and actionable uncertainty when file ownership is unknown.
+- Added counterexample-oriented test suggestions for Project Mode archives/downloads, database persistence, API/authentication, security/configuration, UI/copy, generated documentation, and test/CI tooling. Suggested commands are marked `SUGGESTED_NOT_RUN`; the planner never executes shell commands.
+- Added `test:verification-plan` to `npm run check`, including a negative regression case for a test script omitted from both the check chain and explicit CI-step allowlist.
+- No product runtime, UI, API, database, migration, generated inventory, or persisted format changed. Local focused tests are reported separately; full CI is pending.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P88 — Real-task AI benchmark pilot
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added a read-only, data-driven benchmark CLI and validation library for task prompts, pinned revisions, reviewed dependency gold sets, protected invariants, acceptance criteria, required checks and baseline/context-engine run records.
+- Added four starter scenarios, all explicitly marked draft, plus a separate results template. No task execution, human review, provider-token trace, or improvement is claimed by the starter dataset.
+- Reports measured, estimated, unavailable and not-run values honestly; computes dependency metrics only for reviewed gold sets; checks metadata before marking paired runs comparable; and never treats missing values as zero.
+- Added nine focused tests to `npm run check`. No runtime/UI/API/database changes, no performance threshold, and no new CI regression gate.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P89 — Lightweight Intent Contract
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added optional read-only `intent:contract` CLI and deterministic schema validator. It preserves the task request as the goal, separates explicit user input from inferred risk/criteria, links compact P85 context and P86 impact summaries when available, and reuses P87 verification suggestions.
+- Added validation for missing goals/criteria, overlapping scope, contradictory compatibility invariants, unknown npm script names, and unsupported PASS claims. Intent-diff statuses default to `UNVERIFIED`; verification commands remain `NOT RUN`/`SUGGESTED_NOT_RUN`.
+- Added 14 focused tests to `npm run check`, including malformed input, high-impact ambiguity, false success and explicit-vs-inferred criteria. No mandatory user form, model call, shell execution, approval automation, runtime/UI/API/database changes or persisted product format changes.
+- The initial inferred acceptance criterion is a draft only; P89 makes no correctness or human-time savings claim. Full CI must be confirmed by the Navigator after applying.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P90 — Profile-guided context refresh
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added a read-only profiler for P85 task context, P86 impact lineage, P87 verification planning, and P89 composed intent-contract work. Reports warmup/run counts, min/median/p95/max/mean timing, canonical output hashes, output size, environment and content fingerprints for relevant inputs.
+- Added a stable JSON canonicalizer and tests for repeatable hashes, output instability, timing thresholds and argument bounds. Added `test:context-refresh-profile` to `npm run check` to preserve the P56 test-chain invariant.
+- Profiled the representative Project Mode ZIP-download task locally: all four operation outputs were stable in the sample run; operation medians were below the 50 ms local triage threshold, so the report recommended no cache. This is a local micro-profile, not an end-to-end latency or human-time savings claim.
+- No cache, persistent state, runtime/UI/API/database behavior, generated inventory, or product format was added. Full CI remains to be confirmed by the Navigator after applying.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P91 — Context completeness and material-uncertainty guard
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added read-only `context:completeness` to combine P85 task context, P86 impact lineage, P87 verification planning and P89 intent criteria into scoped `COMPLETE`, `PARTIAL` or `UNVERIFIED` states.
+- Missing inputs, stale/invalid generated artifacts, unaccounted expected dependencies, absent required-check evidence and unverified acceptance criteria produce actionable issues; every issue names consequence, missing evidence and next action.
+- Added a validated optional evidence JSON shape for observed command runs, criterion evidence, expected/observed dependencies, referenced scope reviews and exact issue resolutions. Suggested commands are never execution evidence; external references are not fetched/authenticated.
+- Added eleven focused tests to `npm run check`. No strict CI gate, runtime/UI/API/database changes, cache or persisted product data format. Full CI remains to be confirmed after applying.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P92 — Project Mode Diagnostics
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- ### Added
+- 
+- * Added a System Diagnostics entry point for checking Project Mode configuration, database connectivity, diagnostic event schema, and related runtime capabilities.
+- * Added a Recent Operations view for inspecting recorded diagnostic and build-related operations.
+- * Added a diagnostic log export entry point.
+- * Added structured diagnostic events to support troubleshooting and operational visibility.
+- * Added checks intended to report diagnostic status and supporting evidence.
+- 
+- ### Improved
+- 
+- * Made diagnostic results more explicit by distinguishing successful checks, warnings, and checks that have not been run.
+- * Added diagnostic evidence to help identify which checks were performed and what they verified.
+- 
+- ### Notes
+- 
+- * A successful database connectivity check does not by itself confirm artifact storage integrity.
+- * The presence of a diagnostic events table does not guarantee that all expected events are being recorded.
+- * End-to-end diagnostic coverage and artifact-storage verification require runtime validation.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P92.1 — Diagnostics Drive Sync and Artifact Correlation
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- ### Added
+- 
+- * Added diagnostic synchronization controls for Google Drive.
+- * Added a target diagnostics folder path: `My Drive/BiForge/диагностика`.
+- * Added operation and artifact correlation fields intended to associate diagnostic events, generated artifacts, and exported logs.
+- * Added support for grouping related diagnostic operations.
+- * Added synchronization triggers for user-initiated synchronization and periodic synchronization while the application remains open.
+- 
+- ### Improved
+- 
+- * Expanded artifact validation to include `model_patch` artifacts.
+- * Improved the intended traceability of diagnostic operations and their associated artifacts.
+- * Extended diagnostic export and synchronization workflows.
+- 
+- ### Notes
+- 
+- * Google Drive synchronization must be verified against an authorized Google Drive account.
+- * Operation and artifact correlation must be verified using actual generated artifacts and recorded database events.
+- * The existence of synchronization controls does not by itself confirm successful upload or persistent storage.
+- * Integration tests for ZIP generation, storage failures, HTTP errors, timeouts, and synchronization failures remain necessary where not yet implemented.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P92.2 — CI log delivery and diagnostic export integrity
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- ### Fixed
+- 
+- * CI: all step logs (`ci-install`, `ci-migrate`, `ci-check`, `ci-live`, `ci-api`, `ci-build`) are now written with `pipefail` into `artifacts/ci-checks/`, and the whole directory (including per-stage logs and `results.json`) is uploaded; previously only three top-level logs were uploaded and install/migrate/build output existed only in the console.
+- * CI: upload fails (`if-no-files-found: error`) instead of warning; job timeout (75 min) now exceeds the sum of step timeouts so `if: always()` steps can run; removed `DEBUG: "*"` and the ineffective `--foreground-scripts` argument.
+- * `scripts/ci-summary.mjs` reads `results.json` and all logs, lists non-passing stages and states why each missing log is missing (CLI file arguments remain supported).
+- * Diagnostic export (`/api/projects/diagnostics/export`) now has an operation ID, records start/result/interruption events, verifies the ZIP (CRC read-back and manifest hashes) before sending, and returns 422 on a failed check. The manifest has a `skipped` section explaining missing data.
+- * Artifacts from App Builder are linked to their operation in `project_diagnostic_artifacts` (the table was previously never written).
+- * Failed diagnostic DB writes are logged (rate-limited) instead of being silently ignored.
+- 
+- ### Tests
+- 
+- * New `tests/ci-diagnostics-chain.test.mjs` (included in `test:project-diagnostics`); one assertion in `tests/models.test.mjs` updated for the new `ci-summary` workflow step.
+- 
+- ### Not changed / known limitations
+- 
+- * Google Drive synchronization of diagnostics (P92.1 entry above) is **not implemented in code**; the entry describes intended behavior only.
+- * Upload from GitHub Actions and browser-side download completion are not verifiable locally.
+- * The `model_patch` build path still has no granular ZIP events.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P92.3 — Diagnostics with real content
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- ### Fixed
+- 
+- * Diagnostic ZIP was nearly empty (one event). It now also contains `logs/server-console.log` (last 500 redacted console lines since server start) and a `runtime` block (app version, Node, uptime, memory).
+- * System diagnostics gained real checks: `migrations` (applied vs files on disk) and `artifact-storage` (read-only re-read and hash verification of the latest stored artifact; `NOT RUN` with an explicit reason when none exists).
+- * Running system diagnostics now records a `SYSTEM_DIAGNOSTICS_RUN` event.
+- * "Run system diagnostics" and "View recent operations" show readable lists (status, stage, duration, errors) instead of raw JSON.
+- 
+- ### Limits
+- 
+- * Console capture starts at server start and is process-local; Render platform logs are not included.
+- * `artifact-storage` verifies the latest existing artifact; it does not write a probe.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P92.4 — Version and commit in diagnostics
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- * Product version label raised from `57` to `92` (`src/config.ts`, `package.json`, lock file, baseline doc) to match the P92 line.
+- * Diagnostics screen and ZIP show the build commit (7 chars) from `RENDER_GIT_COMMIT` (also Railway/`GIT_COMMIT`); startup line and `/health` use the same helper. Previously only Railway's variable was read, so on Render it was always `unknown`.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P92.5 — Release label from CHANGELOG
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- * The first `## P…` heading of `CHANGELOG.md` is the exact release label. `scripts/check-version.mjs` (part of `npm run check`) fails if the top entry's major number differs from `APP_VERSION` or if the newest entry is not at the top. The diagnostics screen and ZIP show it (e.g. `v92 (P92.5)`). Add every new patch entry at the very top.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P92.6 — App Builder: honest goal status, working download, binary-safe Drive save
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- ### Fixed
+- 
+- * Tetris test: the model step was skipped because the wizard sends no features/constraints and the pipeline required one of them. The goal text now also triggers it. Whether the goal was actually built is returned (`goalImplemented`, `sliceStatus`), recorded as `GOAL_IMPLEMENTATION` in diagnostics and logged; if not built, the UI shows a `WARNING: this ZIP is only a generic starter` note with the reason (e.g. model step disabled: `CODE_EXECUTOR=model_patch` and `APP_BUILDER_MODEL_SLICE=true` are required).
+- * Files tab "Save to Google Drive" sent ZIPs through the text API, producing a corrupted `*.zip.txt` on Drive. Binary files are now uploaded as blobs with their real name; an empty file is refused.
+- * Files tab no longer prints binary ZIP bytes as text; a Download button was added.
+- * Download links (wizard "Download source ZIP", build result) now use fetch+blob (the path that works for the diagnostic ZIP) and show the HTTP status/reason on failure. The previous plain link never reached the server on the reporter's device (no `DOWNLOAD_REQUESTED` event).
+- 
+- * `check-version.mjs`: the CHANGELOG check applies only when `CHANGELOG.md` exists (restores the existing contract that trees without markdown pass; the P92.5 version broke `test:core`).
+- 
+- ### Limits
+- 
+- * Whether Tetris is really written depends on the server having the model step enabled and a working model key; this cannot be verified without the deployed environment.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P92.7 — Model-step failure reason is reported
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- * When the App Builder model step fails, the reason (router status, per-model status and error class such as rate limit, rejected models) is logged (`app_builder_slice_unavailable`) and shown in the WARNING note instead of "slice unavailable". A wrong-shaped model answer is reported separately.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P93.0 — Safe download filenames; patch preflight allows /appBuilder
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- * Downloads with non-ASCII (e.g. Cyrillic) names no longer fail with HTTP 500 (`Invalid character in header content ["Content-Disposition"]`): header is now ASCII `filename=` plus UTF-8 `filename*=`.
+- * `scripts/patch-tools.mjs`: `appBuilder` added to `ALLOWED_TOP` (flat files only) as groundwork for the constructor core (P93.1+).
+- * Version label is now `93`. Test: `tests/content-disposition-p93.test.mjs`.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P93.1 — App Builder core contracts (types, ports, plan, markers)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- * New flat directory `appBuilder/`: `core-types.ts`, `core-ports.ts`, `core-plan.ts`, `core-markers.ts`, `profile-default.ts`, `index.ts`.
+- * Plan validation (cycles, missing deps, unsafe paths, schemaVersion), file-marker parser, conservative profile.
+- * `tsconfig.server.json` includes `appBuilder/**/*.ts`; architecture layer `appBuilder` with edges server/test/script → appBuilder (no reverse).
+- * Tests: `tests/app-builder-contracts.test.mjs` (plan contracts, markers, boundary); `npm run test:app-builder`.
+- * Engine, adapters, routes, and model calls are **not** in this patch (P93.2+).
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P93.2A — App Builder generic engine, cache, ZIP report, and English specification
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- * Added provider-agnostic `runBuild` engine over existing ports, versioned prompt definitions (`static_site.v1`), deterministic cache keys, and ZIP assembly with `build-report.json`.
+- * Added fake-ModelPort tests for a successful build, report-in-ZIP, cache-key versioning, and one-level nested path safety.
+- * Updated path validation to allow one nested level while rejecting deeper paths; added `timeout` to typed model errors.
+- * Rewrote `docs/tz-appbuilder.md` entirely in English and integrated accepted clarifications: `Profile.maxUnits`, machine-checkable acceptance predicates, `goalImplemented` / NOT RUN honesty, retry rules, adapter-owned SQL mapping, event types, `APP_BUILDER_STALE_MS`, legacy-flag regression, and P93.2a/2b split.
+- * Updated `AGENTS.md`, documentation index, and documentation baseline.
+- * Verification: `check-version` PASS; `check:docs` PASS; TypeScript syntax checks PASS. Focused tests BLOCKED because `node_modules` is absent and `npm ci --ignore-scripts --no-audit --no-fund` timed out. `architecture:check` FAILS on an existing import `server/projectDiagnostics.ts → src/config.ts` not covered by the current exception list; this patch does not broaden that architectural exception without owner approval. P93.2a does not include the static-site stack/validators, DB adapter, routes, or UI.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P93.2B — App Builder static_site stack, validators, acceptance predicates
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- * New `appBuilder/stack-static-site.ts` (template plan: `index.html`, `style.css`, `app.js`, `README.md`; limits 8 files / 2 MB) and `appBuilder/validator-static-site.ts` (`html-structure`, `js-syntax` via compile-only `vm.Script`, `refs` incl. external/`javascript:` rejection, `size`, `secrets`, optional `goal-keywords`, deterministic `has_file` / `html_has` / `js_contains` predicates; unsupported predicates fail and are reported).
+- * Engine: if model planning fails or the plan is invalid, the template plan is used (event `plan_fallback`, noted in `failureReason`); validators run in the `check` stage; `goalImplemented=true` / `complete` only when all file units are done and every required validator ran and passed, otherwise `partial` with reasons.
+- * Tests: `tests/app-builder-validators-p93-2b.test.mjs`, `tests/app-builder-golden.json` (Tetris, to-do, calculator, business-card site; Tetris run end-to-end with fake model). `test:app-builder` extended.
+- * Verification: focused app-builder tests (contracts, engine P93.2a, validators P93.2b) PASS, 27/27, run on Node 22 native TS stripping. `check-version` PASS. `npm ci` failed in this sandbox (no network), so `tsc` typecheck, `check:docs`, `architecture:check`, the full `npm run check` chain and tests needing tsx (`app-builder-goal`) are NOT RUN.
+- * Known limits: no adapter, routes, DB or UI (P93.3+); `html-structure` is a regex tag-balance check, not a full HTML parser; golden tasks other than Tetris are not yet run end-to-end; `goal-keywords` is exported but not required.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P93.3 — App Builder persistence/recovery, server adapter, routes, diagnostics, feature flag
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- * Migration `migrations/017_app_build_jobs.sql` (idempotent): `app_build_jobs`, `app_build_unit_results`, status/project indexes. The repository keeps migrations in `migrations/`, so the spec's `server/migrations/` path is corrected in `docs/tz-appbuilder.md`.
+- * Engine: persists `JobState` after spec, plan, every unit and at the end (`saveJob` failures only emit a `store_warning` event); `resumeFrom` restores spec/plan/calls so completed units are reused from the cache with no model calls; `isCancelled`/`signal` support; `unit_failed` events; the unit cache key no longer depends on `cacheKey`/`resultRef`, so resumed runs hit the cache.
+- * `server/appBuilderAdapter.ts`: StorePort over PostgreSQL, ModelPort over `routeCall` (quota→`rate_limited` with `retryAfterMs`, invalid request→`bad_request`, length finish→`length`), EventPort→diagnostics (`BUILD_JOB_STARTED`, `BUILD_STAGE`, `BUILD_UNIT_DONE`, `BUILD_UNIT_FAILED`, `BUILD_FINISHED`; job id = operation id), job runner, cancel, stale-job resume at startup (`APP_BUILDER_STALE_MS`, default 120000), artifact save and diagnostic link. A cancelled job stays cancelled in SQL.
+- * Routes: with `APP_BUILDER_ENGINE=staged` (and a model key), `POST /api/projects/:id/code/build` starts a job and returns HTTP 202 `{jobId}`; `GET …/code/build/:jobId` reports status/stage/units/error/download URL; `POST …/code/build/:jobId/cancel`. Unset/other value: legacy path unchanged, the new GET/cancel routes return 404 without touching `app_build_*`. `model_patch` and requests with an explicit `ir` stay on the legacy path.
+- * Diagnostic ZIP (`GET /api/projects/diagnostics/export[?jobId=]`) includes `build/build-report.json` when the flag is on and a report exists.
+- * Tests: `tests/app-builder-recovery-p93-3.test.mjs` (interrupt on unit 3 and resume without regeneration, zero-call resume, foreign job ignored, cancellation, persistence failure), `tests/app-builder-adapter-p93-3.test.mjs` (flag, model-port mapping, SQL scope, public job view). Inventories updated (routes, migrations, env, module map).
+- * Verification: recovery tests PASS locally (5/5; with P93.2a/2b/contracts 32/33 pass, the one failure is `app-builder-goal.test.mjs`, which needs `tsx`, absent in this sandbox). `check-version`, `check:docs`, `docs:check` PASS. `architecture:check` FAILS on the existing `server/projectDiagnostics.ts → src/config.ts` boundary (not touched by this patch). NOT RUN: `tsc` (type libs/deps missing, `npm ci` fails offline), adapter test (needs `zod`/`pg`), the full `npm run check` chain, live PostgreSQL recovery test and the adapter SQL against a real database, real Gemini calls, Render.
+- * Known limits: the adapter SQL and the routes have not been executed against PostgreSQL; the env inventory was merged by hand (the generator does not see `env.X` reads and would drop `GIT_COMMIT`); no UI yet (P93.4); a failed/partial job is not resumed automatically (only queued/running jobs with a stale heartbeat), explicit "Continue" comes with the UI; per-unit retry/truncation retry is still not implemented in the engine; model identity in cache keys is the configured `APP_BUILDER_MODEL_ID` (default `router`), not the model the router actually picked. The flag stays off until golden acceptance and owner approval.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P93.4 — App Builder progress UI and diagnostic result integration
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- * `src/projectBuildJob.ts` (new): job polling every 3 s with tolerance for short network outages (gives up after 5 consecutive errors; stops on abort), honest summaries. Only a server-reported `goalImplemented === true` is shown as success; partial/failed/cancelled results list the reason and failed validators.
+- * `src/ProjectBuildProgress.tsx` (new): stage, per-file status, "limit reached, waiting" message, Cancel, Download (labelled "incomplete" when not fully verified), Save to Google Drive, Download diagnostics, "Check again" after lost contact.
+- * `src/ProjectMode.tsx`: both the professional build and the novice wizard handle the staged `202 {jobId}` response by following the job; the existing download/Drive result block and wizard notice reuse the final job result. Legacy responses (no `jobId`) are handled as before.
+- * Engine/server: while waiting after a provider limit the job carries `error.code = waiting_rate_limit` (cleared afterwards; the wait is cancellable via the abort signal); `GET …/code/build/:jobId` adds `diagnosticsUrl` (`/api/projects/diagnostics/export?jobId=…`).
+- * Tests: `tests/app-builder-ui-p93-4.test.mjs` (polling, outage tolerance, abort, honest summaries) and a rate-limit-wait case in the recovery tests; `test:app-builder` extended. Module map regenerated.
+- * Verification: UI-logic and engine tests PASS locally (37/37 for contracts, 2a, 2b, recovery incl. wait case, UI; adapter test and goal test are not in that run), `lint:copy`, `check-version`, `check:docs`, `docs:check` PASS. NOT RUN: `tsc`/build of the React code, browser/Playwright UI check, rendering of the new component, adapter tests, full `npm run check`, live PostgreSQL, real model, Render. The manual Render acceptance for P93.4 (Tetris ZIP, download, Drive flow with a free key) is still to be done by the owner.
+- * Fix (CI build:server, TS2322): `server/appBuilderAdapter.ts` passed a `Uint8Array<ArrayBufferLike>` to `saveArtifact`; it is now copied with `new Uint8Array(bytes)`, as the legacy route does. This type error was introduced in P93.3 and was not catchable locally (`tsc` could not run in the sandbox).
+- * Known limits: no "Continue" button for failed/partial jobs yet; the progress panel is a single panel shared by both build paths and is not reset when another project is selected; the diagnostics ZIP is bound to the job only when the flag is on; wizard text for the staged path still says "Building your source ZIP…" while the panel shows details. The flag stays off by default.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P93.5 — Configured Gemini cascades and visible project-build outcomes
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- * Model registry now seeds only the two supported Gemini Flash-Lite models; `registryForGeminiCascade()` treats Render cascade values as an allowlist and preserves configured order. App Builder uses LIGHT for planning and STRONG for code generation; it no longer silently falls back to historical Gemini models or Groq. Server defaults and `.env.example` match the two-model configuration.
+- * Added shared staged-build polling for novice and professional project flows. HTTP 202 jobs are polled until terminal state; complete builds expose the ZIP, partial/failed/cancelled jobs show a reason, and repeated status-fetch failures give users the job ID and diagnostics next step.
+- * Verification: `check-version`, `check:docs`, and `lint:copy` PASS. Build-job polling tests PASS (2/2). Model-cascade tests are blocked locally because `node_modules`/`zod` are absent; TypeScript/build and Render/live-provider acceptance are not run.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P93.6 — Transparent model waits, paced requests, and bounded recovery
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- * Added shared request-start pacing for all `routeCall` traffic and direct Gemini generation: 4.7s default for Flash-Lite and 6.1s for other Flash models, optionally overridden by `MODEL_MIN_INTERVAL_MS`. Migration `018_model_request_slots.sql` coordinates reserved slots across Render instances; if DB coordination is unavailable, the limiter falls back to best-effort process-local pacing.
+- * Added Gemini registry quota metadata (15 RPM / 1,500 RPD) matching the owner-provided free-tier figures; these are configuration metadata, not a guarantee that Google has assigned those quotas to the live project.
+- * App Builder tries each configured cascade model at most once per stage call (no hidden router retry multiplication), persists visible `waiting_rate_limit`, `waiting_model`, and `retrying_model` states; retries are bounded, respect retry delays up to `APP_BUILDER_MAX_RATE_WAIT_MS`, and use a shorter recovery prompt for timeout/unavailable/truncated responses. No unbounded retry loop is introduced.
+- * Project Mode shows a live, accessible build-status banner with stage, elapsed time, model-call budget, completed-file count, and explicit waiting/retry messages. Both novice and professional flows feed status polling into it.
+- * Verification: `check-version`, `check:docs`, `docs:check`, `lint:copy`, generated inventories, and Node syntax checks PASS. Existing staged-build polling tests PASS (2/2). Model-cascade/rate-limiter/engine retry tests are BLOCKED by missing local dependencies (`zod`, `pg`, `tsx`); full TypeScript/Vite build and full CI were NOT RUN. PostgreSQL migration and real Gemini/Render behavior require deployment acceptance.
+- * Limitation: the supplied quota data contains RPM/RPD only, so this patch enforces request pacing and daily request counts; it does not invent or enforce a TPM ceiling without a verified TPM value.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P93.7 — Bounded AI test harness and persistent internal diagnostics
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- * Added `npm run test:ai`: a local verification harness with a hard 9.5-minute budget, per-step timeouts, separate logs, and a machine-readable JSON report. It runs deterministic static checks, frontend build, server TypeScript, App Builder, diagnostics, security, core, project-mode, and cascade/rate-limit tests when dependencies are installed; missing dependencies are reported as BLOCKED, never silently passed. Browser UI checks are opt-in with `BIFORGE_RUN_BROWSER_TESTS=true`; no dependencies are installed and no live provider calls are made.
+- * Added structured application diagnostics with bounded in-memory capture, PostgreSQL persistence through migration `019_application_diagnostic_logs.sql`, seven-day retention, request IDs, HTTP status/duration tracing, App Builder model-call start/success/failure events, bounded stack capture, and inclusion in the authenticated diagnostic ZIP as `logs/application-detail.jsonl`.
+- * Diagnostic fields omit prompt/source/request/response bodies, cookies, authorization and secret-like values; logs avoid query strings and bodies. DB failures use a throttled bounded memory fallback and are exposed in diagnostic summary.
+- * Added focused tests for redaction, request correlation, diagnostic ZIP integrity, and harness budget behavior.
+- * Verification in this preparation environment: static syntax and documentation checks to be reported separately; full TypeScript/Vite build and dependency-based tests require the project dependencies and were not assumed to pass. No live database, Gemini API, Render or GitHub actions were invoked.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P93.8 — CI patch handoff artifact without AI tokens
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- * GitHub Actions now creates `artifacts/ci-checks/NEXT_PATCH.md` in an `if: always()` step and uploads it with the existing CI logs artifact, including when tests fail or `results.json` is missing.
+- * The report contains commit/run references, failed stages, compact error clues, available log names, and a final `ASSISTANT HANDOFF` block designed to paste into the next assistant session. It also appears in the GitHub Actions job summary.
+- * Report generation is deterministic Node.js only: no model API calls, no added secrets, no extra AI tokens. Added two focused tests for failed-stage extraction and missing-results fallback; wired them into `npm run check`.
+- * Local validation: report-generator tests and verification-planner tests pass. Full CI/build is not claimed as locally verified because dependencies are not installed in this preparation environment; hosted GitHub Actions is the end-to-end validation.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P94 — Compact CI artifacts and evidence-rich diagnostic handoff
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- * GitHub Actions now publishes one `biforge-ci-report` artifact: `NEXT_PATCH.md` plus `diagnostics.zip` only when the run fails. Successful runs keep only the short report; detailed success logs are not uploaded individually.
+- * The report is added to the Actions job Summary. Failure evidence preserves TAP assertion context (expected/actual/stack when emitted), the last successful test and final output for timeouts, phase outcomes, and a concise `ASSISTANT HANDOFF` block. Secret-like values are redacted from diagnostic excerpts and bundled logs.
+- * Failed-stage logs and relevant workflow logs are packaged in `diagnostics.zip` with `diagnostics-index.json`; temporary logs are removed from the upload directory after packaging. Retention remains seven days. Gitleaks' own SARIF artifact is controlled by its action and remains separate.
+- * The remaining-check runner now honours `CHECK_SKIP_SCRIPTS` and merges prior diagnostic results, so the seven minimum checks and the secondary checks are not repeated during the final check chain.
+- * Current red-CI root causes are not guessed: the supplied P93.9 handoff omits the router assertions' expected/actual/stack details and the full timeout tail. P94 makes those details available in the next diagnostic bundle, instead of applying speculative runtime changes.
+- * Added focused tests for TAP evidence extraction, timeout tails, and compact artifact contents. Local static syntax and YAML checks are performed for this patch; full hosted CI/build remains unverified until applied to GitHub.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P95 — Critical-first CI diagnostics and assistant handoff
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Run targeted historically failing router/Gemini/App Builder recovery tests before broad suites, typecheck, or database migrations.
+- Publish the evidence-rich `ASSISTANT HANDOFF` as the main GitHub Actions job summary.
+- Keep the compact artifact contract: `NEXT_PATCH.md` plus `diagnostics.zip` only on failure.
+- -
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P96 — Evidence-complete compact ASSISTANT HANDOFF
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Overlay on the repository version containing P95 critical-first diagnostics. Purpose: make `check-and-build summary` and `artifacts/ci-checks/NEXT_PATCH.md` contain the same concise, actionable handoff without requiring a separate diagnostics download for ordinary assertion failures.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P97 — Router critical-probe correction. Apply this overlay on top of P96. Changes:
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Make the shared Router test fixture contain at least four deterministic entries even if REGISTRY_SEED shrinks. This preserves coverage for disabled/missing-capability rejection and ensures the call-limit test reaches its intended guard before candidates are exhausted.
+- Pass --test-name-pattern as its own argv element and record the exact argv in ASSISTANT HANDOFF.
+- Report Node test timeout and runner watchdog limits separately.
+- Add three static regression tests to test:compact-ci-artifacts.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P98 — isolate the router policy/call-limit probe. Apply on top of P97. Changes:
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Replaces the filtered run of tests/models.test.mjs for the policy/call-limit critical stage with a dedicated test file.
+- Splits invalid-request stop, policy-rejection stop, and maxCalls behavior into separate named tests so a timeout identifies the exact subtest.
+- The critical stage no longer relies on --test-name-pattern for this probe. Exact argv remains captured in diagnostic evidence.
+- This patch is diagnostic isolation, not a claim that the underlying router defect is fixed.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P99 — trace router policy latency and call-limit timeout. Apply on top of P98. Changes:
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Adds trace markers around policy routeCall, adapter calls, onCall/onHealth hooks, and call-limit retries/backoff/sleep.
+- Does not alter router/product behavior; this is a diagnostic-only patch intended to identify the last operation reached before a timeout.
+- Preserves assertions for policy rejection without fallback and exactly four calls before `call_limit`.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P101 — offline CI suites skip production model start-spacing
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Apply on top of P100. Changes:
+- After P100 the critical router probe was green, but the next diagnostic suites timed out at 60s: `test-core`, `test-models`, `test-files`. Evidence showed ~9–10s between successive expert-endpoint checks in `test-files` — the production default from `minModelIntervalMs` (~6.1s) plus overhead, inherited by servers spawned from tests via `...process.env`.
+- Set `MODEL_MIN_INTERVAL_MS=0` in the child env of `scripts/run-diagnostic-gate.mjs`, `scripts/run-secondary-diagnostic.mjs`, and `scripts/run-independent-checks.mjs` so all offline diagnostic/check stages (and servers they start) skip spacing.
+- Prefix the same env on the main offline `package.json` test scripts (`test:core`, `test:models`, `test:files`, and siblings) so local and non-gated runs stay under the 60s file timeout.
+- No product/router/rate-limit behaviour change in production (env unset → default spacing remains). Rate-limit unit tests that need a non-zero interval can still pass `intervalMs` to `waitForModelStart` or set the env themselves.
+- Verification: diagnostic gate should report PASS for test-core / test-models / test-files (no TIMEOUT). Full secondary/check/live NOT RUN in this sandbox.
+
+## 2026-10-24 (ориентировочно; день восстановлен по версии) — P102 — align CI summary unit test with P96 handoff publisher
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Apply on top of P101. Changes:
+- `tests/models.test.mjs`: test "CI summary: green is one line…" still expected pre-P96 CLI behaviour of `scripts/ci-summary.mjs` (`::error title=BiForge CI::CI: red. First failed: …` when log paths are passed as argv). P96 made that script publish `NEXT_PATCH.md` (or a missing-report stub); it no longer parses log argv.
+- Keep pure-function checks of `ciSummary()` / `firstFailure()` from `scripts/patch-tools.mjs`.
+- Assert current CLI contract: missing report → stub mentioning `NEXT_PATCH.md missing`; present report → stdout is that file.
+- Single FAIL after P101 cleared the timeouts (153 pass / 1 fail in test-models). No product change.
+
+## 2026-10-25 (ориентировочно; день восстановлен по версии) — P103 — test audit: remove obsolete tests, fix check chain
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Apply on top of P102. Changes:
+- Removed 150 tests that guarded wording, file presence, history or the test setup itself (list and rules: `docs/test-audit-p103.md`): 15 whole files (P82–P91 context tooling tests, P95–P98 handoff text checks, `app-builder-goal`, `p93-7-diagnostic-logging`) and 63 tests inside 12 kept files.
+- `package.json`: removed the ten scripts of the deleted tests from `scripts` and from `check`; `test:project-diagnostics` no longer runs `app-builder-contracts` a second time; `test:compact-ci-artifacts` runs only the P94 test; removed the reference to the missing `tests/model-rate-limit-p93-6.test.mjs`; `scripts/ai-test-harness-p93-7.mjs` list updated.
+- Version: `package.json` and `src/config.ts` set to 103 (they were still 94 while CHANGELOG was at P102, so `check-version` could not pass).
+- `tests/compact-ci-artifacts-p94.test.mjs`: dropped the assertions for `LAST_SUCCESSFUL_TEST` and `diagnostics.zip` in the report text, which the P96+ report no longer produces (the first test was failing before P103; now 3/3 pass).
+- CI fix after the first P103 run: `scripts/run-diagnostic-gate.mjs` and `CHECK_SKIP_SCRIPTS` in `ci.yml` no longer list the removed `test:verification-plan`; `tests/model-cascade-p93-5.test.mjs` and `tests/project-build-job-p93-5.test.mjs` now run with `tsx` instead of native `--experimental-strip-types` (the former failed at import: `server/modelRegistry.ts` imports `./adapter.js`, which native stripping cannot resolve; this failure existed before P103).
+- Not changed: scripts and docs of the P82–P91 tools (now without automated tests; candidates for removal), `workspace`/`files` tests, the diagnostic gate and its critical probes.
+- Verification: node syntax check of every remaining test file, `check-version`, `check:docs`, `docs:check`, `architecture:check`, `lint:copy` PASS. NOT RUN: the test suites themselves and `tsc` (dependencies and PostgreSQL are not available here); the first real run is in CI.
+
+## 2026-10-25 (ориентировочно; день восстановлен по версии) — P103.1 — quiet CI handoff and self-contained NEXT_PATCH.md
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `scripts/ci-summary.mjs`: emits no console output and writes nothing to the GitHub Actions step summary; it only creates `NEXT_PATCH.md` if missing.
+- `scripts/patch-quality-report.mjs`: adds the exact repository check chain, best-effort failing-stage rerun commands, and wider redacted source context around reported failure locations so `NEXT_PATCH.md` can be forwarded without the source archive for common failures.
+- Updated CI summary tests to enforce zero console output and verify the report/step-summary files instead.
+- Verification: version consistency and focused tests checked locally where dependencies permit; CI status remains unverified.
+
+## 2026-10-25 (ориентировочно; день восстановлен по версии) — P103.2 — ANR-P1-0 Phase 1 schemas, status vocabulary, read-only validator
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Adds canonical JSON Schema set as flat `docs/schema-*.json` files for Intent/Policy Contract, Change/Impact Plan, Verification Plan, Evidence Record, Artifact Manifest, Handoff Report, and Approval Decision, plus shared `common.schema.json`.
+- Adds `docs/SCHEMA-STATUS-VOCABULARY.md` with the authoritative status enum and non-equivalence rule (`UNKNOWN` / `NOT_RUN` / `BLOCKED` / `TIMEOUT` / `PARTIAL` are never `PASS`).
+- Adds read-only `scripts/schemaValidate.mjs` and focused tests in `tests/schema-validate.test.mjs`. Critical evidence items cannot support overall `PASS` when provenance is incomplete or non-passing.
+- Layout respects repository policy: flat `docs/` tree only (prefixed `schema-*` filenames); no nested `docs/schemas/` directory.
+- Optional npm script `schema:validate` (not wired into the mandatory `check` chain).
+- Active navigation docs (`AGENTS.md`, `DOCUMENTATION-INDEX.md`) and the global audit no longer use archive-candidate paths as entry points; historical phase specs remain on disk pending `ARCHIVE-MOVE-LIST.md` moves.
+- Does **not** change `NEXT_PATCH.md` generation, CI workflows, server runtime, or archive file locations.
+- 
+- ### ANR-P0-001 — start AI-NATIVE-RENOVATION and consolidate documentation entry points (docs consolidation; no product version bump)
+- 
+- Establishes the active AI-NATIVE-RENOVATION programme, with VIX retained as the long-horizon strategic destination.
+- Adds/normalizes the four canonical programme documents under `docs/`:
+-   - `docs/AI-NATIVE-GLOBAL-AUDIT-2026-10.md`
+-   - `docs/AI-NATIVE-RENOVATION-MANDATE.md`
+-   - `docs/AI-NATIVE-RENOVATION-ROADMAP.md` (clean filename; replaces the Unicode/em-dash variant)
+-   - `docs/AI-NATIVE-RENOVATION-TASK.md` (Phase 0 technical assignment only; draft appendices removed)
+- Updates `AGENTS.md` and `docs/DOCUMENTATION-INDEX.md` so the renovation documents are the active entry points; historical P81–P103 status is retained under a historical track.
+- Adds root `ARCHIVE-MOVE-LIST.md` as the exhaustive, reference-checked manual migration checklist (Groups A–D). No files are moved or deleted by this patch.
+- No application source, package scripts, CI workflows, migrations, security controls, or runtime behavior are changed.
+- Verification: documentation-only static consistency checks. Full CI and Markdown link scanner NOT RUN in this preparation environment. User reports baseline CI green.
+
+## 2026-10-25 (ориентировочно; день восстановлен по версии) — P103.3 — drop redundant meta-only tests
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Removes tests that only re-checked process metadata without protecting product behavior or AI handoff quality:
+-   - CHANGELOG release-label / `check-version` duplicate in `tests/ci-diagnostics-chain.test.mjs` (version gate remains `scripts/check-version.mjs` in `npm run check`)
+-   - duplicate `APP_VERSION matches package.json` assertions in `tests/project-mode.test.mjs`
+-   - pure file-existence checks: QA1 regression file list in `tests/core.test.mjs`, backup-restore script exists in `tests/project-mode.test.mjs`, optional e01 script exists in `tests/gates.test.mjs`
+- Keeps diagnostic ZIP integrity, `ci-summary` handoff contract, compact CI packaging (P94), preflight/secrets/path policy, and the `check-version` script itself.
+- No product/runtime behavior change.
+- 
+- ### ANR-P0-002 — five-patch plan for Phases 0–2 and Navigator directive (docs only; no product version bump)
+- 
+- Rewrites `docs/AI-NATIVE-RENOVATION-TASK.md` as the task for P104–P108: P104 documentation/archive closure, P105 evidence records and one handoff generator, P106 tool consolidation and Phase 1 acceptance, P107 verification DAG, P108 fault injection and bounded repair. Each patch has scope, work items, tests, gate and rollback.
+- Records the owner directive (ND-1..ND-6): repository is AI-operated; human readability is not a goal; limits are security and product function, enforced by tests/evidence; mainstream, line-oriented source retained for verifiability; context budget for fresh sessions; `archive/` is not context.
+- `AGENTS.md`: current phase and directive summary updated. No source, script, CI, migration or archive-location change.
+- Findings recorded for P104 (from static search of the P103.3 tree): `tests/context-benchmark.test.mjs` is unwired and its fixture `tests/context-benchmark-gold-p84.json` is absent; `acceptanceReport.mjs` and `architectureCheckBoundaries.mjs` write into `docs/`; several scripts name documents that do not exist.
+- Verification: `check-version`, `check:docs`, `lint:copy` run locally (see handoff). Full CI NOT RUN; CI status of P103.3 remains unverified.
+
+## 2026-10-25 (ориентировочно; день восстановлен по версии) — P104 — close Phase 0: delete superseded documents, tests no longer read documentation
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Deleted (history stays in git and the owner's backups): `docs/TASK-CONTEXT-P85.md`, `CHANGE-IMPACT-P86.md`, `VERIFICATION-PLANNER-P87.md`, `REAL-TASK-BENCHMARK-P88.md`, `INTENT-CONTRACT-P89.md`, `CONTEXT-REFRESH-P90.md`, `CONTEXT-COMPLETENESS-P91.md`, `PROJECT-MODE-DIAGNOSTICS-P92.md`, `TEST-HARNESS-P93.7.md`, `AI-NATIVE-ROADMAP-P81-P84.md`, `AI-NATIVE-ROADMAP-P85-P91.md`, `AI-TRANSFORMATION-SPEC.md`, `DOCUMENTATION-BASELINE.md`, `test-audit-p103.md`, `PROJECT-MODE-DIAGNOSTICS-ROADMAP.md`, `tz-appbuilder.md`, `USER-GUIDE.md`; JSON snapshots `context-locality-p82`, `contracts-verification-p83`, `context-benchmark-p84`, `context-benchmark-verification-p84`, `context-baseline-v80`, `generated-acceptance-summary`, `generated-boundary-report`; the whole `archive/` directory; root `ARCHIVE-MOVE-LIST.md`; `tests/context-benchmark.test.mjs` (not run by any script, fixture `tests/context-benchmark-gold-p84.json` absent); `scripts/check-docs.mjs`.
+- Live requirements moved first: test harness and Project Mode diagnostics (including the unfinished P92 production verification) into `docs/OPERATIONS.md`; App Builder invariants into `docs/architecture-guardrails.md`.
+- Removed `check:docs` from `package.json` (script, `check` chain, `docs:check`), `scripts/qa.mjs`, `scripts/acceptanceReport.mjs`, `scripts/architectureVerifyChange.mjs`, `scripts/ai-test-harness-p93-7.mjs`, `scripts/patch-pack.mjs` and `tests/feature-manifest.json` (intentional removal of a guarded script). Suggested-command lists in the P85–P91 tool libraries updated.
+- `tests/security.test.mjs`: the GitHub-write default is now asserted from `server/githubIntegration.ts` and `.env.example`, not from `AGENTS.md`. The assertion is not weakened: it still fails if writes become enabled without `GITHUB_DIFF_UPLOAD=true` or if the `github_write_disabled` guard disappears.
+- `acceptanceReport.mjs` and `architectureCheckBoundaries.mjs` write to `artifacts/qa/` instead of `docs/`.
+- `AGENTS.md`, `docs/DOCUMENTATION-INDEX.md`, `docs/AI-NATIVE-RENOVATION-ROADMAP.md`, `docs/AI-NATIVE-RENOVATION-TASK.md`, `docs/AI-NATIVE-GLOBAL-AUDIT-2026-10.md`, `docs/typing-and-naming.md` updated. Version 104.
+- Decisions recorded: Navigator cancelled all pending decisions for the programme; documents the assistant does not need are deleted.
+- Not changed: product behaviour, migrations, CI workflows, security controls, the P85–P91 tools (P106).
+- Known limitations: scripts still name documents that never existed (listed in the task file, P106). Hosted CI for this patch not yet run.
+
+## 2026-10-25 (ориентировочно; день восстановлен по версии) — P105 — evidence records, fail-closed handoff, Navigator Charter
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- New `scripts/evidenceLib.mjs`: Evidence Record builder (provenance, redaction, status mapping where a gate-skipped row is BLOCKED and an interrupted row UNKNOWN), fail-closed assessment (missing, malformed, schema-invalid, contradictory records; critical PASS without a log; result rows without evidence), Handoff Report builder and schema-valid fallback.
+- `run-diagnostic-gate.mjs`, `run-secondary-diagnostic.mjs`, `run-independent-checks.mjs` write `evidence-*.json` and advertise them in `results.json` (`evidence.records`); secondary and independent runners honour `CI_LOGS_DIR`.
+- `patch-quality-report.mjs`: new `PATCH_STATUS=UNVERIFIED` when a run would be PASSED but its evidence has critical problems; new lines `EVIDENCE=`, `EVIDENCE_PROBLEMS=`, `HANDOFF_JSON=`; writes `handoff-report.json`. Real failures stay FAILED. Legacy results without the marker behave as before. `ci-summary.mjs` keeps its silent fallback and adds a schema-valid fallback `handoff-report.json`. `package-ci-artifacts.mjs` bundles records and handoff JSON into `diagnostics.zip` on failure or UNVERIFIED.
+- `tests/evidence-p105.test.mjs` (15 tests, run by `test:compact-ci-artifacts`): all critical problem codes, generator status matrix, fallback, end-to-end runner → generator. Mutation check: disabling the UNVERIFIED rule or the BLOCKED mapping makes tests fail. `tests/schema-validate.test.mjs` no longer asserts that a Markdown file exists (tests do not read documentation).
+- `AGENTS.md`: Navigator Charter (laws C1–C11, reversal table, conflict and reporting rules) added as the first section and declared to override all other documents. `docs/AI-NATIVE-RENOVATION-TASK.md` section 1 now points to it; P105 section recorded as delivered. `docs/OPERATIONS.md` section 10, `docs/DOCUMENTATION-INDEX.md`, roadmap header updated. Version 105.
+- Decisions recorded (Navigator, 2026-10-25): charter lives in `AGENTS.md` with other documents only referring to it; no hash-based protection test; UI and in-app guide remain human-oriented.
+- Not changed: product behaviour, migrations, CI workflow files, security controls. The generator and the fallback remain two files by design.
+- Known limitations: records prove command outcomes, not production behaviour; hosted CI for P105 not yet run; scripts naming non-existent documents remain for P106.
+
+## 2026-10-26 (ориентировочно; день восстановлен по версии) — P106 — close Phase 1: retire legacy planners, fail-closed CI evidence gate, check graph
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Retired (assistant decision under the Navigator Charter; Navigator cancelled pending decisions): the P82–P91 planner tools — `scripts/architectureContextLib.mjs`, `architectureContextPlan.mjs`, `architectureContextBaseline.mjs`, `architectureTaskContextLib.mjs`, `architectureTaskContextPlan.mjs`, `architectureImpactLineage.mjs`, `architectureImpactLineageLib.mjs`, `contextBenchmark.mjs`, `contextBenchmarkLib.mjs`, `verificationPlanner.mjs`, `verificationPlannerLib.mjs`, `intentContract.mjs`, `intentContractLib.mjs`, `realTaskBenchmark.mjs`, `realTaskBenchmarkLib.mjs`, `contextRefreshProfile.mjs`, `contextRefreshProfileLib.mjs`, `contextCompletenessGuard.mjs`, `contextCompletenessGuardLib.mjs`, and fixtures `tests/p88-real-task-benchmark.json`, `tests/p88-real-task-results-template.json`. Reason: none emitted a Phase 1 schema artifact, none was run by CI, none had tests since P103, one read a missing fixture, and a fresh session gains nothing from them (charter C4). npm scripts `context:plan`, `context:baseline`, `benchmark:context`, `context:task`, `impact:lineage`, `verification:plan`, `benchmark:real-tasks`, `intent:contract`, `context:refresh-profile`, `context:completeness` removed. `architecture:map`, `architecture:check`, `architecture:impact`, `verify:change` stay.
+- New `scripts/ci-evidence-gate.mjs` and a CI step "Evidence gate (fail closed)" in `.github/workflows/ci.yml` after report generation: the job fails when `NEXT_PATCH.md` is missing, `PATCH_STATUS=UNVERIFIED`, `HANDOFF_JSON` is absent or schema-invalid, or any `evidence-*.json` violates its schema. The fallback handoff from `ci-summary.mjs` satisfies it.
+- New `scripts/statusGraph.mjs`, `npm run status:graph`, generated `docs/generated-check-graph.json` (check → files it runs → source modules), deterministic; `--check` (in `docs:check`) detects staleness; `--overlay <dir>` writes `artifacts/qa/status-graph-run.json` with last statuses from `results.json` (missing = NOT_RUN, skipped = BLOCKED). `docs:generate` includes it.
+- Dangling document references removed from `gate-eval.mjs`, `evidence-collect.mjs`, `staging-drills.mjs`, `patch-pack.mjs`; `golden-eval.mjs` writes to `artifacts/qa/` instead of a non-existent `ARCHIVE/`. No logic changed.
+- Tests: `tests/evidence-p105.test.mjs` extended (gate: pass, UNVERIFIED, missing report, missing structured handoff, schema-invalid record, fallback), new `tests/status-graph-p106.test.mjs` (determinism, referenced files exist, stale detection, overlay). Both run in `test:compact-ci-artifacts`.
+- Decision recorded: machine data (schemas, architecture policy, generated inventories) stays in `docs/`. Moving it gives no gain for security, function or context cost, and tests no longer read prose. Not done: `schema:validate` is not a bare step of `npm run check` (it needs arguments); schema checks run through the tests and the evidence gate.
+- `AGENTS.md` command list rewritten to the commands that exist; `docs/architecture-guardrails.md`, `docs/AI-NATIVE-RENOVATION-TASK.md`, roadmap header, index updated. Version 106.
+- Phase 1 gate: missing, malformed or contradictory critical evidence cannot be reported as success (P105 generator + P106 CI gate); a generator failure still yields a bounded handoff; no legacy tool without a schema role remains. Hosted CI for P106 not yet run.
+
+## 2026-10-26 (ориентировочно; день восстановлен по версии) — P107 — Phase 2a: verification DAG, one runner for `check` and CI
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- New `docs/verification-manifest.json`: 27 checks, each with id, argv, prerequisites (`needs`), `timeoutMs`, `memoryLimitMb` (`--max-old-space-size`), `safeToRun`, `parallelGroup`, `critical`, required environment and profiles `check` (23 checks) and `ci` (27). It replaces the order embedded in `ci.yml`, the `check` chain and `CHECK_SKIP_SCRIPTS`. Time limits are the CI-proven legacy limits; none was lowered.
+- New `scripts/dagLib.mjs` (pure: manifest validation, decisions, scheduling) and `scripts/run-dag.mjs` (executor, `--profile`, `--manifest`, `--concurrency`, `--plan`). Independent checks always run to completion; a check whose prerequisite did not PASS is `BLOCKED` with the prerequisite named; `safeToRun=false` without `DAG_ALLOW_UNSAFE=true` is `SKIPPED_BY_POLICY` with the rule; a missing required environment is `BLOCKED`; limits give `TIMEOUT`; every row gets an item in `evidence-dag.json` (P105 record); `results.json` lists blocked checks with reasons. Manifests with cycles, missing prerequisites, duplicate ids, profile gaps or bad limits are rejected (exit 2, no results). Children never inherit `DATABASE_URL` or `PGSSLMODE`; `DAG_TIMEOUT_SCALE` can only raise limits. Default concurrency 1; only checks sharing a non-null `parallelGroup` (`static`) may overlap.
+- `package.json`: `check` = `node scripts/run-dag.mjs --profile check`; `test:compact-ci-artifacts` also runs `tests/dag-p107.test.mjs`. Version 107.
+- `.github/workflows/ci.yml`: the diagnostic gate, secondary gate, migration, independent checks, live, API and build steps are one step "Verification DAG" (profile `ci`, `DAG_ALLOW_UNSAFE=true`, `DAG_TEST_DATABASE_URL`, 60 min). Gitleaks, report generation, evidence gate, summary and packaging remain separate steps.
+- Deleted: `scripts/run-diagnostic-gate.mjs`, `scripts/run-secondary-diagnostic.mjs`, `scripts/run-independent-checks.mjs` (superseded; no other consumer). `scripts/patch-quality-report.mjs`: a run with any BLOCKED, SKIPPED_BY_POLICY, NOT_RUN, UNKNOWN or PARTIAL row is `UNVERIFIED` (the CI evidence gate fails it); counts and stage list include them; critical-log names come from the rows; workflow log is `ci-dag.log`. `scripts/statusGraph.mjs` reads the manifest (27 checks with `needs`, `profiles`); `scripts/patch-pack.mjs` expands the check profile from the manifest. `docs/generated-check-graph.json` and `docs/generated-module-map.json` regenerated.
+- Tests: `tests/dag-p107.test.mjs` (10 tests): real manifest valid and keeps every legacy check and limit; invalid manifests rejected; planted failure (siblings finish, dependants BLOCKED with prerequisite, status not PASS, patch report not PASSED); TIMEOUT and scale clamp; SKIPPED_BY_POLICY and BLOCKED by environment are UNVERIFIED and fail the evidence gate; DATABASE_URL isolation; expected-output enforcement; parallel-group scheduling; `--plan`. The P105 end-to-end test now drives the DAG runner. Tests clear `DAG_*`/`NODE_OPTIONS` of the outer environment. Mutation check: disabling blocking, the unsafe policy, environment isolation, the timeout clamp, cycle detection, the UNVERIFIED rule, expected-output enforcement or group scheduling each fails at least one test.
+- Behaviour changes disclosed (Tier 1): `test:database:live` and `test:bx06:api` are BLOCKED, not run, when `db-migrate` fails (before: ran and failed on their own); minimum suites are BLOCKED (was SKIPPED) after a critical probe failure; the four critical probes also run in the local `check` profile; database stages need `DAG_ALLOW_UNSAFE=true`; the migration now runs after the test checks instead of before them (independent of them).
+- Verification (local, Node 22.22.2, Linux): `node scripts/run-dag.mjs --profile check` 23 PASS, 0 FAIL, 239 s (earlier run: 22 PASS and 1 FAIL, a test of this patch that leaked the outer `NODE_OPTIONS`; fixed and re-run); `patch-quality-report` on that run `PATCH_STATUS=PASSED`, `EVIDENCE=complete`, evidence gate OK; `npm run docs:check`, `architecture:check`, `lint:copy`, `typecheck`, `build` OK; `.github/workflows/ci.yml` parses. NOT RUN: profile `ci` (no PostgreSQL here: `db-migrate`, `test:database:live`, `test:bx06:api`), gitleaks, hosted CI.
+- Time gate (agreed limit +15 % over the last green P106 run): baseline duration NOT PROVIDED, so this part of the Phase 2a gate is NOT_RUN; `wallClockMs` in `results.json` and the job duration of the first hosted P107 run are to be compared with baseline x 1.15.
+- Known limits: runner interruption (SIGTERM, cancellation) is not handled by the runner itself: a killed run leaves `active` in `results.json`, which the generator reports as FAILED (fault injection is P108); no repair logic; parallel execution is implemented and tested on synthetic manifests only, CI stays at concurrency 1; hosted CI for P107 not yet run.
+- Rollback: restore the previous `package.json` `check` chain, `ci.yml`, the three deleted runners, `patch-quality-report.mjs`, `statusGraph.mjs`, `patch-pack.mjs`, `tests/evidence-p105.test.mjs` and delete the manifest, `dagLib.mjs`, `run-dag.mjs`, `tests/dag-p107.test.mjs`; run `npm run docs:generate`.
+
+## 2026-10-26 (ориентировочно; день восстановлен по версии) — P108.2 — always-on assistant CI diagnostics and five-cycle history
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Every green/red CI run now packages `NEXT_PATCH.md`, `diagnostics.zip`, `ci-metrics.json`, and `ci-history.json` into `biforge-ci-report`.
+- Synchronised `package.json`, `package-lock.json`, and `src/config.ts` on version 108 so version-consistency cannot fail from the previously observed package/app mismatch.
+- Diagnostics retain all available logs and evidence, including passing-check logs, with secret redaction; current check counts/statuses/durations and up to four prior completed CI cycles are recorded.
+- Prior cycle duration comes from GitHub Actions run/job/step metadata; per-check counts are read from retained artifacts. Legacy/missing metrics remain unknown. API failure does not block the current archive.
+- Tests cover green/red packaging, all-log retention, history fallback and count accuracy. Hosted green/red artifact verification remains NOT_RUN until this patch is applied and CI executes.
+
+## 2026-10-26 (ориентировочно; день восстановлен по версии) — P108.3 — HF1 — align artifact test contract and make handoff actions specific
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Updated the compact-artifact regression tests to expect exactly `BIForge-NEXT-PATCH.md` and `biforge-ci-logs.zip`, while asserting that the ZIP retains successful and failed stage logs, result evidence, an index, and redaction.
+- Improved `NEXT_ACTION`: the observed stale packaging assertion now produces a specific repair instruction and exact validation commands; other failures name the failed stages and rerun commands, while timeouts receive separate handling.
+- Added a regression test proving that this failure is translated into an actionable handoff rather than a generic instruction.
+- Validation in this mini-patch: syntax and patch structure checked; full test suite and hosted CI remain NOT_RUN until applied to the current branch.
+
+## 2026-10-26 (ориентировочно; день восстановлен по версии) — P109 — Phase 2 formal acceptance, audit, and Phase 3 foundation plan
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Recorded Navigator Tier-3 decisions of 2026-10-26: Phase 2 accepted and closed; P108.3 CI-artifact contract confirmed; P92 production diagnostics frozen until full AI-native renovation; authorization topics excluded from the critical path.
+- Phase 2 acceptance audit: reviewed existing DAG, fault-injection, bounded-repair, evidence/handoff and CI packaging evidence against the Phase 2 gate; all criteria PASS; remaining risks documented as non-blocking.
+- Updated `AGENTS.md` current-status (phase, freeze, authorization posture) and `docs/AI-NATIVE-RENOVATION-ROADMAP.md` (Phase 2 closed, current phase Phase 3 foundation).
+- Replaced `docs/AI-NATIVE-RENOVATION-TASK.md` with the decision log, audit report, and detailed forward plan (P110 Intent/Policy Contract foundation → capability graph → context selection → verification binding).
+- Bumped product version to 109 (`src/config.ts`, `package.json`).
+- No runtime, DAG, repair or CI packaging behaviour change. Verification: version-consistency and Markdown syntax; full CI post-apply.
+
+## 2026-10-26 (ориентировочно; день восстановлен по версии) — P110 — Intent/Policy Contract foundation and diagnostics clean-up
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added `scripts/intentContractLib.mjs`: build, semantic gate, and approved-policy claim check for Intent/Policy Contract instances. Requirement/constraint/invariant items may not carry source=assumed|inferred (no silent promotion). Critical items with source unknown/assumed or contract status UNKNOWN/PARTIAL block release-style claims.
+- Added `tests/intent-contract-p110.test.mjs` (7 tests): schema shape, promotion rejection, assumption allowance, policy-block rules, full example contract for this patch validates against `schema-intent-policy-contract.json`.
+- Wired the new tests into `test:compact-ci-artifacts` and added `test:intent-contract`. Also included the existing P108 fault-injection tests in the compact suite for continuous coverage.
+- Diagnostics: removed Vite `__dirname` configLoader warning by switching `vite.config.ts` to `import.meta.url` / `fileURLToPath` (eliminates unsupported-feature noise in every CI build log).
+- No application runtime, DAG, repair, or CI packaging contract change.
+- Version 110.
+
+## 2026-10-26 (ориентировочно; день восстановлен по версии) — P111 — Capability / impact graph (v1)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added `scripts/capabilityGraphLib.mjs` and `scripts/capabilityGenerateGraph.mjs`: build a directed capability graph from existing machine inventories (module map, routes, env, migrations, verification-manifest, check-graph) plus optional Intent/Policy Contracts.
+- Graph nodes carry explicit status `known` | `unknown` | `stale`; unknown/stale are never promoted. Edges include depends_on, exposes, produces (mutating HTTP → side_effect), covers, needs, impacts, declares, modifies.
+- Output: `docs/generated-capability-graph.json` (regenerated by `npm run docs:generate`; `--check` in `docs:check`).
+- Tests: `tests/capability-graph-p111.test.mjs` (5 tests) — structure, status honesty, intent linking, loader resilience, side-effect heuristic.
+- Wired into `test:compact-ci-artifacts` and `test:capability-graph`.
+- No application runtime or CI packaging change. Version 111.
+
+## 2026-10-27 (ориентировочно; день восстановлен по версии) — P112 — Context selection and impact planning on the capability graph
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added `scripts/contextSelectLib.mjs` and `scripts/contextSelect.mjs`: seed paths → bounded graph context (maxDepth) → schema-shaped Change/Impact Plan (`schema-change-impact-plan`).
+- Unresolved seeds and unknown/stale graph nodes remain explicit; plan status becomes PARTIAL/BLOCKED rather than silent PASS.
+- CLI: `npm run context:select -- path [path...]` (stdin paths supported); `--json`, `--plan-out`, `--max-depth`.
+- Tests: `tests/context-select-p112.test.mjs` (6) including schema validation of emitted plans; wired into `test:compact-ci-artifacts` and `test:context-select`.
+- Complements existing `architecture:impact` heuristics with graph-native selection; does not replace runtime or CI packaging.
+- Version 112.
+
+## 2026-10-27 (ориентировочно; день восстановлен по версии) — P113 — User-outcome architecture contract and three-agent roadmap
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Reframed programme acceptance around delivered user value: useful conversational answers, a persistent expert investigation ending in an actionable plan, and a verified software artifact delivered to the user. Green CI remains necessary evidence, not product acceptance.
+- Added `docs/AI-USER-VALUE-ARCHITECTURE-P113.md` as the canonical AI-facing target contract, end-to-end audit procedure, acceptance scenarios, metrics, migration/rollback rules, and proposed P114–P120 sequence.
+- Target product has exactly three agents: Conversational Agent, Expert Problem-Solving Agent, and Complex Software Architect Agent. Each owns its instructions, orchestration/state machine, model cascade, output contract and acceptance suite; low-level infrastructure may be shared.
+- Clarified C1/C7: repository specifications, audit plans, roadmaps and acceptance contracts are permitted when they direct AI implementation/verification; external-reader manuals and guides are not repository deliverables. Product-facing human text remains in the UI.
+- No runtime behavior, prompt, provider, routing, production, or user-data changes. Product version metadata advances to 113. Existing four modes are not removed by P113.
+- Verification: documentation/charter consistency and patch packaging checked locally. Runtime audit, product scenarios, full check suite and hosted CI: NOT_RUN for this docs/spec-only patch. P114 must reproduce and trace the reported failures before root causes are asserted.
+
+## 2026-10-27 (ориентировочно; день восстановлен по версии) — P114 — User-outcome audit and root-cause map
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Audited the P112 source tree and supplied production diagnostics across Simple, Expert, Project novice, and Project professional workflows. Added `docs/AI-USER-VALUE-AUDIT-P114.md` with evidence labels, source/log trace, ranked findings, root-cause confidence, acceptance gaps, and per-finding next actions.
+- Confirmed a production App Builder failure (`invalid_spec`, zero files, ~73 seconds); confirmed web search is opt-in and some logged conversations skipped it; confirmed Simple and Expert share `/api/conversation` orchestration; traced the Expert stage/state design and project build branches.
+- Separated observed facts from hypotheses. Live browser/provider reproduction of the four reported user failures was NOT_RUN because the supplied archives do not contain an authenticated interactive session or all original prompts. Verifier/AbortSignal/crypto/dependency findings remain scoped to what evidence proves.
+- Recorded the mandatory stop rule: if a future patch improves internal structure without demonstrated user-outcome improvement, stop and ask the Navigator before proceeding.
+- No runtime behavior, prompt, routing, provider, database, production or user-data changes. Version metadata advances to 114.
+- Verification: audit consistency, source references, patch contents and version metadata checked locally. Runtime tests, browser E2E, live-provider tests, full CI and hosted CI: NOT_RUN in P114. Navigator reports the preceding CI green; that does not establish P114 verification or product acceptance.
+
+## 2026-10-27 (ориентировочно; день восстановлен по версии) — P115 — Canonical documentation consolidation and roadmap correction
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Replaced per-patch user-outcome documents with one current specification (`docs/AI-USER-VALUE-SPEC.md`) and one rolling evidence report (`docs/AI-USER-VALUE-REPORT.md`), carrying forward the P113 target and P114 evidence/limitations.
+- Updated the charter, operating rules, active task, roadmap, documentation index and handoff to use one authoritative roadmap and one consistent sequence: P116 Conversational Agent, P117 Expert Problem-Solving Agent, P118 Complex Software Architect Agent, P119 migration to three agents, P120 cross-agent acceptance.
+- Clarified that repository documents are internal AI working material; the Navigator may inspect selected control documents; only the application UI is external user-facing.
+- Established the default rule to update ongoing documents in place, retain only useful evidence/history, and delete superseded duplicates using the Navigator's manual workflow.
+- Verification: documentation paths, cross-references, patch order and version metadata checked locally. Runtime tests, browser E2E, live-provider tests and CI: NOT_RUN. No runtime changes; no product repair claimed.
+- Limitations: P114's end-to-end reproduction gaps remain. P115 is documentation/control-plane only.
+- Version 115.
+
+## 2026-10-29 (ориентировочно; день восстановлен по версии) — P117 — Expert problem-solving contract and multi-provider model cascade
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Strengthened Expert-mode instructions to maintain a structured investigation across turns: problem framing, fact/assumption separation, competing hypotheses, decisive unknowns, trade-offs, and actionable next steps; no unexplained stage dead ends.
+- Standardized the primary Gemini order in Simple, Expert, and Project cascades: `gemini-3.5-flash-lite` → `gemini-3.1-flash-lite`.
+- Added hourly, minimal live probes for `gemini-3.6-flash`, `gemini-3.8-flash`, and `gemma-4`; candidates enter the Gemini cascade only after a successful probe. Probe outcomes are logged; no key means no probe.
+- Added opt-in cross-provider fallback to Groq Cloud and Cloudflare Workers AI using the existing OpenAI-compatible adapter. Disabled by default to prevent unapproved cross-provider data transfer or cost. Project analysis and staged App Builder receive the same explicit opt-in path.
+- Added regression tests for candidate gating, probe failures, and hourly throttling. No manifest included per Navigator instruction.
+- Verification: static source edits and version metadata checked. Runtime tests, typecheck/build, live provider probes, and CI: NOT_RUN in this patch environment. No claim that external providers are reachable or that Expert E2E acceptance has passed.
+- Limitations: `gemma-4` is probed using the exact ID requested; if Google does not expose that exact endpoint to this API key, it remains unavailable. External fallback currently handles JSON/text prompts, not native image/file parts. Hourly probes run per application process/replica, so deployments with multiple replicas can make duplicate probes.
+- Version 117.
+
+## 2026-10-29 (ориентировочно; день восстановлен по версии) — P117.1 — Universal Model Resilience Layer planning contract
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Documentation-only planning patch. Added a bounded future specification for a provider/model registry, health monitor, task-aware router, response validator, and recovery engine, planned for P121 after the current P116–P120 line.
+- Captured the Navigator’s candidate model families and potential access channels without asserting that exact IDs, endpoints, free quotas, current availability, pricing, or quality are verified.
+- Specified layered health checks and quality evaluation, quota-aware/staggered probes, bounded retries, circuit breakers, context preservation, independent provider failure domains, selective critique, and truthful user-facing failure behavior.
+- Recorded open decisions on quota/spend budgets, probe policy, cross-provider data transfer, selective verification, telemetry retention, local inference feasibility, and candidate endpoint validation. These must be resolved before P121 launch.
+- No runtime code, provider configuration, credentials, dependencies, or product version changed. Tests/build/CI/provider checks: NOT_RUN for P117.1. This patch does not resolve the prior P115 CI/version mismatch or accept P117.
+
+## 2026-10-30 (ориентировочно; день восстановлен по версии) — P118.3 — Spec bounded repair + assistant diagnostics
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Live #3: planner returned parseable JSON that failed Spec validation; recovery did not run (only on unparseable).
+- Spec stage: explicit `schemaVersion:1`, `parseJsonLenient`, `validateSpec` with issue list, one recovery call that includes previous issues, concrete `failureReason` / `error.detail`.
+- Diagnostics: `spec_attempt`/`spec_repair`/`spec_failed` events with text previews; adapter logs model `responsePreview` and forwards event data into application logs.
+- Tests: `tests/app-builder-spec-repair-p118.test.mjs`.
+- APP_VERSION stays 118 (version = phase number; sub-patches P118.x do not bump it).
+
+## 2026-10-30 (ориентировочно; день восстановлен по версии) — P118.3.1 — CI repair for P118.3
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- CI run on 1a98a6a was red (4 DAG nodes): `version-consistency`, `typecheck`, `build`, `test:compact-ci-artifacts`.
+- Root causes: (1) P118.3 bumped APP_VERSION/package.json to 119 while the release label is P118.3 — `check-version` requires the CHANGELOG major to equal APP_VERSION; version restored to 118. (2) `appBuilder/core-engine.ts`: with `strict:false` TypeScript does not narrow `{ok:true}|{ok:false}` by `!x.ok`; failure fields are now read through `'error' in x` / `'issues' in x`. (3) `test:compact-ci-artifacts` (P105 end-to-end) failed only because it runs `version-consistency`; fixed by (1).
+- No behavior change in the Spec repair logic.
+
+## 2026-10-30 (ориентировочно; день восстановлен по версии) — P118.3.2 — Single version source (package.json) and documentation audit
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Version: `package.json` is the only source. New field `"patch"` (last applied patch, e.g. `118.3.2`); `"version"` must equal its first number. `src/config.ts` derives `APP_VERSION`/`APP_PATCH` from `package.json` (the browser bundle receives only these two fields via a Vite plugin); diagnostics `release` = `patch`.
+- `scripts/check-version.mjs` validates `package.json` only; it no longer reads `src/config.ts`, `server.ts` or `CHANGELOG.md`. Tests in `tests/core.test.mjs` rewritten accordingly.
+- `scripts/patch-tools.mjs` `versionPreflight` (called by `patch-pack`): `package.json` must be in every patch; patch number must match `--patch`, must be higher than the base patch and not below the program version.
+- `tsconfig.json`, `tsconfig.server.json`: `resolveJsonModule`. `scripts/patch-quality-report.mjs`: version context from `package.json`.
+- Documentation audit: `AGENTS.md` (new "Version and patch numbering", status, evidence rule, navigation), `docs/AI-OPERATING-RULES.md`, `docs/DOCUMENTATION-INDEX.md`, `docs/AI-NATIVE-RENOVATION-TASK.md`, `docs/AI-NATIVE-RENOVATION-ROADMAP.md` (P118 exit gate), `docs/AI-USER-VALUE-REPORT.md` (new records, title fixed), `docs/AI-ENVIRONMENT-CONTEXT.md`, `docs/OPERATIONS.md`, `NEXT_PATCH.md`.
+- Verification (local): `tsc` client+server, `build`, `test:core`, `test:app-builder`, `test:compact-ci-artifacts`, full `ci` DAG. Hosted CI and live workflow NOT_RUN.
+- Known limitation: sub-patches share one program version; `/health` reports `version` and `commit` only (patch is in diagnostics `release`).
+
+## 2026-10-30 (ориентировочно; день восстановлен по версии) — P118.3.3 — Code-stage file marker repair (live run on 9ff44ac)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Live evidence (OBSERVED, commit `9ff44ac`): spec and plan passed; unit `index.html` failed with `missing_expected_file_or_truncated`. The model returned a complete file (`finishReason=STOP`, 3703 chars) under the header `<<<FILE path>>>index.html`: it copied the placeholder `path` from the prompt. The parser read `path` as the file name. Reproduced locally with the same output shape.
+- Prompt (`appBuilder/core-prompts.ts`): the coder prompt now names the real header `<<<FILE index.html>>>`; no copyable placeholder. `PROMPT_VERSION` → `static_site.v2` (invalidates cached unit results).
+- Parser (`appBuilder/core-markers.ts`): with an expected path it deterministically accepts three known slips and reports them in `coerced`: placeholder header, decorated header (`path=index.html`), code fence around the content. A different file name is never accepted.
+- Engine (`appBuilder/core-engine.ts`): one bounded repair call per file when the expected file is missing or the reply is cut off (counts against the call budget; skipped when the budget is used or the job is cancelled). New events `unit_attempt` (found paths, issues, `finishReason`, text preview, coerced) and `unit_repair`. Failure reason is now specific: `expected_path_not_found:index.html (found: …)`.
+- Adapter (`server/appBuilderAdapter.ts`): `unitId` carried in event data is no longer dropped from application-log details.
+- Tests: `tests/app-builder-unit-repair-p118.test.mjs` (7 tests, mutation-checked); `test:app-builder` script updated; cache-key test no longer uses the now-current prompt version as the "other" one.
+- Not evaluated: hosted CI, a live run, later units/validators (`styles.css`, `storage.js`, `app.js`, `refs`, `acceptance`) and ZIP packing/verification — the live run has never reached them.
+
+## 2026-10-30 (ориентировочно; день восстановлен по версии) — P118.4 — Documentation Order (DOC-ORDER-1)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Introduced three protected primary documents at repository root:
+-   - `TECHNICAL_SPECIFICATION.md` — complete engineering specification (architecture, data model, API, three agents, REQ-IDs, acceptance).
+-   - `ROADMAP.md` — sequential implementation plan from empty repository through P118 and forward phases P119–P121.
+-   - `TECHNICAL_REPORT.md` — historical reconstruction and evidence record with confidence levels.
+- Updated `AGENTS.md`: new laws **D1–D4** (protection against semantic reduction and fragmentation), status, reversal table, reporting requirements.
+- Updated `docs/DOCUMENTATION-INDEX.md`: protected documents listed first; binding rules restated.
+- Added `scripts/docs-integrity.mjs` — machine guard for existence, required sections and REQ-ID baseline.
+- No runtime behaviour change. Version stays 118; patch field becomes `118.4`.
+- 
+- **Verification:** `node scripts/docs-integrity.mjs` must report PASS.  
+- **Not evaluated:** any product live run (this is a pure documentation + guard patch).
+
+## 2026-10-30 (ориентировочно; день восстановлен по версии) — P118.5.1 — Archive Delivery Canon (implementation)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Staged App Builder is the **default** A3 path (`stagedEnabled` true unless `APP_BUILDER_ENGINE=legacy|off|pipeline`).
+- `POST /code/build` without `engine` → staged (202 + jobId). Missing DB/adapters → `STAGED_UNAVAILABLE` (not silent legacy).
+- Legacy IR pipeline only with `engine=legacy` (or alias `pipeline`) **and** `ALLOW_LEGACY_APP_BUILDER=true`.
+- Staged SUCCESS without a stored artifact is forced to failed (`archive_missing` / `artifact_save_failed`).
+- `publicJob.downloadUrl` only when `artifactId` is set (artifact download route only).
+- UI ProjectMode no longer sends `engine: 'pipeline'` on program build.
+- Tests: `tests/archive-delivery-p118-5-1.test.mjs`.
+- E2E download proof follows in P118.5.2.
+
+## 2026-10-30 (ориентировочно; день восстановлен по версии) — P118.5.2 — Archive delivery E2E proof
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added `tests/archive-delivery-e2e-p118-5-2.test.mjs`: fake-model multi-file static_site build → JSZip open → required paths (`index.html`, `style.css`, `app.js`, `README.md`) + `build-report.json`.
+- Delivery contract checks via `publicJob` + `classifyBuild` / `zipVerified` from `scripts/p118-architect-live-lib.mjs`.
+- SUCCESS without `downloadUrl` or without a verified ZIP classifies as **FALSE_SUCCESS**.
+- `package.json` patch field `118.5.2`; script `test:archive-delivery` runs archive-delivery unit + E2E tests.
+- Live architect workflow already enforces ZIP verification; no live-script change required in this patch.
+- P118 exit still requires Navigator review of evidence (offline tests + preferred live run).
+
+## 2026-10-30 (ориентировочно; день восстановлен по версии) — P118.5.4 — Live script staged default + audit alignment
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `scripts/p118-architect-live.mjs`: stop sending `engine: 'pipeline'` (mapped to legacy and returned `LEGACY_DISABLED` on live commit `bd0e95d`). Build requests now use the staged default so exit evidence measures the Archive Delivery Canon path.
+- Documentation: refreshed `docs/AI-NATIVE-RENOVATION-TASK.md` to match applied 5.1–5.3 and this fix; audit report `docs/AUDIT-2026-10-29.md`; DOCUMENTATION-INDEX entry; ARCHIVE-DELIVERY-CANON numbering aligned with shipped patches.
+- Live transcript evidence (OBSERVED): build_request HTTP 409 `LEGACY_DISABLED` when script still forced pipeline — fixed in this patch (code path only; re-run live after deploy).
+- CI on `bd0e95d` was PASS (26/26) after P118.5.3 adapter test fix; this patch does not change unit-test expectations beyond live client.
+- 
+- # P118.5.3 — CI: align stagedEnabled adapter test with P118.5.1 default
+- 
+- `tests/app-builder-adapter-p93-3.test.mjs` expected `stagedEnabled({}) === false`; staged is default-on since P118.5.1. Test updated (applied on green CI `bd0e95d`).
+
+## 2026-10-30 (ориентировочно; день восстановлен по версии) — P118.5.5 — Dom-wiring validator + architecture boundaries + DAG
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **False SUCCESS fix (core):** new required static validator `dom-wiring` — every `getElementById` / `querySelector('#id')` literal in JS must exist as an `id` in some HTML file. Catches the live P118 mismatch (kebab-case JS vs camelCase HTML). Added to `REQUIRED_VALIDATORS` (7th) and `runStaticValidators`.
+- **Architecture boundaries:** `stagedArchitectNote` moved to client-safe `src/architectNote.ts`; `src/projectBuildJob.ts` no longer imports from `appBuilder/`. Explicit `allowedExceptions` entry for intentional `src/config.ts → package.json` (single version source). `architecture:check` now PASS.
+- **CI-DAG:** `architecture:check` added to `docs/verification-manifest.json` (profiles `check` + `ci`); 26 → 27 checks.
+- **Version:** patch `118.5.5`.
+- **Still open (follow-up):** bounded repair after `dom-wiring` failure in the engine, full test suite for the new validator, zod/body-parser/qs audit clean, docs regeneration, live re-run after deploy. Do not start P119 until CI green + working live artifact.
+
+## 2026-10-30 (ориентировочно; день восстановлен по версии) — P118.5.6 — Bounded dom-wiring repair after check failure
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **Engine:** after static validators run, if `dom-wiring` fails and budget remains, one repair call per broken script (max 2). Prompt lists the real HTML `id`s and the exact mismatch messages. Result accepted only when (1) no previously-passing required validator starts failing and (2) `dom-wiring` issue count strictly decreases. Events: `dom_wiring_repair`, `dom_wiring_repair_accepted`, `dom_wiring_repair_rejected`.
+- **Tests:** `tests/app-builder-dom-wiring-p118-5-6.test.mjs` (validator unit + repair accept/reject/budget/no-op); registered in `test:app-builder`.
+- **Version:** patch `118.5.6`.
+- Live on 118.5.5 was honest PARTIAL (`validators_failed: dom-wiring`) — this patch closes the gap so a single model slip can recover to SUCCESS without a full rebuild.
+
+## 2026-10-30 (ориентировочно; день восстановлен по версии) — P119.0.1 — Three-agent entry UI and P118 status reconciliation
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Start screen and agent menu now expose Conversational, Expert, and Architect instead of the legacy-facing Simple / Project names.
+- Preserved internal mode keys during this first migration slice to avoid changing accepted conversation and Architect flows before dedicated replacement pipelines are covered.
+- Corrected stale P118 status in the current task, rolling user-outcome report, renovation roadmap, and protected roadmap: P118 was accepted by Navigator on 2026-10-29 after CI 27/27 and the supplied live staged ZIP evidence.
+- Explicitly retain optional P118 residuals (PARTIAL download policy and dependency audit) as open, not completed.
+- Version/patch: `119` / `119.0.1`. Local runtime verification is pending in this environment.
+
+## 2026-10-30 (ориентировочно; день восстановлен по версии) — P119.0.2 — Agent boundaries: inventory, contracts, regression tests
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Inventoried routes, internal modes, workflows and shared orchestration. Result recorded once in `TECHNICAL_SPECIFICATION.md` §6.4 (boundary map, REQ-AGENT-001..003): Conversational and Expert share `POST /api/conversation` and one prompt builder selected by `productMode`; Architect is isolated (`/project`, `/api/projects/*`, `appBuilder/`, own client modules).
+- Added `tests/p119-agent-boundaries.test.mjs` (21 tests) to `test:core`; new script `test:p119-agents`. Covers route ownership, client/route/import isolation, explicit agent selection (Expert only on `productMode === 'Expert'`), Architect gating, workflow inventory (no `p119-*` workflow yet), and `KNOWN_SHARED_PATH` locks for the documented shared paths.
+- `tests/p119-agent-ui-contract.test.mjs`: patch assertion relaxed to `119.*`.
+- `ROADMAP.md` Phase 6: P119 slice plan reconciled (0.2 boundaries, 0.3 legacy isolation; 0.4–0.7 proposed). `docs/AI-NATIVE-RENOVATION-TASK.md`, `docs/AI-USER-VALUE-REPORT.md`, `TECHNICAL_REPORT.md` §7.3 synchronized.
+- No runtime behaviour change. Version/patch: `119` / `119.0.2`.
+
+## 2026-10-30 (ориентировочно; день восстановлен по версии) — P119.0.3 — Conversational/Expert isolation (first bounded step), legacy names removed from user copy
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added `server/agentRouting.ts`, `server/conversationalAgent.ts`, `server/expertAgent.ts`: agent selection, turn planning and prompt entry are agent-owned; `server.ts` handler delegates. Output byte-identical to the pre-split logic (verified against a reference copy). Route `POST /api/conversation`, wire key `productMode`, internal `AppMode` keys and `promptPacks.ts` text intentionally unchanged.
+- User-visible copy: `UserGuide.tsx` and the Architect confirmation dialog use only Conversational / Expert / Architect.
+- Tests: new `tests/p119-agent-isolation.test.mjs`; `tests/p119-agent-boundaries.test.mjs` updated; both in `test:core`; new script `test:p119-agents` includes them.
+- Docs: ROADMAP Phase 6 table updated, Phase 7 gets the P120 slice plan, gates and sequence carried over from `docs/p119-p121.md`; TECHNICAL_SPECIFICATION §6.4 updated (REQ-AGENT-004); `docs/p119-p121.md` got a pointer note.
+- `package.json`: `typecheck`, `lint`, `build:server` run tsc with `--stack-size=4000` — `tsc` failed intermittently with `RangeError: Maximum call stack size exceeded` (also on the unmodified P119.0.2 tree); 6/6 local runs clean afterwards; guarded by a test.
+- Version/patch: `119` / `119.0.3`.
+
+## 2026-10-30 (ориентировочно; день восстановлен по версии) — P119.0.4 — Agent-owned prompt text, agent-named chat routes, dead legacy import removed
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Navigator decisions (2026-10-29): add agent-named routes and keep the old one; legacy `engine=legacy` host usage unknown, so only the dead import is removed.
+- Prompt text: intro paragraphs, `expertDialogueParagraph`, `EXPERT_STAGES` and `EXPERT_STEP_PREFIX` moved from `server/promptPacks.ts` into `server/conversationalAgent.ts` / `server/expertAgent.ts`. `promptPacks.ts` keeps the shared method/boundary/contract blocks plus `assembleConversationPrompt`; `buildSimpleConversationPrompt` and `ProductMode` removed. Model-facing bytes unchanged: SHA-256 of 8 prompts (2 agents × 4 modes), the Expert paragraph and the step prefix were captured from the P119.0.3 implementation before the move and now locked in tests.
+- Routes: new `POST /api/agent/conversational` and `POST /api/agent/expert` pin the agent (`pinConversationAgent`; the route overrides `body.productMode`). `POST /api/conversation` stays and still selects by `productMode`. One shared handler (`conversationHandler`). The client (`src/conversationRoutes.ts`, `ConversationScreens.tsx`, `App.tsx`) calls the named routes.
+- `server.ts` no longer imports `runAppBuilderPipeline` / `irFromPlainAnswers` (the import was unused). The gated `engine=legacy` branch in `server/projectRoutes.ts` is unchanged.
+- Tests: new `tests/p119-agent-prompts-routes.test.mjs` (in `test:core` and `test:p119-agents`); HTTP checks R1–R10 added to `tests/pipeline.test.mjs`; new helper `tests/_prompts.mjs`; `KNOWN_SHARED_PATH` tests in `tests/p119-agent-boundaries.test.mjs` updated; `core`, `conversation-turn`, `pipeline` and `p119-agent-isolation` tests now import from the agent modules.
+- Generated inventories regenerated (`docs/generated-route-inventory.json`, `-module-map`, `-check-graph`, `-capability-graph`); `tests/feature-manifest.json` lists the new routes.
+- Docs: `TECHNICAL_SPECIFICATION.md` §6.4 (status, route table, REQ-AGENT-001/003/004), `ROADMAP.md` Phase 6 table, `docs/AI-NATIVE-RENOVATION-TASK.md`, `docs/AI-USER-VALUE-REPORT.md`.
+- Version/patch: `119` / `119.0.4`.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P120 — Failures addressed (from CI evidence)
+
+- 1. lint:copy — UserGuide §6.2 one long paragraph exceeded 24 words; split into short paragraphs.
+- Local `node scripts/lint-copy.mjs` → OK.
+- 2. p120-architect-e2e — `novice-done` never appeared because `onFinished` set `showGuidedStart=false` and `loadProjects(id)` set `selected`, unmounting the wizard (`!selected && showGuidedStart`).
+- Original P58 behavior kept the novice path mounted after finish.
+- Fixed: render wizard while `showGuidedStart`; `onFinished` only refreshes/selects project; dismiss via Back.
 
 ## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.1 — C121/P121.0.1 repair scope
 
@@ -22,14 +1463,154 @@
 - Updated the P120 acceptance-evidence test to distinguish the historical P120.0.7 acceptance record from current C121 package metadata.
 - Removed the retired handoff and obsolete side-document files listed in the patch delivery summary.
 
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.10 — Checks (local)
+
+- **NOT_RUN:** # CURRENT EVIDENCE NOTE — P121.0.10 AGENTS hard gates, 2026-10-30 > Additive. Prior notes retained.
+
 ## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.10 — Failure
 
 - `docs-integrity` / `test:core`: `AGENTS.md missing required text: Mandatory protocol for the beginning of every session` after P121.0.10 rewrite renamed the section to "Session protocol".
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.11 — Restore docs-integrity marker in AGENTS.md
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Restored required heading text `Mandatory protocol for the beginning of every session` (docs-integrity / p121-cycle-governance) while keeping §0 hard gates.
+- Local: `docs:integrity PASS`; p121-cycle-governance + p121-navigator-protocol PASS. Hosted CI NOT_RUN here.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.12 — Paste-ready compact session diagnostics
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added an authenticated plain-text endpoint and Diagnostics menu action that produces one bounded report for the latest operation, with runtime/check status, correlated operation timeline, matching application errors, provenance and explicit evidence limits.
+- Added an in-dialog copy button and read-only text area for mobile browsers; no ZIP or file attachment is required.
+- Report excludes prompts, generated source, request/response bodies, credentials and cookies; HTTP completion is not represented as proof of browser download completion.
+- Verification: source-level regression added; runtime/build and hosted CI status pending.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.13 — Browser black-screen diagnostics
+
+- **NOT_RUN:** . The patch does not claim the black screen is fixed.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.14 — Critical-screen emergency recovery
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Install global browser error and unhandled-rejection capture before React mounts.
+- Wrap the application root in an ErrorBoundary; record React component stack and render a visible recovery screen with a downloadable plain-text emergency log.
+- On uncaught window/resource errors or unhandled promise rejections, replace the app root with a DOM-only emergency screen so a React render failure cannot leave a blank interface.
+- Persist a bounded, redacted-by-design event list in localStorage; report URL path, browser, viewport, timestamps, messages, source locations, and component stacks. No request bodies, prompts, source files, cookies, or credentials are collected.
+- Checks: source-level regression test added; typecheck, production build, hosted CI, and Android runtime: NOT_RUN in this workspace.
 
 ## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.15 — Verified implementation boundary from the available source tree
 
 - **NOT_RUN:** in this workspace. # P121.0.15 — Architectural Test Lab (source implementation) - Status: IMPLEMENTED (experimental frontend route); independent backend engine: OPEN. - Added lazy `/architect-lab` route. The route does not mount legacy `ProjectMode.tsx`; it owns its form, progress state, completion panel, and ErrorB…
 - **IMPLEMENTED:** (experimental frontend route); independent backend engine: OPEN. - Added lazy `/architect-lab` route. The route does not mount legacy `ProjectMode.tsx`; it owns its form, progress state, completion panel, and ErrorBoundary. - Reuses authenticated `/api/projects` and `/code/build` APIs plus shared job polling, provid…
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.16 — Prioritize Architectural Test Lab development
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Recorded the owner-approved strategy: focus new development on the separate `/architect-lab` experimental fourth mode; pause routine legacy Architect repairs and use legacy defects as diagnostic/regression input.
+- Clarified the boundary between the three core agents and the separate experimental mode, and documented that the Lab currently has an isolated frontend but still shares backend project/build orchestration.
+- Defined the target for independent Lab instructions, workflow/state machine, generation engine, progress, timeout/cancellation, recovery, and completion behavior. Legacy promotion or retirement requires a separate owner decision and user-outcome evidence.
+- Documentation/governance only; no runtime behavior changed. Local documentation/version checks: pending. Hosted CI and live Android behavior: NOT_RUN.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.17 — On-demand quick diagnostics workflow
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added a manually triggered GitHub Actions workflow that skips the full verification DAG and runs focused typecheck, Architectural Test Lab contract tests, and an optional isolated Lab browser smoke test.
+- Uploads small `CI_ERROR_SUMMARY.txt` and `UI_ERROR_SUMMARY.txt` files plus bounded per-check logs as a single short-lived artifact, including failures rather than stopping at the first failed check.
+- Browser smoke can be disabled at dispatch when only fast static diagnostics are needed; Chromium is cached between runs.
+- Hosted execution and elapsed time: NOT_RUN; expected duration depends on dependency/browser cache state.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.18 — Fix focused CI and Architectural Test Lab browser diagnostics
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Kept emergency resource-error handling type-safe by narrowing `event.target` to `Element` and reading only supported image, script, and link resource URLs; this removes the invalid `HTMLElement` versus `window` comparison reported by TypeScript.
+- Changed the Lab browser smoke server launcher to use the current Node executable with `--import tsx`, avoiding reliance on `node_modules/.bin` being present in the child process PATH.
+- Added the manually triggered `quick-diagnostics.yml` workflow to the explicit workflow inventory allowlist so the Core boundary test accepts this approved diagnostic workflow.
+- Scope: diagnostics, Lab browser-test harness, and workflow inventory only; legacy Architect runtime and generation behavior unchanged.
+- Verification: source syntax, workflow YAML, version metadata, and docs integrity PASS; dependency-backed typecheck/Core/browser tests BLOCKED because local `npm ci` timed out; hosted Actions and Android live UI: NOT_RUN.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.19 — Consolidate Quick Diagnostics into one error report
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Replaced separate CI/UI summaries and uploaded per-check logs with one `ERROR_SUMMARY.txt`, containing bounded sections for dependency installation, typecheck, Architectural Test Lab contract, browser/UI, and overall status.
+- Detailed command output remains only in the ephemeral Actions runner directory; the downloadable artifact contains exactly one compact text file.
+- Dependency and Chromium installation failures are recorded; dependent checks are marked BLOCKED, and report generation/upload run after failures.
+- Added a focused workflow contract test for the single-file artifact and required report sections; the Lab browser smoke test now captures page errors, console errors, and failed requests so UI failures enter the same report.
+- Legacy Architect runtime and generation behavior unchanged. Hosted workflow execution and actual artifact size/duration: NOT_RUN.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.20 — Restore live workflow logs and isolate Lab browser server
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Restored live child-process output in the verification DAG for both serial and parallel checks; parallel lines are prefixed with the check ID while full logs continue to be written to per-check files.
+- Quick Diagnostics now streams dependency installation, Chromium installation, typecheck, Lab contract, and browser/UI test output directly into the GitHub Actions console while retaining the single compact `ERROR_SUMMARY.txt` artifact.
+- The isolated Lab browser test no longer enables legacy Project Mode during server startup; its project/session/build API calls are intercepted by the browser fixture, so the test does not require a database URL or start the legacy project worker.
+- Added regression assertions for live output and isolated server configuration. Legacy Architect runtime and the three core user-facing modes are unchanged.
+- Local syntax/contract checks: pending; full dependency-backed tests and hosted Actions: NOT_RUN.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.21 — Verification
+
+- **NOT_RUN:** . - Do not report Neon initialized until the workflow finishes green and the app successfully creates/reads a project. --- # CURRENT EVIDENCE NOTE — P121.0.21 legacy Architect result-shape crash guard, 2026-10-30 - Source evidence: `publicJob()` in `server/appBuilderAdapter.ts` returns… Removed fabricated `codeTask`…
+- **BLOCKED:** . Report generation and artifact upload use `always()` so failures still produce the single report. - Local checks: workflow contract tests 2/2 PASS; Node syntax checks PASS; YAML parse PASS; version metadata check PASS; synthetic dependency-failure run produced one report with dependent checks…
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.22 — Guarded Neon schema initialization
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added a manual GitHub Actions workflow to run the repository's existing 19 SQL migrations against `DATABASE_URL`, after explicit backup-branch and production-target confirmations.
+- Added a read-only preflight that refuses an untracked, non-empty `public` schema; added post-migration verification of the migration ledger and required BiForge tables.
+- No SQL schema was hand-written, no data deletion/reset is performed, and no live Neon migration was run while preparing this patch.
+- Local workflow-contract tests and static checks only; hosted Actions and Neon mutation remain NOT_RUN until the owner dispatches the workflow.
+- 
+- # P121.0.21 — Legacy Architect staged-result render guard (2026-10-30)
+- 
+- Fixed the `/project` React crash when staged App Builder responses omit the legacy `codeTask` object. The result state now treats that legacy-only field as optional, and all render-time reads are guarded.
+- Removed synthetic `codeTask` placeholders from the three build-result paths; staged result fields (`status`, `note`, `downloadUrl`, `jobId`) remain the source of truth.
+- Added a regression test covering a completed staged build response with no `codeTask`.
+- Neon migration/data state was not changed: no live database connection or migration evidence was available, and no Neon-specific failure was established.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.23 — Restore CI and Lab browser checks
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added the approved `neon-initialize.yml` workflow to the exact Core workflow inventory, resolving the evidenced `test:core` deep-equality failure.
+- Updated the staged-build regression expectation to the actual user-facing terminal note produced by `stagedArchitectNote`, resolving the evidenced `test:project` assertion mismatch without changing product behavior.
+- Hardened the Architectural Test Lab browser fixture by explicitly disabling legacy Project Mode and clearing inherited `DATABASE_URL`; strengthened its contract test. The browser fixture continues to mock its project/session/build APIs and does not connect to Neon.
+- The supplied CI evidence is from commit `896046f2552458bde0da3d693c02290cf831adb1`. Local dependency-backed Core, Project, and browser runs plus hosted Actions after this patch: NOT_RUN.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.24 — Align Lab download assertion and harden diagnostics contract
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Corrected the Architectural Test Lab browser test to expect the filename the UI actually assigns to downloaded Blob results: `architectural-lab-result.zip`.
+- Made the Quick Diagnostics workflow contract verify the `npm ci`/Playwright commands, their dedicated log paths, and `tee` streaming independently, avoiding a brittle single-line command-shape assertion.
+- No product runtime, API, database, or Neon migration behavior changed. Owner evidence for commit `85583fc938ad507dffbe7544a886133fa7de8bc9` showed CI green, the workflow contract test failing on its text matcher, and the browser test failing only at the expected download filename assertion.
+- Local checks and hosted Actions after this patch: NOT_RUN until the patch is applied and the workflow is rerun.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.25 — Add explicit Architectural Test Lab passport confirmation
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Changed the Lab entry flow to create a proposed project passport from the submitted project name and goal, then present its scope, users, inputs/outputs, constraints, security guidance, and success criteria for review.
+- Generation is now gated behind an explicit user action that persists the passport with `status: confirmed` using the project's expected state version before calling `/code/build`.
+- Updated Lab browser E2E to assert that the confirmed passport is saved before the build endpoint is called, then verify completion and download. Added a focused source-contract regression check.
+- No legacy Architect UI, Neon schema, migration, or production data changes.
+- Local dependency-backed browser E2E, hosted Actions, and deployed user outcome after this patch: NOT_RUN.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.26 — Make Quick Diagnostics live install logging explicit
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Reworked dependency and both Chromium installation steps into explicit multiline Bash blocks that stream combined stdout/stderr through `tee` while preserving the installer exit status with `pipefail`.
+- Strengthened the workflow contract test to inspect the dependency step and each browser-install step independently, requiring live `tee` streaming rather than merely checking that log paths exist.
+- No product runtime, API, database, Neon, or Architectural Test Lab behavior changed. Owner evidence for commit `d8f74020a215fb5b8015b3185b142842e519dc0d` showed typecheck, Lab contract, browser installation, and Lab browser/UI passing; only the Quick Diagnostics workflow contract failed.
+- Local workflow contract and dependency-free metadata/docs checks: pending. Hosted Actions after applying this patch: NOT_RUN.
 
 ## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.27 — Primary Architect entry and Lab diagnostics
 
@@ -42,6 +1623,53 @@
 ## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.29 — Stabilize Lab diagnostics browser assertion
 
 - **NOT_RUN:** .
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.3 — CI regression repair and single-source version metadata
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Fix C121 regression test that hardcoded P121.0.1 after patch P121.0.2.
+- Introduce `version:check` / `version:sync`: `package.json` is authoritative; only npm lockfile root version metadata is synchronized. Historical version records are not rewritten.
+- Governance tests derive the current patch from package metadata instead of hardcoding a prior patch.
+- 
+- # C121 / P121.0.2 — Remove Architect launch confirmation
+- 
+- Removed the browser-native “Open Architect?” confirmation when the user selects Architect. Selection now records the start mode and navigates directly to `/project`.
+- Added regression coverage for direct Architect launch and updated current patch assertions. Confirmations for destructive actions are unchanged.
+- Version/patch: 121 / 121.0.2.
+- 
+- ---
+- 
+- # C121 / P121.0.1 — Verification cycle bootstrap and documentation integrity repair
+- 
+- Introduced cycle-based identity: cycle C121, product version 121, patch P121.0.1. Synchronized `package.json` and root `package-lock.json` version metadata.
+- Removed the retired `NEXT_PATCH.md` handoff and 14 superseded prose documents whose current responsibilities were consolidated into canonical documentation. Historical references in retained history remain historical.
+- Changed the P120 E2E preflight from a hard-coded current-version gate into a regression-suite preflight that validates the current version/patch relationship. Updated the P120 evidence regression test to preserve the historical P120.0.7 record while asserting current C121 metadata.
+- Verification: `npm run docs:check` PASS; version check PASS; P120 regression preflight PASS; focused C121/P120 acceptance tests 8/8 PASS; DAG/evidence tests 27/27 PASS. `npm ci --ignore-scripts --no-audit --no-fund` timed out, so the full DAG remains FAIL (4 PASS, 14 FAIL, 6 BLOCKED) due missing `tsx`/`jszip`; typecheck, build, browser E2E, hosted CI, deployed app, and live model/artifact quality are NOT_RUN. The Architect one-flow obligation remains open.
+- No runtime product behavior change is claimed. The Architect one-flow obligation remains an open implementation gap, not a passed acceptance item.
+- 
+- ---
+- 
+- # Session governance and documentation consolidation — 2026-10-30
+- 
+- Added a mandatory session-start protocol and top-level obligation map to `AGENTS.md`. Each session must reconstruct and verify the actual state before selecting its own task; assistants must not inherit a pre-written next-step assignment as binding.
+- Removed the persistent root `NEXT_PATCH.md` planning/handoff concept. CI-generated run reports are named `PATCH_EVIDENCE.md` and `BIForge-PATCH-EVIDENCE.md`, and workflow scripts/tests are aligned with those names.
+- Updated current roadmap controls and root navigation while preserving completed roadmap phases and prior report/changelog history.
+- This patch changes governance/documentation and CI diagnostic naming only. It does not implement the Architect single-flow runtime requirement or claim live user-value acceptance.
+- Verification in the reconstructed tree: `npm run docs:check` PASS; modified `.mjs` files pass `node --check`; `node --test tests/dag-p107.test.mjs tests/evidence-p105.test.mjs` PASS 27/27; a temporary-directory packaging smoke check produced exactly `BIForge-PATCH-EVIDENCE.md` and `biforge-ci-logs.zip`. `tests/ci-diagnostics-chain.test.mjs` and `tests/compact-ci-artifacts-p94.test.mjs` could not run because `jszip` is not installed in this reconstructed tree. Full DAG, full suite, hosted CI, browser tests, deployment and live user scenarios: NOT_RUN.
+- 
+- ---
+- 
+- # Documentation reconciliation — 2026-10-30
+- 
+- Consolidated normative authority into `AGENTS.md`, `TECHNICAL_SPECIFICATION.md`, `ROADMAP.md`, and `TECHNICAL_REPORT.md`; added eight specialist docs and kept `docs/VIX-CONCEPT.md` as strategy-only context.
+- Explicitly set product acceptance to real user outcomes rather than test/CI completion, and defined Architect as one user-facing agent, one flow, and one completion contract with no novice/professional mode choice.
+- Preserved all existing roadmap phases and historical report/changelog entries; added current notes at the top rather than rewriting prior history.
+- Replaced the documentation-integrity guard's old document topology with the new canonical set and updated operational-script references.
+- Superseded prose documents are listed for deletion in the patch handoff. Machine schemas and generated inventories remain.
+- Verification status: pending execution in the reconstructed archive; this entry does not claim product/runtime changes.
+- 
+- ---
 
 ## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.30 — CI contract alignment and Lab diagnostics fixture synchronization
 
@@ -62,19 +1690,498 @@
 
 - **NOT_RUN:** . Diagnostics reading note: the HTTP 409/404 entries listed as the last failed operations match the negative controls in `scripts/p118-architect-live.mjs` (unconfirmed passport build, missing artifact download) by source and timing; the live-run log was not inspected.
 
-## 2026-10-31 (ориентировочно; день восстановлен по версии) — P120 — Failures addressed (from CI evidence)
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.34 — Lab shell: header and diagnostics reachable in every state
 
-- 1. lint:copy — UserGuide §6.2 one long paragraph exceeded 24 words; split into short paragraphs.
-- Local `node scripts/lint-copy.mjs` → OK.
-- 2. p120-architect-e2e — `novice-done` never appeared because `onFinished` set `showGuidedStart=false` and `loadProjects(id)` set `selected`, unmounting the wizard (`!selected && showGuidedStart`).
-- Original P58 behavior kept the novice path mounted after finish.
-- Fixed: render wizard while `showGuidedStart`; `onFinished` only refreshes/selects project; dismiss via Back.
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `ArchitectLab` rendered its toolbar (`Diagnostics ▾`, BiForge, Legacy Architect) only on the authenticated main screen. The three early returns (session check, Project Mode disabled, sign-in) had no header and no diagnostics access.
+- Extracted a persistent `LabHeader` rendered in loading, disabled, sign-in, and main states. Diagnostics menu stays visible when signed out or Project Mode is off; choosing an item shows an honest “Sign in to load diagnostics” message instead of a silent failure. Auth is not weakened.
+- Narrow-viewport CSS (≤720px) keeps the menu inside the viewport and touch targets usable.
+- Extended `tests/p122-architect-lab-e2e.test.mjs`: header/menu asserted on the main flow; new test covers sign-in and disabled states at phone width (390×844) and the sign-in hint path. Existing `architect-lab-completion` path is unchanged.
+- data-testid additions: `architect-lab-header`, `architect-lab-diagnostics-panel`, `architect-lab-diagnostics-signin-hint`, `architect-lab-nav-biforge`, `architect-lab-nav-legacy`, `architect-lab-loading`, `architect-lab-disabled`, `architect-lab-disabled-panel`, `architect-lab-signin`, `architect-lab-signin-form`, `architect-lab-main`. Existing testids retained.
+- No change to generation engine, validators, passport flow, or `/project`. Hosted CI and device verification: NOT_RUN.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.35 — Lab create: honor API goal length (fix "Invalid project data")
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Live device (tablet): Architectural Test Lab showed **Stopped with error / Invalid project data** on Create project brief while Legacy Architect completed the same Expense Tracker goal and produced a downloadable ZIP (OBSERVED screenshots + app-source).
+- Root cause: shared `POST /api/projects` validates `goal` with `passportText` (max 2000). Lab sent the full textarea value without clipping; long briefs fail Zod → `projectError` maps to "Invalid project data".
+- Lab now clips name (200), goal and passport text fields (2000) before create/build; maps the opaque API error to an actionable message. Create payload shape unchanged otherwise.
+- No server schema change, no legacy `/project` change. Hosted CI / device re-try: NOT_RUN until applied.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.36 — Lab primary chrome parity + js-syntax repair
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **Chrome parity (option A):** `/architect-lab` no longer uses a custom Diagnostics-only toolbar. It mounts the same top pattern as legacy Project Mode: `ModeMenu` (Conversational / Expert / Architect), Drive, and More (User guide, system diagnostics, operations, session log, diagnostic ZIP, legacy workspace link, sign out). Shared component: `src/ArchitectShellHeader.tsx`.
+- **js-syntax repair:** After static validators, `appBuilder/core-engine.ts` now repairs failing `.js` files: (1) deterministic fix for the common model typo `toString(36.substr(...))` → `toString(36).substr(...)`; (2) if still failing and budget remains, one bounded coder repair call per script (max 2), accepted only when js-syntax improves and no previously-passing required validator breaks. Addresses live PARTIAL on Expense Tracker (`Invalid or unexpected token` in `app.js`).
+- Goal-length clip from 0.35 retained. Long-TЗ agent densification remains OPEN (not this patch).
+- Tests: Lab contract + browser E2E updated for shell testids; contract asserts engine repair markers.
+- Hosted CI / device: NOT_RUN until applied.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.37 — English-only product UI (Cyrillic chrome removed)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- User-visible Russian remained in working modes, notably Architect/Project **build live status** (`Статус сборки`, stage lines, outcome) and export labels that switched to «Вы / Агент» when conversation text was detected as Russian.
+- **ProjectMode:** build progress strings translated to English (status, stages, elapsed, files, outcome).
+- **ConversationFiles:** Word/PDF/Drive export labels always English (`You` / `Agent` / `Attached`).
+- **decisionDocument:** decision export headings always English (`L.en`); removed auto-switch to `L.ru`.
+- **ExpertStepScreens:** display sanitizer replacement text English-only.
+- **webSearch:** source footer and prompt markers English-only (`Sources (web search)`, `(according to web search)`). Detection regexes that *understand* Russian user input are unchanged (not UI chrome).
+- Crisis/support phrase lists and NLP token tables intentionally keep multilingual user-input matching — not product labels.
+- Hosted CI / device: NOT_RUN.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.38 — English UI + Lab contract CI fix (cumulative)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **CI (commit 89744ae / test:core):** `p119-agent-ui-contract` expected `href="/project"` inside `ArchitectLab.tsx`. After P121.0.36 the link lives in `ArchitectShellHeader.tsx` (More → Legacy Architect). Contract now asserts the shell link and that Lab still documents `/project`.
+- **English-only UI (was prepared as 0.37, applied here):** ProjectMode build-status strings; ConversationFiles export labels; decisionDocument headings; Expert display sanitizer; webSearch source footer/prompt markers. Multilingual *input* detection unchanged.
+- No Lab engine/chrome changes beyond the contract alignment. Hosted CI after this patch: NOT_RUN until applied.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.39 — Architect dual-compare workflow (Lab vs Legacy automation)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Adds `scripts/architect-dual-compare.mjs`: same goal through **Lab-shaped** API path (create with proposed passport) and **Legacy-shaped** path (create name+goal, then confirm passport), then poll build, download ZIP, classify via shared P118 helpers, write `report.md` + `report.json` with a **recommendation** (LAB / LEGACY / TIE / …).
+- Fixture goal: `scripts/fixtures/architect-dual-expense-goal.txt`.
+- GitHub Action `architect-dual-compare` (`workflow_dispatch`): navigator runs one workflow; secrets `STAGING_SERVICE_URL` + `STAGING_APP_PASSWORD`; artifact `architect-dual-compare-report`.
+- Dry-run mode (`DUAL_DRY_RUN=true`) for contract checks without staging.
+- npm: `architect:dual-compare`, `test:architect-dual-compare`.
+- Aligns with product goal: navigator makes the mode-choice decision from the report; routine dual builds are automated.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.4 — Repository language policy and recurring language-neutrality audit
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added a normative English-only policy for maintained repository artifacts while explicitly separating repository language from end-user language support.
+- Added requirements against brittle language-specific marker-word routing and defined a recurring roadmap stage for classifying, correcting, and verifying language residue.
+- No runtime source behavior was changed in this documentation-only patch. Previously identified Cyrillic in runtime logic and tests remains to be audited against the actual repository; this reconstructed workspace is not the current remote checkout.
+- Verification: pending local documentation integrity and version checks; hosted CI and runtime language-neutrality tests are NOT_RUN.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.40 — test:web English disclosure + dual-compare (cumulative)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **CI (test:web):** After English-only product disclosures, `web-and-epistemics` still expected Russian freshness/footer strings. Updated assertions to English (`Live figures could not be confirmed…`, `Web search is disabled…`, `Sources (web search)`). `appendFreshnessDisclosure` / `formatSourcesFooter` are English-only (no language-switched chrome).
+- **Includes Architect dual-compare automation** (from 0.39): script, workflow, fixture, contract test, npm scripts — so one apply covers red CI and the compare workflow.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.41 — Dual-compare fixture flat path (no scripts/fixtures/)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Moves the dual-compare goal text to `scripts/architect-dual-expense-goal.txt` (same level as other scripts).
+- Updates `architect-dual-compare.mjs` and contract test paths.
+- **Delete on apply:** `scripts/fixtures/architect-dual-expense-goal.txt` and empty `scripts/fixtures/` if present (listed in chat only, not in ZIP).
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.42 — Four canonical workflows + ASSISTANT_PASTE summary
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **`scripts/assistant-run-summary.mjs`**: after each run, writes `ASSISTANT_PASTE.txt` (chat-sized failure extract) and `ASSISTANT_SUMMARY.json` under the log dir. Navigator can paste the text file when ZIP attach is unavailable.
+- **Canonical workflows (4):**
+-   - `ci.yml` — push/PR DAG (existing pipeline + assistant paste before package/upload)
+-   - `acceptance.yml` — full DAG + Playwright UI, dispatch
+-   - `architect-compare.yml` — Lab vs Legacy dual-compare on staging, dispatch
+-   - `ops.yml` — fast diagnostics / dual dry-run, dispatch
+- Contract test `tests/assistant-run-summary-contract.test.mjs`.
+- Obsolete workflow **deletion paths listed in chat only** (not in ZIP).
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.43 — Workflow inventory fix + Playwright UI smoke on ci
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **test:core:** `p119-agent-boundaries` still expected 16 legacy workflow YAMLs. Updated to the four canonical files: `acceptance.yml`, `architect-compare.yml`, `ci.yml`, `ops.yml`. Push/PR gate assertions now require UI smoke on `ci.yml`; manual workflows stay `workflow_dispatch` only.
+- **`npm run test:ui-smoke`:** preflight + `tests/ui-check.mjs` (viewport/shell smoke, not full p120 suite).
+- **`ci.yml`:** after successful DAG, Playwright Chromium (cached) + `test:ui-smoke`, log `artifacts/ci-checks/ui-smoke.log`.
+- Re-ships the three manual canonical workflows if missing. Delete leftover `architect-dual-compare.yml` if present (chat list).
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.44 — Single outer ASSISTANT_PASTE + cumulative CI fixes
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **Artifact layout:** GitHub artifact root is only `ASSISTANT_PASTE.txt` + `biforge-ci-logs.zip`. Full logs, `PATCH_EVIDENCE` / `BIForge-PATCH-EVIDENCE`, metrics, and `ASSISTANT-BRIEF.md` live **inside** the zip (no triplicate summaries at outer root).
+- **`package-ci-artifacts.mjs`:** builds the rich outer paste (status, failed stages, log tails, truncated evidence) then strips the dir to those two files.
+- **Manual workflows** (`architect-compare`, `ops`): `PACK_OUTER_ARTIFACT=true` on `assistant-run-summary.mjs` packs the same outer layout.
+- **Cumulative from 0.43:** four-workflow inventory test; `test:ui-smoke` + Playwright smoke on `ci` after DAG; canonical four workflows.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.45 — Align tests with single outer PASTE + no neon workflow
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **test:core:** `neon-initialize-workflow.test.mjs` no longer requires deleted `.github/workflows/neon-initialize.yml`; asserts scripts only and that the workflow file is absent.
+- **test:compact-ci-artifacts:** outer dir expectation is `ASSISTANT_PASTE.txt` + `biforge-ci-logs.zip` (evidence remains inside the zip).
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.46 — Model repair must see and preserve the file
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **Observed defect (Legacy Architect build `63e74598`, Expense Tracker):** `app.js` was generated at 26,540 characters with one syntax error. The js-syntax model repair returned a 492-character placeholder (`SyntaxErrorFixerApp`, 464 bytes in the ZIP) and it was accepted because the issue count dropped 1 → 0. The build was reported `SUCCESS` / `goalImplemented: true`.
+- **Root cause:** the js-syntax and dom-wiring repair prompts named the file and the errors but did not contain the file, so the model could only invent a replacement; acceptance compared validator issue counts only.
+- **`appBuilder/core-engine.ts`:** both model-repair prompts now include the current source of the file as data. A repair that keeps less than half of a file of at least 400 characters is rejected with reason `destructive_shrink` (`js_syntax_repair_rejected` / `dom_wiring_repair_rejected`, with `beforeChars` / `afterChars`) and the original file is kept, so the real validator failure stays visible and the outcome stays `PARTIAL`.
+- **`tests/app-builder-repair-integrity-p121.test.mjs`** (registered in `test:app-builder`, part of the `check` DAG profile): prompt carries the source (js-syntax and dom-wiring); placeholder replacement rejected with original bytes preserved and outcome not `SUCCESS`; a faithful small repair is still accepted. On the previous code 4 of the 5 tests fail.
+- No UI, route, API, database, or workflow change. Deterministic js-syntax fixes and unit-level regeneration are unchanged. Hosted CI, live builds, and device checks: NOT_RUN.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.47 — Evidence-based Architect selection and visible build progress
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Promoted Architectural Test Lab to the primary `/project` entry based on the supplied comparable build reports: Lab passes syntax validation while legacy has two JS syntax-validator findings; both remain PARTIAL and neither is represented as fully successful.
+- Preserved legacy Project Mode at `/project-legacy`; `/architect` and `/architect-lab` remain Lab aliases.
+- Both build interfaces expose model-call counts and ready-file counts while work is in progress; Lab also displays stage and elapsed time.
+- Added the selection rule to `docs/DECISIONS.md`. Supplied artifact comparison is static evidence only; browser/device user outcome and a fresh live generation remain NOT_RUN.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.48 — Select one primary Architect and detect semantic DOM aliasing
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Selected legacy Architect / `ProjectMode` as the sole active development target after newer comparable reports: legacy artifact `SUCCESS` with all declared validators passing; Lab artifact `PARTIAL` with JS syntax and missing-reference failures.
+- `/project`, `/project-legacy`, and `/architect` route to the selected legacy workflow. `/architect-lab` remains frozen for diagnostic comparison; no parallel Lab feature development.
+- Strengthened `dom-wiring` validation to reject distinct controller properties bound to the same DOM id, a defect found by inspecting the latest selected artifact despite its previous all-green report.
+- Updated DOM repair instructions to avoid mapping unrelated roles onto an existing id just to clear validator findings; added regression coverage.
+- Browser/mobile user outcome, production build, full suite, hosted CI, and fresh live generation: NOT_RUN.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.49 — Fix primary Architect route and align stale boundary contract
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Fixed the route regression: `/project`, `/project-legacy`, and `/architect` render the selected `ProjectMode` Architect; only `/architect-lab` renders the frozen diagnostic Lab.
+- Updated the P119 route-boundary test to assert the current single-Architect decision rather than the superseded Lab-primary behavior.
+- CI `test:core` and DAG rerun attempted locally; execution is blocked by absent installed dependency `tsx`. No unrelated product logic changed.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.5 — Repository minimalism and test lifecycle policy
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Defined a current-purpose requirement for maintained repository files and a test-retention rule tied to current product obligations, meaningful scenarios, contracts, and material regression risk.
+- Added a recurring review process to classify candidates as keep, update, merge, archive outside the repository, or delete after checking references, CI usage, compatibility commitments, and unique coverage.
+- Clarified that historical origin alone is not a reason to retain artifacts, while required audit evidence and meaningful regression coverage must not be discarded.
+- Documentation/governance only; no runtime code or existing tests were removed. This patch was prepared against an available reconstructed archive, not the current remote checkout.
+- Verification: pending local documentation and version checks; hosted CI and remote checkout validation are NOT_RUN.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.6 — Clarify history preservation vs. test retirement
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Clarified that repository minimalism removes obsolete active test implementations, fixtures, temporary experiment payloads, and one-off tools—not useful historical records.
+- Required preservation of completed roadmap history, changelog entries, factual reports, decisions, and concise records of test/experiment outcomes.
+- Distinguished concise historical evidence from old test code and raw test inputs/outputs; archive raw payloads only for concrete reproducibility or audit needs.
+- Documentation/governance only; no tests or historical records were removed. Prepared against a reconstructed local tree, not the current remote checkout.
+- Verification: see the current evidence note in `TECHNICAL_REPORT.md`; hosted CI and remote checkout validation are NOT_RUN.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.7 — One Architect flow (remove novice/professional path choice)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Removed the user-visible dual entry for Architect: no more mandatory “Simple words” vs “Professional” path chooser.
+- Guided start (former novice wizard) is the default single entry when no project is selected; full analysis/plan/delivery tools remain available after a project is selected or created.
+- Updated ProjectMode, ProjectNoviceWizard labels, UserGuide, capabilities note, and P120 Architect browser e2e to match the one-flow contract (BIO-004 / D-2026-10-30-02).
+- ProjectPathChooser.tsx remains in the tree but is unused by the primary flow; can be retired in a later minimalism pass.
+- Verification: source inspection confirms no path chooser in ProjectMode; e2e no longer clicks path-novice. Full typecheck/build/test suite, hosted CI, and live generation remain NOT_RUN in this reconstructed workspace.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.8 — Navigator channel rules (tablet GitHub web), clean patch ZIP, automate-first
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Strengthened `AGENTS.md` §7: three categorical rules — (1) patch ZIP contains only new/changed repository paths, no PATCH_SUMMARY/README/helpers; (2) Navigator instructions assume Android tablet + GitHub web/Actions only, never local terminal; (3) assistants must add tests and/or GitHub workflows when checks can be automated.
+- Recorded `D-2026-10-30-07` in `docs/DECISIONS.md`; Navigator verification channel in `docs/TESTING_AND_ACCEPTANCE.md`.
+- Added `tests/p121-navigator-protocol.test.mjs` and wired it into `test:core`.
+- Includes prior P121.0.7 one-Architect client unification files when applied as a combined delivery.
+- Verification: governance test is source-level; full suite / hosted CI NOT_RUN in authoring workspace.
+
+## 2026-10-31 (ориентировочно; день восстановлен по версии) — P121.0.9 — Fix Architect e2e unmount and lint:copy UserGuide
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Keep guided wizard mounted after create/build (`showGuidedStart` no longer clears on `onFinished`; selection no longer hides the done step). Restores `novice-done` visibility for P120 Architect browser e2e.
+- Shorten UserGuide §6.2 copy to satisfy `lint:copy` 24-word visible-string limit (root cause of DAG `lint:copy` FAIL).
+- Soften done-step helper text in ProjectNoviceWizard.
+- Verification in authoring workspace: `node scripts/lint-copy.mjs` PASS. Full e2e / hosted CI NOT_RUN here.
+
+## 2026-11-01 (ориентировочно; день восстановлен по версии) — P122.0 — C122 launch: Expert Mode reliability cycle governance and documentation integration
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Product version advanced to 122; cycle C122 (Expert Mode Reliability, Intelligence Quality & Decision Engineering) is now the active programme.
+- Integrated the full C122 technical mandate into existing documentation:
+-   - `TECHNICAL_SPECIFICATION.md`: new CURRENT NORMATIVE CONTRACT prioritising Expert Mode, four-patch structure, scope, exclusions, Architect freeze, Conversational protection.
+-   - `ROADMAP.md`: new CURRENT ROADMAP CONTROL with C122 patch sequence, priority matrix, expected results, and frozen/out-of-scope statements.
+-   - `docs/DECISIONS.md`: D-2026-10-31-03 recording the owner-approved launch of C122 and the freeze of Architect development.
+- Architect remains the selected primary implementation but is frozen for feature work during C122; Conversational Mode remains out of scope.
+- No product code, API, or test behaviour changed in this patch. This delivery establishes the normative baseline for P122.1–P122.4.
+- Verification: documentation consistency inspection only; typecheck/build/tests/hosted CI/live: NOT_RUN (governance-only change).
+
+## 2026-11-01 (ориентировочно; день восстановлен по версии) — P122.1 — State Integrity & Persistence
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Strengthened Expert decision persistence (primary store remains browser localStorage, using existing infrastructure):
+-   - `validateDecision()` — required fields, valid stage, array/object shapes, dangling preferred/opposite option refs, best-effort evidence reference checks.
+-   - Atomic-ish save with last-good backup key; failed writes leave previous committed state intact.
+-   - Corrupt primary recovered from backup on load; invalid records dropped without destroying valid ones.
+-   - Monotonic `revision` on Decision; `bumpRevision()` on every user update; `detectRevisionConflicts` / `mergeByRevision` for concurrent-tab / import safety.
+-   - Save status meta (`saved` / `saving` / `failed`) recorded after each persist attempt.
+- Import path now runs full integrity validation and rejects invalid data without mutating existing storage.
+- Export/import round-trip preserves structured fields including revision.
+- Added `tests/p122.1-state-integrity.test.mjs` (19 deterministic cases; all pass under `node --experimental-strip-types --test`).
+- Files: `src/storage.ts`, `src/decision.ts`, `src/exportZip.ts`, `src/App.tsx`, tests, docs.
+- Known limits: still browser-local (no server-side Expert decision table); concurrent multi-device sync beyond revision merge is not claimed; full browser E2E reload/recovery NOT_RUN in this environment.
+
+## 2026-11-01 (ориентировочно; день восстановлен по версии) — P122.2 — Analytical Reliability & Evidence Integrity
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Domain model (`src/decision.ts`): `HypothesisStatus` lifecycle; richer `Evidence` provenance; `Contradiction` and `CalculationRecord`; optional `contradictions`, `calculations`, `invalidated` on Decision; hypothesis status fields.
+- New pure module `src/analyticalIntegrity.ts`:
+-   - Fact/assumption labelling; block silent promotion of assumptions to verified facts.
+-   - Controlled hypothesis status transitions; purge rejected hypotheses from active assumptions.
+-   - Evidence provenance factory and reference validation.
+-   - Contradiction detection (fact/assumption dual listing, preferred=opposite, support+contradict).
+-   - Open-unknown visibility; dependency invalidation on user changes.
+-   - Auditable EVPI calculation records (inputs, formula, result, limitations).
+-   - Alternative distinctness check; integrity summary.
+- Expert UI: model-mapped claims never marked EXTERNALLY_VERIFIED; saving EVPI estimate appends `CalculationRecord`.
+- Tests: `tests/p122.2-analytical-integrity.test.mjs` — 23/23 pass. P122.1 suite still 19/19.
+- Limits: full Red Team / Pre-Mortem prompt rewrites and EXPAND distinctness enforcement in model prompts deferred; real-model evaluation is P122.4.
+
+## 2026-11-01 (ориентировочно; день восстановлен по версии) — P122.3 — Execution Reliability & Workflow Continuity
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `server/expertContracts.ts`: endpoint registry for all Expert APIs; request validation (required fields, size); model object/shape validation; error taxonomy (`VALIDATION`, `INVALID_MODEL_JSON`, `MODEL_TIMEOUT`, …); in-process idempotency cache (TTL, bounded).
+- `src/expertWorkflow.ts`: workflow state machine with invalid-transition rejection; context reconstruction from Decision (no invented history); operation tracker; progress snapshot without fake percentages; user-facing failure messages that state prior work is preserved; idempotency key helper.
+- Wired `guardExpertRequest` into neutralize, radar, understand, expand, synthesis in `server.ts`.
+- Client `api()` sends `x-idempotency-key`; `runApi` tracks operations and reports recoverable failures without destroying local decision state.
+- Tests: `tests/p122.3-execution-reliability.test.mjs` — 25/25 pass. Regression P122.1+P122.2: 42/42 pass.
+- Limits: full cancellation of in-flight Gemini calls, durable server-side Expert session store, and hosted CI — NOT_RUN / deferred.
+
+## 2026-11-01 (ориентировочно; день восстановлен по версии) — P122.4 — Decision Quality, User Experience & Final Validation
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `src/finalDecisionDocument.ts`: structured final decision document (executive summary through confidence/limitations); recommendation quality checklist; confidence calibration (no invented precision); stage completion criteria; decision-quality rubric (10 dimensions, critical failures).
+- `src/decisionDocument.ts`: appends structured final sections to export; `decisionToFinalText()`.
+- Synthesis UI: download structured decision document.
+- Layer A tests: `tests/p122.4-decision-quality.test.mjs` — five scenarios (complex decision, changed information, questionable assumption, model failure, complete cycle) + document/rubric/stage checks — 12/12 pass.
+- Layer B harness: `tests/p122.4-real-model-eval.mjs` — five scenarios documented; live runs only when `REAL_MODEL_EVAL=1` (skipped in normal CI).
+- Full C122 deterministic suite: 80 pass, 1 skip (Layer B).
+- Limits: live real-model scoring report NOT_RUN; browser UX polish beyond structured download NOT_RUN; hosted CI NOT_RUN.
+
+## 2026-11-01 (ориентировочно; день восстановлен по версии) — P122.5 — Expert Layer B harness, ops contract fix, edge-case coverage
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `tests/p122.4-real-model-eval.mjs`: full Layer B live harness (scenarios A/B/C/E against Gemini when `REAL_MODEL_EVAL=1` + `GEMINI_API_KEY`); heuristic rubric; JSON artifacts under `artifacts/real-model-eval/`. Scenario D remains deterministic (Layer A).
+- `tests/architect-dual-compare-contract.test.mjs`: workflow path corrected to existing `.github/workflows/architect-compare.yml` (fixes ops dual-compare false failure).
+- `tests/p122.4-decision-quality.test.mjs`: edge-case suite (empty decision, incomplete stages, sparse recommendation quality, contradiction confidence).
+- `server/expertAgent.ts`: stronger `EXPERT_STEP_PREFIX` — no invented numbers/dates/prices; mandatory claim labeling; lower confidence when evidence missing.
+- `.github/workflows/expert-verify.yml`: real-model job uploads TAP + scenario JSON artifacts.
+- package.json patch → 122.5.
+- Limits: live Gemini runs still require workflow_dispatch with `real_model=true`; browser full-journey polish and comparative fluency study remain open.
+
+## 2026-11-01 (ориентировочно; день восстановлен по версии) — P122.6 — Fix Layer B model id + golden hash; Expert journey E2E; user-value surface
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Real-model default aligned to production cascade: `gemini-3.5-flash-lite` / `gemini-3.1-flash-lite` (not probe `gemini-3.8-flash`). expert-verify real-model job sets MODEL_CASCADE_* explicitly.
+- Fixed `tests/p119-agent-prompts-routes.test.mjs` GOLDEN_STEP_PREFIX after intentional P122.5 prompt hardening (was failing test:core).
+- Fixed default live model in `tests/p122.4-real-model-eval.mjs`: `gemini-2.0-flash` retired → `gemini-3.8-flash` (overridable via REAL_MODEL_ID / MODEL_CASCADE_STRONG).
+- `src/ExpertStepScreens.tsx` Synthesis: quality panel (stage completion + recommendation checklist score/gaps) + `data-testid="download-final-decision"`.
+- New `tests/p122.5-expert-journey-e2e.test.mjs`: Expert entry → shell → synthesis quality → download → reload persistence (mocked model).
+- `expert-verify.yml` runs the new journey e2e in the browser job.
+- `docs/USER_VALUE_EXPERT_C122.md`: acceptance checklist for live Layer B, browser, and tablet smoke.
+- package.json patch → 122.6.
+
+## 2026-11-01 (ориентировочно; день восстановлен по версии) — P122.7 — Expert-verify stabilisation, stage readiness UX, Layer B summary
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Coverage job no longer runs browser e2e (`tests/p122.*.test.mjs` glob pulled in journey test → `spawn tsx ENOENT`). Explicit unit list + `EXPERT_COVERAGE_ONLY=1`.
+- Journey e2e renamed to `tests/expert-journey-e2e.test.mjs`; server spawn uses `node --import tsx` (PATH-safe on CI). Same spawn fix for p120 expert/conversational/transitions e2e.
+- Expert UI: `StageReadinessBanner` on every method step (except triage) — shows incomplete reasons from `evaluateStageCompletion`.
+- `scripts/summarize-real-model-eval.mjs` — paste-friendly Layer B summary for Navigator.
+- Layer B live results (prior run): A/B 1.00, C 0.67, E 0.80 on `gemini-3.5-flash-lite` — heuristic PASS; human tablet smoke still open for C122 closure.
+- package.json patch → 122.7.
+
+## 2026-11-01 (ориентировочно; день восстановлен по версии) — P122.8 — Expert journey harden + Gemini free-key allowlist lock
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- `tests/expert-journey-e2e.test.mjs`: narrowed, PATH-safe spawn, fewer brittle UI assertions (fix likely expert-verify e2e red).
+- Gemini free-key allowlist only: `gemini-3.5-flash-lite`, `gemini-3.1-flash-lite`.
+-   - `server/modelAvailability.ts` `GEMINI_ALLOWED_MODELS`; probes no longer target retired flash/pro ids.
+-   - `server/modelRegistry.ts` empty `GEMINI_CANDIDATE_SEED`; probe list aligned.
+-   - Tests updated (p117 availability, cascade, web-and-epistemics); `tests/model-allowlist-contract.test.mjs` locks quoted model ids in sources.
+-   - `docs/MODEL_ALLOWLIST.md` for future assistants.
+- package.json patch → 122.8.
+
+## 2026-11-01 (ориентировочно; день восстановлен по версии) — P122.9 — Fix UI smoke spawn (expert-verify e2e) + PATH harden
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Root cause of expert-verify red (diag4-2): `tests/ui-check.mjs` used `spawn('tsx', …)` → `ENOENT` on Actions; Expert e2e steps never ran.
+- Fixed spawn in `tests/ui-check.mjs` and `tests/p120-architect-e2e.test.mjs` to `node --import tsx` (same as other e2e).
+- expert-verify e2e job: prepend `node_modules/.bin` to PATH.
+- Continues allowlist + journey work from P122.8.
+- package.json patch → 122.9.
+
+## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.0.1 — C122 closed; C123 Model Carousel documentation baseline
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Documentation-only delivery.
+- 
+- **C122 CLOSED** as sufficiently successful (Navigator 2026-11-01): Expert reliability cycle complete for product purposes; residual UX polish deferred until carousel capacity exists.
+- **C123 ACTIVE** — Model Carousel («Карусель»):
+-   - `docs/C123_MODEL_CAROUSEL.md` — full cycle mandate, architecture, phases P123.1–P123.5, org **13-key pool**, policy *not forbidden → permitted*.
+-   - `docs/MODEL_SOURCES_CATALOG.md` — catalog schema and selection algorithm.
+-   - `docs/MODEL_ALLOWLIST.md` — updated for C123.
+-   - `docs/DECISIONS.md` — ADR-C123-001.
+-   - `docs/USER_VALUE_EXPERT_C122.md` — §E closure record.
+-   - `ROADMAP.md` — current control switched to C123; C122 historical closed.
+- `package.json`: `version` 123, `patch` 123.0.1.
+- No runtime code changes in this patch.
+
+## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.1 — Model carousel gateway + lineage; version lock fix
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **Fix:** `package-lock.json` top-level / `packages[""].version` aligned to `123` (test:core patch metadata was failing after P123.0.1).
+- **New** `server/modelCarousel.ts`: `executeModelCall`, `buildModelCallLineage`, `lineageLogFields` — wraps existing `routeCall`, attaches reproducible lineage (`sourceId`, `model`, `channel`, `keySlot`, attempts, timing). MVP source id `gemini-free-pool`; multi-key pool reserved for P123.2.
+- **Wire:** `server/analysisService.ts` uses `executeModelCall` and returns `lineage` on analysis results.
+- **Tests:** `tests/p123.1-model-carousel.test.mjs` (lineage shape, failover status, empty-registry blocked path).
+- `package.json` patch → `123.1`.
+- No change to Gemini allowlist or cascade model ids.
+
+## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.2 — Organisational Gemini key pool (≤13 slots)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **New** `server/keyPool.ts`: `resolveGeminiKeySlots`, `KeyPoolState`, cooldown, `shouldRotateKeySlot` (quota / transient / auth).
+- **`server/modelCarousel.ts`**: when `keySlots` + `buildGeminiAdapter` are provided, `executeModelCall` rotates keys after rotatable failures; lineage includes `keySlot` and per-attempt slot ids.
+- **Wire:** `server/analysisService.ts` deps accept pool; `server.ts` builds process-wide slots from env and passes them into Project Mode `runAnalysis`.
+- **Solo deploy:** only `GEMINI_API_KEY` → one slot; behaviour unchanged.
+- **Tests:** `tests/p123.2-key-pool.test.mjs`.
+- **`.env.example`:** documents `GEMINI_API_KEY_1`…`_13`.
+- package.json patch → `123.2`.
+
+## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.3 — Multi-source catalog + free-provider inventory
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **Runtime catalog:** `config/model-sources.json` + `server/modelSourcesCatalog.ts` (`loadModelSourcesCatalog`, `enabledSources`, `runnableSources`).
+- **Gemini** remains the only `enabled: true` source until Navigator sets keys + `enabled` for others (OpenRouter, Groq, Cloudflare, Mistral, NVIDIA, SambaNova, Cohere as disabled candidates in file).
+- **Inventory:** `docs/MODEL_SOURCES_INVENTORY.md` — 25-row snapshot (2026-11-01) of free/API candidates with practitioner caveats (OpenRouter rotation, Groq org limits, GitHub Models **retired**, HF free credits gone, Cerebras uncertain, EU options Mistral/OVH).
+- **Tests:** `tests/p123.3-model-sources-catalog.test.mjs`.
+- package.json patch → `123.3`.
+
+## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.4 — Source health + key pool max 10 (any count 1..10)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **Key pool:** `MAX_ORG_KEY_SLOTS = 10` (was 13). Any number of configured keys from **1 to 10** is valid; solo deploy stays one key. Numbered env `GEMINI_API_KEY_1`…`_10` only; 11+ ignored.
+- **New** `server/sourceHealth.ts`: per-catalog-source cooldown + consecutive-failure breaker; `globalSourceHealth`.
+- **`executeModelCall`:** refuses calls when source is unhealthy; records success/failure into registry.
+- Catalog JSON `max_slots: 10`; docs/C123/inventory/env.example updated.
+- **Tests:** key pool variable counts; `tests/p123.4-source-health.test.mjs`.
+- package.json patch → `123.4`.
+
+## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.5 — Carousel ops + CI fixes (close C123 implementation)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **CI fix:** `config/` added to `ALLOWED_TOP` in `scripts/patch-tools.mjs` (preflight no longer rejects `config/model-sources.*`).
+- **CI fix:** `runAnalysis` no longer always uses process-global `sourceHealth` (tests were failing with `source_unhealthy` after prior failures). Production `server.ts` still passes `globalSourceHealth` explicitly.
+- **Ops:** `scripts/carousel-ops-probe.mjs`, `npm run carousel:probe`, `docs/C123_OPS.md`.
+- **Optional second source:** `withEnvAutoEnable` when `CAROUSEL_AUTO_ENABLE=true` and keys present; catalog still defaults OpenRouter/Groq to `enabled: false`.
+- package.json patch → `123.5`.
+
+## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.6 — Carousel verification workflow (full automated check)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **Workflow** `.github/workflows/carousel-verify.yml`:
+-   - deterministic job: catalog, key pool 1..10, source health, gateway rotation/lineage, ops probe, allowlist if present;
+-   - optional **live** job (`workflow_dispatch` + `live=true`) using `GEMINI_API_KEY` (+ optional `_1`…`_3`);
+-   - summary requires deterministic success; live failure only counts when the live job ran.
+- **Orchestrator** `scripts/carousel-verify.mjs` → `artifacts/carousel-verify/summary.json`.
+- **Live smoke** `scripts/carousel-live-smoke.mjs` — one real Gemini JSON call via `executeModelCall` + key pool.
+- **Suite** `tests/p123-carousel-workflow.test.mjs` — end-to-end deterministic matrix.
+- Scripts: `npm run test:carousel`, `npm run carousel:live`.
+- package.json patch → `123.6`.
+
+## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.7 — Fix CI: workflow inventory + carousel-verify runner
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **test:core:** `tests/p119-agent-boundaries.test.mjs` expected workflow list now includes `carousel-verify.yml`.
+- **carousel-verify:** `ops-probe` and live smoke invoked with `node --import tsx` (plain `node` cannot load `.ts` server modules).
+- package.json patch → `123.7`.
+
+## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.8 — Key-slot isolation + carousel-verify green
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **Bugfix:** `executeModelCall` key rotation shared `ctx.state.cooldownUntil` across slots; after `PROVIDER_QUOTA` on key A the model was on cooldown so key B got `blocked` / `no_suitable_model`. Each slot now uses a fresh cooldown map (disabledProviders still inherited).
+- **Tests:** source-health breaker timing aligned with cooldown; ops doc assertion accepts `carousel-ops-probe`.
+- package.json patch → `123.8`.
+
+## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.9 — Live Gemini smoke runner fix
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **Root cause (likely):** live job ran `node scripts/carousel-live-smoke.mjs` without `--import tsx`, so imports of `server/*.ts` failed (deterministic path already used tsx).
+- Live + ops probe now: `node --import tsx …`.
+- Live smoke writes `artifacts/carousel-verify/live-smoke.json` with status, rejected, attempts, errorClass (no secrets).
+- Upload artifact path: full `artifacts/carousel-verify/`.
+- package.json patch → `123.9`.
+
+## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.16 — Current-weather retrieval quality and source-link suppression
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Weather searches expand into targeted current-observation queries, including MeteoSwiss.
+- SERP titles without factual snippets are excluded from the grounding digest; title-only results cannot be treated as current observations.
+- Search digests below the minimum evidence threshold are not accepted as grounded results.
+- Conversation responses no longer append raw source URLs to the user-visible reply; source metadata remains internal.
+- Added regression coverage for weather query expansion, title-only SERP rejection and weather-specific synthesis constraints.
+
+## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.17 — Preserve retrieved evidence and suppress visible source links
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Cumulative delivery includes P123.16 current-weather query expansion and rejection of title-only search results.
+- Removed automatic source-footer concatenation from the user-visible conversation reply; provenance remains available as response metadata.
+- Reframed shared search instructions for both Conversational and Expert modes so retrieved facts and concrete values are used rather than discarded by overbroad uncertainty rules.
+- Clarified Expert evidence scope: retrieved research supplied in the prompt is part of the input and may be used as source-supported evidence.
+- Expanded V17 evidence-preservation instructions while retaining the prohibition on invented facts.
+- Added regression assertions for source-link suppression and evidence preservation.
+
+## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.18 — 123.21 — CI regression repair
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Replaced the P123.18 hard-coded patch assertion with a cycle-123 patch-format contract.
+- Restored the explicit recommendation exception and explicit-assumptions wording required by the Expert prompt contract.
+- Clarified universal retrieved-evidence handling for weather observations and suppression of user-facing source URLs.
+- Retained P123.20 assistant-paste splitting and workflow artifact changes.
 
 ## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.19 — CI failure repair evidence
 
 - **OBSERVED:** Legacy generated Expense Tracker report `2c0ae028-1ec8-4f06-951b-fd4d382f5751` is `SUCCESS`, `goalImplemented=true`, and all seven declared validators pass (6 model calls, 42,403 ms). Architectural Test Lab report `385c4835-9aa8-407f-9f52-281021126974` is `PARTIAL`, `goalImplemented=false`, with `js-syntax` (`import…
 - **CHANGE:** LOG.md and this evidence note added. package.json version/patch updated.
 - **NOT_RUN:** . Hosted CI: NOT_RUN.
+
+## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.20 — Multi-part assistant CI paste summaries
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Every workflow-generated `ASSISTANT_PASTE` part is limited to 5,000 characters.
+- Long summaries are split into `ASSISTANT_PASTE.txt`, `ASSISTANT_PASTE_2.txt`, and subsequent numbered parts; no diagnostic text is silently truncated from the paste handoff.
+- Canonical workflow uploads include every numbered paste part alongside the full diagnostic ZIP.
+- Full logs and evidence remain in `biforge-ci-logs.zip`; paste parts prioritize failure stage, rerun commands, concise error excerpts, and source context.
 
 ## 2026-11-02 (ориентировочно; день восстановлен по версии) — P123.22 — CI evidence and logging compaction
 
@@ -168,6 +2275,14 @@
 ## 2026-11-03 (ориентировочно; день восстановлен по версии) — P124.17 — Direct Gemini pass-through
 
 - **NOT_RUN:** .
+
+## 2026-11-03 (ориентировочно; день восстановлен по версии) — P124.18 — legacy-pipeline tests pinned to the legacy path
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Fixed the three CI failures (`tests/core.test.mjs`, `tests/files.test.mjs`, `tests/pipeline.test.mjs`): since P124.17 the Conversational endpoint defaults to direct Gemini pass-through, so tests that verify the structured pipeline (service-field scrubbing, attachment notes, conversation mode meta) received raw model text.
+- These tests now spawn the server with `BIFORGE_GEMINI_DIRECT_MODE=false`. No runtime behavior changed; the direct mode remains covered by `tests/gemini-direct-passthrough-p124-17.test.mjs`.
+- Verification: `test:core`, `test:files`, `test:pipeline` run locally PASS; full hosted CI NOT_RUN.
 
 ## 2026-11-03 (ориентировочно; день восстановлен по версии) — P124.19 — Search grounding in direct mode
 
@@ -773,6 +2888,16 @@
 - **NOT_RUN:** in this sandbox (no full node_modules of the product tree).
 - **KNOWN:** vocabulary mismatches inside a single large `app.js` can still occur; runtime browser check still depends on host Playwright; UI may not yet surface `human_brief_ready` until a small follow-up.
 
+## 2026-11-06 (ориентировочно; день восстановлен по версии) — P127.35 — BEHAVIOUR: offline bootstrap + Project UI focus
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Generated chess opened as local content:// / file:// but board was empty: app.js exported initGame without calling it; CSS used .square.white/.black while JS set .light/.dark (name-contracts PARTIAL).
+- Project chat still showed create-project form and project list under the composer.
+- Header New left Project Mode for Simple conversation.
+- Change (P127.35): standalone.ts auto-invokes common entry exports (initGame/init/main/...) after module load so offline index.html paints on open.
+- Coder prompt + compact shared contracts require offline local page, matching CSS class names, and self-start of app.js.
+
 ## 2026-11-06 (ориентировочно; день восстановлен по версии) — P127.36 — Brief collapse crash + mobile control contracts (BUGFIX)
 
 - **OBSERVED:** Confirm caused ErrorBoundary (planLocked undeclared); brief stayed expanded; tractor drawn off-canvas; racers keyboard-only on phone.
@@ -826,31 +2951,6 @@
 - **OBSERVED:** workflow-action-pins FAIL on codeql.yml @v4/@v3; CodeQL dynamic jobs still 504 on bundle download.
 - **CHANGE:** Full SHA pins matching repo governance; continue-on-error retained.
 - **NOT_RUN:** Live CodeQL after CDN recovery.
-
-## 2026-11-17 (ориентировочно; день восстановлен по версии) — P128.21.1 — Test fix + search-first priority
-
-- **OBSERVED:** CI red: P128.2 index_pages 1≠2 (city-first), P128.3 search_queries 2≠1 (full mode re-ran same queries), P128.4 progress label.
-- **CHANGE:** discoveryQueryOffset; progress `Searching:`; priority order = search then phase-1; test expects 1 index page.
-- **NOT_RUN:** Live Stage-1 yield after deploy.
-- **SCOPE:** server/immofinderPipeline.ts, tests/agents-contract.test.mjs, package.json, CHANGELOG.md, TECHNICAL_REPORT.md.
-
-## 2026-11-17 (ориентировочно; день восстановлен по версии) — P128.21.2 — CI red: lock patch + empty-source test
-
-- **OBSERVED:** P127.11 expected lock.patch 128.21 got 128.20; P128.1 expected source_no_candidates got discovery_skipped (search-first order).
-- **CHANGE:** package-lock patch fields; P128.1 discovery.enabled=false + errors.some(source_no_candidates).
-- **SCOPE:** package-lock.json, tests/agents-contract.test.mjs, CHANGELOG.md, TECHNICAL_REPORT.md.
-
-## 2026-11-17 (ориентировочно; день восстановлен по версии) — P128.21.3 — Search early-stop + SERP ranking
-
-- **OBSERVED:** Stage-1 5m25s: kept new=0; source_early_stop on search after 12 consecutive non-keeps; 20 outside communes rejected.
-- **CHANGE:** consecutiveStopFor(search)=48; pickItems sort in-zone title/URL first.
-- **SCOPE:** server/immofinderDiscovery.ts, server/immofinderPipeline.ts, CHANGELOG.md, TECHNICAL_REPORT.md.
-
-## 2026-11-17 (ориентировочно; день восстановлен по версии) — P128.21.4 — lint:copy + listing card layout
-
-- **OBSERVED:** CI FAIL only on lint:copy (Stage 1 help >24 words). Tests 912/918 pass, 0 failed.
-- **CHANGE:** Short Stage-1 help. formatListingCard for UI/Drive/Docs/email: place·price·rooms·contact → text → direct link.
-- **SCOPE:** src/ImmoFinder.tsx, server/immofinderDelivery.ts, CHANGELOG.md, TECHNICAL_REPORT.md.
 
 ## 2026-11-17 (ориентировочно; день восстановлен по версии) — P128.1 — ImmoFinder GR Phase 1 (EXPERIMENT)
 
@@ -982,49 +3082,30 @@
 - **NOT_RUN:** Live Stage-1 vs full kept ratio after deploy.
 - **SCOPE:** server/immofinder{Core,Pipeline,Routes}.ts, src/ImmoFinder.tsx, tests/immofinder-quality.test.mjs, docs/EXPERIMENTS.md, CHANGELOG.md, TECHNICAL_REPORT.md.
 
-## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.10 — Bound migration startup and improve discovery coverage
+## 2026-11-17 (ориентировочно; день восстановлен по версии) — P128.21.1 — Test fix + search-first priority
 
-- **CHANGE:** bound PostgreSQL migration-lock acquisition and apply statement, lock and query timeouts with phase-specific logs. Make the per-query detail-page cap configurable (default four, bounded one to six) to examine more SERP candidates without unbounded work. Replace opaque browser `Failed to fetch` errors with a clear ImmoFinder connectivity message.
-- **VERIFY:** regression coverage added for migration wait bounds, candidate coverage and API network errors; production database lock behavior remains deployment-dependent.
+- **OBSERVED:** CI red: P128.2 index_pages 1≠2 (city-first), P128.3 search_queries 2≠1 (full mode re-ran same queries), P128.4 progress label.
+- **CHANGE:** discoveryQueryOffset; progress `Searching:`; priority order = search then phase-1; test expects 1 index page.
+- **NOT_RUN:** Live Stage-1 yield after deploy.
+- **SCOPE:** server/immofinderPipeline.ts, tests/agents-contract.test.mjs, package.json, CHANGELOG.md, TECHNICAL_REPORT.md.
 
-## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.3 — Restore valid listings through shared URL and evidence gates
+## 2026-11-17 (ориентировочно; день восстановлен по версии) — P128.21.2 — CI red: lock patch + empty-source test
 
-- **CHANGE:** fix the empty URL-regex alternative that classified every URL as a search/list page. Share one allowlist-aware detail-URL rule across discovery, write-time validation and stored-row rechecks; allow previously auto-hidden cards to recover when they pass the current gate. Permit verified long-term listings with unknown price; prefer gross/warm rent when both net and gross amounts appear. Treat Google SERP dates as diagnostics, not publication dates, and exclude HTML-head metadata from page-body evidence.
-- **UX:** clarify that portal toggles select Google `site:` search targets rather than independent crawlers, and explain unknown-price behavior.
-- **VERIFY:** Core CI coverage is recorded in the changelog; live discovery against production Serper and database remains a separate verification.
+- **OBSERVED:** P127.11 expected lock.patch 128.21 got 128.20; P128.1 expected source_no_candidates got discovery_skipped (search-first order).
+- **CHANGE:** package-lock patch fields; P128.1 discovery.enabled=false + errors.some(source_no_candidates).
+- **SCOPE:** package-lock.json, tests/agents-contract.test.mjs, CHANGELOG.md, TECHNICAL_REPORT.md.
 
-## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.4 — Preserve portal allowlists through final sanitation
+## 2026-11-17 (ориентировочно; день восстановлен по версии) — P128.21.3 — Search early-stop + SERP ranking
 
-- **CHANGE:** pass `ctxFromConfig(cfg)` into final record sanitation for dry-run and live discovery. This prevents valid non-standard Swiss portal detail URLs from being rejected because the final gate lacked configured portal hosts.
-- **CACHE:** bump the repair/search rule version to reconsider candidates previously marked `list_or_search_page`.
-- **VERIFY:** end-to-end regression test covers saving a valid Flatfox detail URL without a numeric ID or long SEO slug.
+- **OBSERVED:** Stage-1 5m25s: kept new=0; source_early_stop on search after 12 consecutive non-keeps; 20 outside communes rejected.
+- **CHANGE:** consecutiveStopFor(search)=48; pickItems sort in-zone title/URL first.
+- **SCOPE:** server/immofinderDiscovery.ts, server/immofinderPipeline.ts, CHANGELOG.md, TECHNICAL_REPORT.md.
 
-## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.5 — Attribute SERP results to portal sources
+## 2026-11-17 (ориентировочно; день восстановлен по версии) — P128.21.4 — lint:copy + listing card layout
 
-- **CHANGE:** attribute Google `site:` search results to their configured portal IDs rather than the generic `search` source, making per-portal candidate/fetch/reject/keep counters meaningful. Exempt `search` and `portal-*` discovery sources from the catalogue early-stop threshold so selected commune coverage is not cut short by poor early results.
-- **VERIFY:** regression coverage includes an eight-commune portal-query case.
-
-## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.6 — Remove inert controls and align run-state UX
-
-- **CHANGE:** remove obsolete freshness/fallback controls; discovery intentionally runs without Google date filters and persisted legacy values are ignored. Clarify that the generic search source is private-owner web search, not a Facebook crawler. Extend the UI run indicator to 50 minutes, aligned with server execution limits.
-- **VERIFY:** regression coverage added for legacy settings, truthful source labels and timeout alignment.
-
-## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.7 — Publication-date semantics and slug-preserving redirects
-
-- **CHANGE:** do not interpret `dateModified`, `article:modified_time`, `og:updated_time`, “Aktualisiert am”, availability dates or arbitrary page dates as the listing's publication date. Accept same-host canonical redirects when a distinctive non-numeric listing slug survives (including language-prefix changes); continue rejecting changed slugs or hosts.
-- **CACHE:** bump the rule version so prior redirect rejections are reconsidered.
-- **VERIFY:** tests cover publication-vs-modification dates and same-listing slug redirects.
-
-## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.8 — Safe redirects and bounded page downloads
-
-- **SECURITY:** validate each direct fetch target and every redirect hop against the public-address guard; block redirects to loopback/private addresses. Fetch `robots.txt` without automatic redirects so redirects cannot bypass target validation.
-- **PERFORMANCE:** stream only the configured response prefix and cancel oversized response bodies rather than downloading the entire page before slicing.
-- **VERIFY:** regression coverage added for private targets, unsafe redirects and streaming byte limits.
-
-## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.9 — Atomic run locking and zero-hit portal observability
-
-- **CHANGE:** serialize run starts across application instances with a PostgreSQL advisory transaction lock. Set the active-run lock lifetime to 50 minutes, beyond the 45-minute server deadline and aligned with the 50-minute UI indicator. Include portal query attempts and raw SERP hit counts even for portals returning zero results.
-- **VERIFY:** regression coverage added for the atomic lock contract and per-portal query/hit counters.
+- **OBSERVED:** CI FAIL only on lint:copy (Stage 1 help >24 words). Tests 912/918 pass, 0 failed.
+- **CHANGE:** Short Stage-1 help. formatListingCard for UI/Drive/Docs/email: place·price·rooms·contact → text → direct link.
+- **SCOPE:** src/ImmoFinder.tsx, server/immofinderDelivery.ts, CHANGELOG.md, TECHNICAL_REPORT.md.
 
 ## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.0 — C129 Quality Search (carousel)
 
@@ -1143,6 +3224,12 @@
 - **CHANGE:** import `formatHideLog` in `immofinderPipeline.ts`; agents-contract expects owner microsite before Facebook snippet-only.
 - **BUGFIX.**
 
+## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.43 — ImmoFinder reset defaults, CI and discovery precision
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added persisted **Reset to defaults** (4 communes; search/Tutti/Flatfox/Homegate); tightened long-term rental queries and no-fresh-link fallback; fixed evidence excerpt/footer handling; aligned CI contracts.
+
 ## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.43A — CI TypeScript fix and install reliability
 
 - **EVIDENCE:** run #44729762057 failed with 11 TypeScript annotations; two discovery geo checks passed 2 args to a 3-arg helper. **CHANGE:** fix both calls and false-positive truthiness; add regression test, npm retries/cache, 15m install timeout and stage timings. **VERIFY:** npm ci timed out locally; typecheck, suites and hosted rerun NOT_RUN.
@@ -1204,6 +3291,50 @@
 - **OBSERVED:** P129.52 package-lock root package patch is `129.51` while package.json/top-level lock patch are `129.52`; the project-mode contract asserts equality. Production seen-cache purge requested by owner.
 - **CHANGE:** migration 027 truncates only `immofinder_seen`; package/lock metadata synchronized to 129.53; seen-rule version bumped.
 - **VERIFY:** pending local checks below; production migration and post-deploy row count NOT_RUN.
+
+## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.10 — Bound migration startup and improve discovery coverage
+
+- **CHANGE:** bound PostgreSQL migration-lock acquisition and apply statement, lock and query timeouts with phase-specific logs. Make the per-query detail-page cap configurable (default four, bounded one to six) to examine more SERP candidates without unbounded work. Replace opaque browser `Failed to fetch` errors with a clear ImmoFinder connectivity message.
+- **VERIFY:** regression coverage added for migration wait bounds, candidate coverage and API network errors; production database lock behavior remains deployment-dependent.
+
+## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.3 — Restore valid listings through shared URL and evidence gates
+
+- **CHANGE:** fix the empty URL-regex alternative that classified every URL as a search/list page. Share one allowlist-aware detail-URL rule across discovery, write-time validation and stored-row rechecks; allow previously auto-hidden cards to recover when they pass the current gate. Permit verified long-term listings with unknown price; prefer gross/warm rent when both net and gross amounts appear. Treat Google SERP dates as diagnostics, not publication dates, and exclude HTML-head metadata from page-body evidence.
+- **UX:** clarify that portal toggles select Google `site:` search targets rather than independent crawlers, and explain unknown-price behavior.
+- **VERIFY:** Core CI coverage is recorded in the changelog; live discovery against production Serper and database remains a separate verification.
+
+## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.4 — Preserve portal allowlists through final sanitation
+
+- **CHANGE:** pass `ctxFromConfig(cfg)` into final record sanitation for dry-run and live discovery. This prevents valid non-standard Swiss portal detail URLs from being rejected because the final gate lacked configured portal hosts.
+- **CACHE:** bump the repair/search rule version to reconsider candidates previously marked `list_or_search_page`.
+- **VERIFY:** end-to-end regression test covers saving a valid Flatfox detail URL without a numeric ID or long SEO slug.
+
+## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.5 — Attribute SERP results to portal sources
+
+- **CHANGE:** attribute Google `site:` search results to their configured portal IDs rather than the generic `search` source, making per-portal candidate/fetch/reject/keep counters meaningful. Exempt `search` and `portal-*` discovery sources from the catalogue early-stop threshold so selected commune coverage is not cut short by poor early results.
+- **VERIFY:** regression coverage includes an eight-commune portal-query case.
+
+## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.6 — Remove inert controls and align run-state UX
+
+- **CHANGE:** remove obsolete freshness/fallback controls; discovery intentionally runs without Google date filters and persisted legacy values are ignored. Clarify that the generic search source is private-owner web search, not a Facebook crawler. Extend the UI run indicator to 50 minutes, aligned with server execution limits.
+- **VERIFY:** regression coverage added for legacy settings, truthful source labels and timeout alignment.
+
+## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.7 — Publication-date semantics and slug-preserving redirects
+
+- **CHANGE:** do not interpret `dateModified`, `article:modified_time`, `og:updated_time`, “Aktualisiert am”, availability dates or arbitrary page dates as the listing's publication date. Accept same-host canonical redirects when a distinctive non-numeric listing slug survives (including language-prefix changes); continue rejecting changed slugs or hosts.
+- **CACHE:** bump the rule version so prior redirect rejections are reconsidered.
+- **VERIFY:** tests cover publication-vs-modification dates and same-listing slug redirects.
+
+## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.8 — Safe redirects and bounded page downloads
+
+- **SECURITY:** validate each direct fetch target and every redirect hop against the public-address guard; block redirects to loopback/private addresses. Fetch `robots.txt` without automatic redirects so redirects cannot bypass target validation.
+- **PERFORMANCE:** stream only the configured response prefix and cancel oversized response bodies rather than downloading the entire page before slicing.
+- **VERIFY:** regression coverage added for private targets, unsafe redirects and streaming byte limits.
+
+## 2026-11-20 (ориентировочно; день восстановлен по версии) — P129.53.9 — Atomic run locking and zero-hit portal observability
+
+- **CHANGE:** serialize run starts across application instances with a PostgreSQL advisory transaction lock. Set the active-run lock lifetime to 50 minutes, beyond the 45-minute server deadline and aligned with the 50-minute UI indicator. Include portal query attempts and raw SERP hit counts even for portals returning zero results.
+- **VERIFY:** regression coverage added for the atomic lock contract and per-portal query/hit counters.
 
 ## 2026-11-22 (ориентировочно; день восстановлен по версии) — P130 — .x — Automatic portal expansion toward ten verified listings (PR #32)
 
@@ -1275,6 +3406,75 @@
 - **OBSERVED:** run 44992823490 at 7cc8716: 8 failing tests in `test:app-builder`, `test:project`, `test:project-diagnostics`; all explained by the two causes above. The ImmoFinder health run was red only because it reads CI on main; its live GitHub App probe was OK and the latest run was archived.
 - **LESSON:** `diagnostics-ops.test.mjs` runs in both `test:core` (tsx) and `test:project-diagnostics` (plain Node), so it must not import `.ts` modules.
 - **NOT_RUN:** hosted CI after this patch.
+
+## 2026-11-22 (ориентировочно; день восстановлен по версии) — P130.6 — ImmoFinder: stop garbage cards (rooms=0 / empty SERP)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **PROBLEM:** Landquart run kept an immobilier index page ("Aucun appartement…") as a card with rooms 0 / price n/a; French "3 pièces" was rooms_unknown; Flatfox live ads were falsely listing_unavailable; rooms=0 from snippet invent bypassed minRooms.
+- **CHANGE:** reject empty-result titles; require rooms>0 before minRooms; parse pièces; tighten unavailable phrases; reject shallow portal index URLs without an id. BUGFIX.
+
+## 2026-11-22 (ориентировочно; день восстановлен по версии) — P130.7 — Homegate detail titles + FR pièces rooms fallback
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **PROBLEM:** Homegate SERP titles "Wohnung mieten in X" were rejected as list pages, so real detail ads never entered the fetch queue; French "3 pièces" titles stayed rooms_unknown when LLM omitted rooms_quote.
+- **CHANGE:** nonListingReason skips LIST_TITLE for specific/portal-detail URLs; extract falls back to deterministic parseRooms on title+body. BUGFIX.
+
+## 2026-11-22 (ориентировочно; день восстановлен по версии) — P130.8 — Seeker false positive, rent cap, portal detail queries
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **PROBLEM:** Chur run kept 0: FB offer "… zu vermieten" classified seeker_post; maxMonthlyRentChf=2000 hid typical Chur 3.5+ rents; site: portal queries returned only category/list URLs (Homegate/Tutti/ImmoScout 0 candidates).
+- **CHANGE:** title "zu vermieten" is never a seeker; default rent cap 3500; portalQueries prefer room-count phrases so Serper surfaces detail ads. BUGFIX.
+
+## 2026-11-22 (ориентировочно; день восстановлен по версии) — P130.9 — Homegate list expansion, geo canton reject, municipality from URL
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **PROBLEM:** site:homegate.ch SERP only returns trefferliste (0 detail candidates); Anibis Bern/Obwalden accepted for Chur; immobilier /chur/ URL lost municipality after LLM.
+- **CHANGE:** keep Homegate/ImmoScout trefferliste and expand to /mieten/{id}; OUTSIDE covers other cantons; municipality fallback from URL path. BUGFIX.
+
+## 2026-11-22 (ориентировочно; день восстановлен по версии) — P130.10 — Homegate list→detail expansion, price main-rent preference, challenge Jina
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **PROBLEM:** Chur run 852a2499 kept 0: Homegate trefferliste tagged expandableIndex but never expanded (flag dropped before processItems); Flatfox Adlerweg CHF 1510+garage rejected as price_ambiguous; Tutti "Security check" skipped Jina and burned an LLM call as not_single_listing.
+- **CHANGE:** expand Homegate/ImmoScout index pages into up to 6 detail URLs; priceVerdict only suspects when pick cannot choose (prefer gross/labelled/largest 900–4500); challenge phrases include Security check → Jina; early nonListing on challenge titles. BUGFIX.
+
+## 2026-11-22 (ориентировочно; день восстановлен по версии) — P130.10A — Restore pipeline + fix undefined text in geo prefilter
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **PROBLEM:** Core CI typecheck/build failed after P130.10: text not in scope in post-extraction loop; pipeline was left as placeholder; per-patch apply scripts violated scripts-integrity.
+- **CHANGE:** restore pipeline from 638c071, use pages[i].text for geo prefilter; remove forbidden apply-p130* scripts. BUGFIX.
+
+## 2026-11-22 (ориентировочно; день восстановлен по версии) — P130.10B — Align tests with P130.8–P130.10 product defaults
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **PROBLEM:** Core CI test:core failed (7): rent cap 3500 vs test 2000; portalQueries room phrases; leanCfg inherited maxCandidatesPerQuery=8; agents kept=3 vs 1; P130.6 portal-detail assert on category URL.
+- **CHANGE:** update expectations; force leanCfg maxCandidatesPerQuery=4; relax agents kept bound. MAINTENANCE.
+
+## 2026-11-22 (ориентировочно; день восстановлен по версии) — P130.10C — isPortalDetailUrl: only reject category paths that end at category
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **PROBLEM:** emergency category guard rejected real detail URLs like \/rent/flat/offer-77 (no 5+ digit id), so the Swiss-portal discovery test failed (1 FAIL in test:core).
+- **CHANGE:** reject only paths that *end* at \/mieten|rent/.../wohnung|flat; keep offer-id / numeric / longer slug segments. BUGFIX.
+
+## 2026-11-22 (ориентировочно; день восстановлен по версии) — P130.10D — Homegate list expansion + SERP rooms + unavailable title
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **PROBLEM:** Chur run 6b3eeecb kept=0. Homegate trefferliste expanded to 0 detail URLs. iCasa dropped rooms_unknown after LLM timeout. UrbanHome unavailable title missed.
+- **CHANGE:** harvest bare /mieten|/rent ids from list HTML; rooms fallback from SERP title/snippet; broaden unavailable regex. BUGFIX.
+
+## 2026-11-27 (ориентировочно; день восстановлен по версии) — P131.7A — Closed reject taxonomy and source-yield audit
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- qualityAudit on every run report; R7 codes closed. RELIABILITY.
 
 ## 2026-11-27 (ориентировочно; день восстановлен по версии) — P131.8D — Preflight exception for server/immofinder/
 
@@ -1433,6 +3633,89 @@
 - **CHANGE PLANNED:** Replace it with a bounded live acceptance job in Core CI, gated by an explicit commit marker and dependent on Core CI success. Report only sanitized listing evidence, result counts and actual provider-call counters.
 - **NOT_RUN:** post-change live run, >=3 unique L1/L2 leads, owner review and actual billing spend.
 
+## 2026-11-27 (ориентировочно; день восстановлен по версии) — P131.9A — locality pre-filter + 410 demotion + G6 push integrity
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- **Problem:** last live run 0 kept (82 locality prefilter, 19 outside_target, UrbanHome 410s); connector truncation took live.ts offline.
+- **Change:** `liveFilters.ts` (titleHint locality gate, tourist skip, 410 weight/block); entity-safe plainText; G6 in OPERATIONS.
+- **Scope:** ImmoFinder source-first path only; hard gates unchanged.
+
+## 2026-11-27 — P131.12 — 2026-11-27 — ImmoGR notebook privacy hardening (P131.12)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- В исходном журнале нет подробного описания.
+
+## 2026-11-27 — P131.13 — 2026-11-27 — ImmoGR WP2 personal notebook improvements (P131.13)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Fixed CI copy-lint and ImmoGR manual-import assertions; full verification DAG passed (18/18 stages, zero failures/timeouts).
+- Added official homepage navigation for 26 registered sources and browser-local import for HTML/HTM/TXT/MD/PDF/DOCX/XLSX/PPTX/CSV/TSV/JSON (5 MB limit).
+- Aligned owner decisions, data model, source registry, acceptance criteria and product documentation with the private local-copy workflow; no separate database-capture gate.
+
+## 2026-11-27 — P131.14 — 2026-11-27 — Complete ImmoGR source navigation (P131.14)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added verified homepage links for the remaining three registered sources; all 29 sources now have direct homepage navigation.
+- Tightened the ImmoGR foundation test to require a valid HTTPS homepage for every source.
+
+## 2026-11-27 — P131.15 — 2026-11-27 — ImmoGR local structured fact suggestions (P131.15)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added client-side JSON-LD extraction for local HTML pages; title, type, price, currency, explicit rental period, locality and availability are editable suggestions, never auto-verified.
+- Switching source resets capture fields to prevent cross-listing contamination. No remote page fetch is introduced.
+
+## 2026-11-27 — P131.18A — 2026-11-27 — Load dotenv before production migrations (P131.18a)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Fixed startup ordering: load the environment file before checking DATABASE_URL, apply migrations before starting the server, and stop on migration failure.
+
+## 2026-11-27 — P131.19 — 2026-11-27 — ImmoGR Gemini key isolation and search diagnostics (P131.19)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Removed model-wide quota parking: each Gemini key now cools down independently per model, so a 429 from one Google project cannot suppress other project keys.
+- Restricted ImmoGR discovery candidates to the selected source domains and deduplicated normalized listing URLs before returning them.
+- Added a per-candidate decision journal with title, sanitized URL, host, scope decision and duplicate reason.
+- Aligned migration health diagnostics with the active runner by excluding archived ImmoFinder migrations from pending checks.
+
+## 2026-11-27 — P131.20 — 2026-11-27 — ImmoGR candidate and local research cards (P131.20)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added category-aware discovery cards, local-copy research previews and saved evidence-labelled research cards; discovery leads remain unverified and unadmitted.
+- Persisted the Direct Rental / Private Owner Prospect distinction for owner-captured records; fixed the UI to submit the selected search category.
+
+## 2026-11-27 — P131.21 — 2026-11-27 — ImmoGR evidence-backed AI listing analysis (P131.21)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Added Gemini analysis for user-selected local page copies; one source page can produce multiple individual listing cards.
+- Validated populated facts against exact source quotations and detail URLs against observed same-domain links.
+- Added conservative Direct Rental / Private Owner Prospect qualification, reason codes, confidence and owner-reviewed transfer into the notebook.
+
+## 2026-11-27 — P131.22 — 2026-11-27 — ImmoGR evidence validation hardening (P131.22)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Require a listing-detail URL for qualified private-owner prospects.
+- Remove personal phone numbers, email addresses and person-addressed contact lines from evidence quotations.
+- Validate field values against the content of their own evidence quotations.
+
+## 2026-11-29 — P131.23A — 2026-11-29 — Remove retired property-search implementation; disable automatic workflows (P131.23a)
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Removed legacy executable code, UI, configuration, scripts, tests, migrations, and restore fragments; retained historical diagnostic reports only.
+- Made repository workflows manual-dispatch only; removed scheduled and push/PR triggers.
+- Removed stale runtime guards, migration exclusions, generated inventories and documentation references; preserved existing database tables unchanged.
+- Render auto-deploy state remains a separate platform setting and must be verified independently.
+
 ## 2026-11-29 — P131.23B — 2026-11-29 — Automation shutdown regression guard (P131.23b)
 
 - **OBSERVED:** Render workspace inventory contains one web service (`immogr`), no Render Workflows, and no additional services/cron jobs in the accessible workspace. ImmoGR service is live; `autoDeploy=yes` remains enabled.
@@ -1460,6 +3743,34 @@
 
 - **CHANGE:** Catalogues enqueue locality-matched same-host detail URLs within the run page budget; catalogue pages are not extracted as listings. Result cards use one column.
 - **NOT_RUN:** Core CI, production build, Render deployment and live search.
+
+## 2026-11-29 — P131.28 — 2026-11-29
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Persist every accepted discovery URL immediately, including public-index-only results and pages that cannot be fetched.
+- Restore up to 100 saved results after restart and keep prior cards visible when a new search returns fewer results.
+- Sort by publication date when available, otherwise by first-seen date.
+
+## 2026-11-29 — P131.29 — 2026-11-29
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Backfill rental cards from earlier saved ImmoGR UI snapshots during migration, excluding sale-result pages.
+
+## 2026-11-29 — P131.30 — 2026-11-29
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Extract publication dates from listing metadata and structured data; use first-seen date only when no publication date is provided.
+
+## 2026-11-29 — P131.31 — 2026-11-29
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Reject locality/canton catalogue and informational pages as listing candidates; require a specific property-detail URL.
+- Hide previously saved catalogue false positives from the live feed and mark known historical catalogue rows rejected during migration.
+- Add regression tests for RealAdvisor, Homegate, ImmoScout24 and Graubünden Tourism catalogue pages.
 
 ## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.1 — P132.1
 
@@ -1620,6 +3931,51 @@
 - **DATABASE:** Migration 058 applied at 2026-11-30 11:47:01 UTC. Read-only production verification at 12:03 UTC showed the run-ID column present and exactly 20,000 pending URLs across active sessions.
 - **SCOPE:** No new user search was launched by the Assistant; no paid Serper/Gemini calls were made. Third-party 403 responses from prior user runs remain external access limitations, not bypassed.
 
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.4T — P132.4t: save ImmoGR diagnostics to GitHub
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Commit each complete run snapshot, latest JSON and readable log to GitHub; return upload status.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.4U — P132.4u: repair GitHub diagnostics CI assertion
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Correct the credential-missing assertion and enforce route-level GitHub archival wiring.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.4V — P132.4v: repair diagnostics test source formatting
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Fix escaped test line breaks and explicit-token handling.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.4W — P132.4w: remove escaped newlines from source-first regression
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Correct the assertion line separators so the test suite and typecheck parse cleanly.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.4X — P132.4x: immutable detailed search archives, 30-run retention
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Store each completed run in its own timestamped directory with full result JSON and detailed diagnostic log; never overwrite prior run archives.
+- Keep latest-run aliases separately, migrate legacy flat JSON archives, and prune only after the new archive is saved.
+- Apply the same 30-run retention to GitHub commits and local archive; update archive path in API response and regression tests.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.4Y — P132.4y: immutable archives with full fetched source text
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Include extracted page text in each retrieved-source observation so archived results contain the complete bounded text fetched during the run.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.4Z — P132.4z: migrate legacy GitHub archives into retained folders
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Convert valid previous flat run JSON files to timestamped result/log folders, then enforce the 30-run limit in the same archive commit.
+- Retain unparseable legacy archives locally instead of deleting them.
+
 ## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.5 — P132.5
 
 - **OBSERVED:** Core CI run #670 failed at TypeScript parsing in `tests/immogr-source-first-isolation.test.mjs:26`; the assertion separator contained literal `\n` text.
@@ -1642,6 +3998,35 @@
 - **OBSERVED:** Run `08ba47e2` fetched 108/120 pages, created 13 cards, matched 11/28 benchmark labels and left 3,144 URLs pending; `resumedUrls=0`.
 - **CHANGE:** Persist cumulative cards/visited/pending state on `immogr-data`; preserve prior UI cards, skip recent seeds and raise the bounded page cap to 160.
 - **NOT_RUN:** Post-change CI, deployment and live continuation.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.7B — P132.7b: route ImmoGR historical discovery through BiForge's shared search carousel
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Replace direct DuckDuckGo HTML fetching with locality-scoped historical queries routed through the existing Serper/Gemini carousel, retaining provider attempts and source title/snippet/query provenance in run diagnostics.
+- Search-engine result pages are discovery-only; only distinct public HTTPS result URLs enter the existing source fetcher and its unchanged evidence qualification. Failed provider queries make coverage incomplete.
+- Add isolated provider-discovery tests; Simple, Expert and Project Mode handlers and policies are not changed. Sync package and lock patch metadata.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.7C — P132.7c: retain legacy-seed isolation contract wording
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Clarify that archived locality-specific seed registries remain excluded while active profile-generated queries use the shared BiForge search carousel. No runtime behavior change. Sync package and lock patch metadata.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.7D — P132.7d: truthful provider discovery diagnostics
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Preserve sanitized per-query search outcomes, provider chains, reasons, latencies and discovered source metadata in immutable run archives and diagnostic logs.
+- Count no-grounding responses as unsuccessful discovery, distinguish provider failures from skipped/circuit-open attempts, and require every planned source family to return usable source material before reporting complete discovery coverage.
+- Start the run clock before provider calls so recorded start time covers discovery and crawling. Keep shared BiForge search routing and Simple Direct, Expert and Project Mode handlers unchanged.
+- Add regression tests for empty Serper grounding, Gemini quota/circuit-open outcomes and incomplete coverage. No API keys, raw response bodies or fetched page text are archived.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.7E — P132.7e: count every empty or skipped query as unsuccessful
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Make the aggregate discovery failure counter include no-grounding and skipped queries as well as provider errors; preserve the separate reason counters.
 
 ## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.7F — P132.7f
 
@@ -1899,6 +4284,120 @@
 - **VERIFIED:** CI passed typecheck, core tests, registered-source smoke and production build (run 46818770285, commit `660ef22`). Render `immogr` is LIVE on that commit (deploy `dep-dc7qucbrjlhs73bq7o40`, 2026-12-02 05:41:22Z).
 - **NOT_RUN:** Authenticated live UI/API smoke and visual verification of which manual PDF passages attach to each card; scanned-page OCR remains unavailable.
 
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.10 — P132.10: scheduled historical rental-card extraction
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Add an idempotent local-archive processor for all four ImmoGR localities. It extracts conservative, evidence-linked rental candidates from archived accommodation catalogues, preserves existing property cards, and records per-locality processing coverage.
+- Schedule processing every 10 minutes through GitHub Actions; archive acquisition remains an independent process. Generated candidates are explicitly marked for review.
+- Add an operational guide and synchronize package metadata to 132.10.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.11 — P132.11: catalogue entry qualification correction
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Recognize numbered accommodation-catalogue entries as rental candidates even when OCR text omits a rental keyword on the individual row; retain review-required status and evidence provenance.
+- Synchronize package metadata to 132.11.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.12 — P132.12: Render-resident ten-minute archive processing
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Move periodic property extraction into the existing Render ImmoGR runtime, using its configured GitHub credential to read the latest GitHub main archive and persist evidence-backed candidate cards. This avoids a second GitHub writer and preserves the repository's manual-only workflow policy.
+- Keep archive source acquisition on its existing 3–4 minute KeepAlive cycle; run property extraction independently every 10 minutes, with one initial processing pass after startup. Add conflict-safe property-file merging.
+- Synchronize package metadata to 132.12.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.13 — P132.13: bound scheduled extraction reads
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Filter archive documents by rental-relevant source family before fetching separate text blobs, avoiding unnecessary GitHub API reads across the historical and museum corpus.
+- Synchronize package metadata to 132.13.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.14 — P132.14: correct catalogue row parsing
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Correct escaped newline, whitespace and Unicode-normalization patterns in the scheduled catalogue extractor. The first production pass completed safely but returned zero candidates because the row regex was over-escaped; this patch enables the intended numbered-entry extraction.
+- Synchronize package metadata to 132.14.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.15 — P132.15: catalogue room and area normalization
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Parse both “4 rooms” and “rooms 4” catalogue layouts and handle Swiss m² notation when extracting floor area, preventing duplicate cards for separate units with repeated building names.
+- Synchronize package metadata to 132.15.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.16 — P132.16: preserve unit-level identity during catalogue matching
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Match a building-level catalogue label to an existing unit card only when map reference, rooms and area distinguish exactly that unit. This links repeated Sunnegga catalogue entries to their separate apartment cards without merging upper/lower Montalin units into one record.
+- Synchronize package metadata to 132.16.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.17 — P132.17: merge generated catalogue candidates into unit cards
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- When a previous candidate card shares a building label with a better-matched unit record, merge its evidence into the unit-level card and remove the duplicate candidate. This also repairs duplicates if an earlier deployment ran before the unit-matching correction.
+- Synchronize package metadata to 132.17.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.18 — P132.18: merge rental episodes by period
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Merge evidence IDs into an existing rental episode with the same start year instead of creating duplicate episodes when a second catalogue confirms the same period. New periods remain separate.
+- Synchronize package metadata to 132.18.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.19 — P132.19: distinguish repeated catalogue entries by unit characteristics
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Include map reference, room count and floor area in deterministic candidate IDs so two apartments with the same building name remain separate cards. Evidence de-duplication now distinguishes different catalogue quotations for repeated names.
+- Synchronize package metadata to 132.19.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.20 — P132.20: prefer established unit cards over generated duplicates
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Prefer existing unit-level property records over previously generated building-level candidates when room count, area and map reference identify the same unit. Remove the duplicate candidate after transferring its evidence.
+- Synchronize package metadata to 132.20.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.21 — P132.21: persist candidate cleanup
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Count card de-duplication as a data change so obsolete generated duplicates are committed even when their evidence is already present on the established unit card.
+- Synchronize package metadata to 132.21.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.22 — P132.22: reconcile whole-house listings with unit cards
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- When a whole-house catalogue entry's rooms and area equal the combined footprint of two or more independently listed apartments at the same map reference, attach whole-property evidence to those unit cards instead of creating a duplicate building-level rental card.
+- Synchronize package metadata to 132.22.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.23 — P132.23: persist whole-house episode evidence merges
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Detect evidence-ID additions to an existing rental episode even when the episode count is unchanged, ensuring new whole-house source references are committed to each affected unit card.
+- Synchronize package metadata to 132.23.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.24 — P132.24: first production archive-processing baseline
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- Record the first successful Render processing pass: 602 Tschiertschen documents scanned, 31 catalogue entries evaluated, 32 unique property cards retained, 14 cards updated with evidence and one duplicate building-level card reconciled into unit records. No new unique unit was confirmed from this catalogue; Praden, Passugg and Chur currently have no qualifying individual rental entries in the captured documents.
+- Keep the ten-minute processor and independent 3–4 minute archive collector enabled. Synchronize package metadata to 132.24.
+
+## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.25 — P132.25: preserve processing timestamps across archive writes
+
+- **Источник:** восстановлено по `CHANGELOG.md`; отдельная техническая запись для этой работы в архиве не найдена.
+- **Изменение:**
+- During concurrent archive-collector manifest merges, retain the processing summary with the newest lastProcessedAt timestamp so a source-download commit cannot roll back the ten-minute property-processing status.
+- Synchronize package metadata to 132.25.
+
 ## 2026-12-02 (ориентировочно; день восстановлен по версии) — P132.25A — Archive snapshot test correction
 
 - **OBSERVED:** Core CI run 46825423198 failed only because the archive test expected 20 provisional records; current checked-in data has 10 provisional and 10 `needs_review` records.
@@ -1911,6 +4410,15 @@
 
 
 # Технические записи без надёжно установленной даты
+
+
+# Технические записи без надёжно установленной даты
+
+
+
+# Поведение агента и маршрутизация моделей
+
+Календарные даты этих изменений в исходных материалах отсутствуют; версии приведены по возрастанию номера.
 
 
 # Технические записи без надёжно установленной даты
