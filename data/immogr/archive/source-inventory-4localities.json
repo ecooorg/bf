@@ -22529,10 +22529,15 @@
       "title": "history of research",
       "url": "https://openalex.org/keywords/research-history",
       "period": "Discovered as a linked public archive/document from Research catalogue: Wissenschaftsgeschichte und Geschichte des Wissens im Dialog - Connecting Science and Knowledge: Schauplätze der Forschung - Scenes of Research",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://openalex.org/W2496892551"
+      "discoveredFrom": "https://openalex.org/W2496892551",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:51:45.182Z",
+      "finalUrl": "https://openalex.org/keywords/research-history",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-02T00:51:45.182Z"
     },
     {
       "recordId": "src-95b6d2c94ab1d2aa",
@@ -72460,7 +72465,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T00:51:35.376Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T00:51:45.182Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

@@ -3751,6 +3751,18 @@
       "lastCheckedAt": "2026-12-02T00:51:00.078Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-e59132059c303196",
+      "localityId": "tschiertschen",
+      "name": "history of research",
+      "canonicalUrl": "https://openalex.org/keywords/research-history",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-02T00:51:45.182Z",
+      "lastCheckedAt": "2026-12-02T00:51:45.182Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }
