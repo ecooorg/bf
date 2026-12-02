@@ -6047,6 +6047,18 @@
       "lastCheckedAt": "2026-12-02T05:14:57.578Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7333c2e665721fdc",
+      "localityId": "passugg",
+      "name": "IIIF",
+      "canonicalUrl": "https://www.e-periodica.ch/iiif/son-005:1995:89::308/manifest",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:15:53.672Z",
+      "lastCheckedAt": "2026-12-02T05:15:53.672Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
