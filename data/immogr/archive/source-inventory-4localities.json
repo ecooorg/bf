@@ -28823,10 +28823,15 @@
       "title": "Union : organe officiel de l'Union des producteurs suisses Neu Zuletzt ergänzt 28.09.2026 1949-1994",
       "url": "https://www.e-periodica.ch/journals/uni-001",
       "period": "Discovered as a linked public archive/document from Deutsch",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=de"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=de",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T07:59:12.889Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/uni-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T07:59:12.889Z"
     },
     {
       "recordId": "src-1207f6c21cbb083a",
@@ -205359,6 +205364,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=type&page=8"
+    },
+    {
+      "recordId": "src-d315a6c7b2532fbd",
+      "sourceId": "src-d315a6c7b2532fbd",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/uni-001?lang=de",
+      "period": "Discovered as a linked public archive/document from Union : organe officiel de l'Union des producteurs suisses Neu Zuletzt ergänzt 28.09.2026 1949-1994",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/uni-001"
+    },
+    {
+      "recordId": "src-b0f88adc4e3f3e09",
+      "sourceId": "src-b0f88adc4e3f3e09",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/uni-001?lang=fr",
+      "period": "Discovered as a linked public archive/document from Union : organe officiel de l'Union des producteurs suisses Neu Zuletzt ergänzt 28.09.2026 1949-1994",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/uni-001"
+    },
+    {
+      "recordId": "src-1029b2731350ae6f",
+      "sourceId": "src-1029b2731350ae6f",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/uni-001?lang=en",
+      "period": "Discovered as a linked public archive/document from Union : organe officiel de l'Union des producteurs suisses Neu Zuletzt ergänzt 28.09.2026 1949-1994",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/uni-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -205379,7 +205423,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T07:58:57.381Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T07:59:12.889Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

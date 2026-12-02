@@ -7199,6 +7199,18 @@
       "lastCheckedAt": "2026-12-02T07:58:05.185Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-94e2385d0cf5a861",
+      "localityId": "passugg",
+      "name": "Union : organe officiel de l'Union des producteurs suisses Neu Zuletzt ergänzt 28.09.2026 1949-1994",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/uni-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:59:12.889Z",
+      "lastCheckedAt": "2026-12-02T07:59:12.889Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
