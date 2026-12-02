@@ -4571,6 +4571,18 @@
       "lastCheckedAt": "2026-12-02T02:45:31.480Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-06516506e8851ce3",
+      "localityId": "praden",
+      "name": "Jahresbericht der Naturforschenden Gesellschaft Graubünden 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Sprecher,%20F.&f:journal=ngg-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:46:17.272Z",
+      "lastCheckedAt": "2026-12-02T02:46:17.272Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
