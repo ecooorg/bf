@@ -7399,6 +7399,18 @@
       "lastCheckedAt": "2026-12-02T06:04:54.909Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7ec950d6dc007534",
+      "localityId": "tschiertschen",
+      "name": "Jahresbericht der Naturforschenden Gesellschaft Graubünden 48",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=sciences&f:journal=ngg-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T06:05:53.403Z",
+      "lastCheckedAt": "2026-12-02T06:05:53.403Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
