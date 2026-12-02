@@ -10634,14 +10634,13 @@
       "url": "https://web.archive.org/web/20230531004105id_/https://www.domat-ems.ch/_docn/4078495/Willkommenbroschuere_DomatEms_2022.pdf",
       "period": "Wayback CDX capture 2023",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.domat-ems.ch",
       "sourceType": "public_archive_snapshot",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-02T17:34:08.472Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-02T17:47:16.155Z",
       "lastError": "Invalid PDF structure.",
-      "nextAttemptAt": "2026-12-02T17:44:10.268Z",
       "failureClass": "transient"
     },
     {
@@ -12030,8 +12029,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T17:47:08.953Z",
+  "collectionCursorLocality": "domat-ems",
+  "lastCollectionAt": "2026-12-02T17:47:16.155Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
