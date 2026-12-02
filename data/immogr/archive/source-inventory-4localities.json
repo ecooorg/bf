@@ -34277,10 +34277,15 @@
       "title": "2",
       "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&page=2",
       "period": "Discovered as a linked public archive/document from Deutsch",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=passugg"
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:type=Issue&lang=de&q=passugg",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T09:37:53.032Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&page=2",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T09:37:53.032Z"
     },
     {
       "recordId": "src-601f8116eb12b213",
@@ -225011,6 +225016,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=Issue&f:journal=sha-002&page=7"
+    },
+    {
+      "recordId": "src-a1b956ac213f3a59",
+      "sourceId": "src-a1b956ac213f3a59",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=passugg&page=2&lang=de",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&page=2"
+    },
+    {
+      "recordId": "src-cc055cdf7aa76fa6",
+      "sourceId": "src-cc055cdf7aa76fa6",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=passugg&page=2&lang=fr",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&page=2"
+    },
+    {
+      "recordId": "src-b4cc97c0f402fa89",
+      "sourceId": "src-b4cc97c0f402fa89",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=Issue&q=passugg&page=2&lang=en",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&page=2"
+    },
+    {
+      "recordId": "src-153c3a7dd62f4043",
+      "sourceId": "src-153c3a7dd62f4043",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Zeige 28 mehr",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&expand=journal&page=2",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&page=2"
+    },
+    {
+      "recordId": "src-900b4d19dfbaf75c",
+      "sourceId": "src-900b4d19dfbaf75c",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Zeige 17 mehr",
+      "url": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&expand=editor&page=2",
+      "period": "Discovered as a linked public archive/document from 2",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:type=Issue&page=2"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -225031,7 +225101,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T09:37:35.819Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T09:37:53.032Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
