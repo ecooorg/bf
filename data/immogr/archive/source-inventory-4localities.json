@@ -40773,10 +40773,15 @@
       "title": "Das Bündner Dorf und sein Mythos : zum Wandel von Idealen zwischen Heimatschutz, Tourismus und Massenmedien",
       "url": "https://www.e-periodica.ch/view/bmb-002/2017/0/185",
       "period": "Discovered as a linked public archive/document from 2",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=2"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&page=2",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T06:32:19.774Z",
+      "finalUrl": "https://www.e-periodica.ch/view/bmb-002/2017/0/185",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T06:32:19.774Z"
     },
     {
       "recordId": "src-65765a2d2bff3b83",
@@ -188422,6 +188427,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&expand=topic,type"
+    },
+    {
+      "recordId": "src-49f93dac110dfcca",
+      "sourceId": "src-49f93dac110dfcca",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-002:2017:0/manifest",
+      "period": "Discovered as a linked public archive/document from Das Bündner Dorf und sein Mythos : zum Wandel von Idealen zwischen Heimatschutz, Tourismus und Massenmedien",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-002/2017/0/185"
+    },
+    {
+      "recordId": "src-ad8e30df993c4250",
+      "sourceId": "src-ad8e30df993c4250",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-002:2017:0::260/manifest",
+      "period": "Discovered as a linked public archive/document from Das Bündner Dorf und sein Mythos : zum Wandel von Idealen zwischen Heimatschutz, Tourismus und Massenmedien",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-002/2017/0/185"
+    },
+    {
+      "recordId": "src-b7918f98d37752c2",
+      "sourceId": "src-b7918f98d37752c2",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-002:2017:0::261/manifest",
+      "period": "Discovered as a linked public archive/document from Das Bündner Dorf und sein Mythos : zum Wandel von Idealen zwischen Heimatschutz, Tourismus und Massenmedien",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-002/2017/0/185"
+    },
+    {
+      "recordId": "src-62ec19ececcafc6d",
+      "sourceId": "src-62ec19ececcafc6d",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "IIIF",
+      "url": "https://www.e-periodica.ch/iiif/bmb-002:2017:0::262/manifest",
+      "period": "Discovered as a linked public archive/document from Das Bündner Dorf und sein Mythos : zum Wandel von Idealen zwischen Heimatschutz, Tourismus und Massenmedien",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-002/2017/0/185"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -188442,7 +188499,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T06:31:22.398Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T06:32:19.774Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

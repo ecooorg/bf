@@ -6707,6 +6707,18 @@
       "lastCheckedAt": "2026-12-02T06:30:25.292Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b6145b70032a1333",
+      "localityId": "praden",
+      "name": "Das Bündner Dorf und sein Mythos : zum Wandel von Idealen zwischen Heimatschutz, Tourismus und Massenmedien",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bmb-002/2017/0/185",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:32:19.774Z",
+      "lastCheckedAt": "2026-12-02T06:32:19.774Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
