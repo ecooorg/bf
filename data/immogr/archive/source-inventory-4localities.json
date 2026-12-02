@@ -10294,8 +10294,10 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T16:04:56.408Z",
+      "leadsAdded": 0,
+      "lastProvider": "wayback_cdx",
+      "lastStatus": "error"
     },
     {
       "locality": "bonaduz",
@@ -10309,8 +10311,10 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T16:04:56.408Z",
+      "leadsAdded": 0,
+      "lastProvider": "wayback_cdx",
+      "lastStatus": "error"
     },
     {
       "locality": "churwalden",
@@ -10324,8 +10328,10 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T16:04:56.408Z",
+      "leadsAdded": 0,
+      "lastProvider": "wayback_cdx",
+      "lastStatus": "error"
     },
     {
       "locality": "domat-ems",
@@ -10339,8 +10345,10 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T16:04:56.408Z",
+      "leadsAdded": 0,
+      "lastProvider": "wayback_cdx",
+      "lastStatus": "http_503"
     },
     {
       "locality": "felsberg",
@@ -10354,8 +10362,10 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": null,
-      "leadsAdded": 0
+      "lastProbedAt": "2026-12-02T16:04:56.408Z",
+      "leadsAdded": 0,
+      "lastProvider": "wayback_cdx",
+      "lastStatus": "error"
     },
     {
       "locality": "haldenstein",
@@ -10943,5 +10953,6 @@
       "leadsAdded": 0
     }
   ],
-  "discoveryCursorLocality": "chur"
+  "discoveryCursorLocality": "felsberg",
+  "lastDiscoveryAt": "2026-12-02T16:04:56.408Z"
 }

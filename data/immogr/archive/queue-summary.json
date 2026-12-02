@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T15:52:31.343Z",
+  "generatedAt": "2026-12-02T16:04:56.408Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -705,8 +705,8 @@
     },
     "chur": {
       "queue": {
-        "total": 241,
-        "pending": 0,
+        "total": 242,
+        "pending": 1,
         "captured": 197,
         "metadata_only": 7,
         "manual_review": 37,
@@ -715,13 +715,13 @@
       },
       "byFamily": {
         "municipal_and_tourism_archives": {
-          "pending": 0,
+          "pending": 1,
           "captured": 119,
           "metadata_only": 0,
           "manual_review": 12,
           "error": 0,
           "other": 0,
-          "total": 131
+          "total": 132
         },
         "local_associations_and_directories": {
           "pending": 0,
@@ -963,15 +963,25 @@
     },
     "araschgen": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -1085,15 +1095,34 @@
     },
     "bonaduz": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -1207,15 +1236,34 @@
     },
     "churwalden": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -1329,15 +1377,34 @@
     },
     "domat-ems": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -1451,15 +1518,34 @@
     },
     "felsberg": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -1573,15 +1659,25 @@
     },
     "haldenstein": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -1695,15 +1791,25 @@
     },
     "igis": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -1817,15 +1923,34 @@
     },
     "landquart": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -1939,15 +2064,25 @@
     },
     "maladers": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -2061,15 +2196,25 @@
     },
     "malix": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -2183,15 +2328,25 @@
     },
     "reichenau": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -2305,15 +2460,34 @@
     },
     "rhazuns": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -2427,15 +2601,34 @@
     },
     "tamins": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -2549,15 +2742,34 @@
     },
     "trimmis": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -2671,15 +2883,34 @@
     },
     "trin": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -2793,15 +3024,25 @@
     },
     "trin-digg": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -2915,15 +3156,25 @@
     },
     "trin-mulin": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -3037,15 +3288,34 @@
     },
     "untervaz": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -3159,15 +3429,34 @@
     },
     "zizers": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -3281,15 +3570,34 @@
     },
     "cazis": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -3403,15 +3711,34 @@
     },
     "domleschg": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -3525,15 +3852,34 @@
     },
     "flasch": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -3647,15 +3993,34 @@
     },
     "flims": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -3769,15 +4134,34 @@
     },
     "grusch": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -3891,15 +4275,34 @@
     },
     "jenins": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -4013,15 +4416,34 @@
     },
     "laax": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -4135,15 +4557,25 @@
     },
     "lenzerheide": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -4257,15 +4689,34 @@
     },
     "maienfeld": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -4379,15 +4830,34 @@
     },
     "malans": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -4501,15 +4971,25 @@
     },
     "mastrils": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -4623,15 +5103,25 @@
     },
     "parpan": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -4745,15 +5235,25 @@
     },
     "pratval": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -4867,15 +5367,25 @@
     },
     "rodels": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -4989,15 +5499,34 @@
     },
     "rothenbrunnen": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -5111,15 +5640,25 @@
     },
     "says": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -5233,15 +5772,34 @@
     },
     "scharans": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -5355,15 +5913,34 @@
     },
     "sils-im-domleschg": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -5477,15 +6054,25 @@
     },
     "st-peter": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -5599,15 +6186,25 @@
     },
     "summaprada": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -5721,15 +6318,34 @@
     },
     "thusis": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 2,
+        "pending": 2,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "municipal_and_tourism_archives": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -5843,15 +6459,25 @@
     },
     "valbella": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "swiss_newspapers_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,

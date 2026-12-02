@@ -12,11 +12,9 @@
   },
   "enforcementStatus": "CI_gate_and_collector_enforced",
   "measurement": {
-    "workingTreeBytes": 48823470,
-    "gitObjectStoreBytes": null,
-    "measuredAt": "2026-12-02T15:47:57.642Z",
-    "measurementSource": "GitHub committed archive tree; excludes Git history",
-    "note": "Measured before this discovery expansion. Collector recalculates the exact aggregate size before every archive commit."
+    "measured": true,
+    "bytes": 49093985,
+    "measuredAt": "2026-12-02T16:04:56.408Z"
   },
   "rules": [
     "Deduplicate using computed SHA-256 hashes.",
@@ -25,5 +23,6 @@
     "Store source/archive URL and checksum only when actually calculated.",
     "Cap downloads and extracted text; gzip JSONL when large.",
     "GitHub Actions audit checks archive working-tree bytes against cap and validates locality manifests/JSONL on archive changes and weekly."
-  ]
+  ],
+  "enforcement": "automated aggregate byte cap enforced before each archive commit; Git history excluded from working-tree measurement"
 }
