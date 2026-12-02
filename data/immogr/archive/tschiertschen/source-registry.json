@@ -7231,6 +7231,18 @@
       "lastCheckedAt": "2026-12-02T05:46:52.607Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0f33ae37c9751eb3",
+      "localityId": "tschiertschen",
+      "name": "Heft 7",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=technology&f:type=Issue",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T05:47:53.403Z",
+      "lastCheckedAt": "2026-12-02T05:47:53.403Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
