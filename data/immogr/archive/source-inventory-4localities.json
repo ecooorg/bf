@@ -14461,11 +14461,17 @@
       "title": "Internet Archive record for St. Peter: Muzio Clementi, CONCERTO PER PIANOFORTE E ORCHESTRA - Els Biesemans, Andrea Marcon",
       "url": "https://archive.org/details/clementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-e7a27004bbc219fd",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T23:44:40.641Z",
+      "finalUrl": "https://archive.org/details/clementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T23:44:40.641Z"
     },
     {
       "recordId": "src-08675bd86634d6b2",
@@ -14523,6 +14529,45 @@
       "finalUrl": "https://swisscollections.ch/Record/991062654079705501?sid=268742839",
       "captureReason": null,
       "capturedAt": "2026-12-02T23:44:32.251Z"
+    },
+    {
+      "recordId": "src-c93cb24f07a10103",
+      "sourceId": "src-c93cb24f07a10103",
+      "locality": "st-peter",
+      "family": "internet_archive_discovery",
+      "title": "Graphic Violence",
+      "url": "https://archive.org/login?referer=https%3A%2F%2Farchive.org%2Fdetails%2Fclementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon",
+      "period": "Discovered as a linked public archive/document from Internet Archive record for St. Peter: Muzio Clementi, CONCERTO PER PIANOFORTE E ORCHESTRA - Els Biesemans, Andrea Marcon",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/details/clementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon"
+    },
+    {
+      "recordId": "src-dad487954f061c0e",
+      "sourceId": "src-dad487954f061c0e",
+      "locality": "st-peter",
+      "family": "internet_archive_discovery",
+      "title": "download 1 file",
+      "url": "https://archive.org/download/clementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon/__ia_thumb.jpg",
+      "period": "Discovered as a linked public archive/document from Internet Archive record for St. Peter: Muzio Clementi, CONCERTO PER PIANOFORTE E ORCHESTRA - Els Biesemans, Andrea Marcon",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/details/clementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon"
+    },
+    {
+      "recordId": "src-27eb2a9887a79e81",
+      "sourceId": "src-27eb2a9887a79e81",
+      "locality": "st-peter",
+      "family": "internet_archive_discovery",
+      "title": "download 1 file",
+      "url": "https://archive.org/download/clementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon/Clementi%20Piano%20Concerto%20C%20Major%20-%20Els%20Biesemans%20%28Fortepiano%29%20%20La%20Cetra%2C%20conducted%20by%20Andrea%20Marcon.mp4",
+      "period": "Discovered as a linked public archive/document from Internet Archive record for St. Peter: Muzio Clementi, CONCERTO PER PIANOFORTE E ORCHESTRA - Els Biesemans, Andrea Marcon",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/details/clementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14550,8 +14595,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T23:44:32.251Z",
+  "collectionCursorLocality": "st-peter",
+  "lastCollectionAt": "2026-12-02T23:44:40.641Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

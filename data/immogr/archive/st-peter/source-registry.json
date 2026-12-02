@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-02T23:30:25.653Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e7a27004bbc219fd",
+      "localityId": "st-peter",
+      "name": "Internet Archive record for St. Peter: Muzio Clementi, CONCERTO PER PIANOFORTE E ORCHESTRA - Els Biesemans, Andrea Marcon",
+      "canonicalUrl": "https://archive.org/details/clementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T23:44:40.641Z",
+      "lastCheckedAt": "2026-12-02T23:44:40.641Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
