@@ -14073,19 +14073,6 @@
       "finalUrl": "https://swisscollections.ch/Record/991131082519705501?sid=268738764",
       "captureReason": null,
       "capturedAt": "2026-12-02T22:18:25.854Z"
-    },
-    {
-      "recordId": "src-f154e99944fc852b",
-      "sourceId": "src-f154e99944fc852b",
-      "locality": "untervaz",
-      "family": "e_periodica_discovery",
-      "title": "Zeitschrift Bündner Monatsblatt : Zeitschrift für Bündner Geschichte, Landeskunde und Baukultur",
-      "url": "https://www.e-periodica.ch/journals/bmb-002",
-      "period": "Discovered as a linked public archive/document from E-Periodica record for Untervaz: /view/bmb-002/2010/0/386",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/view/bmb-002/2010/0/386"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14114,7 +14101,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "untervaz",
-  "lastCollectionAt": "2026-12-02T22:21:44.846Z",
+  "lastCollectionAt": "2026-12-02T22:21:55.043Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
