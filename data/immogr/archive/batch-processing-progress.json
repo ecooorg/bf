@@ -38,9 +38,10 @@
     "maienfeld",
     "malans",
     "mastrils",
-    "parpan"
+    "parpan",
+    "pratval"
   ],
-  "currentLocality": "pratval",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -402,8 +403,18 @@
       "processedLocalities": [
         "parpan"
       ]
+    },
+    {
+      "localityId": "pratval",
+      "status": "completed",
+      "commitSha": "6aeb093bcb5e3a7db3e85f1e3bf06893613b43c7",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "pratval"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:38:18.501Z"
+  "updatedAt": "2026-12-02T21:38:25.500Z"
 }
