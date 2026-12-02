@@ -1,3 +1,8 @@
+## C132 — P132.12: Render-resident ten-minute archive processing (2026-12-02)
+- Move periodic property extraction into the existing Render ImmoGR runtime, using its configured GitHub credential to read the latest GitHub main archive and persist evidence-backed candidate cards. This avoids a second GitHub writer and preserves the repository's manual-only workflow policy.
+- Keep archive source acquisition on its existing 3–4 minute KeepAlive cycle; run property extraction independently every 10 minutes, with one initial processing pass after startup. Add conflict-safe property-file merging.
+- Synchronize package metadata to 132.12.
+
 ## C132 — P132.11: catalogue entry qualification correction (2026-12-02)
 - Recognize numbered accommodation-catalogue entries as rental candidates even when OCR text omits a rental keyword on the individual row; retain review-required status and evidence provenance.
 - Synchronize package metadata to 132.11.
