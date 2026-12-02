@@ -29,7 +29,7 @@
     "zizers",
     "cazis"
   ],
-  "currentLocality": null,
+  "currentLocality": "domleschg",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -282,5 +282,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:36:18.033Z"
+  "updatedAt": "2026-12-02T21:36:19.425Z"
 }
