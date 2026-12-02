@@ -6515,6 +6515,18 @@
       "lastCheckedAt": "2026-12-02T09:31:17.923Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-eb24833ff1242fb1",
+      "localityId": "chur",
+      "name": "Zeige 6 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:editor=Federation%20of%20Swiss%20Societies%20in%20the%20United%20Kingdom&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:32:26.718Z",
+      "lastCheckedAt": "2026-12-02T09:32:26.718Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
