@@ -1619,6 +1619,18 @@
       "lastCheckedAt": "2026-12-02T00:02:06.577Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-061b4bf9d5cd86ee",
+      "localityId": "chur",
+      "name": "Jugendparlament",
+      "canonicalUrl": "https://www.chur.ch/index.php/jugendparlament",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:02:48.972Z",
+      "lastCheckedAt": "2026-12-02T00:02:48.972Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
