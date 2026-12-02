@@ -14850,10 +14850,15 @@
       "title": "8 : Ascona: Albergo al Lago (Albergo del Lago) (1944)",
       "url": "https://swisscollections.ch/Record/991170522956205501/HierarchyTree?recordID=991170522956205501",
       "period": "Discovered as a linked public archive/document from Passugg: Kurhaus Passugg 1945-1945 Dossier=File Basel, Schweiz. Wirtschaftsarchiv , SWA PA 554 B 685 ( Band-Nr. 104 (Aktenzeichen 323/1) )",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991170523174905501?sid=268670759"
+      "discoveredFrom": "https://swisscollections.ch/Record/991170523174905501?sid=268670759",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:28:27.471Z",
+      "finalUrl": "https://swisscollections.ch/Record/991170522956205501/HierarchyTree?recordID=991170522956205501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:28:27.471Z"
     },
     {
       "recordId": "src-ee9ff59e394938e8",
@@ -67406,6 +67411,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991170522956705501/HierarchyTree?recordID=991170522956705501"
+    },
+    {
+      "recordId": "src-0b6e9448552a1799",
+      "sourceId": "src-0b6e9448552a1799",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Ascona: Albergo al Lago (Alber...",
+      "url": "https://swisscollections.ch/Record/991170522956205501",
+      "period": "Discovered as a linked public archive/document from 8 : Ascona: Albergo al Lago (Albergo del Lago) (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522956205501/HierarchyTree?recordID=991170522956205501"
+    },
+    {
+      "recordId": "src-f53bf4c32f985858",
+      "sourceId": "src-f53bf4c32f985858",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991170522956205501/https&",
+      "period": "Discovered as a linked public archive/document from 8 : Ascona: Albergo al Lago (Albergo del Lago) (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522956205501/HierarchyTree?recordID=991170522956205501"
+    },
+    {
+      "recordId": "src-00e2c9804d4caacd",
+      "sourceId": "src-00e2c9804d4caacd",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991170522956205501/&",
+      "period": "Discovered as a linked public archive/document from 8 : Ascona: Albergo al Lago (Albergo del Lago) (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522956205501/HierarchyTree?recordID=991170522956205501"
+    },
+    {
+      "recordId": "src-8ff4522128a4bf5a",
+      "sourceId": "src-8ff4522128a4bf5a",
+      "locality": "passugg",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Digitalisat in e-manuscripta",
+      "url": "https://swisscollections.ch/Record/991170522956205501/http&",
+      "period": "Discovered as a linked public archive/document from 8 : Ascona: Albergo al Lago (Albergo del Lago) (1944)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991170522956205501/HierarchyTree?recordID=991170522956205501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -67426,7 +67483,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T00:28:18.173Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T00:28:27.471Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

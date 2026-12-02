@@ -2459,6 +2459,18 @@
       "lastCheckedAt": "2026-12-02T00:27:48.475Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-078024c5e9e9706d",
+      "localityId": "passugg",
+      "name": "8 : Ascona: Albergo al Lago (Albergo del Lago) (1944)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522956205501/HierarchyTree?recordID=991170522956205501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:28:27.471Z",
+      "lastCheckedAt": "2026-12-02T00:28:27.471Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
