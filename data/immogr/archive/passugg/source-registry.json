@@ -3119,6 +3119,18 @@
       "lastCheckedAt": "2026-12-02T01:11:03.775Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-334e88010e1d9b41",
+      "localityId": "passugg",
+      "name": "Zeige 6 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:journal=jbl-002&expand=type",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:11:44.579Z",
+      "lastCheckedAt": "2026-12-02T01:11:44.579Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
