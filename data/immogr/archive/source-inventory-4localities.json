@@ -46786,10 +46786,10 @@
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:journal=sha-001",
       "attempts": 0,
-      "lastAttemptAt": "2026-12-02T09:24:12.627Z",
+      "lastAttemptAt": "2026-12-02T09:24:32.220Z",
       "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&f:journal=sha-001",
       "captureReason": null,
-      "capturedAt": "2026-12-02T09:24:12.627Z"
+      "capturedAt": "2026-12-02T09:24:32.220Z"
     },
     {
       "recordId": "src-bdcb8ba367c27a58",
@@ -222232,6 +222232,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T09:24:12.627Z",
+  "lastCollectionAt": "2026-12-02T09:24:32.220Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
