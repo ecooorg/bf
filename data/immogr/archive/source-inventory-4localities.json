@@ -12848,11 +12848,30 @@
       "title": "SwissCollections record for Maladers: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:12 500 ; E 9°24'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 44",
       "url": "https://swisscollections.ch/Record/991116601799705501?sid=268730559",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-e578af11f8baaf5d",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T18:59:49.055Z",
+      "finalUrl": "https://swisscollections.ch/Record/991116601799705501?sid=268730559",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T18:59:49.055Z"
+    },
+    {
+      "recordId": "src-d079ed24947d60c1",
+      "sourceId": "src-d079ed24947d60c1",
+      "locality": "maladers",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Über swisscollections",
+      "url": "https://swisscollections.ch/About",
+      "period": "Discovered as a linked public archive/document from SwissCollections record for Maladers: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:12 500 ; E 9°24'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 44",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
+      "discoveredFrom": "https://swisscollections.ch/Record/991116601799705501?sid=268730559"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -12881,7 +12900,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "maladers",
-  "lastCollectionAt": "2026-12-02T18:59:42.353Z",
+  "lastCollectionAt": "2026-12-02T18:59:49.055Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
