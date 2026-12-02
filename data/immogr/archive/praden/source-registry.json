@@ -4775,6 +4775,18 @@
       "lastCheckedAt": "2026-12-02T03:01:05.771Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cfc266c3ede9bd7b",
+      "localityId": "praden",
+      "name": "Schweizerisches Handelsamtsblatt = Feuille officielle suisse du commerce = Foglio ufficiale svizzero di commercio 284",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:journal=sha-001&expand=author",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:01:59.971Z",
+      "lastCheckedAt": "2026-12-02T03:01:59.971Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
