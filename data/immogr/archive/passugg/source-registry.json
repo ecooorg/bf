@@ -3155,6 +3155,18 @@
       "lastCheckedAt": "2026-12-02T01:13:19.271Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cd1b77ba6a1e22ea",
+      "localityId": "passugg",
+      "name": "Schmid, M. 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Schmid,%20M.&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:13:58.473Z",
+      "lastCheckedAt": "2026-12-02T01:13:58.473Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
