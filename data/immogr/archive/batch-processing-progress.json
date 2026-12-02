@@ -16,9 +16,10 @@
     "haldenstein",
     "igis",
     "landquart",
-    "maladers"
+    "maladers",
+    "malix"
   ],
-  "currentLocality": "malix",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -155,8 +156,19 @@
       "processedLocalities": [
         "maladers"
       ]
+    },
+    {
+      "localityId": "malix",
+      "status": "idle",
+      "reason": "no_new_property_evidence",
+      "commitSha": "37fa7f6fc397c332a922abbdb26cd849f09930d6",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "malix"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:36.508Z"
+  "updatedAt": "2026-12-02T21:24:38.925Z"
 }
