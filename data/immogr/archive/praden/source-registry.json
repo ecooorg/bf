@@ -7643,6 +7643,18 @@
       "lastCheckedAt": "2026-12-02T08:36:11.151Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5ba8a1c569ea8fe4",
+      "localityId": "praden",
+      "name": "Adflata cœlo plena veraci Deo Nec operta fiacri fupparo filentii Irrumpere aude, fed pradenter",
+      "canonicalUrl": "https://www.e-periodica.ch/view/muh-001/1746/1/225",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:41:12.548Z",
+      "lastCheckedAt": "2026-12-02T08:41:12.548Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
