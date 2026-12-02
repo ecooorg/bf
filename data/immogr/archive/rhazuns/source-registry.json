@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-02T17:22:50.668Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1f338e318a31cc13",
+      "localityId": "rhazuns",
+      "name": "Internet Archive record for Rhäzüns: Hörbuch Schweizer Binnenschifffahrtsverordnung Art. 1 - 46 vorgelesen von Nina Wild",
+      "canonicalUrl": "https://archive.org/details/horbuch-schweizer-binnenschifffahrtsverordnung-art.-1-46-vorgelesen-von-nina-wild",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T17:34:24.764Z",
+      "lastCheckedAt": "2026-12-02T17:34:24.764Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
