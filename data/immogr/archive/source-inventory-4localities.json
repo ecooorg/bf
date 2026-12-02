@@ -13792,19 +13792,6 @@
       "capturedAt": "2026-12-02T21:22:10.059Z"
     },
     {
-      "recordId": "src-67f281c528c10b8e",
-      "locality": "haldenstein",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Haldenstein: /view/smb-001/2022/72/33",
-      "url": "https://www.e-periodica.ch/view/smb-001/2022/72/33",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Haldenstein%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-b972f98d9a5eb797",
       "locality": "haldenstein",
       "family": "e_periodica_discovery",
@@ -13828,84 +13815,6 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Haldenstein%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-3bb08fd11ddcbf95",
-      "locality": "igis",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Igis: Bistum Chur",
-      "url": "https://www.e-periodica.ch/view/ims-004/1949/86/38",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Igis%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-109abfebbcf346ae",
-      "locality": "igis",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Igis: /view/ims-004/1949/86/73",
-      "url": "https://www.e-periodica.ch/view/ims-004/1949/86/73",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Igis%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-411f070693d69057",
-      "locality": "igis",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Igis: /view/ims-004/1949/86/75",
-      "url": "https://www.e-periodica.ch/view/ims-004/1949/86/75",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Igis%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-7b702d11de6cbbd4",
-      "locality": "igis",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Igis: [Darlehenskasse - Igis] [Dokumentensammlung] 1921 Basel, Schweiz. Wirtschaftsarchiv , SWA Banken 865",
-      "url": "https://swisscollections.ch/Record/991006471549705501?sid=268736755",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Igis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-55f6bd2c451cccbf",
-      "locality": "igis",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Igis: [Baugenossenschaft Igis - Landquart] [Dokumentensammlung] 1919 Basel, Schweiz. Wirtschaftsarchiv , SWA H + I H 407",
-      "url": "https://swisscollections.ch/Record/991002618459705501?sid=268736755",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Igis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-96b844d46758e923",
-      "locality": "igis",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Igis: [Landqart AG - Igis/Landquart] [Dokumentensammlung] 1918- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Be 48",
-      "url": "https://swisscollections.ch/Record/991141214149705501?sid=268736755",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Igis%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
     }
   ],
@@ -13934,8 +13843,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T21:27:26.746Z",
+  "collectionCursorLocality": "haldenstein",
+  "lastCollectionAt": "2026-12-02T21:29:11.401Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
