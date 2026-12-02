@@ -10,9 +10,10 @@
     "chur",
     "araschgen",
     "bonaduz",
-    "churwalden"
+    "churwalden",
+    "domat-ems"
   ],
-  "currentLocality": "domat-ems",
+  "currentLocality": null,
   "results": [
     {
       "localityId": "tschiertschen",
@@ -84,8 +85,18 @@
       "processedLocalities": [
         "churwalden"
       ]
+    },
+    {
+      "localityId": "domat-ems",
+      "status": "completed",
+      "commitSha": "172fcf3ef94cd05e584f319672c4abcfa453aab6",
+      "newCards": 0,
+      "totalCards": 0,
+      "processedLocalities": [
+        "domat-ems"
+      ]
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:06.085Z"
+  "updatedAt": "2026-12-02T21:24:12.929Z"
 }
