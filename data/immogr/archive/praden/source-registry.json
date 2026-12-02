@@ -4871,6 +4871,18 @@
       "lastCheckedAt": "2026-12-02T03:08:10.171Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c0268a05b57ed58e",
+      "localityId": "praden",
+      "name": "4",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:editor=Staatssekretariat%20f%C3%BCr%20Wirtschaft&page=4",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:09:45.175Z",
+      "lastCheckedAt": "2026-12-02T03:09:45.175Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
