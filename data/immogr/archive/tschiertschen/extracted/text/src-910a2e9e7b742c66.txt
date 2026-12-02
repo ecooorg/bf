@@ -1,0 +1,163 @@
+Aus alten Besatzungsprotokollen der Gerichtsgemeinde Ilanz-Grub (1773-1786) 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Aus alten Besatzungsprotokolle... 
+
+ Aus alten Besatzungsprotokollen der Gerichtsgemeinde Ilanz-Grub (1773-1786): ein Beitrag zur Verfassungsgeschichte der Republik der drei Bünde
+
+ Muoth, Giachen Caspar 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Aus alten Besatzungsprotokollen der Gerichtsgemeinde Ilanz-Grub (1773-1786) : ein Beitrag zur Verfassungsgeschichte der Republik der drei Bünde / mitgeteilt von Prof. J. C. Muoth - [Erscheinungsort nicht ermittelbar] , 1897 
+
+ 1 Bd. 
+
+ LEADER 
+ 00000naa a22000002c 4500 
+
+ 001 
+ 991090972509705501 
+
+ 005 
+ 20201223024141.0 
+
+ 008 
+ 940929s1897 sz 00| | ger|d 
+
+ 035 
+
+ |a  (swissbib)016361938-41slsp_network 
+
+ 035 
+
+ |a  016361938 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSLU)000882929ILU01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991090972509705501 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914316147305505 
+ |9  (41SLSP_RZS)9914316147305505 
+
+ 040 
+
+ |a  Sz 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Muoth, Giachen Caspar 
+ |d  1844-1906 
+ |0  (DE-588)122349520 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Aus alten Besatzungsprotokollen der Gerichtsgemeinde Ilanz-Grub (1773-1786) 
+ |b  ein Beitrag zur Verfassungsgeschichte der Republik der drei Bünde 
+ |c  mitgeteilt von Prof. J. C. Muoth 
+
+ 264 
+
+ 1 
+
+ |a  [Erscheinungsort nicht ermittelbar] 
+ |b  [Verlag nicht ermittelbar] 
+ |c  1897 
+
+ 300 
+
+ |a  1 Bd. 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 773 
+ 0 
+
+ |t  Bündnerisches Monatsblatt 
+ |g  1897 
+ |g  yr:1896/98 
+ |g  no:1896/98 
+ |q  1897 
+ |w  (IDSLU)000247891ILU01 
+
+ 986
