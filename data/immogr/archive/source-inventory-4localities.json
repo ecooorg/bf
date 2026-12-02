@@ -81614,10 +81614,15 @@
       "title": "File:Annual report of the Auditor of Public Accounts to the Governor of Illinois (IA annualreportofau1894illi).pdf | Public domain | Report year ends Nov. 30 \n Continues: Illinois. Auditor's Office. Biennial report of the Auditor of Public Accounts of the State of Illinois, to the ... General Assembly \n Continued by: Illinois. Auditor's Office. Biennial report of the Auditor of Public Accounts, to the Governor of Illinois  \n Subjects: Finance, Public",
       "url": "https://commons.wikimedia.org/wiki/File:Annual_report_of_the_Auditor_of_Public_Accounts_to_the_Governor_of_Illinois_(IA_annualreportofau1894illi).pdf",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "Public domain",
-      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C"
+      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=40&continue=gsroffset%7C%7C",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T05:44:39.008Z",
+      "lastError": "Invalid PDF structure.",
+      "nextAttemptAt": "2026-12-02T05:49:39.610Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-5771298a9abf130e",
@@ -176551,7 +176556,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T05:44:25.212Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T05:44:39.008Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
