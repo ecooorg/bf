@@ -12743,11 +12743,17 @@
       "title": "Wayback snapshot candidate for Domat/Ems: /archiv",
       "url": "https://web.archive.org/web/20210119143318id_/https://www.domat-ems.ch/archiv",
       "period": "Wayback CDX capture 2021",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.domat-ems.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-04daea2d625618d1",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T18:39:00.435Z",
+      "finalUrl": "https://web.archive.org/web/20210119143318id_/https://www.domat-ems.ch/archiv",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T18:39:00.435Z"
     },
     {
       "recordId": "src-f695f9b200e83941",
@@ -12773,84 +12779,6 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-2ab379929fea1d18",
-      "locality": "felsberg",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Felsberg: Naturreservate in Graubünden",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1966/8/68",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-d75c6d122f4b0986",
-      "locality": "felsberg",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Felsberg: /view/bjb-002/1966/8/73",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1966/8/73",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-a4c0beff6d8a8515",
-      "locality": "felsberg",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Felsberg: /view/bjb-002/1966/8/74",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1966/8/74",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-bf746c73d0c6f998",
-      "locality": "felsberg",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Felsberg: Felsberg [Johann Rudolf Rahn] 1904 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 57",
-      "url": "https://swisscollections.ch/Record/991050885559705501?sid=268729656",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Felsberg%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-5daa89c7269becb7",
-      "locality": "felsberg",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Felsberg: Felsberg [Johann Rudolf Rahn] 1904 1 Zeichnung Zürich, ZB, Graphische Sammlung , Rahn XXVI, 56",
-      "url": "https://swisscollections.ch/Record/991041113849705501?sid=268729656",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Felsberg%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-4f86b5adc9659a8f",
-      "locality": "felsberg",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Felsberg: Volkstümliches Graubünden : = Grischun popular = Grigione popolare [1983] ©1983 Aesch BL : Electromusic Zürich, ZB, Musikabteilung , Ton A 5834: 18",
-      "url": "https://swisscollections.ch/Record/991012015939705501?sid=268729656",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Felsberg%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
       "sourceType": "public_catalogue_record"
     }
   ],
@@ -12879,8 +12807,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "churwalden",
-  "lastCollectionAt": "2026-12-02T18:35:49.236Z",
+  "collectionCursorLocality": "domat-ems",
+  "lastCollectionAt": "2026-12-02T18:39:00.435Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
