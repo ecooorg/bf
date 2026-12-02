@@ -28877,10 +28877,15 @@
       "title": "Biennial report / Swiss Tropical Institute Neu Zuletzt ergänzt 24.09.2026 1997-2014",
       "url": "https://www.e-periodica.ch/journals/sti-003",
       "period": "Discovered as a linked public archive/document from Deutsch",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=de"
+      "discoveredFrom": "https://www.e-periodica.ch/journals?lang=de",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:03:22.286Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/sti-003",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:03:22.286Z"
     },
     {
       "recordId": "src-d6df3762ffbcce19",
@@ -206043,6 +206048,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&expand=editor&page=8"
+    },
+    {
+      "recordId": "src-b95bcae3818cc8f7",
+      "sourceId": "src-b95bcae3818cc8f7",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/journals/sti-003?lang=de",
+      "period": "Discovered as a linked public archive/document from Biennial report / Swiss Tropical Institute Neu Zuletzt ergänzt 24.09.2026 1997-2014",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sti-003"
+    },
+    {
+      "recordId": "src-104d123bc35b5e4d",
+      "sourceId": "src-104d123bc35b5e4d",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/journals/sti-003?lang=fr",
+      "period": "Discovered as a linked public archive/document from Biennial report / Swiss Tropical Institute Neu Zuletzt ergänzt 24.09.2026 1997-2014",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sti-003"
+    },
+    {
+      "recordId": "src-8994f1190de68deb",
+      "sourceId": "src-8994f1190de68deb",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/journals/sti-003?lang=en",
+      "period": "Discovered as a linked public archive/document from Biennial report / Swiss Tropical Institute Neu Zuletzt ergänzt 24.09.2026 1997-2014",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/sti-003"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -206063,7 +206107,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:03:07.982Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:03:22.286Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

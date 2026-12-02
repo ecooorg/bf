@@ -7235,6 +7235,18 @@
       "lastCheckedAt": "2026-12-02T08:02:19.181Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-849b1b7d39a0f2cd",
+      "localityId": "passugg",
+      "name": "Biennial report / Swiss Tropical Institute Neu Zuletzt ergänzt 24.09.2026 1997-2014",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/sti-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:03:22.286Z",
+      "lastCheckedAt": "2026-12-02T08:03:22.286Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
