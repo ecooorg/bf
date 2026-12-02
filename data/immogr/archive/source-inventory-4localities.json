@@ -89549,10 +89549,15 @@
       "title": "Français",
       "url": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=Gantenbein%2C+K%C3%B6bi",
       "period": "Discovered as a linked public archive/document from Gantenbein, Köbi 148",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T07:58:23.478Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T07:58:23.478Z"
     },
     {
       "recordId": "src-2260675d981574d4",
@@ -205149,6 +205154,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/journals/uni-002"
+    },
+    {
+      "recordId": "src-641e898d6acc5513",
+      "sourceId": "src-641e898d6acc5513",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "5",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&page=5",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=Gantenbein%2C+K%C3%B6bi"
+    },
+    {
+      "recordId": "src-17ea8846effa4334",
+      "sourceId": "src-17ea8846effa4334",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "6",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&page=6",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=Gantenbein%2C+K%C3%B6bi"
+    },
+    {
+      "recordId": "src-82e89d084566b50e",
+      "sourceId": "src-82e89d084566b50e",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "7",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&page=7",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=Gantenbein%2C+K%C3%B6bi"
+    },
+    {
+      "recordId": "src-7e1542b46ee905b1",
+      "sourceId": "src-7e1542b46ee905b1",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "8",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&page=8",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=Gantenbein%2C+K%C3%B6bi"
+    },
+    {
+      "recordId": "src-58e764b1a2594127",
+      "sourceId": "src-58e764b1a2594127",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "9",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&page=9",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=Gantenbein%2C+K%C3%B6bi"
+    },
+    {
+      "recordId": "src-f8f7fe0b23e1146e",
+      "sourceId": "src-f8f7fe0b23e1146e",
+      "locality": "chur",
+      "family": "e_periodica_discovery",
+      "title": "10",
+      "url": "https://www.e-periodica.ch/search?q=chur&f:author=Gantenbein,%20K%C3%B6bi&page=10",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:author=Gantenbein%2C+K%C3%B6bi"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -205169,7 +205252,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T07:58:05.185Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T07:58:23.478Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
