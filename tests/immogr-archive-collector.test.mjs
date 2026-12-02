@@ -371,5 +371,7 @@ test('regional accommodation listings join the locality line to the property ent
  const candidates=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},'Unterkünfte\nFerienwohnung Tobelmatte\nPraden\nTobelmatte 175\nTel. 081 000 00 00\nDetails\nLiliane&#039;s Walserhaus\nPraden\nInner Praden 30\nTel. 081 000 00 00\nDetails\nFerienhaus Aegerta\nTschiertschen\nAegerta 18\nDetails','2026-12-02T00:00:00.000Z');
  assert.equal(candidates.length,2);
  assert.deepEqual(candidates.map(x=>x.displayName),['Ferienwohnung Tobelmatte',"Liliane's Walserhaus"]);
- assert.ok(candidates.every(x=>x.evidenceQuote.includes('Praden')));\n assert.ok(candidates[0].evidenceQuote.includes('Tobelmatte 175'));\n assert.equal(candidates[1].displayName,"Liliane's Walserhaus");
+ assert.ok(candidates.every(x=>x.evidenceQuote.includes('Praden')));
+ assert.ok(candidates[0].evidenceQuote.includes('Tobelmatte 175'));
+ assert.equal(candidates[1].displayName,"Liliane's Walserhaus");
 });
