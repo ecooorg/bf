@@ -3647,6 +3647,18 @@
       "lastCheckedAt": "2026-12-02T01:37:21.771Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-beddb3f11f742613",
+      "localityId": "praden",
+      "name": "Vereinsnachrichten 3",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=AssociationNews&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:38:05.976Z",
+      "lastCheckedAt": "2026-12-02T01:38:05.976Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

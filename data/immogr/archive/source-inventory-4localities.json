@@ -27550,10 +27550,15 @@
       "title": "Vereinsnachrichten 3",
       "url": "https://www.e-periodica.ch/search?q=praden&f:type=AssociationNews&f:journal=jbl-002",
       "period": "Discovered as a linked public archive/document from Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun 57",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-002"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:38:05.976Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:type=AssociationNews&f:journal=jbl-002",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:38:05.976Z"
     },
     {
       "recordId": "src-89f67fbfb1a0ae41",
@@ -88285,6 +88290,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:topic=social%20sciences"
+    },
+    {
+      "recordId": "src-5bd124a6f9e1a2e7",
+      "sourceId": "src-5bd124a6f9e1a2e7",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=AssociationNews&q=praden&lang=de&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Vereinsnachrichten 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=AssociationNews&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-09952ebbad22cc70",
+      "sourceId": "src-09952ebbad22cc70",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=AssociationNews&q=praden&lang=fr&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Vereinsnachrichten 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=AssociationNews&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-9a55ed3c39d5faee",
+      "sourceId": "src-9a55ed3c39d5faee",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=AssociationNews&q=praden&lang=en&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Vereinsnachrichten 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=AssociationNews&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-2353445b34cc71e1",
+      "sourceId": "src-2353445b34cc71e1",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Bündner Schulblatt = Bollettino scolastico grigione = Fegl scolastic grischun",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=AssociationNews",
+      "period": "Discovered as a linked public archive/document from Vereinsnachrichten 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=AssociationNews&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-9cdf6183fd55a30d",
+      "sourceId": "src-9cdf6183fd55a30d",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Lehrpersonen Graubünden 3",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:type=AssociationNews&f:editor=Lehrpersonen%20Graub%C3%BCnden&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Vereinsnachrichten 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=AssociationNews&f:journal=jbl-002"
+    },
+    {
+      "recordId": "src-96eb65c390998410",
+      "sourceId": "src-96eb65c390998410",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 3",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:type=AssociationNews&f:journal=jbl-002",
+      "period": "Discovered as a linked public archive/document from Vereinsnachrichten 3",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=AssociationNews&f:journal=jbl-002"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -88305,7 +88388,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T01:37:54.080Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T01:38:05.976Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
