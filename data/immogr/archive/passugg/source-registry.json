@@ -4415,6 +4415,18 @@
       "lastCheckedAt": "2026-12-02T02:43:23.482Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4e8c2b994845e14e",
+      "localityId": "passugg",
+      "name": "Français",
+      "canonicalUrl": "https://www.e-periodica.ch/search?f:editor=hotelleriesuisse&lang=fr&q=passugg",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:44:08.878Z",
+      "lastCheckedAt": "2026-12-02T02:44:08.878Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
