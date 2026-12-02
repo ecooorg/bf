@@ -3035,6 +3035,18 @@
       "lastCheckedAt": "2026-12-02T00:57:51.272Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-79a9c2352dae69c5",
+      "localityId": "praden",
+      "name": "Bl. 1031 : Neunkirch (1955-2017)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991173165020805501/HierarchyTree?recordID=991173165020805501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:58:28.878Z",
+      "lastCheckedAt": "2026-12-02T00:58:28.878Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

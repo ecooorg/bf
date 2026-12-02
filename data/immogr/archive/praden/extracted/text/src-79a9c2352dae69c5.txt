@@ -1,0 +1,163 @@
+Neunkirch 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Neunkirch 
+
+ Neunkirch
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Neunkirch / Wabern-Bern , 1955-2017 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Luzern, ZHB , KA 11:1031 Stand 1982 , Gesamtnachführung 1982, Ausg. 1984 
+
+ Luzern, ZHB , KA 11:1031 Stand 1988 , Gesamtnachführung 1988, Ausg. 1991 
+
+ Luzern, ZHB , RK 30226 2017 , Stand des Karteninhaltes: 2016, Ausg. 2017 
+
+ Luzern, ZHB , KA 11:1031 Stand 1994 , Gesamtnachführung 1994, Ausg. 1997 
+
+ Luzern, ZHB , KA 11:1031 Stand 1971 , Gesamtnachführung 1971 
+
+ Luzern, ZHB , KA 11:1031 Stand 1955 , Erstausg. 1955 
+
+ Luzern, ZHB , KA 11:1031 Stand 2005/07 , Stand des Karteninhaltes: Schweiz 2007, Deutschland 2005, Ausg. 2008 
+
+ Luzern, ZHB , KA 11:1031 Stand 2013 , Stand des Karteninhaltes: 2013, Ausg. 2014 
+
+ Luzern, ZHB , KA 11:1031 Stand 2000 , Gesamtnachführung 2000, Ausg. 2003 
+
+ LEADER 
+ 00000nem a22000007c 4500 
+
+ 001 
+ 991173165020805501 
+
+ 005 
+ 20261105163850.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 201011m19552017sz | | ger d 
+
+ 019 
+
+ |a  Keine Exemplare anhängen! Ab Ausgabe 2018 wird jedes Blatt einzeln katalogisiert 
+ |5  RZS/LUZHB/20261027/afka 
+
+ 035 
+
+ |a  (IDSLU)000242244ILU01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991173165020805501 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914907054705505 
+ |9  (41SLSP_RZS)9914907054705505 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A198 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  622 
+ |2  IDS LU 
+
+ 084 
+
+ |a  RK 30226 
+ |2  rvk 
+
+ 084 
+
+ |a  ZI 9780 
+ |2  rvk 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Neunkirch 
+
+ 250 
+
+ |a  [Verschiedene Auflagen] 
+
+ 255 
+
+ |a  1:25 000 
+
+ 264 
+
+ 1 
+
+ |a  Wabern-Bern 
+ |b  Eidg. Landestopographie 
+ |c
