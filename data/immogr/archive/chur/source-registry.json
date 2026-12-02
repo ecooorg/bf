@@ -4943,6 +4943,18 @@
       "lastCheckedAt": "2026-12-02T06:01:30.708Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6b9d68aefd1f5be7",
+      "localityId": "chur",
+      "name": "Moser, Hans 39",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Moser,%20Hans&f:journal=neb-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:02:31.302Z",
+      "lastCheckedAt": "2026-12-02T06:02:31.302Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
