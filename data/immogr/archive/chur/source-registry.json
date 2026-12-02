@@ -4031,6 +4031,18 @@
       "lastCheckedAt": "2026-12-02T03:31:42.979Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-52a135b1466e07a3",
+      "localityId": "chur",
+      "name": "Bl. 3, Ed. 1917 : Thun (1917)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991069229589705501/HierarchyTree?recordID=991069229589705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:32:36.975Z",
+      "lastCheckedAt": "2026-12-02T03:32:36.975Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

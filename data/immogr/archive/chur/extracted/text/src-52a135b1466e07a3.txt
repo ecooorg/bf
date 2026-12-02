@@ -1,0 +1,208 @@
+Thun 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Thun 
+
+ Thun
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Thun / Bern , 1917 
+
+ 1 Karte 
+
+ Solothurn, Zentralbibliothek , ZBS GB 89/13 
+
+ LEADER 
+ 00000nem a22000002c 4500 
+
+ 001 
+ 991069229589705501 
+
+ 005 
+ 20260706164740.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 201011s1917 sz | | und 
+
+ 019 
+
+ |a  Konversion aus Toporama-Daten. Autopsie der Vorlage und Ausbau auf IDS-Normalniveau erwünscht. Feld 019 nach Ausbau bitte löschen. Anhängen von Exemplaren erwünscht. 
+ |5  NEBIS/04.10.2012/ETH-BIB/SUZO 
+
+ 019 
+
+ |a  Datenkonversion ZB Solothurn 
+ |5  IDSBB/28.08.2016/blu 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  100000 
+ |d  E0070148 
+ |e  E0080302 
+ |f  N0465720 
+ |g  N0462759 
+
+ 035 
+
+ |a  (swissbib)22409680X-41slsp_network 
+
+ 035 
+
+ |a  22409680X 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)007526551EBI01 
+
+ 035 
+
+ |a  (NEBIS)007526625EBI01 
+
+ 035 
+
+ |a  (IDSBB)006587777DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991069229589705501 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9965877770105528 
+ |9  (41SLSP_ZBS)9965877770105528 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Thun 
+
+ 250 
+
+ |a  [Lithogr. Ueberdruck] 
+
+ 255 
+
+ |a  1:100 000 
+ |c  E 7°01'48"-E 8°03'02"/N 46°57'20"-N 46°27'59" 
+
+ 264 
+
+ 1 
+
+ |a  Bern 
+ |b  Eidg. Landestopographie 
+ |c  1917 
+
+ 300 
+
+ |a  1 Karte 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 490 
+ 1 
+
+ |a  Topographische Karte der Schweiz 1:100 000 
+ |v  Bl. 3, Ed. 1917 
+
+ 655 
+
+ 7 
+
+ |a  Karte 
+ |2  gnd-content 
+
+ 830 
+
+ 0 
+
+ |a  Topographische Karte der Schweiz 1:100 000 
+ |p  Ueberdruck 
+ |v  3/1917 
+ |w  (NEBIS)000464575EBI01 
+
+ 852 
+ 4 
+
+ |b
