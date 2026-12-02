@@ -27,7 +27,7 @@ export default function ImmoGR() {
  const localityName=LOCALITIES.find(([id])=>id===selected)?.[1]||'Tschiertschen';
  return <main data-testid="immogr-root" style={{maxWidth:1240,margin:'0 auto',padding:'12px',color:'#eef4ff',fontFamily:'system-ui,sans-serif'}}>
   <section data-testid="immogr-search" style={{display:'flex',flexWrap:'wrap',gap:8,marginBottom:12}}>
-   <button type="button" data-testid="immogr-locality-select" onClick={()=>setSelectorOpen(v=>!v)} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700}}>Выбрать населённый пункт ▾</button>
+   <button type="button" data-testid="immogr-locality-select" onClick={()=>setSelectorOpen(v=>!v)} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700}}>Выбрать населённый пункт: {localityName} ▾</button>
    <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Поиск…':'Запустить поиск'}</button>
   </section>
   {selectorOpen&&<div style={{marginBottom:12,padding:10,border:'1px solid #29435f',borderRadius:9,background:'#0d1b2c'}}>
