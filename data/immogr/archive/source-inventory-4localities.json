@@ -11149,11 +11149,17 @@
       "title": "E-Periodica record for Fläsch: /view/wej-001/2013/26/320",
       "url": "https://www.e-periodica.ch/view/wej-001/2013/26/320",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=Fl%C3%A4sch%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-eb5fa2a5eb83da36",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:26:09.457Z",
+      "finalUrl": "https://www.e-periodica.ch/view/wej-001/2013/26/320",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:26:09.457Z"
     },
     {
       "recordId": "src-0381a4c0778086b8",
@@ -11690,8 +11696,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "cazis",
-  "lastCollectionAt": "2026-12-02T17:26:04.568Z",
+  "collectionCursorLocality": "flasch",
+  "lastCollectionAt": "2026-12-02T17:26:09.457Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

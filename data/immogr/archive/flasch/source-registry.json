@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-02T17:15:46.066Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-eb5fa2a5eb83da36",
+      "localityId": "flasch",
+      "name": "E-Periodica record for Fläsch: /view/wej-001/2013/26/320",
+      "canonicalUrl": "https://www.e-periodica.ch/view/wej-001/2013/26/320",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T17:26:09.457Z",
+      "lastCheckedAt": "2026-12-02T17:26:09.457Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
