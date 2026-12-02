@@ -473,7 +473,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       const explicitUnitTitle=/ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|chalet|studio|walserhaus/i.test(title);
       const selfContainedQuote=/self[- ]contained\s+(?:ferienwohnung|apartment|appartement|studio)|(?:ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|studio|chalet|walserhaus)\s+[A-Z]/i.test(quote);
       const hotelOrGroupTitle=/hotel|guest\s*house|guesthouse|pension|gasthof|gasthaus|hostel|camping|café|restaurant|bar/i.test(title);
-      const genericListing=/mögliche belegung|zimmer\/wohnung|zum erreichen|kategorien\s+1\s+bis\s+5|musskriterien|info@|^café$/i.test(title);
+      const genericListing=/mögliche belegung|zimmer\/wohnung|zum erreichen|kategorien\s+1\s+bis\s+5|musskriterien|info@|^café$|^(?:ferienwohnungen?|ferienhäuser?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus)$/i.test(title);
       if((!explicitUnitTitle&&!selfContainedQuote)||(hotelOrGroupTitle&&!explicitUnitTitle&&!selfContainedQuote)||genericListing)return [];
     }
     if(family==='owner_supplied_public_exports'&&!/ferienwohnung|ferienhaus|unterkunft|gastgeber|apartment|appartement|wohnung|chalet/i.test(quote))return [];
