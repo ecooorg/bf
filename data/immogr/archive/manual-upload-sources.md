@@ -31,10 +31,16 @@ This is a retrieval list, not a claim that public brochures cover every year fro
 
 - Chur Summer Guide 2023, pages 48–51: named Ferienwohnungen/Appartements and long-stay accommodation. Keep only Chur/7000 entries; exclude hotels, hostels and rooms: https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf
 - Chur Winter Guide 2023/24, accommodation index and apartment listings: https://www.chur.graubuenden.ch/sites/chur/files/2023-10/Winter%20Guide%202324_final.pdf
-- Chur begeistert 2024, page 9 lists Guest House Chur, Ferienwohnung Caluori and Solution-Grischun Apartments: https://www.chur.graubuenden.ch/sites/chur/files/2024-05/chur-begeistert-web.pdf
+- Chur begeistert 2024, page 9 has accommodation entries: exclude Guest House Chur (guesthouse, not a self-contained dwelling); retain Ferienwohnung Caluori as a unit candidate; treat Solution-Grischun Apartments as a provider/complex requiring unit-level review: https://www.chur.graubuenden.ch/sites/chur/files/2024-05/chur-begeistert-web.pdf
 - Current Chur guest-card accommodation partners: https://www.chur.graubuenden.ch/de/angebot/gaestekarte-chur
 - Current Chur accommodation directory: https://www.chur.graubuenden.ch/de/unterkuenfte
 - Example filename: `Chur_Sommer_Guide_2023.pdf`
+
+## Text extraction limitation
+
+- The collector's local text ceiling is 100,000 characters; the former 2,000-character local cap is no longer present.
+- Some E-Periodica HTML article pages return only a short navigation/search shell (about 2,000 characters). Their IIIF manifests expose scanned page canvases, not searchable article text. Full article extraction therefore requires a text-layer PDF or OCR; those pages must not be reported as fully captured text.
+- In the Passugg sample reviewed, the E-Periodica items concern Fontana/SSTH institutional history, hotel-industry job listings or unrelated periodicals; no independent residential rental catalogue was identified.
 
 ## Upload and scope rules
 
