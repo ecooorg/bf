@@ -2495,6 +2495,18 @@
       "lastCheckedAt": "2026-12-02T00:20:51.672Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e180504d9dcc741a",
+      "localityId": "praden",
+      "name": "Internet Archive logo A line drawing of the Internet Archive headquarters building façade.",
+      "canonicalUrl": "https://archive.org",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:21:34.771Z",
+      "lastCheckedAt": "2026-12-02T00:21:34.771Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
