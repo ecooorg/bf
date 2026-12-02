@@ -38969,10 +38969,15 @@
       "title": "Leichte Sprache (ausgewählt)",
       "url": "https://www.chur.ch/index.php/leichtesprache",
       "period": "Discovered as a linked public archive/document from Leichte Sprache",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/_rtr/leichtesprache"
+      "discoveredFrom": "https://www.chur.ch/index.php/_rtr/leichtesprache",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T03:24:08.280Z",
+      "finalUrl": "https://www.chur.ch/index.php/leichtesprache",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T03:24:08.280Z"
     },
     {
       "recordId": "src-83941173706e7f06",
@@ -134283,7 +134288,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T03:23:55.379Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T03:24:08.280Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
