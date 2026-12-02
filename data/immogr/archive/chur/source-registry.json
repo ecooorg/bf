@@ -2377,18 +2377,6 @@
       "status": "captured_text"
     },
     {
-      "sourceId": "src-2dd8a4046ccf47b5",
-      "localityId": "chur",
-      "name": "Broschüren",
-      "canonicalUrl": "https://www.chur.graubuenden.ch/de/service/broschueren",
-      "canonicalDomain": "www.chur.graubuenden.ch",
-      "sourceFamily": "current_tourism_catalogues",
-      "firstSeenAt": "2026-12-02T11:59:08.162Z",
-      "lastCheckedAt": "2026-12-02T11:59:08.162Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    },
-    {
       "sourceId": "src-362d2745aa7c7fdf",
       "localityId": "chur",
       "name": "Holiday apartments",
