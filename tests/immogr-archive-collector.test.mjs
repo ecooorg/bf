@@ -335,3 +335,15 @@ test('captured archive documents must carry a whole-phrase locality signal and a
  assert.equal(isArchiveJunkDocument({title:'Unrelated museum article',publisherTitle:'Museum journal',url:'https://example.org/article.pdf',extractedText:'A general Swiss museum record.'},locality.id),true);
  assert.equal(isArchiveJunkDocument({title:'Praden accommodation brochure',publisherTitle:'Praden Tourism',url:'https://example.org/praden.pdf',extractedText:'Ferienwohnung in Praden.'},locality.id),false);
 });
+
+test('current four-locality inventory rejects search listings and off-locality leads before queue admission',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const inventory=JSON.parse(await readFile(new URL('../data/immogr/archive/source-inventory-4localities.json',import.meta.url),'utf8'));
+ const raw=Array.isArray(inventory.records)?inventory.records:[];
+ const prepared=prepareArchiveQueue(raw);
+ assert.ok(prepared.rejectedJunk>0);
+ assert.ok(prepared.rejectedIrrelevant>0);
+ assert.ok(prepared.records.length<raw.length);
+ assert.ok(prepared.records.every(row=>isRelevantArchiveLead(row)));
+ assert.ok(prepared.records.every(row=>!isArchiveSearchListingUrl(row.url)&&!isArchiveJunkTitle(String(row.title||''))));
+});
