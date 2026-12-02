@@ -3119,6 +3119,18 @@
       "lastCheckedAt": "2026-12-02T02:21:31.273Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9cfb399a5742716d",
+      "localityId": "chur",
+      "name": "Das Werk : Architektur und Kunst = L'oeuvre : architecture et art 888",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:journal=wbw-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:22:18.976Z",
+      "lastCheckedAt": "2026-12-02T02:22:18.976Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
