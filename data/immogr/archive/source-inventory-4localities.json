@@ -13190,63 +13190,17 @@
       "title": "SwissCollections record for Lenzerheide: Arosa - Lenzerheide : Wanderkarte = carta escursionistica = carte pédestre = hiking map Wanderwege Graubünden Wanderwege Graubünden [2022] © 2022 1 Karte 1:25 000 ; E 9°26'-E 9°50'/N 46°52'-N 46°40' ; UTM Zürich, ZB, Kartensammlung , 16 Jh 49: 82",
       "url": "https://swisscollections.ch/Record/991171278910105501?sid=268733165",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Lenzerheide%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-e4e37befa2d8244e",
-      "locality": "maienfeld",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Maienfeld: Aus dem Erinnerungsalbum eines Bähnlers",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1993/35/122",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maienfeld%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-e66d4723af3ec1e2",
-      "locality": "maienfeld",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Maienfeld: /view/bjb-002/1993/35/123",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1993/35/123",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maienfeld%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-c6f8425ae3eae65b",
-      "locality": "maienfeld",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Maienfeld: /view/bjb-002/1993/35/124",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1993/35/124",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Maienfeld%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-333da171dbfbe795",
-      "locality": "maienfeld",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Maienfeld: Die Täler am Hinterrhein, Albulatal, Oberhalbstein, Münstertal, Engadin, Italienisch Bünden Büchli, Arnold 1990",
-      "url": "https://swisscollections.ch/Record/991140405419705501?sid=268733443",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maienfeld%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-183ffa7a59de7d73",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T20:12:48.017Z",
+      "finalUrl": "https://swisscollections.ch/Record/991171278910105501?sid=268733165",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T20:12:48.017Z"
     },
     {
       "recordId": "src-ad1bc430d29634b7",
@@ -13339,8 +13293,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "laax",
-  "lastCollectionAt": "2026-12-02T20:05:57.712Z",
+  "collectionCursorLocality": "lenzerheide",
+  "lastCollectionAt": "2026-12-02T20:12:48.017Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
