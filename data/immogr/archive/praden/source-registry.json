@@ -7595,6 +7595,18 @@
       "lastCheckedAt": "2026-12-02T08:28:56.730Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5e97e2164eed33eb",
+      "localityId": "praden",
+      "name": "Zeige 45 mehr",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&expand=author&page=10",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:31:15.963Z",
+      "lastCheckedAt": "2026-12-02T08:31:15.963Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
