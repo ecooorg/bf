@@ -7507,10 +7507,15 @@
       "title": "Dienststellen",
       "url": "https://www.chur.ch/index.php/aemter",
       "period": "Discovered as a linked public archive/document from Polizei Einsatzberichte Archiv",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/polizeinewsarchiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/polizeinewsarchiv",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:09:45.075Z",
+      "finalUrl": "https://www.chur.ch/index.php/aemter",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:09:45.075Z"
     },
     {
       "recordId": "src-f1e733050291b8c8",
@@ -63439,7 +63444,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:09:34.581Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:09:45.075Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

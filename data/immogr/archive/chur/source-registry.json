@@ -1715,6 +1715,18 @@
       "lastCheckedAt": "2026-12-02T00:09:00.775Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fddc012f55e2ff54",
+      "localityId": "chur",
+      "name": "Dienststellen",
+      "canonicalUrl": "https://www.chur.ch/index.php/aemter",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:09:45.075Z",
+      "lastCheckedAt": "2026-12-02T00:09:45.075Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
