@@ -340,6 +340,7 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
     const byId=new Map<string,any>(properties.map((item:any)=>[String(item.propertyId),item]));
     let extracted=0,added=0,updated=0;
     for(const doc of docs){
+      if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds/.test(String(doc.sourceFamily||'')))continue;
       let text=String(doc.extractedText||'');
       if(!text&&doc.textPath)text=await readExistingBlobFromTree(entries,String(doc.textPath)).catch(()=> '');
       if(!text)continue;
