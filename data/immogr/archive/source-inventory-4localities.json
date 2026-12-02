@@ -24730,10 +24730,15 @@
       "title": "1853 : Landwirtschaftlich-chemische Notizen aus einem Ausflug in Brittanien und Holland (1853)",
       "url": "https://swisscollections.ch/Record/991143962169705501/HierarchyTree?recordID=991143962169705501",
       "period": "Discovered as a linked public archive/document from Stiftungsurkunde der &quot;ewigen Mess&quot; zu Tschiertschen vom Jahre 1488 1899 [Erscheinungsort nicht ermittelbar]",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991103690689705501?sid=268671512"
+      "discoveredFrom": "https://swisscollections.ch/Record/991103690689705501?sid=268671512",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:03:56.774Z",
+      "finalUrl": "https://swisscollections.ch/Record/991143962169705501/HierarchyTree?recordID=991143962169705501",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:03:56.774Z"
     },
     {
       "recordId": "src-91037ebbe9fc9d88",
@@ -75258,6 +75263,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&f:journal=sha-001&page=5"
+    },
+    {
+      "recordId": "src-20e8196848fda2ab",
+      "sourceId": "src-20e8196848fda2ab",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Landwirtschaftlich-chemische N...",
+      "url": "https://swisscollections.ch/Record/991143962169705501",
+      "period": "Discovered as a linked public archive/document from 1853 : Landwirtschaftlich-chemische Notizen aus einem Ausflug in Brittanien und Holland (1853)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991143962169705501/HierarchyTree?recordID=991143962169705501"
+    },
+    {
+      "recordId": "src-1ec57854c4361785",
+      "sourceId": "src-1ec57854c4361785",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "Bestellen in swisscovery",
+      "url": "https://swisscollections.ch/Record/991143962169705501/https&",
+      "period": "Discovered as a linked public archive/document from 1853 : Landwirtschaftlich-chemische Notizen aus einem Ausflug in Brittanien und Holland (1853)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991143962169705501/HierarchyTree?recordID=991143962169705501"
+    },
+    {
+      "recordId": "src-055907d1efa9891d",
+      "sourceId": "src-055907d1efa9891d",
+      "locality": "tschiertschen",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "EndNote/Citavi",
+      "url": "https://swisscollections.ch/Record/991143962169705501/&",
+      "period": "Discovered as a linked public archive/document from 1853 : Landwirtschaftlich-chemische Notizen aus einem Ausflug in Brittanien und Holland (1853)",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Record/991143962169705501/HierarchyTree?recordID=991143962169705501"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -75278,7 +75322,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T01:03:49.573Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T01:03:56.774Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

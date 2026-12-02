@@ -3955,6 +3955,18 @@
       "lastCheckedAt": "2026-12-02T01:03:17.275Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0a83be3ab4719e5e",
+      "localityId": "tschiertschen",
+      "name": "1853 : Landwirtschaftlich-chemische Notizen aus einem Ausflug in Brittanien und Holland (1853)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991143962169705501/HierarchyTree?recordID=991143962169705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:03:56.774Z",
+      "lastCheckedAt": "2026-12-02T01:03:56.774Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
