@@ -18498,10 +18498,15 @@
       "title": "5",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=sha-001&page=5",
       "period": "Discovered as a linked public archive/document from Schweizerisches Handelsamtsblatt = Feuille officielle suisse du commerce = Foglio ufficiale svizzero di commercio 572",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=sha-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=sha-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:24:45.579Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=sha-001&page=5",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:24:45.579Z"
     },
     {
       "recordId": "src-98523505d13b6a64",
@@ -66693,6 +66698,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Record/991170522957105501/HierarchyTree?recordID=991170522957105501"
+    },
+    {
+      "recordId": "src-eb2951614209980f",
+      "sourceId": "src-eb2951614209980f",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&page=5&lang=de&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=sha-001&page=5"
+    },
+    {
+      "recordId": "src-941c9ba92561801f",
+      "sourceId": "src-941c9ba92561801f",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&page=5&lang=fr&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=sha-001&page=5"
+    },
+    {
+      "recordId": "src-5a1701fc6dea9f5d",
+      "sourceId": "src-5a1701fc6dea9f5d",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&page=5&lang=en&f:journal=sha-001",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=sha-001&page=5"
+    },
+    {
+      "recordId": "src-6291069fb00c5323",
+      "sourceId": "src-6291069fb00c5323",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": ". Oktober 1984 Engi Modellbau, inTschiertschen. Inhaber: Andreas Engi, von und in Tschiertschen . Modellbau für Architektur, Planung usw. Haus Cafe Engi, 7064 T",
+      "url": "https://www.e-periodica.ch/view/sha-001/1984/102/3897",
+      "period": "Discovered as a linked public archive/document from 5",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:journal=sha-001&page=5"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -66713,7 +66770,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T00:24:35.571Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T00:24:45.579Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
