@@ -7615,10 +7615,15 @@
       "title": "Leitfaden Beschaffungswesen",
       "url": "https://www.chur.ch/index.php/leitfadenbeschaffungswesen",
       "period": "Discovered as a linked public archive/document from Polizei Einsatzberichte Archiv",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.ch/index.php/polizeinewsarchiv"
+      "discoveredFrom": "https://www.chur.ch/index.php/polizeinewsarchiv",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:17:59.871Z",
+      "finalUrl": "https://www.chur.ch/index.php/politikgemeinderat/95341",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:17:59.871Z"
     },
     {
       "recordId": "src-4a44b90f7c1c2c27",
@@ -64996,7 +65001,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T00:17:49.671Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T00:17:59.871Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

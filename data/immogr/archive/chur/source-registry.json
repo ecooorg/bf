@@ -1787,6 +1787,18 @@
       "lastCheckedAt": "2026-12-02T00:17:19.673Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6a518d523696247a",
+      "localityId": "chur",
+      "name": "Leitfaden Beschaffungswesen",
+      "canonicalUrl": "https://www.chur.ch/index.php/leitfadenbeschaffungswesen",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:17:59.871Z",
+      "lastCheckedAt": "2026-12-02T00:17:59.871Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
