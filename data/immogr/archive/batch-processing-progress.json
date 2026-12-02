@@ -40,7 +40,7 @@
     "mastrils",
     "parpan"
   ],
-  "currentLocality": null,
+  "currentLocality": "pratval",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -405,5 +405,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:38:17.046Z"
+  "updatedAt": "2026-12-02T21:38:18.501Z"
 }
