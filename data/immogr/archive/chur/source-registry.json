@@ -2159,6 +2159,18 @@
       "lastCheckedAt": "2026-12-02T00:45:34.072Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-715eebefd32f6f9c",
+      "localityId": "chur",
+      "name": "Chur : keep khur : Touristik Stadtplan 1997 1 Plan und 1 Luftbild auf 1 Blatt 1:10 000 ; E 9°29&#039;-E 9°33&#039;/N 46°52&#039;-N 46°50&#039; Zürich, ZB, Karte",
+      "canonicalUrl": "https://swisscollections.ch/Record/991103869949705501?sid=268671766",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:46:55.881Z",
+      "lastCheckedAt": "2026-12-02T00:46:55.881Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
