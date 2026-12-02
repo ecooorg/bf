@@ -14426,10 +14426,15 @@
       "title": "CD-ROM Images",
       "url": "https://archive.org/details/cdromimages",
       "period": "Discovered as a linked public archive/document from Internet Archive: Cho Praden Khao Den 14 Mar 2018",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://archive.org/details/ChoPradenKhaoDen14Mar2018"
+      "discoveredFrom": "https://archive.org/details/ChoPradenKhaoDen14Mar2018",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:37:03.478Z",
+      "finalUrl": "https://archive.org/details/cdromimages",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T00:37:03.478Z"
     },
     {
       "recordId": "src-155b63c419a8874a",
@@ -69526,7 +69531,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T00:36:53.475Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T00:37:03.478Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

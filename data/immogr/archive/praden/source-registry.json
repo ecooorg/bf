@@ -2723,6 +2723,18 @@
       "lastCheckedAt": "2026-12-02T00:36:24.179Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e334d5d3dd277c20",
+      "localityId": "praden",
+      "name": "CD-ROM Images",
+      "canonicalUrl": "https://archive.org/details/cdromimages",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:37:03.478Z",
+      "lastCheckedAt": "2026-12-02T00:37:03.478Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
