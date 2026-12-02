@@ -1,0 +1,159 @@
+Geognostische Karte des Sanct Gotthard 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Geognostische Karte des Sanct... 
+
+ Geognostische Karte des Sanct Gotthard: veröffentlicht auf Kosten der Schw. Eidgenossenschaft 1873
+
+ Fritsch, Karl von 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Geognostische Karte des Sanct Gotthard : veröffentlicht auf Kosten der Schw. Eidgenossenschaft 1873 / aufgenommen in den Jahren 1864, 1865, 1866 u. 1871 durch Karl von Fritsch - Winterthur , 1873 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm 
+
+ Zürich, ZB, Kartensammlung , 4 Hf 16: 2 ( Alte Sign.: S. 1.0. GK IV 15/5 )
+
+ LEADER 
+ 00000nem a2200000uc 4500 
+
+ 001 
+ 991023280599705501 
+
+ 005 
+ 20260701165637.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 880927s1873 sz || | | ||ger|d 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.3931/e-rara-130339 
+ |2  doi 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  50000 
+ |d  E0082300 
+ |e  E0085000 
+ |f  N0464100 
+ |g  N0462700 
+
+ 035 
+
+ |a  (swissbib)13093822X-41slsp_network 
+
+ 035 
+
+ |a  13093822X 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)000482536EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991023280599705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990004825360205508 
+ |9  (41SLSP_UZB)990004825360205508 
+
+ 040 
+
+ |a  ETH-BIB 
+ |b  ger 
+ |e  ETHICS-ISBD 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Fritsch, Karl <<von>> 
+ |d  1838-1906 
+ |0  (DE-588)116825324 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Geognostische Karte des Sanct Gotthard 
+ |b  veröffentlicht auf Kosten der Schw. Eidgenossenschaft 1873 
+ |c  aufgenommen in den Jahren 1864, 1865, 1866 u. 1871 durch Karl von Fritsch 
+
+ 255 
+
+ |a  1:50 000 
+ |c  E 8°23'-E 8°50'/N 46°41'-N 46°27' 
+
+ 264

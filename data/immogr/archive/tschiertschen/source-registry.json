@@ -4243,6 +4243,18 @@
       "lastCheckedAt": "2026-12-02T01:21:48.082Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-09f68cf5a1c0bbf0",
+      "localityId": "tschiertschen",
+      "name": "[No. 6a] : Geognostische Karte des Sanct Gotthard / aufgenommen in den Jahren 1864, 1865, 1866 u. 18...",
+      "canonicalUrl": "https://swisscollections.ch/Record/991023280599705501/HierarchyTree?recordID=991023280599705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:22:34.977Z",
+      "lastCheckedAt": "2026-12-02T01:22:34.977Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
