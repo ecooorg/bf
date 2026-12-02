@@ -3167,6 +3167,18 @@
       "lastCheckedAt": "2026-12-02T02:25:16.976Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e1cfb80dfebfac41",
+      "localityId": "chur",
+      "name": "Schweizer-Verein im Fürstentum Liechtenstein 2",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:author=Schweizer-Verein%20im%20F%C3%BCrstentum%20Liechtenstein",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:26:04.279Z",
+      "lastCheckedAt": "2026-12-02T02:26:04.279Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
