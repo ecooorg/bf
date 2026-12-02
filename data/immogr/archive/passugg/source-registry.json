@@ -7871,6 +7871,18 @@
       "lastCheckedAt": "2026-12-02T09:17:49.717Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9ee28022954a9482",
+      "localityId": "passugg",
+      "name": "Deutsch",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/wel-005?lang=de",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T09:18:55.728Z",
+      "lastCheckedAt": "2026-12-02T09:18:55.728Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
