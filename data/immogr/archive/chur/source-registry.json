@@ -4523,6 +4523,18 @@
       "lastCheckedAt": "2026-12-02T04:23:26.874Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-89339a749c9533d6",
+      "localityId": "chur",
+      "name": "3 : Korrespondenz der Zentralsekretärin Maya Bührer (1989-1998)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522816805501/HierarchyTree?recordID=991170522816805501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T04:26:52.576Z",
+      "lastCheckedAt": "2026-12-02T04:26:52.576Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
