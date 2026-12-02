@@ -3535,6 +3535,18 @@
       "lastCheckedAt": "2026-12-02T00:36:11.382Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bebfc22a87c08a50",
+      "localityId": "tschiertschen",
+      "name": "Bl. 1011, Ed. 2008 : Beggingen (2008)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991106719769705501/HierarchyTree?recordID=991106719769705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "historical_local_history",
+      "firstSeenAt": "2026-12-02T00:36:53.475Z",
+      "lastCheckedAt": "2026-12-02T00:36:53.475Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
