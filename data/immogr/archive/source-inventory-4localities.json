@@ -12992,97 +12992,6 @@
       "finalUrl": "https://swisscollections.ch/Record/991098050309705501?sid=268731750",
       "captureReason": null,
       "capturedAt": "2026-12-02T19:33:38.299Z"
-    },
-    {
-      "recordId": "src-d079ed24947d60c1",
-      "sourceId": "src-d079ed24947d60c1",
-      "locality": "trin-mulin",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "Über swisscollections",
-      "url": "https://swisscollections.ch/About",
-      "period": "Discovered as a linked public archive/document from SwissCollections record for Trin Mulin: Position de Trins entre Reichnau & Ilans dans la vallée du Rhin antérieur dans le canton des Grisons 1832 1 Manuskriptplan Kein Massstab angegeben ; E 9°17'-E 9°21'44\"/N 46°50'53\"-N 46°48'06\" Basel, Universitätsbibliothek , UBH Kartenslg Schw D 35b",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Record/991098050309705501?sid=268731750"
-    },
-    {
-      "recordId": "src-5986f0610076995f",
-      "locality": "untervaz",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Untervaz: Rätoromanisches Volkstum",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/20",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-44a2b93e4aa3a47b",
-      "locality": "untervaz",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Untervaz: /view/bjb-002/1983/25/21",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/21",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-3b2b6f0c6d63eab1",
-      "locality": "untervaz",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Untervaz: /view/bjb-002/1983/25/22",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1983/25/22",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Untervaz%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-f1b1d412f190f931",
-      "locality": "untervaz",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Untervaz: [Kieswerk Untervaz] [Dokumentensammlung] 1965-1968 Basel, Schweiz. Wirtschaftsarchiv , SWA Urprod. Ac 318",
-      "url": "https://swisscollections.ch/Record/991150483259705501?sid=268731959",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Untervaz%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-74a783adfcf9e0c4",
-      "locality": "untervaz",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Untervaz: [Holcim (Schweiz) AG - Zementwerk Untervaz (Zementfabrik) - Untervaz] [Dokumentensammlung] 1957- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bc 34",
-      "url": "https://swisscollections.ch/Record/991105264459705501?sid=268731959",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Untervaz%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-c5b32f23fb3c5626",
-      "locality": "untervaz",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Untervaz: [Griston Holding (Kieswerk) - Untervaz] [Dokumentensammlung] 1996- Basel, Schweiz. Wirtschaftsarchiv , SWA Urprod. Ac 324",
-      "url": "https://swisscollections.ch/Record/991150217539705501?sid=268731959",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Untervaz%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13111,7 +13020,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "trin-mulin",
-  "lastCollectionAt": "2026-12-02T19:37:19.103Z",
+  "lastCollectionAt": "2026-12-02T19:37:29.506Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
