@@ -4231,6 +4231,18 @@
       "lastCheckedAt": "2026-12-02T01:21:00.971Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f9f360625ac6eef0",
+      "localityId": "tschiertschen",
+      "name": "[No. 5] : Geologische Karte des Sentis / aufgenommen von Arnold Escher von der Linth in den Jahren 1...",
+      "canonicalUrl": "https://swisscollections.ch/Record/991046630329705501/HierarchyTree?recordID=991046630329705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:21:48.082Z",
+      "lastCheckedAt": "2026-12-02T01:21:48.082Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -1,0 +1,141 @@
+Geologische Karte des Sentis 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Geologische Karte des Sentis 
+
+ Geologische Karte des Sentis
+
+ Escher von der Linth, Arnold 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Geologische Karte des Sentis / aufgenommen von Arnold Escher von der Linth in den Jahren 1837-1872 ; hrsg. von der Geologischen Commission der Schweizerischen Naturforschenden Gesellschaft auf Grundlage der Topographischen Karte des Kantons St. Gallen im Massstab 1:25 000 auf Kosten der Eidgenossenschaft 1873 - Winterthur , 1873 
+
+ 1 Karte auf 2 Bl. : mehrfarbig ; 73 x 108 cm auf Bl. 90 x 65 cm oder kleiner 
+
+ Zürich, ZB, Kartensammlung , 5 Jl 16: 1: 1 Expl 2 , Westbl. ( Stempel "Spezialkarte No 5a" )
+
+ Zürich, ZB, Kartensammlung , 5 Jl 16: 1: 2 Expl 2 , Ostbl. ( Stempel "Spezialkarte No 5b" )
+
+ Zürich, ZB, Kartensammlung , 5 Jl 16: 1: 2 , Ostbl. ( Alte Sign.: S.I.O. GK III 5/5 )
+
+ Zürich, ZB, Kartensammlung , 5 Jl 16: 1: 1 , Westbl. ( Alte Sign.: S.I.O. GK III 5/5 )
+
+ LEADER 
+ 00000nem a2200000uc 4500 
+
+ 001 
+ 991046630329705501 
+
+ 005 
+ 20260702131641.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 880927s1873 sz || | | ||ger|d 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.3931/e-rara-34931 
+ |2  doi 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0091500 
+ |e  E0093400 
+ |f  N0472900 
+ |g  N0471100 
+
+ 035 
+
+ |a  (swissbib)13122915X-41slsp_network 
+
+ 035 
+
+ |a  13122915X 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)000482532EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991046630329705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990004825320205508 
+ |9  (41SLSP_UZB)990004825320205508 
+
+ 040 
+
+ |a  ETH-BIB 
+ |b  ger 
+ |e 
