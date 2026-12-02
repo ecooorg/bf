@@ -1,11 +1,105 @@
 {
-  "totals": {
-    "sources": 0,
-    "documents": 0,
-    "pages": 0,
-    "propertyRecords": 0
+  "schemaVersion": 1,
+  "archiveType": "immogr-locality-historical-archive",
+  "localityId": "araschgen",
+  "localityName": "Araschgen",
+  "canton": "GR",
+  "researchPeriod": {
+    "from": 2007,
+    "to": 2026
   },
+  "createdAt": "2026-12-02T15:58:10.689Z",
+  "updatedAt": "2026-12-02T15:58:10.689Z",
+  "status": "collecting",
   "sourceFamilies": [
+    {
+      "id": "historical_accommodation_catalogues",
+      "label": "Historical accommodation catalogues and brochures",
+      "priority": 1,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "municipal_and_tourism_archives",
+      "label": "Municipal and tourist-office archives",
+      "priority": 1,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "public_documents_and_maps",
+      "label": "Public PDFs, municipal documents and address records",
+      "priority": 1,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "historical_newspapers_and_classifieds",
+      "label": "Historical newspapers and local classifieds",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "owner_websites",
+      "label": "Individual owner and landlord websites",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "wayback_snapshots",
+      "label": "Internet Archive Wayback snapshots",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "wayback_discovery",
+      "label": "Wayback CDX discovery leads",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "common_crawl",
+      "label": "Common Crawl archived captures",
+      "priority": 3,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "local_associations_and_directories",
+      "label": "Local associations and public directories",
+      "priority": 3,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "current_tourism_catalogues",
+      "label": "Current tourism accommodation catalogues",
+      "priority": 4,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "supporting_property_sources",
+      "label": "Supporting property and intermediary sources",
+      "priority": 5,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
     {
       "id": "owner_supplied_public_exports",
       "label": "Owner-supplied permitted public-source exports",
@@ -13,10 +107,57 @@
       "status": "not_started",
       "sourceCount": 0,
       "documentCount": 0
+    },
+    {
+      "id": "e_periodica_discovery",
+      "label": "E-Periodica journal archive discovery",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "swiss_newspapers_discovery",
+      "label": "Swiss newspaper archive discovery",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "internet_archive_discovery",
+      "label": "Internet Archive catalogue discovery",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "porta_cultura_discovery",
+      "label": "Porta Cultura archive discovery",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
+    },
+    {
+      "id": "graubunden_open_data_discovery",
+      "label": "Graubünden open-data discovery",
+      "priority": 2,
+      "status": "not_started",
+      "sourceCount": 0,
+      "documentCount": 0
     }
   ],
+  "totals": {
+    "sources": 0,
+    "documents": 0,
+    "pages": 0,
+    "entries": 0,
+    "propertyRecords": 0
+  },
   "processing": {
-    "lastProcessedAt": "2026-12-02T15:11:06.647Z",
+    "lastProcessedAt": "2026-12-02T15:58:10.689Z",
     "documentsScanned": 0,
     "extractedCandidates": 0,
     "newCards": 0,
@@ -26,13 +167,7 @@
     "manualDocuments": 0,
     "reviewRequired": 0
   },
-  "updatedAt": "2026-12-02T15:11:06.647Z",
   "yearCoverage": {
-    "2006": {
-      "sourcePeriodClaims": 0,
-      "publishedDocuments": 0,
-      "propertyCandidates": 0
-    },
     "2007": {
       "sourcePeriodClaims": 0,
       "publishedDocuments": 0,
@@ -135,9 +270,29 @@
     }
   },
   "completeness": {
+    "assessedAt": null,
     "complete": false,
+    "unresolvedFamilies": [
+      "historical_accommodation_catalogues",
+      "municipal_and_tourism_archives",
+      "public_documents_and_maps",
+      "historical_newspapers_and_classifieds",
+      "owner_websites",
+      "wayback_snapshots",
+      "wayback_discovery",
+      "common_crawl",
+      "local_associations_and_directories",
+      "current_tourism_catalogues",
+      "supporting_property_sources",
+      "owner_supplied_public_exports",
+      "e_periodica_discovery",
+      "swiss_newspapers_discovery",
+      "internet_archive_discovery",
+      "porta_cultura_discovery",
+      "graubunden_open_data_discovery"
+    ],
     "notes": [
-      "Dated residential accommodation entries are extracted into needs_review candidates; hotel/group accommodation and pre-period records are not residential property cards."
+      "Archive workspace initialized for the 45-locality programme. Source discovery and capture are pending; zero records do not imply that no rental properties exist."
     ]
   }
 }
