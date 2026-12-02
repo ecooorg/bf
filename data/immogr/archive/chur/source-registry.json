@@ -3071,6 +3071,18 @@
       "lastCheckedAt": "2026-12-02T02:17:25.678Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-60bc185689a4f808",
+      "localityId": "chur",
+      "name": "Schweizerische Bauzeitung 3’467",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Advertising&f:journal=sbz-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:18:17.875Z",
+      "lastCheckedAt": "2026-12-02T02:18:17.875Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
