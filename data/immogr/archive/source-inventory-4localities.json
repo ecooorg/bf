@@ -12062,6 +12062,123 @@
       "lastError": "fetch failed",
       "nextAttemptAt": "2026-12-02T17:59:39.759Z",
       "failureClass": "transient"
+    },
+    {
+      "recordId": "src-42f1ec50374e12af",
+      "locality": "flasch",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Fläsch: Band 136 (1968)",
+      "url": "https://www.e-periodica.ch/view/skz-004/1968/136/329",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Fl%C3%A4sch%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-81718d6a71dfabc0",
+      "locality": "flasch",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Fläsch: /view/skz-004/1968/136/338",
+      "url": "https://www.e-periodica.ch/view/skz-004/1968/136/338",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Fl%C3%A4sch%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-13aa68063dc96e23",
+      "locality": "flasch",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Fläsch: /view/skz-004/1968/136/343",
+      "url": "https://www.e-periodica.ch/view/skz-004/1968/136/343",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Fl%C3%A4sch%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-ce1191dd464ed47e",
+      "locality": "flims",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Flims: Unsere Rechnungen : 1. Januar bis 31. Dezember 1944",
+      "url": "https://www.e-periodica.ch/view/ims-004/1944/81/199",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-80ef20d5ef5f0df5",
+      "locality": "flims",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Flims: /view/ims-004/1944/81/200",
+      "url": "https://www.e-periodica.ch/view/ims-004/1944/81/200",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-da85daf33965122f",
+      "locality": "flims",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Flims: /view/ims-004/1944/81/201",
+      "url": "https://www.e-periodica.ch/view/ims-004/1944/81/201",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Flims%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-7d90f1f22dd6e77c",
+      "locality": "grusch",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Grüsch: Band 41 (1999)",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1999/41/135",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Gr%C3%BCsch%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-829a76d6c9cd4e25",
+      "locality": "grusch",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Grüsch: Kantonale Hilfe für Asylsuchende",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1999/41/164",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Gr%C3%BCsch%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d8317bc3ad919978",
+      "locality": "grusch",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Grüsch: /view/bjb-002/1999/41/165",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1999/41/165",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Gr%C3%BCsch%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13060,26 +13177,34 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:04:06.164Z",
-      "leadsAdded": 7,
+      "lastProbedAt": "2026-12-02T18:00:59.944Z",
+      "leadsAdded": 10,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
-        "internet_archive": "leads_added",
-        "openalex": "no_results"
+        "swisscollections": "error:fetch failed",
+        "internet_archive": "no_local_matches",
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
+        ],
+        [
+          "swisscollections",
+          "error:fetch failed"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
     },
@@ -13095,26 +13220,34 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:04:06.164Z",
-      "leadsAdded": 9,
+      "lastProbedAt": "2026-12-02T18:00:59.944Z",
+      "leadsAdded": 12,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "http_503",
         "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
-        "internet_archive": "leads_added",
-        "openalex": "no_local_matches"
+        "swisscollections": "error:fetch failed",
+        "internet_archive": "no_local_matches",
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "http_503"
+        ],
+        [
+          "swisscollections",
+          "error:fetch failed"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
     },
@@ -13130,25 +13263,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T17:04:06.164Z",
-      "leadsAdded": 6,
+      "lastProbedAt": "2026-12-02T18:00:59.944Z",
+      "leadsAdded": 9,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "swisscollections": "error:fetch failed",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
           "error:The operation was aborted due to timeout"
+        ],
+        [
+          "swisscollections",
+          "error:fetch failed"
+        ],
+        [
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0
@@ -13744,6 +13885,6 @@
       "openAlexPages": 0
     }
   ],
-  "discoveryCursorLocality": "domleschg",
-  "lastDiscoveryAt": "2026-12-02T17:57:18.946Z"
+  "discoveryCursorLocality": "grusch",
+  "lastDiscoveryAt": "2026-12-02T18:00:59.944Z"
 }
