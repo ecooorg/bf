@@ -3827,6 +3827,18 @@
       "lastCheckedAt": "2026-12-02T03:15:46.872Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "metadata_only"
+    },
+    {
+      "sourceId": "src-ff31e5f85d670a47",
+      "localityId": "chur",
+      "name": "archival order,",
+      "canonicalUrl": "https://openalex.org/keywords/archival-order",
+      "canonicalDomain": "openalex.org",
+      "sourceFamily": "openalex_discovery",
+      "firstSeenAt": "2026-12-02T03:16:36.177Z",
+      "lastCheckedAt": "2026-12-02T03:16:36.177Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "metadata_only"
     }
   ]
 }
