@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-bf4288c2315f1faf",
+      "localityId": "untervaz",
+      "name": "Official municipality portal: Untervaz",
+      "canonicalUrl": "https://www.untervaz.ch/",
+      "canonicalDomain": "www.untervaz.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T16:42:03.202Z",
+      "lastCheckedAt": "2026-12-02T16:42:03.202Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
