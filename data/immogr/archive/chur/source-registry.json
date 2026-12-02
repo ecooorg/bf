@@ -1811,6 +1811,18 @@
       "lastCheckedAt": "2026-12-02T00:18:38.775Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7920f9adbe699b4e",
+      "localityId": "chur",
+      "name": "Merkblätter",
+      "canonicalUrl": "https://www.chur.ch/index.php/merkblaetter",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:19:16.772Z",
+      "lastCheckedAt": "2026-12-02T00:19:16.772Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
