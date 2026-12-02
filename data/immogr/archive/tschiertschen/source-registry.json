@@ -6391,6 +6391,18 @@
       "lastCheckedAt": "2026-12-02T04:12:32.674Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f0cabc2342788f0d",
+      "localityId": "tschiertschen",
+      "name": "Schweizer Hotel-Revue = Revue suisse des hotels 51",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:editor=Schweizer%20Hotelier-Verein&f:journal=htr-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T04:13:25.073Z",
+      "lastCheckedAt": "2026-12-02T04:13:25.073Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
