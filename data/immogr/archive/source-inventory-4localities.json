@@ -32674,10 +32674,15 @@
       "title": "Bibliographie 8",
       "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=ReferenceList&f:author=Berther,%20Norbert",
       "period": "Discovered as a linked public archive/document from Berther, Norbert 10",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Berther,%20Norbert"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:author=Berther,%20Norbert",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T02:45:18.871Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=ReferenceList&f:author=Berther,%20Norbert",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T02:45:18.871Z"
     },
     {
       "recordId": "src-5f6a9a0c0f97533b",
@@ -118400,6 +118405,71 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:type=AssociationNews&expand=type"
+    },
+    {
+      "recordId": "src-5adff292b972e602",
+      "sourceId": "src-5adff292b972e602",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?f:type=ReferenceList&q=tschiertschen&f:author=Berther%2C+Norbert&lang=de",
+      "period": "Discovered as a linked public archive/document from Bibliographie 8",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=ReferenceList&f:author=Berther,%20Norbert"
+    },
+    {
+      "recordId": "src-f62e12c01009363d",
+      "sourceId": "src-f62e12c01009363d",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?f:type=ReferenceList&q=tschiertschen&f:author=Berther%2C+Norbert&lang=fr",
+      "period": "Discovered as a linked public archive/document from Bibliographie 8",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=ReferenceList&f:author=Berther,%20Norbert"
+    },
+    {
+      "recordId": "src-67304c3eabde26f7",
+      "sourceId": "src-67304c3eabde26f7",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?f:type=ReferenceList&q=tschiertschen&f:author=Berther%2C+Norbert&lang=en",
+      "period": "Discovered as a linked public archive/document from Bibliographie 8",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=ReferenceList&f:author=Berther,%20Norbert"
+    },
+    {
+      "recordId": "src-110c1c39f7d20ac1",
+      "sourceId": "src-110c1c39f7d20ac1",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Verein für Bündner Kulturforschung 8",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=ReferenceList&f:author=Berther,%20Norbert&f:editor=Verein%20f%C3%BCr%20B%C3%BCndner%20Kulturforschung",
+      "period": "Discovered as a linked public archive/document from Bibliographie 8",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=ReferenceList&f:author=Berther,%20Norbert"
+    },
+    {
+      "recordId": "src-b985ee6cb8758221",
+      "sourceId": "src-b985ee6cb8758221",
+      "locality": "tschiertschen",
+      "family": "periodical_archives",
+      "title": "Geschichte, Geografie 8",
+      "url": "https://www.e-periodica.ch/search?q=tschiertschen&f:topic=history,%20geography&f:type=ReferenceList&f:author=Berther,%20Norbert",
+      "period": "Discovered as a linked public archive/document from Bibliographie 8",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=ReferenceList&f:author=Berther,%20Norbert"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -118420,7 +118490,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T02:45:06.871Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T02:45:18.871Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
