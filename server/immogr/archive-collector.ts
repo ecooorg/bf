@@ -347,7 +347,9 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
       for(const candidate of extractArchivedRentalCandidates(doc,locality,text,now)){
         extracted++;
         const values=[...byId.values()];
-        const match=byId.get(candidate.propertyId)||values.find((item:any)=>{
+        const byIdMatch=byId.get(candidate.propertyId);
+        const identityMatch=values.find((item:any)=>{
+          if(String(item.propertyId)===candidate.propertyId)return false;
           const existingName=normalizePropertyIdentity(item.displayName),candidateName=normalizePropertyIdentity(candidate.displayName);
           if(existingName!==candidateName&&!existingName.startsWith(candidateName+' '))return false;
           if(candidate.mapReference&&item.mapReference!==candidate.mapReference)return false;
@@ -356,6 +358,8 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
           const sameNameAndMap=values.filter((other:any)=>{const name=normalizePropertyIdentity(other.displayName),baseName=normalizePropertyIdentity(candidate.displayName);return (name===baseName||name.startsWith(baseName+' '))&&(!candidate.mapReference||other.mapReference===candidate.mapReference);});
           return (candidate.rooms!=null||candidate.areaSqm!=null||sameNameAndMap.length===1);
         });
+        const match=identityMatch||byIdMatch;
+        if(identityMatch&&byIdMatch)byId.delete(candidate.propertyId);
         if(!match){byId.set(candidate.propertyId,candidate);added++;continue;}
         const evidence=[...(match.evidence||[])];let changed=false;
         for(const item of candidate.evidence||[])if(!evidence.some((other:any)=>other.documentId===item.documentId&&other.entry===item.entry&&other.url===item.url)){evidence.push(item);changed=true;}
