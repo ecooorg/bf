@@ -4115,6 +4115,18 @@
       "lastCheckedAt": "2026-12-02T02:09:57.771Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-23a7a30f00e74bce",
+      "localityId": "praden",
+      "name": "Le mouvement féministe : organe officiel des publications de l'Alliance nationale des sociétés féminines suisses 11",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=%5Bs.n.%5D&f:journal=emi-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:10:53.384Z",
+      "lastCheckedAt": "2026-12-02T02:10:53.384Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
