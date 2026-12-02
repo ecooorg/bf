@@ -3023,6 +3023,18 @@
       "lastCheckedAt": "2026-12-02T00:56:59.871Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3e48afccf2494896",
+      "localityId": "praden",
+      "name": "Bl. 1012, Ed. 2016 : Singen (2016)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991056287699705501/HierarchyTree?recordID=991056287699705501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:57:51.272Z",
+      "lastCheckedAt": "2026-12-02T00:57:51.272Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
