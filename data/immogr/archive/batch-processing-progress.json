@@ -49,7 +49,7 @@
     "summaprada",
     "thusis"
   ],
-  "currentLocality": null,
+  "currentLocality": "valbella",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -505,5 +505,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:39:25.376Z"
+  "updatedAt": "2026-12-02T21:39:26.666Z"
 }
