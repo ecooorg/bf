@@ -7175,6 +7175,18 @@
       "lastCheckedAt": "2026-12-02T07:55:29.251Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bea289a85133c003",
+      "localityId": "passugg",
+      "name": "Uniterre : die unabhängige bäuerliche Zeitung Neu Zuletzt ergänzt 28.09.2026 2013-ff.",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/und-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T07:57:02.180Z",
+      "lastCheckedAt": "2026-12-02T07:57:02.180Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
