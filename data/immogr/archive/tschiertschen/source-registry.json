@@ -5107,6 +5107,18 @@
       "lastCheckedAt": "2026-12-02T02:23:22.075Z",
       "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3a1edc31ce07c391",
+      "localityId": "tschiertschen",
+      "name": "Vereinsnachrichten 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=tschiertschen&f:type=AssociationNews&f:author=%5Bs.n.%5D",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "periodical_archives",
+      "firstSeenAt": "2026-12-02T02:24:41.282Z",
+      "lastCheckedAt": "2026-12-02T02:24:41.282Z",
+      "rightsStatus": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
+      "status": "captured_text"
     }
   ]
 }
