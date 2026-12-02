@@ -3191,6 +3191,18 @@
       "lastCheckedAt": "2026-12-02T01:07:32.179Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-14275b1a35e396bb",
+      "localityId": "praden",
+      "name": "Blatt 1031, Ed 2021 : Neunkirch (2021)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170716241005501/HierarchyTree?recordID=991170716241005501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T01:08:12.275Z",
+      "lastCheckedAt": "2026-12-02T01:08:12.275Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -1,0 +1,184 @@
+Neunkirch 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Neunkirch 
+
+ Neunkirch: Klettgau, Schleitheim, Rheinfall
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Neunkirch : Klettgau, Schleitheim, Rheinfall - [Wabern] , 2021 
+
+ 1 Karte : farbig ; 48 x 70 cm, auf Blatt 57 x 88 cm, gefaltet 19 x 11 cm 
+
+ Solothurn, Zentralbibliothek , ZBS FH G 29/1031 
+
+ Luzern, ZHB , RK 30226 2021 
+
+ Bern, UB Speichermagazin , BeM KAF 575 
+
+ Bern, UB Geografie , GIUB TK 1031 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1031 Ed 2021 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1031:2021 ( Plano )
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991170716241005501 
+
+ 005 
+ 20250714121924.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 210727t20212021sz ||||| c f| | ||ger|| 
+
+ 020 
+
+ |a  9783302010311 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0082413 
+ |e  E0083820 
+ |f  N0474524 
+ |g  N0473847 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170716241005501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972566017105504 
+ |9  (41SLSP_UBS)9972566017105504 
+
+ 035 
+
+ |a  (41SLSP_UZB)99117097517405508 
+ |9  (41SLSP_UZB)99117097517405508 
+
+ 035 
+
+ |a  (41SLSP_UBE)99117258212805511 
+ |9  (41SLSP_UBE)99117258212805511 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914330544405505 
+ |9  (41SLSP_RZS)9914330544405505 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9972361802005528 
+ |9  (41SLSP_ZBS)9972361802005528 
+
+ 040 
+
+ |a  CH-ZuSLS UZB ZB 
+ |b  ger 
+ |e  rda 
+
+ 072 
+
+ 7 
+
+ |a  622 
+ |2  IDS LU 
+
+ 082 
+ 7 
+ 4 
+
+ |a  912 
+ |2  23sdnb 
+
+ 082 
+ 1 
+ 4 
+
+ |a  914.94 
+ |2  23sdnb 
+
+ 084 
+
+ |a  RK 30226 
+ |2  rvk 
+
+ 110 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |0  (DE-588)1084574-4 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Neunkirch 
+ |b  Klettgau, Schle
