@@ -27239,10 +27239,15 @@
       "title": "Zeige 45 mehr",
       "url": "https://www.e-periodica.ch/search?q=passugg&expand=editor&page=8",
       "period": "Discovered as a linked public archive/document from 8",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&page=8"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&page=8",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T07:07:09.023Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=passugg&expand=editor&page=8",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T07:07:09.023Z"
     },
     {
       "recordId": "src-596972d5d12bdab5",
@@ -196414,6 +196419,58 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=chur&f:journal=skz-004&expand=journal"
+    },
+    {
+      "recordId": "src-5281ca9d6f659ebd",
+      "sourceId": "src-5281ca9d6f659ebd",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=passugg&expand=editor&page=8&lang=de",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=editor&page=8"
+    },
+    {
+      "recordId": "src-441491183a96a588",
+      "sourceId": "src-441491183a96a588",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=passugg&expand=editor&page=8&lang=fr",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=editor&page=8"
+    },
+    {
+      "recordId": "src-304af99da5662cf6",
+      "sourceId": "src-304af99da5662cf6",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=passugg&expand=editor&page=8&lang=en",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=editor&page=8"
+    },
+    {
+      "recordId": "src-68ae69ceaef82d46",
+      "sourceId": "src-68ae69ceaef82d46",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Zeige 4 mehr",
+      "url": "https://www.e-periodica.ch/search?q=passugg&expand=topic,editor&page=8",
+      "period": "Discovered as a linked public archive/document from Zeige 45 mehr",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=passugg&expand=editor&page=8"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -196434,7 +196491,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T07:06:52.222Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T07:07:09.023Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
