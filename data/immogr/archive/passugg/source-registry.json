@@ -3095,6 +3095,18 @@
       "lastCheckedAt": "2026-12-02T01:09:23.984Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-46f1aee1b699cd55",
+      "localityId": "passugg",
+      "name": "Register 19",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:type=Index&f:journal=jbl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:10:07.174Z",
+      "lastCheckedAt": "2026-12-02T01:10:07.174Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
