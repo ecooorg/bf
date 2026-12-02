@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-02T00:48:37.872Z",
+  "updatedAt": "2026-12-02T00:49:16.871Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -285,7 +285,7 @@
       "label": "openalex_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 6,
+      "sourceCount": 7,
       "documentCount": 6
     },
     {
@@ -314,7 +314,7 @@
     }
   ],
   "totals": {
-    "sources": 300,
+    "sources": 301,
     "documents": 291,
     "pages": 57,
     "entries": 237,

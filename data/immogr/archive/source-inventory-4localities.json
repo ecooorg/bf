@@ -21975,10 +21975,15 @@
       "title": "Wissenschaftsgeschichte und Geschichte des Wissens im Dialog - Connecting Science and Knowledge: Schauplätze der Forschung - Scenes of Research",
       "url": "https://openalex.org/works/W2496892551",
       "period": "Discovered as a linked public archive/document from Research catalogue: Queries and Questionnaires. Collecting Local and Popular Knowledge in 17th and 18th Century Europe",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://openalex.org/W2294676497"
+      "discoveredFrom": "https://openalex.org/W2294676497",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T00:49:16.871Z",
+      "finalUrl": "https://openalex.org/works/W2496892551",
+      "captureReason": "NO_SUBSTANTIVE_TEXT",
+      "capturedAt": "2026-12-02T00:49:16.871Z"
     },
     {
       "recordId": "src-98f80a95e1c5849a",
@@ -71776,7 +71781,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T00:49:09.071Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-02T00:49:16.871Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
