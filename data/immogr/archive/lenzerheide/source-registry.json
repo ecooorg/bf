@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-02T20:05:51.924Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-183ffa7a59de7d73",
+      "localityId": "lenzerheide",
+      "name": "SwissCollections record for Lenzerheide: Arosa - Lenzerheide : Wanderkarte = carta escursionistica = carte pédestre = hiking map Wanderwege Graubünden Wanderwege Graubünden [2022] © 2022 1 Karte 1:25 000 ; E 9°26'-E 9°50'/N 46°52'-N 46°40' ; UTM Zürich, ZB, Kartensammlung , 16 Jh 49: 82",
+      "canonicalUrl": "https://swisscollections.ch/Record/991171278910105501?sid=268733165",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T20:09:23.719Z",
+      "lastCheckedAt": "2026-12-02T20:09:23.719Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
