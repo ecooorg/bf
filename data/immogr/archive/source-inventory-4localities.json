@@ -11191,11 +11191,17 @@
       "title": "SwissCollections record for Fläsch: Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins : Ortsplan 2008 3 Pläne auf 1 Blatt Versch. Massstäbe ; E 9°20'-E 9°35'/N 47°02'-N 46°53' Zürich, ZB, Kartensammlung , 16 Jh 09: 31",
       "url": "https://swisscollections.ch/Record/991112841319705501?sid=268724934",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Fl%C3%A4sch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-0381a4c0778086b8",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T17:38:09.066Z",
+      "finalUrl": "https://swisscollections.ch/Record/991112841319705501?sid=268724934",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T17:38:09.066Z"
     },
     {
       "recordId": "src-40ed004de1ab2883",
@@ -11889,8 +11895,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "cazis",
-  "lastCollectionAt": "2026-12-02T17:38:02.759Z",
+  "collectionCursorLocality": "flasch",
+  "lastCollectionAt": "2026-12-02T17:38:09.066Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
