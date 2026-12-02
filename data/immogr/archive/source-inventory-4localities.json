@@ -11785,10 +11785,10 @@
       "sourceType": "public_archive_catalogue_record",
       "sourceId": "src-dce6a9035f0374c7",
       "attempts": 0,
-      "lastAttemptAt": "2026-12-02T17:54:18.147Z",
+      "lastAttemptAt": "2026-12-02T17:54:23.256Z",
       "finalUrl": "https://archive.org/details/HansRuediGiger-Biomechanical-Repository",
       "captureReason": null,
-      "capturedAt": "2026-12-02T17:54:18.147Z"
+      "capturedAt": "2026-12-02T17:54:23.256Z"
     },
     {
       "recordId": "src-fa1d1cdff5f67c88",
@@ -12045,7 +12045,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T17:54:18.147Z",
+  "lastCollectionAt": "2026-12-02T17:54:23.256Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
