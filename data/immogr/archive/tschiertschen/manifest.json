@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-02T10:14:49.525Z",
+  "updatedAt": "2026-12-02T10:16:00.145Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -315,7 +315,7 @@
   ],
   "totals": {
     "sources": 629,
-    "documents": 614,
+    "documents": 616,
     "pages": 58,
     "entries": 237,
     "propertyRecords": 32
@@ -360,7 +360,7 @@
   },
   "processing": {
     "lastProcessedAt": "2026-12-02T06:27:11.274Z",
-    "documentsScanned": 614,
+    "documentsScanned": 616,
     "extractedCandidates": 31,
     "newCards": 0,
     "updatedCards": 2,
@@ -400,7 +400,7 @@
     },
     "2012": {
       "sourcePeriodClaims": 0,
-      "publishedDocuments": 2,
+      "publishedDocuments": 3,
       "propertyCandidates": 0
     },
     "2013": {

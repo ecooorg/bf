@@ -20,7 +20,7 @@
   "measurement": {
     "measured": true,
     "bytes": 51724689,
-    "measuredAt": "2026-12-02T10:14:49.525Z"
+    "measuredAt": "2026-12-02T10:16:00.145Z"
   },
   "policies": [
     "This cap applies to the four archive folders and their source metadata/text/originals combined.",
