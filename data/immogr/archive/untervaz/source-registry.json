@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-02T17:25:54.960Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a11504c874e644ca",
+      "localityId": "untervaz",
+      "name": "E-Periodica record for Untervaz: /view/bmb-002/2010/0/383",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bmb-002/2010/0/383",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T17:37:50.367Z",
+      "lastCheckedAt": "2026-12-02T17:37:50.367Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
