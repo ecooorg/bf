@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-02T22:12:04.541Z",
+  "updatedAt": "2026-12-02T22:15:24.050Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -113,8 +113,8 @@
       "label": "E-Periodica journal archive discovery",
       "priority": 2,
       "status": "not_started",
-      "sourceCount": 4,
-      "documentCount": 4
+      "sourceCount": 5,
+      "documentCount": 5
     },
     {
       "id": "swisscollections_bibliographic_discovery",
@@ -230,8 +230,8 @@
     }
   ],
   "totals": {
-    "sources": 5,
-    "documents": 5,
+    "sources": 6,
+    "documents": 6,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0
