@@ -5783,6 +5783,18 @@
       "lastCheckedAt": "2026-12-02T04:36:46.881Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6ffa25f35d3726e4",
+      "localityId": "praden",
+      "name": "Zeitschrift für schweizerische Statistik = Journal de statistique suisse 17",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:journal=sje-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:37:39.686Z",
+      "lastCheckedAt": "2026-12-02T04:37:39.686Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
