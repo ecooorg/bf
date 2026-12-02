@@ -7283,6 +7283,18 @@
       "lastCheckedAt": "2026-12-02T08:07:58.579Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-be7da4379f274f8e",
+      "localityId": "passugg",
+      "name": "Bulletin Kulturerbe Schweiz = Bulletin suisse du patrimoine culturel Neu Zuletzt ergänzt 11.09.2026 2025-ff.",
+      "canonicalUrl": "https://www.e-periodica.ch/journals/nik-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T08:10:09.686Z",
+      "lastCheckedAt": "2026-12-02T08:10:09.686Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
