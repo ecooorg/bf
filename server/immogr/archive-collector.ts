@@ -530,7 +530,7 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
     if(JSON.stringify(coverageManifest.yearCoverage||{})!==JSON.stringify(yearCoverage)||Number(coverageManifest.processing?.manualDocuments||0)!==manualDocs.length||notesChanged){
       coverageManifest.yearCoverage=yearCoverage;
       coverageManifest.completeness={...(coverageManifest.completeness||{}),complete:false,notes:nextNotes};
-      coverageManifest.totals={...(coverageManifest.totals||{}),documents:docs.length+manualDocs.length,propertyRecords:byId.size};
+      coverageManifest.totals={...(coverageManifest.totals||{}),documents:docs.length,propertyRecords:byId.size};
       coverageManifest.processing={...(coverageManifest.processing||{}),manualDocuments:manualDocs.length,documentsScanned:allDocs.length};
       coverageManifest.updatedAt=now;updates[manifestPath]=JSON.stringify(coverageManifest,null,2)+'\n';
     }
