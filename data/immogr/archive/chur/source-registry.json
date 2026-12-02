@@ -5087,6 +5087,18 @@
       "lastCheckedAt": "2026-12-02T06:28:05.480Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5be2854ade10fedb",
+      "localityId": "chur",
+      "name": "Jegher, Carl 16",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=Jegher,%20Carl&f:journal=sbz-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T06:29:05.572Z",
+      "lastCheckedAt": "2026-12-02T06:29:05.572Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
