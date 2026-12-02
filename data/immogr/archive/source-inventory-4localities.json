@@ -13038,11 +13038,17 @@
       "title": "Wayback snapshot candidate for Fläsch: /aktuelles/mid/435/details/4389/title/amtliche-publikationen",
       "url": "https://web.archive.org/web/20191114093503id_/https://www.flaesch.ch/aktuelles/mid/435/details/4389/title/amtliche-publikationen",
       "period": "Wayback CDX capture 2019",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.flaesch.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-45d37843b3a55379",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T19:54:01.786Z",
+      "finalUrl": "https://web.archive.org/web/20191114093503id_/https://www.flaesch.ch/aktuelles/mid/435/details/4389/title/amtliche-publikationen",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T19:54:01.786Z"
     },
     {
       "recordId": "src-b89a46a415f14be0",
@@ -13071,71 +13077,6 @@
       "sourceType": "public_archive_snapshot"
     },
     {
-      "recordId": "src-cfedd41124cb64ed",
-      "locality": "flasch",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Fläsch: Band 119 (1951)",
-      "url": "https://www.e-periodica.ch/view/skz-004/1951/119/668",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Fl%C3%A4sch%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-fa9ee73b2cf61fad",
-      "locality": "flasch",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Fläsch: /view/skz-004/1951/119/671",
-      "url": "https://www.e-periodica.ch/view/skz-004/1951/119/671",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Fl%C3%A4sch%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-f3f6cc09ea8f5191",
-      "locality": "flasch",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Fläsch: /view/skz-004/1951/119/677",
-      "url": "https://www.e-periodica.ch/view/skz-004/1951/119/677",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Fl%C3%A4sch%20Graub%C3%BCnden&page=3",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-d277212894a18f1b",
-      "locality": "flasch",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Fläsch: Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins : Ortsplan [1998] 3 Pläne auf 1 Blatt [Ca. 1:12 000] ; E 9°26'-E 9°33'/N 47°01'-N 46°54' Zürich, ZB, Kartensammlung , 16 Jh 08: 21",
-      "url": "https://swisscollections.ch/Record/991098724949705501?sid=268732633",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Fl%C3%A4sch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-45f228fbba6bfc50",
-      "locality": "flasch",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Fläsch: Bad Ragaz, Pfäfers, Maienfeld, Fläsch, Malans, Jenins : Ortsplan 2003 3 Pläne auf 1 Blatt [Ca. 1:12 000] ; E 9°25'-E 9°35'/N 47°02'-N 46°51' Zürich, ZB, Kartensammlung , 16 Jh 09: 12",
-      "url": "https://swisscollections.ch/Record/991100825339705501?sid=268732633",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Fl%C3%A4sch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-0db1279ccbd85147",
       "locality": "flasch",
       "family": "swisscollections_bibliographic_discovery",
@@ -13147,19 +13088,6 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Fl%C3%A4sch%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-4e683f52bf36b76b",
-      "locality": "flasch",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Fläsch: Philatelica Hu. 1980 91",
-      "url": "https://archive.org/details/philatelica-hu.-1980-91",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Fl%C3%A4sch%22%20OR%20description%3A%22Fl%C3%A4sch%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -13187,8 +13115,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "zizers",
-  "lastCollectionAt": "2026-12-02T19:48:36.601Z",
+  "collectionCursorLocality": "flasch",
+  "lastCollectionAt": "2026-12-02T19:54:01.786Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
