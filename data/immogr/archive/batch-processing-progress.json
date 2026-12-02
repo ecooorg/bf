@@ -12,7 +12,7 @@
     "bonaduz",
     "churwalden"
   ],
-  "currentLocality": null,
+  "currentLocality": "domat-ems",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -87,5 +87,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:24:04.635Z"
+  "updatedAt": "2026-12-02T21:24:06.085Z"
 }
