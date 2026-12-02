@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T11:50:51.321Z",
+  "generatedAt": "2026-12-02T11:51:37.115Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -399,7 +399,7 @@
       },
       "documents": 97,
       "manualDocuments": 1,
-      "propertyCandidates": 13,
+      "propertyCandidates": 18,
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
@@ -852,7 +852,7 @@
       },
       "documents": 184,
       "manualDocuments": 0,
-      "propertyCandidates": 6,
+      "propertyCandidates": 10,
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
@@ -942,12 +942,12 @@
         "2023": {
           "sourcePeriodClaims": 4,
           "publishedDocuments": 3,
-          "propertyCandidates": 6
+          "propertyCandidates": 9
         },
         "2024": {
           "sourcePeriodClaims": 2,
-          "publishedDocuments": 0,
-          "propertyCandidates": 0
+          "publishedDocuments": 1,
+          "propertyCandidates": 2
         },
         "2025": {
           "sourcePeriodClaims": 0,
