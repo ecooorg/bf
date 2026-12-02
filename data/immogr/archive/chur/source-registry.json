@@ -2939,6 +2939,18 @@
       "lastCheckedAt": "2026-12-02T02:06:41.974Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4894e6fe8e45ed85",
+      "localityId": "chur",
+      "name": "Schweizerische Kirchenzeitung : Fachzeitschrift für Theologie und Seelsorge 5’643",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Issue&f:journal=skz-004",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:07:32.377Z",
+      "lastCheckedAt": "2026-12-02T02:07:32.377Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
