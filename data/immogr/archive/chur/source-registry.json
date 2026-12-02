@@ -2591,6 +2591,18 @@
       "lastCheckedAt": "2026-12-02T01:42:18.172Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b6096f375c19da40",
+      "localityId": "chur",
+      "name": "60 Diözese Chur Selbständige Diasporapfarreien Glarus 0 Pfarrer: Franz Römer; Kaplan: Jacob Fäh Friedhofslrasse; Telefon 5 22 77; Postscheck IXa 131 Katholiken:",
+      "canonicalUrl": "https://www.e-periodica.ch/view/ims-004/1948/85/64",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:42:59.581Z",
+      "lastCheckedAt": "2026-12-02T01:42:59.581Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
