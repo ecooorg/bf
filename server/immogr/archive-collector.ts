@@ -504,13 +504,33 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
     const area=quote.match(/(?:\b(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$)|\b(?:area|fläche)\s*(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$))/i);
     const map=quote.match(/\bmap\s*([A-Z]\d{1,2})\b/i);
     const unitType=/wohnung|apartment|appartement|studio/i.test(quote)?'apartment':/chalet/i.test(quote)?'chalet':/walserhaus|haus|house/i.test(quote)?'house':/zimmer|room/i.test(quote)?'room':'unknown';
+    // Extract only locality-matched street addresses; never mistake a host's postal address elsewhere for the rental unit.
+    const localityPattern=locality.name.replace(/[.*+?^${}()|[\]\\]/g,'\\    const unitType=/wohnung|apartment|appartement|studio/i.test(quote)?'apartment':/chalet/i.test(quote)?'chalet':/walserhaus|haus|house/i.test(quote)?'house':/zimmer|room/i.test(quote)?'room':'unknown';
+    // The mission targets independent residential units, not hotel rooms or beds.
+    if(unitType==='room')return [];
+    const propertyId=');
+    const streetPattern=String.raw`([\\p{L}][\\p{L}\\p{N}.'’/-]*(?:\\s+[\\p{L}][\\p{L}\\p{N}.'’/-]*){0,3}\\s+\\d{1,4}[A-Za-z]?)`;
+    const addressWithLocality=new RegExp(streetPattern+`(?:,\\s*(?:\\d{4}\\s+)?)${localityPattern}\\b`,'iu').exec(quote);
+    const addressAfterLocality=new RegExp(`\\b${localityPattern}\\s*[—–,:]\\s*`+streetPattern,'iu').exec(quote);
+    const address=addressWithLocality?.[1]?.trim()?(addressWithLocality[0].replace(/\\s+/g,' ').trim()):addressAfterLocality?.[1]?.trim()||null;
+    const contactRole=family==='historical_accommodation_catalogues'||family==='owner_supplied_public_exports'&&year?'Historical public-source contact; ownership and current status unverified':'Public listing contact; legal ownership unverified';
+    const directness=family==='historical_accommodation_catalogues'||family==='owner_supplied_public_exports'&&year?'historical_public_listing':'public_listing';
+    const contacts:any[]=[];
+    for(const match of quote.matchAll(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}/gi)){
+      const value=String(match[0]).toLowerCase();
+      if(!contacts.some(item=>item.type==='email'&&item.value===value))contacts.push({type:'email',value,role:contactRole,directness});
+    }
+    for(const match of quote.matchAll(/(?:\\+41\\s*(?:\\(0\\)\\s*)?\\d{2}\\s*\\d{3}\\s*\\d{2}\\s*\\d{2}|0\\d{2}\\s*\\d{3}\\s*\\d{2}\\s*\\d{2})/g)){
+      const value=String(match[0]).replace(/\\s+/g,' ').trim();
+      if(!contacts.some(item=>item.type==='phone'&&item.value===value))contacts.push({type:'phone',value,role:contactRole,directness});
+    }
     // The mission targets independent residential units, not hotel rooms or beds.
     if(unitType==='room')return [];
     const propertyId='rental-'+createHash('sha256').update([locality.id,doc.documentId||doc.url,normalizePropertyIdentity(title),map?map[1]:'',rooms?(rooms[1]||rooms[2]).replace(',','.'): '',area?(area[1]||area[2]):''].join('|')).digest('hex').slice(0,18);
-    return [{propertyId,localityId:locality.id,displayName:title,unitType,address:null,aliases:[],
+    return [{propertyId,localityId:locality.id,displayName:title,unitType,address,aliases:[],
       description:'Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.',
       rentalEpisodes:year?[{from:String(year),to:null,format:'catalogue publication; exact rental dates unverified',evidenceIds:[doc.documentId].filter(Boolean)}]:[],
-      roles:[],contacts:[],mapReference:map?map[1]:null,rooms:rooms?Number((rooms[1]||rooms[2]).replace(',','.')):null,areaSqm:area?Number(area[1]||area[2]):null,
+      roles:[],contacts,mapReference:map?map[1]:null,rooms:rooms?Number((rooms[1]||rooms[2]).replace(',','.')):null,areaSqm:area?Number(area[1]||area[2]):null,
       evidence:[{sourceId:doc.sourceId||'',documentId:doc.documentId||'',url:doc.url||'',title:doc.title||'',entry:title,quote:quote.slice(0,500),publishedAt:doc.publishedAt||null,retrievedAt:doc.retrievedAt||now,confidence:'medium'}],
       status:'needs_review',updatedAt:now,extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:family,publicationYear:year}}];
   });
@@ -625,6 +645,10 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
         const evidence=[...(match.evidence||[])];let changed=false;
         const unitType=reconcileUnitType(String(match.unitType||'unknown'),String(candidate.unitType||'unknown'));
         if(unitType!==match.unitType)changed=true;
+        const address=match.address||candidate.address||null;
+        if(address!==match.address)changed=true;
+        const contacts=[...(match.contacts||[])];
+        for(const incoming of candidate.contacts||[])if(!contacts.some((item:any)=>item.type===incoming.type&&item.value===incoming.value)){contacts.push(incoming);changed=true;}
         for(const item of candidate.evidence||[])if(!evidence.some((other:any)=>other.documentId===item.documentId&&other.entry===item.entry&&other.url===item.url&&other.quote===item.quote)){evidence.push(item);changed=true;}
         const rentalEpisodes=[...(match.rentalEpisodes||[])];
         for(const incoming of candidate.rentalEpisodes||[]){
@@ -634,7 +658,7 @@ async function runArchivePropertyProcessingCycleUnlocked():Promise<Record<string
           for(const evidenceId of incoming.evidenceIds||[])if(!ids.includes(evidenceId)){ids.push(evidenceId);changed=true;}
           if(ids.length)current.evidenceIds=ids;
         }
-        if(changed){byId.set(String(match.propertyId),{...match,evidence,rentalEpisodes,unitType,status:['verified','cross_checked_historical_current'].includes(match.status)?match.status:'needs_review',updatedAt:now});updated++;}
+        if(changed){byId.set(String(match.propertyId),{...match,evidence,rentalEpisodes,unitType,address,contacts,status:['verified','cross_checked_historical_current'].includes(match.status)?match.status:'needs_review',updatedAt:now});updated++;}
       }
     }
     const registryBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{"sources":[]}');
