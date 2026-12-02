@@ -815,6 +815,18 @@
       "lastCheckedAt": "2026-12-02T11:29:17.699Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5b8cb02e221196dd",
+      "localityId": "passugg",
+      "name": "formuliert: «Fontana Passugg steht gehörlosen, schwerhörigen und ertaubten Menschen jeden Alters... Weiterbildung Das Kursangebot in der Bildungsstätte Fontana ",
+      "canonicalUrl": "https://www.e-periodica.ch/view/viz-002/2007/0/44",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T11:29:28.395Z",
+      "lastCheckedAt": "2026-12-02T11:29:28.395Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }

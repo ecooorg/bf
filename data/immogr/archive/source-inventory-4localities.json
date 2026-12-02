@@ -9472,10 +9472,15 @@
       "title": "formuliert: «Fontana Passugg steht gehörlosen, schwerhörigen und ertaubten Menschen jeden Alters... Weiterbildung Das Kursangebot in der Bildungsstätte Fontana ",
       "url": "https://www.e-periodica.ch/view/viz-002/2007/0/44",
       "period": "Discovered as a linked public archive/document from Français",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?f:topic=technology&lang=fr&q=passugg"
+      "discoveredFrom": "https://www.e-periodica.ch/search?f:topic=technology&lang=fr&q=passugg",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T11:29:28.395Z",
+      "finalUrl": "https://www.e-periodica.ch/view/viz-002/2007/0/44",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T11:29:28.395Z"
     },
     {
       "recordId": "src-87e4236a45d36bf7",
@@ -10453,6 +10458,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T11:29:17.699Z",
+  "lastCollectionAt": "2026-12-02T11:29:28.395Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
