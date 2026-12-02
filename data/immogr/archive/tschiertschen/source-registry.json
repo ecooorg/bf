@@ -4471,6 +4471,18 @@
       "lastCheckedAt": "2026-12-02T01:37:07.982Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1841d3b5e231607b",
+      "localityId": "tschiertschen",
+      "name": "Referenzblatt 3D",
+      "canonicalUrl": "https://gebaeudeaufnahme.ch/media/uploads/news/696/documents/grindelwald-hotel-belvedere-referenzblatt-3d-hmq.pdf",
+      "canonicalDomain": "gebaeudeaufnahme.ch",
+      "sourceFamily": "built_heritage_history",
+      "firstSeenAt": "2026-12-02T01:37:54.080Z",
+      "lastCheckedAt": "2026-12-02T01:37:54.080Z",
+      "rightsStatus": "Public webpage; copyright/reuse terms not explicitly verified; metadata and short factual extracts only.",
+      "status": "manual_review"
     }
   ]
 }
