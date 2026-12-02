@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, safeUrl } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, safeUrl, isArchiveJunkTitle, hasLocalitySignal, isRelevantArchiveLead, mayExpandArchiveQueue } from '../server/immogr/archive-collector.ts';
 
 test('archive collector skips retry cooldown records without starving other localities',()=>{
  const delayed={locality:'tschiertschen',fullCaptureStatus:'pending',nextAttemptAt:'2999-01-01T00:00:00.000Z',url:'https://example.org/delayed'};
@@ -140,4 +140,29 @@ test('archive cards expose supporting manual upload documents in the user interf
  assert.match(ui, /card\.supportingDocuments\?\.length/);
  assert.match(ui, /immogr-manual-supporting-documents/);
  assert.match(ui, /Подтверждающие материалы из manual_uploads/);
+});
+
+test('P132.27 archive admission rejects known noise and requires a whole-word locality signal',()=>{
+ assert.equal(isArchiveJunkTitle('Zeige 5 mehr'),true);
+ assert.equal(isArchiveJunkTitle('Deutsch'),true);
+ assert.equal(isArchiveJunkTitle('Les cahiers des Musées de Môtiers'),true);
+ assert.equal(isArchiveJunkTitle('Vayson de Pradenne'),true);
+ assert.equal(hasLocalitySignal('praden','Vayson de Pradenne'),false);
+ assert.equal(hasLocalitySignal('praden','Unterkunft Praden 2015'),true);
+ assert.equal(isRelevantArchiveLead({locality:'praden',title:'Vayson de Pradenne',url:'https://example.org/?q=praden'}),false);
+ assert.equal(isRelevantArchiveLead({locality:'praden',title:'Unterkunft Praden',url:'https://example.org/praden'}),true);
+});
+test('P132.27 collector drains the current queue before admitting another batch',()=>{
+ const current={locality:'praden',title:'Praden archive',url:'https://example.org/praden',fullCaptureStatus:'captured'};
+ const pending={locality:'praden',title:'Praden brochure',url:'https://example.org/praden.pdf',fullCaptureStatus:'pending'};
+ assert.equal(mayExpandArchiveQueue([current,pending],current),false);
+ pending.fullCaptureStatus='captured';
+ assert.equal(mayExpandArchiveQueue([current,pending],current),true);
+});
+test('P132.27 owner-supplied PDFs enter property extraction and use the full archive text ceiling',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
+ assert.match(collector,/MAX_UNLICENSED_EXTRACT_CHARS = MAX_TEXT_CHARS/);
+ assert.match(collector,/readManualUploadDocuments\\(locality\\.id\\)/);
+ assert.match(collector,/owner_supplied_public_exports/);
 });
