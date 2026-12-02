@@ -85353,10 +85353,15 @@
       "title": "Römerzeit her. Vergl. pag. 407. 2) Planta vermutet, es sei darunter das spätere Kloster Praden",
       "url": "https://www.e-periodica.ch/view/jbl-001/1891/9/30",
       "period": "Discovered as a linked public archive/document from Valer, M. 1",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Valer,%20M.&f:journal=jbl-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Valer,%20M.&f:journal=jbl-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T10:45:04.505Z",
+      "finalUrl": "https://www.e-periodica.ch/view/jbl-001/1891/9/30",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T10:45:04.505Z"
     },
     {
       "recordId": "src-49269ec61a87f0a0",
@@ -182687,7 +182692,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T10:35:03.459Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T10:45:04.505Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
