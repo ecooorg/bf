@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-02T03:39:35.571Z",
+  "updatedAt": "2026-12-02T03:39:48.379Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -18,7 +18,7 @@
       "priority": 1,
       "status": "partially_collected",
       "sourceCount": 4,
-      "documentCount": 5,
+      "documentCount": 4,
       "note": "2015/16 transcription plus pre-period archive/catalogue leads; original and issue coverage incomplete."
     },
     {
@@ -117,7 +117,7 @@
       "priority": 1,
       "status": "partially_collected",
       "sourceCount": 38,
-      "documentCount": 40,
+      "documentCount": 35,
       "note": "Metadata-only capture; full source enumeration and rights/OCR review pending."
     },
     {
@@ -315,7 +315,7 @@
   ],
   "totals": {
     "sources": 498,
-    "documents": 488,
+    "documents": 483,
     "pages": 58,
     "entries": 237,
     "propertyRecords": 32
