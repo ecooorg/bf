@@ -45,7 +45,7 @@
     "says",
     "scharans"
   ],
-  "currentLocality": null,
+  "currentLocality": "sils-im-domleschg",
   "results": [
     {
       "localityId": "tschiertschen",
@@ -460,5 +460,5 @@
     }
   ],
   "startedAt": "2026-12-02T21:23:02.127Z",
-  "updatedAt": "2026-12-02T21:38:56.761Z"
+  "updatedAt": "2026-12-02T21:38:58.132Z"
 }
