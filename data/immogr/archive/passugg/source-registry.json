@@ -3839,6 +3839,18 @@
       "lastCheckedAt": "2026-12-02T01:58:41.071Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a36dd4d543165665",
+      "localityId": "passugg",
+      "name": "Mitteilungen der Entomologischen Gesellschaft Basel 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:author=Allenspach,%20V.&f:journal=enh-003",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:59:25.979Z",
+      "lastCheckedAt": "2026-12-02T01:59:25.979Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
