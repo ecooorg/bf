@@ -5243,6 +5243,18 @@
       "lastCheckedAt": "2026-12-02T03:49:25.083Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d95ab973e662e999",
+      "localityId": "passugg",
+      "name": "Visuell plus : Zeitschrift des Schweizerischen Gehörlosenbundes & Schweizerischen Gehörlosen Sportverbandes 113",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=arts,%20architecture&f:journal=vpl-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:51:43.180Z",
+      "lastCheckedAt": "2026-12-02T03:51:43.180Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
