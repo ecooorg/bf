@@ -1727,6 +1727,18 @@
       "lastCheckedAt": "2026-12-02T00:09:45.075Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f1e733050291b8c8",
+      "localityId": "chur",
+      "name": "Abteilungen",
+      "canonicalUrl": "https://www.chur.ch/index.php/abteilungen",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:10:28.277Z",
+      "lastCheckedAt": "2026-12-02T00:10:28.277Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
