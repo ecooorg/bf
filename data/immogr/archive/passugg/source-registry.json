@@ -5471,6 +5471,18 @@
       "lastCheckedAt": "2026-12-02T04:15:08.279Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a61b8210eeb31e5f",
+      "localityId": "passugg",
+      "name": "Werbung 37",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=passugg&f:topic=technology&f:type=Advertising",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T04:19:23.174Z",
+      "lastCheckedAt": "2026-12-02T04:19:23.174Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
