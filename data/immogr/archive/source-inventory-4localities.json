@@ -14284,58 +14284,6 @@
       "capturedAt": "2026-12-02T23:09:56.543Z"
     },
     {
-      "recordId": "src-c994f0bbd83153d4",
-      "locality": "rodels",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Rodels: Notariatsprotokoll von Peter Raschèr (Petrus Rasinus) Raschèr, Peter 1569 - 1578; enthält Streudaten: 1595 Dokument=Item=Pièce Zürich, ZB, Handschriftenabteilung , Ms Z IV 306 ( 1 Arbeitstag Bestellfrist )",
-      "url": "https://swisscollections.ch/Record/ZBCc359585f47034e0ab947d00c43a63cc6?sid=268741295",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Rodels%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-0bf805cfea153aab",
-      "locality": "rothenbrunnen",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Rothenbrunnen: Totentafel",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/186",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rothenbrunnen%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-501ce73c6ddd5ae9",
-      "locality": "rothenbrunnen",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Rothenbrunnen: /view/bjb-002/1985/27/187",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/187",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rothenbrunnen%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-fb2d3f659e3efa95",
-      "locality": "rothenbrunnen",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Rothenbrunnen: /view/bjb-002/1985/27/190",
-      "url": "https://www.e-periodica.ch/view/bjb-002/1985/27/190",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Rothenbrunnen%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-9768bbd9d2280075",
       "locality": "rothenbrunnen",
       "family": "swisscollections_bibliographic_discovery",
@@ -14400,8 +14348,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "pratval",
-  "lastCollectionAt": "2026-12-02T23:10:01.542Z",
+  "collectionCursorLocality": "rodels",
+  "lastCollectionAt": "2026-12-02T23:13:45.845Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
