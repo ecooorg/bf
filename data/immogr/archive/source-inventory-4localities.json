@@ -31271,10 +31271,15 @@
       "title": "Deutsch",
       "url": "https://www.e-periodica.ch/journals/bwo-002?lang=de",
       "period": "Discovered as a linked public archive/document from Die Berner Woche Neu Zuletzt ergänzt 30.11.2026 1938-1948",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-002"
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-002",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:56:32.417Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/bwo-002?lang=de",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:56:32.417Z"
     },
     {
       "recordId": "src-3b949c7937eaaeef",
@@ -216117,7 +216122,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:56:16.519Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:56:32.417Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
