@@ -6203,6 +6203,18 @@
       "lastCheckedAt": "2026-12-02T05:34:02.055Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b1bff20a82bd8348",
+      "localityId": "passugg",
+      "name": "Der (Bildungs-) Pioniergeist von Passugg lebt weiter!",
+      "canonicalUrl": "https://www.e-periodica.ch/view/son-006/2014/108/154",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T05:40:43.609Z",
+      "lastCheckedAt": "2026-12-02T05:40:43.609Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
