@@ -20128,10 +20128,15 @@
       "title": "File:California Digital Library (IA missionarchitect00duelrich).pdf | Public domain | Bibliography: p. 132-135\n \n Subjects: Mission San Xavier del Bac (Tucson, Ariz.); Architecture -- Arizona; Architecture -- California; Missions -- Southwest, Old",
       "url": "https://commons.wikimedia.org/wiki/File:California_Digital_Library_(IA_missionarchitect00duelrich).pdf",
       "period": "Discovered as a linked public archive/document from Search pagination continuation",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "Public domain",
-      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=20&continue=gsroffset%7C%7C"
+      "discoveredFrom": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Chur+historical+photo&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&format=json&gsroffset=20&continue=gsroffset%7C%7C",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-02T01:08:33.174Z",
+      "lastError": "Invalid PDF structure.",
+      "nextAttemptAt": "2026-12-02T01:13:33.773Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-05db46790baa0e98",
@@ -76158,7 +76163,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "passugg",
-  "lastCollectionAt": "2026-12-02T01:08:22.673Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-02T01:08:33.174Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
