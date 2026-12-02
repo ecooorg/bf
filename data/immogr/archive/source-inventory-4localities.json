@@ -13890,6 +13890,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Maladers%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-6bef45be0fa5ebdc",
+      "locality": "malix",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Malix: Historische Miniaturen",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1984/26/183",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Malix%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-9a2f1b4b2111f2a9",
+      "locality": "malix",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Malix: /view/bjb-002/1984/26/184",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1984/26/184",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Malix%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2084b4e000f825b9",
+      "locality": "malix",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Malix: /view/bjb-002/1984/26/185",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1984/26/185",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Malix%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-1ac595ab94544c22",
+      "locality": "malix",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Malix: Luzius Raschein von Malix : Mitglied des Grossen und Kleinen Rates von Graubünden [...] Geboren den 25. September 1831, gestorben den 9. November 1899 1907 1 Druckgrafik Zürich, ZB, Graphische Sammlung , Raschein, Luzius I, 1",
+      "url": "https://swisscollections.ch/Record/991011767389705501?sid=268737123",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Malix%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-cb6076372c569176",
+      "locality": "malix",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Malix: Notariatsprotokoll von Peter Raschèr (Petrus Rasinus) Raschèr, Peter 1569 - 1578; enthält Streudaten: 1595 Dokument=Item=Pièce Zürich, ZB, Handschriftenabteilung , Ms Z IV 306 ( 1 Arbeitstag Bestellfrist )",
+      "url": "https://swisscollections.ch/Record/ZBCc359585f47034e0ab947d00c43a63cc6?sid=268737123",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Malix%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b8b0ae354da2aeec",
+      "locality": "malix",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Malix: Rahn, Johann Rudolf (1841-1912) : Nachlass 1853 - 1911 Bestand=Fonds Zürich, ZB, Graphische Sammlung , Rahn ( 1 Arbeitstag Bestellfrist )",
+      "url": "https://swisscollections.ch/Record/ZBCec08048bd706473192dbceaf0eda255d?sid=268737123",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Malix%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14297,11 +14375,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T19:03:07.601Z",
-      "leadsAdded": 18,
+      "lastProbedAt": "2026-12-02T21:34:30.249Z",
+      "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
@@ -14310,17 +14388,13 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "openalex",
           "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:03:07.601Z"
@@ -15682,7 +15756,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "maladers",
-  "lastDiscoveryAt": "2026-12-02T21:33:03.370Z",
+  "discoveryCursorLocality": "malix",
+  "lastDiscoveryAt": "2026-12-02T21:34:30.249Z",
   "propertyProcessingCursorLocality": "maladers"
 }
