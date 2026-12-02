@@ -6611,6 +6611,18 @@
       "lastCheckedAt": "2026-12-02T10:17:19.112Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cb35704680da85d4",
+      "localityId": "praden",
+      "name": ". Jahrhundert von Praden her zuwandernde Walser nachzuweisen. Die Walser bilden hier keine eigene",
+      "canonicalUrl": "https://www.e-periodica.ch/view/bmb-002/1995/0/538",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T10:17:46.323Z",
+      "lastCheckedAt": "2026-12-02T10:17:46.323Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
