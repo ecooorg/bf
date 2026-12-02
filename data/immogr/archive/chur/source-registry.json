@@ -3731,6 +3731,18 @@
       "lastCheckedAt": "2026-12-02T03:07:46.571Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-31a5c1247d6a997f",
+      "localityId": "chur",
+      "name": "H.E. 30",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:author=H.E.&f:journal=swo-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T03:09:19.776Z",
+      "lastCheckedAt": "2026-12-02T03:09:19.776Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
