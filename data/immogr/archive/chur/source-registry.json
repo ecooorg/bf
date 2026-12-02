@@ -3491,6 +3491,18 @@
       "lastCheckedAt": "2026-12-02T02:49:27.479Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c3dbf1678bf90a63",
+      "localityId": "chur",
+      "name": "Français",
+      "canonicalUrl": "https://www.e-periodica.ch/search?lang=fr&q=chur&f:journal=sha-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T02:50:17.072Z",
+      "lastCheckedAt": "2026-12-02T02:50:17.072Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
