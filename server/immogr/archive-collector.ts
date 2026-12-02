@@ -527,7 +527,8 @@ export async function runArchivePropertyProcessingCycle():Promise<Record<string,
     const nextNotes=currentNotes.filter((note:any)=>!String(note).toLowerCase().includes('property extraction is disabled'));
     if(!nextNotes.includes(candidateNote))nextNotes.push(candidateNote);
     const notesChanged=JSON.stringify(currentNotes)!==JSON.stringify(nextNotes);
-    if(JSON.stringify(coverageManifest.yearCoverage||{})!==JSON.stringify(yearCoverage)||Number(coverageManifest.processing?.manualDocuments||0)!==manualDocs.length||notesChanged){
+    const totalsChanged=Number(coverageManifest.totals?.documents||0)!==docs.length||Number(coverageManifest.totals?.propertyRecords||0)!==byId.size;
+    if(JSON.stringify(coverageManifest.yearCoverage||{})!==JSON.stringify(yearCoverage)||Number(coverageManifest.processing?.manualDocuments||0)!==manualDocs.length||notesChanged||totalsChanged){
       coverageManifest.yearCoverage=yearCoverage;
       coverageManifest.completeness={...(coverageManifest.completeness||{}),complete:false,notes:nextNotes};
       coverageManifest.totals={...(coverageManifest.totals||{}),documents:docs.length,propertyRecords:byId.size};
