@@ -4139,6 +4139,18 @@
       "lastCheckedAt": "2026-12-02T03:41:04.284Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d33faad06805d181",
+      "localityId": "chur",
+      "name": "1 : Aarau - Ein Rundgang durch die Altstadt (1962)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170432931605501/HierarchyTree?recordID=991170432931605501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T03:41:56.980Z",
+      "lastCheckedAt": "2026-12-02T03:41:56.980Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
