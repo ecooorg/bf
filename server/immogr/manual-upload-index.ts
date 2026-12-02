@@ -34,15 +34,15 @@ const LOCALITY_ALIASES: Record<string, string[]> = {
   chur: ['chur']
 };
 
-function localityForFilename(name: string): string | null {
-  const normalized = name.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('de-CH');
+export function localityForFilename(name: string): string | null {
+  const normalized = name.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLocaleLowerCase('de-CH');
+  const tokens = normalized.split(/[^a-z0-9]+/).filter(Boolean);
   for (const [locality, aliases] of Object.entries(LOCALITY_ALIASES)) {
-    if (aliases.some(alias => normalized.includes(alias))) return locality;
+    if (aliases.some(alias => tokens.includes(alias))) return locality;
   }
-  // Museum annual reports can be useful to more than one locality. Keep locality
-  // assignment explicit instead of spraying a regional document into every archive.
-  if (/raetisches[-_ ]museum[-_ ]jb23/i.test(name)) return 'tschiertschen';
-  if (/raetisches[-_ ]museum[-_ ]jb24/i.test(name)) return 'passugg';
+  // Regional museum reports are not locality-specific merely because they mention
+  // a locality somewhere in the issue. Require an explicit locality token in the
+  // filename so they cannot be misrouted into a property's evidence archive.
   return null;
 }
 

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, safeUrl, isArchiveJunkTitle, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, selectNextArchiveLead, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, safeUrl, isArchiveJunkTitle, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates } from '../server/immogr/archive-collector.ts';
 
 test('archive collector skips retry cooldown records without starving other localities',()=>{
  const delayed={locality:'tschiertschen',fullCaptureStatus:'pending',nextAttemptAt:'2999-01-01T00:00:00.000Z',url:'https://example.org/delayed'};
@@ -120,8 +120,9 @@ test('manual_uploads PDFs are extracted into locality document search and suppor
  const passugg = await readManualUploadDocuments('passugg');
  assert.ok(tsch.some(doc => /Geschichte Tschiertschen/i.test(doc.title)));
  assert.ok(praden.some(doc => /Geschichte Praden/i.test(doc.title)));
- assert.ok(tsch.some(doc => /JB23/i.test(doc.title)));
- assert.ok(passugg.some(doc => /JB24/i.test(doc.title)));
+ // Regional museum annual reports are not routed by issue number alone.
+ assert.ok(!tsch.some(doc => /JB23/i.test(doc.title)));
+ assert.ok(!passugg.some(doc => /JB24/i.test(doc.title)));
  assert.ok(tsch.every(doc => doc.extractedText.length > 0 && doc.sha256.length === 64));
  assert.ok(!tsch.some(doc => doc.title === '1'));
  const archive = await readLocalityArchive('tschiertschen');
@@ -225,4 +226,25 @@ test('P132.27 locality filter retains uncertain leads as manual_review instead o
  assert.equal(result.records.find(x=>x.url===passugg.url).fullCaptureStatus,'pending');
  assert.equal(result.records.find(x=>x.url===chur.url).fullCaptureStatus,'pending');
  assert.equal(result.records.find(x=>x.url===uncertain.url).fullCaptureStatus,'manual_review');
+});
+
+
+test('manual upload parser turns unnumbered residential brochure lines into unit candidates and rejects hotel rooms',()=>{
+ const doc={documentId:'manual-praden-2015',sourceId:'manual-praden-2015',localityId:'praden',sourceFamily:'owner_supplied_public_exports',title:'Praden_Unterkunftsverzeichnis_2015',url:'https://example.org/praden.pdf',publishedAt:'2015-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};
+ const candidates=extractArchivedRentalCandidates(doc,{id:'praden',name:'Praden'},'Ferienwohnung Bergblick, 3 Zimmer, 72 m2\\nHotel Alpenrose, 12 Zimmer, Frühstück', '2026-12-02T00:00:00.000Z');
+ assert.equal(candidates.length,1);
+ assert.equal(candidates[0].displayName,'Ferienwohnung Bergblick');
+ assert.equal(candidates[0].unitType,'apartment');
+ assert.equal(candidates[0].rentalEpisodes[0].from,'2015');
+ assert.equal(candidates[0].status,'needs_review');
+});
+
+test('manual upload filename routing uses whole locality tokens and never guesses from museum issue numbers',async()=>{
+ const {localityForFilename}=await import('../server/immogr/manual-upload-index.ts');
+ assert.equal(localityForFilename('Praden_Unterkunftsverzeichnis_2015.pdf'),'praden');
+ assert.equal(localityForFilename('Tschiertschen_Gastgeber_2020.pdf'),'tschiertschen');
+ assert.equal(localityForFilename('Passugg_Ferienwohnungen_2018.pdf'),'passugg');
+ assert.equal(localityForFilename('Chur_Ferienwohnungen_2023.pdf'),'chur');
+ assert.equal(localityForFilename('Raetisches-museum-JB23_digital.pdf'),null);
+ assert.equal(localityForFilename('Churchill_history_2023.pdf'),null);
 });

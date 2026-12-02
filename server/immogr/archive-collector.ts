@@ -366,7 +366,7 @@ const PROPERTY_LOCALITIES = [{id:'tschiertschen',name:'Tschiertschen'},{id:'prad
 function normalizePropertyIdentity(value:string):string {
   return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 }
-function extractArchivedRentalCandidates(doc:any,locality:{id:string;name:string},text:string,now:string):any[] {
+export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name:string},text:string,now:string):any[] {
   const family=String(doc.sourceFamily||'');
   if(!/historical_accommodation_catalogues|current_tourism_catalogues|owner_websites|rental_portals|classifieds|owner_supplied_public_exports/.test(family))return [];
   if(String(doc.localityId||'')!==locality.id&&!normalizePropertyIdentity(text.slice(0,18000)).includes(normalizePropertyIdentity(locality.name)))return [];
@@ -374,9 +374,12 @@ function extractArchivedRentalCandidates(doc:any,locality:{id:string;name:string
   if(family==='owner_supplied_public_exports'){
     const known=new Set(rows.map((match:any)=>String(match[2]||'').trim().toLowerCase()));
     for(const line of text.split(/\r?\n/).map(value=>value.trim())){
-      if(line.length<18||line.length>600||!/ferienwohnung|ferienhaus|unterkunft|gastgeber|apartment|appartement|wohnung|chalet/i.test(line)||/museum/i.test(line))continue;
-      const title=line.split(/[—–:|,;]/)[0].trim().slice(0,90);
-      if(title.length>=3&&!known.has(title.toLowerCase())){rows.push([null,null,title,line]);known.add(title.toLowerCase());}
+      // Owner uploads may be bullet lists rather than numbered catalogue entries.
+      // Only admit self-contained residential units; generic "Unterkunft",
+      // host names and hotel rooms are not independent dwelling candidates.
+      if(line.length<18||line.length>600||!/ferienwohnung|ferienhaus|apartment|appartement|wohnung|chalet/i.test(line)||/museum/i.test(line))continue;
+      const title=line.split(/[—–:|,;]/)[0].replace(/^[-•*\d.)\s]+/,'').trim().slice(0,90);
+      if(title.length>=3&&!known.has(title.toLowerCase())){rows.push([null,title,line]);known.add(title.toLowerCase());}
     }
   }
   return rows.flatMap((match:any)=>{
@@ -394,6 +397,8 @@ function extractArchivedRentalCandidates(doc:any,locality:{id:string;name:string
     const area=quote.match(/(?:\b(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$)|\b(?:area|fläche)\s*(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$))/i);
     const map=quote.match(/\bmap\s*([A-Z]\d{1,2})\b/i);
     const unitType=/wohnung|apartment|appartement/i.test(quote)?'apartment':/chalet/i.test(quote)?'chalet':/haus|house/i.test(quote)?'house':/zimmer|room/i.test(quote)?'room':'unknown';
+    // The mission targets independent residential units, not hotel rooms or beds.
+    if(unitType==='room')return [];
     const propertyId='rental-'+createHash('sha256').update([locality.id,doc.documentId||doc.url,normalizePropertyIdentity(title),map?map[1]:'',rooms?(rooms[1]||rooms[2]).replace(',','.'): '',area?(area[1]||area[2]):''].join('|')).digest('hex').slice(0,18);
     return [{propertyId,localityId:locality.id,displayName:title,unitType,address:null,aliases:[],
       description:'Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.',
