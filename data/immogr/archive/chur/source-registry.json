@@ -2675,6 +2675,18 @@
       "lastCheckedAt": "2026-12-02T01:47:59.383Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7e4c4e8247a5f0b5",
+      "localityId": "chur",
+      "name": "Bündner Monatsblatt : Zeitschrift für Bündner Geschichte, Landeskunde und Baukultur 1’490",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=chur&f:type=Article&f:journal=bmb-002",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:49:26.381Z",
+      "lastCheckedAt": "2026-12-02T01:49:26.381Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
