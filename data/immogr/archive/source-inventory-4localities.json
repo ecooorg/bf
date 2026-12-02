@@ -31019,10 +31019,15 @@
       "title": "English",
       "url": "https://www.e-periodica.ch/journals/bwo-001?lang=en",
       "period": "Discovered as a linked public archive/document from Die Berner Woche in Wort und Bild : ein Blatt für heimatliche Art und Kunst Neu Zuletzt ergänzt 30.11.2026 1911-1937",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-001"
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:55:27.029Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/bwo-001?lang=en",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:55:27.029Z"
     },
     {
       "recordId": "src-1841d3b5e231607b",
@@ -215876,7 +215881,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:55:10.618Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:55:27.029Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
