@@ -3883,6 +3883,18 @@
       "lastCheckedAt": "2026-12-02T00:58:54.971Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-43a0c99457828e53",
+      "localityId": "tschiertschen",
+      "name": "19 : Ascona: Monte Verità (1944)",
+      "canonicalUrl": "https://swisscollections.ch/Record/991170522954905501/HierarchyTree?recordID=991170522954905501",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-02T00:59:33.071Z",
+      "lastCheckedAt": "2026-12-02T00:59:33.071Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
