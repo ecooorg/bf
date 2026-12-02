@@ -28286,10 +28286,15 @@
       "title": "Manatschal, F. 1",
       "url": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal,%20F.&f:journal=jbl-001",
       "period": "Discovered as a linked public archive/document from Jahresbericht des Bündnerischen Lehrervereins 44",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-001"
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:journal=jbl-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T01:49:03.572Z",
+      "finalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal,%20F.&f:journal=jbl-001",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T01:49:03.572Z"
     },
     {
       "recordId": "src-f03b6bc458171a41",
@@ -93524,6 +93529,84 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Copyright varies by journal; systematic full-text/image storage requires rights-holder and ETH Library permission; retain metadata/citations only.",
       "discoveredFrom": "https://www.e-periodica.ch/search?lang=de&q=tschiertschen&f:journal=slz-002"
+    },
+    {
+      "recordId": "src-3335ab2b619c070f",
+      "sourceId": "src-3335ab2b619c070f",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Deutsch",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal%2C+F.&lang=de&f:journal=jbl-001",
+      "period": "Discovered as a linked public archive/document from Manatschal, F. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal,%20F.&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-81f49f965c5cf56d",
+      "sourceId": "src-81f49f965c5cf56d",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Français",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal%2C+F.&lang=fr&f:journal=jbl-001",
+      "period": "Discovered as a linked public archive/document from Manatschal, F. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal,%20F.&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-37a251d122ef3446",
+      "sourceId": "src-37a251d122ef3446",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "English",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal%2C+F.&lang=en&f:journal=jbl-001",
+      "period": "Discovered as a linked public archive/document from Manatschal, F. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal,%20F.&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-b39c8186faf7bc93",
+      "sourceId": "src-b39c8186faf7bc93",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Zeitschrift Jahresbericht des Bündnerischen Lehrervereins",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal,%20F.",
+      "period": "Discovered as a linked public archive/document from Manatschal, F. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal,%20F.&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-849b3055b3e16454",
+      "sourceId": "src-849b3055b3e16454",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Bündnerischer Lehrerverein 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal,%20F.&f:editor=B%C3%BCndnerischer%20Lehrerverein&f:journal=jbl-001",
+      "period": "Discovered as a linked public archive/document from Manatschal, F. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal,%20F.&f:journal=jbl-001"
+    },
+    {
+      "recordId": "src-b07fcd1efb94451e",
+      "sourceId": "src-b07fcd1efb94451e",
+      "locality": "praden",
+      "family": "e_periodica_discovery",
+      "title": "Sozialwissenschaften 1",
+      "url": "https://www.e-periodica.ch/search?q=praden&f:topic=social%20sciences&f:author=Manatschal,%20F.&f:journal=jbl-001",
+      "period": "Discovered as a linked public archive/document from Manatschal, F. 1",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal,%20F.&f:journal=jbl-001"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -93544,7 +93627,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-02T01:48:51.970Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-02T01:49:03.572Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

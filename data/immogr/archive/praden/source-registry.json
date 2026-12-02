@@ -3803,6 +3803,18 @@
       "lastCheckedAt": "2026-12-02T01:47:37.874Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-04904f177e57ceeb",
+      "localityId": "praden",
+      "name": "Manatschal, F. 1",
+      "canonicalUrl": "https://www.e-periodica.ch/search?q=praden&f:author=Manatschal,%20F.&f:journal=jbl-001",
+      "canonicalDomain": "www.e-periodica.ch",
+      "sourceFamily": "e_periodica_discovery",
+      "firstSeenAt": "2026-12-02T01:49:03.572Z",
+      "lastCheckedAt": "2026-12-02T01:49:03.572Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
