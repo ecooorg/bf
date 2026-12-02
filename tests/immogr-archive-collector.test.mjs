@@ -153,8 +153,8 @@ test('archive admission rejects known noise and requires whole-phrase locality s
 
 test('collector drains the current queue before admitting another batch',()=>{
  const locality=ARCHIVE_LOCALITIES[0];
- const current={locality:locality.id,title:'Current archive source',url:'https://example.org/current',fullCaptureStatus:'captured'};
- const pending={locality:locality.id,title:'Pending source',url:'https://example.org/pending.pdf',fullCaptureStatus:'pending'};
+ const current={recordId:'current',locality:locality.id,title:'Current archive source',url:'https://example.org/current',fullCaptureStatus:'captured'};
+ const pending={recordId:'pending',locality:locality.id,title:'Pending source',url:'https://example.org/pending.pdf',fullCaptureStatus:'pending'};
  assert.equal(mayExpandArchiveQueue([current,pending],current),false);
  pending.fullCaptureStatus='captured';
  assert.equal(mayExpandArchiveQueue([current,pending],current),true);
