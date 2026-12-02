@@ -2015,6 +2015,18 @@
       "lastCheckedAt": "2026-12-02T00:31:53.974Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b6901e27e89c9d3b",
+      "localityId": "chur",
+      "name": "Newsletter",
+      "canonicalUrl": "https://www.chur.ch/newsletter",
+      "canonicalDomain": "www.chur.ch",
+      "sourceFamily": "municipal_and_tourism_archives",
+      "firstSeenAt": "2026-12-02T00:33:14.076Z",
+      "lastCheckedAt": "2026-12-02T00:33:14.076Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
