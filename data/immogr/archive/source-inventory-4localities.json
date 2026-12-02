@@ -11003,10 +11003,15 @@
       "title": "Guided City Tours",
       "url": "https://www.chur.graubuenden.ch/en/book/guided-tours/guided-city-walks",
       "period": "Discovered as a linked public archive/document from EN",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://www.chur.graubuenden.ch/en/newsletter-0"
+      "discoveredFrom": "https://www.chur.graubuenden.ch/en/newsletter-0",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T12:03:42.731Z",
+      "finalUrl": "https://www.chur.graubuenden.ch/en/book/guided-tours/guided-city-walks",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T12:03:42.731Z"
     },
     {
       "recordId": "src-63fc8e3ca88ed1b3",
@@ -11080,6 +11085,6 @@
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-02T12:02:27.454Z",
+  "lastCollectionAt": "2026-12-02T12:03:42.731Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }

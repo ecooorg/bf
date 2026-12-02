@@ -2531,6 +2531,18 @@
       "lastCheckedAt": "2026-12-02T12:02:27.454Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1379bd0a447c86d9",
+      "localityId": "chur",
+      "name": "Guided City Tours",
+      "canonicalUrl": "https://www.chur.graubuenden.ch/en/book/guided-tours/guided-city-walks",
+      "canonicalDomain": "www.chur.graubuenden.ch",
+      "sourceFamily": "current_tourism_catalogues",
+      "firstSeenAt": "2026-12-02T12:03:42.731Z",
+      "lastCheckedAt": "2026-12-02T12:03:42.731Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

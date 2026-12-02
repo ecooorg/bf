@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-02T12:02:27.454Z",
+  "updatedAt": "2026-12-02T12:03:42.731Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -145,13 +145,13 @@
       "label": "current_tourism_catalogues",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 18,
-      "documentCount": 18
+      "sourceCount": 19,
+      "documentCount": 19
     }
   ],
   "totals": {
-    "sources": 211,
-    "documents": 197,
+    "sources": 212,
+    "documents": 198,
     "pages": 150,
     "entries": 0,
     "propertyRecords": 10
