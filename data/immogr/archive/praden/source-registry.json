@@ -2807,6 +2807,18 @@
       "lastCheckedAt": "2026-12-02T00:42:25.471Z",
       "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cc43838cdcdeb6f3",
+      "localityId": "praden",
+      "name": "Cultural &amp; Academic Films",
+      "canonicalUrl": "https://archive.org/details/culturalandacademicfilms",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-02T00:43:06.077Z",
+      "lastCheckedAt": "2026-12-02T00:43:06.077Z",
+      "rightsStatus": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "status": "captured_text"
     }
   ]
 }
