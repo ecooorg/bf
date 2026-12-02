@@ -31001,10 +31001,15 @@
       "title": "Français",
       "url": "https://www.e-periodica.ch/journals/bwo-001?lang=fr",
       "period": "Discovered as a linked public archive/document from Die Berner Woche in Wort und Bild : ein Blatt für heimatliche Art und Kunst Neu Zuletzt ergänzt 30.11.2026 1911-1937",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
-      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-001"
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-001",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T08:54:16.422Z",
+      "finalUrl": "https://www.e-periodica.ch/journals/bwo-001?lang=fr",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T08:54:16.422Z"
     },
     {
       "recordId": "src-cd13384949536b23",
@@ -215472,6 +215477,32 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "discoveredFrom": "https://www.e-periodica.ch/search?q=praden&f:type=Issue&page=3"
+    },
+    {
+      "recordId": "src-d7656d64f6499de8",
+      "sourceId": "src-d7656d64f6499de8",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Volume&nbsp;27 (1937) 52 cahiers",
+      "url": "https://www.e-periodica.ch/view/bwo-001/1937/27",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-001?lang=fr"
+    },
+    {
+      "recordId": "src-79a9d3b99d159ebc",
+      "sourceId": "src-79a9d3b99d159ebc",
+      "locality": "passugg",
+      "family": "e_periodica_discovery",
+      "title": "Volume&nbsp;26 (1936) 52 cahiers",
+      "url": "https://www.e-periodica.ch/view/bwo-001/1936/26",
+      "period": "Discovered as a linked public archive/document from Français",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
+      "discoveredFrom": "https://www.e-periodica.ch/journals/bwo-001?lang=fr"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -215492,7 +215523,7 @@
     ],
     "policy": "Bounded public catalog/search queries; preserve metadata, source links and limited extracts. Only originals with explicit open rights. No bypass of authentication, CAPTCHA, paywalls or rate limits."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-02T08:53:31.325Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-02T08:54:16.422Z",
   "updatedAt": "2026-12-01T21:35:52.115Z"
 }
