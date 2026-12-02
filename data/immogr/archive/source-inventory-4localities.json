@@ -13885,19 +13885,6 @@
       "capturedAt": "2026-12-02T21:44:54.544Z"
     },
     {
-      "recordId": "src-b972f98d9a5eb797",
-      "locality": "reichenau",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Reichenau: /view/smb-001/2022/72/34",
-      "url": "https://www.e-periodica.ch/view/smb-001/2022/72/34",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Reichenau%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-a37a4e35e41bd151",
       "locality": "rhazuns",
       "family": "swisscollections_bibliographic_discovery",
@@ -13915,84 +13902,6 @@
       "finalUrl": "https://swisscollections.ch/Record/991171637257505501?sid=268737930",
       "captureReason": null,
       "capturedAt": "2026-12-02T21:52:41.848Z"
-    },
-    {
-      "recordId": "src-c9997b933bdfdd4d",
-      "locality": "tamins",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Tamins: Das späthallstattzeitliche Urnengräberfeld Tamins - Unterm Dorf in Graubünden",
-      "url": "https://www.e-periodica.ch/view/jas-003/1978/61/68",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Tamins%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-d4b49821b2ffd0d9",
-      "locality": "tamins",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Tamins: /view/jas-003/1978/61/69",
-      "url": "https://www.e-periodica.ch/view/jas-003/1978/61/69",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Tamins%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-4768787c14ca02f3",
-      "locality": "tamins",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Tamins: /view/jas-003/1978/61/70",
-      "url": "https://www.e-periodica.ch/view/jas-003/1978/61/70",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Tamins%20Graub%C3%BCnden&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-c9734c9e07475e0f",
-      "locality": "tamins",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Tamins: Gemeinde Tamins : Schweiz. Grundbuchvermessung : Übersichtsplan Originalaufnahme: [Max] Zurbuchen ; photomech. Reprod.: E. Collioud & Co. 1934 1 Plan 1:10 000 ; E 9°20'34\"-E 9°27'22\"/N 46°54'18\"-N 46°49'04\" ; winkeltreue schiefachsige Zylinderprojektion Zürich, ZB, Kartensammlung , 5 Jh 07: 6",
-      "url": "https://swisscollections.ch/Record/991076790559705501?sid=268738082",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tamins%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-fd705964e51e9aad",
-      "locality": "tamins",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Tamins: Domat / Ems, Felsberg, Tamins : Ortsplan mit Strassenverzeichnis [2006] 1 Plan 1:11 000 ; E 9°24'-E 9°29'/N 46°51'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 22",
-      "url": "https://swisscollections.ch/Record/991009221999705501?sid=268738082",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tamins%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-fd2a114477ce9efd",
-      "locality": "tamins",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Tamins: [Kraftwerke Reichenau - Tamins] Dokumentensammlung] 1958- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bi 188",
-      "url": "https://swisscollections.ch/Record/991054882499705501?sid=268738082",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tamins%20Graub%C3%BCnden&type=AllFields&limit=50&page=1",
-      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14020,8 +13929,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rhazuns",
-  "lastCollectionAt": "2026-12-02T21:52:41.848Z",
+  "collectionCursorLocality": "reichenau",
+  "lastCollectionAt": "2026-12-02T21:55:56.449Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
