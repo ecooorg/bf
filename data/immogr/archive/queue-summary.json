@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:29:14.649Z",
+  "generatedAt": "2026-12-02T22:29:20.144Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4219,8 +4219,8 @@
     "flims": {
       "queue": {
         "total": 5,
-        "pending": 2,
-        "captured": 2,
+        "pending": 1,
+        "captured": 3,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -4246,8 +4246,8 @@
           "total": 1
         },
         "swisscollections_bibliographic_discovery": {
-          "pending": 2,
-          "captured": 1,
+          "pending": 1,
+          "captured": 2,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -4255,7 +4255,7 @@
           "total": 3
         }
       },
-      "documents": 2,
+      "documents": 3,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {

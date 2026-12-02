@@ -14119,11 +14119,17 @@
       "title": "SwissCollections record for Flims: Exkursionskarte für Flims und Umgebung [190-?] 1 Karte 1:25 000 ; E 9°14'-E 9°20'/N 53°02'-N 48°05' Zürich, ZB, Kartensammlung , 16 Jh 47: 19",
       "url": "https://swisscollections.ch/Record/991067058949705501?sid=268739387",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Flims%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-30629e957295139a",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-02T22:29:20.144Z",
+      "finalUrl": "https://swisscollections.ch/Record/991067058949705501?sid=268739387",
+      "captureReason": null,
+      "capturedAt": "2026-12-02T22:29:20.144Z"
     },
     {
       "recordId": "src-f98476f1e595d32e",
@@ -14165,7 +14171,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "flims",
-  "lastCollectionAt": "2026-12-02T22:29:14.649Z",
+  "lastCollectionAt": "2026-12-02T22:29:20.144Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
