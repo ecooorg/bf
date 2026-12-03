@@ -401,6 +401,20 @@ test('ImmoGR property cards display contact postal addresses separately from pro
  assert.match(ui,/Почтовый адрес контактного лица/);
  assert.match(ui,/contactAddresses\.map/);
 });
+test('contact coverage audit flags source contact details omitted from a card',async()=>{
+ const {auditPropertyContactCoverage}=await import('../scripts/immogr-contact-audit.mjs');
+ const property={propertyId:'p1',displayName:'Ferienwohnung Bergblick',roles:[],contacts:[],evidence:[{documentId:'d1',entry:'Ferienwohnung Bergblick'}]};
+ const documents=[{documentId:'d1',extractedText:'Ferienwohnung Bergblick — Contact: Max Muster; contact address Bahnhofstrasse 2, 7000 Chur; telephone +41 81 250 12 34; email max@example.org'}];
+ const findings=auditPropertyContactCoverage('trimmis',[property],documents);
+ assert.equal(findings.length,1);
+ assert.deepEqual(findings[0].missing,['phone','email','contactAddress','contactName']);
+});
+test('contact coverage audit ignores contacts outside the matching listing context',async()=>{
+ const {auditPropertyContactCoverage}=await import('../scripts/immogr-contact-audit.mjs');
+ const property={propertyId:'p2',displayName:'Ferienwohnung Bergblick',roles:[],contacts:[],evidence:[{documentId:'d2',entry:'Ferienwohnung Bergblick'}]};
+ const documents=[{documentId:'d2',extractedText:'Ferienwohnung Bergblick — schöne Wohnung.\\nFooter contact: info@example.org +41 81 250 12 34'}];
+ assert.deepEqual(auditPropertyContactCoverage('trimmis',[property],documents),[]);
+});
 test('catalogue parser does not borrow a following hotel address or contact',()=>{
  const locality=ARCHIVE_LOCALITIES.find(item=>item.id==='chur');
  const doc={documentId:'chur-guide-2023',sourceId:'chur-guide-2023',localityId:'chur',sourceFamily:'current_tourism_catalogues',title:'Chur_Summer_Guide_2023',url:'https://example.org/chur-guide.pdf',publishedAt:'2023-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};

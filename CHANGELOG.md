@@ -1,3 +1,7 @@
+## 2026-12-03 — contact coverage audit on every collector cycle
+
+The five-minute archive collector now audits all saved property cards against their linked captured source text before each collection cycle. Potential omissions (published phone, email, explicitly labelled postal/contact address, or named contact near a matching listing) are recorded in the Actions step summary and surfaced as workflow warnings. The audit is evidence-only and does not invent contact data or treat global page-footer contacts as listing contacts. Regression tests cover both positive detection and footer false-positive rejection.
+
 ## 2026-12-03 — P132.42 — retain historical catalogue host contacts and postal addresses
 
 ### Change record
