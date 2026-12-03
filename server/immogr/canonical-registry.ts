@@ -23,9 +23,9 @@ function normalizedUnitType(p: Partial<CanonicalProperty>): 'apartment'|'house'|
  const current=String(p.unitType||'').toLowerCase();
  if(current==='apartment'||current==='house'||current==='chalet')return current;
  const text=[p.displayName,p.address,p.description,...(p.aliases||[]),...(p.evidence||[]).map(e=>[e.title,e.entry,e.quote].join(' '))].join(' ');
- if(/\\bchalet\\b/i.test(text))return 'chalet';
- if(/\\b(wohnung|apartment|appartement|flat|maisonette|studio|ferienwohnung)\\b/i.test(text))return 'apartment';
- if(/\\b(wohnhaus|einfamilienhaus|mehrfamilienhaus|haus|walserhaus|maiensaess|maiensäss|ferienhaus|gaestehaus|gästehaus|guesthouse)\\b/i.test(text))return 'house';
+ if(/\bchalet\b/i.test(text))return 'chalet';
+ if(/\b(wohnung|apartment|appartement|flat|maisonette|studio|ferienwohnung)\b/i.test(text))return 'apartment';
+ if(/\b(wohnhaus|einfamilienhaus|mehrfamilienhaus|haus|walserhaus|maiensaess|maiensäss|ferienhaus|gaestehaus|gästehaus|guesthouse)\b/i.test(text))return 'house';
  return 'unknown';
 }
 export function isResidentialUnit(p: Partial<CanonicalProperty>): boolean {
