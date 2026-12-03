@@ -8,6 +8,7 @@ on:
       - 'server/immogr/archive-collector.ts'
       - 'scripts/immogr-manual-zip-import.py'
       - 'scripts/immogr-extract-manual-zips.py'
+      - 'scripts/immogr-second-pass-enrichment.py'
       - 'data/immogr/archive/manual_uploads/*.zip'
   schedule:
     - cron: '*/10 * * * *'
@@ -55,3 +56,14 @@ jobs:
           IMMOGR_GITHUB_TOKEN: ${{ github.token }}
           IMMOGR_GITHUB_REPOSITORY: ${{ github.repository }}
         run: node --import tsx scripts/immogr-archive-process.mjs
+      - name: Second-pass evidence enrichment with review flags
+        run: |
+          python3 scripts/immogr-second-pass-enrichment.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/immogr/archive
+          if ! git diff --cached --quiet; then
+            git commit -m "ImmoGR: second-pass enrichment marked for confirmation"
+            git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+            git push
+          fi
