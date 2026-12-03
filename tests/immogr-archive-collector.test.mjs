@@ -132,7 +132,7 @@ test('existing KeepAlive callback is wired to archive collection without touchin
  assert.match(routes,/return async \(\) => \{ const result = await runArchiveCollectionCycle\(\)/);
  assert.match(keepAlive,/onScheduledVisit\(\)/);
  assert.match(collector,/message:'\[skip render\] \[skip ci\] ImmoGR archive capture/);
-  assert.match(collector,/ARCHIVE_BATCH_SIZE = 2/);
+  assert.match(collector,/ARCHIVE_BATCH_SIZE = 10/);
  assert.match(collector,/numFound/);assert.match(collector,/startIndex/);assert.match(collector,/next_cursor/);assert.match(collector,/search-continue/);assert.match(collector,/hydra:member/);assert.match(collector,/hydra:next/);assert.match(collector,/json\?\.datasets/);assert.match(collector,/json\?\.records/);assert.match(collector,/api\/explore\/v2\.1/);assert.match(collector,/secondary rate/);assert.match(collector,/GITHUB_RETRY_EXHAUSTED/);assert.match(collector,/ARCHIVE_ROOT_PATH='data\/immogr\/archive\//);
  assert.match(keepAlive,/cadence 3–4 min/);assert.match(keepAlive,/scheduled visit deferred while archive batch is running/);assert.match(keepAlive,/schedule\(nextGapMs\(\)\)/);
  const changed=['server/immogr/archive-collector.ts','server/immogr/index.ts','server/keepAlive.ts'];
@@ -194,7 +194,7 @@ test('archive links normalize HTML entities, remove fragments and infer locality
 test('archive link expansion stays on the approved source host and family',()=>{
  assert.equal(canExpandArchiveSourceFamily('historical_accommodation_catalogues'),true);
  assert.equal(canExpandArchiveSourceFamily('owner_websites'),true);
- assert.equal(canExpandArchiveSourceFamily('rental_portals'),false);
+ assert.equal(canExpandArchiveSourceFamily('rental_portals'),true);
  assert.equal(canExpandArchiveSourceFamily('wikipedia_discovery'),false);
  assert.equal(isSameSiteUrl('https://example.org/archive','https://example.org/file.pdf'),true);
  assert.equal(isSameSiteUrl('https://example.org/archive','https://external.example/file.pdf'),false);
@@ -640,8 +640,8 @@ test('P132.32 unchanged archive documents are not re-parsed and saved cards load
  assert.match(collector,/priorExtraction\?\.parserVersion===PROPERTY_EXTRACTION_PARSER_VERSION/);
  assert.match(collector,/documentExtraction:documentExtractionState/);
  assert.match(collector,/skippedUnchangedDocuments/);
- assert.match(collector,/const ARCHIVE_BATCH_SIZE = 2/);
- assert.match(collector,/const ARCHIVE_BATCH_BUDGET_MS = 150_000/);
+ assert.match(collector,/const ARCHIVE_BATCH_SIZE = 10/);
+ assert.match(collector,/const ARCHIVE_BATCH_BUDGET_MS = 240_000/);
  assert.match(collector,/inventory\.propertyProcessingCursorLocality/);
  assert.match(collector,/leadUrl:'immogr-property-processing-cursor'/);
 });
