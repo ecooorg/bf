@@ -16447,6 +16447,45 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
       "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-baed4fc8091b0dc1",
+      "locality": "says",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Says: VOA [Voice of America] Global English : May 22, 2020 03:00PM-04:00PM EDT",
+      "url": "https://archive.org/details/VOA_Global_English_20200522_190000",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-5bb5014030cf389b",
+      "locality": "says",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Says: Telebasel And SRF 1 Swiss Television Channel Tamara Wernli – TV Superhuman Miroslaw Magola",
+      "url": "https://archive.org/details/TelebaselAndSRF1SwissTelevisionChannelTamaraWernli-TVSuperhumanMiroslawMagola",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-c827d05b649bc3d2",
+      "locality": "says",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Says: VOA [Voice of America] Africa : June 03, 2019 02:00AM-03:00AM EDT",
+      "url": "https://archive.org/details/VOA_Africa_20190603_060000",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -17527,22 +17566,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T08:04:53.328Z",
+      "lastProbedAt": "2026-12-03T09:34:40.381Z",
       "leadsAdded": 33,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "leads_added",
+        "internet_archive": "no_local_matches",
         "openalex": "no_local_matches",
         "public_property_search": "no_results"
       },
-      "lastStatus": "leads_added",
+      "lastStatus": "probed_no_candidates",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:12:42.817Z"
@@ -17559,7 +17598,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T08:04:53.328Z",
+      "lastProbedAt": "2026-12-03T09:34:40.381Z",
       "leadsAdded": 26,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
@@ -17572,9 +17611,9 @@
       },
       "lastStatus": "probed_no_candidates",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:16:18.068Z"
@@ -17591,7 +17630,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T09:32:10.815Z",
+      "lastProbedAt": "2026-12-03T09:34:40.381Z",
       "leadsAdded": 20,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
@@ -17604,9 +17643,9 @@
       },
       "lastStatus": "probed_no_candidates",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:19:21.352Z"
@@ -17623,7 +17662,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T08:04:53.328Z",
+      "lastProbedAt": "2026-12-03T09:34:40.381Z",
       "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
@@ -17636,9 +17675,9 @@
       },
       "lastStatus": "probed_no_candidates",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:22:26.251Z"
@@ -17751,29 +17790,24 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T09:32:10.815Z",
-      "leadsAdded": 40,
+      "lastProbedAt": "2026-12-03T09:34:40.381Z",
+      "leadsAdded": 43,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "leads_added",
-        "openalex": "http_401",
+        "openalex": "no_local_matches",
         "public_property_search": "no_results"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_401"
-        ]
-      ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "IlsxMy4yMzQxNjMsIDE2NzU2NDE2MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XNDMyMTQ1MzMyNCddIg==",
+      "openAlexPages": 1,
       "lastWaybackProbedAt": "2026-12-02T20:39:05.094Z"
     },
     {
@@ -17969,7 +18003,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "lenzerheide",
-  "lastDiscoveryAt": "2026-12-03T09:32:10.815Z",
+  "discoveryCursorLocality": "parpan",
+  "lastDiscoveryAt": "2026-12-03T09:34:40.381Z",
   "propertyProcessingCursorLocality": "malans"
 }
