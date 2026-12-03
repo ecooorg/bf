@@ -16510,19 +16510,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/igis/"
     },
     {
-      "recordId": "src-17dbe00194ec03e3",
-      "sourceId": "src-17dbe00194ec03e3",
-      "locality": "mastrils",
-      "family": "rental_portals",
-      "title": "Zermatt",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/zermatt",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Mastrils | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/mastrils/"
-    },
-    {
       "recordId": "src-931ddd7cc20cc5de",
       "sourceId": "src-931ddd7cc20cc5de",
       "locality": "mastrils",
@@ -16653,7 +16640,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "mastrils",
-  "lastCollectionAt": "2026-12-03T10:21:28.650Z",
+  "lastCollectionAt": "2026-12-03T10:21:34.423Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
