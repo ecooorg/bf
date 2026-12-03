@@ -207,7 +207,7 @@ test('archive links normalize HTML entities, remove fragments and infer locality
 
 test('rental portal detail pages expand before unrelated locality leads are exhausted',()=>{
  const current={recordId:'portal',locality:'parpan',family:'rental_portals',title:'Ferienwohnungen in Parpan',url:'https://chalet.myswitzerland.com/ferienwohnung/parpan/',fullCaptureStatus:'captured_text'};
- const pending={recordId:'other',locality:'parpan',family:'historical_accommodation_catalogues',title:'Historic archive lead',url:'https://example.org/archive.pdf',fullCaptureStatus:'pending'};
+ const pending={recordId:'other',locality:'parpan',family:'historical_accommodation_catalogues',title:'Historical accommodation catalogue for Parpan',url:'https://example.org/archive.pdf',fullCaptureStatus:'pending'};
  assert.equal(mayExpandArchiveQueue([current,pending],current),false);
  assert.equal(shouldExpandArchiveChildren([current,pending],current),true);
  assert.equal(shouldExpandArchiveChildren([current,pending],{...current,family:'historical_accommodation_catalogues'}),false);
