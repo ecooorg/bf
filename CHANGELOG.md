@@ -8,7 +8,8 @@ The screen and Markdown card export now share one English presentation model. Ow
 
 - **CHANGE:** Add shared display projection, archive-to-Markdown exporter, English UI labels, and user-facing field contract; retain technical provenance in archive data.
 - **EXPORT:** Regenerated the 401-card Markdown file from 37 locality archives through the shared presentation contract; temporary staging data was removed.
-- **TEST:** Added regression coverage for owner attribution, contact roles, source links, export exclusions, status semantics and screen/export model parity. Automated test execution is NOT_RUN because this session has no repository runtime or Actions-dispatch capability.
+- **CI:** Extend the ImmoGR self-test workflow to regenerate-and-diff the 401-card export, check the script allowlist, run archive regressions, type-check, and build.
+- **TEST:** Added regression coverage for owner attribution, contact roles, source links, export exclusions, status semantics and screen/export model parity. Automated test execution is NOT_RUN: the connected GitHub interface exposes no workflow-dispatch action, and no run is associated with the commit.
 - **VERSION:** version 133, patch 133.1.
 
 ## 2026-12-03 — follow through rental portal detail links
