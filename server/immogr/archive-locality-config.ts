@@ -65,7 +65,7 @@ export function hasLocalitySignal(localityId: string, value: string): boolean {
   // "Says" is also a common English verb. Treating the bare word as a place-name
   // caused unrelated Internet Archive records to be assigned to the Swiss village.
   if (localityId === 'says') {
-    return /\\bsays\\s+(?:gr|graubunden|grisons|switzerland|schweiz|gemeinde|ortsteil|dorf|bei trimmis)\\b|\\b(?:gemeinde|ortsteil|dorf|village)\\s+says\\b|\\bsays\\s+(?:is a|ist ein)\\s+(?:village|ort|dorf|ortsteil)\\b/.test(normalized);
+    return /\bsays\s+(?:gr|graubunden|grisons|switzerland|schweiz|gemeinde|ortsteil|dorf|bei trimmis)\b|\b(?:gemeinde|ortsteil|dorf|village)\s+says\b|\bsays\s+(?:is a|ist ein)\s+(?:village|ort|dorf|ortsteil)\b/.test(normalized);
   }
   const signals = [profile.id, profile.canonicalName, ...profile.aliases, ...profile.postcodes];
   return signals.some(signal => includesWholePhrase(value, signal));
