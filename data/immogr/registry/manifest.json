@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-03T19:39:01.614Z",
+  "generatedAt": "2026-12-03T19:42:01.250Z",
   "localities": 45,
   "stagedPropertyRecords": 42,
   "legacyCardsRead": 28,
@@ -30,7 +30,7 @@
   ],
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
-  "canonicalResidentialUnits": 545,
+  "canonicalResidentialUnits": 543,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 8,
   "deduplication": "true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings",
   "contactPolicy": "union of unique public contacts, preserving role, source and review status",
@@ -84,7 +84,7 @@
     "thusis": 9,
     "trimmis": 7,
     "trin": 7,
-    "tschiertschen": 47,
+    "tschiertschen": 45,
     "untervaz": 10,
     "valbella": 29,
     "zizers": 20
@@ -143,19 +143,32 @@
       "localityId": "laax",
       "displayName": "Peaks Place",
       "reason": "GWR classifies the building as a hotel; the card identifies the complex, not an independent dwelling."
+    },
+    {
+      "propertyId": "rental-f207e7f2ac6136c212",
+      "localityId": "tschiertschen",
+      "displayName": "Excerpt",
+      "reason": "Document excerpt, not a residential property record; source is a general business-model PDF."
+    },
+    {
+      "propertyId": "backup-7f5f395f7c8f59eae2",
+      "localityId": "tschiertschen",
+      "displayName": "Excerpt",
+      "reason": "Document excerpt, not a residential property record; source is a general business-model PDF."
     }
   ],
-  "remediationExclusionCount": 4,
+  "remediationExclusionCount": 6,
   "fieldRemediation": {
     "addressPrefixesNormalized": 40,
     "priceValuesRemovedFromAddress": 2,
     "buildingAreaValuesClearedAsNonDwellingArea": 25,
     "sourceBackedFieldMismatchesCorrected": 8,
-    "exactCardFieldMatchGroups": 16,
-    "exactCardFieldMatchRecords": 32,
+    "exactCardFieldMatchGroups": 15,
+    "exactCardFieldMatchRecords": 30,
     "duplicateGroupsClaimedByPriorAudit": 18,
     "duplicateGroupsMerged": 0,
-    "duplicateMergeReason": "No qualifying unique listing-detail URL, GWR dwelling EWID, or address plus explicit unit identifier was established for the field-matched groups."
+    "duplicateMergeReason": "The pre-remediation 16 field-match groups included one pair of non-property document excerpts, now excluded. The remaining 15 groups lack a qualifying unique listing-detail URL, GWR dwelling EWID, or address plus explicit unit identifier; no groups were merged.",
+    "nonPropertyDocumentExcerptRecordsExcluded": 2
   },
   "contactAudit": {
     "auditedAt": "2026-12-03T19:39:01.614Z",
