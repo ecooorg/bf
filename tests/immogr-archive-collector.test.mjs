@@ -1136,7 +1136,8 @@ test('P133.1 screen and Markdown exports share one display model and never infer
  assert.equal(model.address,'Examplegasse 4');
  assert.ok(model.otherParties.some(item=>item.name==='Tourism Office'&&item.role==='tourism office'));
  assert.ok(model.otherParties.some(item=>item.name==='Unverified owner label'));
- assert.equal(model.otherParties.find(item=>item.name==='Confirmed Landlord').postalAddress,'Bahnhofstrasse 2');
+ assert.deepEqual(model.ownerPostalAddresses,[{name:'Confirmed Landlord',address:'Bahnhofstrasse 2'}]);
+ assert.equal(model.otherParties.find(item=>item.name==='Unverified owner label').role,'unverified owner / landlord');
  assert.equal(model.contacts[0].directness,'intermediary');
  assert.equal(model.price,'CHF 1,800 / month');
  assert.equal(model.marketingStatus,'Not assessed in the available source set');
@@ -1145,6 +1146,7 @@ test('P133.1 screen and Markdown exports share one display model and never infer
  const markdown=renderPropertyCardsMarkdown([card]);
  assert.match(markdown,/Owner \/ landlord:\*\* Confirmed Landlord/);
  assert.match(markdown,/host@example.org/);
+ assert.match(markdown,/Owner \/ landlord postal address:\*\* Confirmed Landlord: Bahnhofstrasse 2/);
  assert.doesNotMatch(markdown,/internal-property-1|Property ID|Aliases|Map reference|sha256/i);
 });
 
