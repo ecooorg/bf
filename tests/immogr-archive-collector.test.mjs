@@ -710,3 +710,35 @@ test('rental portal listing text becomes a locality-scoped property candidate',(
  assert.equal(candidates.length,1);
  assert.equal(isValidCurrentTourismPropertyRecord({...candidates[0],extraction:{...(candidates[0].extraction||{}),method:'scheduled_archive_catalogue_parser'}},'bonaduz'),true);
 });
+
+
+test('locality archive reads current GitHub files instead of relying on stale Render checkout',async()=>{
+ const {readLocalityArchive}=await import('../server/immogr/locality-archive.ts');
+ const previousFetch=global.fetch;
+ const previousToken=process.env.IMMOGR_GITHUB_TOKEN;
+ const previousRepo=process.env.IMMOGR_GITHUB_REPOSITORY;
+ process.env.IMMOGR_GITHUB_TOKEN='unit-test-token';
+ process.env.IMMOGR_GITHUB_REPOSITORY='ecooorg/bf';
+ const property={propertyId:'remote-card-1',localityId:'chur',displayName:'Remote archive card',unitType:'apartment',evidence:[]};
+ const files=new Map([
+  ['manifest.json',JSON.stringify({schemaVersion:1,localityId:'chur',totals:{propertyRecords:1}})],
+  ['source-registry.json',JSON.stringify({sources:[]})],
+  ['documents.jsonl',''],
+  ['properties.jsonl',JSON.stringify(property)]
+ ]);
+ global.fetch=async(input,init)=>{
+  assert.match(String(input),/api\\.github\\.com\\/repos\\/ecooorg\\/bf\\/contents\\/data\\/immogr\\/archive\\/chur\\//);
+  assert.equal(init.headers.Authorization,'Bearer unit-test-token');
+  const file=String(input).split('/').pop().split('?')[0];
+  return new Response(files.get(file)||'',{status:200,headers:{'content-type':'application/vnd.github.raw; charset=utf-8'}});
+ };
+ try{
+  const archive=await readLocalityArchive('chur');
+  assert.equal(archive.properties.length,1);
+  assert.equal(archive.properties[0].displayName,'Remote archive card');
+ }finally{
+  global.fetch=previousFetch;
+  if(previousToken===undefined)delete process.env.IMMOGR_GITHUB_TOKEN;else process.env.IMMOGR_GITHUB_TOKEN=previousToken;
+  if(previousRepo===undefined)delete process.env.IMMOGR_GITHUB_REPOSITORY;else process.env.IMMOGR_GITHUB_REPOSITORY=previousRepo;
+ }
+});
