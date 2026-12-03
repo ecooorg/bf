@@ -14776,11 +14776,17 @@
       "title": "Wohnung mieten in Grüsch - RealAdvisor",
       "url": "https://realadvisor.ch/de/mieten/gemeinde-grusch/wohnung",
       "period": "Current rental/accommodation listing result for grusch; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Gr%C3%BCsch%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-366acf1972457ae4",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:18:59.656Z",
+      "finalUrl": "https://realadvisor.ch/de/mieten/gemeinde-grusch/wohnung",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:18:59.656Z"
     },
     {
       "recordId": "src-909381424d66a0e8",
@@ -14847,8 +14853,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "flasch",
-  "lastCollectionAt": "2026-12-03T07:18:55.137Z",
+  "collectionCursorLocality": "grusch",
+  "lastCollectionAt": "2026-12-03T07:18:59.656Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
