@@ -356,6 +356,13 @@ test('archive admission rejects known noise and requires whole-phrase locality s
  assert.equal(isRelevantArchiveLead({locality:locality.id,title:'Accommodation '+locality.canonicalName,url:'https://example.org/'+locality.id}),true);
 });
 
+test('Says locality evidence rejects the ordinary English verb and requires Swiss geographic context',()=>{
+ assert.equal(hasLocalitySignal('says','The report says that Switzerland should invest more.'),false);
+ assert.equal(hasLocalitySignal('says','Says GR, Graubünden, Switzerland'),true);
+ assert.equal(hasLocalitySignal('says','Says, Gemeinde Trimmis'),true);
+ assert.equal(hasLocalitySignal('says','The CIA report says Switzerland was discussed.'),false);
+});
+
 test('collector drains the current queue before admitting another batch',()=>{
  const locality=ARCHIVE_LOCALITIES[0];
  const current={recordId:'current',locality:locality.id,title:'Current archive source',url:'https://example.org/current',fullCaptureStatus:'captured'};
