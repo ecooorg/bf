@@ -263,6 +263,18 @@
       "lastCheckedAt": "2026-12-03T11:57:44.729Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9ff86b720ec9a7e2",
+      "localityId": "laax",
+      "name": "Disentis",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/disentis",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:57:50.483Z",
+      "lastCheckedAt": "2026-12-03T11:57:50.483Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
