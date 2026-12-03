@@ -37,3 +37,12 @@ Price, price period, rooms, bedrooms, area, capacity, current availability, long
 
 ## 9. Safety
 Use lawful public sources only. Respect robots, access controls, authentication, paywalls, CAPTCHA, rate limits, and technical restrictions. Do not collect sensitive personal data. Do not send messages, calls, enquiries, or automated outreach.
+
+
+## 10. User-facing property card contract
+
+The application card and Markdown property-card export MUST use the same canonical display model (src/immogr/property-display-model.ts). Keep a stable section order: locality and title; property address and characteristics; owner/landlord; other parties; public contact details; price/rate; rental history; bounded marketing status; last-checked date; and source links.
+
+An owner or landlord may be shown in that field only when the role is explicitly owner, property owner, landlord or lessor and the role evidence confidence is high/confirmed/verified. Names with host, manager, agency, platform, tourism-office, or unclear roles belong under other parties. An unverified owner label is not promoted to confirmed ownership. A person's postal/contact address is separate from the property's physical address.
+
+Only user-facing facts and source links belong in the card export. Keep property IDs, aliases, raw role objects, map references, source/document IDs, parser versions, extraction metadata, confidence internals, checksums and deduplication keys in the underlying archive. Do not delete those fields from canonical records. Missing values are labelled as not recorded or not established; never fill them by inference.
