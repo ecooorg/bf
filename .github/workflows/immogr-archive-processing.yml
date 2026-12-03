@@ -6,6 +6,8 @@ on:
     paths:
       - 'scripts/immogr-archive-process.mjs'
       - 'server/immogr/archive-collector.ts'
+      - 'scripts/immogr-manual-zip-import.py'
+      - 'data/immogr/archive/manual_uploads/*.zip'
   schedule:
     - cron: '*/10 * * * *'
 
@@ -31,6 +33,17 @@ jobs:
           cache-dependency-path: package-lock.json
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
+      - name: Unpack and ingest uploaded ImmoGR ZIP archives
+        run: |
+          python3 scripts/immogr-manual-zip-import.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/immogr/archive
+          if ! git diff --cached --quiet; then
+            git commit -m "ImmoGR: unpack and index supplied archives"
+            git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+            git push
+          fi
       - name: Reprocess captured evidence across all 45 localities
         env:
           IMMOGR_GITHUB_TOKEN: ${{ github.token }}
