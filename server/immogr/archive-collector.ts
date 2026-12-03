@@ -916,7 +916,7 @@ export function selectPropertyProcessingLocalities<T extends {id:string}>(locali
 }
 function reliableAreaSqmFromQuote(value:string):number|null {
   const quote=String(value||'');
-  const matches=[...quote.matchAll(/\\b(\\d{1,4}(?:[.,]\\d+)?)\\s*(?:m²|m2|qm)(?=\\s|[;,.)]|$)/giu)];
+  const matches=[...quote.matchAll(/\b(\d{1,4}(?:[.,]\d+)?)\s*(?:m²|m2|qm)(?=\s|[;,.)]|$)/giu)];
   for(const match of matches){
     const index=Number(match.index||0);
     const before=quote.slice(Math.max(0,index-28),index);
@@ -967,7 +967,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       const street=streetMatches.find((match:any)=>! /^(?:CHF|EUR|USD|GBP)\s/i.test(String(match[0]||'')));
       const address=street?.[0]||localPostalMatch?.[0]||'';
       const room=quote.match(/\b\d+(?:[.,]\d+)?\s*(?:zimmer|rooms?)\b/i);
-      const areaLine=contextLines.find((line:string)=>/(?:zimmer|wohnung|penthouse|maisonette|studio|apartment)/i.test(line)&&/\b\d+(?:[.,]\d+)?\s*m²\b/i.test(line));
+      const areaLine=contextLines.find((line:string)=>/(?:zimmer|wohnung|penthouse|maisonette|studio|apartment)/i.test(line)&&reliableAreaSqmFromQuote(line)!=null);
       const areaSqm=areaLine?reliableAreaSqmFromQuote(areaLine):null;
       const detailLine=[...contextLines].reverse().find((line:string)=>/^mehr erfahren über:/i.test(line));
       const detailName=detailLine?detailLine.replace(/^mehr erfahren über:\s*/i,'').trim():'';
