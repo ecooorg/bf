@@ -1,3 +1,15 @@
+## 2026-12-03 — ImmoGR external contact enrichment
+
+### Change record
+
+Begin owner-authorized public-web research to identify property-linked hosts, landlords, managers, agencies, brokers and booking/tourism intermediaries for existing canonical cards. Preserve contact role, directness, source URL and confirmation status; an intermediary is not presumed to be the owner.
+
+### Technical record
+
+- **DATA:** 547 canonical units; 347 cards now contain 974 public contact entries (614 phones, 359 emails, 1 websites); 200 cards remain without a captured contact. 223 cards carry external-source evidence.
+- **SOURCES:** Public listing detail pages, official agency/property websites, regional tourism and booking directories, and public business/telephone directories. Address-only and tourism-office routes are explicitly marked as unverified/routing contacts.
+- **POLICY:** Update AGENTS.md and ImmoGR quality/source standards to authorize manual external contact research while keeping the runtime button and scheduled archive collector archive-only. No outreach or access-control bypass.
+- **VERIFICATION:** JSONL parsed; phone/email field format audit passed. CI and Render deployment verification pending this commit.
 ## 2026-12-03 — P133.3 — ImmoGR data quality remediation
 
 ### Change record

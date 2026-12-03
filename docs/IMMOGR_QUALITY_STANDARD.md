@@ -17,6 +17,27 @@ A search-result snippet or generic locality page alone is insufficient. For cata
 - If attribution is uncertain, label HOST_ONLY, MANAGER, AGENCY, PLATFORM, or CONTACT_ROLE_UNCLEAR.
 - Missing owner/contact never excludes the property.
 
+## 2.1 External contact research (Owner-authorized)
+
+For a dedicated contact-enrichment run, search the public web for every existing canonical card with missing or incomplete contact details. Use exact and variant queries built from the property's display name, aliases, street address, building name, locality and source listing IDs. Search in German, Romansh, Italian, French and English as appropriate.
+
+Required source families:
+- Current and archived listing details on Homegate, ImmoScout24, Newhome, Comparis, Flatfox, Lookmove, RealAdvisor and other locally relevant portals.
+- Official websites and contact/imprint pages of property managers, Hausverwaltungen, letting agencies, brokers and rental operators.
+- Regional and municipal tourism/accommodation directories, official booking pages and property-specific host websites.
+- Public business directories and telephone directories where the business/person is listed at the exact property address.
+- Public company-register and professional pages only when they establish a defensible link to a named listing contact or an address-associated candidate.
+
+For every captured contact, preserve the underlying page URL/title and retrieval date. Separate:
+- `property_linked`: the source explicitly names the property/listing and contact.
+- `building_or_address_candidate`: the contact is published at the same address or in the same building but no management/letting mandate is proven.
+- `regional_routing_contact`: tourism office or destination desk that can route an enquiry but is not the property manager.
+- `historical_contact`: a dated public contact whose current status needs confirmation.
+
+Use role/directness values that distinguish `owner_landlord`, `host`, `property_manager`, `agency`, `tourism_office`, and `public_contact_role_unverified`. An advertiser or host is not automatically an owner. Address matches alone do not prove a management mandate. Keep plausible candidates with medium confidence and `requires_confirmation`; do not discard them merely because they are not proven owners. Do not copy full listing descriptions or unrelated personal data.
+
+Search-result snippets are discovery leads only. Open the actual detail page or official directory record before extracting a phone/email/name. If the portal masks a phone or requires a form, record the named contact and the public portal contact route without attempting to bypass the mask or submit a form. Respect robots, paywalls, CAPTCHA, rate limits and access controls. No calls, messages or automated outreach.
+
 ## 3. Historical evidence and time
 Record publication date separately from rental date. Record exact rental year/date or bounded interval when supported. A brochure published in 2015 proves publication in 2015; it does not by itself prove the property was rented throughout 2015 unless the entry establishes the offer period. Label pre-period evidence separately.
 
