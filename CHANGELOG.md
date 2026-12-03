@@ -9,7 +9,7 @@ Import 96 additional residential rental candidates from two owner-supplied files
 - **BACKUP:** Preserve the pre-import 453-record canonical registry at `data/immogr/backups/properties-2026-12-03-pre-import.jsonl` before changing the live registry.
 - **DATA:** Archive both original input files; add 96 `needs_review` residential candidates; retain same-address candidates separately and flag identity review; refresh the canonical export and registry manifest.
 - **VERSION:** version 133, patch 133.2; root lockfile metadata synchronized.
-- **VERIFICATION:** JSONL parse, record-ID uniqueness, locality membership, source provenance, export count and backup byte/record preservation checked in the import operation; CI/build and live UI checks remain NOT_RUN until the resulting commit is verified.
+- **VERIFICATION:** JSONL parse, 549 unique record IDs, 45-locality target membership, source provenance, 549-card export count and byte-identical 453-record backup verified. **CI:** GREEN, Core CI run 1822. **RENDER:** build succeeded and deployment `dep-dc8rtus84ncc73al8g8g` is LIVE on `main`. **UI SMOKE:** NOT_RUN.
 
 ## 2026-12-03 — P133.1 — standardize ImmoGR property cards
 
