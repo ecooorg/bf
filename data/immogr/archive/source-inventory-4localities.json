@@ -17298,19 +17298,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/pratval/"
     },
     {
-      "recordId": "src-722dab2e68470613",
-      "sourceId": "src-722dab2e68470613",
-      "locality": "pratval",
-      "family": "rental_portals",
-      "title": "Basel Region",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/basel-region",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Pratval | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/pratval/"
-    },
-    {
       "recordId": "src-e32c897c336f39f3",
       "sourceId": "src-e32c897c336f39f3",
       "locality": "pratval",
@@ -17350,7 +17337,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "pratval",
-  "lastCollectionAt": "2026-12-03T12:22:58.468Z",
+  "lastCollectionAt": "2026-12-03T12:23:16.207Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
