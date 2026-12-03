@@ -155,6 +155,18 @@
       "lastCheckedAt": "2026-12-02T21:44:54.544Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c19838fb82b9d33b",
+      "localityId": "maladers",
+      "name": "Ferienwohnungen in Maladers | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/maladers/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:49:27.231Z",
+      "lastCheckedAt": "2026-12-03T07:49:27.231Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
