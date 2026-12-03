@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-03T06:59:09.289Z",
+  "updatedAt": "2026-12-03T07:03:09.931Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -121,7 +121,7 @@
       "label": "SwissCollections bibliographic catalogue discovery",
       "priority": 2,
       "status": "not_started",
-      "sourceCount": 4,
+      "sourceCount": 6,
       "documentCount": 4
     },
     {
@@ -230,7 +230,7 @@
     }
   ],
   "totals": {
-    "sources": 5,
+    "sources": 7,
     "documents": 5,
     "pages": 0,
     "entries": 0,
@@ -274,45 +274,45 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-03T06:59:09.289Z",
+    "lastProcessedAt": "2026-12-03T07:03:09.931Z",
     "documentsScanned": 5,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
-    "removedJunkDocuments": 2,
+    "removedJunkDocuments": 0,
     "manualDocuments": 0,
     "reviewRequired": 0,
     "documentExtraction": {
       "doc-234b3513c4c5175e": {
-        "parserVersion": 7,
+        "parserVersion": 8,
         "textSha256": "7c531513675d87d66ab735b55164ad22a74d127cdb32989cb6fa6906aff4d20a",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T06:59:09.289Z"
+        "processedAt": "2026-12-03T07:03:09.931Z"
       },
       "doc-3b626a070363b870": {
-        "parserVersion": 7,
+        "parserVersion": 8,
         "textSha256": "94db8fca20551133dd9b84bfc55fa31cf734d51263974803b657e0c86abd0583",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T06:59:09.289Z"
+        "processedAt": "2026-12-03T07:03:09.931Z"
       },
       "doc-e0c267bb6e8304ad": {
-        "parserVersion": 7,
+        "parserVersion": 8,
         "textSha256": "94db8fca20551133dd9b84bfc55fa31cf734d51263974803b657e0c86abd0583",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T06:59:09.289Z"
+        "processedAt": "2026-12-03T07:03:09.931Z"
       },
       "doc-ad33e5670252eb95": {
-        "parserVersion": 7,
+        "parserVersion": 8,
         "textSha256": "94db8fca20551133dd9b84bfc55fa31cf734d51263974803b657e0c86abd0583",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T06:59:09.289Z"
+        "processedAt": "2026-12-03T07:03:09.931Z"
       },
       "doc-bf18d9f95df04b88": {
-        "parserVersion": 7,
+        "parserVersion": 8,
         "textSha256": "94db8fca20551133dd9b84bfc55fa31cf734d51263974803b657e0c86abd0583",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T06:59:09.289Z"
+        "processedAt": "2026-12-03T07:03:09.931Z"
       }
     }
   },

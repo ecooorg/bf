@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-03T06:59:09.289Z",
+  "updatedAt": "2026-12-03T07:03:09.931Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -274,7 +274,7 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-03T06:59:09.289Z",
+    "lastProcessedAt": "2026-12-03T07:03:09.931Z",
     "documentsScanned": 5,
     "extractedCandidates": 0,
     "newCards": 0,
@@ -285,34 +285,34 @@
     "reviewRequired": 0,
     "documentExtraction": {
       "doc-4cf16e76add82b3b": {
-        "parserVersion": 7,
+        "parserVersion": 8,
         "textSha256": "2db2a343e204642e724465ee9b2b2fa006962ce0edbbe277f88195e029f3b951",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T06:59:09.289Z"
+        "processedAt": "2026-12-03T07:03:09.931Z"
       },
       "doc-3db85f917904f451": {
-        "parserVersion": 7,
+        "parserVersion": 8,
         "textSha256": "5828f72262f60d355c541c49e680a34d8b077ec0bdf04244f1d60d50e98128de",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T06:59:09.289Z"
+        "processedAt": "2026-12-03T07:03:09.931Z"
       },
       "doc-36534ca526da1881": {
-        "parserVersion": 7,
+        "parserVersion": 8,
         "textSha256": "2db2a343e204642e724465ee9b2b2fa006962ce0edbbe277f88195e029f3b951",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T06:59:09.289Z"
+        "processedAt": "2026-12-03T07:03:09.931Z"
       },
       "doc-183ffa7a59de7d73": {
-        "parserVersion": 7,
+        "parserVersion": 8,
         "textSha256": "5828f72262f60d355c541c49e680a34d8b077ec0bdf04244f1d60d50e98128de",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T06:59:09.289Z"
+        "processedAt": "2026-12-03T07:03:09.931Z"
       },
       "doc-63188d78629e8918": {
-        "parserVersion": 7,
+        "parserVersion": 8,
         "textSha256": "d792f73d0237900dc3bee7662cf7552907370ef05a5d42dbe64a8ff49428c78b",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T06:59:09.289Z"
+        "processedAt": "2026-12-03T07:03:09.931Z"
       }
     }
   },
