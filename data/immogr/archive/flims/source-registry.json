@@ -143,6 +143,18 @@
       "lastCheckedAt": "2026-12-03T11:53:25.380Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-91e23ee66d432371",
+      "localityId": "flims",
+      "name": "Sörenberg",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/soerenberg",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:53:31.551Z",
+      "lastCheckedAt": "2026-12-03T11:53:31.551Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
