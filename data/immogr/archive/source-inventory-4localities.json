@@ -15713,17 +15713,20 @@
       "title": "Ferienwohnungen in Maienfeld | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/maienfeld/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "pending",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
       "sourceType": "public_property_portal_seed",
       "sourceId": "src-d717cbd0b65b1eec",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-03T07:57:27.446Z",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T11:58:42.085Z",
       "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/maienfeld/",
       "captureReason": null,
-      "capturedAt": "2026-12-03T07:57:27.446Z"
+      "capturedAt": "2026-12-03T07:57:27.446Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-d861a8fa3d92f039",
@@ -17151,8 +17154,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "lenzerheide",
-  "lastCollectionAt": "2026-12-03T11:58:13.843Z",
+  "collectionCursorLocality": "maienfeld",
+  "lastCollectionAt": "2026-12-03T11:58:42.085Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
