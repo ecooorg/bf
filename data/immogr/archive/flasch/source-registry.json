@@ -107,6 +107,18 @@
       "lastCheckedAt": "2026-12-02T22:25:33.342Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1d92dfa9d1bf986f",
+      "localityId": "flasch",
+      "name": "Wohnung mieten in Fläsch (7306) - 9 Angebote - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7306-flasch/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T08:05:28.046Z",
+      "lastCheckedAt": "2026-12-03T08:05:28.046Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
