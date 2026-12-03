@@ -666,15 +666,16 @@
       "title": "Swiss National Library e-newspaperarchives.ch — Tschiertschen full-text search",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Tschiertschen",
       "period": "1692–present",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Copyright varies by newspaper; capture bibliographic metadata and links only unless a specific item licence permits more.",
       "metadataCapturedAt": "2026-12-01T17:42:41.324Z",
       "captureReason": "Public research portal/local-history metadata indexed; result enumeration and rights review pending.",
       "attempts": 1,
       "lastAttemptAt": "2026-12-01T21:47:35.646Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "src-de99d64ba7999402",
@@ -792,14 +793,15 @@
       "title": "Swiss newspaper archive search: Praden",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Praden",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "seedType": "discovery_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-01T21:33:20.189Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "seed-passugg-swiss_newspapers_discovery",
@@ -809,14 +811,15 @@
       "title": "Swiss newspaper archive search: Passugg",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Passugg",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "seedType": "discovery_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-01T21:33:24.794Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "seed-chur-swiss_newspapers_discovery",
@@ -826,14 +829,15 @@
       "title": "Swiss newspaper archive search: Chur",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Chur",
       "period": "Discovery query; capture bibliographic metadata and public excerpts, respect source rights and access limits.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "Metadata and limited research extracts only; no bulk originals without explicit open licence.",
       "seedType": "discovery_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-01T21:38:24.520Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "src-13b85ab2843c8e35",
@@ -9860,15 +9864,16 @@
       "title": "Swiss newspaper archive search: Araschgen",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Araschgen",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:05:29.906Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-bonaduz",
@@ -9877,15 +9882,16 @@
       "title": "Swiss newspaper archive search: Bonaduz",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Bonaduz",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:53:50.657Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-churwalden",
@@ -9894,15 +9900,16 @@
       "title": "Swiss newspaper archive search: Churwalden",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Churwalden",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:53:55.661Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-domat-ems",
@@ -9911,15 +9918,16 @@
       "title": "Swiss newspaper archive search: Domat/Ems",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Domat%2FEms",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:54:00.160Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-felsberg",
@@ -9928,15 +9936,16 @@
       "title": "Swiss newspaper archive search: Felsberg",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Felsberg",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:54:04.765Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-haldenstein",
@@ -9945,15 +9954,16 @@
       "title": "Swiss newspaper archive search: Haldenstein",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Haldenstein",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:38:40.797Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-igis",
@@ -9962,15 +9972,16 @@
       "title": "Swiss newspaper archive search: Igis",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Igis",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:38:45.507Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-landquart",
@@ -9979,15 +9990,16 @@
       "title": "Swiss newspaper archive search: Landquart",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Landquart",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:54:19.562Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-maladers",
@@ -9996,15 +10008,16 @@
       "title": "Swiss newspaper archive search: Maladers",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Maladers",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:38:55.398Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-malix",
@@ -10013,15 +10026,16 @@
       "title": "Swiss newspaper archive search: Malix",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Malix",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:38:59.698Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-reichenau",
@@ -10030,15 +10044,16 @@
       "title": "Swiss newspaper archive search: Reichenau",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Reichenau",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:39:04.001Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-rhazuns",
@@ -10047,15 +10062,16 @@
       "title": "Swiss newspaper archive search: Rhäzüns",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Rh%C3%A4z%C3%BCns",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:57:14.060Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-tamins",
@@ -10064,15 +10080,16 @@
       "title": "Swiss newspaper archive search: Tamins",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Tamins",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:57:18.964Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-trimmis",
@@ -10081,15 +10098,16 @@
       "title": "Swiss newspaper archive search: Trimmis",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Trimmis",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:57:23.972Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-trin",
@@ -10098,15 +10116,16 @@
       "title": "Swiss newspaper archive search: Trin",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Trin",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:57:28.358Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-trin-digg",
@@ -10115,15 +10134,16 @@
       "title": "Swiss newspaper archive search: Trin Digg",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Trin%20Digg",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:41:55.000Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-trin-mulin",
@@ -10132,15 +10152,16 @@
       "title": "Swiss newspaper archive search: Trin Mulin",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Trin%20Mulin",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:41:59.200Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-untervaz",
@@ -10149,15 +10170,16 @@
       "title": "Swiss newspaper archive search: Untervaz",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Untervaz",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T17:04:16.467Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-zizers",
@@ -10166,15 +10188,16 @@
       "title": "Swiss newspaper archive search: Zizers",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Zizers",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T17:04:20.466Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-cazis",
@@ -10183,15 +10206,16 @@
       "title": "Swiss newspaper archive search: Cazis",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Cazis",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T17:04:25.161Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-domleschg",
@@ -10200,15 +10224,16 @@
       "title": "Swiss newspaper archive search: Domleschg",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Domleschg",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T17:04:29.759Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-flasch",
@@ -10217,15 +10242,16 @@
       "title": "Swiss newspaper archive search: Fläsch",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Fl%C3%A4sch",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T17:04:33.860Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-flims",
@@ -10234,15 +10260,16 @@
       "title": "Swiss newspaper archive search: Flims",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Flims",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T17:04:38.259Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-grusch",
@@ -10251,15 +10278,16 @@
       "title": "Swiss newspaper archive search: Grüsch",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Gr%C3%BCsch",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T17:04:42.358Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-jenins",
@@ -10268,15 +10296,16 @@
       "title": "Swiss newspaper archive search: Jenins",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Jenins",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T17:07:57.363Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-laax",
@@ -10285,15 +10314,16 @@
       "title": "Swiss newspaper archive search: Laax",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Laax",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T17:08:01.566Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-lenzerheide",
@@ -10302,15 +10332,16 @@
       "title": "Swiss newspaper archive search: Lenzerheide",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Lenzerheide",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:45:52.301Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-maienfeld",
@@ -10319,15 +10350,16 @@
       "title": "Swiss newspaper archive search: Maienfeld",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Maienfeld",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T17:08:10.470Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-malans",
@@ -10336,15 +10368,16 @@
       "title": "Swiss newspaper archive search: Malans",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Malans",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T17:08:14.758Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-mastrils",
@@ -10353,15 +10386,16 @@
       "title": "Swiss newspaper archive search: Mastrils",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Mastrils",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:49:05.401Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-parpan",
@@ -10370,15 +10404,16 @@
       "title": "Swiss newspaper archive search: Parpan",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Parpan",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:49:10.006Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-pratval",
@@ -10387,15 +10422,16 @@
       "title": "Swiss newspaper archive search: Pratval",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Pratval",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:49:14.508Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-rodels",
@@ -10404,15 +10440,16 @@
       "title": "Swiss newspaper archive search: Rodels",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Rodels",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:49:20.009Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-rothenbrunnen",
@@ -10421,15 +10458,16 @@
       "title": "Swiss newspaper archive search: Rothenbrunnen",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Rothenbrunnen",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:49:40.811Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-says",
@@ -10438,15 +10476,16 @@
       "title": "Swiss newspaper archive search: Says",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Says",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:49:49.002Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-scharans",
@@ -10455,15 +10494,16 @@
       "title": "Swiss newspaper archive search: Scharans",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Scharans",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T17:08:24.863Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-sils-im-domleschg",
@@ -10472,15 +10512,16 @@
       "title": "Swiss newspaper archive search: Sils im Domleschg",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Sils%20im%20Domleschg",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T17:08:29.272Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-st-peter",
@@ -10489,15 +10530,16 @@
       "title": "Swiss newspaper archive search: St. Peter",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=St.%20Peter",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:52:02.145Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-summaprada",
@@ -10506,15 +10548,16 @@
       "title": "Swiss newspaper archive search: Summaprada",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Summaprada",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:52:07.540Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-thusis",
@@ -10523,15 +10566,16 @@
       "title": "Swiss newspaper archive search: Thusis",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Thusis",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T17:11:46.963Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "swiss-press-valbella",
@@ -10540,15 +10584,16 @@
       "title": "Swiss newspaper archive search: Valbella",
       "url": "https://www.e-newspaperarchives.ch/?l=de&q=Valbella",
       "period": "Public historical newspaper discovery query; retain bibliographic metadata and permitted public excerpts only.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "search_query_not_a_download",
+      "fullCaptureStatus": "metadata_only",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.e-newspaperarchives.ch/",
       "sourceType": "public_archive_search_query",
       "attempts": 1,
       "lastAttemptAt": "2026-12-02T16:52:21.135Z",
       "lastError": "SOURCE_HTTP_403",
-      "failureClass": "access_restricted_or_not_found"
+      "failureClass": "access_restricted_or_not_found",
+      "manualReviewReason": "CATALOGUE_SEARCH_QUERY_NOT_A_DOWNLOAD: use article-level search to discover individual ?a=d&d=... permalinks"
     },
     {
       "recordId": "src-8f8727f0692f51a3",
@@ -18087,5 +18132,25 @@
   ],
   "discoveryCursorLocality": "reichenau",
   "lastDiscoveryAt": "2026-12-03T10:23:30.571Z",
-  "propertyProcessingCursorLocality": "malans"
+  "propertyProcessingCursorLocality": "malans",
+  "newspaperDiscoveryPolicy": {
+    "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
+    "acceptedUrlPattern": "https://www.e-newspaperarchives.ch/?a=d&d=<article-id>",
+    "queryTerms": [
+      "hotel",
+      "pension",
+      "gasthaus",
+      "kurhaus",
+      "chalet",
+      "wohnhaus",
+      "liegenschaft",
+      "ferienwohnung",
+      "bau",
+      "verkauf",
+      "vermietung",
+      "tourismus"
+    ],
+    "manualRule": "Only an individual article permalink that fails automatic opening/download may enter the manual queue.",
+    "updatedAt": "2026-12-03T10:33:10.729Z"
+  }
 }
