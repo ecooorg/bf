@@ -15555,26 +15555,26 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T22:15:14.797Z",
+      "lastProbedAt": "2026-12-03T07:11:07.430Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_local_matches",
-        "openalex": "http_429"
+        "openalex": "no_local_matches"
       },
-      "lastStatus": "leads_added",
+      "lastStatus": "provider_error",
       "lastErrorProviders": [
         [
-          "openalex",
-          "http_429"
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:45:05.932Z"
@@ -16367,7 +16367,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "untervaz",
-  "lastDiscoveryAt": "2026-12-03T07:06:24.477Z",
+  "discoveryCursorLocality": "zizers",
+  "lastDiscoveryAt": "2026-12-03T07:11:07.430Z",
   "propertyProcessingCursorLocality": "malans"
 }
