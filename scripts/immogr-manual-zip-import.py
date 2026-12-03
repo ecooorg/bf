@@ -70,7 +70,7 @@ def identify_locality(record):
     found = match_text(all_text)
     if found:
         return found
-    digits = re.findall(r"(?<!\\d)(\\d{4})(?!\\d)", all_text)
+    digits = re.findall(r"(?<!\d)(\d{4})(?!\d)", all_text)
     postcode_hits = [lid for lid, meta in TARGETS.items()
                      if any(code in digits for code in meta.get("postcodes", []))]
     return postcode_hits[0] if len(postcode_hits) == 1 else None
