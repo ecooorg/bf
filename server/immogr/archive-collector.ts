@@ -658,7 +658,7 @@ const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
 ]);
 export function isPropertyExtractionSourceFamily(family:string):boolean { return PROPERTY_EXTRACTION_SOURCE_FAMILIES.has(String(family||'')); }
 // Bump to reprocess already-captured text from newly eligible historic source families.
-const PROPERTY_EXTRACTION_PARSER_VERSION = 7;
+const PROPERTY_EXTRACTION_PARSER_VERSION = 8;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
   if(!localities.length)return [];
@@ -678,6 +678,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
   if(!isPropertyExtractionSourceFamily(family))return [];
   if(String(doc.localityId||'')!==locality.id&&!normalizePropertyIdentity(text.slice(0,18000)).includes(normalizePropertyIdentity(locality.name)))return [];
   const documentTitle=String(doc.title||'');
+  if(/budget|steuer|finanz|jahresrechnung|finanzplan|gemeindeversammlung|ortsplan|landkarte|\\bmap\\b|reglement|gesetz/i.test(documentTitle))return [];
   const documentLocalityContext=hasLocalitySignal(locality.id,[doc.title,doc.publisherTitle,doc.url,text.slice(0,2500)].filter(Boolean).join(' '));
   const regionalManual=family==='owner_supplied_public_exports'?/guide|sommer|winter|region|brosch|sales[_ -]?manual/i.test(documentTitle):family==='historical_accommodation_catalogues'?!documentLocalityContext:family==='current_tourism_catalogues'&&(inferLocalityFromText([doc.title,doc.url,text.slice(0,18000)].filter(Boolean).join(' '))!==locality.id||/guide|sommer|winter|regional|directory|unterkunftsverzeichnis|gastgeberverzeichnis/i.test(documentTitle));
   const rows:any[]=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
@@ -745,7 +746,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       if((!explicitUnitTitle&&!selfContainedQuote)||(hotelOrGroupTitle&&!explicitUnitTitle&&!selfContainedQuote)||genericListing)return [];
     }
     if(family==='owner_supplied_public_exports'&&!/ferienwohnung|ferienhaus|unterkunft|gastgeber|apartment|appartement|wohnung|chalet/i.test(quote))return [];
-    if(title.length<2||(!/ferien|unterkunft|vermiet|miet|apartment|wohnung|chalet|holiday|rental|zimmer|haus/i.test(quote)&&!/historical_accommodation_catalogues|current_tourism_catalogues/.test(family)))return [];
+    if(title.length<2||!/ferienwohnung|ferienhaus|unterkunft|gastgeber|vermiet(?:ung|et)|zu vermieten|mietwohnung|mietobjekt|apartment|appartement|wohnung|chalet|holiday|rental|zimmer|wohnhaus|liegenschaft/i.test(quote))return [];
     const dateText=[doc.publishedAt,doc.sourcePeriod,doc.title,quote,text.slice(0,2500)].filter(Boolean).join(' ');
     const years=[...dateText.matchAll(/\b(?:19|20)\d{2}\b/g)].map((item:any)=>Number(item[0])).filter((year:number)=>year>=2006&&year<=2026);
     if(family==='owner_supplied_public_exports'&&!years.length)return [];
@@ -807,15 +808,20 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
 export function reconcileUnitType(existing:string,candidate:string):string { return existing&&existing!=='unknown'?existing:(candidate||existing||'unknown'); }
 
 export function isValidCurrentTourismPropertyRecord(property:any,localityId:string):boolean {
-  if(String(property?.extraction?.sourceFamily||'')!=='current_tourism_catalogues')return true;
+  const sourceFamily=String(property?.extraction?.sourceFamily||'');
+  const generated=String(property?.extraction?.method||'')==='scheduled_archive_catalogue_parser';
+  if(!generated&&sourceFamily!=='current_tourism_catalogues')return true;
   const title=String(property.displayName||'');
   const evidence=Array.isArray(property.evidence)?property.evidence:[];
   const explicitTitle=/ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|chalet|studio|walserhaus/i.test(title);
-  const explicitSelfContained=evidence.some((item:any)=>/self[- ]contained\s+(?:ferienwohnung|apartment|appartement|studio)/i.test(String(item.quote||'')));
-  const generic=/mögliche belegung|zimmer\/wohnung|zum erreichen|kategorien\s+1\s+bis\s+5|musskriterien|info@|^café$|^(?:ferienwohnungen?|ferienhäuser?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus)$/i.test(title);
-  const groupTitle=/hotel|guest\s*house|guesthouse|pension|gasthof|gasthaus|hostel|camping|café|restaurant|bar/i.test(title);
+  const explicitSelfContained=evidence.some((item:any)=>/(?:ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|chalet|studio|walserhaus)\\s+[A-ZÄÖÜ]/i.test(String(item.quote||''))||/self[- ]contained\\s+(?:ferienwohnung|apartment|appartement|studio)/i.test(String(item.quote||'')));
+  const generic=/mögliche belegung|zimmer\\/wohnung|zum erreichen|kategorien\\s+1\\s+bis\\s+5|musskriterien|info@|^café$|^(?:hotels?|ferienwohnungen?|ferienhäuser?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus)$/i.test(title);
+  const groupTitle=/hotel|guest\\s*house|guesthouse|pension|gasthof|gasthaus|hostel|camping|café|restaurant|bar/i.test(title);
   const localityEvidence=evidence.some((item:any)=>hasLocalitySignal(localityId,[item.title,item.url,item.quote].filter(Boolean).join(' ')));
-  return property.unitType!=='room'&&!generic&&(explicitTitle||explicitSelfContained)&&(!groupTitle||explicitTitle||explicitSelfContained)&&localityEvidence;
+  const residentialEvidence=evidence.some((item:any)=>/(?:ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|chalet|studio|walserhaus|mietwohnung|mietobjekt|zu vermieten|vermietung|rental)/i.test(String(item.quote||'')+' '+String(item.title||'')));
+  const addressOrContact=Boolean(property.address)||evidence.some((item:any)=>/(?:\\+41|\\b\\d{4}\\s+[A-ZÄÖÜ]|strasse|straße|str\\.|weg\\s+\\d|gasse|platz)/i.test(String(item.quote||'')));
+  if(generated&&(!localityEvidence||!residentialEvidence||(!explicitTitle&&!explicitSelfContained&&!addressOrContact)))return false;
+  return property.unitType!=='room'&&!generic&&(explicitTitle||explicitSelfContained||generated&&addressOrContact)&&(!groupTitle||explicitTitle||explicitSelfContained)&&localityEvidence;
 }
 
 /** Process already captured locality documents into evidence-linked rental candidates. */
