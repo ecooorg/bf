@@ -103,6 +103,14 @@ export function canonicalizeResidentialProperties(input: CanonicalProperty[]): C
     if (match) Object.assign(match, mergeProperty(match, row));
     else result.push({ ...row, evidence: [...(row.evidence || [])], contacts: [...(row.contacts || [])], roles: [...(row.roles || [])], aliases: [...(row.aliases || [])] });
   }
+  for (let i=0;i<result.length;i++) for (let j=i+1;j<result.length;j++) {
+    const a=result[i], b=result[j], aa=addressKey(a), ab=addressKey(b);
+    if (!aa || aa!==ab || sameUnit(a,b)) continue;
+    const [ar,as,an]=unitFingerprint(a).split('|'), [br,bs,bn]=unitFingerprint(b).split('|');
+    if (ar && br && ar===br && as && bs && as===bs) {
+      for (const row of [a,b]) row.reviewFlags=mergeUnique<string>(row.reviewFlags||[],['possible_duplicate_same_address_and_size'],x=>x);
+    }
+  }
   return result.sort((a,b) => a.localityId.localeCompare(b.localityId) || a.displayName.localeCompare(b.displayName, 'de-CH'));
 }
 function legacyContact(value: string, type: 'email'|'phone', url: string) {
