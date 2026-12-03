@@ -215,6 +215,18 @@
       "lastCheckedAt": "2026-12-03T10:34:47.377Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3622fb20ac43665d",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: Debunking UTF's Common Misconceptions About Anarchism - 2 of 2",
+      "canonicalUrl": "https://archive.org/details/debunking-utfs-common-misconceptions-about-anarchism-2-of-2",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T10:35:01.848Z",
+      "lastCheckedAt": "2026-12-03T10:35:01.848Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
