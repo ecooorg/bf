@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Third-pass ImmoGR contact enrichment v1.2 from property-specific evidence and verified agency contacts."""
+"""Third-pass ImmoGR contact enrichment v1.3 from property-specific evidence and verified agency contacts."""
 from __future__ import annotations
 import json, re, unicodedata
 from pathlib import Path
@@ -41,9 +41,7 @@ AGENCIES = {
     "Blaesi Immobilien AG": {"phone":None,"email":None,"url":None},
     "6193 Immo AG": {"phone":None,"email":None,"url":None},
     "Treuhand Center AG": {"phone":None,"email":None,"url":None},
-    "Hagenbuch Immobilien & Treuhand GmbH": {"phone":None,"email":None,"url":None},
     "BRIC Immobilien AG": {"phone":None,"email":None,"url":None},
-    "Properti AG": {"phone":None,"email":None,"url":None},
     "RE/MAX Immobilien": {"phone":None,"email":None,"url":None},
     "Nocasa Partner AG": {"phone":"+41 81 252 90 62","email":"info@nocasa.ch","url":"https://www.nocasa.ch/kontakt"},
 }
@@ -128,8 +126,10 @@ for target in INDEX.get("targets",[]):
         for _,ev,_ in contexts:
             evidence_sources.append({"url":ev.get("url"),"title":ev.get("title"),"documentId":ev.get("documentId")})
         evidence_sources=[x for x in evidence_sources if x.get("url")]
-        # Fill missing physical address only from a property-specific quote or explicit current listing.
-        if not card.get("address"):
+        # Fill missing or visibly malformed property addresses from an anchored source context.
+        existing_address=str(card.get("address") or "")
+        normalized_existing=clean_address_from_text(existing_address,locality,postcodes) if existing_address else None
+        if not normalized_existing:
             candidate=None; candidate_ev=None
             for context,ev,kind in contexts:
                 candidate=clean_address_from_text(context,locality,postcodes)
@@ -143,7 +143,11 @@ for target in INDEX.get("targets",[]):
                 mark(card,"address",{"url":candidate_ev.get("url") if candidate_ev else None,
                      "title":candidate_ev.get("title") if candidate_ev else None},"medium",
                      "Адрес с номером дома извлечён из контекста карточки; проверить точное соответствие отдельной квартире.")
-                REPORT["cardsWithAddressAdded"]+=1; changed=True
+                if existing_address:
+                    REPORT["cardsAddressCorrected"]=REPORT.get("cardsAddressCorrected",0)+1
+                else:
+                    REPORT["cardsWithAddressAdded"]+=1
+                changed=True
         contacts=card.setdefault("contacts",[])
         def add_contact(kind,value,role,directness,source,confidence="medium"):
             nonlocal_dummy=None
@@ -181,21 +185,42 @@ for target in INDEX.get("targets",[]):
                 REPORT["agencyEmailsAdded"]+=1; changed=True; added=True
             if added:
                 REPORT["agencyCompaniesApplied"][company]=REPORT["agencyCompaniesApplied"].get(company,0)+1
-                card.setdefault("evidence",[])
-                if not any(str(x.get("url") or "")==details["url"] for x in card["evidence"]):
-                    card["evidence"].append({"sourceId":"agency-contact-"+re.sub(r"[^a-z0-9]+","-",company.casefold()).strip("-"),
-                        "documentId":None,"url":details["url"],"title":company+" — official public contact details",
-                        "entry":company+" public contact","quote":"Official public contact details for the listing agency; intermediary only, not proof of property ownership.",
-                        "publishedAt":None,"retrievedAt":NOW,"confidence":"high"})
-                roles=card.setdefault("roles",[])
-                if not any(str(x.get("name","")).casefold()==company.casefold() and x.get("role")=="agency" for x in roles):
-                    roles.append({"name":company,"role":"agency","confidence":"high","sourceUrl":details["url"],
-                                  "note":"Agency named in property listing; intermediary only, not owner/landlord."})
+            card.setdefault("evidence",[])
+            if not any(str(x.get("url") or "")==details["url"] for x in card["evidence"]):
+                card["evidence"].append({"sourceId":"agency-contact-"+re.sub(r"[^a-z0-9]+","-",company.casefold()).strip("-"),
+                    "documentId":None,"url":details["url"],"title":company+" — official public contact details",
+                    "entry":company+" public contact","quote":"Official public contact details for the listing agency; intermediary only, not proof of property ownership.",
+                    "publishedAt":None,"retrievedAt":NOW,"confidence":"high"})
+                changed=True
+            roles=card.setdefault("roles",[])
+            if not any(str(x.get("name","")).casefold()==company.casefold() and x.get("role")=="agency" for x in roles):
+                roles.append({"name":company,"role":"agency","confidence":"high","sourceUrl":details["url"],
+                              "note":"Agency named in property listing; intermediary only, not owner/landlord."})
+                changed=True
         if len(contacts)>before_counts[0] or bool(card.get("address"))!=before_counts[1]:
             REPORT["cardsWithAnyContactAdded"]+=1; changed=True
     if changed:
         pfile.write_text("".join(json.dumps(c,ensure_ascii=False,separators=(",",":"))+"\n" for c in cards),encoding="utf-8")
 
+# Recompute cumulative completeness across the full 401-card set.
+coverage={"cardsWithAddress":0,"cardsMissingAddress":0,"cardsWithPhone":0,"cardsMissingPhone":0,
+          "cardsWithEmail":0,"cardsMissingEmail":0,"cardsWithAnyContact":0,"agencyContactRecords":0,
+          "propertySpecificContactRecords":0}
+for target in INDEX.get("targets",[]):
+    for card in jsonl(ARCHIVE/target["id"]/"properties.jsonl"):
+        coverage["cardsWithAddress"] += int(bool(card.get("address")))
+        coverage["cardsMissingAddress"] += int(not bool(card.get("address")))
+        contacts=card.get("contacts") or []
+        phones=[x for x in contacts if str(x.get("type","")).lower() in ("phone","telephone","mobile")]
+        emails=[x for x in contacts if str(x.get("type","")).lower()=="email"]
+        coverage["cardsWithPhone"] += int(bool(phones))
+        coverage["cardsMissingPhone"] += int(not bool(phones))
+        coverage["cardsWithEmail"] += int(bool(emails))
+        coverage["cardsMissingEmail"] += int(not bool(emails))
+        coverage["cardsWithAnyContact"] += int(bool(phones or emails))
+        coverage["agencyContactRecords"] += sum(1 for x in contacts if x.get("directness")=="listing_agency")
+        coverage["propertySpecificContactRecords"] += sum(1 for x in contacts if x.get("directness")=="property_specific_public_listing")
+REPORT.update(coverage)
 report_path=ARCHIVE/"contact-enrichment-report.json"
-report_path.write_text(json.dumps(REPORT,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+report_path.write_text(json.dumps(REPORT,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
 print(json.dumps(REPORT,ensure_ascii=False))
