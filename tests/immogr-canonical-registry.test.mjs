@@ -99,10 +99,10 @@ test('canonical registry builder writes parseable JSONL with one record per line
   await writeFile(path.join(root, 'data/immogr/archive/chur/properties.jsonl'), [
    JSON.stringify(property('staged', { localityId:'chur', address:'Bahnhofstrasse 1, 7000 Chur' })),
    JSON.stringify(property('staged-2', { localityId:'chur', address:'Bahnhofstrasse 2, 7000 Chur' }))
-  ].join('\\n') + '\\n');
+  ].join('\n') + '\n');
   const secondSummary = await buildCanonicalRegistryFromCheckout(root);
   const secondContent = await readFile(path.join(root, 'data/immogr/registry/properties.jsonl'), 'utf8');
-  const secondRows = secondContent.trim().split(/\\r?\\n/).map(line => JSON.parse(line));
+  const secondRows = secondContent.trim().split(/\r?\n/).map(line => JSON.parse(line));
   assert.equal(secondSummary.legacyCardsRead, 1);
   assert.ok(secondRows.some(row => row.contacts.some(contact => contact.value === 'legacy@example.test')));
   assert.ok(secondRows.some(row => row.propertyId === 'staged-2'));
