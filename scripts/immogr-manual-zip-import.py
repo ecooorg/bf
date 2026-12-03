@@ -163,7 +163,9 @@ def main():
         cards=[json.loads(x) for x in propfile.read_text(encoding="utf-8").splitlines() if x.strip()]
         records=[x for x in rows if x.get("recordType")=="official_gwr_public_register"]
         for card in cards:
-            address=str(card.get("address") or "")
+            address=card.get("address") or ""
+            if isinstance(address, dict):
+                address=" ".join(str(address.get(k) or "") for k in ("street","houseNumber","postcode","locality"))
             if not address: continue
             cn=norm(address)
             candidates=[]
