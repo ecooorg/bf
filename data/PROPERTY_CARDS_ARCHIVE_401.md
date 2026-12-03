@@ -6152,7 +6152,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Geben Sie einfach den Ort ein — host
 - **Public contacts:** phone: +41 (0)76 380 06 58: Public listing contact; legal ownership unverified: public_listing; phone: +41 (0)79 352 69 01: host: direct_host_contact; phone: +41 81 302 32 89: host: direct_host_contact; phone: +41 79 337 72 20: host: direct_host_contact; phone: +41 (0) 79 385 11 74: host: direct_host_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review · требует подтверждение
