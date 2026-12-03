@@ -901,7 +901,7 @@ const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
   'swisscollections_bibliographic_discovery','swiss_newspapers_discovery','common_crawl','local_associations_and_directories','porta_cultura_discovery'
 ]);
 export function isPropertyExtractionSourceFamily(family:string):boolean { return PROPERTY_EXTRACTION_SOURCE_FAMILIES.has(String(family||'')); }
-// Bump to reprocess already-captured text from newly eligible historic source families.
+// Bump to reprocess already-captured text after parser corrections and newly eligible historic source families.
 const PROPERTY_EXTRACTION_PARSER_VERSION = 25;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
