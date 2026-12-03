@@ -1497,3 +1497,1873 @@
 - **Map reference:** None recorded
 - **Updated:** 2026-12-03T11:51:48.250Z
 - **Sources:** Wohnung mieten in Felsberg (7012) - 4 Angebote — https://realadvisor.ch/de/mieten/7012-felsberg/wohnung — 4.5 Zimmer — 7012 Felsberg — Wohnung mieten in Felsberg (7012) - 4 Angebote — 1 Dez. 2026 — 4.5 Zimmer • 120 m² • Maisonette — 7012 Felsberg — Freiliegende Holzbalken — Grosszügiger Balkon — Helle, sonnige Räume — CHF 2&#x27;800 — CHF 280 m² / Jahr — homegate.ch — Maisonette mieten; Wohnung mieten in Felsberg (7012) - 4 Angebote — https://realadvisor.ch/de/mieten/7012-felsberg/wohnung — 4.5 Zimmer · 120 m² — 7012 Felsberg — Wohnung mieten in Felsberg (7012) - 4 Angebote — 1 Dez. 2026 — 4.5 Zimmer • 120 m² • Maisonette — 7012 Felsberg — Freiliegende Holzbalken — Grosszügiger Balkon — Helle, sonnige Räume — CHF 2&#x27;800 — CHF 280 m² / Jahr — homegate.ch — Maisonette mieten
+
+## 1 Zimmer — Wohnung Ausserdorf 1, 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-32d9be308680234615
+- **Type:** apartment
+- **Address:** Ausserdorf 1, 7306 Fläsch
+- **Rooms:** 1
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 1 Zimmer — Wohnung Ausserdorf 1, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — CHF 234 m² / Jahr — 27 Nov. 2026 — Hagenbuch Immobilien & Treuhand GmbH — 1 Zimmer • Wohnung — Ausserdorf 1, 7306 Fläsch — Ruhige zentrale Lage — Dachgeschoss mit Aussicht — Voll möbliert und ausgestattet — CHF 1&#x27;254 — - — newhome.ch — Hagenbuch Immobilien & Treuhand GmbH
+
+## 1 Zimmer — Wohnung mieten Ausserdorf 1, 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-473af521f6e2fbf339
+- **Type:** apartment
+- **Address:** Ausserdorf 1, 7306 Fläsch
+- **Rooms:** 1
+- **Area:** 149 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 1 Zimmer — Wohnung mieten Ausserdorf 1, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Wohnung mieten — Ausserdorf 1, 7306 Fläsch — newhome.ch — mordernes möbliertes Studio — 1 Zimmer • Wohnung — Ruhige zentrale Lage — Dachgeschoss mit Aussicht — Voll möbliert und ausgestattet — CHF 1&#x27;254 — 27 Nov. 2026 — BHP Immobilien AG — 6.5 Zimmer • 149 m² • Wohnung; Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 1 Zimmer · 149 m² — Wohnung mieten Ausserdorf 1, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Wohnung mieten — Ausserdorf 1, 7306 Fläsch — newhome.ch — mordernes möbliertes Studio — 1 Zimmer • Wohnung — Ruhige zentrale Lage — Dachgeschoss mit Aussicht — Voll möbliert und ausgestattet — CHF 1&#x27;254 — 27 Nov. 2026 — BHP Immobilien AG — 6.5 Zimmer • 149 m² • Wohnung
+
+## 1.5 Zimmer — Möblierte Wohnung Ausserdorf 1, 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-c03f33af0f80d4d924
+- **Type:** apartment
+- **Address:** Ausserdorf 1, 7306 Fläsch
+- **Rooms:** 1.5
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 1.5 Zimmer — Möblierte Wohnung Ausserdorf 1, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — CHF 307 m² / Jahr — 27 Nov. 2026 — Hagenbuch Immobilien & Treuhand GmbH — 1.5 Zimmer • Möblierte Wohnung — Ausserdorf 1, 7306 Fläsch — Gemütliche hohe Decken — Ruhige zentrale Lage — Stilvoller Parkettboden — CHF 1&#x27;243 — - — newhome.ch — Hagenbuch Immobilien & Treuhand GmbH
+
+## 1.5 Zimmer — Wohnung mieten Ausserdorf 1, 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-b31f32d1ef5d36143e
+- **Type:** apartment
+- **Address:** Ausserdorf 1, 7306 Fläsch
+- **Rooms:** 1.5
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 1.5 Zimmer — Wohnung mieten Ausserdorf 1, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Möblierte Wohnung mieten — Ausserdorf 1, 7306 Fläsch — newhome.ch — Helle, möblierte 1.5 Zimmer-Wohnung im Dachgeschoss — 1.5 Zimmer • Möblierte Wohnung — Gemütliche hohe Decken — Ruhige zentrale Lage — Stilvoller Parkettboden — CHF 1&#x27;243 — Keine Fotos — 2 Dez. 2026 — Properti AG
+
+## 2.5 Zimmer — Wohnung mieten Unterdorf 12a, 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-09e52d30dd030ccb25
+- **Type:** apartment
+- **Address:** Unterdorf 12a, Erstvermietung in Fläsch
+- **Rooms:** 2.5
+- **Area:** 56.8 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 2.5 Zimmer — Wohnung mieten Unterdorf 12a, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Wohnung mieten — Unterdorf 12a, 7306 Fläsch — newhome.ch — Erstvermietung in Fläsch – natürlich zuhause im idyllischen Weindorf — 2.5 Zimmer • 56.8 m² • Wohnung — Heller Wohnbereich — Loggia für Entspannung — Direkter Zugang zur Natur — CHF 1&#x27;550 — CHF 327 m² / Jahr — 27 Nov. 2026 — BHP Immobilien AG; Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 2.5 Zimmer · 56.8 m² — Wohnung mieten Unterdorf 12a, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Wohnung mieten — Unterdorf 12a, 7306 Fläsch — newhome.ch — Erstvermietung in Fläsch – natürlich zuhause im idyllischen Weindorf — 2.5 Zimmer • 56.8 m² • Wohnung — Heller Wohnbereich — Loggia für Entspannung — Direkter Zugang zur Natur — CHF 1&#x27;550 — CHF 327 m² / Jahr — 27 Nov. 2026 — BHP Immobilien AG
+
+## 2.5 Zimmer — Wohnung Unterdorf 12a, 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-f76ecc2650879e65ef
+- **Type:** apartment
+- **Address:** Unterdorf 12a, 7306 Fläsch
+- **Rooms:** 2.5
+- **Area:** 56.8 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 2.5 Zimmer — Wohnung Unterdorf 12a, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — CHF 224 m² / Jahr — 27 Nov. 2026 — BHP Immobilien AG — 2.5 Zimmer • 56.8 m² • Wohnung — Unterdorf 12a, 7306 Fläsch — Heller Wohnbereich — Loggia für Entspannung — Direkter Zugang zur Natur — CHF 1&#x27;550 — CHF 327 m² / Jahr — newhome.ch — BHP Immobilien AG; Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 2.5 Zimmer · 56.8 m² — Wohnung Unterdorf 12a, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — CHF 224 m² / Jahr — 27 Nov. 2026 — BHP Immobilien AG — 2.5 Zimmer • 56.8 m² • Wohnung — Unterdorf 12a, 7306 Fläsch — Heller Wohnbereich — Loggia für Entspannung — Direkter Zugang zur Natur — CHF 1&#x27;550 — CHF 327 m² / Jahr — newhome.ch — BHP Immobilien AG
+
+## 3.5 Zimmer — Wohnung Krüzgass 9, 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-360f0ec1893d7eeb04
+- **Type:** apartment
+- **Address:** Krüzgass 9, 7306 Fläsch
+- **Rooms:** 3.5
+- **Area:** 96 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 3.5 Zimmer — Wohnung Krüzgass 9, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — CHF 278 m² / Jahr — 29 Aug. 2026 — lorenza1861 — 3.5 Zimmer • 96 m² • Wohnung — Krüzgass 9, 7306 Fläsch — Gemütlicher Kachelofen — Zwei Badezimmer vorhanden — Zentralheizung — CHF 1&#x27;790 — CHF 224 m² / Jahr — homegate.ch — lorenza1861; Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 3.5 Zimmer — Wohnung mieten Krüzgass 9, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Wohnung mieten — Krüzgass 9, 7306 Fläsch — homegate.ch — 3.5 Zimmerwohnung — 3.5 Zimmer • 96 m² • Wohnung — Gemütlicher Kachelofen — Zwei Badezimmer vorhanden — Zentralheizung — CHF 1&#x27;790 — CHF 224 m² / Jahr — 27 Nov. 2026 — BHP Immobilien AG; Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 3.5 Zimmer · 96 m² — Wohnung Krüzgass 9, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — CHF 278 m² / Jahr — 29 Aug. 2026 — lorenza1861 — 3.5 Zimmer • 96 m² • Wohnung — Krüzgass 9, 7306 Fläsch — Gemütlicher Kachelofen — Zwei Badezimmer vorhanden — Zentralheizung — CHF 1&#x27;790 — CHF 224 m² / Jahr — homegate.ch — lorenza1861; Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 3.5 Zimmer · 96 m² — Wohnung mieten Krüzgass 9, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Wohnung mieten — Krüzgass 9, 7306 Fläsch — homegate.ch — 3.5 Zimmerwohnung — 3.5 Zimmer • 96 m² • Wohnung — Gemütlicher Kachelofen — Zwei Badezimmer vorhanden — Zentralheizung — CHF 1&#x27;790 — CHF 224 m² / Jahr — 27 Nov. 2026 — BHP Immobilien AG
+
+## 3.5 Zimmer — Wohnung mieten Unterdorf 12a, 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-2cf5cc6ac8b4322837
+- **Type:** apartment
+- **Address:** Unterdorf 12a, Erstvermietung in Fläsch - natürlich zuhause im idyllischen Weindorf
+- **Rooms:** 3.5
+- **Area:** 73.6 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 3.5 Zimmer — Wohnung mieten Unterdorf 12a, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Wohnung mieten — Unterdorf 12a, 7306 Fläsch — newhome.ch — Erstvermietung in Fläsch - natürlich zuhause im idyllischen Weindorf — 3.5 Zimmer • 73.6 m² • Wohnung — Heller offener Wohnbereich — Loggia für Entspannung — Direkter Zugang zur Natur — CHF 1&#x27;880 — CHF 307 m² / Jahr — 27 Nov. 2026 — Hagenbuch Immobilien & Treuhand GmbH; Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 3.5 Zimmer · 73.6 m² — Wohnung mieten Unterdorf 12a, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Wohnung mieten — Unterdorf 12a, 7306 Fläsch — newhome.ch — Erstvermietung in Fläsch - natürlich zuhause im idyllischen Weindorf — 3.5 Zimmer • 73.6 m² • Wohnung — Heller offener Wohnbereich — Loggia für Entspannung — Direkter Zugang zur Natur — CHF 1&#x27;880 — CHF 307 m² / Jahr — 27 Nov. 2026 — Hagenbuch Immobilien & Treuhand GmbH
+
+## 3.5 Zimmer — Wohnung Unterdorf 12a, 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-279523222c6e6c0104
+- **Type:** apartment
+- **Address:** Unterdorf 12a, 7306 Fläsch
+- **Rooms:** 3.5
+- **Area:** 73.6 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 3.5 Zimmer — Wohnung Unterdorf 12a, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — CHF 327 m² / Jahr — 27 Nov. 2026 — BHP Immobilien AG — 3.5 Zimmer • 73.6 m² • Wohnung — Unterdorf 12a, 7306 Fläsch — Heller offener Wohnbereich — Loggia für Entspannung — Direkter Zugang zur Natur — CHF 1&#x27;880 — CHF 307 m² / Jahr — newhome.ch — BHP Immobilien AG; Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 3.5 Zimmer · 73.6 m² — Wohnung Unterdorf 12a, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — CHF 327 m² / Jahr — 27 Nov. 2026 — BHP Immobilien AG — 3.5 Zimmer • 73.6 m² • Wohnung — Unterdorf 12a, 7306 Fläsch — Heller offener Wohnbereich — Loggia für Entspannung — Direkter Zugang zur Natur — CHF 1&#x27;880 — CHF 307 m² / Jahr — newhome.ch — BHP Immobilien AG
+
+## 4.5 Zimmer — 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-21b6919c6a479dc356
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 4.5
+- **Area:** 115 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 4.5 Zimmer — 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 4.5 Zimmer • 115 m² • Wohnung — 7306 Fläsch — Atemberaubende Bergsicht — Hochwertige Ausstattungen — Ruhige Lage — CHF 2&#x27;760 — CHF 288 m² / Jahr — homegate.ch — Wohnung mieten; Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 4.5 Zimmer · 115 m² — 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 4.5 Zimmer • 115 m² • Wohnung — 7306 Fläsch — Atemberaubende Bergsicht — Hochwertige Ausstattungen — Ruhige Lage — CHF 2&#x27;760 — CHF 288 m² / Jahr — homegate.ch — Wohnung mieten
+
+## 4.5 Zimmer — Wohnung mieten Steigstrasse 46, 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-8231778b385df38339
+- **Type:** apartment
+- **Address:** Steigstrasse 46, Helle Dachwohnung mit wunderschöner Aussicht über Fläsch
+- **Rooms:** 4.5
+- **Area:** 124 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 4.5 Zimmer — Wohnung mieten Steigstrasse 46, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Wohnung mieten — Steigstrasse 46, 7306 Fläsch — newhome.ch — Helle Dachwohnung mit wunderschöner Aussicht über Fläsch — 4.5 Zimmer • 124 m² • Wohnung — Atemberaubende Bergsicht — Moderne Küche mit Insel — Ruhige Hanglage — CHF 2&#x27;420 — CHF 234 m² / Jahr — 27 Nov. 2026 — Hagenbuch Immobilien & Treuhand GmbH; Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 4.5 Zimmer · 124 m² — Wohnung mieten Steigstrasse 46, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Wohnung mieten — Steigstrasse 46, 7306 Fläsch — newhome.ch — Helle Dachwohnung mit wunderschöner Aussicht über Fläsch — 4.5 Zimmer • 124 m² • Wohnung — Atemberaubende Bergsicht — Moderne Küche mit Insel — Ruhige Hanglage — CHF 2&#x27;420 — CHF 234 m² / Jahr — 27 Nov. 2026 — Hagenbuch Immobilien & Treuhand GmbH
+
+## 4.5 Zimmer — Wohnung Steigstrasse 46, 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-1de1cfa27c79887497
+- **Type:** apartment
+- **Address:** Steigstrasse 46, 7306 Fläsch
+- **Rooms:** 4.5
+- **Area:** 124 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 4.5 Zimmer — Wohnung Steigstrasse 46, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — CHF 288 m² / Jahr — 27 Nov. 2026 — RIVAG Immobilien AG — 4.5 Zimmer • 124 m² • Wohnung — Steigstrasse 46, 7306 Fläsch — Atemberaubende Bergsicht — Moderne Küche mit Insel — Ruhige Hanglage — CHF 2&#x27;420 — CHF 234 m² / Jahr — newhome.ch — RIVAG Immobilien AG; Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 4.5 Zimmer · 124 m² — Wohnung Steigstrasse 46, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — CHF 288 m² / Jahr — 27 Nov. 2026 — RIVAG Immobilien AG — 4.5 Zimmer • 124 m² • Wohnung — Steigstrasse 46, 7306 Fläsch — Atemberaubende Bergsicht — Moderne Küche mit Insel — Ruhige Hanglage — CHF 2&#x27;420 — CHF 234 m² / Jahr — newhome.ch — RIVAG Immobilien AG
+
+## 5.5 Zimmer — 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-552a37a3eb8086c07d
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 5.5
+- **Area:** 133 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 5.5 Zimmer — 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Keine Fotos — 2 Dez. 2026 — Properti AG — 5.5 Zimmer • 133 m² • Maisonette — 7306 Fläsch — Atemberaubende Aussicht auf Rebberge — Privater Garten mit Terrasse — Gemütliches Wohnzimmer mit Ofen — CHF 2&#x27;990 — CHF 270 m² / Jahr — immobilier.ch — Properti AG; Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 5.5 Zimmer · 133 m² — 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Keine Fotos — 2 Dez. 2026 — Properti AG — 5.5 Zimmer • 133 m² • Maisonette — 7306 Fläsch — Atemberaubende Aussicht auf Rebberge — Privater Garten mit Terrasse — Gemütliches Wohnzimmer mit Ofen — CHF 2&#x27;990 — CHF 270 m² / Jahr — immobilier.ch — Properti AG
+
+## 6.5 Zimmer — Wohnung mieten Unterdorf 12a, 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-bac5a3312ecb323b14
+- **Type:** apartment
+- **Address:** Unterdorf 12a, Erstvermietung in Fläsch - natürlich zuhause im idyllischen Weindorf
+- **Rooms:** 6.5
+- **Area:** 149 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 6.5 Zimmer — Wohnung mieten Unterdorf 12a, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Wohnung mieten — Unterdorf 12a, 7306 Fläsch — newhome.ch — Erstvermietung in Fläsch - natürlich zuhause im idyllischen Weindorf — 6.5 Zimmer • 149 m² • Wohnung — Heller offener Wohnbereich — Loggia für entspannte Stunden — Energieeffizientes Heizsystem — CHF 3&#x27;450 — CHF 278 m² / Jahr — 29 Aug. 2026 — lorenza1861; Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 6.5 Zimmer · 149 m² — Wohnung mieten Unterdorf 12a, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — Wohnung mieten — Unterdorf 12a, 7306 Fläsch — newhome.ch — Erstvermietung in Fläsch - natürlich zuhause im idyllischen Weindorf — 6.5 Zimmer • 149 m² • Wohnung — Heller offener Wohnbereich — Loggia für entspannte Stunden — Energieeffizientes Heizsystem — CHF 3&#x27;450 — CHF 278 m² / Jahr — 29 Aug. 2026 — lorenza1861
+
+## 6.5 Zimmer — Wohnung Unterdorf 12a, 7306 Fläsch
+- **Locality:** flasch
+- **Property ID:** rental-1a59f9f5667cb882d1
+- **Type:** apartment
+- **Address:** Unterdorf 12a, 7306 Fläsch
+- **Rooms:** 6.5
+- **Area:** 149 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1d92dfa9d1bf986f
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 6.5 Zimmer — Wohnung Unterdorf 12a, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — 27 Nov. 2026 — BHP Immobilien AG — 6.5 Zimmer • 149 m² • Wohnung — Unterdorf 12a, 7306 Fläsch — Heller offener Wohnbereich — Loggia für entspannte Stunden — Energieeffizientes Heizsystem — CHF 3&#x27;450 — CHF 278 m² / Jahr — newhome.ch — BHP Immobilien AG; Wohnung mieten in Fläsch (7306) - 9 Angebote — https://realadvisor.ch/de/mieten/7306-flasch/wohnung — 6.5 Zimmer · 149 m² — Wohnung Unterdorf 12a, 7306 Fläsch — Wohnung mieten in Fläsch (7306) - 9 Angebote — 27 Nov. 2026 — BHP Immobilien AG — 6.5 Zimmer • 149 m² • Wohnung — Unterdorf 12a, 7306 Fläsch — Heller offener Wohnbereich — Loggia für entspannte Stunden — Energieeffizientes Heizsystem — CHF 3&#x27;450 — CHF 278 m² / Jahr — newhome.ch — BHP Immobilien AG
+
+## Arcula
+- **Locality:** flims
+- **Property ID:** rental-4132e471c12c0c3e09
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Arcula — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Casa Jettli — Arcula — Flims Dorf — 1 Woche — ab CHF 900.– — Mehr erfahren über: Arcula — Mandola — Flims Dorf
+
+## ARENA Penthouse
+- **Locality:** flims
+- **Property ID:** rental-3f5f0512a4280d6805
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — ARENA Penthouse — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Mandola — ARENA Penthouse — Flims Dorf — 1 Woche — ab CHF 5825.– — Mehr erfahren über: ARENA Penthouse — Casa Admisa — Flims Dorf
+
+## Berghütte Foppa - Tegia Fritz
+- **Locality:** flims
+- **Property ID:** rental-31a41a469222a5cd98
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Berghütte Foppa - Tegia Fritz — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Girun — Berghütte Foppa - Tegia Fritz — Flims — 1 Woche — ab CHF 3549.– — Mehr erfahren über: Berghütte Foppa - Tegia Fritz
+
+## Casa Admisa
+- **Locality:** flims
+- **Property ID:** rental-04e0f07e163f1ff5f5
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Casa Admisa — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: ARENA Penthouse — Casa Admisa — Flims Dorf — 1 Woche — ab CHF 1430.– — Mehr erfahren über: Casa Admisa — Collina 5i-02 — Flims
+
+## Casa Ariana
+- **Locality:** flims
+- **Property ID:** rental-1d8cad3752288ffef4
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Casa Ariana — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Haus Beta / Meier — Casa Ariana — Flims Dorf — 1 Woche — ab CHF 1695.– — Mehr erfahren über: Casa Ariana — Holzerheim — Flims Dorf
+
+## Casa Daida
+- **Locality:** flims
+- **Property ID:** rental-476260c5a7f5276267
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Casa Daida — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Villa Waldpark — Casa Daida — Flims Dorf — 1 Woche — ab CHF 1390.– — Mehr erfahren über: Casa Daida — Girun Eder — Flims
+
+## Casa Jettli
+- **Locality:** flims
+- **Property ID:** rental-ef77a8d97c993bb828
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Casa Jettli — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Ferienwohnung Stenna, Ski-in/Ski-out, Haus Muntogna — Casa Jettli — Flims Dorf — 1 Woche — ab CHF 4741.– — Mehr erfahren über: Casa Jettli — Arcula — Flims Dorf
+
+## Casa Martin
+- **Locality:** flims
+- **Property ID:** rental-84abc2b745dc3d19a1
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Casa Martin — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Vallada 11-06 — Casa Martin — Flims Dorf — 1 Woche — ab CHF 2480.– — Mehr erfahren über: Casa Martin — Murissen — Flims
+
+## Casa Primavera B21
+- **Locality:** flims
+- **Property ID:** rental-49433ba2e5a544c2ee
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Casa Primavera B21 — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Ferienwohnung Prada 2 — Casa Primavera B21 — Flims Dorf — 1 Woche — ab CHF 1555.– — Mehr erfahren über: Casa Primavera B21 — Valetta Sura — Flims
+
+## Casa Sigi
+- **Locality:** flims
+- **Property ID:** rental-6812c507349051496a
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Casa Sigi — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Chalet Herzog — Casa Sigi — Flims Dorf — 1 Woche — ab CHF 2394.– — Mehr erfahren über: Casa Sigi — Anzeige — Haus Beta / Meier
+
+## Casa Tavaun A22
+- **Locality:** flims
+- **Property ID:** rental-a68a43709606977aba
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Casa Tavaun A22 — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Hapimag Resort Flims — Casa Tavaun A22 — Flims — 1 Woche — ab CHF 912.– — Mehr erfahren über: Casa Tavaun A22 — Suchergebnisseiten — Seite
+
+## Chalet Herzog
+- **Locality:** flims
+- **Property ID:** rental-41a6d1b3da39e47a4a
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Chalet Herzog — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Berghütte Foppa - Tegia Fritz
+
+## Collina 5i-02
+- **Locality:** flims
+- **Property ID:** rental-bc6f228137754b9e2d
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Collina 5i-02 — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Casa Admisa — Collina 5i-02 — Flims — 1 Woche — ab CHF 1457.– — Mehr erfahren über: Collina 5i-02 — Majo 3.5 — Flims
+
+## Ferienwohnung Prada 2
+- **Locality:** flims
+- **Property ID:** rental-6b94cbb48b227baefa
+- **Type:** apartment
+- **Address:** Ferienwohnung Prada 2, Ferienwohnungen in Flims
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Ferienwohnung Prada 2 — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Fewo Cordial im Casa Erizun
+
+## Ferienwohnung Stenna
+- **Locality:** flims
+- **Property ID:** rental-ad67ebc2a0d1b2178f
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Ferienwohnung Stenna — , Ski-in/Ski-out, Haus Muntogna — Flims — 1 Woche — ab CHF 2667.–
+
+## Ferienwohnung Stenna, Ski-in/Ski-out, Haus Muntogna
+- **Locality:** flims
+- **Property ID:** rental-68f8957353c99fd8f7
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Ferienwohnung Stenna, Ski-in/Ski-out, Haus Muntogna — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Ner B / Hartl
+
+## Fewo Cordial im Casa Erizun
+- **Locality:** flims
+- **Property ID:** rental-5bef33f7e0d0d7ad9c
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Fewo Cordial im Casa Erizun — Ferienwohnungen in Flims \| Schweiz Tourismus — Liste Schliessen Karte — 122 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Flims — Tag flims löschen — Fewo Cordial im Casa Erizun — Flims Dorf — 1 Woche — ab CHF 2035.– — Mehr erfahren über: Fewo Cordial im Casa Erizun
+
+## Girun
+- **Locality:** flims
+- **Property ID:** rental-6055499d2b0548640d
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Girun — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Girun Eder — Girun — Flims — 1 Woche — ab CHF 739.– — Mehr erfahren über: Girun — Berghütte Foppa - Tegia Fritz — Flims
+
+## Girun Eder
+- **Locality:** flims
+- **Property ID:** rental-8824333d1bf4dc5bdc
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Girun Eder — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Casa Daida — Girun Eder — Flims — 1 Woche — ab CHF 785.– — Mehr erfahren über: Girun Eder — Girun — Flims
+
+## Hapimag Resort Flims
+- **Locality:** flims
+- **Property ID:** rental-2e4b10c1298e5fb04a
+- **Type:** apartment
+- **Address:** Quadra Apt. 222, Flims
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Hapimag Resort Flims — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Haus Ner A1 — Hapimag Resort Flims — Flims Waldhaus — 1 Woche — ab CHF 1681.– — Mehr erfahren über: Hapimag Resort Flims — Quadra Apt. 222 — Flims
+
+## Haus Beta / Meier
+- **Locality:** flims
+- **Property ID:** rental-682200d0039954103a
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Haus Beta / Meier — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Casa Sigi — Anzeige — Haus Beta / Meier — Flims Waldhaus — 1 Woche — ab CHF 570.– — Mehr erfahren über: Haus Beta / Meier — Casa Ariana — Flims Dorf
+
+## Haus Ner A1
+- **Locality:** flims
+- **Property ID:** rental-1db1a3dc8f9d5a17c7
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Haus Ner A1 — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Surpunt — Haus Ner A1 — Flims — 1 Woche — ab CHF 1743.– — Mehr erfahren über: Haus Ner A1 — Hapimag Resort Flims — Flims Waldhaus
+
+## Holzerheim
+- **Locality:** flims
+- **Property ID:** rental-497d0f244eca9a4688
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Holzerheim — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Casa Ariana — Holzerheim — Flims Dorf — 1 Woche — ab CHF 1430.– — Mehr erfahren über: Holzerheim — Ner B / Hartl — Flims Dorf
+
+## Majo 3.5
+- **Locality:** flims
+- **Property ID:** rental-d469e3dc14816867d4
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:59:27.664Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Majo 3.5 — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Collina 5i-02 — Majo 3.5 — Flims — 1 Woche — ab CHF 1284.– — Mehr erfahren über: Majo 3.5 — Transport & Aufenthalt — Reisen in der Schweiz
+
+## Mandola
+- **Locality:** flims
+- **Property ID:** rental-9645be408abf180900
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Mandola — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Arcula — Mandola — Flims Dorf — 1 Woche — ab CHF 1633.– — Mehr erfahren über: Mandola — ARENA Penthouse — Flims Dorf
+
+## Miro Nr. 7
+- **Locality:** flims
+- **Property ID:** rental-eb332c1f5d55d4f3ff
+- **Type:** apartment
+- **Address:** Miro Nr. 7, Flims
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Miro Nr. 7 — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Piz Fess — Miro Nr. 7 — Flims — 1 Woche — ab CHF 1104.– — Mehr erfahren über: Miro Nr. 7 — Vallada 11-06 — Flims
+
+## Murissen
+- **Locality:** flims
+- **Property ID:** rental-71b875ad3e173c4abc
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Murissen — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Casa Martin — Murissen — Flims — 1 Woche — ab CHF 2433.– — Mehr erfahren über: Murissen — Hapimag Resort Flims — Flims Waldhaus
+
+## Ner B / Hartl
+- **Locality:** flims
+- **Property ID:** rental-d32a2c62260ae0e040
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Ner B / Hartl — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Holzerheim — Ner B / Hartl — Flims Dorf — 1 Woche — ab CHF 1016.– — Mehr erfahren über: Ner B / Hartl
+
+## Piz Fess
+- **Locality:** flims
+- **Property ID:** rental-2a39b0004a46ba38ed
+- **Type:** apartment
+- **Address:** Miro Nr. 7, Flims
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Piz Fess — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Runca 752 — Piz Fess — Flims — 1 Woche — ab CHF 904.– — Mehr erfahren über: Piz Fess — Miro Nr. 7 — Flims
+
+## Quadra Apt. 222
+- **Locality:** flims
+- **Property ID:** rental-6e48d5eed93a405f8f
+- **Type:** apartment
+- **Address:** Runca 752, Flims
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Quadra Apt. 222 — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Hapimag Resort Flims — Quadra Apt. 222 — Flims — 1 Woche — ab CHF 637.– — Mehr erfahren über: Quadra Apt. 222 — Runca 752 — Flims
+
+## Runca 752
+- **Locality:** flims
+- **Property ID:** rental-4bbf54addab08d2482
+- **Type:** apartment
+- **Address:** Runca 752, Flims
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Runca 752 — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Quadra Apt. 222 — Runca 752 — Flims — 1 Woche — ab CHF 864.– — Mehr erfahren über: Runca 752 — Piz Fess — Flims
+
+## Surpunt
+- **Locality:** flims
+- **Property ID:** rental-a273e1d8b709027d10
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Surpunt — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Majo 3.5 — Sommerdestinationen — Finde die passende Sommerdestination — Transport & Aufenthalt — Reisen in der Schweiz — Surpunt — Flims — 1 Woche — ab CHF 1599.– — Mehr erfahren über: Surpunt — Haus Ner A1 — Flims
+
+## Tavaun A11
+- **Locality:** flims
+- **Property ID:** rental-537c14f5dcfd244941
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Tavaun A11 — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Valetta Sura — Tavaun A11 — Flims — 1 Woche — ab CHF 584.– — Mehr erfahren über: Tavaun A11 — Villa Waldpark — Flims
+
+## Valetta Sura
+- **Locality:** flims
+- **Property ID:** rental-eb69eec82b601551cd
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Valetta Sura — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Casa Primavera B21 — Valetta Sura — Flims — 1 Woche — ab CHF 581.– — Mehr erfahren über: Valetta Sura — Tavaun A11 — Flims
+
+## Vallada 11-06
+- **Locality:** flims
+- **Property ID:** rental-4ab09d3a70b594a6af
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Vallada 11-06 — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Miro Nr. 7 — Vallada 11-06 — Flims — 1 Woche — ab CHF 1444.– — Mehr erfahren über: Vallada 11-06 — Casa Martin — Flims Dorf
+
+## Villa Waldpark
+- **Locality:** flims
+- **Property ID:** rental-207e511e855240f7dc
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Flims \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/flims/ — Villa Waldpark — Ferienwohnungen in Flims \| Schweiz Tourismus — Mehr erfahren über: Tavaun A11 — Villa Waldpark — Flims — 1 Woche — ab CHF 1286.– — Mehr erfahren über: Villa Waldpark — Casa Daida — Flims Dorf
+
+## 2.5 Zimmer — Grillplatz 10
+- **Locality:** grusch
+- **Property ID:** rental-c4230dde0c24ec16d5
+- **Type:** apartment
+- **Address:** Grillplatz 10, Wohnung mieten in Grüsch
+- **Rooms:** 2.5
+- **Area:** 49 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-366acf1972457ae4
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Wohnung mieten in Grüsch — https://realadvisor.ch/de/mieten/gemeinde-grusch/wohnung — 2.5 Zimmer — Grillplatz 10 — Wohnung mieten in Grüsch — 2.5 Zimmer • 49 m² • Wohnung — Moderne Küchengeräte — Gemeinschaftlicher Grillplatz — 10 Min. zu Fuss zum Bahnhof — CHF 1&#x27;280 — CHF 313 m² / Jahr — 19 Nov. 2026 — 4.5 Zimmer • 90 m² • Wohnung
+
+## 3.5 Zimmer — 7215 Fanas
+- **Locality:** grusch
+- **Property ID:** rental-fbfbb2915cf1446996
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 3.5
+- **Area:** 91 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-366acf1972457ae4
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:26:21.700Z
+- **Sources:** Wohnung mieten in Grüsch — https://realadvisor.ch/de/mieten/gemeinde-grusch/wohnung — 3.5 Zimmer — 7215 Fanas — 7215 Fanas — newhome.ch — Nachmieter — 3.5 Zimmer • 91 m² • Wohnung — Atemberaubender Bergblick — Heller und luftiger Raum — Bequemer Garagenzugang — CHF 1&#x27;960 — CHF 258 m² / Jahr — 12 Okt. 2026 — 4.5 Zimmer • 100 m² • Wohnung — 7214 Grüsch
+
+## 4.5 Zimmer — 7214 Grüsch
+- **Locality:** grusch
+- **Property ID:** rental-f03db4ca0b11f7719a
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 4.5
+- **Area:** 100 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-366acf1972457ae4
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Grüsch — https://realadvisor.ch/de/mieten/gemeinde-grusch/wohnung — 4.5 Zimmer — 7214 Grüsch — CHF 1&#x27;960 — CHF 258 m² / Jahr — 12 Okt. 2026 — 4.5 Zimmer • 100 m² • Wohnung — 7214 Grüsch — Gemütlicher Wohnraum — Renovierte Küche und Bad — Heizung mit Holzofen — CHF 1&#x27;500 — CHF 180 m² / Jahr — flatfox.ch — Wohnung mieten; Wohnung mieten in Grüsch — https://realadvisor.ch/de/mieten/gemeinde-grusch/wohnung — 4.5 Zimmer · 100 m² — 7214 Grüsch — Wohnung mieten in Grüsch — CHF 258 m² / Jahr — 12 Okt. 2026 — 4.5 Zimmer • 100 m² • Wohnung — 7214 Grüsch — Gemütlicher Wohnraum — Renovierte Küche und Bad — Heizung mit Holzofen — CHF 1&#x27;500 — CHF 180 m² / Jahr — flatfox.ch — Wohnung mieten
+
+## 3.5 Zimmer — 7023 Haldenstein
+- **Locality:** haldenstein
+- **Property ID:** rental-ef7e0ed54e85fbbe5e
+- **Type:** apartment
+- **Address:** Postgass 3, Neben Schloss Haldenstein
+- **Rooms:** 3.5
+- **Area:** 52 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-ca57667c0a395975
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:38:26.003Z
+- **Sources:** Wohnung mieten in Haldenstein (7023) — https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung — 3.5 Zimmer — 7023 Haldenstein — Wohnung mieten in Haldenstein (7023) — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 27 Nov. 2026 — 3.5 Zimmer • 52 m² • Penthouse — Postgass 3, 7023 Haldenstein — Gemütlicher Schwedenofen — Neben Schloss Haldenstein — Eigene Wascheinrichtungen — CHF 1&#x27;400 — CHF 323 m² / Jahr — newhome.ch — Penthouse mieten
+
+## 3.5 Zimmer — Penthouse mieten Postgass 3, 7023 Haldenstein
+- **Locality:** haldenstein
+- **Property ID:** rental-6912b1ee972ed1eccd
+- **Type:** apartment
+- **Address:** Postgass 3, Ähnliche Inserate von Wohnungen in der Nähe von Haldenstein (7023)
+- **Rooms:** 3.5
+- **Area:** 52 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-ca57667c0a395975
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Haldenstein (7023) — https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung — 3.5 Zimmer — Penthouse mieten Postgass 3, 7023 Haldenstein — Wohnung mieten in Haldenstein (7023) — Penthouse mieten — Postgass 3, 7023 Haldenstein — newhome.ch — 3 1/2 Dachwohnung — 3.5 Zimmer • 52 m² • Penthouse — Gemütlicher Schwedenofen — Neben Schloss Haldenstein — Eigene Wascheinrichtungen — CHF 1&#x27;400 — CHF 323 m² / Jahr — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von Haldenstein (7023); Wohnung mieten in Haldenstein (7023) — https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung — 3.5 Zimmer · 52 m² — Penthouse mieten Postgass 3, 7023 Haldenstein — Wohnung mieten in Haldenstein (7023) — Penthouse mieten — Postgass 3, 7023 Haldenstein — newhome.ch — 3 1/2 Dachwohnung — 3.5 Zimmer • 52 m² • Penthouse — Gemütlicher Schwedenofen — Neben Schloss Haldenstein — Eigene Wascheinrichtungen — CHF 1&#x27;400 — CHF 323 m² / Jahr — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von Haldenstein (7023)
+
+## 3.5 Zimmer — Penthouse Postgass 3, 7023 Haldenstein
+- **Locality:** haldenstein
+- **Property ID:** rental-7ff0108520dcd6a458
+- **Type:** apartment
+- **Address:** Postgass 3, Neben Schloss Haldenstein
+- **Rooms:** 3.5
+- **Area:** 52 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-ca57667c0a395975
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Haldenstein (7023) — https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung — 3.5 Zimmer — Penthouse Postgass 3, 7023 Haldenstein — Wohnung mieten in Haldenstein (7023) — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 27 Nov. 2026 — 3.5 Zimmer • 52 m² • Penthouse — Postgass 3, 7023 Haldenstein — Gemütlicher Schwedenofen — Neben Schloss Haldenstein — Eigene Wascheinrichtungen — CHF 1&#x27;400 — CHF 323 m² / Jahr — newhome.ch — Penthouse mieten; Wohnung mieten in Haldenstein (7023) — https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung — 3.5 Zimmer · 52 m² — Penthouse Postgass 3, 7023 Haldenstein — Wohnung mieten in Haldenstein (7023) — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 27 Nov. 2026 — 3.5 Zimmer • 52 m² • Penthouse — Postgass 3, 7023 Haldenstein — Gemütlicher Schwedenofen — Neben Schloss Haldenstein — Eigene Wascheinrichtungen — CHF 1&#x27;400 — CHF 323 m² / Jahr — newhome.ch — Penthouse mieten
+
+## 4.5 Zimmer — Loft mieten Stationsstrasse 12, 7206 Igis
+- **Locality:** igis
+- **Property ID:** rental-c98335a6f888a944eb
+- **Type:** apartment
+- **Address:** Stationsstrasse 12, 7206 Igis
+- **Rooms:** 4.5
+- **Area:** 95 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5c31e4ebae2de8c4
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Igis (7206) - 3 Angebote — https://realadvisor.ch/de/mieten/7206-igis/wohnung — 4.5 Zimmer — Loft mieten Stationsstrasse 12, 7206 Igis — Wohnung mieten in Igis (7206) - 3 Angebote — Loft mieten — Stationsstrasse 12, 7206 Igis — newhome.ch — Kürzlich renovierte Liberty-Wohnung — 4.5 Zimmer • 95 m² • Loft — Helle und geräumige Wohnung — Ruhige Lage mit Aufzug — Garage vorhanden — CHF 1&#x27;900 — CHF 240 m² / Jahr — 12 Nov. 2026 — Livit AG Real Estate Management; Wohnung mieten in Igis (7206) - 3 Angebote — https://realadvisor.ch/de/mieten/7206-igis/wohnung — 4.5 Zimmer — Loft Stationsstrasse 12, 7206 Igis — Wohnung mieten in Igis (7206) - 3 Angebote — CHF 256 m² / Jahr — 27 Nov. 2026 — 4.5 Zimmer • 95 m² • Loft — Stationsstrasse 12, 7206 Igis — Helle und geräumige Wohnung — Ruhige Lage mit Aufzug — Garage vorhanden — CHF 1&#x27;900 — CHF 240 m² / Jahr — newhome.ch — Loft mieten; Wohnung mieten in Igis (7206) - 3 Angebote — https://realadvisor.ch/de/mieten/7206-igis/wohnung — 4.5 Zimmer · 95 m² — Loft mieten Stationsstrasse 12, 7206 Igis — Wohnung mieten in Igis (7206) - 3 Angebote — Loft mieten — Stationsstrasse 12, 7206 Igis — newhome.ch — Kürzlich renovierte Liberty-Wohnung — 4.5 Zimmer • 95 m² • Loft — Helle und geräumige Wohnung — Ruhige Lage mit Aufzug — Garage vorhanden — CHF 1&#x27;900 — CHF 240 m² / Jahr — 12 Nov. 2026 — Livit AG Real Estate Management; Wohnung mieten in Igis (7206) - 3 Angebote — https://realadvisor.ch/de/mieten/7206-igis/wohnung — 4.5 Zimmer · 95 m² — Loft Stationsstrasse 12, 7206 Igis — Wohnung mieten in Igis (7206) - 3 Angebote — CHF 256 m² / Jahr — 27 Nov. 2026 — 4.5 Zimmer • 95 m² • Loft — Stationsstrasse 12, 7206 Igis — Helle und geräumige Wohnung — Ruhige Lage mit Aufzug — Garage vorhanden — CHF 1&#x27;900 — CHF 240 m² / Jahr — newhome.ch — Loft mieten
+
+## 4.5 Zimmer — Penthouse mieten Stationsstrasse 12, 7206 Igis
+- **Locality:** igis
+- **Property ID:** rental-d77599ad223171ee0d
+- **Type:** apartment
+- **Address:** Stationsstrasse 12, Ähnliche Inserate von Wohnungen in der Nähe von Igis (7206)
+- **Rooms:** 4.5
+- **Area:** 95 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5c31e4ebae2de8c4
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Igis (7206) - 3 Angebote — https://realadvisor.ch/de/mieten/7206-igis/wohnung — 4.5 Zimmer — Penthouse mieten Stationsstrasse 12, 7206 Igis — Wohnung mieten in Igis (7206) - 3 Angebote — Penthouse mieten — Stationsstrasse 12, 7206 Igis — immoscout24.ch — Attikawohnung mit grosser Dachterrasse — 4.5 Zimmer • 95 m² • Penthouse — Sonnige Terrasse zum Entspannen — Moderne Küche mit Geräten — Kinderfreundliche Nachbarschaft — CHF 2&#x27;050 — CHF 259 m² / Jahr — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von Igis (7206); Wohnung mieten in Igis (7206) - 3 Angebote — https://realadvisor.ch/de/mieten/7206-igis/wohnung — 4.5 Zimmer · 95 m² — Penthouse mieten Stationsstrasse 12, 7206 Igis — Wohnung mieten in Igis (7206) - 3 Angebote — Penthouse mieten — Stationsstrasse 12, 7206 Igis — immoscout24.ch — Attikawohnung mit grosser Dachterrasse — 4.5 Zimmer • 95 m² • Penthouse — Sonnige Terrasse zum Entspannen — Moderne Küche mit Geräten — Kinderfreundliche Nachbarschaft — CHF 2&#x27;050 — CHF 259 m² / Jahr — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von Igis (7206)
+
+## 4.5 Zimmer — Penthouse Stationsstrasse 12, 7206 Igis
+- **Locality:** igis
+- **Property ID:** rental-125816fe9c11ee3cc3
+- **Type:** apartment
+- **Address:** Stationsstrasse 12, 7206 Igis
+- **Rooms:** 4.5
+- **Area:** 95 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5c31e4ebae2de8c4
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Igis (7206) - 3 Angebote — https://realadvisor.ch/de/mieten/7206-igis/wohnung — 4.5 Zimmer — Penthouse Stationsstrasse 12, 7206 Igis — Wohnung mieten in Igis (7206) - 3 Angebote — CHF 240 m² / Jahr — 12 Nov. 2026 — Livit AG Real Estate Management — 4.5 Zimmer • 95 m² • Penthouse — Stationsstrasse 12, 7206 Igis — Sonnige Terrasse zum Entspannen — Moderne Küche mit Geräten — Kinderfreundliche Nachbarschaft — CHF 2&#x27;050 — CHF 259 m² / Jahr — immoscout24.ch — Livit AG Real Estate Management; Wohnung mieten in Igis (7206) - 3 Angebote — https://realadvisor.ch/de/mieten/7206-igis/wohnung — 4.5 Zimmer · 95 m² — Penthouse Stationsstrasse 12, 7206 Igis — Wohnung mieten in Igis (7206) - 3 Angebote — CHF 240 m² / Jahr — 12 Nov. 2026 — Livit AG Real Estate Management — 4.5 Zimmer • 95 m² • Penthouse — Stationsstrasse 12, 7206 Igis — Sonnige Terrasse zum Entspannen — Moderne Küche mit Geräten — Kinderfreundliche Nachbarschaft — CHF 2&#x27;050 — CHF 259 m² / Jahr — immoscout24.ch — Livit AG Real Estate Management
+
+## 4.5 Zimmer — Wohnung mieten Stationsstrasse 12, 7206 Igis
+- **Locality:** igis
+- **Property ID:** rental-6d602b8f1f886e8894
+- **Type:** apartment
+- **Address:** Stationsstrasse 12, 7206 Igis
+- **Rooms:** 4.5
+- **Area:** 95 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5c31e4ebae2de8c4
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Igis (7206) - 3 Angebote — https://realadvisor.ch/de/mieten/7206-igis/wohnung — 4.5 Zimmer — Wohnung mieten Stationsstrasse 12, 7206 Igis — Wohnung mieten in Igis (7206) - 3 Angebote — Wohnung mieten — Stationsstrasse 12, 7206 Igis — immoscout24.ch — Charmante, kinderfreundliche Wohnung — 4.5 Zimmer • 95 m² • Wohnung — Sonniger Balkon zum Entspannen — Moderne Küche mit Geräten — Kinderfreundliche Nachbarschaft — CHF 2&#x27;030 — CHF 256 m² / Jahr — 27 Nov. 2026 — 4.5 Zimmer • 95 m² • Loft; Wohnung mieten in Igis (7206) - 3 Angebote — https://realadvisor.ch/de/mieten/7206-igis/wohnung — 4.5 Zimmer — Wohnung Stationsstrasse 12, 7206 Igis — Wohnung mieten in Igis (7206) - 3 Angebote — Empfohlen Neueste Niedrigster Preis Höchster Preis — 20 Okt. 2026 — Livit AG Real Estate Management — 4.5 Zimmer • 95 m² • Wohnung — Stationsstrasse 12, 7206 Igis — Sonniger Balkon zum Entspannen — Moderne Küche mit Geräten — Kinderfreundliche Nachbarschaft — CHF 2&#x27;030 — CHF 256 m² / Jahr — immoscout24.ch — Livit AG Real Estate Management; Wohnung mieten in Igis (7206) - 3 Angebote — https://realadvisor.ch/de/mieten/7206-igis/wohnung — 4.5 Zimmer · 95 m² — Wohnung mieten Stationsstrasse 12, 7206 Igis — Wohnung mieten in Igis (7206) - 3 Angebote — Wohnung mieten — Stationsstrasse 12, 7206 Igis — immoscout24.ch — Charmante, kinderfreundliche Wohnung — 4.5 Zimmer • 95 m² • Wohnung — Sonniger Balkon zum Entspannen — Moderne Küche mit Geräten — Kinderfreundliche Nachbarschaft — CHF 2&#x27;030 — CHF 256 m² / Jahr — 27 Nov. 2026 — 4.5 Zimmer • 95 m² • Loft; Wohnung mieten in Igis (7206) - 3 Angebote — https://realadvisor.ch/de/mieten/7206-igis/wohnung — 4.5 Zimmer · 95 m² — Wohnung Stationsstrasse 12, 7206 Igis — Wohnung mieten in Igis (7206) - 3 Angebote — Empfohlen Neueste Niedrigster Preis Höchster Preis — 20 Okt. 2026 — Livit AG Real Estate Management — 4.5 Zimmer • 95 m² • Wohnung — Stationsstrasse 12, 7206 Igis — Sonniger Balkon zum Entspannen — Moderne Küche mit Geräten — Kinderfreundliche Nachbarschaft — CHF 2&#x27;030 — CHF 256 m² / Jahr — immoscout24.ch — Livit AG Real Estate Management
+
+## 3.5 Zimmer — 7307 Jenins
+- **Locality:** jenins
+- **Property ID:** rental-66356445c209ecab56
+- **Type:** apartment
+- **Address:** Oberdorf 6, 7307 Jenins
+- **Rooms:** 3.5
+- **Area:** 80 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-379a8e71534d71d7
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:41:55.757Z
+- **Sources:** Wohnung mieten in Jenins (7307) - 3 Angebote — https://realadvisor.ch/de/mieten/7307-jenins/wohnung — 3.5 Zimmer — 7307 Jenins — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — Blaesi Immobilien AG — 3.5 Zimmer • 80 m² • Dachgeschosswohnung — Oberdorf 6, 7307 Jenins — Atemberaubende Bergsicht — Helle, geräumige Innenräume — Ruhige, sonnige Lage — CHF 2&#x27;050 — CHF 308 m² / Jahr — immoscout24.ch — Blaesi Immobilien AG; Wohnung mieten in Jenins (7307) - 3 Angebote — https://realadvisor.ch/de/mieten/7307-jenins/wohnung — 3.5 Zimmer — 7307 Jenins — Wohnung mieten in Jenins (7307) - 3 Angebote — CHF 308 m² / Jahr — 11 Okt. 2026 — 3.5 Zimmer • 80 m² • Wohnung — 7307 Jenins — Sonniger Balkon — Gemütliche Kaminatmosphäre — Ideal für Kurzaufenthalte — CHF 1&#x27;950 — CHF 293 m² / Jahr — flatfox.ch — Wohnung mieten
+
+## 3.5 Zimmer — Dachgeschosswohnung mieten Oberdorf 6, 7307 Jenins
+- **Locality:** jenins
+- **Property ID:** rental-d999bf5503137acf81
+- **Type:** apartment
+- **Address:** Oberdorf 6, Sehr schöne 3.5-Zimmer-Dachwohnung mit toller Aussicht in Jenins
+- **Rooms:** 3.5
+- **Area:** 80 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-379a8e71534d71d7
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Jenins (7307) - 3 Angebote — https://realadvisor.ch/de/mieten/7307-jenins/wohnung — 3.5 Zimmer — Dachgeschosswohnung mieten Oberdorf 6, 7307 Jenins — Wohnung mieten in Jenins (7307) - 3 Angebote — Dachgeschosswohnung mieten — Oberdorf 6, 7307 Jenins — immoscout24.ch — Sehr schöne 3.5-Zimmer-Dachwohnung mit toller Aussicht in Jenins — 3.5 Zimmer • 80 m² • Dachgeschosswohnung — Atemberaubende Bergsicht — Helle, geräumige Innenräume — Ruhige, sonnige Lage — CHF 2&#x27;050 — CHF 308 m² / Jahr — 11 Okt. 2026 — 3.5 Zimmer • 80 m² • Wohnung; Wohnung mieten in Jenins (7307) - 3 Angebote — https://realadvisor.ch/de/mieten/7307-jenins/wohnung — 3.5 Zimmer · 80 m² — Dachgeschosswohnung mieten Oberdorf 6, 7307 Jenins — Wohnung mieten in Jenins (7307) - 3 Angebote — Dachgeschosswohnung mieten — Oberdorf 6, 7307 Jenins — immoscout24.ch — Sehr schöne 3.5-Zimmer-Dachwohnung mit toller Aussicht in Jenins — 3.5 Zimmer • 80 m² • Dachgeschosswohnung — Atemberaubende Bergsicht — Helle, geräumige Innenräume — Ruhige, sonnige Lage — CHF 2&#x27;050 — CHF 308 m² / Jahr — 11 Okt. 2026 — 3.5 Zimmer • 80 m² • Wohnung
+
+## 3.5 Zimmer — Dachgeschosswohnung Oberdorf 6, 7307 Jenins
+- **Locality:** jenins
+- **Property ID:** rental-79e820a37dab2f16ff
+- **Type:** apartment
+- **Address:** Oberdorf 6, 7307 Jenins
+- **Rooms:** 3.5
+- **Area:** 80 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-379a8e71534d71d7
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Jenins (7307) - 3 Angebote — https://realadvisor.ch/de/mieten/7307-jenins/wohnung — 3.5 Zimmer — Dachgeschosswohnung Oberdorf 6, 7307 Jenins — Wohnung mieten in Jenins (7307) - 3 Angebote — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — Blaesi Immobilien AG — 3.5 Zimmer • 80 m² • Dachgeschosswohnung — Oberdorf 6, 7307 Jenins — Atemberaubende Bergsicht — Helle, geräumige Innenräume — Ruhige, sonnige Lage — CHF 2&#x27;050 — CHF 308 m² / Jahr — immoscout24.ch — Blaesi Immobilien AG; Wohnung mieten in Jenins (7307) - 3 Angebote — https://realadvisor.ch/de/mieten/7307-jenins/wohnung — 3.5 Zimmer · 80 m² — Dachgeschosswohnung Oberdorf 6, 7307 Jenins — Wohnung mieten in Jenins (7307) - 3 Angebote — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — Blaesi Immobilien AG — 3.5 Zimmer • 80 m² • Dachgeschosswohnung — Oberdorf 6, 7307 Jenins — Atemberaubende Bergsicht — Helle, geräumige Innenräume — Ruhige, sonnige Lage — CHF 2&#x27;050 — CHF 308 m² / Jahr — immoscout24.ch — Blaesi Immobilien AG
+
+## 3.5 Zimmer — Mühleweg 4, 7307 Jenins
+- **Locality:** jenins
+- **Property ID:** rental-885ac0257b0b9a33e8
+- **Type:** apartment
+- **Address:** Mühleweg 4, 7307 Jenins
+- **Rooms:** 3.5
+- **Area:** 80 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-379a8e71534d71d7
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:26:21.700Z
+- **Sources:** Wohnung mieten in Jenins (7307) - 3 Angebote — https://realadvisor.ch/de/mieten/7307-jenins/wohnung — 3.5 Zimmer — Mühleweg 4, 7307 Jenins — 7307 Jenins — flatfox.ch — 3.5 Zi/Whg möbliert, befristet März - Jul 2027 — 3.5 Zimmer • 80 m² • Wohnung — Sonniger Balkon — Gemütliche Kaminatmosphäre — Ideal für Kurzaufenthalte — CHF 1&#x27;950 — CHF 293 m² / Jahr — 1 Dez. 2026 — 4.5 Zimmer • 130 m² • Maisonette — Mühleweg 4, 7307 Jenins
+
+## 3.5 Zimmer · 80 m² — 7307 Jenins
+- **Locality:** jenins
+- **Property ID:** rental-52df6963c52c6a7f9e
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 3.5
+- **Area:** 80 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-379a8e71534d71d7
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Jenins (7307) - 3 Angebote — https://realadvisor.ch/de/mieten/7307-jenins/wohnung — 3.5 Zimmer · 80 m² — 7307 Jenins — Wohnung mieten in Jenins (7307) - 3 Angebote — CHF 308 m² / Jahr — 11 Okt. 2026 — 3.5 Zimmer • 80 m² • Wohnung — 7307 Jenins — Sonniger Balkon — Gemütliche Kaminatmosphäre — Ideal für Kurzaufenthalte — CHF 1&#x27;950 — CHF 293 m² / Jahr — flatfox.ch — Wohnung mieten
+
+## 4.5 Zimmer — Maisonette mieten Mühleweg 4, 7307 Jenins
+- **Locality:** jenins
+- **Property ID:** rental-ce4b6f3c4ec787c99c
+- **Type:** apartment
+- **Address:** Mühleweg 4, Ähnliche Inserate von Wohnungen in der Nähe von Jenins (7307)
+- **Rooms:** 4.5
+- **Area:** 130 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-379a8e71534d71d7
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Jenins (7307) - 3 Angebote — https://realadvisor.ch/de/mieten/7307-jenins/wohnung — 4.5 Zimmer — Maisonette mieten Mühleweg 4, 7307 Jenins — Wohnung mieten in Jenins (7307) - 3 Angebote — Maisonette mieten — Mühleweg 4, 7307 Jenins — homegate.ch — Ausssichtsreiche, ruhige 4- 1/2 - Zimmer-Maisonette-Wohnung in Jenins - Bündner Herrschaft — 4.5 Zimmer • 130 m² • Maisonette — Herrlicher Bergblick — Ruhige Lage wie im Adlerhorst — Hochwertige Eichenparkettböden — CHF 2&#x27;280 — CHF 210 m² / Jahr — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von Jenins (7; Wohnung mieten in Jenins (7307) - 3 Angebote — https://realadvisor.ch/de/mieten/7307-jenins/wohnung — 4.5 Zimmer · 130 m² — Maisonette mieten Mühleweg 4, 7307 Jenins — Wohnung mieten in Jenins (7307) - 3 Angebote — Maisonette mieten — Mühleweg 4, 7307 Jenins — homegate.ch — Ausssichtsreiche, ruhige 4- 1/2 - Zimmer-Maisonette-Wohnung in Jenins - Bündner Herrschaft — 4.5 Zimmer • 130 m² • Maisonette — Herrlicher Bergblick — Ruhige Lage wie im Adlerhorst — Hochwertige Eichenparkettböden — CHF 2&#x27;280 — CHF 210 m² / Jahr — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von 
+
+## 4.5 Zimmer — Maisonette Mühleweg 4, 7307 Jenins
+- **Locality:** jenins
+- **Property ID:** rental-829de86a408a8b7db0
+- **Type:** apartment
+- **Address:** Mühleweg 4, 7307 Jenins
+- **Rooms:** 4.5
+- **Area:** 130 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-379a8e71534d71d7
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Jenins (7307) - 3 Angebote — https://realadvisor.ch/de/mieten/7307-jenins/wohnung — 4.5 Zimmer — Maisonette Mühleweg 4, 7307 Jenins — Wohnung mieten in Jenins (7307) - 3 Angebote — CHF 293 m² / Jahr — 1 Dez. 2026 — 4.5 Zimmer • 130 m² • Maisonette — Mühleweg 4, 7307 Jenins — Herrlicher Bergblick — Ruhige Lage wie im Adlerhorst — Hochwertige Eichenparkettböden — CHF 2&#x27;280 — CHF 210 m² / Jahr — homegate.ch — Maisonette mieten; Wohnung mieten in Jenins (7307) - 3 Angebote — https://realadvisor.ch/de/mieten/7307-jenins/wohnung — 4.5 Zimmer · 130 m² — Maisonette Mühleweg 4, 7307 Jenins — Wohnung mieten in Jenins (7307) - 3 Angebote — CHF 293 m² / Jahr — 1 Dez. 2026 — 4.5 Zimmer • 130 m² • Maisonette — Mühleweg 4, 7307 Jenins — Herrlicher Bergblick — Ruhige Lage wie im Adlerhorst — Hochwertige Eichenparkettböden — CHF 2&#x27;280 — CHF 210 m² / Jahr — homegate.ch — Maisonette mieten
+
+## 4.5 Zimmer — Mühleweg 4, 7307 Jenins
+- **Locality:** jenins
+- **Property ID:** rental-01109f43ebd0ca7553
+- **Type:** apartment
+- **Address:** Mühleweg 4, 7307 Jenins
+- **Rooms:** 4.5
+- **Area:** 130 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-379a8e71534d71d7
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:27:13.113Z
+- **Sources:** Wohnung mieten in Jenins (7307) - 3 Angebote — https://realadvisor.ch/de/mieten/7307-jenins/wohnung — 4.5 Zimmer — Mühleweg 4, 7307 Jenins — CHF 1&#x27;950 — CHF 293 m² / Jahr — 1 Dez. 2026 — 4.5 Zimmer • 130 m² • Maisonette — Mühleweg 4, 7307 Jenins — Herrlicher Bergblick — Ruhige Lage wie im Adlerhorst — Hochwertige Eichenparkettböden — CHF 2&#x27;280 — CHF 210 m² / Jahr — homegate.ch — Maisonette mieten
+
+## Ferienwohnung im Pramalinis
+- **Locality:** jenins
+- **Property ID:** rental-16438751b1cc8b5d69
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T09:10:30.642Z
+- **Sources:** Ferienwohnungen in Jenins \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/jenins/ — Ferienwohnung im Pramalinis — Ferienwohnungen in Jenins \| Schweiz Tourismus — Mehr erfahren über: Heidi Holiday - Grand Maisonette-Attica
+
+## Heidi Holiday - Grand Maisonette-Attica
+- **Locality:** jenins
+- **Property ID:** rental-ef2d14b953a4227f0a
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2021 — catalogue publication; exact rental dates unverified — doc-d75c6fa6ea9b9430
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T09:10:30.642Z
+- **Sources:** Ferienwohnungen in Jenins \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/jenins/ — Heidi Holiday - Grand Maisonette-Attica — Ferienwohnungen in Jenins \| Schweiz Tourismus — Liste Schliessen Karte — 2 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Jenins — Tag jenins löschen — Heidi Holiday - Grand Maisonette-Attica — Jenins — 1 Woche — ab CHF 2021.– — Mehr erfahren über: Heidi Holiday - Grand Maisonette-Attica
+
+## Alp Resort Ski In/Ski Out
+- **Locality:** laax
+- **Property ID:** rental-3c39b75f2da00fc354
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Alp Resort Ski In/Ski Out — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Curnera I/6 — Alp Resort Ski In/Ski Out — Laax Murschetg — 1 Woche — ab CHF 1890.– — Mehr erfahren über: Alp Resort Ski In/Ski Out — Casa Zappaterra — Laax Murschetg
+
+## Alpenbijou "CASA BIALA"
+- **Locality:** laax
+- **Property ID:** rental-df6dd68d744942ea34
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Alpenbijou "CASA BIALA" — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: BlackSummit Wohnungen — Alpenbijou "CASA BIALA" — Laax GR — 1 Woche — ab CHF 1050.– — Mehr erfahren über: Alpenbijou "CASA BIALA" — Val Mulin 14.1 — Laax
+
+## Armeria
+- **Locality:** laax
+- **Property ID:** rental-1346e39a3055583ec1
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Armeria — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: BlackSummit Wohnungen — Armeria — Laax — 1 Woche — ab CHF 1531.– — Mehr erfahren über: Armeria — Sur Vitg — Laax
+
+## Baumann Laax Riva
+- **Locality:** laax
+- **Property ID:** rental-55eaf9223b86b3da87
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Baumann Laax Riva — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Casa Ual / Capaul — Baumann Laax Riva — Laax GR — 1 Woche — ab CHF 980.– — Mehr erfahren über: Baumann Laax Riva — Curnera I/6 — Laax Murschetg
+
+## BergSicht
+- **Locality:** laax
+- **Property ID:** rental-27a865e2dc19ae51e8
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — BergSicht — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Superior Alpine — BergSicht — Laax — 1 Woche — ab CHF 837.– — Mehr erfahren über: BergSicht — Superior Alpine — Laax
+
+## BlackSummit Wohnungen
+- **Locality:** laax
+- **Property ID:** rental-27f661ba33da55f791
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — BlackSummit Wohnungen — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Darschalè 11 — BlackSummit Wohnungen — Laax — 1 Woche — ab CHF 989.– — Mehr erfahren über: BlackSummit Wohnungen — BlackSummit Wohnungen — Laax
+
+## Casa Migiur
+- **Locality:** laax
+- **Property ID:** rental-d526dd28f3892e12ca
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Casa Migiur — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Cristallina Mountain Home — Casa Migiur — Laax Dorf — 1 Woche — ab CHF 1015.– — Mehr erfahren über: Casa Migiur — Casa Ual / Capaul — Laax Dorf
+
+## Casa Schumellins
+- **Locality:** laax
+- **Property ID:** rental-f804d94f44cd7ab23a
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Casa Schumellins — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Superior Alpine — Casa Schumellins — Laax — 1 Woche — ab CHF 748.– — Mehr erfahren über: Casa Schumellins — Cosy Alpine — Laax
+
+## Casa Ual / Capaul
+- **Locality:** laax
+- **Property ID:** rental-ad49b7e699c66241db
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Casa Ual / Capaul — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Casa Migiur — Casa Ual / Capaul — Laax Dorf — 1 Woche — ab CHF 804.– — Mehr erfahren über: Casa Ual / Capaul — Baumann Laax Riva — Laax GR
+
+## Casa Zappaterra
+- **Locality:** laax
+- **Property ID:** rental-49ea4cab9c8fc6d8e2
+- **Type:** apartment
+- **Address:** Darschalè 11, Laax
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Casa Zappaterra — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Alp Resort Ski In/Ski Out — Casa Zappaterra — Laax Murschetg — 1 Woche — ab CHF 1263.– — Mehr erfahren über: Casa Zappaterra — Darschalè 11 — Laax
+
+## Center Communal D1
+- **Locality:** laax
+- **Property ID:** rental-2821e91a0e349dfc95
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Center Communal D1 — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Peaks Place — Center Communal D1 — Laax — 1 Woche — ab CHF 671.– — Mehr erfahren über: Center Communal D1 — Suchergebnisseiten — Seite
+
+## Comfort Alpine
+- **Locality:** laax
+- **Property ID:** rental-4cb223abe61f9dfd56
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Comfort Alpine — Ferienwohnungen in Laax \| Schweiz Tourismus — Liste Schliessen Karte — 137 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Laax — Tag laax löschen — Comfort Alpine — Laax — 1 Woche — ab CHF 1467.– — Mehr erfahren über: Comfort Alpine — Superior Alpine — Laax
+
+## Cosy Alpine
+- **Locality:** laax
+- **Property ID:** rental-e97b20514e3ca6b165
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Cosy Alpine — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Casa Schumellins — Cosy Alpine — Laax — 1 Woche — ab CHF 1322.– — Mehr erfahren über: Cosy Alpine — Ferienwohnung, Laret 6/1 - Ski-In-Out -Defoer — Laax Murschetg
+
+## Cristallina Mountain Home
+- **Locality:** laax
+- **Property ID:** rental-5853040b360472575a
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Cristallina Mountain Home — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: La Prada — Cristallina Mountain Home — Laax Uletsch — 1 Woche — ab CHF 745.– — Mehr erfahren über: Cristallina Mountain Home — Casa Migiur — Laax Dorf
+
+## Curnera 9/4
+- **Locality:** laax
+- **Property ID:** rental-a6a7427df70057d8f5
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Curnera 9/4 — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Sur Vitg — Curnera 9/4 — Laax — 1 Woche — ab CHF 968.– — Mehr erfahren über: Curnera 9/4 — Val Mulin 9.1B — Laax
+
+## Curnera I/6
+- **Locality:** laax
+- **Property ID:** rental-cdc878c5a4ea7cb020
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Curnera I/6 — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Baumann Laax Riva — Curnera I/6 — Laax Murschetg — 1 Woche — ab CHF 1105.– — Mehr erfahren über: Curnera I/6 — Alp Resort Ski In/Ski Out — Laax Murschetg
+
+## Darschalè 11
+- **Locality:** laax
+- **Property ID:** rental-ceba09b52b27349ddb
+- **Type:** apartment
+- **Address:** Darschalè 11, Laax
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Darschalè 11 — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Casa Zappaterra — Darschalè 11 — Laax — 1 Woche — ab CHF 1048.– — Mehr erfahren über: Darschalè 11 — BlackSummit Wohnungen — Laax
+
+## Ferienwohnung, Laret 6/1 - Ski-In-Out -Defoer
+- **Locality:** laax
+- **Property ID:** rental-b791f112745bca5818
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Ferienwohnung, Laret 6/1 - Ski-In-Out -Defoer — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Cosy Alpine — Ferienwohnung, Laret 6/1 - Ski-In-Out -Defoer — Laax Murschetg — 1 Woche — ab CHF 818.– — Mehr erfahren über: Ferienwohnung, Laret 6/1 - Ski-In-Out -Defoer — Signinablick — Laax Dorf
+
+## La Prada
+- **Locality:** laax
+- **Property ID:** rental-6f88e701002e63ae3d
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — La Prada — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Mountain View Val Mulin 8 — Anzeige — La Prada — Laax Dorf — 1 Woche — ab CHF 740.– — Mehr erfahren über: La Prada — Cristallina Mountain Home — Laax Uletsch
+
+## Melina
+- **Locality:** laax
+- **Property ID:** rental-38647b0a47bd44c1be
+- **Type:** apartment
+- **Address:** Mountain View Val Mulin 8, Laax Murschetg
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Melina — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Val Signina — Melina — Laax — 1 Woche — ab CHF 1573.– — Mehr erfahren über: Melina — Mountain View Val Mulin 8 — Laax Murschetg
+
+## Mountain View Val Mulin 8
+- **Locality:** laax
+- **Property ID:** rental-3a58ea478e21f6f63d
+- **Type:** apartment
+- **Address:** Mountain View Val Mulin 8, Laax Murschetg
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Mountain View Val Mulin 8 — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Melina — Mountain View Val Mulin 8 — Laax Murschetg — 1 Woche — ab CHF 1237.– — Mehr erfahren über: Mountain View Val Mulin 8 — Anzeige — La Prada
+
+## Peaks Place
+- **Locality:** laax
+- **Property ID:** rental-e334cbcd646855d144
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Peaks Place — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Val Mulin 9.1B — Peaks Place — Laax — 1 Woche — ab CHF 1540.– — Mehr erfahren über: Peaks Place — Center Communal D1 — Laax
+
+## Pignia 2 / Greulich
+- **Locality:** laax
+- **Property ID:** rental-c9d930f70e8c40a195
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Pignia 2 / Greulich — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: BlackSummit Wohnungen — Pignia 2 / Greulich — Laax Dorf — 1 Woche — ab CHF 1000.– — Mehr erfahren über: Pignia 2 / Greulich — Transport & Aufenthalt — Reisen in der Schweiz
+
+## Signinablick
+- **Locality:** laax
+- **Property ID:** rental-6de3370264be526355
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Signinablick — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Ferienwohnung, Laret 6/1 - Ski-In-Out -Defoer — Signinablick — Laax Dorf — 1 Woche — ab CHF 952.– — Mehr erfahren über: Signinablick — Val Signina — Laax
+
+## Superior Alpine
+- **Locality:** laax
+- **Property ID:** rental-e8769c46517e7c2e50
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Superior Alpine — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Comfort Alpine — Superior Alpine — Laax — 1 Woche — ab CHF 1686.– — Mehr erfahren über: Superior Alpine — Superior Alpine — Laax
+
+## Sur Vitg
+- **Locality:** laax
+- **Property ID:** rental-5836444b3b5e135792
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Sur Vitg — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Armeria — Sur Vitg — Laax — 1 Woche — ab CHF 1745.– — Mehr erfahren über: Sur Vitg — Curnera 9/4 — Laax
+
+## Val Mulin 14.1
+- **Locality:** laax
+- **Property ID:** rental-79febe995dd93de2f6
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Val Mulin 14.1 — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Alpenbijou "CASA BIALA" — Val Mulin 14.1 — Laax — 1 Woche — ab CHF 1071.– — Mehr erfahren über: Val Mulin 14.1 — BlackSummit Wohnungen — Laax
+
+## Val Mulin 9.1B
+- **Locality:** laax
+- **Property ID:** rental-5433c4216582590f43
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Val Mulin 9.1B — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Curnera 9/4 — Val Mulin 9.1B — Laax — 1 Woche — ab CHF 1131.– — Mehr erfahren über: Val Mulin 9.1B — Peaks Place — Laax
+
+## Val Signina
+- **Locality:** laax
+- **Property ID:** rental-f02b73a7ae2be7224f
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Val Signina — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Signinablick — Val Signina — Laax — 1 Woche — ab CHF 573.– — Mehr erfahren über: Val Signina — Melina — Laax
+
+## Val Signina 1-13a
+- **Locality:** laax
+- **Property ID:** rental-27b58f8ea23b2ef1b2
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Laax \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/laax/ — Val Signina 1-13a — Ferienwohnungen in Laax \| Schweiz Tourismus — Mehr erfahren über: Peaks Place Apartment-Hotel & Spa — Val Signina 1-13a — Laax — 1 Woche — ab CHF 1577.– — Mehr erfahren über: Val Signina 1-13a — BlackSummit Wohnungen — Laax
+
+## 1.5 Zimmer — Wohnung Bahnhofstrasse 3, 7302 Landquart
+- **Locality:** landquart
+- **Property ID:** rental-137b64c4344ddc5fd0
+- **Type:** apartment
+- **Address:** Bahnhofstrasse 3, 7302 Landquart
+- **Rooms:** 1.5
+- **Area:** 24 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5efdafd5afcc2cf9
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 1.5 Zimmer — Wohnung Bahnhofstrasse 3, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — CHF 285 m² / Jahr — 13 Nov. 2026 — 1.5 Zimmer • 24 m² • Wohnung — Bahnhofstrasse 3, 7302 Landquart — Heller und luftiger Wohnraum — Moderne Küche mit Balkon — Ruhige Nachbarschaft zur Natur — CHF 600 — CHF 300 m² / Jahr — flatfox.ch — Wohnung mieten; Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 1.5 Zimmer · 24 m² — Wohnung Bahnhofstrasse 3, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — CHF 285 m² / Jahr — 13 Nov. 2026 — 1.5 Zimmer • 24 m² • Wohnung — Bahnhofstrasse 3, 7302 Landquart — Heller und luftiger Wohnraum — Moderne Küche mit Balkon — Ruhige Nachbarschaft zur Natur — CHF 600 — CHF 300 m² / Jahr — flatfox.ch — Wohnung mieten
+
+## 1.5 Zimmer — Wohnung mieten Bahnhofstrasse 3, 7302 Landquart
+- **Locality:** landquart
+- **Property ID:** rental-8ebd5d67b1888631f9
+- **Type:** apartment
+- **Address:** Bahnhofstrasse 3, Mieten Sie eine 1 ½ Zimmer Wohnung in Landquart
+- **Rooms:** 1.5
+- **Area:** 24 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5efdafd5afcc2cf9
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 1.5 Zimmer — Wohnung mieten Bahnhofstrasse 3, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — Wohnung mieten — Bahnhofstrasse 3, 7302 Landquart — flatfox.ch — Mieten Sie eine 1 ½ Zimmer Wohnung in Landquart — 1.5 Zimmer • 24 m² • Wohnung — Heller und luftiger Wohnraum — Moderne Küche mit Balkon — Ruhige Nachbarschaft zur Natur — CHF 600 — CHF 300 m² / Jahr — 8 Immobilien anzeigen — Vermieten Sie Ihre Immobilie selbst; Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 1.5 Zimmer · 24 m² — Wohnung mieten Bahnhofstrasse 3, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — Wohnung mieten — Bahnhofstrasse 3, 7302 Landquart — flatfox.ch — Mieten Sie eine 1 ½ Zimmer Wohnung in Landquart — 1.5 Zimmer • 24 m² • Wohnung — Heller und luftiger Wohnraum — Moderne Küche mit Balkon — Ruhige Nachbarschaft zur Natur — CHF 600 — CHF 300 m² / Jahr — 8 Immobilien anzeigen — Vermieten Sie Ihre Immobilie selbst
+
+## 1.5 Zimmer — Wohnung mieten Sonnenheimstrasse 3, 7302 Landquart
+- **Locality:** landquart
+- **Property ID:** rental-c156a9393362eb2309
+- **Type:** apartment
+- **Address:** Sonnenheimstrasse 3, Dachwohnung in Landquart
+- **Rooms:** 1.5
+- **Area:** 37 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5efdafd5afcc2cf9
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 1.5 Zimmer — Wohnung mieten Sonnenheimstrasse 3, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — Wohnung mieten — Sonnenheimstrasse 3, 7302 Landquart — flatfox.ch — Dachwohnung in Landquart — 1.5 Zimmer • 37 m² • Wohnung — Atemberaubender Bergblick — Zugang zum Gemeinschaftsgarten — Ruhige zentrale Lage — CHF 1&#x27;325 — CHF 430 m² / Jahr — 27 Nov. 2026 — Pensionskasse Graubünden; Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 1.5 Zimmer · 37 m² — Wohnung mieten Sonnenheimstrasse 3, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — Wohnung mieten — Sonnenheimstrasse 3, 7302 Landquart — flatfox.ch — Dachwohnung in Landquart — 1.5 Zimmer • 37 m² • Wohnung — Atemberaubender Bergblick — Zugang zum Gemeinschaftsgarten — Ruhige zentrale Lage — CHF 1&#x27;325 — CHF 430 m² / Jahr — 27 Nov. 2026 — Pensionskasse Graubünden
+
+## 1.5 Zimmer — Wohnung Sonnenheimstrasse 3, 7302 Landquart
+- **Locality:** landquart
+- **Property ID:** rental-dae2d541e90dcfd865
+- **Type:** apartment
+- **Address:** Sonnenheimstrasse 3, 7302 Landquart
+- **Rooms:** 1.5
+- **Area:** 37 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5efdafd5afcc2cf9
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 1.5 Zimmer — Wohnung Sonnenheimstrasse 3, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — CHF 206 m² / Jahr — 15 Nov. 2026 — 1.5 Zimmer • 37 m² • Wohnung — Sonnenheimstrasse 3, 7302 Landquart — Atemberaubender Bergblick — Zugang zum Gemeinschaftsgarten — Ruhige zentrale Lage — CHF 1&#x27;325 — CHF 430 m² / Jahr — flatfox.ch — Wohnung mieten; Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 1.5 Zimmer · 37 m² — Wohnung Sonnenheimstrasse 3, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — CHF 206 m² / Jahr — 15 Nov. 2026 — 1.5 Zimmer • 37 m² • Wohnung — Sonnenheimstrasse 3, 7302 Landquart — Atemberaubender Bergblick — Zugang zum Gemeinschaftsgarten — Ruhige zentrale Lage — CHF 1&#x27;325 — CHF 430 m² / Jahr — flatfox.ch — Wohnung mieten
+
+## 3.5 Zimmer — Möblierte Wohnung Schulstrasse 53, 7302 Landquart
+- **Locality:** landquart
+- **Property ID:** rental-1d0f2b3a9037070c4e
+- **Type:** apartment
+- **Address:** Schulstrasse 53, 7302 Landquart
+- **Rooms:** 3.5
+- **Area:** 75 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5efdafd5afcc2cf9
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 3.5 Zimmer — Möblierte Wohnung Schulstrasse 53, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — CHF 259 m² / Jahr — 1 Dez. 2026 — 3.5 Zimmer • 75 m² • Möblierte Wohnung — Schulstrasse 53, 7302 Landquart — Zugang zur grossen Terrasse — Vollständig möblierte Einrichtung — Waschmöglichkeiten in der Wohnung — CHF 1&#x27;290 — CHF 206 m² / Jahr — homegate.ch — Möblierte Wohnung mieten; Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 3.5 Zimmer · 75 m² — Möblierte Wohnung Schulstrasse 53, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — CHF 259 m² / Jahr — 1 Dez. 2026 — 3.5 Zimmer • 75 m² • Möblierte Wohnung — Schulstrasse 53, 7302 Landquart — Zugang zur grossen Terrasse — Vollständig möblierte Einrichtung — Waschmöglichkeiten in der Wohnung — CHF 1&#x27;290 — CHF 206 m² / Jahr — homegate.ch — Möblierte Wohnung mieten
+
+## 3.5 Zimmer — Wohnung mieten Schulstrasse 53, 7302 Landquart
+- **Locality:** landquart
+- **Property ID:** rental-2e31f4040a7e5b084e
+- **Type:** apartment
+- **Address:** Schulstrasse 53, Möbliertes Wohnobjekt in Landquart
+- **Rooms:** 3.5
+- **Area:** 75 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5efdafd5afcc2cf9
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 3.5 Zimmer — Wohnung mieten Schulstrasse 53, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — Möblierte Wohnung mieten — Schulstrasse 53, 7302 Landquart — homegate.ch — Möbliertes Wohnobjekt in Landquart — 3.5 Zimmer • 75 m² • Möblierte Wohnung — Zugang zur grossen Terrasse — Vollständig möblierte Einrichtung — Waschmöglichkeiten in der Wohnung — CHF 1&#x27;290 — CHF 206 m² / Jahr — 15 Nov. 2026 — 1.5 Zimmer • 37 m² • Wohnung; Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 3.5 Zimmer · 75 m² — Wohnung mieten Schulstrasse 53, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — Möblierte Wohnung mieten — Schulstrasse 53, 7302 Landquart — homegate.ch — Möbliertes Wohnobjekt in Landquart — 3.5 Zimmer • 75 m² • Möblierte Wohnung — Zugang zur grossen Terrasse — Vollständig möblierte Einrichtung — Waschmöglichkeiten in der Wohnung — CHF 1&#x27;290 — CHF 206 m² / Jahr — 15 Nov. 2026 — 1.5 Zimmer • 37 m² • Wohnung
+
+## 4.5 Zimmer — Wohnung Bahnhofstrasse 7, 7302 Landquart
+- **Locality:** landquart
+- **Property ID:** rental-91306537de18027ae4
+- **Type:** apartment
+- **Address:** Bahnhofstrasse 7, 7302 Landquart
+- **Rooms:** 4.5
+- **Area:** 105 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5efdafd5afcc2cf9
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 4.5 Zimmer — Wohnung Bahnhofstrasse 7, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — CHF 212 m² / Jahr — 2 Dez. 2026 — Th. Coray AG — 4.5 Zimmer • 105 m² • Wohnung — Bahnhofstrasse 7, 7302 Landquart — Neue moderne Küche — Geräumige Terrasse 45m2 — Gemütliche Cheminée-Atmosphäre — CHF 2&#x27;490 — CHF 285 m² / Jahr — newhome.ch — Th. Coray AG; Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 4.5 Zimmer — Wohnung mieten Bahnhofstrasse 7, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — Wohnung mieten — Bahnhofstrasse 7, 7302 Landquart — newhome.ch — renovierte Attika-Wohnung an zentraler Lage — 4.5 Zimmer • 105 m² • Wohnung — Neue moderne Küche — Geräumige Terrasse 45m2 — Gemütliche Cheminée-Atmosphäre — CHF 2&#x27;490 — CHF 285 m² / Jahr — 13 Nov. 2026 — 1.5 Zimmer • 24 m² • Wohnung; Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 4.5 Zimmer · 105 m² — Wohnung Bahnhofstrasse 7, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — CHF 212 m² / Jahr — 2 Dez. 2026 — Th. Coray AG — 4.5 Zimmer • 105 m² • Wohnung — Bahnhofstrasse 7, 7302 Landquart — Neue moderne Küche — Geräumige Terrasse 45m2 — Gemütliche Cheminée-Atmosphäre — CHF 2&#x27;490 — CHF 285 m² / Jahr — newhome.ch — Th. Coray AG; Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 4.5 Zimmer · 105 m² — Wohnung mieten Bahnhofstrasse 7, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — Wohnung mieten — Bahnhofstrasse 7, 7302 Landquart — newhome.ch — renovierte Attika-Wohnung an zentraler Lage — 4.5 Zimmer • 105 m² • Wohnung — Neue moderne Küche — Geräumige Terrasse 45m2 — Gemütliche Cheminée-Atmosphäre — CHF 2&#x27;490 — CHF 285 m² / Jahr — 13 Nov. 2026 — 1.5 Zimmer • 24 m² • Wohnung
+
+## 4.5 Zimmer — Wohnung mieten Vilanstrasse 13, 7302 Landquart
+- **Locality:** landquart
+- **Property ID:** rental-8b332c4cc7ca3b2c34
+- **Type:** apartment
+- **Address:** Vilanstrasse 13, 5-Zimmer-Wohnung Landquart ab März 2027
+- **Rooms:** 4.5
+- **Area:** 110 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5efdafd5afcc2cf9
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 4.5 Zimmer — Wohnung mieten Vilanstrasse 13, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — Wohnung mieten — Vilanstrasse 13, 7302 Landquart — newhome.ch — 4,5-Zimmer-Wohnung Landquart ab März 2027 — 4.5 Zimmer • 110 m² • Wohnung — Moderne Infrastruktur — Nah am Nahverkehr — Bequemer Liftzugang — CHF 1&#x27;945 — CHF 212 m² / Jahr — 2 Dez. 2026 — Th. Coray AG; Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 4.5 Zimmer · 110 m² — Wohnung mieten Vilanstrasse 13, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — Wohnung mieten — Vilanstrasse 13, 7302 Landquart — newhome.ch — 4,5-Zimmer-Wohnung Landquart ab März 2027 — 4.5 Zimmer • 110 m² • Wohnung — Moderne Infrastruktur — Nah am Nahverkehr — Bequemer Liftzugang — CHF 1&#x27;945 — CHF 212 m² / Jahr — 2 Dez. 2026 — Th. Coray AG
+
+## 4.5 Zimmer — Wohnung Vilanstrasse 13, 7302 Landquart
+- **Locality:** landquart
+- **Property ID:** rental-947e77ccab61230d99
+- **Type:** apartment
+- **Address:** Vilanstrasse 13, 7302 Landquart
+- **Rooms:** 4.5
+- **Area:** 110 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5efdafd5afcc2cf9
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 4.5 Zimmer — Wohnung Vilanstrasse 13, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — CHF 430 m² / Jahr — 27 Nov. 2026 — Pensionskasse Graubünden — 4.5 Zimmer • 110 m² • Wohnung — Vilanstrasse 13, 7302 Landquart — Moderne Infrastruktur — Nah am Nahverkehr — Bequemer Liftzugang — CHF 1&#x27;945 — CHF 212 m² / Jahr — newhome.ch — Pensionskasse Graubünden; Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 4.5 Zimmer · 110 m² — Wohnung Vilanstrasse 13, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — CHF 430 m² / Jahr — 27 Nov. 2026 — Pensionskasse Graubünden — 4.5 Zimmer • 110 m² • Wohnung — Vilanstrasse 13, 7302 Landquart — Moderne Infrastruktur — Nah am Nahverkehr — Bequemer Liftzugang — CHF 1&#x27;945 — CHF 212 m² / Jahr — newhome.ch — Pensionskasse Graubünden
