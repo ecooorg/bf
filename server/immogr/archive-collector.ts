@@ -916,7 +916,7 @@ export function selectPropertyProcessingLocalities<T extends {id:string}>(locali
 }
 function reliableAreaSqmFromQuote(value:string):number|null {
   const quote=String(value||'');
-  const matches=[...quote.matchAll(/\b(\d{1,4}(?:[.,]\d+)?)\s*(?:m²|m2|qm)\b/giu)];
+  const matches=[...quote.matchAll(/\\b(\\d{1,4}(?:[.,]\\d+)?)\\s*(?:m²|m2|qm)(?=\\s|[;,.)]|$)/giu)];
   for(const match of matches){
     const index=Number(match.index||0);
     const before=quote.slice(Math.max(0,index-28),index);
