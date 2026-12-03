@@ -605,14 +605,14 @@ export function parsePublicPropertySearchResults(html:string,queryUrl:string,loc
   return leads;
 }
 export function parseSwissNewspaperSearchResults(html:string,queryUrl:string,localityId:string,knownUrls:string[]=[]):Lead[] {
- const seen=new Set(knownUrls.map(value=>{try{const u=new URL(value);u.hostname=u.hostname.replace(/^www\\./,'');u.hash='';return u.toString();}catch{return value;}}));
+ const seen=new Set(knownUrls.map(value=>{try{const u=new URL(value);u.hostname=u.hostname.replace(/^www\./,'');u.hash='';return u.toString();}catch{return value;}}));
  const leads:Lead[]=[];
  // Veridian renders its article links directly in the result HTML. Do not depend on
  // DuckDuckGo result classes: the archive page has no such markup and DDG can block bots.
- const anchor=/<a\\b([^>]*)>([\\s\\S]*?)<\\/a>/gi;let match:RegExpExecArray|null;
+ const anchor=/<a\b([^>]*)>([\s\S]*?)<\/a>/gi;let match:RegExpExecArray|null;
  while((match=anchor.exec(String(html||'')))!==null){
   const attrs=String(match[1]||'');
-  const href=attrs.match(/\\bhref\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))/i);
+  const href=attrs.match(/\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i);
   const rawHref=href?.[1]??href?.[2]??href?.[3];if(!rawHref)continue;
   let target:URL;
   try{target=new URL(decodeArchiveHtmlAttribute(rawHref),queryUrl);target.hash='';}catch{continue;}
@@ -620,12 +620,12 @@ export function parseSwissNewspaperSearchResults(html:string,queryUrl:string,loc
   if(target.searchParams.get('a')!=='d'||!target.searchParams.get('d'))continue;
   const documentId=target.searchParams.get('d')||'';
   // Veridian article identifiers include a publication/issue id and article/page segment.
-  if(!/^[A-Za-z0-9_-]+(?:\\.[A-Za-z0-9_-]+)+$/.test(documentId))continue;
+  if(!/^[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)+$/.test(documentId))continue;
   target.searchParams.sort();
   const url=target.toString();
-  const dedupeKey=url.replace(/^https:\\/\\/(?:www\\.)?/,'https://');
+  const dedupeKey=url.replace(/^https:\/\/(?:www\.)?/,'https://');
   if(seen.has(url)||seen.has(dedupeKey)||isArchiveSearchListingUrl(url))continue;
-  const label=decodePublicPropertySearchText(String(match[2]||'').replace(/<[^>]*>/g,' ')).replace(/\\s+/g,' ').trim();
+  const label=decodePublicPropertySearchText(String(match[2]||'').replace(/<[^>]*>/g,' ')).replace(/\s+/g,' ').trim();
   if(!label||/über die sammlung|about this collection|search results|alle ausgaben|all issues/i.test(label))continue;
   const title='Newspaper article for '+localityId+': '+label;
   leads.push({recordId:stableArchiveId(localityId+'|'+url),locality:localityId,family:'historical_newspapers_and_classifieds',
@@ -655,7 +655,7 @@ async function fetchSwissNewspaperSearchBatch(locality:any,knownUrls:Set<string>
   if(!['www.e-newspaperarchives.ch','e-newspaperarchives.ch'].includes(finalUrl.hostname.toLowerCase()))return {leads:[],status:'veridian_redirect_outside_archive',queryUrl};
   const html=await response.text();
   if(Buffer.byteLength(html,'utf8')>8_000_000)return {leads:[],status:'veridian_response_too_large',queryUrl};
-  if(/captcha|robot check|access denied|request rejected/i.test(html)&&!/<a\\b[^>]*href/i.test(html))return {leads:[],status:'veridian_access_challenge',queryUrl};
+  if(/captcha|robot check|access denied|request rejected/i.test(html)&&!/<a\b[^>]*href/i.test(html))return {leads:[],status:'veridian_access_challenge',queryUrl};
   const leads=parseSwissNewspaperSearchResults(html,queryUrl,locality.id,[...knownUrls]);
   return {leads,status:leads.length?'article_permalinks_found':'veridian_no_article_links',queryUrl};
  }catch(error){return {leads:[],status:'veridian_search_error:'+String((error as Error)?.message||error).slice(0,100),queryUrl};}
@@ -813,9 +813,9 @@ async function discoverNextArchiveSources(requestedLocalityId?:string):Promise<R
   const added:any[]=[];
   for(const outcome of outcomes){
     const task=inventory.discoveryTasks.find((item:any)=>item.locality===outcome.locality);
-    const providerErrors=Object.entries(outcome.providers).filter(([,status]:any)=>String(status).startsWith('error')||String(status).startsWith('http_'));
-    if(task){task.lastProbedAt=now;if(outcome.providers.wayback!=='cooldown_24h')task.lastWaybackProbedAt=now;task.lastProvider='wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search';task.lastProviderStatuses=outcome.providers;task.lastStatus=outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates';task.lastErrorProviders=providerErrors;task.ePeriodicaNextPage=outcome.ePage;task.swissCollectionsNextPage=outcome.sPage;task.internetArchiveNextPage=outcome.iaPage;task.openAlexCursor=outcome.openAlexCursor;task.openAlexPages=outcome.openAlexPages;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
-    else inventory.discoveryTasks.push({locality:outcome.locality,lastProbedAt:now,lastWaybackProbedAt:now,lastProvider:'wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search',lastProviderStatuses:outcome.providers,lastStatus:outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates',lastErrorProviders:providerErrors,ePeriodicaNextPage:outcome.ePage,swissCollectionsNextPage:outcome.sPage,internetArchiveNextPage:outcome.iaPage,openAlexCursor:outcome.openAlexCursor,openAlexPages:outcome.openAlexPages,leadsAdded:outcome.leads.length});
+    const providerErrors=Object.entries(outcome.providers).filter(([,status]:any)=>/^(?:error|http_|search_http_|veridian_http_|veridian_access_challenge|veridian_redirect_)/.test(String(status)));
+    if(task){task.lastProbedAt=now;if(outcome.providers.wayback!=='cooldown_24h')task.lastWaybackProbedAt=now;task.lastProvider='wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers';task.lastProviderStatuses=outcome.providers;task.lastStatus=outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates';task.lastErrorProviders=providerErrors;task.ePeriodicaNextPage=outcome.ePage;task.swissCollectionsNextPage=outcome.sPage;task.internetArchiveNextPage=outcome.iaPage;task.openAlexCursor=outcome.openAlexCursor;task.openAlexPages=outcome.openAlexPages;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
+    else inventory.discoveryTasks.push({locality:outcome.locality,lastProbedAt:now,lastWaybackProbedAt:now,lastProvider:'wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers',lastProviderStatuses:outcome.providers,lastStatus:outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates',lastErrorProviders:providerErrors,ePeriodicaNextPage:outcome.ePage,swissCollectionsNextPage:outcome.sPage,internetArchiveNextPage:outcome.iaPage,openAlexCursor:outcome.openAlexCursor,openAlexPages:outcome.openAlexPages,leadsAdded:outcome.leads.length});
     for(const lead of outcome.leads){if(!inventory.records.some((row:any)=>row.url===lead.url&&row.locality===lead.locality))added.push(lead);}
   }
   if(added.length)inventory.records=[...(inventory.records||[]),...added];
