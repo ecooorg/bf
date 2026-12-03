@@ -83,6 +83,18 @@
       "lastCheckedAt": "2026-12-03T06:55:31.813Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9c405c359d58a26c",
+      "localityId": "bonaduz",
+      "name": "Ferienwohnungen in Bonaduz | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/bonaduz/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T08:41:50.960Z",
+      "lastCheckedAt": "2026-12-03T08:41:50.960Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
