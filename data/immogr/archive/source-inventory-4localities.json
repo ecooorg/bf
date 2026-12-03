@@ -14539,13 +14539,14 @@
       "url": "https://archive.org/download/clementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon/Clementi%20Piano%20Concerto%20C%20Major%20-%20Els%20Biesemans%20%28Fortepiano%29%20%20La%20Cetra%2C%20conducted%20by%20Andrea%20Marcon.mp4",
       "period": "Discovered as a linked public archive/document from Internet Archive record for St. Peter: Muzio Clementi, CONCERTO PER PIANOFORTE E ORCHESTRA - Els Biesemans, Andrea Marcon",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "manual_review",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/details/clementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon",
-      "attempts": 3,
-      "lastAttemptAt": "2026-12-03T06:47:22.364Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-03T06:18:44.851Z",
       "lastError": "SOURCE_TOO_LARGE",
-      "failureClass": "response_size_limit"
+      "nextAttemptAt": "2026-12-03T06:28:45.560Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-fb4a406530952e74",
@@ -14725,35 +14726,11 @@
       "title": "SwissCollections record for Domat/Ems: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:12 500] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 26",
       "url": "https://swisscollections.ch/Record/991057426449705501?sid=268753276",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "capture_attempted",
+      "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-03T06:46:51.363Z",
-      "lastError": "fetch failed",
-      "nextAttemptAt": "2026-12-03T06:52:11.725Z",
-      "failureClass": "transient"
-    },
-    {
-      "recordId": "src-5e27aeb82811d458",
-      "locality": "tschiertschen",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Tschiertschen: Arosa, Langwies, Peist, St. Peter-Pagig, Lüen, Castiel, Calfreisen, Molinis, Tschiertschen-Praden : [Ortsplan] 2011 2 Pläne auf 1 Blatt 1:10 500 und 1:14 000 ; E 9°34'-E 9°43'/N 46°51'-N 46°45' Zürich, ZB, Kartensammlung , 16 Jh 09: 45",
-      "url": "https://swisscollections.ch/Record/991062654079705501?sid=268753495",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Tschiertschen%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record",
-      "sourceId": "src-5e27aeb82811d458",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-03T06:50:27.415Z",
-      "finalUrl": "https://swisscollections.ch/Record/991062654079705501?sid=268753495",
-      "captureReason": null,
-      "capturedAt": "2026-12-03T06:50:27.415Z"
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14781,8 +14758,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-03T06:50:27.415Z",
+  "collectionCursorLocality": "churwalden",
+  "lastCollectionAt": "2026-12-03T06:23:10.238Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
@@ -14962,26 +14939,26 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T06:46:41.239Z",
-      "leadsAdded": 27,
+      "lastProbedAt": "2026-12-02T21:25:10.395Z",
+      "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
-        "swisscollections": "error:The operation was aborted due to timeout",
+        "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_local_matches"
+        "openalex": "http_429"
       },
       "lastErrorProviders": [
         [
-          "swisscollections",
-          "error:The operation was aborted due to timeout"
+          "openalex",
+          "http_429"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:42:14.534Z"
@@ -15502,21 +15479,26 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T06:50:17.411Z",
-      "leadsAdded": 30,
+      "lastProbedAt": "2026-12-02T23:44:28.270Z",
+      "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_local_matches",
-        "openalex": "no_results"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "lastErrorProviders": [
+        [
+          "openalex",
+          "http_429"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T21:03:27.735Z"
@@ -16386,7 +16368,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "tschiertschen",
-  "lastDiscoveryAt": "2026-12-03T06:50:17.411Z",
-  "propertyProcessingCursorLocality": "malans"
+  "discoveryCursorLocality": "domat-ems",
+  "lastDiscoveryAt": "2026-12-03T06:22:58.141Z",
+  "propertyProcessingCursorLocality": "maienfeld"
 }
