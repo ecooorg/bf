@@ -16516,6 +16516,19 @@
       "lastAttemptAt": "2026-12-03T09:36:53.912Z",
       "lastError": "SOURCE_HTTP_403",
       "failureClass": "access_restricted_or_not_found"
+    },
+    {
+      "recordId": "src-731a64df65ffd85d",
+      "locality": "bonaduz",
+      "family": "rental_portals",
+      "title": "5 Wohnung mieten in Bonaduz - comparis.ch",
+      "url": "https://www.comparis.ch/immobilien/marktplatz/bonaduz/wohnung/mieten",
+      "period": "Current rental/accommodation listing result for bonaduz; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Bonaduz%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -16596,7 +16609,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T08:41:29.211Z",
+      "lastProbedAt": "2026-12-03T09:37:42.773Z",
       "leadsAdded": 20,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastStatus": "probed_no_candidates",
@@ -16609,9 +16622,9 @@
         "public_property_search": "no_results"
       },
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:26:38.564Z"
@@ -16628,22 +16641,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T08:41:29.211Z",
-      "leadsAdded": 30,
+      "lastProbedAt": "2026-12-03T09:37:42.773Z",
+      "leadsAdded": 31,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
-      "lastStatus": "probed_no_candidates",
+      "lastStatus": "leads_added",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
         "openalex": "no_local_matches",
-        "public_property_search": "no_results"
+        "public_property_search": "leads_added"
       },
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:30:19.098Z"
@@ -16803,7 +16816,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T08:44:55.065Z",
+      "lastProbedAt": "2026-12-03T09:37:42.773Z",
       "leadsAdded": 26,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
@@ -16816,9 +16829,9 @@
       },
       "lastStatus": "probed_no_candidates",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:47:54.740Z"
@@ -16931,7 +16944,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T08:41:29.211Z",
+      "lastProbedAt": "2026-12-03T09:37:42.773Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
@@ -16944,9 +16957,9 @@
       },
       "lastStatus": "probed_no_candidates",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T21:10:33.213Z"
@@ -17000,22 +17013,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T08:44:55.065Z",
+      "lastProbedAt": "2026-12-03T09:37:42.773Z",
       "leadsAdded": 29,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "leads_added",
+        "internet_archive": "no_local_matches",
         "openalex": "no_local_matches",
         "public_property_search": "no_results"
       },
-      "lastStatus": "leads_added",
+      "lastStatus": "probed_no_candidates",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:06:04.818Z"
@@ -18038,7 +18051,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "scharans",
-  "lastDiscoveryAt": "2026-12-03T09:36:43.264Z",
+  "discoveryCursorLocality": "reichenau",
+  "lastDiscoveryAt": "2026-12-03T09:37:42.773Z",
   "propertyProcessingCursorLocality": "malans"
 }
