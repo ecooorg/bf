@@ -179,6 +179,18 @@
       "lastCheckedAt": "2026-12-03T11:53:42.507Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6f81ac656793bdee",
+      "localityId": "flims",
+      "name": "Zürich",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/zuerich",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:53:47.806Z",
+      "lastCheckedAt": "2026-12-03T11:53:47.806Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
