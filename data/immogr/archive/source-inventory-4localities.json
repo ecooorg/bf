@@ -14907,11 +14907,17 @@
       "title": "Ferienwohnungen in Rodels - Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/rodels/",
       "period": "Current rental/accommodation listing result for rodels; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Rodels%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-2941471030c542c8",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:27:58.358Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/rodels/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:27:58.358Z"
     },
     {
       "recordId": "src-91f799034c5ac2e0",
@@ -15030,8 +15036,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "malans",
-  "lastCollectionAt": "2026-12-03T07:21:59.000Z",
+  "collectionCursorLocality": "rodels",
+  "lastCollectionAt": "2026-12-03T07:27:58.358Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

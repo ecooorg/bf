@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-02T23:09:56.543Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2941471030c542c8",
+      "localityId": "rodels",
+      "name": "Ferienwohnungen in Rodels - Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/rodels/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:27:58.358Z",
+      "lastCheckedAt": "2026-12-03T07:27:58.358Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
