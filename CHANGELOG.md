@@ -12,7 +12,7 @@ Correct source-backed ImmoGR address, room-count and listing-title errors; remov
 - **DUPLICATES:** 15 residential exact card-field-match groups remain after excluding one non-property excerpt pair; the supplied audit claimed 18 groups. No groups were merged because the required dwelling-identity evidence was not established; all 15 groups remain flagged for review.
 - **REPORT / EXPORT:** Contact and remediation report saved at `data/immogr/reports/remediation-2026-12-03.md`; canonical Markdown export regenerated from the updated registry (543 cards).
 - **VERSION:** version 133, patch 133.3; package lock metadata synchronized.
-- **VERIFICATION:** JSONL parsing, unique record IDs and registry/export count verified. CI and Render deployment verification pending.
+- **VERIFICATION:** Final registry JSONL, unique IDs and 543-card export count verified. Core CI run 1824 passed on commit `3936ef2` (before the last two data-only exclusions); Render build succeeded and service is LIVE on commit `0e13c80`. Dedicated ImmoGR self-test: NOT_RUN.
 
 ## 2026-12-03 — P133.2 — import owner-supplied rental candidates
 
