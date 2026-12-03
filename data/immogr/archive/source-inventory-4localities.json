@@ -15372,6 +15372,149 @@
       "lastAttemptAt": "2026-12-03T07:49:37.933Z",
       "lastError": "SOURCE_HTTP_404",
       "failureClass": "access_restricted_or_not_found"
+    },
+    {
+      "recordId": "src-a8dfe0f844907c56",
+      "locality": "rhazuns",
+      "family": "rental_portals",
+      "title": "Ferienwohnungen in Rhäzüns | Schweiz Tourismus",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/rhazuns/",
+      "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
+      "sourceType": "public_property_portal_seed"
+    },
+    {
+      "recordId": "src-f468428a47d4aa31",
+      "locality": "rhazuns",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Rhäzüns (7403) - 3 Angebote - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung",
+      "period": "Current rental/accommodation listing result for rhazuns; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-2279af66ad8a96b6",
+      "locality": "tamins",
+      "family": "rental_portals",
+      "title": "Ferienwohnungen in Tamins | Schweiz Tourismus",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/tamins/",
+      "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
+      "sourceType": "public_property_portal_seed"
+    },
+    {
+      "recordId": "src-aa5ab7bee986e975",
+      "locality": "tamins",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Tamins (7015) - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/7015-tamins/wohnung",
+      "period": "Current rental/accommodation listing result for tamins; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Tamins%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-bf1d5a8624cb33b2",
+      "locality": "trimmis",
+      "family": "rental_portals",
+      "title": "Ferienwohnungen in Trimmis | Schweiz Tourismus",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/trimmis/",
+      "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
+      "sourceType": "public_property_portal_seed"
+    },
+    {
+      "recordId": "src-5d519ffbd16aa3cf",
+      "locality": "trimmis",
+      "family": "rental_portals",
+      "title": "3 Wohnung mieten in Trimmis, 1 neu - comparis.ch",
+      "url": "https://www.comparis.ch/immobilien/marktplatz/trimmis/wohnung/mieten",
+      "period": "Current rental/accommodation listing result for trimmis; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Trimmis%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-457207bc92164b55",
+      "locality": "trimmis",
+      "family": "rental_portals",
+      "title": "11 Immobilien mieten in Trimmis - comparis.ch",
+      "url": "https://www.comparis.ch/immobilien/marktplatz/trimmis/mieten",
+      "period": "Current rental/accommodation listing result for trimmis; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Trimmis%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-c5aa4a28e3836245",
+      "locality": "trimmis",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Trimmis - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung",
+      "period": "Current rental/accommodation listing result for trimmis; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Trimmis%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-121715e6db44d0e4",
+      "locality": "trin",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Trin: VOA [Voice of America] Africa : August 19, 2019 03:00PM-04:00PM EDT",
+      "url": "https://archive.org/details/VOA_Africa_20190819_190000",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Trin%22%20OR%20description%3A%22Trin%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-fecb7850683bf9ec",
+      "locality": "trin",
+      "family": "rental_portals",
+      "title": "Ferienwohnungen in Trin | Schweiz Tourismus",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/trin/",
+      "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
+      "sourceType": "public_property_portal_seed"
+    },
+    {
+      "recordId": "src-0e030777f5c760dc",
+      "locality": "trin-digg",
+      "family": "rental_portals",
+      "title": "Ferienwohnungen in Trin Digg | Schweiz Tourismus",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/trin-digg/",
+      "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
+      "sourceType": "public_property_portal_seed"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15908,26 +16051,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T21:52:31.355Z",
-      "leadsAdded": 26,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:52:51.389Z",
+      "leadsAdded": 28,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "http_429"
+        "openalex": "no_local_matches",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:14:00.935Z"
@@ -15944,26 +16083,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T21:55:51.218Z",
-      "leadsAdded": 24,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:52:51.389Z",
+      "leadsAdded": 26,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_local_matches",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:18:35.729Z"
@@ -15980,26 +16115,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T21:58:52.034Z",
-      "leadsAdded": 24,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:52:51.389Z",
+      "leadsAdded": 28,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_results",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:22:01.375Z"
@@ -16016,21 +16147,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T06:56:31.078Z",
-      "leadsAdded": 32,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:52:51.389Z",
+      "leadsAdded": 34,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
-        "internet_archive": "no_local_matches",
-        "openalex": "no_results"
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "leads_added",
+        "openalex": "no_results",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:28:56.110Z"
@@ -16047,21 +16179,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T07:04:50.829Z",
-      "leadsAdded": 15,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:52:51.389Z",
+      "leadsAdded": 16,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "no_results",
+        "public_property_search": "leads_added"
       },
-      "lastStatus": "probed_no_candidates",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:30:18.756Z"
@@ -16904,7 +17037,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "reichenau",
-  "lastDiscoveryAt": "2026-12-03T07:49:05.736Z",
+  "discoveryCursorLocality": "trin-digg",
+  "lastDiscoveryAt": "2026-12-03T07:52:51.389Z",
   "propertyProcessingCursorLocality": "malans"
 }
