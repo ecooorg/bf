@@ -1,4 +1,4 @@
-import { mergeSavedImmoGRCardsIntoArchiveResults, readLocalityArchiveStatus, searchLocalityArchive } from './locality-archive.ts';
+import { invalidateLocalityArchiveCache, mergeSavedImmoGRCardsIntoArchiveResults, readLocalityArchiveStatus, searchLocalityArchive } from './locality-archive.ts';
 import { runArchiveCollectionCycle, runArchivePropertyProcessingCycle, runArchiveSearchCycle } from './archive-collector.ts';
 import type { Express } from 'express';
 import { randomUUID } from 'node:crypto';
@@ -299,6 +299,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'property-card-processor', event: 'button_processing_started', requestId, localityId }));
     try {
       const result = await runArchiveSearchCycle(localityId);
+      if (!(result.status === 'error' && result.reason === 'UNKNOWN_LOCALITY')) invalidateLocalityArchiveCache(localityId);
       console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'property-card-processor', event: 'button_processing_completed', requestId, localityId, durationMs: Date.now() - startedAt, ...result }));
       if (result.status === 'error' && result.reason === 'UNKNOWN_LOCALITY') {
         return res.status(400).json({ success: false, code: 'UNKNOWN_LOCALITY', error: 'Unknown locality.' });
@@ -377,10 +378,10 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   });
 
   app.get('/api/immogr/status', (_req, res) => {
-    res.json({ product: 'ImmoGR', stage: 'LOCALITY_HISTORICAL_ARCHIVE', liveDiscoveryEnabled: false,
-      liveSearchEnabled: true, externalSearchProvidersEnabled: false, archiveSearchEnabled: true,
+    res.json({ product: 'ImmoGR', stage: 'LOCALITY_HISTORICAL_ARCHIVE', liveDiscoveryEnabled: true,
+      liveSearchEnabled: true, externalSearchProvidersEnabled: true, archiveSearchEnabled: true,
       archiveStorage: 'github_repository_data_immogr_archive',
-      message: 'The ImmoGR button searches only the locality archive checked into this GitHub repository. No external search-engine provider is invoked.' });
+      message: 'The ImmoGR button discovers public rental sources for the selected locality, captures source pages, extracts property cards, and refreshes the GitHub locality archive.' });
   });;
 
 
