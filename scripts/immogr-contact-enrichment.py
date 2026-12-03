@@ -156,7 +156,7 @@ def classify_contact_context(text):
         role,directness="tourism_office","intermediary_contact"
     elif re.search(r"gastgeber|host|ferienwohnungsbesitzer",text,re.I):
         role,directness="host","direct_host_contact"
-    elif re.search(r"eigentümer|owner|landlord|vermieter(?:in)?|verpächter",text,re.I):
+    elif re.search(r"eigentümer|eigentumer|(?:^|[^a-z])owner(?:$|[^a-z])|(?:^|[^a-z])landlord(?:$|[^a-z])|vermieter(?:in)?|verpächter",text,re.I):
         role,directness="owner_landlord","direct_owner_contact"
     else:
         role,directness="public_contact_role_unverified","public_contact_role_unverified"
