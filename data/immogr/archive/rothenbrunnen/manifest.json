@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-03T12:26:50.574Z",
+  "updatedAt": "2026-12-03T12:59:03.010Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -282,7 +282,7 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-03T11:59:27.664Z",
+    "lastProcessedAt": "2026-12-03T12:59:03.010Z",
     "documentsScanned": 7,
     "extractedCandidates": 0,
     "newCards": 0,
@@ -330,9 +330,9 @@
       },
       "doc-529d5d3de249367e": {
         "parserVersion": 25,
-        "textSha256": "1fd14685646ff367756fd5a12e693e1fe4fa45f10b501136fa08d4117588d50a",
+        "textSha256": "cbac3d0ec99d7213217c0f9600905408973860d7670eaeecf1f6c1f84a330bd7",
         "candidateCount": 1,
-        "processedAt": "2026-12-03T11:51:48.250Z"
+        "processedAt": "2026-12-03T12:59:03.010Z"
       }
     }
   },
