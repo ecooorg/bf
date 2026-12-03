@@ -48,8 +48,8 @@ jobs:
           npm run immogr:export-cards
           # Collection refreshes can legitimately change only the retrieval timestamp;
           # compare the canonical export after normalizing that volatile field.
-          git show HEAD:data/PROPERTY_CARDS_ARCHIVE_401.md | sed -E 's/^(- \\*\\*Last checked:\\*\\* ).*/\\1<TIMESTAMP>/' > /tmp/immogr-export-committed.md
-          sed -E 's/^(- \\*\\*Last checked:\\*\\* ).*/\\1<TIMESTAMP>/' data/PROPERTY_CARDS_ARCHIVE_401.md > /tmp/immogr-export-generated.md
+          git show HEAD:data/PROPERTY_CARDS_ARCHIVE_401.md | sed -E 's/^(- \*\*Last checked:\*\* ).*/\1<TIMESTAMP>/' > /tmp/immogr-export-committed.md
+          sed -E 's/^(- \*\*Last checked:\*\* ).*/\1<TIMESTAMP>/' data/PROPERTY_CARDS_ARCHIVE_401.md > /tmp/immogr-export-generated.md
           diff -u /tmp/immogr-export-committed.md /tmp/immogr-export-generated.md
       - name: Verify script allowlist
         run: npm run scripts:integrity
