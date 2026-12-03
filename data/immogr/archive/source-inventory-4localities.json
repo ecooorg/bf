@@ -17337,19 +17337,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
     },
     {
-      "recordId": "src-7aa89d5b4eb6a20d",
-      "sourceId": "src-7aa89d5b4eb6a20d",
-      "locality": "rodels",
-      "family": "rental_portals",
-      "title": "Region Freiburg",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/region-freiburg",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rodels - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
-    },
-    {
       "recordId": "src-6e60c215108d7be9",
       "sourceId": "src-6e60c215108d7be9",
       "locality": "rodels",
@@ -17467,7 +17454,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "rodels",
-  "lastCollectionAt": "2026-12-03T12:25:42.100Z",
+  "lastCollectionAt": "2026-12-03T12:25:51.228Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
