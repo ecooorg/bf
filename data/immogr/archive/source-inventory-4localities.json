@@ -15222,6 +15222,110 @@
       "finalUrl": "https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung",
       "captureReason": null,
       "capturedAt": "2026-12-03T07:41:09.309Z"
+    },
+    {
+      "recordId": "src-20bf99dff776a197",
+      "locality": "igis",
+      "family": "rental_portals",
+      "title": "Ferienwohnungen in Igis | Schweiz Tourismus",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/igis/",
+      "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
+      "sourceType": "public_property_portal_seed"
+    },
+    {
+      "recordId": "src-581d5f154293f013",
+      "locality": "landquart",
+      "family": "rental_portals",
+      "title": "Ferienwohnungen in Landquart | Schweiz Tourismus",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/landquart/",
+      "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
+      "sourceType": "public_property_portal_seed"
+    },
+    {
+      "recordId": "src-d6e7b0d1f107874f",
+      "locality": "landquart",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Landquart - 8 Angebote - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung",
+      "period": "Current rental/accommodation listing result for landquart; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Landquart%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-3cd0d61203f36f5b",
+      "locality": "maladers",
+      "family": "rental_portals",
+      "title": "Ferienwohnungen in Maladers | Schweiz Tourismus",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/maladers/",
+      "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
+      "sourceType": "public_property_portal_seed"
+    },
+    {
+      "recordId": "src-f2908aca92db967f",
+      "locality": "maladers",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Maladers (7026) - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/7026-maladers/wohnung",
+      "period": "Current rental/accommodation listing result for maladers; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Maladers%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-89f64beb71f8a6a0",
+      "locality": "malix",
+      "family": "rental_portals",
+      "title": "Ferienwohnungen in Malix | Schweiz Tourismus",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/malix/",
+      "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
+      "sourceType": "public_property_portal_seed"
+    },
+    {
+      "recordId": "src-f2bc565fdd9e742b",
+      "locality": "malix",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Malix (7074) - 5 Angebote - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/7074-malix/wohnung",
+      "period": "Current rental/accommodation listing result for malix; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Malix%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-f549d60293f02b47",
+      "locality": "reichenau",
+      "family": "rental_portals",
+      "title": "Ferienwohnungen in Reichenau | Schweiz Tourismus",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/reichenau/",
+      "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
+      "sourceType": "public_property_portal_seed"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15524,26 +15628,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T21:28:58.099Z",
-      "leadsAdded": 25,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:49:05.736Z",
+      "leadsAdded": 26,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "http_429"
+        "openalex": "no_local_matches",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:47:54.740Z"
@@ -15560,26 +15660,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T21:30:38.252Z",
-      "leadsAdded": 25,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:49:05.736Z",
+      "leadsAdded": 27,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "http_429"
+        "openalex": "no_local_matches",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:52:06.860Z"
@@ -15596,26 +15692,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T21:40:58.628Z",
-      "leadsAdded": 24,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:49:05.736Z",
+      "leadsAdded": 26,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_results",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:59:36.916Z"
@@ -15632,26 +15724,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T21:44:50.230Z",
-      "leadsAdded": 24,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:49:05.736Z",
+      "leadsAdded": 26,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_results",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:03:07.601Z"
@@ -15742,26 +15830,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T21:48:43.710Z",
-      "leadsAdded": 27,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:49:05.736Z",
+      "leadsAdded": 28,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "http_429"
+        "openalex": "no_local_matches",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:06:04.818Z"
@@ -16774,7 +16858,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "haldenstein",
-  "lastDiscoveryAt": "2026-12-03T07:40:52.780Z",
+  "discoveryCursorLocality": "reichenau",
+  "lastDiscoveryAt": "2026-12-03T07:49:05.736Z",
   "propertyProcessingCursorLocality": "malans"
 }
