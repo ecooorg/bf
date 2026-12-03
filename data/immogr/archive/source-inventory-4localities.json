@@ -16497,19 +16497,6 @@
       "capturedAt": "2026-12-03T09:59:52.592Z"
     },
     {
-      "recordId": "src-ebe2ebe09c784173",
-      "sourceId": "src-ebe2ebe09c784173",
-      "locality": "igis",
-      "family": "rental_portals",
-      "title": "Davos",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/davos",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Igis | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/igis/"
-    },
-    {
       "recordId": "src-13247d3410f3f282",
       "sourceId": "src-13247d3410f3f282",
       "locality": "igis",
@@ -16757,7 +16744,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "igis",
-  "lastCollectionAt": "2026-12-03T10:02:24.330Z",
+  "lastCollectionAt": "2026-12-03T10:02:29.424Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
