@@ -16907,19 +16907,6 @@
       "capturedAt": "2026-12-03T11:54:04.123Z"
     },
     {
-      "recordId": "src-9ff86b720ec9a7e2",
-      "sourceId": "src-9ff86b720ec9a7e2",
-      "locality": "jenins",
-      "family": "rental_portals",
-      "title": "Disentis",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/disentis",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Jenins | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/jenins/"
-    },
-    {
       "recordId": "src-523f8992c2691de6",
       "sourceId": "src-523f8992c2691de6",
       "locality": "jenins",
@@ -16972,7 +16959,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "jenins",
-  "lastCollectionAt": "2026-12-03T11:55:02.508Z",
+  "lastCollectionAt": "2026-12-03T11:55:08.163Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
