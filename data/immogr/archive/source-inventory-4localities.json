@@ -16986,19 +16986,6 @@
       "capturedAt": "2026-12-03T11:58:03.009Z"
     },
     {
-      "recordId": "src-52ed0400fc9ae34e",
-      "sourceId": "src-52ed0400fc9ae34e",
-      "locality": "pratval",
-      "family": "rental_portals",
-      "title": "Celerina",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/celerina",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Pratval | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/pratval/"
-    },
-    {
       "recordId": "src-f7fb98944d673505",
       "sourceId": "src-f7fb98944d673505",
       "locality": "pratval",
@@ -17376,7 +17363,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "pratval",
-  "lastCollectionAt": "2026-12-03T17:44:13.904Z",
+  "lastCollectionAt": "2026-12-03T17:44:18.941Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
