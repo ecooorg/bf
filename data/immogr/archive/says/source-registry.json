@@ -107,6 +107,18 @@
       "lastCheckedAt": "2026-12-03T08:41:34.094Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d81a34bbc77834b1",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: ZingZillas: Series 4: Spread the Word",
+      "canonicalUrl": "https://archive.org/details/zing-zillas-series-4-spread-the-word_202611",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T09:12:32.861Z",
+      "lastCheckedAt": "2026-12-03T09:12:32.861Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
