@@ -7,6 +7,7 @@ on:
       - 'scripts/immogr-archive-process.mjs'
       - 'server/immogr/archive-collector.ts'
       - 'scripts/immogr-manual-zip-import.py'
+      - 'scripts/immogr-extract-manual-zips.py'
       - 'data/immogr/archive/manual_uploads/*.zip'
   schedule:
     - cron: '*/10 * * * *'
