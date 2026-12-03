@@ -8,6 +8,12 @@ The per-locality `archive/<locality>/properties.jsonl` files are ingestion stagi
 
 The scheduled extraction workflow rebuilds the canonical registry after evidence and contact enrichment. The manual locality extraction path also updates the canonical registry atomically with its archive writes. A successful registry update must commit both `properties.jsonl` and `manifest.json` to GitHub `main`.
 
+## Recovery source and export
+
+The immutable original 401-card source is `data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md`. Every canonical-registry rebuild re-reads this file and merges its recoverable residential cards with locality staging and already-canonical records. Never overwrite or delete the original. The root-level `data/PROPERTY_CARDS_ARCHIVE_401.md` is a generated, user-facing export of the canonical registry; it is not an ingestion source. The export script reads only `registry/properties.jsonl`.
+
+The recovery manifest records the total source-section count, imported residential count, excluded records and source SHA-256. Unclassified records remain in the immutable source and are listed for manual review; known non-residential records are not admitted to the residential registry. Shared brochure/catalogue URLs are evidence only and cannot be used as dwelling identity.
+
 ## Identity and residential admission rules
 
 - Admit only independently identifiable apartments, houses and chalets. Reject hotel rooms, parking, garages, lift access, offices, commercial premises, generic accommodation search results and other non-dwellings.
