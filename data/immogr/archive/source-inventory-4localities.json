@@ -15173,11 +15173,17 @@
       "title": "Wohnung mieten in Domat/Ems (7013) - 18 Angebote - RealAdvisor",
       "url": "https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung",
       "period": "Current rental/accommodation listing result for domat-ems; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Domat%2FEms%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-94a6ab1796c946e1",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:41:00.039Z",
+      "finalUrl": "https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:41:00.039Z"
     },
     {
       "recordId": "src-f2b799cd326f42f7",
@@ -15231,8 +15237,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-03T07:35:22.456Z",
+  "collectionCursorLocality": "domat-ems",
+  "lastCollectionAt": "2026-12-03T07:41:00.039Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
