@@ -6,7 +6,7 @@ The screen and Markdown card export now share one English presentation model. Ow
 
 ### Technical record
 
-- **CHANGE:** Add shared display projection, archive-to-Markdown exporter, English UI labels, and user-facing field contract; translate the historical ImmoGR audit documents to English; retain technical provenance in archive data.
+- **CHANGE:** Add shared display projection, archive-to-Markdown exporter, English UI labels, and user-facing field contract; translate historical ImmoGR audit documents and remaining historical changelog text to English; retain technical provenance in archive data.
 - **EXPORT:** Regenerated the 401-card Markdown file from 37 locality archives through the shared presentation contract; temporary staging data was removed.
 - **CI:** Extend the ImmoGR self-test workflow to regenerate-and-diff the 401-card export, check the script allowlist, run archive regressions, type-check, and build.
 - **TEST:** GREEN. ImmoGR archive suite: 98/98 passed; canonical export regeneration/diff, scripts allowlist, TypeScript type-check and production build passed in run 47106943909. Core CI tests, source-first smoke, type-check and production build passed in run 47107470790.
@@ -1393,7 +1393,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 ### Change record
 
-**Summary:** В исходном журнале нет подробного описания. The archived record contains no further verified detail for this entry.
+**Summary:** The original log contains no detailed description. The archived record contains no further verified detail for this entry.
 
 ### Change record
 
@@ -1405,7 +1405,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 ### Technical record
 
-**Summary:** В исходном журнале нет подробного описания. The archived record contains no further verified detail for this entry.
+**Summary:** The original log contains no detailed description. The archived record contains no further verified detail for this entry.
 
 ## 2026-11-27 — P131.9A — locality pre-filter + 410 demotion + G6 push integrity
 
@@ -2151,7 +2151,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 ### Change record
 
-**Summary:** Red Удалить on each card (right, opposite Open post/listing) hard-deletes the row from immofinder_listings. Removed Copy German letter and Status control from the card footer.
+**Summary:** Red Delete on each card (right, opposite Open post/listing) hard-deletes the row from immofinder_listings. Removed Copy German letter and Status control from the card footer.
 
 ## 2026-11-20 — P129.27 — / 129.27a — Serper dates into listed_at
 
@@ -3321,7 +3321,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 ### Change record
 
-**Summary:** Search trigger: isStatisticShareQuestion → needsFreshWebInfo so questions like «какой процент … в [месте]» expect live lookup (Simple shouldSearchWeb… Honesty gate: applyUngroundedStatisticGate — if search is not used/used_weak and the model asserts a concrete % as data/inventory…
+**Summary:** Search trigger: isStatisticShareQuestion → needsFreshWebInfo so questions like “what percentage … in [place]” expect live lookup (Simple shouldSearchWeb… Honesty gate: applyUngroundedStatisticGate — if search is not used/used_weak and the model asserts a concrete % as data/inventory…
 
 ### Technical record
 
@@ -3621,11 +3621,11 @@ This is the single canonical project history and evidence record. It combines ev
 
 ### Change record
 
-**Summary:** *Root cause (prod 125.13, OBSERVED): Serper failed with ENOENT ... dist-server/config/source-policy.json — policy path was resolved next to… Connector returned no result; gemini pool exhausted; place extracted as Цюрихе посмотри в.
+**Summary:** *Root cause (prod 125.13, OBSERVED): Serper failed with ENOENT ... dist-server/config/source-policy.json — policy path was resolved next to… Connector returned no result; gemini pool exhausted; place extracted as in Zurich, take a look at.
 
 ### Technical record
 
-**Summary:** Prod log web_search event: status failed, reason ENOENT source-policy.json under dist-server; place "Цюрихе посмотри в"; chain connector skipped… Deploy 5e96a8c / 125.13.
+**Summary:** Prod log web_search event: status failed, reason ENOENT source-policy.json under dist-server; place "in Zurich, take a look at"; chain connector skipped… Deploy 5e96a8c / 125.13.
 
 ## 2026-11-04 — P125.13 — Core CI vs manual search-heuristics
 
@@ -3641,7 +3641,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 ### Change record
 
-**Summary:** Root causes of remaining test:core failures after P125.11 (status/planner precedence fixed):. 1. isSearchFollowup missed «почему нет результата?» / «no result» style complaints → priorLive thread assert failed even when…
+**Summary:** Root causes of remaining test:core failures after P125.11 (status/planner precedence fixed):. 1. isSearchFollowup missed “why is there no result?” / «no result» style complaints → priorLive thread assert failed even when…
 
 ### Technical record
 
@@ -4349,7 +4349,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 ### Change record
 
-**Summary:** C122 CLOSED as sufficiently successful (Navigator 2026-11-01): Expert reliability cycle complete for product purposes; residual UX polish deferred… C123 ACTIVE — Model Carousel («Карусель»):.
+**Summary:** C122 CLOSED as sufficiently successful (Navigator 2026-11-01): Expert reliability cycle complete for product purposes; residual UX polish deferred… C123 ACTIVE — Model Carousel (“Carousel”):.
 
 ### Technical record
 
@@ -4579,11 +4579,11 @@ This is the single canonical project history and evidence record. It combines ev
 
 ### Change record
 
-**Summary:** User-visible Russian remained in working modes, notably Architect/Project build live status (Статус сборки, stage lines, outcome) and export… ProjectMode: build progress strings translated to English (status, stages, elapsed, files, outcome).
+**Summary:** User-visible Russian remained in working modes, notably Architect/Project build live status (Build status, stage lines, outcome) and export… ProjectMode: build progress strings translated to English (status, stages, elapsed, files, outcome).
 
 ### Technical record
 
-**Summary:** User-visible Russian remained in working modes, notably Architect/Project build live status (Статус сборки, stage lines, outcome) and export… ProjectMode: build progress strings translated to English (status, stages, elapsed, files, outcome).
+**Summary:** User-visible Russian remained in working modes, notably Architect/Project build live status (Build status, stage lines, outcome) and export… ProjectMode: build progress strings translated to English (status, stages, elapsed, files, outcome).
 
 ## 2026-10-31 — P121.0.36 — Lab primary chrome parity + js-syntax repair
 
@@ -6573,7 +6573,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** TZ v3.0 (one 284 KB file) split into parts, no change of decisions or requirements: docs/SPEC_PRODUCT.md, docs/SPEC_ENGINE.md, docs/SPEC_DEV_PROCESS.md… Former section 16.7 became the flat checklist docs/NEXT.md (steps RM-*).
 
-## Поведение агента v20.0.1
+## Agent behavior v20.0.1
 
 ### Change record
 
@@ -6583,7 +6583,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Test-only release, application code unchanged. The archived record contains no further verified detail for this entry.
 
-## Поведение агента v20.0.0
+## Agent behavior v20.0.0
 
 ### Change record
 
@@ -6593,7 +6593,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Release that closes the v19 review (see the v20 specification). The conversation prompt text, the model list and the chain order are NOT changed.
 
-## Поведение агента v19.0.0
+## Agent behavior v19.0.0
 
 ### Change record
 
@@ -6603,7 +6603,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Fixes and test repair after the full v18 check with a model bridge. The conversation prompt text, the model list and the chain order are NOT changed.
 
-## Поведение агента v18.0.0
+## Agent behavior v18.0.0
 
 ### Change record
 
@@ -6613,7 +6613,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Stage 2, step 5 (PERF-01 done; S2-06 prepared, to be run by the owner on a live model). The conversation prompt text, the model list and the chain order are NOT changed in this build.
 
-## Поведение агента v17.5.0
+## Agent behavior v17.5.0
 
 ### Change record
 
@@ -6623,7 +6623,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Stage 1, steps 1-4 done (end of stage 1). FIX-02: the visible reply now holds at most one question.
 
-## Поведение агента v17.0.0
+## Agent behavior v17.0.0
 
 ### Change record
 
@@ -6633,7 +6633,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Stage 2 (in progress): answer improvements on top of the v16 core. Current version is defined in src/config.ts.
 
-## Поведение агента v16.5.0
+## Agent behavior v16.5.0
 
 ### Change record
 
@@ -6643,7 +6643,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Interface, Google Drive safety, sign-in hardening and tests. The archived record contains no further verified detail for this entry.
 
-## Поведение агента v13 (versions unified; earlier 8/10/11/12 labels retired)
+## Agent behavior v13 (versions unified; earlier 8/10/11/12 labels retired)
 
 ### Change record
 
@@ -6653,7 +6653,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Conversation is the default; the method is kept by the agent. Entry offers four optional starting intents (think out loud / argue against my plan / prepare for a…
 
-## Поведение агента v1.6.0
+## Agent behavior v1.6.0
 
 ### Change record
 
@@ -6663,7 +6663,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Documentation only, no code or behavior change: workflow documents, AGENTS.md, README, DEPLOY_RAILWAY.md, and the testing documents are aligned… Still open in BX-01.b: the path and link check script in CI, the placeholders docs/BX-, connectors.yaml, docs/CONNECTIONS.md, and…
 
-## Поведение агента v1.5.0
+## Agent behavior v1.5.0
 
 ### Change record
 
@@ -6673,7 +6673,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Package C: document quick edits (shorten, add table, remove section) use one model request per action; the previous… File/document errors now use interface-language messages from src/errors.ts, including upload, export and API error codes.
 
-## Поведение агента v1.4.6
+## Agent behavior v1.4.6
 
 ### Change record
 
@@ -6683,7 +6683,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** B2 Export all ▸: submenu Backup (.json) · Readable text (.md) · Word · PDF · Google Docs.… Server: /api/export-document accepts bulk: true (up to 5000 blocks / 2 000 000 characters, body ≤ 8 MB…
 
-## Поведение агента v1.4.5
+## Agent behavior v1.4.5
 
 ### Change record
 
@@ -6693,7 +6693,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Server: one helper resolveAttachments(req) (server/files.ts) normalizes attachments, limits them to 20 000 characters in total (chat: 60 000… It is applied to all 12 expert endpoints (neutralize, radar, understand, knowledge-map, expand, redteam-pair, redteam, premortem, experiment-draft, forecast-wording…
 
-## Поведение агента v1.4.4
+## Agent behavior v1.4.4
 
 ### Change record
 
@@ -6703,7 +6703,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** A1 Build fixed: detectUiLanguage was imported twice in App.tsx. A2 Save to Google Docs fixed: the document itself (not a function) is passed to saveDocumentToGoogleDocs; the status…
 
-## Поведение агента v1.4.3
+## Agent behavior v1.4.3
 
 ### Change record
 
@@ -6713,7 +6713,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** IndexedDB store (programFiles.ts): name, kind, size, addedAt, text (≤30k), summary, usedIn, content hash. Originals are not stored.
 
-## Поведение агента v1.4.2
+## Agent behavior v1.4.2
 
 ### Change record
 
@@ -6723,7 +6723,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** Virtual tests: /api/attach checks use raw application/octet-stream + X-File-Name (same as the browser client). Conversation attachment cases use JSON after a prior attach.
 
-## Поведение агента v1.4.1
+## Agent behavior v1.4.1
 
 ### Change record
 
@@ -6733,7 +6733,7 @@ This is the single canonical project history and evidence record. It combines ev
 
 **Summary:** downloadBlob: no longer revokes the object URL immediately after click(). The link is kept for 10 s (same pattern as document downloads), so Safari keeps the file name…
 
-## Поведение агента v1.0
+## Agent behavior v1.0
 
 ### Change record
 
@@ -6765,7 +6765,7 @@ This unified history records implementation facts and verification evidence only
 
 ### Change record
 
-**Summary:** Approved all-29-source user-initiated manual research independent of automation eligibility; documented “Ручной просмотр”, structured capture, provenance and no-bypass boundaries. Added owner-approved rule-conflict escalation to AGENTS.md and expanded WP2 acceptance, data and architecture contracts.
+**Summary:** Approved all-29-source user-initiated manual research independent of automation eligibility; documented “Manual review”, structured capture, provenance and no-bypass boundaries. Added owner-approved rule-conflict escalation to AGENTS.md and expanded WP2 acceptance, data and architecture contracts.
 
 ## MP2 completion — light Simple/information prompt
 
