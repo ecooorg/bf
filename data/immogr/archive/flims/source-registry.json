@@ -83,6 +83,18 @@
       "lastCheckedAt": "2026-12-03T08:05:57.580Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0329ebc2e64e68e5",
+      "localityId": "flims",
+      "name": "Pontresina",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/pontresina",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:53:02.932Z",
+      "lastCheckedAt": "2026-12-03T11:53:02.932Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
