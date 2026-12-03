@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-03T07:27:13.113Z",
+  "updatedAt": "2026-12-03T07:31:36.239Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -209,8 +209,8 @@
       "label": "Internet Archive catalogue discovery",
       "priority": 2,
       "status": "not_started",
-      "sourceCount": 4,
-      "documentCount": 4
+      "sourceCount": 5,
+      "documentCount": 5
     },
     {
       "id": "porta_cultura_discovery",
@@ -230,8 +230,8 @@
     }
   ],
   "totals": {
-    "sources": 4,
-    "documents": 4,
+    "sources": 5,
+    "documents": 5,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0

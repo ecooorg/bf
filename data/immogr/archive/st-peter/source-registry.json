@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-02T23:44:40.641Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bcbfa09ec4d3b6f4",
+      "localityId": "st-peter",
+      "name": "Internet Archive record for St. Peter: Researches And Missionary Labours - Joseph Wolff (1835)",
+      "canonicalUrl": "https://archive.org/details/ResearchesAndMissionaryLaboursJosephWolff1835",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T07:31:36.239Z",
+      "lastCheckedAt": "2026-12-03T07:31:36.239Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
