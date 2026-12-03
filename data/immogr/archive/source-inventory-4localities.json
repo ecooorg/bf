@@ -16510,19 +16510,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/igis/"
     },
     {
-      "recordId": "src-0b6a2e31bc69301d",
-      "sourceId": "src-0b6a2e31bc69301d",
-      "locality": "mastrils",
-      "family": "rental_portals",
-      "title": "Moléson-sur-Gruyères",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/moleson-sur-gruyeres",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Mastrils | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/mastrils/"
-    },
-    {
       "recordId": "src-60a6dccdcbf19728",
       "sourceId": "src-60a6dccdcbf19728",
       "locality": "says",
@@ -16588,7 +16575,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "mastrils",
-  "lastCollectionAt": "2026-12-03T10:21:57.084Z",
+  "lastCollectionAt": "2026-12-03T10:22:02.744Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
