@@ -15981,6 +15981,58 @@
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_official_flims_tourism_catalogue",
       "sourceType": "official_tourism_catalogue_seed"
+    },
+    {
+      "recordId": "src-be6ae3c05d367419",
+      "locality": "zizers",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Zizers (7205) - 13 Angebote - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/7205-zizers/wohnung",
+      "period": "Current rental/accommodation listing result for zizers; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Zizers%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-f1786118c94c5519",
+      "locality": "cazis",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Cazis - 8 Angebote - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/gemeinde-cazis/wohnung",
+      "period": "Current rental/accommodation listing result for cazis; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Cazis%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-c7ead76f40f54067",
+      "locality": "cazis",
+      "family": "rental_portals",
+      "title": "7 Wohnung mieten in Cazis - comparis.ch",
+      "url": "https://www.comparis.ch/immobilien/marktplatz/cazis/wohnung/mieten",
+      "period": "Current rental/accommodation listing result for cazis; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Cazis%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-4ffc2908a10df631",
+      "locality": "domleschg",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Domleschg - 3 Angebote - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/gemeinde-domleschg/wohnung",
+      "period": "Current rental/accommodation listing result for domleschg; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Domleschg%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -16677,21 +16729,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T07:05:37.257Z",
+      "lastProbedAt": "2026-12-03T07:55:28.901Z",
       "leadsAdded": 18,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "no_results",
+        "public_property_search": "no_results"
       },
       "lastStatus": "probed_no_candidates",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:33:26.899Z"
@@ -16745,21 +16798,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T07:06:24.477Z",
+      "lastProbedAt": "2026-12-03T07:55:28.901Z",
       "leadsAdded": 21,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "no_local_matches"
+        "openalex": "no_local_matches",
+        "public_property_search": "no_results"
       },
       "lastStatus": "probed_no_candidates",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:42:01.369Z"
@@ -16776,26 +16830,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T07:11:07.430Z",
-      "leadsAdded": 22,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:55:28.901Z",
+      "leadsAdded": 23,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
-        "swisscollections": "error:The operation was aborted due to timeout",
+        "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "no_local_matches"
+        "openalex": "no_local_matches",
+        "public_property_search": "leads_added"
       },
-      "lastStatus": "provider_error",
-      "lastErrorProviders": [
-        [
-          "swisscollections",
-          "error:The operation was aborted due to timeout"
-        ]
-      ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:45:05.932Z"
@@ -16812,21 +16862,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T07:13:23.286Z",
-      "leadsAdded": 30,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:55:28.901Z",
+      "leadsAdded": 32,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "no_results",
+        "public_property_search": "leads_added"
       },
-      "lastStatus": "probed_no_candidates",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:48:31.456Z"
@@ -16843,21 +16894,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T07:14:06.528Z",
-      "leadsAdded": 22,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:55:28.901Z",
+      "leadsAdded": 23,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "no_local_matches"
+        "openalex": "no_local_matches",
+        "public_property_search": "leads_added"
       },
-      "lastStatus": "probed_no_candidates",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:52:33.467Z"
@@ -17503,7 +17555,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "trin-digg",
-  "lastDiscoveryAt": "2026-12-03T07:52:51.389Z",
+  "discoveryCursorLocality": "domleschg",
+  "lastDiscoveryAt": "2026-12-03T07:55:28.901Z",
   "propertyProcessingCursorLocality": "malans"
 }
