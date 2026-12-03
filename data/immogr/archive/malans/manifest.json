@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-03T07:14:40.915Z",
+  "updatedAt": "2026-12-03T07:15:24.857Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -274,7 +274,7 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-03T07:14:40.915Z",
+    "lastProcessedAt": "2026-12-03T07:15:24.857Z",
     "documentsScanned": 5,
     "extractedCandidates": 0,
     "newCards": 0,
@@ -285,34 +285,34 @@
     "reviewRequired": 0,
     "documentExtraction": {
       "doc-82a64292e1d0589d": {
-        "parserVersion": 13,
+        "parserVersion": 14,
         "textSha256": "649ffc6fc0d91c538ea9c6d49f263352bd795e8559abc9cad6323ce857f350c3",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T07:14:40.915Z"
+        "processedAt": "2026-12-03T07:15:24.857Z"
       },
       "doc-b5d40c8b2d4c7f45": {
-        "parserVersion": 13,
+        "parserVersion": 14,
         "textSha256": "0298fdc17b23d6f9da23892955184d5f2173bbb3ff616cacaf306c5cd637fbcd",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T07:14:40.915Z"
+        "processedAt": "2026-12-03T07:15:24.857Z"
       },
       "doc-b7e49a7461a146b2": {
-        "parserVersion": 13,
+        "parserVersion": 14,
         "textSha256": "0298fdc17b23d6f9da23892955184d5f2173bbb3ff616cacaf306c5cd637fbcd",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T07:14:40.915Z"
+        "processedAt": "2026-12-03T07:15:24.857Z"
       },
       "doc-4eb6a1403317f57a": {
-        "parserVersion": 13,
+        "parserVersion": 14,
         "textSha256": "0298fdc17b23d6f9da23892955184d5f2173bbb3ff616cacaf306c5cd637fbcd",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T07:14:40.915Z"
+        "processedAt": "2026-12-03T07:15:24.857Z"
       },
       "doc-efdfb7ba8890aaeb": {
-        "parserVersion": 13,
+        "parserVersion": 14,
         "textSha256": "0298fdc17b23d6f9da23892955184d5f2173bbb3ff616cacaf306c5cd637fbcd",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T07:14:40.915Z"
+        "processedAt": "2026-12-03T07:15:24.857Z"
       }
     }
   },
