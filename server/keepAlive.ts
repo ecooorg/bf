@@ -2,7 +2,7 @@
  * Keep-alive for Render free tier (sleeps after ~15 min without inbound HTTP).
  *
  * Strategy:
- *  - schedule the *next* ping on a hard timer (12–14 min), never blocked by a hung visit;
+ *  - schedule the *next* ping on a hard five-minute timer, never blocked by a hung visit;
  *  - each visit has a short AbortSignal timeout so the public liveness endpoint /health cannot stall the loop;
  *  - first ping 20–60s after boot;
  *  - on failure, retry in 30–60s without postponing the regular cadence forever;
@@ -12,8 +12,8 @@
  * way to wake an already-sleeping free instance.
  */
 
-const MIN_GAP_MS = 3 * 60_000;
-const MAX_GAP_MS = 4 * 60_000; // frequent archive batches; safely below Render's idle window
+const MIN_GAP_MS = 5 * 60_000;
+const MAX_GAP_MS = 5 * 60_000; // exact five-minute archive cadence; safely below Render's idle window
 const RETRY_MIN_MS = 30_000;
 const RETRY_MAX_MS = 60_000;
 const REQUEST_TIMEOUT_MS = 15_000;
@@ -121,7 +121,7 @@ export function startKeepAlive(options: { onScheduledVisit?: () => Promise<void>
       }
       visits += 1;
       const ms = Date.now() - started;
-      console.log(`[KeepAlive] ok #${visits} health=${health.status} in ${ms}ms; cadence 3–4 min`);
+      console.log(`[KeepAlive] ok #${visits} health=${health.status} in ${ms}ms; cadence 5 min`);
       return true;
     } catch (error) {
       const msg = String((error as Error)?.message || error);
@@ -165,7 +165,7 @@ export function startKeepAlive(options: { onScheduledVisit?: () => Promise<void>
     timer.unref?.();
   };
 
-  console.log(`[KeepAlive] started, target: ${baseUrl}, cadence 3–4 min (health + scheduled 8-source ImmoGR archive batch)`);
+  console.log(`[KeepAlive] started, target: ${baseUrl}, cadence 5 min (health + scheduled five-locality ImmoGR archive batch)`);
   schedule(rnd(FIRST_PING_MIN_MS, FIRST_PING_MAX_MS));
 
   return () => {
