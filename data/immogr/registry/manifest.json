@@ -1,12 +1,36 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-03T18:02:53.442Z",
+  "generatedAt": "2026-12-03T18:38:10.945Z",
   "localities": 45,
   "stagedPropertyRecords": 42,
   "legacyCardsRead": 28,
   "legacyResidentialRecordsImported": 20,
-  "canonicalResidentialUnits": 87,
+  "backupArchiveCardsRead": 401,
+  "backupResidentialCardsRecovered": 398,
+  "backupCardsExcludedFromResidentialRegistry": [
+    {
+      "sectionIndex": 18,
+      "title": "Liftzugang zum Studio",
+      "localityId": "cazis",
+      "reason": "non_residential_or_not_an_independent_dwelling"
+    },
+    {
+      "sectionIndex": 332,
+      "title": "Erika",
+      "localityId": "tschiertschen",
+      "reason": "unit_type_unidentified_preserved_in_original_backup"
+    },
+    {
+      "sectionIndex": 334,
+      "title": "Hasslers Hüsli",
+      "localityId": "tschiertschen",
+      "reason": "unit_type_unidentified_preserved_in_original_backup"
+    }
+  ],
+  "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
+  "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
+  "canonicalResidentialUnits": 453,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 8,
   "deduplication": "true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings",
   "contactPolicy": "union of unique public contacts, preserving role, source and review status"
