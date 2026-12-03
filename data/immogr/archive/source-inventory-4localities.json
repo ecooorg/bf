@@ -16626,10 +16626,15 @@
       "title": "Villars-sur-Ollon",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/villars-sur-ollon",
       "period": "Discovered as a linked public archive/document from Ferienwohnungen in Cazis | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/cazis/"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/cazis/",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T11:49:26.188Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-12accba71e9925ec",
@@ -16697,7 +16702,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "cazis",
-  "lastCollectionAt": "2026-12-03T11:49:02.702Z",
+  "lastCollectionAt": "2026-12-03T11:49:26.188Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:49:02.702Z",
-  "totalManualReview": 102,
+  "generatedAt": "2026-12-03T11:49:26.188Z",
+  "totalManualReview": 103,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 43,
-  "manualActionRequiredCandidates": 10,
+  "manualActionRequiredCandidates": 11,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -53,6 +53,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-03T11:49:02.702Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "cazis",
+      "title": "Villars-sur-Ollon",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/villars-sur-ollon",
+      "sourceFamily": "rental_portals",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T11:49:26.188Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
