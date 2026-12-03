@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-03T07:31:36.239Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-91e65fd3a05fc8f8",
+      "localityId": "st-peter",
+      "name": "Ferienwohnungen in St. Peter | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/st-peter/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T08:00:58.036Z",
+      "lastCheckedAt": "2026-12-03T08:00:58.036Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

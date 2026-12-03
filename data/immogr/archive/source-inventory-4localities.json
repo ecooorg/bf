@@ -15954,11 +15954,17 @@
       "title": "Ferienwohnungen in St. Peter | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/st-peter/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "sourceId": "src-91e65fd3a05fc8f8",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T08:00:58.036Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/st-peter/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T08:00:58.036Z"
     },
     {
       "recordId": "src-fd2765893eb6d36c",
@@ -16210,8 +16216,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "sils-im-domleschg",
-  "lastCollectionAt": "2026-12-03T08:00:51.172Z",
+  "collectionCursorLocality": "st-peter",
+  "lastCollectionAt": "2026-12-03T08:00:58.036Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
