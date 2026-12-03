@@ -81,9 +81,43 @@ function mergeUnique<T>(a: T[] = [], b: T[] = [], key: (v: T) => string): T[] {
   for (const item of b) { const k = key(item); if (k && !seen.has(k)) { seen.add(k); out.push(item); } }
   return out;
 }
+function mergeContacts(a: Contact[] = [], b: Contact[] = [], evidence: Evidence[] = []): Contact[] {
+  const out: Contact[] = [];
+  const fallback = evidence.find(item => item.url);
+  const sourceKey = (source: any) => [canonicalUrl(source?.url), fold(source?.title), fold(source?.relation)].join('|');
+  for (const contact of [...a, ...b]) {
+    const key = [fold(contact.type), fold(contact.value), fold(contact.role), fold(contact.directness)].join('|');
+    let existing = out.find(item => [fold(item.type), fold(item.value), fold(item.role), fold(item.directness)].join('|') === key);
+    const contactSources = [
+      ...(Array.isArray(contact.sources) ? contact.sources : []),
+      ...(contact.source ? [contact.source] : [])
+    ];
+    if (!existing) {
+      existing = { ...contact };
+      out.push(existing);
+    }
+    const combinedSources = mergeUnique<any>(existing.sources || (existing.source ? [existing.source] : []), contactSources, sourceKey);
+    if (!existing.source?.url && fallback?.url) {
+      const fallbackSource = {
+        ...(existing.source || {}),
+        url: fallback.url,
+        title: existing.source?.title || fallback.title || 'Supporting property evidence',
+        relation: 'supporting_property_evidence_not_contact_specific'
+      };
+      existing.source = fallbackSource;
+      combinedSources.push(fallbackSource);
+      existing.sourceProvenance = 'property_evidence_fallback';
+    }
+    if (combinedSources.length) {
+      existing.sources = mergeUnique<any>([], combinedSources, sourceKey);
+      if (!existing.source && existing.sources[0]) existing.source = existing.sources[0];
+    }
+  }
+  return out;
+}
 function mergeProperty(a: CanonicalProperty, b: CanonicalProperty): CanonicalProperty {
   const evidence = mergeUnique<Evidence>(a.evidence || [], b.evidence || [], e => [canonicalUrl(e.url), fold(e.sourceId), fold(e.quote)].join('|'));
-  const contacts = mergeUnique<Contact>(a.contacts || [], b.contacts || [], c => [fold(c.type), fold(c.value), fold(c.role), fold(c.directness)].join('|'));
+  const contacts = mergeContacts(a.contacts || [], b.contacts || [], evidence);
   const roles = mergeUnique<any>(a.roles || [], b.roles || [], r => [fold(r.name), fold(r.role)].join('|'));
   const aliases = mergeUnique<string>([a.displayName, ...(a.aliases || [])], [b.displayName, ...(b.aliases || [])], fold).filter(x => x !== a.displayName);
   const rentalEpisodes = mergeUnique<any>(a.rentalEpisodes || [], b.rentalEpisodes || [], e => [fold(e.from), fold(e.to), fold(e.format), ...(e.evidenceIds || [])].join('|'));
@@ -107,6 +141,7 @@ export function canonicalizeResidentialProperties(input: CanonicalProperty[]): C
     if (match) Object.assign(match, mergeProperty(match, row));
     else result.push({ ...row, evidence: [...(row.evidence || [])], contacts: [...(row.contacts || [])], roles: [...(row.roles || [])], aliases: [...(row.aliases || [])] });
   }
+  for (const row of result) row.contacts = mergeContacts(row.contacts || [], [], row.evidence || []);
   for (let i=0;i<result.length;i++) for (let j=i+1;j<result.length;j++) {
     const a=result[i], b=result[j], aa=addressKey(a), ab=addressKey(b);
     if (!aa || aa!==ab || sameUnit(a,b)) continue;
