@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { IMMOGR_LOCALITIES } from './localities.ts';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
-import { canonicalizeResidentialProperties } from './canonical-registry.ts';
+import { canonicalizeResidentialProperties, legacyCardsToResidentialProperties } from './canonical-registry.ts';
 export type ArchiveCoverageStatus = 'not_started' | 'sources_discovered' | 'partially_collected' | 'collected' | 'unavailable' | 'manual_review';
 export type ArchiveSourceFamily = { id: string; label: string; priority: number; status: ArchiveCoverageStatus; sourceCount: number; documentCount: number; note?: string };
 export type LocalityArchiveManifest = {
@@ -204,11 +204,14 @@ export function mergeSavedImmoGRCardsIntoArchiveResults(archiveCards:any[],saved
 
 /** Build the single-page register from every locality archive plus the durable legacy card register. */
 export function buildAllLocalityArchiveCards(
- localityArchives:Array<{localityId:string;localityName:string;properties:ArchiveProperty[]}>
+ localityArchives:Array<{localityId:string;localityName:string;properties:ArchiveProperty[]}>,
+ migrationCards:any[]=[]
 ):any[] {
  const result:any[]=[];
+ const localityNames = new Map(localityArchives.map(item => [item.localityId, item.localityName]));
+ const legacy = legacyCardsToResidentialProperties(migrationCards, localityNames as Map<string,string>);
  const canonicalByLocality = new Map<string, ArchiveProperty[]>();
- for (const item of localityArchives) canonicalByLocality.set(item.localityId, canonicalizeResidentialProperties(item.properties as any) as ArchiveProperty[]);
+ for (const item of localityArchives) canonicalByLocality.set(item.localityId, canonicalizeResidentialProperties([...item.properties, ...legacy.filter(p => p.localityId === item.localityId)] as any) as ArchiveProperty[]);
  for(const localityArchive of localityArchives){
   const archiveCards=(canonicalByLocality.get(localityArchive.localityId)||[]).map(property=>{
    const evidence=property.evidence.filter(item=>item&&typeof item.url==='string'&&typeof item.sourceId==='string');
