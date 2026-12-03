@@ -21,7 +21,7 @@ test('merges same residential unit and retains all distinct evidence and contact
  assert.equal(rows.length,1);
  assert.equal(rows[0].evidence.length,2);
  assert.equal(rows[0].contacts.length,2);
- assert.equal(rows[0].aliases.includes('Loft mieten Stationsstrasse 12'),true);
+ assert.equal(rows[0].aliases.includes('Loft TOP A301 mieten Stationsstrasse 12'),true);
 });
 
 test('does not merge separate apartments at the same building address',()=>{
