@@ -22,8 +22,6 @@ export const IMMOGR_ARCHIVE_POLICY = Object.freeze({
  maxArchiveJsonBytes:2*1024*1024,
  maxCardExcerptChars:520,
  maxCardSourceUrls:20,
- maxSavedCards:5000,
- maxSavedCardsJsonBytes:8*1024*1024,
 });
 const RETAIN_RUNS=IMMOGR_ARCHIVE_POLICY.retainRuns;
 function dataDir(){return path.resolve(process.env.IMMOGR_DATA_DIR||path.join(process.cwd(),'data','immogr'));}
@@ -46,30 +44,6 @@ function compactCard(value:any){
   qualification:value.qualification==='evidence_qualified'?'evidence_qualified':undefined,
   evidenceType:['live_detail','historical_catalogue_entry'].includes(value.evidenceType)?value.evidenceType:undefined
  };
-}
-function savedCardKey(card:any,localityId:string){return localityId+'|'+String(card.id||card.url||'').slice(0,2048);}
-export function mergeImmoGRSavedCardBatch(registry:any[],cards:any[],snapshot:{localityId:string;runId:string;completedAt:string}){
- const map=new Map<string,any>(registry.map(item=>[savedCardKey(item,item.localityId),item]));
- let added=0,updated=0,limitReached=false;
- for(const raw of cards){
-  const card=compactCard(raw);
-  if(!card||!card.title||card.title.length<3||!card.locality||!/^https?:\/\//i.test(card.url))continue;
-  const key=savedCardKey(card,snapshot.localityId),existing=map.get(key);
-  const candidate={...existing,...card,localityId:snapshot.localityId,firstSavedAt:existing?.firstSavedAt||snapshot.completedAt,lastSeenAt:snapshot.completedAt,lastRunId:snapshot.runId};
-  if(existing){
-   candidate.sourceUrls=[...new Set([...(existing.sourceUrls||[]),...(card.sourceUrls||[]),card.url])].slice(-IMMOGR_ARCHIVE_POLICY.maxCardSourceUrls);
-   map.set(key,candidate);
-   if(Buffer.byteLength(JSON.stringify({schemaVersion:1,cards:[...map.values()]}))>IMMOGR_ARCHIVE_POLICY.maxSavedCardsJsonBytes){map.set(key,existing);limitReached=true;continue;}
-   updated++;
-  }else{
-   if(map.size>=IMMOGR_ARCHIVE_POLICY.maxSavedCards){limitReached=true;continue;}
-   candidate.sourceUrls=[...new Set([...(card.sourceUrls||[]),card.url])].slice(-IMMOGR_ARCHIVE_POLICY.maxCardSourceUrls);
-   map.set(key,candidate);
-   if(Buffer.byteLength(JSON.stringify({schemaVersion:1,cards:[...map.values()]}))>IMMOGR_ARCHIVE_POLICY.maxSavedCardsJsonBytes){map.delete(key);limitReached=true;continue;}
-   added++;
-  }
- }
- return {cards:[...map.values()].sort((a,b)=>String(b.lastSeenAt).localeCompare(String(a.lastSeenAt))),added,updated,limitReached};
 }
 function compactUnknown(value:any,depth=0):any{
  if(value==null||typeof value==='boolean'||typeof value==='number')return value;
@@ -246,22 +220,6 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
 }
 export async function readLatestImmoGRRun(root=dataDir()):Promise<ImmoGRRunSnapshot|null>{
  try{const runDir=path.join(root,'runs'),entries=await readdir(runDir,{withFileTypes:true}),dirs=entries.filter(e=>e.isDirectory()&&!e.name.includes('.tmp-')).map(e=>e.name).sort().reverse();for(const dir of dirs){try{return JSON.parse(await readFile(path.join(runDir,dir,'result.json'),'utf8')) as ImmoGRRunSnapshot;}catch{/* skip incomplete archive */}}return null;}catch(e){if((e as NodeJS.ErrnoException).code==='ENOENT')return null;throw e;}
-}
-/** Read the persistent deduplicated card register; independent of the 10-run diagnostic retention. */
-export async function readSavedImmoGRCardsFromGitHub(options:{token?:string;repository?:string;branch?:string;localityId?:string;fetchImpl?:typeof fetch}={}):Promise<any[]>{
- const token=options.token??process.env.IMMOGR_GITHUB_TOKEN;if(!token)return [];
- const repository=options.repository||process.env.IMMOGR_GITHUB_REPOSITORY||'ecooorg/bf',branch=IMMOGR_GITHUB_DATA_BRANCH;
- const fetchImpl=options.fetchImpl||fetch,api='https://api.github.com/repos/'+repository,headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
- try{
-  const ref=await fetchImpl(api+'/git/ref/heads/'+encodeURIComponent(branch).replace(/%2F/g,'/'),{headers});if(!ref.ok)return [];
-  const refData=await ref.json() as any,commit=await fetchImpl(api+'/git/commits/'+refData.object.sha,{headers});if(!commit.ok)return [];
-  const commitData=await commit.json() as any,tree=await fetchImpl(api+'/git/trees/'+commitData.tree.sha+'?recursive=1',{headers});if(!tree.ok)return [];
-  const treeData=await tree.json() as any,item=(treeData.tree||[]).find((entry:any)=>entry.path==='data/immogr/saved-cards.json');if(!item)return [];
-  const blob=await fetchImpl(api+'/git/blobs/'+item.sha,{headers});if(!blob.ok)return [];
-  const data=await blob.json() as any,registry=JSON.parse(Buffer.from(String(data.content||''),'base64').toString('utf8'));
-  const cards=Array.isArray(registry.cards)?registry.cards:[];
-  return options.localityId?cards.filter((card:any)=>card.localityId===options.localityId):cards;
- }catch{return [];}
 }
 /** Read the newest durable run from the non-deploying GitHub data branch. */
 export async function readLatestImmoGRRunFromGitHub(options:{token?:string;repository?:string;branch?:string;fetchImpl?:typeof fetch}={}):Promise<ImmoGRRunSnapshot|null>{

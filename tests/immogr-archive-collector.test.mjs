@@ -123,19 +123,6 @@ test('self-test parses the committed Tschiertschen historical directory into ind
  assert.ok(candidates.some(item=>item.displayName==='Bächli'));
 });
 
-test('saved historical run cards are merged into locality archive cards and deduplicated by source URL',async()=>{
- const {mergeSavedImmoGRCardsIntoArchiveResults}=await import('../server/immogr/locality-archive.ts');
- const archiveCard={id:'property-1',title:'Bergblick',url:'https://example.org/flat',locality:'Chur',evidence:[{sourceId:'archive',url:'https://example.org/flat',title:'Archive'}],roles:[],contacts:[],rentalEpisodes:[]};
- const saved=[{id:'https://example.org/flat',title:'Bergblick old run',url:'https://example.org/flat',localityId:'chur',locality:'Chur',sourceId:'legacy',sourceUrls:['https://example.org/flat','https://example.org/other'],excerpt:'Old saved evidence',fetchedAt:'2026-12-01'},
-  {id:'https://example.org/second',title:'Second saved property',url:'https://example.org/second',localityId:'chur',locality:'Chur',sourceId:'legacy-2',excerpt:'Persisted before the archive card parser'}];
- const merged=mergeSavedImmoGRCardsIntoArchiveResults([archiveCard],saved,'Chur');
- assert.equal(merged.length,2);
- assert.equal(merged[0].id,'property-1');
- assert.ok(merged[0].evidence.some(item=>item.sourceId==='legacy'&&item.url==='https://example.org/other'));
- assert.equal(merged[1].status,'saved_legacy_result');
- assert.equal(merged[1].title,'Second saved property');
-});
-
 test('ImmoGR loads cards exclusively from the canonical registry before manual search',async()=>{
  const {readFile}=await import('node:fs/promises');
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
