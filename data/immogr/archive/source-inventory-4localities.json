@@ -14726,36 +14726,11 @@
       "title": "SwissCollections record for Domat/Ems: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:12 500] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 26",
       "url": "https://swisscollections.ch/Record/991057426449705501?sid=268753276",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record",
-      "sourceId": "src-d3f4b451e212addb",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-03T06:56:00.121Z",
-      "finalUrl": "https://swisscollections.ch/Record/991057426449705501?sid=268753276",
-      "captureReason": null,
-      "capturedAt": "2026-12-03T06:56:00.121Z"
-    },
-    {
-      "recordId": "src-3e49b8602bb271ea",
-      "locality": "domat-ems",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Domat/Ems: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:12 500] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 26",
-      "url": "https://swisscollections.ch/Record/991057426449705501?sid=268753540",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record",
-      "sourceId": "src-3e49b8602bb271ea",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-03T06:56:05.623Z",
-      "finalUrl": "https://swisscollections.ch/Record/991057426449705501?sid=268753540",
-      "captureReason": null,
-      "capturedAt": "2026-12-03T06:56:05.623Z"
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14783,8 +14758,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "domat-ems",
-  "lastCollectionAt": "2026-12-03T06:56:05.623Z",
+  "collectionCursorLocality": "churwalden",
+  "lastCollectionAt": "2026-12-03T06:23:10.238Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
@@ -14928,21 +14903,26 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T06:55:55.801Z",
-      "leadsAdded": 39,
+      "lastProbedAt": "2026-12-03T06:22:58.141Z",
+      "leadsAdded": 33,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
+        "e_periodica": "http_404",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
         "openalex": "no_local_matches"
       },
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "lastErrorProviders": [
+        [
+          "e_periodica",
+          "http_404"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:35:37.994Z"
@@ -16383,7 +16363,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "domat-ems",
-  "lastDiscoveryAt": "2026-12-03T06:55:55.801Z",
+  "discoveryCursorLocality": "cazis",
+  "lastDiscoveryAt": "2026-12-03T06:51:06.467Z",
   "propertyProcessingCursorLocality": "maienfeld"
 }
