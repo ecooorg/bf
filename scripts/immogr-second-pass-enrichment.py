@@ -85,20 +85,19 @@ def extract_from_quotes(card):
             if 200 <= value <= 20000 and set_suggestion(card,"askingRentCHF",value,source,"low","В источнике найдено значение CHF; период оплаты может быть неясен, обязательно проверить."):
                 card["askingRentPeriod"]="unknown"
                 REPORT["rentSuggestions"] += 1
-    # Address from saved evidence only when it contains a full Swiss postcode + locality.
+    # Address from saved evidence only when postcode and locality occur together.
     if not card.get("address"):
         for target in INDEX.get("targets",[]):
             locality=target.get("canonicalName") or target["id"]
-            postcodes=[str(x) for x in target.get("postcodes",[])]
-            if not postcodes: continue
-            for pc in postcodes:
-                pattern=r"([\wÀ-ÿ'’.-]+(?:\s+[\wÀ-ÿ'’.-]+){0,3})\s+(\d+[a-zA-Z]?)\s*,?\s*"+re.escape(pc)+r"\s+"+re.escape(locality)+r"\b"
-                m=re.search(pattern,text,re.I)
-                if m:
-                    suggestion=f"{m.group(1).strip()} {m.group(2)}, {pc} {locality}"
-                    if set_suggestion(card,"address",suggestion,source,"medium","Адрес извлечён из цитаты сохранённого источника; сверить номер дома и связь с объектом."):
-                        REPORT["addressSuggestions"] += 1
-                    return
+            postcodes={str(x) for x in target.get("postcodes",[])}
+            pattern=r"([\\wÀ-ÿ'’.-]+(?:\\s+[\\wÀ-ÿ'’.-]+){0,3})\\s+(\\d+[a-zA-Z]?)\\s*,?\\s*(\\d{4})\\s+"+re.escape(locality)+r"\\b"
+            for m in re.finditer(pattern,text,re.I):
+                pc=m.group(3)
+                if postcodes and pc not in postcodes: continue
+                suggestion=f"{m.group(1).strip()} {m.group(2)}, {pc} {locality}"
+                if set_suggestion(card,"address",suggestion,source,"medium","Адрес извлечён из цитаты сохранённого источника; сверить номер дома и связь с объектом."):
+                    REPORT["addressSuggestions"] += 1
+                return
 
 def gwr_candidates(records, address, locality_id):
     if not address: return [], "none"
