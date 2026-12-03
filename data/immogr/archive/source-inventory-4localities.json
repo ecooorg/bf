@@ -16510,19 +16510,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/igis/"
     },
     {
-      "recordId": "src-6de9bad14ca5ed94",
-      "sourceId": "src-6de9bad14ca5ed94",
-      "locality": "mastrils",
-      "family": "rental_portals",
-      "title": "Leysin",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/leysin",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Mastrils | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/mastrils/"
-    },
-    {
       "recordId": "src-3f58d8d979614975",
       "sourceId": "src-3f58d8d979614975",
       "locality": "mastrils",
@@ -16692,7 +16679,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "mastrils",
-  "lastCollectionAt": "2026-12-03T10:21:11.661Z",
+  "lastCollectionAt": "2026-12-03T10:21:17.676Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
