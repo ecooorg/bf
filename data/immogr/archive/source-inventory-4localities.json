@@ -15313,11 +15313,17 @@
       "title": "Ferienwohnungen in Malix | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/malix/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "sourceId": "src-3e41b37b7594458d",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:49:32.435Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/malix/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:49:32.435Z"
     },
     {
       "recordId": "src-f2bc565fdd9e742b",
@@ -15371,8 +15377,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "maladers",
-  "lastCollectionAt": "2026-12-03T07:49:27.231Z",
+  "collectionCursorLocality": "malix",
+  "lastCollectionAt": "2026-12-03T07:49:32.435Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

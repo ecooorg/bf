@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-3e41b37b7594458d",
+      "localityId": "malix",
+      "name": "Ferienwohnungen in Malix | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/malix/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:49:32.435Z",
+      "lastCheckedAt": "2026-12-03T07:49:32.435Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
