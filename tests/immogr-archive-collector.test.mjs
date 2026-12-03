@@ -144,7 +144,7 @@ test('ImmoGR automatically loads and caches saved locality cards before a manual
  assert.match(ui,/reportCache\.current\.get\(localityId\)/);
  assert.match(ui,/data-testid="immogr-locality-dropdown" value=\{selected\} onChange=\{e=>setSelected\(e\.target\.value\)\}/);
  assert.doesNotMatch(ui,/selectorOpen|setSelectorOpen/);
- assert.match(ui,/Новый поиск/);
+ assert.match(ui,/New search/);
  assert.match(routes,/readSavedImmoGRCardsFromGitHub\(\{ localityId \}\)/);
  assert.match(routes,/mergeSavedImmoGRCardsIntoArchiveResults/);
 });
@@ -373,7 +373,7 @@ test('archive cards expose supporting manual upload documents in the user interf
  assert.match(archive, /const supportingDocuments = documentIndex\.filter/);
  assert.match(ui, /card\.supportingDocuments\?\.length/);
  assert.match(ui, /immogr-manual-supporting-documents/);
- assert.match(ui, /Подтверждающие материалы из manual_uploads/);
+ assert.match(ui, /Supporting documents/);
 });
 
 test('archive admission rejects known noise and requires whole-phrase locality signals',()=>{
@@ -519,9 +519,10 @@ test('historical catalogue parser preserves named contact and off-locality posta
 test('ImmoGR property cards display contact postal addresses separately from property addresses',async()=>{
  const {readFile}=await import('node:fs/promises');
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
- assert.match(ui,/contactAddress\?: string \| null/);
- assert.match(ui,/Почтовый адрес контактного лица/);
- assert.match(ui,/contactAddresses\.map/);
+ const model=await readFile(new URL('../src/immogr/property-display-model.ts',import.meta.url),'utf8');
+ assert.match(model,/contactAddress\?: string \| null/);
+ assert.match(ui,/Owner \/ landlord postal address:/);
+ assert.match(ui,/model\.otherParties\.map/);
 });
 test('contact coverage audit flags source contact details omitted from a card',async()=>{
  const {auditPropertyContactCoverage}=await import('../scripts/immogr-contact-audit.mjs');
