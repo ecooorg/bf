@@ -742,3 +742,26 @@ test('locality archive reads current GitHub files instead of relying on stale Re
   if(previousRepo===undefined)delete process.env.IMMOGR_GITHUB_REPOSITORY;else process.env.IMMOGR_GITHUB_REPOSITORY=previousRepo;
  }
 });
+
+
+test('public locality archives remain readable from raw GitHub when Render has no token',async()=>{
+ const {readArchiveRepositoryText}=await import('../server/immogr/locality-archive.ts');
+ const previousFetch=global.fetch;
+ const previousToken=process.env.IMMOGR_GITHUB_TOKEN;
+ const previousRepo=process.env.IMMOGR_GITHUB_REPOSITORY;
+ delete process.env.IMMOGR_GITHUB_TOKEN;
+ process.env.IMMOGR_GITHUB_REPOSITORY='ecooorg/bf';
+ const unique='raw-fallback-'+Date.now()+'.txt';
+ global.fetch=async(input,init)=>{
+  assert.match(String(input),/raw\\.githubusercontent\\.com\\/ecooorg\\/bf\\/main\\/data\\/immogr\\/archive\\/chur\\//);
+  assert.equal(init.headers.Authorization,undefined);
+  return new Response('public-raw-content',{status:200,headers:{'content-type':'text/plain; charset=utf-8'}});
+ };
+ try{
+  assert.equal(await readArchiveRepositoryText('data/immogr/archive/chur/'+unique),'public-raw-content');
+ }finally{
+  global.fetch=previousFetch;
+  if(previousToken===undefined)delete process.env.IMMOGR_GITHUB_TOKEN;else process.env.IMMOGR_GITHUB_TOKEN=previousToken;
+  if(previousRepo===undefined)delete process.env.IMMOGR_GITHUB_REPOSITORY;else process.env.IMMOGR_GITHUB_REPOSITORY=previousRepo;
+ }
+});
