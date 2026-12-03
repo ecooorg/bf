@@ -18087,25 +18087,5 @@
   ],
   "discoveryCursorLocality": "reichenau",
   "lastDiscoveryAt": "2026-12-03T10:23:30.571Z",
-  "propertyProcessingCursorLocality": "malans",
-  "newspaperDiscoveryPolicy": {
-    "strategy": "Search full-text via search engine for locality-specific article permalinks on e-newspaperarchives.ch; do not queue collection homepages or ?a=q searches for manual download.",
-    "acceptedUrlPattern": "https://www.e-newspaperarchives.ch/?a=d&d=<article-id>",
-    "queryTerms": [
-      "hotel",
-      "pension",
-      "gasthaus",
-      "kurhaus",
-      "chalet",
-      "wohnhaus",
-      "liegenschaft",
-      "ferienwohnung",
-      "bau",
-      "verkauf",
-      "vermietung",
-      "tourismus"
-    ],
-    "manualRule": "Only an individual article permalink that cannot be opened/downloaded may be added to manual review. Catalogue/search landing pages are discovery tools, never manual download tasks.",
-    "updatedAt": "2026-12-03T10:32:28.540Z"
-  }
+  "propertyProcessingCursorLocality": "malans"
 }
