@@ -155,6 +155,18 @@
       "lastCheckedAt": "2026-12-03T11:56:45.441Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-60a6dccdcbf19728",
+      "localityId": "laax",
+      "name": "Nendaz",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/nendaz",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:56:57.369Z",
+      "lastCheckedAt": "2026-12-03T11:56:57.369Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
