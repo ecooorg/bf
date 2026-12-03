@@ -30,6 +30,7 @@ export type PropertyDisplayModel = {
   characteristics: string[];
   price: string | null;
   ownerOrLandlord: string[];
+  ownerPostalAddresses: Array<{ name: string; address: string }>;
   otherParties: Array<{ name: string; role: string; postalAddress: string | null }>;
   contacts: DisplayContact[];
   rentalHistory: string[];
@@ -94,6 +95,7 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     characteristics,
     price: clean(card.priceText),
     ownerOrLandlord,
+    ownerPostalAddresses: roles.filter(confirmedOwner).map(item => ({ name: clean(item.name) as string, address: clean(item.contactAddress) })).filter(item => Boolean(item.address)) as Array<{ name: string; address: string }>,
     otherParties,
     contacts,
     rentalHistory,
@@ -114,6 +116,7 @@ export function renderPropertyCardMarkdown(model: PropertyDisplayModel): string 
     '- **Characteristics:** ' + (model.characteristics.join(' · ') || 'Not recorded'),
     '- **Price / rate:** ' + (model.price || 'Not recorded'),
     '- **Owner / landlord:** ' + (model.ownerOrLandlord.join('; ') || 'Not established by the available evidence'),
+    '- **Owner / landlord postal address:** ' + (model.ownerPostalAddresses.map(item => item.name + ': ' + item.address).join('; ') || 'Not recorded'),
     '- **Other parties:** ' + (model.otherParties.map(item => [item.name, item.role, item.postalAddress].filter(Boolean).join(' — ')).join('; ') || 'Not recorded'),
     '- **Public contacts:** ' + (model.contacts.map(item => [item.type, item.value, item.role, item.directness].join(': ')).join('; ') || 'Not recorded'),
     '- **Rental history:** ' + (model.rentalHistory.join('; ') || 'Not recorded'),
