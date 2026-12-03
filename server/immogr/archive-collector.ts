@@ -3,6 +3,7 @@ import { lookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
+import { canonicalizeResidentialProperties } from './canonical-registry.ts';
 import { ARCHIVE_LOCALITIES, ARCHIVE_LOCALITY_IDS, archivePeriodForLocality, hasLocalitySignal, inferLocalityFromText } from './archive-locality-config.ts';
 export { hasLocalitySignal } from './archive-locality-config.ts';
 
@@ -1113,42 +1114,7 @@ export function reconcileUnitType(existing:string,candidate:string):string { ret
 
 
 export function dedupeRentalPortalPropertyRecords(records:any[]):any[] {
- const output:any[]=[];const byIdentity=new Map<string,any>();
- const mergeUnique=(left:any[],right:any[],keyOf:(value:any)=>string)=>{const map=new Map<string,any>();for(const value of [...(Array.isArray(left)?left:[]),...(Array.isArray(right)?right:[])]){const key=keyOf(value);if(!map.has(key))map.set(key,value);}return [...map.values()];};
- const statusRank=(status:string)=>status==='verified'?0:status==='cross_checked_historical_current'?1:status==='provisional_historical_candidate'?2:status==='needs_review'?3:4;
- for(const rawProperty of records||[]){
-  if(String(rawProperty?.extraction?.sourceFamily||'')!=='rental_portals'){output.push(rawProperty);continue;}
-  const property={...rawProperty};
-  const sourceQuotes=(property.evidence||[]).map((item:any)=>String(item.quote||'')).filter(Boolean);
-  const sourceText=sourceQuotes.join(' — ');
-  const evidencedArea=reliableAreaSqmFromQuote(sourceText);
-  if(evidencedArea!=null)property.areaSqm=evidencedArea;
-  else if(/(?:CHF|EUR|USD|GBP)\s*\d[\d'’.,]*\s*m²\s*\/\s*(?:jahr|year)/i.test(sourceText))property.areaSqm=null;
-  const titleIdentity=normalizePropertyIdentity(property.displayName||'')
-   .replace(/^\d+(?:\s+\d+)?\s+zimmer\s*/,'')
-   .replace(/\b\d+(?:\s+\d+)?\s+m2\b/g,'')
-   .replace(/\bmieten\b/g,' ')
-   .replace(/\s+/g,' ').trim();
-  const identity=[normalizePropertyIdentity(property.address||''),titleIdentity,String(property.unitType||''),String(property.rooms??''),String(property.areaSqm??'')].join('|');
-  if(!identity){output.push(property);continue;}
-  const existing=byIdentity.get(identity);
-  if(!existing){
-   const copy={...property,evidence:[...(property.evidence||[])],rentalEpisodes:[...(property.rentalEpisodes||[])],contacts:[...(property.contacts||[])],roles:[...(property.roles||[])],aliases:[...(property.aliases||[])]};
-   byIdentity.set(identity,copy);output.push(copy);continue;
-  }
-  existing.evidence=mergeUnique(existing.evidence,property.evidence,(item:any)=>[item.sourceId,item.url,item.page,item.entry,normalizePropertyIdentity(item.quote||'')].join('|'));
-  existing.rentalEpisodes=mergeUnique(existing.rentalEpisodes,property.rentalEpisodes,(item:any)=>[item.from,item.to,item.amount,item.currency,item.period,item.format,item.sourceId].join('|'));
-  existing.contacts=mergeUnique(existing.contacts,property.contacts,(item:any)=>[item.value,item.role,item.directness,item.sourceId].join('|'));
-  existing.roles=mergeUnique(existing.roles,property.roles,(item:any)=>[item.name,item.role,item.sourceId].join('|'));
-  existing.aliases=[...new Map([...(existing.aliases||[]),...(property.aliases||[])].map((value:any)=>[normalizePropertyIdentity(value),value])).values()];
-  if(!existing.address&&property.address)existing.address=property.address;
-  if(!existing.description&&property.description)existing.description=property.description;
-  if(existing.rooms==null&&property.rooms!=null)existing.rooms=property.rooms;
-  if(existing.areaSqm==null&&property.areaSqm!=null)existing.areaSqm=property.areaSqm;
-  if(statusRank(String(property.status||''))<statusRank(String(existing.status||'')))existing.status=property.status;
-  if(String(property.updatedAt||'')>String(existing.updatedAt||''))existing.updatedAt=property.updatedAt;
- }
- return output;
+ return canonicalizeResidentialProperties(Array.isArray(records)?records:[]);
 }
 
 export function isValidCurrentTourismPropertyRecord(property:any,localityId:string):boolean {
