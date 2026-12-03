@@ -7,7 +7,7 @@ Raw ZIPs stay in manual_uploads. SQLite/GeoJSON are parsed on the runner; locali
 matched public-register facts and extracted PDF source files are committed.
 """
 from __future__ import annotations
-import hashlib, json, os, re, shutil, sqlite3, tempfile, zipfile
+import csv, hashlib, json, os, re, shutil, sqlite3, tempfile, zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -184,11 +184,55 @@ def main():
                                 stats["register_records"] += 1
                         # GeoJSON is handled below using streaming text parsing only if small enough.
                     finally: db.close()
+                # Join the supplied official tab-separated GWR tables by EGID.
+                # This is the reliable locality-scoped source for entrance, building and dwelling facts.
+                tsv_files = {p.name.lower(): p for p in dest.rglob("*.csv")}
+                entrance_file = tsv_files.get("eingang_entree_entrata.csv")
+                building_file = tsv_files.get("gebaeude_batiment_edificio.csv")
+                dwelling_file = tsv_files.get("wohnung_logement_abitazione.csv")
+                if entrance_file and building_file and dwelling_file:
+                    entrances_by_egid = {}
+                    for row in csv.DictReader(entrance_file.open("r", encoding="utf-8-sig", newline=""), delimiter="\t"):
+                        lid = identify_locality(row)
+                        egid = str(get(row, "EGID") or "")
+                        if lid and egid:
+                            entrances_by_egid.setdefault(egid, []).append((row, lid))
+                    relevant_egids = set(entrances_by_egid)
+                    buildings_by_egid = {}
+                    with building_file.open("r", encoding="utf-8-sig", newline="") as handle:
+                        for row in csv.DictReader(handle, delimiter="\t"):
+                            egid = str(get(row, "EGID") or "")
+                            if egid in relevant_egids:
+                                buildings_by_egid[egid] = row
+                    dwellings_by_egid = {}
+                    with dwelling_file.open("r", encoding="utf-8-sig", newline="") as handle:
+                        for row in csv.DictReader(handle, delimiter="\t"):
+                            egid = str(get(row, "EGID") or "")
+                            if egid in relevant_egids:
+                                dwellings_by_egid.setdefault(egid, []).append(row)
+                    for egid, entrance_rows in entrances_by_egid.items():
+                        building = buildings_by_egid.get(egid, {})
+                        linked_dwellings = dwellings_by_egid.get(egid) or [None]
+                        for entrance, lid in entrance_rows:
+                            for dwelling in linked_dwellings:
+                                rec = {
+                                  "recordType":"official_gwr_public_register",
+                                  "localityId":lid,
+                                  "identity":{"EGID":egid,"EGAID":get(entrance,"EGAID"),"EWID":get(dwelling or {},"EWID"),"EGRID":get(building,"EGRID")},
+                                  "address":{"street":get(entrance,"STRNAME"),"houseNumber":get(entrance,"DEINR"),"postcode":get(entrance,"DPLZ4"),"locality":get(entrance,"DPLZNAME"),"eastLV95":get(entrance,"DKODE"),"northLV95":get(entrance,"DKODN")},
+                                  "building":{"category":get(building,"GKAT"),"class":get(building,"GKLAS"),"yearOfConstruction":get(building,"GBAUJ"),"areaM2":get(building,"GAREA"),"floors":get(building,"GASTW")},
+                                  "dwelling":{"rooms":get(dwelling or {},"WAZIM"),"areaM2":get(dwelling or {},"WAREA"),"floor":get(dwelling or {},"WSTWK"),"status":get(dwelling or {},"WSTAT")},
+                                  "source":{"publisher":"Swiss Federal Statistical Office (BFS)","dataset":"Federal Register of Buildings and Dwellings (GWR), supplied tab-separated exports","sourceUrl":SOURCE_URL,"archive":zp.name,"sha256":archive_sha},
+                                  "evidenceStatus":"official_public_register_record"
+                                }
+                                out[lid].append(rec)
+                                stats["register_records"] += 1
                 # Import GeoJSON feature properties; keep locality-scoped source facts.
                 for gj in list(dest.rglob("*.geojson")) + list(dest.rglob("*.json")):
                     if gj.name.lower() in ("manifest.json","metadata.json") or gj.stat().st_size > 500_000_000: continue
                     try: data = json.loads(gj.read_text(encoding="utf-8"))
                     except (UnicodeDecodeError, json.JSONDecodeError): continue
+                    if gj.stat().st_size > 50_000_000: continue
                     if not isinstance(data, dict) or not isinstance(data.get("features"), list): continue
                     for feature in data.get("features",[]):
                         props = feature.get("properties") or {}
