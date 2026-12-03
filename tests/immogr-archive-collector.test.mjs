@@ -996,11 +996,12 @@ test('rental portal extraction keeps the selected locality and rejects portal UI
 });
 
 
-test('rental portal duplicates merge evidence without duplicating property cards',()=>{
- const base={displayName:'5.5 Zimmer — 7208 Malans',unitType:'apartment',rooms:5.5,areaSqm:204,extraction:{sourceFamily:'rental_portals',method:'scheduled_archive_catalogue_parser'},rentalEpisodes:[],contacts:[],roles:[],aliases:[]};
+test('rental portal duplicates merge evidence when titles differ only by room/area formatting',()=>{
+ const base={unitType:'apartment',address:'Dorfstrasse 34, 7402 Bonaduz',rooms:1.5,areaSqm:31,
+  extraction:{sourceFamily:'rental_portals',method:'scheduled_archive_catalogue_parser'},rentalEpisodes:[],contacts:[],roles:[],aliases:[]};
  const merged=dedupeRentalPortalPropertyRecords([
-  {...base,propertyId:'portal-a',evidence:[{sourceId:'s1',url:'https://a.example/listing',quote:'Malans 5.5 Zimmer'}]},
-  {...base,propertyId:'portal-b',evidence:[{sourceId:'s2',url:'https://b.example/listing',quote:'Malans 5.5 Zimmer'}]}
+  {...base,propertyId:'portal-a',displayName:'1.5 Zimmer — Wohnung Dorfstrasse 34, 7402 Bonaduz',evidence:[{sourceId:'s1',url:'https://a.example/listing',quote:'1.5 Zimmer • 31 m² • Wohnung'}]},
+  {...base,propertyId:'portal-b',displayName:'1.5 Zimmer · 31 m² — Wohnung mieten Dorfstrasse 34, 7402 Bonaduz',evidence:[{sourceId:'s2',url:'https://b.example/listing',quote:'1.5 Zimmer • 31 m² • Wohnung'}]}
  ]);
  assert.equal(merged.length,1);
  assert.equal(merged[0].propertyId,'portal-a');
