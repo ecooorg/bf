@@ -4812,3 +4812,292 @@
 - **Map reference:** None recorded
 - **Updated:** 2026-12-03T07:58:45.880Z
 - **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — von Capeller — Ferienwohnungen in Parpan \| Schweiz Tourismus — Liste Schliessen Karte — 26 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Parpan — Tag parpan löschen — von Capeller — Lenzerheide — 1 Woche — ab CHF 4080.– — Mehr erfahren über: von Capeller — Triangel A Freund — Parpan
+
+## Ferienwohnung Steinbachhaus
+- **Locality:** praden
+- **Property ID:** rental-4c282fe2cf49094646
+- **Type:** apartment
+- **Address:** Steinbach 1, Praden
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** phone — +41 (0)76 380 06 58 — Public listing contact; legal ownership unverified
+- **Map reference:** None recorded
+- **Updated:** 2026-12-02T14:14:26.507Z
+- **Sources:** Tschiertschen Unterkünfte — https://shop.churtourismus.ch/Tschiertschen/ukv — Ferienwohnung Steinbachhaus — KOMFORT-WOHNUNG — Ansprechende Infrastruktur in gutem Zustand — Ordentliche, gepflegte Ausstattung mit gutem Komfort — Wohnlicher und ansprechender Gesamteindruck — Praden — Steinbach 1 — Tel. +41 (0)76 380 06 58 — Kontaktformular &raquo;
+
+## Ferienwohnung Tobelmatte
+- **Locality:** praden
+- **Property ID:** rental-4822a99cd3315fa04c
+- **Type:** apartment
+- **Address:** Tobelmatte 175, Praden
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** phone — +41 (0)79 411 47 28 — Public listing contact; legal ownership unverified
+- **Map reference:** None recorded
+- **Updated:** 2026-12-02T14:14:26.507Z
+- **Sources:** Tschiertschen Unterkünfte — https://shop.churtourismus.ch/Tschiertschen/ukv — Ferienwohnung Tobelmatte — Praden — Tobelmatte 175 — Tel. +41 (0)79 411 47 28 — Kontaktformular &raquo; — Parkplatz
+
+## Liliane's Walserhaus
+- **Locality:** praden
+- **Property ID:** rental-907050e8c51df9c727
+- **Type:** house
+- **Address:** Inner Praden 30, Praden
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** phone — +41 78 794 42 81 — Public tourism-directory contact; legal ownership and current status unverified; phone — +41 (0)78 794 42 81 — Public listing contact; legal ownership unverified
+- **Map reference:** None recorded
+- **Updated:** 2026-12-02T14:17:04.543Z
+- **Sources:** Tschiertschen Unterkünfte — https://shop.churtourismus.ch/Tschiertschen/ukv — Liliane's Walserhaus — Liliane&#039;s Walserhaus — Praden — Inner Praden 30 — Tel. +41 (0)78 794 42 81 — Kontaktformular &raquo; — WiFi — Parkplatz
+
+## Ferienresidenz von Planta
+- **Locality:** pratval
+- **Property ID:** rental-2d60e321fedfa48254
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Pratval \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/pratval/ — Ferienresidenz von Planta — Ferienwohnungen in Pratval \| Schweiz Tourismus — Liste Schliessen Karte — 2 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Pratval — Tag pratval löschen — Ferienresidenz von Planta — Pratval — 1 Woche — ab CHF 2310.– — Mehr erfahren über: Ferienresidenz von Planta — Ferienresidenz von Planta — Pratval
+
+## 3.5 Zimmer — mieten Via Nova 2, 7403 Rhäzüns
+- **Locality:** rhazuns
+- **Property ID:** rental-1daef4b3046482c6b7
+- **Type:** apartment
+- **Address:** Via Nova 2, Ähnliche Inserate von Wohnungen in der Nähe von Rhäzüns (7403)
+- **Rooms:** 3.5
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-0201e4a04c298ac9
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Wohnung mieten in Rhäzüns (7403) - 3 Angebote — https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung — 3.5 Zimmer — mieten Via Nova 2, 7403 Rhäzüns — Wohnung mieten in Rhäzüns (7403) - 3 Angebote — Wohnung mieten — Via Nova 2, 7403 Rhäzüns — newhome.ch — 3.5-Zimmer-Wohnung am Rande von Rhäzüns — 3.5 Zimmer • Wohnung — Idyllischer Gartensitzplatz — Heller Wohnraum — Direkter Zugang zu Wanderwegen — CHF 1&#x27;600 — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von Rhäzüns (7403) — 1 Dez. 2026
+
+## 3.5 Zimmer — Wohnung Via Nova 2, 7403 Rhäzüns
+- **Locality:** rhazuns
+- **Property ID:** rental-b64e83f1dbed46e7a7
+- **Type:** apartment
+- **Address:** Via Nova 2, 7403 Rhäzüns
+- **Rooms:** 3.5
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-0201e4a04c298ac9
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Wohnung mieten in Rhäzüns (7403) - 3 Angebote — https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung — 3.5 Zimmer — Wohnung Via Nova 2, 7403 Rhäzüns — Wohnung mieten in Rhäzüns (7403) - 3 Angebote — CHF 191 m² / Jahr — 27 Nov. 2026 — BRIC Immobilien AG — 3.5 Zimmer • Wohnung — Via Nova 2, 7403 Rhäzüns — Idyllischer Gartensitzplatz — Heller Wohnraum — Direkter Zugang zu Wanderwegen — CHF 1&#x27;600 — - — newhome.ch — BRIC Immobilien AG
+
+## 4.5 Zimmer — 7403 Rhäzüns
+- **Locality:** rhazuns
+- **Property ID:** rental-a9800377d2f847b2cf
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 4.5
+- **Area:** 112 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-0201e4a04c298ac9
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Rhäzüns (7403) - 3 Angebote — https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung — 4.5 Zimmer — 7403 Rhäzüns — Wohnung mieten in Rhäzüns (7403) - 3 Angebote — Empfohlen Neueste Niedrigster Preis Höchster Preis — 20 Nov. 2026 — Giovanoli — 4.5 Zimmer • 112 m² • Wohnung — 7403 Rhäzüns — Moderne Küche mit Bora — Solarheizungssystem — Familienfreundliche Lage — CHF 2&#x27;200 — CHF 236 m² / Jahr — homegate.ch — Giovanoli; Wohnung mieten in Rhäzüns (7403) - 3 Angebote — https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung — 4.5 Zimmer · 112 m² — 7403 Rhäzüns — Wohnung mieten in Rhäzüns (7403) - 3 Angebote — Empfohlen Neueste Niedrigster Preis Höchster Preis — 20 Nov. 2026 — Giovanoli — 4.5 Zimmer • 112 m² • Wohnung — 7403 Rhäzüns — Moderne Küche mit Bora — Solarheizungssystem — Familienfreundliche Lage — CHF 2&#x27;200 — CHF 236 m² / Jahr — homegate.ch — Giovanoli
+
+## 4.5 Zimmer · 157 m² — 7403 Rhäzüns
+- **Locality:** rhazuns
+- **Property ID:** rental-91da67ed4b56d540dc
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 4.5
+- **Area:** 157 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-0201e4a04c298ac9
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Rhäzüns (7403) - 3 Angebote — https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung — 4.5 Zimmer · 157 m² — 7403 Rhäzüns — Wohnung mieten in Rhäzüns (7403) - 3 Angebote — CHF 236 m² / Jahr — 24 Nov. 2026 — BETTERHOMES (Schweiz) AG — 4.5 Zimmer • 157 m² • Wohnung — 7403 Rhäzüns — Atemberaubende Schlossansicht — Gemütliche Cheminée-Atmosphäre — Renoviert für höchsten Komfort — CHF 2&#x27;500 — CHF 191 m² / Jahr — immobilier.ch — BETTERHOMES (Schweiz) AG
+
+## 4.5 Zimmer — Domleschgerstrasse 59, 7415 Rodels
+- **Locality:** rodels
+- **Property ID:** rental-92155f85f5107da77f
+- **Type:** apartment
+- **Address:** Domleschgerstrasse 59, 7415 Rodels
+- **Rooms:** 4.5
+- **Area:** 118 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-19a952737eda107e
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Wohnung mieten in Rodels (7415) — https://realadvisor.ch/de/mieten/7415-rodels/wohnung — 4.5 Zimmer — Domleschgerstrasse 59, 7415 Rodels — Wohnung mieten in Rodels (7415) — Empfohlen Neueste Niedrigster Preis Höchster Preis — 27 Nov. 2026 — Nocasa Partner AG — 4.5 Zimmer • 118 m² • Wohnung — Domleschgerstrasse 59, 7415 Rodels — Heller, geräumiger Grundriss — Hochwertige Ausstattungen — Eigene Waschküche — CHF 2&#x27;730 — CHF 278 m² / Jahr — newhome.ch — Nocasa Partner AG
+
+## 4.5 Zimmer — Wohnung Domleschgerstrasse 59, 7415 Rodels
+- **Locality:** rodels
+- **Property ID:** rental-41cffd38fc800b124b
+- **Type:** apartment
+- **Address:** Domleschgerstrasse 59, 7415 Rodels
+- **Rooms:** 4.5
+- **Area:** 118 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-19a952737eda107e
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Rodels (7415) — https://realadvisor.ch/de/mieten/7415-rodels/wohnung — 4.5 Zimmer — Wohnung Domleschgerstrasse 59, 7415 Rodels — Wohnung mieten in Rodels (7415) — Empfohlen Neueste Niedrigster Preis Höchster Preis — 27 Nov. 2026 — Nocasa Partner AG — 4.5 Zimmer • 118 m² • Wohnung — Domleschgerstrasse 59, 7415 Rodels — Heller, geräumiger Grundriss — Hochwertige Ausstattungen — Eigene Waschküche — CHF 2&#x27;730 — CHF 278 m² / Jahr — newhome.ch — Nocasa Partner AG; Wohnung mieten in Rodels (7415) — https://realadvisor.ch/de/mieten/7415-rodels/wohnung — 4.5 Zimmer · 118 m² — Wohnung Domleschgerstrasse 59, 7415 Rodels — Wohnung mieten in Rodels (7415) — Empfohlen Neueste Niedrigster Preis Höchster Preis — 27 Nov. 2026 — Nocasa Partner AG — 4.5 Zimmer • 118 m² • Wohnung — Domleschgerstrasse 59, 7415 Rodels — Heller, geräumiger Grundriss — Hochwertige Ausstattungen — Eigene Waschküche — CHF 2&#x27;730 — CHF 278 m² / Jahr — newhome.ch — Nocasa Partner AG
+
+## 4.5 Zimmer — Wohnung mieten Domleschgerstrasse 59, 7415 Rodels
+- **Locality:** rodels
+- **Property ID:** rental-246dc77f1bc6f8996c
+- **Type:** apartment
+- **Address:** Domleschgerstrasse 59, Ähnliche Inserate von Wohnungen in der Nähe von Rodels (7415)
+- **Rooms:** 4.5
+- **Area:** 118 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-19a952737eda107e
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Rodels (7415) — https://realadvisor.ch/de/mieten/7415-rodels/wohnung — 4.5 Zimmer — Wohnung mieten Domleschgerstrasse 59, 7415 Rodels — Wohnung mieten in Rodels (7415) — Wohnung mieten — Domleschgerstrasse 59, 7415 Rodels — newhome.ch — Moderne Eigentumswohnung mitten im Domleschg — 4.5 Zimmer • 118 m² • Wohnung — Heller, geräumiger Grundriss — Hochwertige Ausstattungen — Eigene Waschküche — CHF 2&#x27;730 — CHF 278 m² / Jahr — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von Rodels (7415); Wohnung mieten in Rodels (7415) — https://realadvisor.ch/de/mieten/7415-rodels/wohnung — 4.5 Zimmer · 118 m² — Wohnung mieten Domleschgerstrasse 59, 7415 Rodels — Wohnung mieten in Rodels (7415) — Wohnung mieten — Domleschgerstrasse 59, 7415 Rodels — newhome.ch — Moderne Eigentumswohnung mitten im Domleschg — 4.5 Zimmer • 118 m² • Wohnung — Heller, geräumiger Grundriss — Hochwertige Ausstattungen — Eigene Waschküche — CHF 2&#x27;730 — CHF 278 m² / Jahr — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von Rodels (7415)
+
+## Haus Noains
+- **Locality:** rodels
+- **Property ID:** rental-573299069c586042ef
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Rodels \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/rodels/ — Haus Noains — Ferienwohnungen in Rodels \| Schweiz Tourismus — Liste Schliessen Karte — 1 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Rodels — Tag rodels löschen — Haus Noains — Rodels — 1 Woche — ab CHF 967.– — Mehr erfahren über: Haus Noains — Anzeige — Sommerdestinationen
+
+## 3.5 Zimmer — Dorfstrasse 15, 7405 Rothenbrunnen
+- **Locality:** rothenbrunnen
+- **Property ID:** rental-d9ffd4636ef3213c1a
+- **Type:** apartment
+- **Address:** Dorfstrasse 15, 7405 Rothenbrunnen
+- **Rooms:** 3.5
+- **Area:** 101 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5a37a6f2d7db9ae3
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Wohnung mieten in Rothenbrunnen (7405) — https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung — 3.5 Zimmer — Dorfstrasse 15, 7405 Rothenbrunnen — Wohnung mieten in Rothenbrunnen (7405) — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 3.5 Zimmer • 101 m² • Wohnung — Dorfstrasse 15, 7405 Rothenbrunnen — Einmalige Gartenansicht — Gemütliche Sitzgelegenheiten — Schneller Zugang zu Verkehrsmitteln — CHF 2&#x27;000 — CHF 238 m² / Jahr — homegate.ch — Wohnung mieten
+
+## 3.5 Zimmer — Wohnung Dorfstrasse 15, 7405 Rothenbrunnen
+- **Locality:** rothenbrunnen
+- **Property ID:** rental-a3f70de668c8df05a9
+- **Type:** apartment
+- **Address:** Dorfstrasse 15, 7405 Rothenbrunnen
+- **Rooms:** 3.5
+- **Area:** 101 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5a37a6f2d7db9ae3
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Rothenbrunnen (7405) — https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung — 3.5 Zimmer — Wohnung Dorfstrasse 15, 7405 Rothenbrunnen — Wohnung mieten in Rothenbrunnen (7405) — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 3.5 Zimmer • 101 m² • Wohnung — Dorfstrasse 15, 7405 Rothenbrunnen — Einmalige Gartenansicht — Gemütliche Sitzgelegenheiten — Schneller Zugang zu Verkehrsmitteln — CHF 2&#x27;000 — CHF 238 m² / Jahr — homegate.ch — Wohnung mieten; Wohnung mieten in Rothenbrunnen (7405) — https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung — 3.5 Zimmer · 101 m² — Wohnung Dorfstrasse 15, 7405 Rothenbrunnen — Wohnung mieten in Rothenbrunnen (7405) — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 3.5 Zimmer • 101 m² • Wohnung — Dorfstrasse 15, 7405 Rothenbrunnen — Einmalige Gartenansicht — Gemütliche Sitzgelegenheiten — Schneller Zugang zu Verkehrsmitteln — CHF 2&#x27;000 — CHF 238 m² / Jahr — homegate.ch — Wohnung mieten
+
+## 3.5 Zimmer — Wohnung mieten Dorfstrasse 15, 7405 Rothenbrunnen
+- **Locality:** rothenbrunnen
+- **Property ID:** rental-f0b2b86a9845f6594d
+- **Type:** apartment
+- **Address:** Dorfstrasse 15, Ähnliche Inserate von Wohnungen in der Nähe von Rothenbrunnen (7405)
+- **Rooms:** 3.5
+- **Area:** 101 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-5a37a6f2d7db9ae3
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Rothenbrunnen (7405) — https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung — 3.5 Zimmer — Wohnung mieten Dorfstrasse 15, 7405 Rothenbrunnen — Wohnung mieten in Rothenbrunnen (7405) — Wohnung mieten — Dorfstrasse 15, 7405 Rothenbrunnen — homegate.ch — Wohnung in Rothenbrunnen — 3.5 Zimmer • 101 m² • Wohnung — Einmalige Gartenansicht — Gemütliche Sitzgelegenheiten — Schneller Zugang zu Verkehrsmitteln — CHF 2&#x27;000 — CHF 238 m² / Jahr — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von Rothenbrunnen (7405); Wohnung mieten in Rothenbrunnen (7405) — https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung — 3.5 Zimmer · 101 m² — Wohnung mieten Dorfstrasse 15, 7405 Rothenbrunnen — Wohnung mieten in Rothenbrunnen (7405) — Wohnung mieten — Dorfstrasse 15, 7405 Rothenbrunnen — homegate.ch — Wohnung in Rothenbrunnen — 3.5 Zimmer • 101 m² • Wohnung — Einmalige Gartenansicht — Gemütliche Sitzgelegenheiten — Schneller Zugang zu Verkehrsmitteln — CHF 2&#x27;000 — CHF 238 m² / Jahr — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von Rothenbrunnen (7405)
+
+## Casa Scharons
+- **Locality:** scharans
+- **Property ID:** rental-c6fbeb9fc736728d83
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Scharans \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/scharans/ — Casa Scharons — Ferienwohnungen in Scharans \| Schweiz Tourismus — Mehr erfahren über: Ferienhaus Procrusch — Casa Scharons — Scharans — 1 Woche — ab CHF 1078.– — Mehr erfahren über: Casa Scharons — Anzeige — Sommerdestinationen
+
+## Ferienhaus Procrusch
+- **Locality:** scharans
+- **Property ID:** rental-b2d9c2a57ad1b7b690
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Scharans \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/scharans/ — Ferienhaus Procrusch — Ferienwohnungen in Scharans \| Schweiz Tourismus — Liste Schliessen Karte — 2 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Scharans — Tag scharans löschen
