@@ -1519,7 +1519,7 @@ async function refreshCanonicalRegistry(entries:any[],updates:Record<string,any>
  }
  const names=new Map(IMMOGR_LOCALITIES.map(item=>[item.id,item.name]));
  const importedLegacy=legacyCardsToResidentialProperties(legacy,names);
- const backupText=await readExistingBlobFromTree(entries,'data/PROPERTY_CARDS_ARCHIVE_401.md');
+ const backupText=await readExistingBlobFromTree(entries,'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md');
  const backupRecovery=propertyCardsArchiveMarkdownToResidentialProperties(backupText,names);
  const canonical=canonicalizeResidentialProperties([...existingCanonical,...staged,...importedLegacy,...backupRecovery.properties]);
  updates[registryPath]=jsonl(canonical);
