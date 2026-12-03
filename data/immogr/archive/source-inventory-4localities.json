@@ -16313,19 +16313,6 @@
       "capturedAt": "2026-12-03T10:59:25.450Z"
     },
     {
-      "recordId": "src-aae7945744c6ad82",
-      "locality": "says",
-      "family": "rental_portals",
-      "title": "Ferienwohnungen in Says | Schweiz Tourismus",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/says/",
-      "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
-    },
-    {
       "recordId": "src-2370c2c809dbbe31",
       "locality": "untervaz",
       "family": "rental_portals",
