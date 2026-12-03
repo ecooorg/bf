@@ -298,6 +298,7 @@ def main():
                 card_postcode=norm(postcode_match.group(1)) if postcode_match else None
             if not address_text: continue
             address_words=" "+phrase(address_text)+" "
+            candidates=[]
             for rec in records:
                 a=rec.get("address") or {}
                 street=phrase(a.get("street"))
