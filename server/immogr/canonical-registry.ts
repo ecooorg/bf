@@ -66,11 +66,11 @@ function mergeUnique<T>(a: T[] = [], b: T[] = [], key: (v: T) => string): T[] {
   return out;
 }
 function mergeProperty(a: CanonicalProperty, b: CanonicalProperty): CanonicalProperty {
-  const evidence = mergeUnique(a.evidence || [], b.evidence || [], e => [canonicalUrl(e.url), fold(e.sourceId), fold(e.quote)].join('|'));
-  const contacts = mergeUnique(a.contacts || [], b.contacts || [], c => [fold(c.type), fold(c.value), fold(c.role), fold(c.directness)].join('|'));
-  const roles = mergeUnique(a.roles || [], b.roles || [], r => [fold(r.name), fold(r.role)].join('|'));
-  const aliases = mergeUnique([a.displayName, ...(a.aliases || [])], [b.displayName, ...(b.aliases || [])], fold).filter(x => x !== a.displayName);
-  const rentalEpisodes = mergeUnique(a.rentalEpisodes || [], b.rentalEpisodes || [], e => [fold(e.from), fold(e.to), fold(e.format), ...(e.evidenceIds || [])].join('|'));
+  const evidence = mergeUnique<Evidence>(a.evidence || [], b.evidence || [], e => [canonicalUrl(e.url), fold(e.sourceId), fold(e.quote)].join('|'));
+  const contacts = mergeUnique<Contact>(a.contacts || [], b.contacts || [], c => [fold(c.type), fold(c.value), fold(c.role), fold(c.directness)].join('|'));
+  const roles = mergeUnique<any>(a.roles || [], b.roles || [], r => [fold(r.name), fold(r.role)].join('|'));
+  const aliases = mergeUnique<string>([a.displayName, ...(a.aliases || [])], [b.displayName, ...(b.aliases || [])], fold).filter(x => x !== a.displayName);
+  const rentalEpisodes = mergeUnique<any>(a.rentalEpisodes || [], b.rentalEpisodes || [], e => [fold(e.from), fold(e.to), fold(e.format), ...(e.evidenceIds || [])].join('|'));
   return {
     ...a,
     displayName: a.displayName.length >= b.displayName.length ? a.displayName : b.displayName,
