@@ -17337,7 +17337,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "pratval",
-  "lastCollectionAt": "2026-12-03T12:23:16.207Z",
+  "lastCollectionAt": "2026-12-03T12:23:30.624Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
