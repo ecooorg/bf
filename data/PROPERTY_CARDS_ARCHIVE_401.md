@@ -5101,3 +5101,292 @@
 - **Map reference:** None recorded
 - **Updated:** 2026-12-03T07:32:28.153Z
 - **Sources:** Ferienwohnungen in Scharans \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/scharans/ — Ferienhaus Procrusch — Ferienwohnungen in Scharans \| Schweiz Tourismus — Liste Schliessen Karte — 2 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Scharans — Tag scharans löschen
+
+## Ferienwohnungen Aktien 11
+- **Locality:** sils-im-domleschg
+- **Property ID:** rental-0582dd550482fc5cc2
+- **Type:** apartment
+- **Address:** Ferienwohnungen Aktien 11, Sils im Domleschg
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Sils im Domleschg \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/sils-im-domleschg/ — Ferienwohnungen Aktien 11 — Ferienwohnungen in Sils im Domleschg \| Schweiz Tourismus — Liste Schliessen Karte — 2 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Sils im Domleschg — Tag sils-im-domleschg löschen — Ferienwohnungen Aktien 11 — Sils i.D. — 1 Woche — ab CHF 763.– — Mehr erfahren über: Ferienwohnungen Aktien 11 — Ferienwohnungen Aktien 11 — Sils i.D.
+
+## SWISS Chalet Bergoasa
+- **Locality:** st-peter
+- **Property ID:** rental-cad286ee9262109682
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in St. Peter \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/st-peter/ — SWISS Chalet Bergoasa — Ferienwohnungen in St. Peter \| Schweiz Tourismus — Liste Schliessen Karte — 1 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — St. Peter — Tag st-peter löschen — SWISS Chalet Bergoasa — St. Peter — 1 Woche — ab CHF 925.– — Mehr erfahren über: SWISS Chalet Bergoasa — Anzeige — Sommerdestinationen
+
+## 4.5 Zimmer — Heinzenbergstrasse 22, 7421 Summaprada
+- **Locality:** summaprada
+- **Property ID:** rental-b18d01ab8922494776
+- **Type:** apartment
+- **Address:** Heinzenbergstrasse 22, Ruhige Lage in Summaprada
+- **Rooms:** 4.5
+- **Area:** 92 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1c28f159819f4eab
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Wohnung mieten in Summaprada (7421) — https://realadvisor.ch/de/mieten/7421-summaprada/wohnung — 4.5 Zimmer — Heinzenbergstrasse 22, 7421 Summaprada — Wohnung mieten in Summaprada (7421) — Empfohlen Neueste Niedrigster Preis Höchster Preis — 27 Nov. 2026 — 6193 Immo AG — 4.5 Zimmer • 92 m² • Penthouse — Heinzenbergstrasse 22, 7421 Summaprada — Ruhige Lage in Summaprada — Geräumige und charmante Zimmer — Haustiere willkommen — CHF 2&#x27;300 — CHF 300 m² / Jahr — newhome.ch — 6193 Immo AG
+
+## 4.5 Zimmer — Penthouse Heinzenbergstrasse 22, 7421 Summaprada
+- **Locality:** summaprada
+- **Property ID:** rental-56ad7ab01876bfd2df
+- **Type:** apartment
+- **Address:** Heinzenbergstrasse 22, Ruhige Lage in Summaprada
+- **Rooms:** 4.5
+- **Area:** 92 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1c28f159819f4eab
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Summaprada (7421) — https://realadvisor.ch/de/mieten/7421-summaprada/wohnung — 4.5 Zimmer — Penthouse Heinzenbergstrasse 22, 7421 Summaprada — Wohnung mieten in Summaprada (7421) — Empfohlen Neueste Niedrigster Preis Höchster Preis — 27 Nov. 2026 — 6193 Immo AG — 4.5 Zimmer • 92 m² • Penthouse — Heinzenbergstrasse 22, 7421 Summaprada — Ruhige Lage in Summaprada — Geräumige und charmante Zimmer — Haustiere willkommen — CHF 2&#x27;300 — CHF 300 m² / Jahr — newhome.ch — 6193 Immo AG; Wohnung mieten in Summaprada (7421) — https://realadvisor.ch/de/mieten/7421-summaprada/wohnung — 4.5 Zimmer · 92 m² — Penthouse Heinzenbergstrasse 22, 7421 Summaprada — Wohnung mieten in Summaprada (7421) — Empfohlen Neueste Niedrigster Preis Höchster Preis — 27 Nov. 2026 — 6193 Immo AG — 4.5 Zimmer • 92 m² • Penthouse — Heinzenbergstrasse 22, 7421 Summaprada — Ruhige Lage in Summaprada — Geräumige und charmante Zimmer — Haustiere willkommen — CHF 2&#x27;300 — CHF 300 m² / Jahr — newhome.ch — 6193 Immo AG
+
+## 4.5 Zimmer — Penthouse mieten Heinzenbergstrasse 22, 7421 Summaprada
+- **Locality:** summaprada
+- **Property ID:** rental-99e221c8033661936c
+- **Type:** apartment
+- **Address:** Heinzenbergstrasse 22, Ähnliche Inserate von Wohnungen in der Nähe von Summaprada (7421)
+- **Rooms:** 4.5
+- **Area:** 92 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-1c28f159819f4eab
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Summaprada (7421) — https://realadvisor.ch/de/mieten/7421-summaprada/wohnung — 4.5 Zimmer — Penthouse mieten Heinzenbergstrasse 22, 7421 Summaprada — Wohnung mieten in Summaprada (7421) — Penthouse mieten — Heinzenbergstrasse 22, 7421 Summaprada — newhome.ch — Schöne 4.5 Zimmer Dachwohnung mit Balkon — 4.5 Zimmer • 92 m² • Penthouse — Ruhige Lage in Summaprada — Geräumige und charmante Zimmer — Haustiere willkommen — CHF 2&#x27;300 — CHF 300 m² / Jahr — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von Summaprada (7421); Wohnung mieten in Summaprada (7421) — https://realadvisor.ch/de/mieten/7421-summaprada/wohnung — 4.5 Zimmer · 92 m² — Penthouse mieten Heinzenbergstrasse 22, 7421 Summaprada — Wohnung mieten in Summaprada (7421) — Penthouse mieten — Heinzenbergstrasse 22, 7421 Summaprada — newhome.ch — Schöne 4.5 Zimmer Dachwohnung mit Balkon — 4.5 Zimmer • 92 m² • Penthouse — Ruhige Lage in Summaprada — Geräumige und charmante Zimmer — Haustiere willkommen — CHF 2&#x27;300 — CHF 300 m² / Jahr — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von Summaprada (7421)
+
+## 3 Zimmer — Dachgeschosswohnung Aussergasse 6, 7015 Tamins
+- **Locality:** tamins
+- **Property ID:** rental-2cf43b014e1c0a6236
+- **Type:** apartment
+- **Address:** Aussergasse 6, 7015 Tamins
+- **Rooms:** 3
+- **Area:** 86 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-10b8b283249f8caf
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Tamins (7015) — https://realadvisor.ch/de/mieten/7015-tamins/wohnung — 3 Zimmer — Dachgeschosswohnung Aussergasse 6, 7015 Tamins — Wohnung mieten in Tamins (7015) — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — City Tower GmbH — 3 Zimmer • 86 m² • Dachgeschosswohnung — Aussergasse 6, 7015 Tamins — Privater Balkon mit Aussicht — Stilvolle Küche mit Granit — Gemütlicher Kamin für Abende — CHF 1&#x27;649 — CHF 230 m² / Jahr — immoscout24.ch — City Tower GmbH; Wohnung mieten in Tamins (7015) — https://realadvisor.ch/de/mieten/7015-tamins/wohnung — 3 Zimmer · 86 m² — Dachgeschosswohnung Aussergasse 6, 7015 Tamins — Wohnung mieten in Tamins (7015) — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — City Tower GmbH — 3 Zimmer • 86 m² • Dachgeschosswohnung — Aussergasse 6, 7015 Tamins — Privater Balkon mit Aussicht — Stilvolle Küche mit Granit — Gemütlicher Kamin für Abende — CHF 1&#x27;649 — CHF 230 m² / Jahr — immoscout24.ch — City Tower GmbH
+
+## 3 Zimmer — Dachgeschosswohnung mieten Aussergasse 6, 7015 Tamins
+- **Locality:** tamins
+- **Property ID:** rental-d1a69875f5b39bb3aa
+- **Type:** apartment
+- **Address:** Aussergasse 6, 3-Zimmer-Dachwohnung mit Balkon in Tamins
+- **Rooms:** 3
+- **Area:** 86 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-10b8b283249f8caf
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Tamins (7015) — https://realadvisor.ch/de/mieten/7015-tamins/wohnung — 3 Zimmer — Dachgeschosswohnung mieten Aussergasse 6, 7015 Tamins — Wohnung mieten in Tamins (7015) — Dachgeschosswohnung mieten — Aussergasse 6, 7015 Tamins — immoscout24.ch — 3-Zimmer-Dachwohnung mit Balkon in Tamins — 3 Zimmer • 86 m² • Dachgeschosswohnung — Privater Balkon mit Aussicht — Stilvolle Küche mit Granit — Gemütlicher Kamin für Abende — CHF 1&#x27;649 — CHF 230 m² / Jahr — 23 Okt. 2026 — UMS AG - Untermietservice - Temporary Housing; Wohnung mieten in Tamins (7015) — https://realadvisor.ch/de/mieten/7015-tamins/wohnung — 3 Zimmer · 86 m² — Dachgeschosswohnung mieten Aussergasse 6, 7015 Tamins — Wohnung mieten in Tamins (7015) — Dachgeschosswohnung mieten — Aussergasse 6, 7015 Tamins — immoscout24.ch — 3-Zimmer-Dachwohnung mit Balkon in Tamins — 3 Zimmer • 86 m² • Dachgeschosswohnung — Privater Balkon mit Aussicht — Stilvolle Küche mit Granit — Gemütlicher Kamin für Abende — CHF 1&#x27;649 — CHF 230 m² / Jahr — 23 Okt. 2026 — UMS AG - Untermietservice - Temporary Housing
+
+## 3.5 Zimmer — 7015 Tamins
+- **Locality:** tamins
+- **Property ID:** rental-e739a12e13aecd84bc
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 3.5
+- **Area:** 120 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-10b8b283249f8caf
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Tamins (7015) — https://realadvisor.ch/de/mieten/7015-tamins/wohnung — 3.5 Zimmer — 7015 Tamins — Wohnung mieten in Tamins (7015) — CHF 230 m² / Jahr — 23 Okt. 2026 — UMS AG - Untermietservice - Temporary Housing — 3.5 Zimmer • 120 m² • Möblierte Wohnung — 7015 Tamins — Grosse Küche mit Garten Zugang — Ruhige Arbeitsecke — Terrasse und gemeinsamer Garten — CHF 2&#x27;188 — CHF 219 m² / Jahr — properstar.ch — UMS AG - Untermietservice - Temporary Housing; Wohnung mieten in Tamins (7015) — https://realadvisor.ch/de/mieten/7015-tamins/wohnung — 3.5 Zimmer · 120 m² — 7015 Tamins — Wohnung mieten in Tamins (7015) — CHF 230 m² / Jahr — 23 Okt. 2026 — UMS AG - Untermietservice - Temporary Housing — 3.5 Zimmer • 120 m² • Möblierte Wohnung — 7015 Tamins — Grosse Küche mit Garten Zugang — Ruhige Arbeitsecke — Terrasse und gemeinsamer Garten — CHF 2&#x27;188 — CHF 219 m² / Jahr — properstar.ch — UMS AG - Untermietservice - Temporary Housing
+
+## Ferienwohnung Löserweg
+- **Locality:** thusis
+- **Property ID:** rental-578e6298b18f81704d
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** Thusis — Historical catalogue contact; legal ownership unverified — medium
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T09:13:10.390Z
+- **Sources:** Ferienwohnungen in Thusis \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/thusis/ — Ferienwohnung Löserweg — Thusis
+
+## Ferienwohnung Viamalablick
+- **Locality:** thusis
+- **Property ID:** rental-0d18b6fcbfdee895a6
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Thusis \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/thusis/ — Ferienwohnung Viamalablick — Ferienwohnungen in Thusis \| Schweiz Tourismus — Mehr erfahren über: Wohnung Urwyler
+
+## Wohnung Kübler
+- **Locality:** thusis
+- **Property ID:** rental-f62ea2928d49e30c08
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Thusis \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/thusis/ — Wohnung Kübler — Ferienwohnungen in Thusis \| Schweiz Tourismus — Mehr erfahren über: Ferienwohnung Viamalablick
+
+## Wohnung Urwyler
+- **Locality:** thusis
+- **Property ID:** rental-6a42ea1b78ef5643f2
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Thusis \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/thusis/ — Wohnung Urwyler — Ferienwohnungen in Thusis \| Schweiz Tourismus — Liste Schliessen Karte — 4 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Thusis — Tag thusis löschen — Wohnung Urwyler — Thusis — 1 Woche — ab CHF 514.– — Mehr erfahren über: Wohnung Urwyler
+
+## 1 Zimmer — Wohnung Galbutz 13, 7203 Trimmis
+- **Locality:** trimmis
+- **Property ID:** rental-fca2355695458b3295
+- **Type:** apartment
+- **Address:** Galbutz 13, 7203 Trimmis
+- **Rooms:** 1
+- **Area:** 25 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-c7b4c40b9c927161
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Trimmis - 4 Angebote — https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung — 1 Zimmer — Wohnung Galbutz 13, 7203 Trimmis — Wohnung mieten in Trimmis - 4 Angebote — CHF 270 m² / Jahr — 1 Dez. 2026 — 1 Zimmer • 25 m² • Wohnung — Galbutz 13, 7203 Trimmis — Frisch renoviert — Separater Eingang — Ideal für Wochenaufenthalte — CHF 850 — CHF 408 m² / Jahr — newhome.ch — Wohnung mieten; Wohnung mieten in Trimmis - 4 Angebote — https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung — 1 Zimmer — Wohnung mieten Galbutz 13, 7203 Trimmis — Wohnung mieten in Trimmis - 4 Angebote — CHF 408 m² / Jahr — newhome.ch — Wohnung mieten — Galbutz 13, 7203 Trimmis — newhome.ch — Charmantes Studio zu vermieten – Galbutz 13 — 1 Zimmer • 25 m² • Wohnung — Frisch renoviert — Separater Eingang; Wohnung mieten in Trimmis - 4 Angebote — https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung — 1 Zimmer · 25 m² — Wohnung Galbutz 13, 7203 Trimmis — Wohnung mieten in Trimmis - 4 Angebote — CHF 270 m² / Jahr — 1 Dez. 2026 — 1 Zimmer • 25 m² • Wohnung — Galbutz 13, 7203 Trimmis — Frisch renoviert — Separater Eingang — Ideal für Wochenaufenthalte — CHF 850 — CHF 408 m² / Jahr — newhome.ch — Wohnung mieten; Wohnung mieten in Trimmis - 4 Angebote — https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung — 1 Zimmer · 25 m² — Wohnung mieten Galbutz 13, 7203 Trimmis — Wohnung mieten in Trimmis - 4 Angebote — CHF 408 m² / Jahr — newhome.ch — Wohnung mieten — Galbutz 13, 7203 Trimmis — newhome.ch — Charmantes Studio zu vermieten – Galbutz 13 — 1 Zimmer • 25 m² • Wohnung — Frisch renoviert — Separater Eingang
+
+## 4.5 Zimmer — 7203 Trimmis
+- **Locality:** trimmis
+- **Property ID:** rental-01fd6217d43300492c
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 4.5
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-c7b4c40b9c927161
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Wohnung mieten in Trimmis - 4 Angebote — https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung — 4.5 Zimmer — 7203 Trimmis — Wohnung mieten in Trimmis - 4 Angebote — 20 Okt. 2026 — oswald6569 — 4.5 Zimmer • Wohnung — 7203 Trimmis — Schöne Aussicht vom Balkon — Haustiere erlaubt — Parkplätze inklusive — CHF 1&#x27;700 — - — immoscout24.ch — oswald6569
+
+## 4.5 Zimmer — Wohnung mieten Montalinstrass 31, 7203 Trimmis
+- **Locality:** trimmis
+- **Property ID:** rental-fac2fa76c1cb92c820
+- **Type:** apartment
+- **Address:** Montalinstrass 31, Wohnung in Trimmis
+- **Rooms:** 4.5
+- **Area:** 100 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-c7b4c40b9c927161
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Trimmis - 4 Angebote — https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung — 4.5 Zimmer — Wohnung mieten Montalinstrass 31, 7203 Trimmis — Wohnung mieten in Trimmis - 4 Angebote — Wohnung mieten — Montalinstrass 31, 7203 Trimmis — homegate.ch — Wohnung in Trimmis — 4.5 Zimmer • 100 m² • Wohnung — Heller offener Wohnbereich — Moderne Küche mit Insel — Ruhige Wohnlage — CHF 2&#x27;250 — CHF 270 m² / Jahr — 1 Dez. 2026 — 1 Zimmer • 25 m² • Wohnung; Wohnung mieten in Trimmis - 4 Angebote — https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung — 4.5 Zimmer · 100 m² — Wohnung mieten Montalinstrass 31, 7203 Trimmis — Wohnung mieten in Trimmis - 4 Angebote — Wohnung mieten — Montalinstrass 31, 7203 Trimmis — homegate.ch — Wohnung in Trimmis — 4.5 Zimmer • 100 m² • Wohnung — Heller offener Wohnbereich — Moderne Küche mit Insel — Ruhige Wohnlage — CHF 2&#x27;250 — CHF 270 m² / Jahr — 1 Dez. 2026 — 1 Zimmer • 25 m² • Wohnung
+
+## 4.5 Zimmer — Wohnung mieten Rüfiwisweg 4A, 7203 Trimmis
+- **Locality:** trimmis
+- **Property ID:** rental-005ce118851a5ca2c1
+- **Type:** apartment
+- **Address:** Rüfiwisweg 4A, 7203 Trimmis
+- **Rooms:** 4.5
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-c7b4c40b9c927161
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Wohnung mieten in Trimmis - 4 Angebote — https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung — 4.5 Zimmer — Wohnung mieten Rüfiwisweg 4A, 7203 Trimmis — Wohnung mieten in Trimmis - 4 Angebote — Wohnung mieten — Rüfiwisweg 4A, 7203 Trimmis — newhome.ch — Helle 4.5-Zimmer-Wohnung mit Eckbalkon an ruhiger Lage — 4.5 Zimmer • Wohnung — Geräumiger Wohnbereich mit Cheminée — Sonniger Eckbalkon — Renoviertes Bad mit Badewanne — CHF 2&#x27;275 — 20 Okt. 2026 — oswald6569 — 4.5 Zimmer • Wohnung; Wohnung mieten in Trimmis - 4 Angebote — https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung — 4.5 Zimmer — Wohnung Rüfiwisweg 4A, 7203 Trimmis — Wohnung mieten in Trimmis - 4 Angebote — CHF 408 m² / Jahr — 1 Dez. 2026 — 4.5 Zimmer • Wohnung — Rüfiwisweg 4A, 7203 Trimmis — Geräumiger Wohnbereich mit Cheminée — Sonniger Eckbalkon — Renoviertes Bad mit Badewanne — CHF 2&#x27;275 — - — newhome.ch — Wohnung mieten
+
+## 4.5 Zimmer — Wohnung Montalinstrass 31, 7203 Trimmis
+- **Locality:** trimmis
+- **Property ID:** rental-1dfca2ca20ccfd3beb
+- **Type:** apartment
+- **Address:** Montalinstrass 31, 7203 Trimmis
+- **Rooms:** 4.5
+- **Area:** 100 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-c7b4c40b9c927161
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Trimmis - 4 Angebote — https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung — 4.5 Zimmer — Wohnung Montalinstrass 31, 7203 Trimmis — Wohnung mieten in Trimmis - 4 Angebote — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 4.5 Zimmer • 100 m² • Wohnung — Montalinstrass 31, 7203 Trimmis — Heller offener Wohnbereich — Moderne Küche mit Insel — Ruhige Wohnlage — CHF 2&#x27;250 — CHF 270 m² / Jahr — homegate.ch — Wohnung mieten; Wohnung mieten in Trimmis - 4 Angebote — https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung — 4.5 Zimmer · 100 m² — Wohnung Montalinstrass 31, 7203 Trimmis — Wohnung mieten in Trimmis - 4 Angebote — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 4.5 Zimmer • 100 m² • Wohnung — Montalinstrass 31, 7203 Trimmis — Heller offener Wohnbereich — Moderne Küche mit Insel — Ruhige Wohnlage — CHF 2&#x27;250 — CHF 270 m² / Jahr — homegate.ch — Wohnung mieten
