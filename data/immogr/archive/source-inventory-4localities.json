@@ -17350,19 +17350,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
     },
     {
-      "recordId": "src-c5fdc047de1c0afc",
-      "sourceId": "src-c5fdc047de1c0afc",
-      "locality": "rodels",
-      "family": "rental_portals",
-      "title": "Luzern - Vierwaldstättersee",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/luzern-vierwaldstaettersee",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rodels - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
-    },
-    {
       "recordId": "src-f733712fef198648",
       "sourceId": "src-f733712fef198648",
       "locality": "rodels",
@@ -17454,7 +17441,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "rodels",
-  "lastCollectionAt": "2026-12-03T12:25:56.804Z",
+  "lastCollectionAt": "2026-12-03T12:26:05.512Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
