@@ -837,3 +837,18 @@ test('generic locality search-result headings are not property cards',()=>{
   assert.equal(isValidCurrentTourismPropertyRecord(property,'jenins'),false,displayName);
  }
 });
+
+
+test('slash localities, listing area, and WG room exclusion are handled correctly',()=>{
+ const doc={localityId:'domat-ems',sourceFamily:'rental_portals',title:'Wohnung mieten in Domat/Ems (7013)'};
+ const text=[
+  '2.5 Zimmer • 80 m² • Wohnung','Via Nova 22, 7013 Domat/Ems','CHF 1’490','CHF 224 m² / Jahr'
+ ].join(String.fromCharCode(10));
+ const candidates=extractArchivedRentalCandidates(doc,{id:'domat-ems',name:'Domat/Ems'},text,'2026-12-03T00:00:00.000Z');
+ assert.equal(candidates.length,1);
+ assert.equal(candidates[0].areaSqm,80);
+ assert.match(candidates[0].displayName,/Via Nova 22/);
+ const wgDoc={localityId:'felsberg',sourceFamily:'rental_portals',title:'Wohnung mieten in Felsberg (7012)'};
+ const wgText=['1 Zimmer • Wohnung','7012 Felsberg','WG-Zimmer inkl eigenem Badezimmer und Ankleideraum/Büro zu vermieten','CHF 915','CHF 285 m² / Jahr'].join(String.fromCharCode(10));
+ assert.equal(extractArchivedRentalCandidates(wgDoc,{id:'felsberg',name:'Felsberg'},wgText,'2026-12-03T00:00:00.000Z').length,0);
+});
