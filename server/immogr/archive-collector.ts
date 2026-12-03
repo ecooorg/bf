@@ -1505,21 +1505,34 @@ async function refreshCanonicalRegistry(entries:any[],updates:Record<string,any>
   const text=Object.prototype.hasOwnProperty.call(updates,propertyPath)?String(updates[propertyPath]||''):await readExistingBlobFromTree(entries,propertyPath);
   staged.push(...parseJsonl(text).filter((row:any)=>row&&row.localityId===locality.id&&typeof row.propertyId==='string'&&Array.isArray(row.evidence)));
  }
+ const registryPath='data/immogr/registry/properties.jsonl';
+ const manifestPath='data/immogr/registry/manifest.json';
+ const existingText=Object.prototype.hasOwnProperty.call(updates,registryPath)?String(updates[registryPath]||''):await readExistingBlobFromTree(entries,registryPath);
+ const existingCanonical=parseJsonl(existingText);
+ const previousManifestText=Object.prototype.hasOwnProperty.call(updates,manifestPath)?String(updates[manifestPath]||''):await readExistingBlobFromTree(entries,manifestPath);
+ let previousManifest:any=null;try{previousManifest=JSON.parse(previousManifestText||'{}');}catch{}
  let legacy:any[]=[];
- const legacyText=await readExistingBlobFromTree(entries,'data/immogr/saved-cards.json');
- try{const payload=JSON.parse(legacyText||'{}');legacy=Array.isArray(payload.cards)?payload.cards:[];}catch{}
+ const migrationAlreadyCompleted=previousManifest?.registryType==='immogr-canonical-residential-property-registry';
+ if(!migrationAlreadyCompleted){
+  const legacyText=await readExistingBlobFromTree(entries,'data/immogr/saved-cards.json');
+  try{const payload=JSON.parse(legacyText||'{}');legacy=Array.isArray(payload.cards)?payload.cards:[];}catch{}
+ }
  const names=new Map(IMMOGR_LOCALITIES.map(item=>[item.id,item.name]));
- const canonical=canonicalizeResidentialProperties([...staged,...legacyCardsToResidentialProperties(legacy,names)]);
- updates['data/immogr/registry/properties.jsonl']=jsonl(canonical);
- updates['data/immogr/registry/manifest.json']=JSON.stringify({
+ const importedLegacy=legacyCardsToResidentialProperties(legacy,names);
+ const canonical=canonicalizeResidentialProperties([...existingCanonical,...staged,...importedLegacy]);
+ updates[registryPath]=jsonl(canonical);
+ updates[manifestPath]=JSON.stringify({
   schemaVersion:1,registryType:'immogr-canonical-residential-property-registry',generatedAt:new Date().toISOString(),
-  localities:IMMOGR_LOCALITIES.length,stagedPropertyRecords:staged.length,legacyCardsRead:legacy.length,
-  legacyResidentialRecordsImported:legacyCardsToResidentialProperties(legacy,names).length,
+  localities:IMMOGR_LOCALITIES.length,stagedPropertyRecords:staged.length,
+  legacyCardsRead:previousManifest?.legacyCardsRead??legacy.length,
+  legacyResidentialRecordsImported:previousManifest?.legacyResidentialRecordsImported??importedLegacy.length,
   canonicalResidentialUnits:canonical.length,
-  deduplication:'source URL or evidenced dwelling identity; address and EGID/EGAID alone never merge',
+  excludedNonResidentialOrUnidentifiedLegacyCards:previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards??Math.max(0,legacy.length-importedLegacy.length),
+  deduplication:'true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings',
   contactPolicy:'union unique public contacts with source, role, directness and review provenance'
  },null,2)+'\\n';
 }
+
 async function readExistingBlobFromTree(entries:any[],path:string):Promise<string>{
   const item=entries.find((x:any)=>x.path===path);if(!item)return '';
   const sha=String(item.sha||'');
