@@ -1151,5 +1151,7 @@ test('P133.1 ImmoGR UI uses the shared display model and English presentation la
  assert.match(ui,/Property address:/);
  assert.doesNotMatch(ui,/Owner \/ landlord:/);
  assert.match(ui,/Research review status:/);
- assert.match(exporter,/renderPropertyCardsMarkdown\(cards\)/);
+ assert.match(exporter,/renderCanonicalPropertyCardsMarkdown\(properties\)/);
+ assert.match(exporter,/data\/immogr\/registry\/properties\.jsonl/);
+ assert.doesNotMatch(exporter,/data\/immogr\/archive/);
 });

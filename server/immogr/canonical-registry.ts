@@ -2,6 +2,7 @@ import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { IMMOGR_LOCALITIES } from './localities.ts';
 import { createHash } from 'node:crypto';
+import { renderPropertyCardsMarkdown } from '../../src/immogr/property-display-model.ts';
 
 type Contact = Record<string, any> & { type?: string; value?: string; role?: string };
 type Evidence = Record<string, any> & { url?: string; sourceId?: string };
@@ -60,9 +61,10 @@ function unitFingerprint(p: CanonicalProperty): string {
   return [rooms, area, unit?.[0] || ''].join('|');
 }
 function sameUnit(a: CanonicalProperty, b: CanonicalProperty): boolean {
+  if (a.propertyId && a.propertyId === b.propertyId) return true;
   if (a.localityId !== b.localityId) return false;
-  const au = new Set((a.evidence || []).map(e => listingIdentityUrl(e.url)).filter(Boolean));
-  if ((b.evidence || []).some(e => { const u = listingIdentityUrl(e.url); return u && au.has(u); })) return true;
+  const au = new Set((a.evidence || []).filter(e => e.identityEligible !== false).map(e => listingIdentityUrl(e.url)).filter(Boolean));
+  if ((b.evidence || []).some(e => { const u = e.identityEligible === false ? '' : listingIdentityUrl(e.url); return u && au.has(u); })) return true;
   const ga = dwellingIdentityKey(a), gb = dwellingIdentityKey(b);
   const fa = unitFingerprint(a), fb = unitFingerprint(b);
   const [ar, aaSqm, an] = fa.split('|'), [br, baSqm, bn] = fb.split('|');
@@ -91,6 +93,8 @@ function mergeProperty(a: CanonicalProperty, b: CanonicalProperty): CanonicalPro
     address: a.address || b.address || null, rooms: a.rooms ?? b.rooms ?? null, areaSqm: a.areaSqm ?? b.areaSqm ?? null,
     mapReference: a.mapReference || b.mapReference || null, description: [a.description, b.description].filter(Boolean).sort((x,y) => String(y).length-String(x).length)[0],
     aliases, evidence, contacts, roles, rentalEpisodes,
+    reviewFlags: mergeUnique<string>(a.reviewFlags || [], b.reviewFlags || [], x => x),
+    recoverySources: mergeUnique<any>(a.recoverySources || [], b.recoverySources || [], x => [fold(x.path), String(x.sectionIndex || ''), fold(x.title)].join('|')),
     status: a.status === 'verified' || b.status === 'verified' ? 'verified' : (a.status || b.status),
     updatedAt: [a.updatedAt,b.updatedAt].filter(Boolean).sort().at(-1) || a.updatedAt
   };
@@ -113,6 +117,177 @@ export function canonicalizeResidentialProperties(input: CanonicalProperty[]): C
   }
   return result.sort((a,b) => a.localityId.localeCompare(b.localityId) || a.displayName.localeCompare(b.displayName, 'de-CH'));
 }
+export function renderCanonicalPropertyCardsMarkdown(properties: CanonicalProperty[]): string {
+  const localityNames = new Map(IMMOGR_LOCALITIES.map(item => [item.id, item.name]));
+  const displayCards = (Array.isArray(properties) ? properties : []).map(property => {
+    const buildingContext = property.buildingContext || {};
+    const buildingAreaText = String(buildingContext.buildingAreaText || '');
+    const buildingArea = buildingAreaText.match(/([0-9]+(?:[.,][0-9]+)?)/);
+    const mapReference = typeof property.mapReference === 'string' ? property.mapReference
+      : property.mapReference && typeof property.mapReference === 'object'
+        ? 'LV95 entrance coordinates: ' + String(property.mapReference.easting ?? '') + ', ' + String(property.mapReference.northing ?? '')
+        : null;
+    return {
+      id: property.propertyId, title: property.displayName,
+      locality: localityNames.get(property.localityId) || property.localityId,
+      address: property.address, unitType: property.unitType,
+      rooms: property.rooms, areaSqm: property.areaSqm,
+      priceText: property.priceText || null,
+      askingRentCHF: property.askingRentCHF ?? null,
+      askingRentPeriod: property.askingRentPeriod || null,
+      buildingYear: property.buildingYear ?? buildingContext.year ?? null,
+      buildingAreaSqm: property.buildingAreaSqm ?? (buildingArea ? parseMarkdownNumber(buildingArea[1]) : null),
+      buildingFloors: property.buildingFloors ?? buildingContext.floors ?? null,
+      buildingCategoryText: property.buildingCategoryText ?? buildingContext.category ?? null,
+      buildingClassText: property.buildingClassText ?? buildingContext.class ?? null,
+      dwellingFloorText: property.dwellingFloorText ?? null,
+      dwellingStatusText: property.dwellingStatusText ?? null,
+      mapReference, reviewFlags: property.reviewFlags || [],
+      excerpt: property.description || null, status: property.status || property.reviewStatus || null,
+      roles: property.roles || [], contacts: (property.contacts || []).filter(contact => contact.type && contact.value).map(contact => ({ type: String(contact.type), value: String(contact.value), role: contact.role || null, directness: contact.directness || null })),
+      rentalEpisodes: property.rentalEpisodes || [], evidence: property.evidence || []
+    };
+  });
+  displayCards.sort((a,b) => a.locality.localeCompare(b.locality) || a.title.localeCompare(b.title, 'de-CH'));
+  return renderPropertyCardsMarkdown(displayCards);
+}
+
+function markdownFields(section: string): Record<string,string> {
+  const fields: Record<string,string> = {};
+  for (const line of section.split(/\r?\n/)) {
+    const match = line.match(/^- \*\*(.+?):\*\* (.*)$/);
+    if (match) fields[match[1]] = match[2].trim();
+  }
+  return fields;
+}
+function isNotRecorded(value: unknown): boolean {
+  return !String(value ?? '').trim() || /^(not recorded|n\/a|—|-|unknown)$/i.test(String(value).trim());
+}
+function parseMarkdownNumber(value: string | undefined): number | null {
+  if (!value) return null;
+  const n = Number(value.replace(',', '.'));
+  return Number.isFinite(n) ? n : null;
+}
+/** Restores every identifiable residential card from the immutable 401-card user-facing backup. */
+export function propertyCardsArchiveMarkdownToResidentialProperties(markdown: string, localityNames: Map<string,string>) {
+  const localityByName = new Map([...localityNames.entries()].map(([id,name]) => [fold(name), id]));
+  const sections = String(markdown || '').split(/^## /m).slice(1);
+  const properties: CanonicalProperty[] = [];
+  const excluded: any[] = [];
+  for (let index = 0; index < sections.length; index++) {
+    const section = sections[index];
+    const lines = section.split(/\r?\n/);
+    const displayName = String(lines[0] || '').trim();
+    const fields = markdownFields(section);
+    const localityName = fields.Locality || '';
+    const localityId = localityByName.get(fold(localityName)) || '';
+    const rawType = String(fields['Property type'] || '').trim().toLowerCase();
+    const description = String(fields.Description || '');
+    const characteristics = String(fields.Characteristics || '');
+    let unitType = rawType === 'apartment' || rawType === 'house' || rawType === 'chalet' ? rawType : 'unknown';
+    if (unitType === 'unknown') unitType = normalizedUnitType({ unitType, displayName, description, evidence: [{ quote: characteristics }] });
+    const rawAddress = fields['Property address'] || '';
+    const address = isNotRecorded(rawAddress) ? null : rawAddress;
+    const roomMatch = characteristics.match(/(\d+(?:[.,]\d+)?)\s*(?:rooms?|zimmer)\b/i);
+    const areaMatch = characteristics.match(/(\d+(?:[.,]\d+)?)\s*m²/i);
+    const rooms = roomMatch ? parseMarkdownNumber(roomMatch[1]) : null;
+    const areaSqm = areaMatch ? parseMarkdownNumber(areaMatch[1]) : null;
+    const sourceUrls = [...new Set([...section.matchAll(/\[[^\]]+\]\((https?:\/\/[^)\s]+)\)/g)].map(match => canonicalUrl(match[1])).filter(Boolean))];
+    const sourceTitle = (section.match(/\[([^\]]+)\]\(https?:\/\//) || [])[1] || 'Recovered archive evidence';
+    const lastChecked = fields['Last checked'] || null;
+    const contactText = String(fields['Public contacts'] || '');
+    const contactSourceUrl = sourceUrls[0] || '';
+    const contactRole = /historic_public_listing/i.test(contactText) ? 'historic_public_listing'
+      : /listing_agency|agency|verwaltung|verwaltungsgesellschaft/i.test(contactText) ? 'listing_agency'
+      : 'public_contact_role_unverified';
+    const contacts: Contact[] = [];
+    const emails = contactText.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi) || [];
+    for (const value of emails) contacts.push({
+      type: 'email', value, role: contactRole, directness: 'source_contact',
+      source: { url: contactSourceUrl || null, title: sourceTitle },
+      confidence: 'unassessed', reviewStatus: 'requires_confirmation'
+    });
+    const phones = contactText.match(/(?:\+41|0041|0)\s*[0-9][0-9\s()./-]{6,}/g) || [];
+    for (const value of phones) contacts.push({
+      type: 'phone', value: value.replace(/\s+/g, ' ').trim(), role: contactRole, directness: 'source_contact',
+      source: { url: contactSourceUrl || null, title: sourceTitle },
+      confidence: 'unassessed', reviewStatus: 'requires_confirmation'
+    });
+    const otherParties = String(fields['Other parties'] || '');
+    const roles = isNotRecorded(otherParties) ? [] : otherParties.split(/\s*;\s*/).map((party) => {
+      const parts = party.split(/\s+[—–-]\s+/);
+      const name = (parts[0] || '').trim();
+      const descriptionText = parts.slice(1,2).join(' — ');
+      const contactAddress = parts.length > 2 ? parts.slice(2).join(' — ').trim() : null;
+      const role = /agency|agentur|verwaltung/i.test(descriptionText) ? 'agency'
+        : /proprietor|owner|eigentümer|eigentumer|vermieter/i.test(descriptionText) ? 'historical_proprietor_label_unverified'
+        : 'historical_contact_or_party_unverified';
+      return { name, role, confidence: 'unassessed', sourceUrl: contactSourceUrl || null, contactAddress, note: descriptionText || 'Recovered from the 401-card backup; role not independently verified.' };
+    }).filter(role => role.name);
+    const rentalHistory = String(fields['Rental history'] || '');
+    const reviewRaw = String(fields['Research review status'] || '');
+    const reviewStatus = reviewRaw.split(/[·|]/)[0].trim() || 'requires_confirmation';
+    const coordMatch = characteristics.match(/LV95 entrance coordinates:\s*([0-9.,]+)\s*,\s*([0-9.,]+)/i);
+    const evidence: Evidence[] = sourceUrls.map((url) => ({
+      sourceId: 'property-cards-archive-401-section-' + (index + 1),
+      url, title: sourceTitle, quote: [displayName, address || '', characteristics, description].filter(Boolean).join(' · ').slice(0,1800),
+      retrievedAt: lastChecked, confidence: 'unassessed', identityEligible: false,
+      sourceType: 'recovery_backup_reference'
+    }));
+    if (!evidence.length) evidence.push({
+      sourceId: 'property-cards-archive-401-section-' + (index + 1),
+      title: sourceTitle, quote: section.slice(0,1800), retrievedAt: lastChecked,
+      confidence: 'unassessed', identityEligible: false, sourceType: 'recovery_backup_snapshot'
+    });
+    const property: CanonicalProperty = {
+      propertyId: 'backup-' + createHash('sha256').update([localityId, index + 1, displayName, address || '', rooms ?? '', areaSqm ?? ''].join('|')).digest('hex').slice(0,18),
+      localityId, displayName, unitType, address, rooms, areaSqm,
+      priceText: fields['Price / rate'] || null,
+      description,
+      contacts, roles, aliases: [], evidence,
+      rentalEpisodes: isNotRecorded(rentalHistory) ? [] : [{
+        period: rentalHistory, format: rentalHistory, status: 'historical_unverified',
+        evidenceIds: evidence.map(item => item.sourceId)
+      }],
+      reviewStatus, reviewStatusRaw: reviewRaw,
+      status: reviewStatus, registryStatus: 'recovered_from_backup_requires_review',
+      updatedAt: lastChecked,
+      buildingContext: {
+        year: (characteristics.match(/Building year:\s*([^·]+)/i) || [])[1]?.trim() || null,
+        buildingAreaText: (characteristics.match(/Building area:\s*([^·]+)/i) || [])[1]?.trim() || null,
+        floors: (characteristics.match(/Building floors:\s*([^·]+)/i) || [])[1]?.trim() || null,
+        category: (characteristics.match(/Building category:\s*([^·]+)/i) || [])[1]?.trim() || null,
+        class: (characteristics.match(/Building class:\s*([^·]+)/i) || [])[1]?.trim() || null
+      },
+      mapReference: coordMatch ? 'LV95 entrance coordinates: ' + coordMatch[1] + ', ' + coordMatch[2] : null,
+      buildingYear: (characteristics.match(/Building year:\s*([^·]+)/i) || [])[1]?.trim() || null,
+      buildingAreaSqm: parseMarkdownNumber((characteristics.match(/Building area:\s*([0-9]+(?:[.,][0-9]+)?)/i) || [])[1]),
+      buildingFloors: (characteristics.match(/Building floors:\s*([^·]+)/i) || [])[1]?.trim() || null,
+      buildingCategoryText: (characteristics.match(/Building category:\s*([^·]+)/i) || [])[1]?.trim() || null,
+      buildingClassText: (characteristics.match(/Building class:\s*([^·]+)/i) || [])[1]?.trim() || null,
+      recoverySources: [{ path: 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md', sectionIndex: index + 1, title: displayName }],
+      reviewFlags: [
+        ...(!address ? ['recovered_without_property_address'] : []),
+        ...(reviewStatus !== 'verified' ? ['recovered_from_backup_requires_review'] : []),
+        ...(rentalHistory && /2015|2016|historical|brochure/i.test(rentalHistory) ? ['historical_listing_current_status_unverified'] : [])
+      ],
+      backupCharacteristics: characteristics,
+      backupOtherParties: otherParties,
+      backupRentalHistory: rentalHistory
+    };
+    if (!localityId) {
+      excluded.push({ sectionIndex: index + 1, title: displayName, reason: 'locality_not_in_target_localities' });
+    } else if (unitType === 'unknown') {
+      excluded.push({ sectionIndex: index + 1, title: displayName, localityId, reason: 'unit_type_unidentified_preserved_in_original_backup' });
+    } else if (!isResidentialUnit(property)) {
+      excluded.push({ sectionIndex: index + 1, title: displayName, localityId, reason: 'non_residential_or_not_an_independent_dwelling' });
+    } else {
+      properties.push(property);
+    }
+  }
+  return { properties, totalCards: sections.length, excluded };
+}
+
 function legacyContact(value: string, type: 'email'|'phone', url: string) {
   return { type, value, role: 'Public contact captured from legacy listing; ownership/landlord status unverified.', directness: 'source_contact', source: { url, title: 'Legacy saved listing' }, confidence: 'unassessed', reviewStatus: 'requires_confirmation' };
 }
@@ -176,7 +351,9 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     } catch { /* old register may already have been retired */ }
   }
   const importedLegacy = legacyCardsToResidentialProperties(legacy, localityNames);
-  const properties = canonicalizeResidentialProperties([...existingCanonical, ...staged, ...importedLegacy]);
+  let backupMarkdown = ''; try { backupMarkdown = await readFile(path.join(root, 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md'), 'utf8'); } catch {}
+  const backupRecovery = propertyCardsArchiveMarkdownToResidentialProperties(backupMarkdown, localityNames);
+  const properties = canonicalizeResidentialProperties([...existingCanonical, ...staged, ...importedLegacy, ...backupRecovery.properties]);
   await mkdir(directory, { recursive: true });
   const jsonl = properties.map(property => JSON.stringify(property)).join('\n') + (properties.length ? '\n' : '');
   await writeFile(path.join(directory, 'properties.jsonl'), jsonl, 'utf8');
@@ -186,11 +363,17 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     stagedPropertyRecords: staged.length,
     legacyCardsRead: previousManifest?.legacyCardsRead ?? legacy.length,
     legacyResidentialRecordsImported: previousManifest?.legacyResidentialRecordsImported ?? importedLegacy.length,
+    backupArchiveCardsRead: backupRecovery.totalCards,
+    backupResidentialCardsRecovered: backupRecovery.properties.length,
+    backupCardsExcludedFromResidentialRegistry: backupRecovery.excluded,
+    backupArchivePath: 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md',
+    backupArchiveSha256: backupMarkdown ? createHash('sha256').update(backupMarkdown).digest('hex') : null,
     canonicalResidentialUnits: properties.length,
     excludedNonResidentialOrUnidentifiedLegacyCards: previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards ?? Math.max(0, legacy.length - importedLegacy.length),
     deduplication: 'true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings',
     contactPolicy: 'union of unique public contacts, preserving role, source and review status'
   };
   await writeFile(path.join(directory, 'manifest.json'), JSON.stringify(summary, null, 2) + '\n', 'utf8');
+  await writeFile(path.join(root, 'data/PROPERTY_CARDS_ARCHIVE_401.md'), renderCanonicalPropertyCardsMarkdown(properties), 'utf8');
   return summary;
 }

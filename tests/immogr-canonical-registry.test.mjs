@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, legacyCardsToResidentialProperties } from '../server/immogr/canonical-registry.ts';
+import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties } from '../server/immogr/canonical-registry.ts';
+import { IMMOGR_LOCALITIES } from '../server/immogr/localities.ts';
 
 const property = (id, overrides = {}) => ({
   propertyId:id, localityId:'igis', displayName:'4.5 Zimmer Wohnung Stationsstrasse 12',
@@ -66,6 +67,62 @@ test('filters non-residential objects',()=>{
  assert.equal(rows.find(x=>x.propertyId==='inferred').unitType,'apartment');
 });
 
+test('recovers all residential cards from the committed 401-card backup', async () => {
+ const markdown = await readFile(new URL('../data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md', import.meta.url), 'utf8');
+ const localityNames = new Map(IMMOGR_LOCALITIES.map(item => [item.id, item.name]));
+ const result = propertyCardsArchiveMarkdownToResidentialProperties(markdown, localityNames);
+ assert.equal(result.totalCards, 401);
+ assert.equal(result.properties.length, 398);
+ assert.equal(result.excluded.length, 3);
+ assert.equal(result.excluded.filter(item => item.reason === 'non_residential_or_not_an_independent_dwelling').length, 1);
+ assert.equal(result.excluded.filter(item => item.reason === 'unit_type_unidentified_preserved_in_original_backup').length, 2);
+ assert.equal(new Set(result.properties.map(item => item.propertyId)).size, 398);
+ assert.ok(result.properties.some(item => item.displayName === 'Montana' && item.contacts.some(contact => contact.value.includes('+41 55 243 13 55'))));
+ assert.ok(result.properties.some(item => item.displayName === 'Montana' && item.contacts.some(contact => contact.value.includes('+41 71 411 74 89'))));
+});
+test('restores backup cards without collapsing separate units sharing a catalogue URL',()=>{
+ const markdown = [
+  '# ImmoGR property cards',
+  '## 4.5 Zimmer Wohnung Dorfstrasse 1, 7206 Igis',
+  '- **Locality:** Igis',
+  '- **Property address:** Dorfstrasse 1, 7206 Igis',
+  '- **Property type:** apartment',
+  '- **Characteristics:** apartment · 4.5 rooms · 95 m²',
+  '- **Public contacts:** phone: +41 81 555 12 34: historic_public_listing',
+  '- **Description:** Historical residential listing.',
+  '- **Sources:** [Locality rental catalogue](https://realadvisor.example/de/mieten/7206-igis/wohnung)',
+  '',
+  '## 3.5 Zimmer Wohnung Dorfstrasse 2, 7206 Igis',
+  '- **Locality:** Igis',
+  '- **Property address:** Dorfstrasse 2, 7206 Igis',
+  '- **Property type:** apartment',
+  '- **Characteristics:** apartment · 3.5 rooms · 70 m²',
+  '- **Public contacts:** info@example.test',
+  '- **Description:** Historical residential listing.',
+  '- **Sources:** [Locality rental catalogue](https://realadvisor.example/de/mieten/7206-igis/wohnung)',
+  '',
+  '## Liftzugang zum Studio',
+  '- **Locality:** Cazis',
+  '- **Property address:** Not recorded',
+  '- **Property type:** apartment',
+  '- **Characteristics:** apartment · 392 m²',
+  '',
+  '## Erika',
+  '- **Locality:** Tschiertschen',
+  '- **Property address:** Not recorded',
+  '- **Property type:** Not recorded',
+  '- **Characteristics:** Not recorded'
+ ].join('\n');
+ const result = propertyCardsArchiveMarkdownToResidentialProperties(markdown,new Map([['igis','Igis'],['cazis','Cazis'],['tschiertschen','Tschiertschen']]));
+ assert.equal(result.totalCards,4);
+ assert.equal(result.properties.length,2);
+ assert.equal(result.excluded.length,2);
+ assert.equal(result.excluded[0].reason,'non_residential_or_not_an_independent_dwelling');
+ const rows=canonicalizeResidentialProperties(result.properties);
+ assert.equal(rows.length,2);
+ assert.equal(rows[0].contacts.length+rows[1].contacts.length,2);
+ assert.equal(rows[0].evidence[0].identityEligible,false);
+});
 test('imports legacy cards only when a residential unit is identifiable and extracts public contacts',()=>{
  const rows=legacyCardsToResidentialProperties([
   {title:'Ferienwohnung Caluori',url:'https://tourism.test/flat',localityId:'tschiertschen',locality:'Tschiertschen',excerpt:'Kontakt info@example.test +41 81 252 18 18'},
@@ -82,6 +139,17 @@ test('canonical registry builder writes parseable JSONL with one record per line
  try {
   await mkdir(path.join(root, 'data/immogr/archive/chur'), { recursive: true });
   await writeFile(path.join(root, 'data/immogr/archive/chur/properties.jsonl'), JSON.stringify(property('staged', { localityId:'chur', address:'Bahnhofstrasse 1, 7000 Chur' })) + '\n');
+  await mkdir(path.join(root, 'data/immogr/recovery'), { recursive:true });
+  await writeFile(path.join(root, 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md'), [
+   '# ImmoGR property cards',
+   '## 2.5 Zimmer Wohnung Bahnhofstrasse 9, 7000 Chur',
+   '- **Locality:** Chur',
+   '- **Property address:** Bahnhofstrasse 9, 7000 Chur',
+   '- **Property type:** apartment',
+   '- **Characteristics:** apartment · 2.5 rooms · 55 m²',
+   '- **Public contacts:** legacy-backup@example.test',
+   '- **Sources:** [Archive listing](https://catalogue.example/search/chur/wohnung)'
+  ].join('\n') + '\n');
   await writeFile(path.join(root, 'data/immogr/saved-cards.json'), JSON.stringify({ cards:[
    { title:'Ferienwohnung Legacy', url:'https://legacy.example/flat', localityId:'tschiertschen', excerpt:'Ferienwohnung mit Kontakt legacy@example.test' }
   ] }));
@@ -91,8 +159,10 @@ test('canonical registry builder writes parseable JSONL with one record per line
   const rows = lines.map(line => JSON.parse(line));
   assert.equal(summary.stagedPropertyRecords, 1);
   assert.equal(summary.legacyResidentialRecordsImported, 1);
-  assert.equal(summary.canonicalResidentialUnits, 2);
-  assert.equal(rows.length, 2);
+  assert.equal(summary.canonicalResidentialUnits, 3);
+  assert.equal(summary.backupArchiveCardsRead, 1);
+  assert.equal(summary.backupResidentialCardsRecovered, 1);
+  assert.equal(rows.length, 3);
   assert.ok(rows.some(row => row.propertyId === 'staged'));
   assert.ok(rows.some(row => row.contacts.some(contact => contact.value === 'legacy@example.test')));
   await rm(path.join(root, 'data/immogr/saved-cards.json'), { force:true });

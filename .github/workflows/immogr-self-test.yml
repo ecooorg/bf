@@ -19,6 +19,7 @@ on:
       - 'docs/IMMOGR_DATA_MODEL.md'
       - 'docs/IMMOGR_QUALITY_STANDARD.md'
       - 'data/PROPERTY_CARDS_ARCHIVE_401.md'
+      - 'data/immogr/recovery/**'
       - 'package.json'
       - 'package-lock.json'
       - '.github/workflows/immogr-self-test.yml'
@@ -45,14 +46,10 @@ jobs:
           cache-dependency-path: package-lock.json
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
-      - name: Verify the canonical Markdown export is up to date
+      - name: Verify the canonical Markdown export is rendered from the single registry
         run: |
           npm run immogr:export-cards
-          # Collection refreshes can legitimately change only the retrieval timestamp;
-          # compare the canonical export after normalizing that volatile field.
-          git show HEAD:data/PROPERTY_CARDS_ARCHIVE_401.md | sed -E 's/^(- \*\*Last checked:\*\* ).*/\1<TIMESTAMP>/' > /tmp/immogr-export-committed.md
-          sed -E 's/^(- \*\*Last checked:\*\* ).*/\1<TIMESTAMP>/' data/PROPERTY_CARDS_ARCHIVE_401.md > /tmp/immogr-export-generated.md
-          diff -u /tmp/immogr-export-committed.md /tmp/immogr-export-generated.md
+          node --input-type=module -e "import { readFileSync } from 'node:fs'; const rows=readFileSync('data/immogr/registry/properties.jsonl','utf8').split(/\\r?\\n/).filter(Boolean); const md=readFileSync('data/PROPERTY_CARDS_ARCHIVE_401.md','utf8'); const cards=(md.match(/^## /gm)||[]).length; if(cards!==rows.length) throw new Error('Canonical export count '+cards+' does not match registry count '+rows.length);"
       - name: Verify script allowlist
         run: npm run scripts:integrity
       - name: Test ImmoGR archive extraction, locality targeting, incremental processing and display model

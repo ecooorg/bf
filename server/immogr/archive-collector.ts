@@ -4,7 +4,7 @@ import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
 import { IMMOGR_LOCALITIES } from './localities.ts';
-import { canonicalizeResidentialProperties, legacyCardsToResidentialProperties } from './canonical-registry.ts';
+import { canonicalizeResidentialProperties, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties, renderCanonicalPropertyCardsMarkdown } from './canonical-registry.ts';
 import { ARCHIVE_LOCALITIES, ARCHIVE_LOCALITY_IDS, archivePeriodForLocality, hasLocalitySignal, inferLocalityFromText } from './archive-locality-config.ts';
 export { hasLocalitySignal } from './archive-locality-config.ts';
 
@@ -1519,13 +1519,20 @@ async function refreshCanonicalRegistry(entries:any[],updates:Record<string,any>
  }
  const names=new Map(IMMOGR_LOCALITIES.map(item=>[item.id,item.name]));
  const importedLegacy=legacyCardsToResidentialProperties(legacy,names);
- const canonical=canonicalizeResidentialProperties([...existingCanonical,...staged,...importedLegacy]);
+ const backupText=await readExistingBlobFromTree(entries,'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md');
+ const backupRecovery=propertyCardsArchiveMarkdownToResidentialProperties(backupText,names);
+ const canonical=canonicalizeResidentialProperties([...existingCanonical,...staged,...importedLegacy,...backupRecovery.properties]);
  updates[registryPath]=jsonl(canonical);
+ updates['data/PROPERTY_CARDS_ARCHIVE_401.md']=renderCanonicalPropertyCardsMarkdown(canonical);
  updates[manifestPath]=JSON.stringify({
   schemaVersion:1,registryType:'immogr-canonical-residential-property-registry',generatedAt:new Date().toISOString(),
   localities:IMMOGR_LOCALITIES.length,stagedPropertyRecords:staged.length,
   legacyCardsRead:previousManifest?.legacyCardsRead??legacy.length,
   legacyResidentialRecordsImported:previousManifest?.legacyResidentialRecordsImported??importedLegacy.length,
+  backupArchiveCardsRead:backupRecovery.totalCards,
+  backupResidentialCardsRecovered:backupRecovery.properties.length,
+  backupCardsExcludedFromResidentialRegistry:backupRecovery.excluded,
+  backupArchiveSha256:createHash('sha256').update(backupText).digest('hex'),
   canonicalResidentialUnits:canonical.length,
   excludedNonResidentialOrUnidentifiedLegacyCards:previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards??Math.max(0,legacy.length-importedLegacy.length),
   deduplication:'true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings',
