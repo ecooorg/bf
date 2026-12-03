@@ -82,7 +82,7 @@ export async function runContactCoverageAudit() {
     '',
     report.coverageByLocality.map(row=>'- '+row.localityId+': '+row.withoutAnyContactData+'/'+row.cards+' cards have no contact data; '+row.withoutPhoneOrEmail+'/'+row.cards+' have no phone/email').join('\n'),
     '',
-    report.byLocality.length ? report.byLocality.map(row=>'- Confirmed omission — '+row.localityId+': '+row.findings+' cards — '+Object.entries(row.missingFields).map(([key,value])=>key+': '+value).join(', ')).join('\n') : '- No explicit source-to-card omissions detected in property-specific evidence quotes.
+    report.byLocality.length ? report.byLocality.map(row=>'- Confirmed omission — '+row.localityId+': '+row.findings+' cards — '+Object.entries(row.missingFields).map(([key,value])=>key+': '+value).join(', ')).join('\n') : '- No explicit source-to-card omissions detected in property-specific evidence quotes.',
     '',
     'This audit only flags contact details visible in archived source text near a matching listing. It does not infer missing details from a property name or use unrelated footer contacts.'
   ].join('\n');
