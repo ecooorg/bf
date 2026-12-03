@@ -95,6 +95,18 @@
       "lastCheckedAt": "2026-12-03T08:00:44.128Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ed16a9be389e3050",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: (2010/02/20) Dr Gabor Mate Interview, hypocrisy of the US in Guantanamo Bay and Sen Franken sponsors a bill against hate crimes in Uganda",
+      "canonicalUrl": "https://archive.org/details/citizenradio_2010-02-20",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T08:41:34.094Z",
+      "lastCheckedAt": "2026-12-03T08:41:34.094Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
