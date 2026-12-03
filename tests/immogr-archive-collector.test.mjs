@@ -852,3 +852,20 @@ test('slash localities, listing area, and WG room exclusion are handled correctl
  const wgText=['1 Zimmer • Wohnung','7012 Felsberg','WG-Zimmer inkl eigenem Badezimmer und Ankleideraum/Büro zu vermieten','CHF 915','CHF 285 m² / Jahr'].join(String.fromCharCode(10));
  assert.equal(extractArchivedRentalCandidates(wgDoc,{id:'felsberg',name:'Felsberg'},wgText,'2026-12-03T00:00:00.000Z').length,0);
 });
+
+
+test('ImmoGR locality selector uses all 45 canonical names in alphabetic order',async()=>{
+ const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
+ const block=ui.match(/const LOCALITIES = \[([\s\S]*?)\] as const;/)?.[1]||'';
+ const names=[...block.matchAll(/\['[^']+','([^']+)'\]/g)].map(match=>match[1]);
+ assert.equal(names.length,45);
+ assert.deepEqual(names,[...names].sort((a,b)=>a.localeCompare(b,'de-CH')));
+ assert.deepEqual(names,['Araschgen','Bonaduz','Cazis','Chur','Churwalden','Domat/Ems','Domleschg','Felsberg','Fläsch','Flims','Grüsch','Haldenstein','Igis','Jenins','Laax','Landquart','Lenzerheide','Maienfeld','Maladers','Malans','Malix','Mastrils','Parpan','Passugg','Praden','Pratval','Reichenau','Rhäzüns','Rodels','Rothenbrunnen','Says','Scharans','Sils im Domleschg','St. Peter','Summaprada','Tamins','Thusis','Trimmis','Trin','Trin Digg','Trin Mulin','Tschiertschen','Untervaz','Valbella','Zizers']);
+});
+test('locality rental discovery seeds Switzerland Tourism and Flims official catalogue without search engine',async()=>{
+ const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
+ assert.match(collector,/deterministic_switzerland_tourism_locality_catalogue/);
+ assert.match(collector,/chalet\.myswitzerland\.com\/ferienwohnung\/'\+locality\.id/);
+ assert.match(collector,/shop\.flimslaax\.com\/FlimsLaax\/ukv\?lang=de/);
+ assert.match(collector,/PROPERTY_EXTRACTION_PARSER_VERSION = 22/);
+});
