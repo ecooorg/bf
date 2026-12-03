@@ -137,8 +137,9 @@ export async function readLocalityArchive(localityId: string) {
  const storedDocuments=parseJsonlContent<ArchiveDocument>(documentsText||'');
  const manualDocuments=await readManualUploadDocuments(localityId);
  const documents:ArchiveDocument[]=[...storedDocuments,...manualDocuments];
- const propertySourceText=propertiesText??await readArchiveRepositoryText(base+'/properties.jsonl');
- const properties=canonicalizeResidentialProperties(parseJsonlContent<ArchiveProperty>(propertySourceText||'').filter(item=>item.localityId===localityId) as any) as ArchiveProperty[];
+ let propertyRows=parseJsonlContent<ArchiveProperty>(propertiesText||'').filter(item=>item.localityId===localityId);
+ if(!propertyRows.length){const stagedText=await readArchiveRepositoryText(base+'/properties.jsonl');propertyRows=parseJsonlContent<ArchiveProperty>(stagedText||'').filter(item=>item.localityId===localityId);}
+ const properties=canonicalizeResidentialProperties(propertyRows as any) as ArchiveProperty[];
  return {
   manifest, sources: [...sources.filter(item => item && item.localityId === localityId && typeof item.sourceId === 'string'),
    ...manualDocuments.map(document => ({ sourceId: document.sourceId, localityId, sourceFamily: document.sourceFamily,
@@ -239,7 +240,7 @@ export async function searchAllLocalitiesArchive():Promise<{localityId:string;lo
  // The canonical registry is the only property-card read path. Locality archives are ingestion staging only.
  const registryText=await readArchiveRepositoryText('data/immogr/registry/properties.jsonl');
  let canonical=parseJsonlContent<ArchiveProperty>(registryText||'').filter(item=>item&&typeof item.propertyId==='string'&&typeof item.displayName==='string'&&Array.isArray(item.evidence));
- if(registryText===null){
+ if(registryText===null||canonical.length===0){
   // Bootstrap only: canonicalize staging records in memory until the first persisted registry build completes.
   for(const locality of IMMOGR_LOCALITIES){
    const stagedText=await readArchiveRepositoryText('data/immogr/archive/'+locality.id+'/properties.jsonl');
