@@ -15524,26 +15524,21 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T22:11:53.900Z",
+      "lastProbedAt": "2026-12-03T07:06:24.477Z",
       "leadsAdded": 21,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_local_matches"
       },
-      "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
+      "lastStatus": "probed_no_candidates",
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:42:01.369Z"
@@ -16372,7 +16367,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "trin-mulin",
-  "lastDiscoveryAt": "2026-12-03T07:05:37.257Z",
+  "discoveryCursorLocality": "untervaz",
+  "lastDiscoveryAt": "2026-12-03T07:06:24.477Z",
   "propertyProcessingCursorLocality": "malans"
 }
