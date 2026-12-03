@@ -914,11 +914,11 @@ test('regional Flims-Laax rental catalogue does not assign Laax listings to Flim
   'Laax Dorf',
   '3 Zimmer • Wohnung',
   'Via Principala 12, 7031 Laax',
-  'CHF 1\\'800',
+  "CHF 1'800",
   'Flims',
   '4.5 Zimmer • Wohnung',
   'Via Nova 22, 7017 Flims',
-  'CHF 2\\'500'
+  "CHF 2'500"
  ].join('\n');
  const candidates=extractArchivedRentalCandidates(doc,{id:'flims',name:'Flims'},text,'2026-12-03T00:00:00.000Z');
  assert.equal(candidates.length,1);
