@@ -12,6 +12,7 @@ const TOKEN = process.env.IMMOGR_GITHUB_TOKEN || '';
 const INVENTORY_PATH = 'data/immogr/archive/source-inventory-4localities.json';
 const BUDGET_PATH = 'data/immogr/archive/storage-budget.json';
 const QUEUE_SUMMARY_PATH = 'data/immogr/archive/queue-summary.json';
+const MANUAL_DOWNLOAD_QUEUE_PATH = 'data/immogr/archive/manual-download-queue.json';
 const LOCALITIES = ARCHIVE_LOCALITY_IDS;
 const MAX_RESPONSE_BYTES = 15 * 1024 * 1024;
 const MAX_TEXT_CHARS = 100_000;
@@ -89,11 +90,11 @@ export function classifyArchiveCaptureFailure(error:string):{permanent:boolean;f
 }
 export function archiveLocalityPriority(id:string):number { const i=LOCALITIES.indexOf(id); return i<0?999:i; }
 export function selectNextArchiveLead(records:Lead[],cursorLocality?:string,skipUrls:string[]=[],requestedLocalityId?:string):Lead|null {
-  if(requestedLocalityId){return records.find(x=>x.locality===requestedLocalityId&&!skipUrls.includes(String(x.url||''))&&(x.fullCaptureStatus==='pending'||!x.fullCaptureStatus)&&(!x.nextAttemptAt||Date.parse(String(x.nextAttemptAt))<=Date.now()))||null;}
+  if(requestedLocalityId){return records.find(x=>x.locality===requestedLocalityId&&!skipUrls.includes(String(x.url||''))&&(x.fullCaptureStatus==='pending'||!x.fullCaptureStatus))||null;}
   const start=LOCALITIES.indexOf(cursorLocality as typeof LOCALITIES[number]);
   for(let offset=1;offset<=LOCALITIES.length;offset++){
     const locality=LOCALITIES[(Math.max(-1,start)+offset)%LOCALITIES.length];
-    const lead=records.find(x=>x.locality===locality && !skipUrls.includes(String(x.url||'')) && (x.fullCaptureStatus==='pending' || !x.fullCaptureStatus) && (!x.nextAttemptAt || Date.parse(String(x.nextAttemptAt))<=Date.now()));
+    const lead=records.find(x=>x.locality===locality && !skipUrls.includes(String(x.url||'')) && (x.fullCaptureStatus==='pending' || !x.fullCaptureStatus));
     if(lead)return lead;
   }
   return null;
@@ -146,6 +147,16 @@ export function prepareArchiveQueue(records:Lead[]):{records:Lead[];rejectedJunk
   retained.push(row);
  }
  return {records:retained,rejectedJunk,rejectedIrrelevant,manualReviewCount};
+}
+
+export function buildManualDownloadQueue(records:Lead[],generatedAt=new Date().toISOString()):string {
+ const manual=(records||[]).filter(row=>row.fullCaptureStatus==='manual_review').map(row=>{
+  const reason=String(row.manualReviewReason||row.lastError||row.captureReason||row.failureClass||'Manual review required');
+  const manualDownloadRequired=!row.originalPath&&/PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED|EPERIODICA_FULLTEXT_OR_OCR_REQUIRED|SOURCE_HTTP_403|ACCESS_CHALLENGE|MANUAL_DOWNLOAD_REQUIRED/i.test(reason);
+  return {locality:String(row.locality||''),title:String(row.title||''),url:String(row.url||''),sourceFamily:String(row.family||''),reason,attempts:Number(row.attempts||0),lastAttemptAt:row.lastAttemptAt||null,manualDownloadRequired,originalAlreadyArchived:Boolean(row.originalPath)};
+ }).sort((a,b)=>a.locality.localeCompare(b.locality)||a.title.localeCompare(b.title));
+ const candidates=manual.filter(row=>row.manualDownloadRequired);
+ return JSON.stringify({schemaVersion:1,generatedAt,totalManualReview:manual.length,manualDownloadCandidates:candidates.length,manualReviewItems:manual},null,2)+'\n';
 }
 
 export function mayExpandArchiveQueue(records:Lead[],currentLead:Lead):boolean {
@@ -401,6 +412,7 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untra
     inventory.records=records;
     const lead=selectNextArchiveLead(records,String(inventory.collectionCursorLocality||''),skipUrls,requestedLocalityId);
     activeLead=lead||undefined;
+    if(lead&&!skipUrls.includes(lead.url))skipUrls.push(lead.url);
     if(!lead){if(rejectedRecords||rejectedIrrelevant||manualReviewCount){const cleaned=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now:new Date().toISOString(),leadUrl:'immogr-relevance-cleanup'});return {status:'queue_cleaned',rejectedRecords,rejectedIrrelevant,manualReviewCount,commitSha:cleaned.commitSha};}return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};}
     const locality=String(lead.locality);
     const now=new Date().toISOString();
@@ -412,7 +424,8 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untra
       lead.attempts=attempts;lead.lastAttemptAt=now;const lastError=String((error as Error)?.message||error).slice(0,220);lead.lastError=lastError;
       const failure=classifyArchiveCaptureFailure(lastError);
       lead.fullCaptureStatus=failure.permanent||attempts>=3?'manual_review':'pending';
-      if(!failure.permanent&&attempts<3)lead.nextAttemptAt=new Date(Date.now()+Math.min(60,5*2**(attempts-1))*60_000).toISOString();else delete lead.nextAttemptAt;
+      // Skip this URL for the rest of the current run; never delay the next URL in this locality.
+      delete lead.nextAttemptAt;
       lead.failureClass=failure.failureClass;
       lead.discoveryStatus='capture_attempted';
       inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
@@ -463,7 +476,7 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untra
     if(!fam.some((f:any)=>f.id==='owner_supplied_public_exports')&&manualDocs.length)fam.push({id:'owner_supplied_public_exports',label:'Owner-supplied permitted public-source exports',priority:5,status:'partially_collected',sourceCount:manualDocs.length,documentCount:manualDocs.length});
     manifest.sourceFamilies=fam;
     manifest.processing={...(manifest.processing||{}),manualDocuments:manualDocs.length};
-    lead.sourceId=sourceId;lead.attempts=0;delete lead.nextAttemptAt;delete lead.lastError;delete lead.failureClass;lead.lastAttemptAt=now;lead.finalUrl=capture.finalUrl;lead.fullCaptureStatus=capture.status;lead.captureReason=capture.reason||null;lead.capturedAt=now;lead.discoveryStatus='captured';inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
+    lead.sourceId=sourceId;lead.attempts=0;delete lead.nextAttemptAt;delete lead.lastError;delete lead.failureClass;lead.lastAttemptAt=now;lead.finalUrl=capture.finalUrl;lead.originalPath=originalPath||undefined;lead.fullCaptureStatus=capture.status;lead.captureReason=capture.reason||null;lead.capturedAt=now;lead.discoveryStatus='captured';inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
     const stripSlash=(value:string)=>value.endsWith('/')?value.slice(0,-1):value;
     const canonicalLink=(value:string)=>{try{const u=new URL(decodeArchiveHtmlAttribute(value));u.hash='';return stripSlash(u.toString());}catch{return value;}};
     const knownUrls=new Set(records.map(r=>canonicalLink(r.url)));
@@ -758,9 +771,16 @@ export async function runArchiveCollectionCycle(requestedLocalityId?:string):Pro
     const localityBatch=requestedLocalityId?[requestedLocalityId]:Array.isArray(discovery.localitiesProbed)?discovery.localitiesProbed.slice(0,ARCHIVE_BATCH_SIZE).map(String):[];
     for(const localityId of localityBatch){
       if(Date.now()-started>=ARCHIVE_BATCH_BUDGET_MS)break;
-      const result=await runArchiveCollectionSingleCycle(skipUrls,runId,localityId);results.push(result);
-      const status=String(result.status||'');
-      if(status==='blocked'||status==='skipped'||status==='rate_limited')break;
+      // Drain this locality's pending URLs one by one. Failed URLs are skipped for this run.
+      while(Date.now()-started<ARCHIVE_BATCH_BUDGET_MS){
+        const result=await runArchiveCollectionSingleCycle(skipUrls,runId,localityId);
+        const status=String(result.status||'');
+        if(status==='idle')break;
+        results.push(result);
+        if(status==='blocked'||status==='skipped'||status==='rate_limited'||status==='error')break;
+      }
+      const lastStatus=String(results[results.length-1]?.status||'');
+      if(lastStatus==='blocked'||lastStatus==='skipped'||lastStatus==='rate_limited'||lastStatus==='error')break;
     }
     const captured=results.filter(x=>x.status==='captured').length;
     const errors=results.filter(x=>x.status==='source_error'||x.status==='error').length;
@@ -1300,7 +1320,7 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
   let parentSha=input.parentSha;let entries=input.entries;let inventory=input.inventory;let updates:Record<string,any>={...input.updates};const {now,leadUrl}=input;
   for(let attempt=0;attempt<4;attempt++){
     const queueSummary=await buildArchiveQueueSummary(inventory,entries,now,updates);
-     const additions:Record<string,any>={...updates,[QUEUE_SUMMARY_PATH]:queueSummary,[INVENTORY_PATH]:JSON.stringify(inventory,null,2)+'\n'};
+     const additions:Record<string,any>={...updates,[QUEUE_SUMMARY_PATH]:queueSummary,[MANUAL_DOWNLOAD_QUEUE_PATH]:buildManualDownloadQueue(inventory.records||[],now),[INVENTORY_PATH]:JSON.stringify(inventory,null,2)+'\n'};
     const baseEntries=entries.filter((x:any)=>x.type==='blob');
     let archiveBytes=baseEntries.filter((x:any)=>String(x.path||'').startsWith(ARCHIVE_ROOT_PATH)).reduce((n:number,x:any)=>n+Number(x.size||0),0);
     for(const [path,content] of Object.entries(additions)){const old:any=entries.find((x:any)=>x.path===path);archiveBytes-=Number(old?.size||0);archiveBytes+=updateByteLength(content);}
