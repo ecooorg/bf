@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Import owner-supplied ImmoGR ZIP exports into locality-scoped evidence files.
+"""Import owner-supplied ImmoGR ZIP exports into locality-scoped evidence files. Persistent raw extraction is performed first.
 
 Processing note: archive SHA-256 is cached once per ZIP before record iteration; SQLite rows are streamed.
 
