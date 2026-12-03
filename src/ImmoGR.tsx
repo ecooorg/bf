@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { toPropertyDisplayModel, type PropertyCardInput } from './immogr/property-display-model';
 type ArchiveCard = PropertyCardInput & {
   id: string; url: string; host: string; sourceId: string; excerpt: string;
@@ -60,7 +60,7 @@ const blue = '#0b5394';
 const red = '#cc0000';
 const rowStyle = { margin: '7px 0', lineHeight: 1.5, fontSize: 14 } as const;
 function Missing({children}:{children:string}) { return <span style={{color:red}}>{children}</span>; }
-function Value({children}:{children:React.ReactNode}) { return <span style={{color:blue}}>{children}</span>; }
+function Value({children}:{children:ReactNode}) { return <span style={{color:blue}}>{children}</span>; }
 function PropertyCard({card}:{card:ArchiveCard}) {
  const model=toPropertyDisplayModel(card);
  const contactsByType=(type:string)=>model.contacts.filter(item=>item.type===type);
