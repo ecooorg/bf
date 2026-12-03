@@ -7,7 +7,8 @@ The screen and Markdown card export now share one English presentation model. Ow
 ### Technical record
 
 - **CHANGE:** Add shared display projection, archive-to-Markdown exporter, English UI labels, and user-facing field contract; retain technical provenance in archive data.
-- **TEST:** Add regression coverage for owner attribution, contact roles, source links, export exclusions and screen/export model parity. CI verification pending.
+- **EXPORT:** Regenerated the 401-card Markdown file from 37 locality archives through the shared presentation contract; temporary staging data was removed.
+- **TEST:** Added regression coverage for owner attribution, contact roles, source links, export exclusions, status semantics and screen/export model parity. Automated test execution is NOT_RUN because this session has no repository runtime or Actions-dispatch capability.
 - **VERSION:** version 133, patch 133.1.
 
 ## 2026-12-03 — follow through rental portal detail links
