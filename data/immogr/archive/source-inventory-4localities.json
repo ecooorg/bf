@@ -15560,11 +15560,16 @@
       "title": "Ferienwohnungen in Araschgen | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/araschgen/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T08:02:50.179Z",
+      "lastError": "fetch failed",
+      "nextAttemptAt": "2026-12-03T08:08:10.143Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-9c405c359d58a26c",
@@ -16255,8 +16260,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-03T08:02:25.250Z",
+  "collectionCursorLocality": "araschgen",
+  "lastCollectionAt": "2026-12-03T08:02:50.179Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
