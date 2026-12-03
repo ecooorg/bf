@@ -88,5 +88,32 @@
     "untervaz": 10,
     "valbella": 29,
     "zizers": 20
-  }
+  },
+  "additionalCandidateSameAddressReviewGroups": [
+    {
+      "localityId": "zizers",
+      "address": "Bildgasse 2, 7205 Zizers",
+      "propertyIds": [
+        "backup-f98f9c4e5a85ce638b",
+        "backup-20f29e5e1b7154d398",
+        "supplied-20261203-b2-061"
+      ]
+    },
+    {
+      "localityId": "chur",
+      "address": "Pulvermühlestrasse 13, 7000 Chur",
+      "propertyIds": [
+        "supplied-20261203-b1-001",
+        "supplied-20261203-b2-027"
+      ]
+    },
+    {
+      "localityId": "chur",
+      "address": "Sägenstrasse 28, 7000 Chur",
+      "propertyIds": [
+        "supplied-20261203-b2-002",
+        "supplied-20261203-b2-003"
+      ]
+    }
+  ]
 }
