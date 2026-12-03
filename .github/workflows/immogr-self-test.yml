@@ -11,6 +11,12 @@ on:
       - '.github/workflows/immogr-archive-collector.yml'
       - '.github/workflows/immogr-archive-processing.yml'
       - 'src/ImmoGR.tsx'
+      - 'src/immogr/**'
+      - 'scripts/immogr-property-card-export.mjs'
+      - 'scripts/scripts-integrity.mjs'
+      - 'docs/IMMOGR_DATA_MODEL.md'
+      - 'docs/IMMOGR_QUALITY_STANDARD.md'
+      - 'data/PROPERTY_CARDS_ARCHIVE_401.md'
       - 'package.json'
       - 'package-lock.json'
       - '.github/workflows/immogr-self-test.yml'
@@ -37,8 +43,14 @@ jobs:
           cache-dependency-path: package-lock.json
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
-      - name: Test ImmoGR archive extraction, locality targeting and incremental processing
+      - name: Verify the canonical Markdown export is up to date
+        run: npm run immogr:export-cards && git diff --exit-code -- data/PROPERTY_CARDS_ARCHIVE_401.md
+      - name: Verify script allowlist
+        run: npm run scripts:integrity
+      - name: Test ImmoGR archive extraction, locality targeting, incremental processing and display model
         run: npm run test:immogr:archive
+      - name: Type-check the application
+        run: npm run typecheck
       - name: Build production application and server
         run: npm run build
       - name: Publish self-test summary
