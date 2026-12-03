@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-02T23:23:53.946Z",
+  "updatedAt": "2026-12-03T06:59:09.289Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -121,8 +121,8 @@
       "label": "SwissCollections bibliographic catalogue discovery",
       "priority": 2,
       "status": "not_started",
-      "sourceCount": 6,
-      "documentCount": 6
+      "sourceCount": 4,
+      "documentCount": 4
     },
     {
       "id": "openalex_discovery",
@@ -230,8 +230,8 @@
     }
   ],
   "totals": {
-    "sources": 7,
-    "documents": 7,
+    "sources": 5,
+    "documents": 5,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 0
@@ -274,39 +274,45 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T21:38:35.996Z",
-    "documentsScanned": 4,
+    "lastProcessedAt": "2026-12-03T06:59:09.289Z",
+    "documentsScanned": 5,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
-    "removedJunkDocuments": 4,
+    "removedJunkDocuments": 2,
     "manualDocuments": 0,
     "reviewRequired": 0,
     "documentExtraction": {
       "doc-234b3513c4c5175e": {
-        "parserVersion": 6,
+        "parserVersion": 7,
         "textSha256": "7c531513675d87d66ab735b55164ad22a74d127cdb32989cb6fa6906aff4d20a",
         "candidateCount": 0,
-        "processedAt": "2026-12-02T21:38:35.996Z"
+        "processedAt": "2026-12-03T06:59:09.289Z"
       },
       "doc-3b626a070363b870": {
-        "parserVersion": 6,
+        "parserVersion": 7,
         "textSha256": "94db8fca20551133dd9b84bfc55fa31cf734d51263974803b657e0c86abd0583",
         "candidateCount": 0,
-        "processedAt": "2026-12-02T21:38:35.996Z"
+        "processedAt": "2026-12-03T06:59:09.289Z"
       },
       "doc-e0c267bb6e8304ad": {
-        "parserVersion": 6,
+        "parserVersion": 7,
         "textSha256": "94db8fca20551133dd9b84bfc55fa31cf734d51263974803b657e0c86abd0583",
         "candidateCount": 0,
-        "processedAt": "2026-12-02T21:38:35.996Z"
+        "processedAt": "2026-12-03T06:59:09.289Z"
       },
       "doc-ad33e5670252eb95": {
-        "parserVersion": 6,
+        "parserVersion": 7,
         "textSha256": "94db8fca20551133dd9b84bfc55fa31cf734d51263974803b657e0c86abd0583",
         "candidateCount": 0,
-        "processedAt": "2026-12-02T21:38:35.996Z"
+        "processedAt": "2026-12-03T06:59:09.289Z"
+      },
+      "doc-bf18d9f95df04b88": {
+        "parserVersion": 7,
+        "textSha256": "94db8fca20551133dd9b84bfc55fa31cf734d51263974803b657e0c86abd0583",
+        "candidateCount": 0,
+        "processedAt": "2026-12-03T06:59:09.289Z"
       }
     }
   },
