@@ -518,8 +518,13 @@ export function extractArchiveCatalogueLinks(html:string,baseUrl:string,pathMark
   }
   return output;
 }
+export function isAccommodationCatalogueRecordTitle(title:string):boolean {
+  return /ferienwohnung|ferienhaus|unterkunftsverzeichnis|gastgeber|vermiet|mietwohnung|apartment|appartement|chalet|holiday home|holiday apartment|accommodation|rental|liegenschaft|wohnhaus|immobilienangebot/i.test(String(title||''));
+}
+
 async function fetchCatalogueLeadBatch(locality:any,provider:'e_periodica'|'swisscollections',page:number,known:Set<string>):Promise<{leads:any[];status:string;nextPage:number;queryUrl:string}>{
-  const term=encodeURIComponent(locality.canonicalName+' Graubünden');
+  // Search for residential/accommodation records, not generic locality references such as maps.
+  const term=encodeURIComponent(locality.canonicalName+' Graubünden Ferienwohnung Ferienhaus Unterkunft Vermietung');
   const queryUrl=provider==='e_periodica'
     ?'https://www.e-periodica.ch/search?q='+term+'&page='+page
     :'https://swisscollections.ch/Search/Results?lookfor='+term+'&type=AllFields&limit=50&page='+page;
@@ -529,7 +534,7 @@ async function fetchCatalogueLeadBatch(locality:any,provider:'e_periodica'|'swis
     const finalUrl=new URL(response.url);const expected=provider==='e_periodica'?'www.e-periodica.ch':'swisscollections.ch';
     if(finalUrl.hostname!==expected&&!finalUrl.hostname.endsWith('.'+expected))return {leads:[],status:'redirect_outside_catalogue',nextPage:1,queryUrl};
     const html=await response.text();if(Buffer.byteLength(html,'utf8')>5_000_000)return {leads:[],status:'response_too_large',nextPage:1,queryUrl};
-    const links=extractArchiveCatalogueLinks(html,queryUrl,provider==='e_periodica'?'/view/':'/Record/');
+    const links=extractArchiveCatalogueLinks(html,queryUrl,provider==='e_periodica'?'/view/':'/Record/').filter(item=>isAccommodationCatalogueRecordTitle(item.title));
     const leads:any[]=[];
     for(const item of links){if(leads.length>=3)break;if(known.has(item.url))continue;
       leads.push({recordId:stableArchiveId(item.url),locality:locality.id,family:provider==='e_periodica'?'e_periodica_discovery':'swisscollections_bibliographic_discovery',title:(provider==='e_periodica'?'E-Periodica record for ':'SwissCollections record for ')+locality.canonicalName+': '+item.title,url:item.url,period:'Public archival catalogue record; locality relevance requires capture validation.',discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:queryUrl,sourceType:'public_catalogue_record'});
@@ -644,7 +649,7 @@ export async function runArchiveCollectionCycle(requestedLocalityId?:string):Pro
 }
 
 const PROPERTY_LOCALITIES = ARCHIVE_LOCALITIES.map(locality=>({id:locality.id,name:locality.canonicalName}));
-const PROPERTY_LOCALITIES_PER_CYCLE = 1;
+const PROPERTY_LOCALITIES_PER_CYCLE = 45;
 const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
   'historical_accommodation_catalogues','current_tourism_catalogues','owner_websites','rental_portals','classifieds','owner_supplied_public_exports',
   'historical_newspapers_and_classifieds','historical_municipal_documents','historical_municipal_archives','municipal_and_tourism_archives','public_documents_and_maps',
@@ -653,7 +658,7 @@ const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
 ]);
 export function isPropertyExtractionSourceFamily(family:string):boolean { return PROPERTY_EXTRACTION_SOURCE_FAMILIES.has(String(family||'')); }
 // Bump to reprocess already-captured text from newly eligible historic source families.
-const PROPERTY_EXTRACTION_PARSER_VERSION = 6;
+const PROPERTY_EXTRACTION_PARSER_VERSION = 7;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
   if(!localities.length)return [];
