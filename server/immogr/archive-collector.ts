@@ -719,7 +719,7 @@ const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
 ]);
 export function isPropertyExtractionSourceFamily(family:string):boolean { return PROPERTY_EXTRACTION_SOURCE_FAMILIES.has(String(family||'')); }
 // Bump to reprocess already-captured text from newly eligible historic source families.
-const PROPERTY_EXTRACTION_PARSER_VERSION = 15;
+const PROPERTY_EXTRACTION_PARSER_VERSION = 16;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
   if(!localities.length)return [];
@@ -749,16 +749,27 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
     for(let lineIndex=0;lineIndex<lines.length;lineIndex++){
       if(!/(?:CHF\s*[\d'’.,]+|zu vermieten|mietpreis|miete\s+(?:pro|per)|per\s+week|pro\s+woche|per\s+month|pro\s+monat)/i.test(lines[lineIndex]))continue;
       const contextLines=lines.slice(Math.max(0,lineIndex-8),Math.min(lines.length,lineIndex+4));
-      const quote=contextLines.join(' — ');
-      if(quote.length>1800||!/(?:wohnung|zimmer|apartment|appartement|haus|chalet|ferienwohnung|ferienhaus|mietobjekt|studio)/i.test(quote))continue;
+      const quote=documentTitle+' — '+contextLines.join(' — ');
+      if(quote.length>1800||!/(?:wohnung|zimmer|apartment|appartement|haus|chalet|ferienwohnung|ferienhaus|mietobjekt|studio|holiday rentals|ferienwohnungen)/i.test(quote))continue;
       if(!hasLocalitySignal(locality.id,quote))continue;
-      const postalMatches=[...quote.matchAll(/\b\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]+/g)];
+      const postalMatches=[...contextLines.join(' ').matchAll(/\b\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]+/g)];
       if(postalMatches.length&&!postalMatches.some((match:any)=>hasLocalitySignal(locality.id,String(match[0]||''))))continue;
-      const street=quote.match(/[A-ZÄÖÜ][A-Za-zÄÖÜäöüß'’.-]*(?:strasse|straße|str\.|weg|gasse|platz)\s+\d+[A-Za-z]?(?:,\s*\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]+)?/i);
+      const street=contextLines.join(' ').match(/[A-ZÄÖÜ][A-Za-zÄÖÜäöüß'’.-]*(?:strasse|straße|str\.|weg|gasse|platz)\s+\d+[A-Za-z]?(?:,\s*\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]+)?/i);
       const address=street?.[0]||postalMatches[0]?.[0]||'';
       const room=quote.match(/\b\d+(?:[.,]\d+)?\s*(?:zimmer|rooms?)\b/i);
       const area=quote.match(/\b\d+(?:[.,]\d+)?\s*m²\b/i);
-      let title=address?(room?.[0]||'Wohnung')+(area?' · '+area[0]:'')+' — '+address:(room?.[0]||'Mietobjekt')+' in '+locality.name+(area?' · '+area[0]:'');
+      const localityKey=normalizePropertyIdentity(locality.canonicalName||locality.name);
+      const propertyName=contextLines.find((line:string)=>{
+        const key=normalizePropertyIdentity(line);
+        if(!key||key===localityKey||line.length<3||line.length>90)return false;
+        if(/\b\d{4}\s+[A-ZÄÖÜ]/.test(line)||/CHF|woche|week|mehr erfahren|ergebnisse|filter|sortieren|anmelden|suchen/i.test(line))return false;
+        if(/^\d{1,2}\s+[A-Za-zÄÖÜäöüß]{3,}\.?\s+\d{4}$/.test(line)||/^\d+(?:[.,]\d+)?\s*(?:zimmer|m²|m2)\b/i.test(line))return false;
+        if(/^ab\s*CHF|^CHF|^1\s+woche$/i.test(line))return false;
+        if(hasLocalitySignal(locality.id,line)&&line.split(/\s+/).length<=1)return false;
+        return true;
+      });
+      let title=address?(room?.[0]||'Wohnung')+(area?' · '+area[0]:'')+' — '+address:propertyName||(room?.[0]||'Mietobjekt')+' in '+locality.name+(area?' · '+area[0]:'');
+      if(!address&&!propertyName)continue;
       const key=normalizePropertyIdentity(title);if(seenRentalRows.has(key))continue;
       rows.push([null,null,title,quote]);seenRentalRows.add(key);
     }
