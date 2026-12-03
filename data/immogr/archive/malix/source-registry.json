@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-03T07:49:32.435Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-db49c2cb71ca6322",
+      "localityId": "malix",
+      "name": "Wohnung mieten in Malix (7074) - 5 Angebote - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7074-malix/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:49:52.373Z",
+      "lastCheckedAt": "2026-12-03T07:49:52.373Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
