@@ -57,12 +57,16 @@ export function auditPropertyContactCoverage(localityId, properties, documents) 
 }
 async function read(path) { try { return await readFile(resolve(path),'utf8'); } catch { return ''; } }
 export async function runContactCoverageAudit() {
-  const report = { generatedAt:new Date().toISOString(), checkedLocalities:0, checkedCards:0, findings:[], byLocality:[] };
+  const report = { generatedAt:new Date().toISOString(), checkedLocalities:0, checkedCards:0, cardsWithoutAnyContactData:0, cardsWithoutPhoneOrEmail:0, findings:[], byLocality:[], coverageByLocality:[] };
   for (const localityId of ARCHIVE_LOCALITY_IDS) {
     const base=resolve('data/immogr/archive',localityId);
     const [propertiesText,documentsText]=await Promise.all([read(base+'/properties.jsonl'),read(base+'/documents.jsonl')]);
     const properties=parseJsonl(propertiesText), documents=parseJsonl(documentsText);
     report.checkedLocalities++; report.checkedCards+=properties.length;
+    const noAny=properties.filter(property=>!(property.roles||[]).some(role=>role.name||role.contactAddress)&&!(property.contacts||[]).length).length;
+    const noPhoneOrEmail=properties.filter(property=>!(property.contacts||[]).some(item=>/phone|telephone|email/i.test(String(item.type)))).length;
+    report.cardsWithoutAnyContactData+=noAny; report.cardsWithoutPhoneOrEmail+=noPhoneOrEmail;
+    if(properties.length)report.coverageByLocality.push({localityId,cards:properties.length,withoutAnyContactData:noAny,withoutPhoneOrEmail:noPhoneOrEmail});
     const findings=auditPropertyContactCoverage(localityId,properties,documents);
     report.findings.push(...findings);
     if(findings.length)report.byLocality.push({localityId,findings:findings.length,missingFields:findings.reduce((acc,row)=>{for(const field of row.missing)acc[field]=(acc[field]||0)+1;return acc;},{})});
@@ -71,10 +75,14 @@ export async function runContactCoverageAudit() {
     '### ImmoGR contact coverage audit',
     '',
     '- Checked: '+report.checkedCards+' cards across '+report.checkedLocalities+' localities',
-    '- Potential source-to-card omissions: '+report.findings.length,
+    '- Potential source-to-card omissions (explicit signals in property-specific evidence): '+report.findings.length,
+    '- Cards with no named contact, contact address, phone or email captured: '+report.cardsWithoutAnyContactData,
+    '- Cards with neither phone nor email captured: '+report.cardsWithoutPhoneOrEmail,
     '- Generated: '+report.generatedAt,
     '',
-    report.byLocality.length ? report.byLocality.map(row=>'- '+row.localityId+': '+row.findings+' cards — '+Object.entries(row.missingFields).map(([key,value])=>key+': '+value).join(', ')).join('\n') : '- No explicit contact details detected near the affected card entries.',
+    report.coverageByLocality.map(row=>'- '+row.localityId+': '+row.withoutAnyContactData+'/'+row.cards+' cards have no contact data; '+row.withoutPhoneOrEmail+'/'+row.cards+' have no phone/email').join('\n'),
+    '',
+    report.byLocality.length ? report.byLocality.map(row=>'- Confirmed omission — '+row.localityId+': '+row.findings+' cards — '+Object.entries(row.missingFields).map(([key,value])=>key+': '+value).join(', ')).join('\n') : '- No explicit source-to-card omissions detected in property-specific evidence quotes.
     '',
     'This audit only flags contact details visible in archived source text near a matching listing. It does not infer missing details from a property name or use unrelated footer contacts.'
   ].join('\n');
