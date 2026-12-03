@@ -605,60 +605,64 @@ export function parsePublicPropertySearchResults(html:string,queryUrl:string,loc
   return leads;
 }
 export function parseSwissNewspaperSearchResults(html:string,queryUrl:string,localityId:string,knownUrls:string[]=[]):Lead[] {
- const seen=new Set(knownUrls.map(value=>{try{const u=new URL(value);u.hostname=u.hostname.replace(/^www\./,'');u.hash='';return u.toString();}catch{return value;}}));
+ const normalize=(value:string)=>{try{const u=new URL(value);u.hostname=u.hostname.replace(/^www\\./,'');u.hash='';u.searchParams.sort();return u.toString();}catch{return value;}};
+ const seen=new Set(knownUrls.map(value=>normalize(value)));
  const leads:Lead[]=[];
- // Veridian renders its article links directly in the result HTML. Do not depend on
- // DuckDuckGo result classes: the archive page has no such markup and DDG can block bots.
- const anchor=/<a\b([^>]*)>([\s\S]*?)<\/a>/gi;let match:RegExpExecArray|null;
+ const candidates:Array<{href:string;label:string}>=[];
+ // Search providers can return either HTML anchors or RSS item/link records.
+ const anchor=/<a\\b([^>]*)>([\\s\\S]*?)<\\/a>/gi;let match:RegExpExecArray|null;
  while((match=anchor.exec(String(html||'')))!==null){
   const attrs=String(match[1]||'');
-  const href=attrs.match(/\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i);
+  const href=attrs.match(/\\bhref\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))/i);
   const rawHref=href?.[1]??href?.[2]??href?.[3];if(!rawHref)continue;
+  candidates.push({href:rawHref,label:String(match[2]||'').replace(/<[^>]*>/g,' ')});
+ }
+ const items=[...String(html||'').matchAll(/<item\\b[^>]*>([\\s\\S]*?)<\\/item>/gi)];
+ for(const item of items){
+  const body=String(item[1]||'');
+  const title=body.match(/<title(?:\\s[^>]*)?>([\\s\\S]*?)<\\/title>/i)?.[1]||'';
+  const href=body.match(/<link(?:\\s[^>]*)?>([\\s\\S]*?)<\\/link>/i)?.[1]||'';
+  if(href)candidates.push({href:href.trim(),label:title});
+ }
+ for(const candidate of candidates){
   let target:URL;
-  try{target=new URL(decodeArchiveHtmlAttribute(rawHref),queryUrl);target.hash='';}catch{continue;}
+  try{target=new URL(decodeArchiveHtmlAttribute(candidate.href.trim()),queryUrl);target.hash='';}catch{continue;}
   if(!['www.e-newspaperarchives.ch','e-newspaperarchives.ch'].includes(target.hostname.toLowerCase()))continue;
   if(target.searchParams.get('a')!=='d'||!target.searchParams.get('d'))continue;
   const documentId=target.searchParams.get('d')||'';
-  // Veridian article identifiers include a publication/issue id and article/page segment.
-  if(!/^[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)+$/.test(documentId))continue;
+  if(!/^[A-Za-z0-9_-]+(?:\\.[A-Za-z0-9_-]+)+$/.test(documentId))continue;
   target.searchParams.sort();
   const url=target.toString();
-  const dedupeKey=url.replace(/^https:\/\/(?:www\.)?/,'https://');
-  if(seen.has(url)||seen.has(dedupeKey)||isArchiveSearchListingUrl(url))continue;
-  const label=decodePublicPropertySearchText(String(match[2]||'').replace(/<[^>]*>/g,' ')).replace(/\s+/g,' ').trim();
+  if(seen.has(normalize(url))||isArchiveSearchListingUrl(url))continue;
+  const label=decodePublicPropertySearchText(String(candidate.label||'')).replace(/\\s+/g,' ').trim();
   if(!label||/über die sammlung|about this collection|search results|alle ausgaben|all issues/i.test(label))continue;
   const title='Newspaper article for '+localityId+': '+label;
   leads.push({recordId:stableArchiveId(localityId+'|'+url),locality:localityId,family:'historical_newspapers_and_classifieds',
-   title,url,period:'Individual e-newspaperarchives.ch article permalink. Validate publication date and locality from the article text before using its contents.',
+   title,url,period:'Individual e-newspaperarchives.ch article permalink discovered through public search index. Validate issue date and locality from article text.',
    discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'Copyright varies by newspaper; retain metadata and permitted excerpts only.',
    discoveredFrom:queryUrl,sourceType:'veridian_article_permalink'} as Lead);
-  seen.add(url);seen.add(dedupeKey);
+  seen.add(normalize(url));
   if(leads.length>=8)break;
  }
  return leads;
 }
 async function fetchSwissNewspaperSearchBatch(locality:any,knownUrls:Set<string>):Promise<{leads:Lead[];status:string;queryUrl:string}> {
  const name=String(locality.canonicalName||locality.id).trim();
- const searchUrl=new URL('https://www.e-newspaperarchives.ch/');
- searchUrl.searchParams.set('a','q');
- searchUrl.searchParams.set('hs','1');
- searchUrl.searchParams.set('r','1');
- searchUrl.searchParams.set('results','1');
- searchUrl.searchParams.set('txf','txIN');
- searchUrl.searchParams.set('txq',name);
- searchUrl.searchParams.set('e','-------de-20--1--img-txIN-------0-----');
+ const query='site:e-newspaperarchives.ch "'+name+'" (hotel OR pension OR gasthaus OR kurhaus OR chalet OR wohnung OR ferienwohnung OR vermietung)';
+ const searchUrl=new URL('https://www.bing.com/search');
+ searchUrl.searchParams.set('format','rss');
+ searchUrl.searchParams.set('q',query);
  const queryUrl=searchUrl.toString();
  try{
-  const response=await fetch(queryUrl,{headers:{'User-Agent':'Mozilla/5.0 (compatible; ImmoGRArchiveResearch/1.0; +https://github.com/ecooorg/bf)','Accept':'text/html,application/xhtml+xml','Accept-Language':'de-CH,de;q=0.9,en;q=0.7'},signal:AbortSignal.timeout(15000),redirect:'follow'});
-  if(!response.ok)return {leads:[],status:'veridian_http_'+response.status,queryUrl};
+  const response=await fetch(queryUrl,{headers:{'User-Agent':'Mozilla/5.0 (compatible; ImmoGRArchiveResearch/1.0; +https://github.com/ecooorg/bf)','Accept':'application/rss+xml,application/xml,text/xml;q=0.9,*/*;q=0.8','Accept-Language':'de-CH,de;q=0.9,en;q=0.7'},signal:AbortSignal.timeout(15000),redirect:'follow'});
+  if(!response.ok)return {leads:[],status:'search_http_'+response.status,queryUrl};
   const finalUrl=new URL(response.url);
-  if(!['www.e-newspaperarchives.ch','e-newspaperarchives.ch'].includes(finalUrl.hostname.toLowerCase()))return {leads:[],status:'veridian_redirect_outside_archive',queryUrl};
-  const html=await response.text();
-  if(Buffer.byteLength(html,'utf8')>8_000_000)return {leads:[],status:'veridian_response_too_large',queryUrl};
-  if(/captcha|robot check|access denied|request rejected/i.test(html)&&!/<a\b[^>]*href/i.test(html))return {leads:[],status:'veridian_access_challenge',queryUrl};
-  const leads=parseSwissNewspaperSearchResults(html,queryUrl,locality.id,[...knownUrls]);
-  return {leads,status:leads.length?'article_permalinks_found':'veridian_no_article_links',queryUrl};
- }catch(error){return {leads:[],status:'veridian_search_error:'+String((error as Error)?.message||error).slice(0,100),queryUrl};}
+  if(!['www.bing.com','bing.com'].includes(finalUrl.hostname.toLowerCase()))return {leads:[],status:'search_redirect_outside_provider',queryUrl};
+  const xml=await response.text();
+  if(Buffer.byteLength(xml,'utf8')>8_000_000)return {leads:[],status:'search_response_too_large',queryUrl};
+  const leads=parseSwissNewspaperSearchResults(xml,queryUrl,locality.id,[...knownUrls]);
+  return {leads,status:leads.length?'article_permalinks_found':'search_no_article_permalinks',queryUrl};
+ }catch(error){return {leads:[],status:'search_error:'+String((error as Error)?.message||error).slice(0,100),queryUrl};}
 }
 async function fetchPublicPropertySearchBatch(locality:any,knownUrls:Set<string>):Promise<{leads:Lead[];status:string;queryUrl:string}> {
   const query=locality.canonicalName+' Graubünden Wohnung mieten Ferienwohnung Unterkunft';
@@ -813,7 +817,7 @@ async function discoverNextArchiveSources(requestedLocalityId?:string):Promise<R
   const added:any[]=[];
   for(const outcome of outcomes){
     const task=inventory.discoveryTasks.find((item:any)=>item.locality===outcome.locality);
-    const providerErrors=Object.entries(outcome.providers).filter(([,status]:any)=>/^(?:error|http_|search_http_|veridian_http_|veridian_search_error|veridian_response_too_large|veridian_access_challenge|veridian_redirect_)/.test(String(status)));
+    const providerErrors=Object.entries(outcome.providers).filter(([,status]:any)=>/^(?:error|http_|search_http_|search_error:|search_redirect_|search_response_too_large)/.test(String(status)));
     if(task){task.lastProbedAt=now;if(outcome.providers.wayback!=='cooldown_24h')task.lastWaybackProbedAt=now;task.lastProvider='wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers';task.lastProviderStatuses=outcome.providers;task.lastStatus=outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates';task.lastErrorProviders=providerErrors;task.ePeriodicaNextPage=outcome.ePage;task.swissCollectionsNextPage=outcome.sPage;task.internetArchiveNextPage=outcome.iaPage;task.openAlexCursor=outcome.openAlexCursor;task.openAlexPages=outcome.openAlexPages;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
     else inventory.discoveryTasks.push({locality:outcome.locality,lastProbedAt:now,lastWaybackProbedAt:now,lastProvider:'wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers',lastProviderStatuses:outcome.providers,lastStatus:outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates',lastErrorProviders:providerErrors,ePeriodicaNextPage:outcome.ePage,swissCollectionsNextPage:outcome.sPage,internetArchiveNextPage:outcome.iaPage,openAlexCursor:outcome.openAlexCursor,openAlexPages:outcome.openAlexPages,leadsAdded:outcome.leads.length});
     for(const lead of outcome.leads){if(!inventory.records.some((row:any)=>row.url===lead.url&&row.locality===lead.locality))added.push(lead);}
