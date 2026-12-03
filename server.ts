@@ -2829,7 +2829,7 @@ async function start() {
   httpServer = app.listen(PORT, () => {
     console.log(`BiForge v${APP_VERSION} (${buildCommit()}) on :${PORT} (${NODE_ENV})`);
     // Render free tier: имитация визитов живого пользователя, чтобы сервис не засыпал.
-    if (NODE_ENV === 'production') stopKeepAlive = startKeepAlive({ onScheduledVisit: runImmoGRKeepAliveCallback });
+    if (NODE_ENV === 'production') stopKeepAlive = startKeepAlive({ onScheduledVisit: process.env.IMMOGR_RENDER_COLLECTOR_ENABLED === 'true' ? runImmoGRKeepAliveCallback : undefined });
   });
 }
 

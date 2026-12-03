@@ -81,6 +81,12 @@ export function mayStoreArchiveOriginal(rightsReview:string|undefined):boolean {
   return value.includes('public domain')||value.includes('cc0')||value.includes('creative commons attribution')||value.includes('cc by')||value.includes('cc-by')||value.includes('open government data');
 }
 function updateByteLength(value:any):number {return typeof value==='string'?Buffer.byteLength(value,'utf8'):Buffer.from(String(value?.base64||''),'base64').byteLength;}
+export function classifyArchiveCaptureFailure(error:string):{permanent:boolean;failureClass:string} {
+  const value=String(error||'');
+  if(/SOURCE_HTTP_(401|403|404|410)|ACCESS_CHALLENGE|CROSS_HOST_REDIRECT_BLOCKED|URL_PRIVATE_HOST/.test(value))return {permanent:true,failureClass:'access_restricted_or_not_found'};
+  if(/SOURCE_TOO_LARGE/.test(value))return {permanent:true,failureClass:'response_size_limit'};
+  return {permanent:false,failureClass:'transient'};
+}
 export function archiveLocalityPriority(id:string):number { const i=LOCALITIES.indexOf(id); return i<0?999:i; }
 export function selectNextArchiveLead(records:Lead[],cursorLocality?:string,skipUrls:string[]=[]):Lead|null {
   const start=LOCALITIES.indexOf(cursorLocality as typeof LOCALITIES[number]);
@@ -399,10 +405,10 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untra
     catch(error){
       const attempts=Number(lead.attempts||0)+1;
       lead.attempts=attempts;lead.lastAttemptAt=now;const lastError=String((error as Error)?.message||error).slice(0,220);lead.lastError=lastError;
-      const permanent=/SOURCE_HTTP_(401|403|404|410)|ACCESS_CHALLENGE|CROSS_HOST_REDIRECT_BLOCKED|URL_PRIVATE_HOST/.test(lastError);
-      lead.fullCaptureStatus=permanent||attempts>=3?'manual_review':'pending';
-      if(!permanent&&attempts<3)lead.nextAttemptAt=new Date(Date.now()+Math.min(60,5*2**(attempts-1))*60_000).toISOString();else delete lead.nextAttemptAt;
-      lead.failureClass=permanent?'access_restricted_or_not_found':'transient';
+      const failure=classifyArchiveCaptureFailure(lastError);
+      lead.fullCaptureStatus=failure.permanent||attempts>=3?'manual_review':'pending';
+      if(!failure.permanent&&attempts<3)lead.nextAttemptAt=new Date(Date.now()+Math.min(60,5*2**(attempts-1))*60_000).toISOString();else delete lead.nextAttemptAt;
+      lead.failureClass=failure.failureClass;
       lead.discoveryStatus='capture_attempted';
       inventory.collectionCursorLocality=locality;inventory.lastCollectionAt=now;
       const changed=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:lead.url});
