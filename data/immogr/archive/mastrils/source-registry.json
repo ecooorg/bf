@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-8aae634dec3202f6",
+      "localityId": "mastrils",
+      "name": "Ferienwohnungen in Mastrils | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/mastrils/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:57:49.231Z",
+      "lastCheckedAt": "2026-12-03T07:57:49.231Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }
