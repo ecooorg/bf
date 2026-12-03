@@ -25,13 +25,19 @@ def get(row, *keys):
             return lower[key.lower()]
     return None
 
-def table_rows(db, table):
-    try:
-        cols = [r[1] for r in db.execute(f'PRAGMA table_info("{table}")')]
-        if not cols: return []
-        return [dict(zip(cols, r)) for r in db.execute(f'SELECT * FROM "{table}"')]
-    except sqlite3.Error:
+def table_columns(db, table):
+    return [r[1] for r in db.execute(f'PRAGMA table_info("{table}")')]
+
+def query_one(db, table, columns, value):
+    if "EGID" not in columns or value in (None, ""):
+        return {}
+    row = db.execute(f'SELECT * FROM "{table}" WHERE EGID=? LIMIT 1', (value,)).fetchone()
+    return dict(zip(columns, row)) if row else {}
+
+def query_many(db, table, columns, key, value):
+    if key not in columns or value in (None, ""):
         return []
+    return (dict(zip(columns, row)) for row in db.execute(f'SELECT * FROM "{table}" WHERE "{key}"=?', (value,)))
 
 def identify_locality(record):
     # Search all text attributes, since the official GeoJSON export uses
@@ -98,19 +104,19 @@ def main():
                 for dbpath in dest.rglob("*.sqlite"):
                     db = sqlite3.connect(f"file:{dbpath}?mode=ro", uri=True)
                     try:
-                        buildings = table_rows(db,"building")
-                        entrances = table_rows(db,"entrance")
-                        dwellings = table_rows(db,"dwelling")
-                        by_egid = {}
-                        for b in buildings: by_egid[str(get(b,"EGID") or "")] = b
-                        by_dw = {}
-                        for d in dwellings: by_dw.setdefault(str(get(d,"EGID") or ""),[]).append(d)
-                        for e in entrances:
+                        building_cols = table_columns(db,"building")
+                        entrance_cols = table_columns(db,"entrance")
+                        dwelling_cols = table_columns(db,"dwelling")
+                        if not entrance_cols:
+                            raise RuntimeError("SQLite export has no entrance table or expected schema")
+                        for raw in db.execute('SELECT * FROM "entrance"'):
+                            e = dict(zip(entrance_cols, raw))
                             egid = str(get(e,"EGID") or "")
-                            row = {**e, **by_egid.get(egid,{})}
-                            lid = identify_locality(row)
-                            if not lid: continue
-                            linked = by_dw.get(egid) or [None]
+                            lid = identify_locality(e)
+                            if not lid:
+                                continue
+                            row = {**e, **query_one(db,"building",building_cols,egid)}
+                            linked = list(query_many(db,"dwelling",dwelling_cols,"EGID",egid)) or [None]
                             for d in linked:
                                 rec = {
                                   "recordType":"official_gwr_public_register",
@@ -122,7 +128,8 @@ def main():
                                   "source":{"publisher":"Swiss Federal Statistical Office (BFS)","dataset":"Federal Register of Buildings and Dwellings (GWR), public access level A","sourceUrl":SOURCE_URL,"archive":zp.name,"sha256":hashlib.sha256(zp.read_bytes()).hexdigest()},
                                   "evidenceStatus":"official_public_register_record"
                                 }
-                                out[lid].append(rec); stats["register_records"] += 1
+                                out[lid].append(rec)
+                                stats["register_records"] += 1
                         # GeoJSON is handled below using streaming text parsing only if small enough.
                     finally: db.close()
                 # Import GeoJSON feature properties; keep locality-scoped source facts.
