@@ -31,3 +31,8 @@ Earlier source-first crawler experiments and benchmark reports are not equivalen
 
 ## 5. Authority
 Old implementation notes and owner decisions remain historical evidence only where they conflict with the current mission. Do not copy their prompts into active workflows. The binding method is `docs/IMMOGR_MISSION_AND_METHOD.md`.
+
+
+## 4. Catalogue contact addresses are not property addresses
+
+Historical accommodation directories frequently print the host/proprietor name and a separately labelled postal/contact address. Extract the name and contact address into a role record even when the address is outside the selected locality. Preserve published telephone/email contacts as contact points. Do not silently assign an off-locality host postal address to the rental unit's physical address. If the directory explicitly states that its contact address is null or unavailable, retain it as unknown rather than fabricating one. Parser changes must bump the parser version to reprocess previously checkpointed archive text.

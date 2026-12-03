@@ -382,6 +382,18 @@ test('catalogue parser extracts only locality-linked address and public contacts
  assert.ok(candidates[0].contacts.every(contact=>contact.directness==='historical_public_listing'));
 });
 
+test('historical catalogue parser preserves named contact and off-locality postal address separately from property address',()=>{
+ const locality=ARCHIVE_LOCALITIES[0];
+ const doc={documentId:'historic-contact-2015',sourceId:'historic-contact-2015',localityId:locality.id,sourceFamily:'historical_accommodation_catalogues',title:locality.canonicalName+'_Unterkunftsverzeichnis_2015',url:'https://example.org/catalogue.pdf',publishedAt:'2015-01-01',retrievedAt:'2026-12-03T00:00:00.000Z'};
+ const text='1. Ferienwohnung Bergblick — Max Muster; map E5; contact address Bahnhofstrasse 2, 7000 Chur; telephone +41 81 250 12 34; type apartment; rooms 3; area 70 m²; locality '+locality.canonicalName;
+ const candidates=extractArchivedRentalCandidates(doc,{id:locality.id,name:locality.canonicalName},text,'2026-12-03T00:00:00.000Z');
+ assert.equal(candidates.length,1);
+ assert.equal(candidates[0].address,null,'an off-locality contact address must not be misrepresented as the property address');
+ assert.ok(candidates[0].roles.some(role=>role.name==='Max Muster'&&role.contactAddress==='Bahnhofstrasse 2, 7000 Chur'));
+ assert.ok(candidates[0].contacts.some(contact=>contact.type==='phone'&&contact.value==='+41 81 250 12 34'));
+ assert.ok(candidates[0].evidence[0].quote.includes('contact address Bahnhofstrasse 2, 7000 Chur'));
+});
+
 test('catalogue parser does not borrow a following hotel address or contact',()=>{
  const locality=ARCHIVE_LOCALITIES.find(item=>item.id==='chur');
  const doc={documentId:'chur-guide-2023',sourceId:'chur-guide-2023',localityId:'chur',sourceFamily:'current_tourism_catalogues',title:'Chur_Summer_Guide_2023',url:'https://example.org/chur-guide.pdf',publishedAt:'2023-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};

@@ -1,3 +1,16 @@
+## 2026-12-03 — P132.42 — retain historical catalogue host contacts and postal addresses
+
+### Change record
+
+Historical directory entries with a named host and a separately labelled contact address now retain those details on the contact-role record. Off-locality postal addresses are no longer lost or confused with the physical address of the rental property.
+
+### Technical record
+
+- **Parser:** Extract named catalogue contacts, labelled postal/contact addresses, and published phone/email points; merge role/contact evidence into existing cards without overwriting property addresses.
+- **Reprocessing:** Bump `PROPERTY_EXTRACTION_PARSER_VERSION` to 23 so already archived documents are reconsidered once.
+- **Regression:** Cover an off-locality host address, phone number, and the rule that this address must not be assigned as the property's location.
+- **Verification:** CI, archive backfill and Render deployment pending.
+
 ## 2026-12-03 — P132.41 — five-locality sequential archive collection and direct locality dropdown
 
 ### Change record
