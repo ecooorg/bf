@@ -16484,11 +16484,17 @@
       "title": "Internet Archive record for Says: Mystery Serpent",
       "url": "https://archive.org/details/MysterySerpent_201501",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-4c45cc8688e4660d",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T09:59:52.592Z",
+      "finalUrl": "https://archive.org/details/MysterySerpent_201501",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T09:59:52.592Z"
     },
     {
       "recordId": "src-1bbd747d20eabf1f",
@@ -17037,7 +17043,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T09:59:48.306Z",
+  "lastCollectionAt": "2026-12-03T09:59:52.592Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
