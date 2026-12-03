@@ -1654,7 +1654,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Flims
 - **Property address:** Via La Quadra 6, 7017 Flims Dorf
 - **Property type:** apartment
-- **Characteristics:** apartment
+- **Characteristics:** apartment · Building area: 281 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2740970.829, 1188826.68
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
@@ -1718,7 +1718,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Flims
 - **Property address:** Via las Pleuncas 7, 7017 Flims Dorf
 - **Property type:** apartment
-- **Characteristics:** apartment
+- **Characteristics:** apartment · Building year: 1966 · Building area: 149 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2741578.079, 1188945.996
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
@@ -1734,7 +1734,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Flims
 - **Property address:** Via Prau Curtgin 1, 7017 Flims Dorf
 - **Property type:** apartment
-- **Characteristics:** apartment
+- **Characteristics:** apartment · Building area: 78 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2740775.327, 1188672.42
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1750,7 +1750,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Flims
 - **Property address:** Via Davos 14, 7017 Flims Dorf
 - **Property type:** apartment
-- **Characteristics:** apartment
+- **Characteristics:** apartment · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2740659.966, 1188937.508
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
@@ -2548,17 +2548,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Alp Resort Ski In/Ski Out
 - **Locality:** Laax
-- **Property address:** Not recorded
+- **Property address:** Cuolm Liung 30, 7032 Laax Murschetg
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:11.530Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:16:45Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/); [Alp Resort Ski In/Ski Out — public contact details](https://www.graubuenden.ch/en/lodging/alp-resort-ski-inski-out)
 
 ---
 
@@ -2596,17 +2596,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Baumann Laax Riva
 - **Locality:** Laax
-- **Property address:** Not recorded
+- **Property address:** Via Principala 67, 7031 Laax GR
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:11.530Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:16:45Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/); [Baumann Laax Riva — public contact details](https://chalet.myswitzerland.com/apartamento/laax/baumann-laax-riva-26a84a92df154bf1a8213dd0bcae8a09/)
 
 ---
 
@@ -2628,17 +2628,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## BlackSummit Wohnungen
 - **Locality:** Laax
-- **Property address:** Not recorded
+- **Property address:** Via Cons 2-6, 7031 Laax
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:11.530Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:16:45Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/); [BlackSummit Wohnungen — public contact details](https://chalet.myswitzerland.com/mieszkania/laax/blacksummit-wohnungen-0750910f2d5c4d2892abf74c63d1edbc/)
 
 ---
 
@@ -2676,33 +2676,33 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Casa Ual / Capaul
 - **Locality:** Laax
-- **Property address:** Not recorded
+- **Property address:** Via Fraissen 2a, 7031 Laax Dorf
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:11.530Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:16:45Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/); [Casa Ual / Capaul — public contact details](https://chalet.myswitzerland.com/ferienwohnung/laax/casa-ual-capaul-11582ab97fbc497bb967f2a35303ac42/)
 
 ---
 
 ## Casa Zappaterra
 - **Locality:** Laax
-- **Property address:** Darschalè 11, Laax
+- **Property address:** Via Maghers 13, 7032 Laax Murschetg
 - **Property type:** apartment
 - **Characteristics:** apartment · Building year: 1986 · Building area: 103 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2738844.725, 1186042.168
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
 - **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T07:57:11.530Z
+- **Last checked:** 2026-12-03T16:16:45Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/); [Casa Zappaterra — public contact details](https://chalet.myswitzerland.com/ferienwohnung/laax/casa-zappaterra-e3654b1f2a0d47a8b7359a812ca6eee6/)
 
 ---
 
@@ -2788,17 +2788,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Curnera I/6
 - **Locality:** Laax
-- **Property address:** Not recorded
+- **Property address:** Via Prada 15, 7032 Laax Murschetg
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:11.530Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:16:45Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/); [Curnera I/6 — public contact details](https://chalet.myswitzerland.com/ferienwohnung/laax/curnera-i6-8f7fd6ecc98b465b99c50eefc2fae80d/)
 
 ---
 
@@ -2884,17 +2884,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Peaks Place
 - **Locality:** Laax
-- **Property address:** Not recorded
+- **Property address:** Via Uletsch 1, 7031 Laax
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 927 14 14: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reception@peaks-place.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:11.530Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:16:45Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/); [Peaks Place — public contact details](https://www.peaks-place.com/kontakt/)
 
 ---
 
@@ -2916,17 +2916,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Signinablick
 - **Locality:** Laax
-- **Property address:** Not recorded
+- **Property address:** Via Val 10a, 7031 Laax Dorf
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:11.530Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:16:45Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/); [Signinablick — public contact details](https://www.graubuenden.ch/en/lodging/signinablick)
 
 ---
 
@@ -3174,7 +3174,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Lenzerheide
 - **Property address:** Voa Davos Lai 1, 7078 Lenzerheide
 - **Property type:** apartment
-- **Characteristics:** apartment
+- **Characteristics:** apartment · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 81 356 29 92: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: ferien@bosshard-fewo.ch: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
@@ -3670,7 +3670,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Lenzerheide
 - **Property address:** Voa Davos Lai 15, 7078 Lenzerheide
 - **Property type:** apartment
-- **Characteristics:** apartment
+- **Characteristics:** apartment · Building floors: 5 · Building category: Gebäude mit teilweiser Wohnnutzung
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 81 385 01 01: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: info@tgesalaroiva.ch: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
