@@ -2598,7 +2598,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Laax
 - **Property address:** Via Principala 67, 7031 Laax GR
 - **Property type:** apartment
-- **Characteristics:** apartment
+- **Characteristics:** apartment · Building area: 832 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2738856.986, 1185533.977
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
@@ -2630,7 +2630,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Laax
 - **Property address:** Via Cons 2-6, 7031 Laax
 - **Property type:** apartment
-- **Characteristics:** apartment
+- **Characteristics:** apartment · Building area: 383 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2739268.967, 1186272.352
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
@@ -2644,17 +2644,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Casa Migiur
 - **Locality:** Laax
-- **Property address:** Not recorded
+- **Property address:** Via Radiras 6, 7031 Laax Dorf
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:11.530Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:18:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/); [Casa Migiur — public contact details](https://chalet.myswitzerland.com/ferienwohnung/laax/casa-migiur-bd8c13fec17e4295be2669a36974e108/)
 
 ---
 
@@ -2678,7 +2678,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Laax
 - **Property address:** Via Fraissen 2a, 7031 Laax Dorf
 - **Property type:** apartment
-- **Characteristics:** apartment
+- **Characteristics:** apartment · Building area: 177 m² (not dwelling area) · Building floors: 2 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2738600.622, 1185874.8
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
@@ -2790,7 +2790,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Laax
 - **Property address:** Via Prada 15, 7032 Laax Murschetg
 - **Property type:** apartment
-- **Characteristics:** apartment
+- **Characteristics:** apartment · Building area: 1303 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude ohne Wohnnutzung · Building class: Andere Gebäude für die kollektive Unterkunft · LV95 entrance coordinates: 2739366.43, 1186939.312
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
@@ -2886,7 +2886,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Laax
 - **Property address:** Via Uletsch 1, 7031 Laax
 - **Property type:** apartment
-- **Characteristics:** apartment
+- **Characteristics:** apartment · Building year: 2016 · Building area: 1528 m² (not dwelling area) · Building floors: 1 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Hotelgebäude · LV95 entrance coordinates: 2739569.02, 1186696.934
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 81 927 14 14: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reception@peaks-place.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
@@ -3172,7 +3172,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## A301
 - **Locality:** Lenzerheide
-- **Property address:** Voa Davos Lai 1, 7078 Lenzerheide
+- **Property address:** Seestrasse 1, 7078 Lenzerheide
 - **Property type:** apartment
 - **Characteristics:** apartment · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
@@ -3180,25 +3180,25 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** phone: +41 81 356 29 92: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: ferien@bosshard-fewo.ch: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
 - **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T16:14:49Z
+- **Last checked:** 2026-12-03T16:18:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/); [A301 — public contact details](https://www.graubuenden.ch/de/beherbergung/a301)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/); [A301 — public contact details](https://www.graubuenden.ch/de/beherbergung/a301); [A301 — public contact details](https://www.bestzeitferienwohnungen.ch/unterkuenfte/59/a302)
 
 ---
 
 ## A302
 - **Locality:** Lenzerheide
-- **Property address:** Not recorded
+- **Property address:** Seestrasse 1, 7078 Lenzerheide
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 356 29 92: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: ferien@bosshard-fewo.ch: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:21:50.406Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:18:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/); [A302 — public contact details](https://www.bestzeitferienwohnungen.ch/unterkuenfte/59/a302)
 
 ---
 
