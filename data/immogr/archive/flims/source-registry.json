@@ -191,6 +191,18 @@
       "lastCheckedAt": "2026-12-03T11:53:47.806Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c7b037cb320bd2c1",
+      "localityId": "flims",
+      "name": "Lugano",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/lugano",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:53:53.384Z",
+      "lastCheckedAt": "2026-12-03T11:53:53.384Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

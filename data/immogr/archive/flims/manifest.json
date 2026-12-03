@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-03T11:53:47.806Z",
+  "updatedAt": "2026-12-03T11:53:53.384Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -233,13 +233,13 @@
       "label": "rental_portals",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 11,
-      "documentCount": 11
+      "sourceCount": 12,
+      "documentCount": 12
     }
   ],
   "totals": {
-    "sources": 16,
-    "documents": 16,
+    "sources": 17,
+    "documents": 17,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 36
