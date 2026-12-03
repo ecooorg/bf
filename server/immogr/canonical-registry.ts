@@ -404,7 +404,13 @@ async function enrichArchivedPropertyContacts(properties: CanonicalProperty[], r
         while (matchedContexts < 5) {
           const at = fullText.toLocaleLowerCase('de-CH').indexOf(anchor.toLocaleLowerCase('de-CH'), pos);
           if (at < 0) break;
-          const context = fullText.slice(Math.max(0, at - 300), Math.min(fullText.length, at + anchor.length + 500));
+          const lineStart = fullText.lastIndexOf('\n', Math.max(0, at - 1)) + 1;
+          const previousLineStart = lineStart > 0 ? fullText.lastIndexOf('\n', Math.max(0, lineStart - 2)) + 1 : 0;
+          const previousLine = fullText.slice(previousLineStart, lineStart).trim();
+          const labelledPrefix = /telefon|tel\.?|phone|e-?mail|email|kontakt|ansprechpartner|hausverwaltung|verwaltung|agentur/i.test(previousLine)
+            ? previousLine + '\n' : '';
+          const following = fullText.slice(at + anchor.length, at + anchor.length + 700).split(/\r?\n/).slice(0, 5).join('\n');
+          const context = labelledPrefix + fullText.slice(lineStart, at + anchor.length) + following;
           const phones = [...new Set(context.match(phonePattern) || [])];
           const emails = [...new Set(context.match(emailPattern) || [])];
           if (phones.length || emails.length) {
