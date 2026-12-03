@@ -22,6 +22,7 @@ for (const [localityId, locality] of localities) {
       unitType: property.unitType,
       rooms: property.rooms,
       areaSqm: property.areaSqm,
+      bedsText: property.bedsText || null,
       priceText: property.priceText || null,
       excerpt: property.description,
       status: property.status,
