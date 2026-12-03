@@ -1,4 +1,4 @@
-// Scheduled and rollout-triggered worker; persistence stays on GitHub main.
+// Scheduled and rollout-triggered worker; processes all 45 localities in one bounded archive commit.
 import { runArchivePropertyProcessingCycle } from '../server/immogr/archive-collector.ts';
 
 const result = await runArchivePropertyProcessingCycle();
