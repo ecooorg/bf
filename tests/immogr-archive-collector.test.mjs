@@ -412,7 +412,7 @@ test('contact coverage audit flags source contact details omitted from a card',a
 test('contact coverage audit ignores contacts outside the matching listing context',async()=>{
  const {auditPropertyContactCoverage}=await import('../scripts/immogr-contact-audit.mjs');
  const property={propertyId:'p2',displayName:'Ferienwohnung Bergblick',roles:[],contacts:[],evidence:[{documentId:'d2',entry:'Ferienwohnung Bergblick'}]};
- const documents=[{documentId:'d2',extractedText:'Ferienwohnung Bergblick — schöne Wohnung.\\nFooter contact: info@example.org +41 81 250 12 34'}];
+ const documents=[{documentId:'d2',extractedText:'Ferienwohnung Bergblick — schöne Wohnung.\nFooter contact: info@example.org +41 81 250 12 34'}];
  assert.deepEqual(auditPropertyContactCoverage('trimmis',[property],documents),[]);
 });
 test('catalogue parser does not borrow a following hotel address or contact',()=>{
