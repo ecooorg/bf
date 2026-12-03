@@ -605,23 +605,23 @@ export function parsePublicPropertySearchResults(html:string,queryUrl:string,loc
   return leads;
 }
 export function parseSwissNewspaperSearchResults(html:string,queryUrl:string,localityId:string,knownUrls:string[]=[]):Lead[] {
- const normalize=(value:string)=>{try{const u=new URL(value);u.hostname=u.hostname.replace(/^www\\./,'');u.hash='';u.searchParams.sort();return u.toString();}catch{return value;}};
+ const normalize=(value:string)=>{try{const u=new URL(value);u.hostname=u.hostname.replace(/^www\./,'');u.hash='';u.searchParams.sort();return u.toString();}catch{return value;}};
  const seen=new Set(knownUrls.map(value=>normalize(value)));
  const leads:Lead[]=[];
  const candidates:Array<{href:string;label:string}>=[];
  // Search providers can return either HTML anchors or RSS item/link records.
- const anchor=/<a\\b([^>]*)>([\\s\\S]*?)<\\/a>/gi;let match:RegExpExecArray|null;
+ const anchor=/<a\b([^>]*)>([\s\S]*?)<\/a>/gi;let match:RegExpExecArray|null;
  while((match=anchor.exec(String(html||'')))!==null){
   const attrs=String(match[1]||'');
-  const href=attrs.match(/\\bhref\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))/i);
+  const href=attrs.match(/\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i);
   const rawHref=href?.[1]??href?.[2]??href?.[3];if(!rawHref)continue;
   candidates.push({href:rawHref,label:String(match[2]||'').replace(/<[^>]*>/g,' ')});
  }
- const items=[...String(html||'').matchAll(/<item\\b[^>]*>([\\s\\S]*?)<\\/item>/gi)];
+ const items=[...String(html||'').matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/gi)];
  for(const item of items){
   const body=String(item[1]||'');
-  const title=body.match(/<title(?:\\s[^>]*)?>([\\s\\S]*?)<\\/title>/i)?.[1]||'';
-  const href=body.match(/<link(?:\\s[^>]*)?>([\\s\\S]*?)<\\/link>/i)?.[1]||'';
+  const title=body.match(/<title(?:\s[^>]*)?>([\s\S]*?)<\/title>/i)?.[1]||'';
+  const href=body.match(/<link(?:\s[^>]*)?>([\s\S]*?)<\/link>/i)?.[1]||'';
   if(href)candidates.push({href:href.trim(),label:title});
  }
  for(const candidate of candidates){
@@ -630,11 +630,11 @@ export function parseSwissNewspaperSearchResults(html:string,queryUrl:string,loc
   if(!['www.e-newspaperarchives.ch','e-newspaperarchives.ch'].includes(target.hostname.toLowerCase()))continue;
   if(target.searchParams.get('a')!=='d'||!target.searchParams.get('d'))continue;
   const documentId=target.searchParams.get('d')||'';
-  if(!/^[A-Za-z0-9_-]+(?:\\.[A-Za-z0-9_-]+)+$/.test(documentId))continue;
+  if(!/^[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)+$/.test(documentId))continue;
   target.searchParams.sort();
   const url=target.toString();
   if(seen.has(normalize(url))||isArchiveSearchListingUrl(url))continue;
-  const label=decodePublicPropertySearchText(String(candidate.label||'')).replace(/\\s+/g,' ').trim();
+  const label=decodePublicPropertySearchText(String(candidate.label||'')).replace(/\s+/g,' ').trim();
   if(!label||/über die sammlung|about this collection|search results|alle ausgaben|all issues/i.test(label))continue;
   const title='Newspaper article for '+localityId+': '+label;
   leads.push({recordId:stableArchiveId(localityId+'|'+url),locality:localityId,family:'historical_newspapers_and_classifieds',
