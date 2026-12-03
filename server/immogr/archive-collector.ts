@@ -658,7 +658,7 @@ const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
 ]);
 export function isPropertyExtractionSourceFamily(family:string):boolean { return PROPERTY_EXTRACTION_SOURCE_FAMILIES.has(String(family||'')); }
 // Bump to reprocess already-captured text from newly eligible historic source families.
-const PROPERTY_EXTRACTION_PARSER_VERSION = 8;
+const PROPERTY_EXTRACTION_PARSER_VERSION = 9;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
   if(!localities.length)return [];
@@ -904,6 +904,7 @@ async function runArchivePropertyProcessingCycleUnlocked(requestedLocalityId?:st
       extractionStateChanged=true;
       console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'document_extraction_completed',runId,localityId:locality.id,documentId:doc.documentId||null,sourceId:doc.sourceId||null,sourceFamily:doc.sourceFamily||'unknown',title:String(doc.title||'').slice(0,180),textChars:text.length,pageCount:Number(doc.pageCount||0),candidateCount:documentCandidates.length,extractionMethod:'scheduled_archive_catalogue_parser'}));
       for(const candidate of documentCandidates){
+        if(!isValidCurrentTourismPropertyRecord(candidate,locality.id))continue;
         extracted++;
         console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'property_card_candidate_formed',runId,localityId:locality.id,propertyId:candidate.propertyId,title:String(candidate.displayName||'').slice(0,180),unitType:candidate.unitType,evidenceCount:(candidate.evidence||[]).length,rentalEpisodeCount:(candidate.rentalEpisodes||[]).length,publicContactCount:(candidate.contacts||[]).length,hasAddress:Boolean(candidate.address),status:candidate.status}));
         const values=[...byId.values()];
@@ -1107,7 +1108,32 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
     const treeItems:any[]=[];
     for(const [path,content] of Object.entries(additions)){if(content===null){treeItems.push({path,mode:'100644',type:'blob',sha:null});continue;}if(typeof content==='string'){treeItems.push({path,mode:'100644',type:'blob',content});continue;}const created=await apiRequest('/git/blobs','POST',{content:content.base64,encoding:'base64'});treeItems.push({path,mode:'100644',type:'blob',sha:created.sha});}
     const baseTree=await getBaseTreeSha(parentSha);
-    const newTree=await apiRequest('/git/trees','POST',{base_tree:baseTree,tree:treeItems});
+    let newTree:any;
+    try{newTree=await apiRequest('/git/trees','POST',{base_tree:baseTree,tree:treeItems});}
+    catch(error){
+      const message=String((error as Error)?.message||error);
+      if(attempt>=3||!message.includes('GITHUB_POST_422'))throw error;
+      const latestRef=await apiRequest('/git/ref/heads/main');parentSha=String(latestRef.object.sha);
+      const latestCommit=await apiRequest('/git/commits/'+parentSha);
+      const latestTree=await apiRequest('/git/trees/'+latestCommit.tree.sha+'?recursive=1');
+      if(latestTree.truncated)throw new Error('GITHUB_TREE_TRUNCATED_DURING_TREE_RETRY');
+      entries=latestTree.tree||[];(entries as any).__refSha=parentSha;
+      const latestInventory=JSON.parse(await readExistingBlobFromTree(entries,INVENTORY_PATH)||'{}');
+      inventory=mergeInventoryAfterConflict(latestInventory,inventory,leadUrl);
+      const docsPath=Object.keys(updates).find(path=>path.endsWith('/documents.jsonl'));
+      const registryPath=Object.keys(updates).find(path=>path.endsWith('/source-registry.json'));
+      const manifestPath=Object.keys(updates).find(path=>path.endsWith('/manifest.json'));
+      if(docsPath)updates[docsPath]=jsonl(parseJsonl(mergeJsonlAfterConflict(await readExistingBlobFromTree(entries,docsPath),String(updates[docsPath]||''))).filter((doc:any)=>!isArchiveJunkDocument(doc)));
+      if(registryPath){const mergedRegistry=JSON.parse(mergeRegistryAfterConflict(await readExistingBlobFromTree(entries,registryPath),String(updates[registryPath]||'')));const rows=Array.isArray(mergedRegistry)?mergedRegistry:(mergedRegistry.sources||[]);updates[registryPath]=JSON.stringify({sources:rows.filter((row:any)=>!isArchiveJunkTitle(String(row.name||'')))},null,2)+'\\n';}
+      if(manifestPath&&docsPath&&registryPath)updates[manifestPath]=mergeManifestAfterConflict(await readExistingBlobFromTree(entries,manifestPath),String(updates[manifestPath]||''),String(updates[docsPath]||''),String(updates[registryPath]||''),now);
+      for(const propertyPath of Object.keys(updates).filter(path=>path.endsWith('/properties.jsonl'))){
+        const latestProperties=parseJsonl(await readExistingBlobFromTree(entries,propertyPath)||'');
+        updates[propertyPath]=jsonl(mergeArchiveRecords(latestProperties,parseJsonl(String(updates[propertyPath]||'')),['propertyId']));
+        const propertyManifestPath=propertyPath.replace(/properties\\.jsonl$/,'manifest.json');
+        if(updates[propertyManifestPath]){const manifest=JSON.parse(String(updates[propertyManifestPath]));manifest.totals={...(manifest.totals||{}),propertyRecords:parseJsonl(String(updates[propertyPath]||'')).length};updates[propertyManifestPath]=JSON.stringify(manifest,null,2)+'\\n';}
+      }
+      continue;
+    }
     const newCommit=await apiRequest('/git/commits','POST',{message:'[skip render] [skip ci] ImmoGR archive capture '+now,tree:newTree.sha,parents:[parentSha]});
     try{
       await apiRequest('/git/refs/heads/main','PATCH',{sha:newCommit.sha,force:false});
