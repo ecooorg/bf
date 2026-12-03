@@ -181,11 +181,12 @@ export function propertyCardsArchiveMarkdownToResidentialProperties(markdown: st
     const roles = isNotRecorded(otherParties) ? [] : otherParties.split(/\s*;\s*/).map((party) => {
       const parts = party.split(/\s+[—–-]\s+/);
       const name = (parts[0] || '').trim();
-      const descriptionText = parts.slice(1).join(' — ');
+      const descriptionText = parts.slice(1,2).join(' — ');
+      const contactAddress = parts.length > 2 ? parts.slice(2).join(' — ').trim() : null;
       const role = /agency|agentur|verwaltung/i.test(descriptionText) ? 'agency'
         : /proprietor|owner|eigentümer|eigentumer|vermieter/i.test(descriptionText) ? 'historical_proprietor_label_unverified'
         : 'historical_contact_or_party_unverified';
-      return { name, role, confidence: 'unassessed', sourceUrl: contactSourceUrl || null, note: descriptionText || 'Recovered from PROPERTY_CARDS_ARCHIVE_401.md; role not independently verified.' };
+      return { name, role, confidence: 'unassessed', sourceUrl: contactSourceUrl || null, contactAddress, note: descriptionText || 'Recovered from the 401-card backup; role not independently verified.' };
     }).filter(role => role.name);
     const rentalHistory = String(fields['Rental history'] || '');
     const reviewRaw = String(fields['Research review status'] || '');
@@ -209,11 +210,11 @@ export function propertyCardsArchiveMarkdownToResidentialProperties(markdown: st
       description,
       contacts, roles, aliases: [], evidence,
       rentalEpisodes: isNotRecorded(rentalHistory) ? [] : [{
-        period: rentalHistory, status: 'historical_unverified',
+        period: rentalHistory, format: rentalHistory, status: 'historical_unverified',
         evidenceIds: evidence.map(item => item.sourceId)
       }],
       reviewStatus, reviewStatusRaw: reviewRaw,
-      status: 'recovered_from_backup_requires_review',
+      status: reviewStatus, registryStatus: 'recovered_from_backup_requires_review',
       updatedAt: lastChecked,
       buildingContext: {
         year: (characteristics.match(/Building year:\s*([^·]+)/i) || [])[1]?.trim() || null,
@@ -222,8 +223,13 @@ export function propertyCardsArchiveMarkdownToResidentialProperties(markdown: st
         category: (characteristics.match(/Building category:\s*([^·]+)/i) || [])[1]?.trim() || null,
         class: (characteristics.match(/Building class:\s*([^·]+)/i) || [])[1]?.trim() || null
       },
-      mapReference: coordMatch ? { coordinateSystem: 'LV95', easting: Number(coordMatch[1].replace(',', '.')), northing: Number(coordMatch[2].replace(',', '.')) } : null,
-      recoverySources: [{ path: 'data/PROPERTY_CARDS_ARCHIVE_401.md', sectionIndex: index + 1, title: displayName }],
+      mapReference: coordMatch ? 'LV95 entrance coordinates: ' + coordMatch[1] + ', ' + coordMatch[2] : null,
+      buildingYear: (characteristics.match(/Building year:\\s*([^·]+)/i) || [])[1]?.trim() || null,
+      buildingAreaSqm: parseMarkdownNumber((characteristics.match(/Building area:\\s*(\\d+(?:[.,]\\d+)?)/i) || [])[1]),
+      buildingFloors: (characteristics.match(/Building floors:\\s*([^·]+)/i) || [])[1]?.trim() || null,
+      buildingCategoryText: (characteristics.match(/Building category:\\s*([^·]+)/i) || [])[1]?.trim() || null,
+      buildingClassText: (characteristics.match(/Building class:\\s*([^·]+)/i) || [])[1]?.trim() || null,
+      recoverySources: [{ path: 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md', sectionIndex: index + 1, title: displayName }],
       reviewFlags: [
         ...(!address ? ['recovered_without_property_address'] : []),
         ...(reviewStatus !== 'verified' ? ['recovered_from_backup_requires_review'] : []),
@@ -309,7 +315,7 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     } catch { /* old register may already have been retired */ }
   }
   const importedLegacy = legacyCardsToResidentialProperties(legacy, localityNames);
-  let backupMarkdown = ''; try { backupMarkdown = await readFile(path.join(root, 'data/PROPERTY_CARDS_ARCHIVE_401.md'), 'utf8'); } catch {}
+  let backupMarkdown = ''; try { backupMarkdown = await readFile(path.join(root, 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md'), 'utf8'); } catch {}
   const backupRecovery = propertyCardsArchiveMarkdownToResidentialProperties(backupMarkdown, localityNames);
   const properties = canonicalizeResidentialProperties([...existingCanonical, ...staged, ...importedLegacy, ...backupRecovery.properties]);
   await mkdir(directory, { recursive: true });
@@ -324,6 +330,7 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     backupArchiveCardsRead: backupRecovery.totalCards,
     backupResidentialCardsRecovered: backupRecovery.properties.length,
     backupCardsExcludedFromResidentialRegistry: backupRecovery.excluded,
+    backupArchivePath: 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md',
     backupArchiveSha256: backupMarkdown ? createHash('sha256').update(backupMarkdown).digest('hex') : null,
     canonicalResidentialUnits: properties.length,
     excludedNonResidentialOrUnidentifiedLegacyCards: previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards ?? Math.max(0, legacy.length - importedLegacy.length),
