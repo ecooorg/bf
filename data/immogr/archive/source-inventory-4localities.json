@@ -16338,19 +16338,6 @@
       "capturedAt": "2026-12-03T11:44:03.340Z"
     },
     {
-      "recordId": "src-a4b4cc079c7f4e8d",
-      "sourceId": "src-a4b4cc079c7f4e8d",
-      "locality": "untervaz",
-      "family": "rental_portals",
-      "title": "Leukerbad",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/leukerbad",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Untervaz | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/untervaz/"
-    },
-    {
       "recordId": "src-330787b659483b7a",
       "sourceId": "src-330787b659483b7a",
       "locality": "untervaz",
@@ -17583,8 +17570,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "scharans",
-  "lastCollectionAt": "2026-12-03T12:28:01.604Z",
+  "collectionCursorLocality": "untervaz",
+  "lastCollectionAt": "2026-12-03T13:33:57.663Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
