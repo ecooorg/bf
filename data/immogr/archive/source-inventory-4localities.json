@@ -14650,11 +14650,17 @@
       "title": "Internet Archive record for Chur: BUG > Live at “Soundhund” Concerts For Experimental Music, Chur Schwitzerland",
       "url": "https://archive.org/details/bug-live-at-soundhund-concerts-for-experimental-music-chur-schwitzerland",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-795782bb3dccc392",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T06:23:04.792Z",
+      "finalUrl": "https://archive.org/details/bug-live-at-soundhund-concerts-for-experimental-music-chur-schwitzerland",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T06:23:04.792Z"
     },
     {
       "recordId": "src-2c89008e372f804e",
@@ -14708,32 +14714,6 @@
       "sourceType": "public_catalogue_record"
     },
     {
-      "recordId": "src-41b3a97bfeae45fb",
-      "locality": "domat-ems",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Domat/Ems: Domat / Ems, Felsberg, Tamins : Ortsplan mit Strassenverzeichnis [2006] 1 Plan 1:11 000 ; E 9°24'-E 9°29'/N 46°51'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 22",
-      "url": "https://swisscollections.ch/Record/991009221999705501?sid=268753276",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-5b8015c00311daa2",
-      "locality": "domat-ems",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Domat/Ems: [Ems-Chemie Holding - Domat-Ems] [Dokumentensammlung] 1962- Basel, Schweiz. Wirtschaftsarchiv , SWA Banken 1763",
-      "url": "https://swisscollections.ch/Record/991056234889705501?sid=268753276",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-d3f4b451e212addb",
       "locality": "domat-ems",
       "family": "swisscollections_bibliographic_discovery",
@@ -14772,8 +14752,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-03T06:18:44.851Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-03T06:23:04.792Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

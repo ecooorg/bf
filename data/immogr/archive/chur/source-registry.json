@@ -2567,6 +2567,18 @@
       "lastCheckedAt": "2026-12-03T06:08:26.253Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-795782bb3dccc392",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: BUG > Live at “Soundhund” Concerts For Experimental Music, Chur Schwitzerland",
+      "canonicalUrl": "https://archive.org/details/bug-live-at-soundhund-concerts-for-experimental-music-chur-schwitzerland",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T06:23:04.792Z",
+      "lastCheckedAt": "2026-12-03T06:23:04.792Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
