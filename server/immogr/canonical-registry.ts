@@ -148,7 +148,6 @@ export function propertyCardsArchiveMarkdownToResidentialProperties(markdown: st
     const rawType = String(fields['Property type'] || '').trim().toLowerCase();
     const description = String(fields.Description || '');
     const characteristics = String(fields.Characteristics || '');
-    const typeText = displayName + ' ' + characteristics + ' ' + description;
     let unitType = rawType === 'apartment' || rawType === 'house' || rawType === 'chalet' ? rawType : 'unknown';
     if (unitType === 'unknown') unitType = normalizedUnitType({ unitType, displayName, description, evidence: [{ quote: characteristics }] });
     const rawAddress = fields['Property address'] || '';
