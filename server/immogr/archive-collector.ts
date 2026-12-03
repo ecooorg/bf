@@ -413,7 +413,7 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untra
     const lead=selectNextArchiveLead(records,String(inventory.collectionCursorLocality||''),skipUrls,requestedLocalityId);
     activeLead=lead||undefined;
     if(lead&&!skipUrls.includes(lead.url))skipUrls.push(lead.url);
-    if(!lead){if(rejectedRecords||rejectedIrrelevant||manualReviewCount){const cleaned=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now:new Date().toISOString(),leadUrl:'immogr-relevance-cleanup'});return {status:'queue_cleaned',rejectedRecords,rejectedIrrelevant,manualReviewCount,commitSha:cleaned.commitSha};}return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};}
+    if(!lead){if(rejectedRecords||rejectedIrrelevant){const cleaned=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now:new Date().toISOString(),leadUrl:'immogr-relevance-cleanup'});return {status:'queue_cleaned',rejectedRecords,rejectedIrrelevant,manualReviewCount,commitSha:cleaned.commitSha};}return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES,manualReviewCount};}
     const locality=String(lead.locality);
     const now=new Date().toISOString();
     const sourceId=stableArchiveId(lead.url);
