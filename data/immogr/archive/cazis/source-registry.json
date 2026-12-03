@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-02T17:38:02.759Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-41ab1ef7e51be608",
+      "localityId": "cazis",
+      "name": "Ferienwohnungen in Cazis | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/cazis/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:56:05.979Z",
+      "lastCheckedAt": "2026-12-03T07:56:05.979Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
