@@ -719,7 +719,7 @@ const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
 ]);
 export function isPropertyExtractionSourceFamily(family:string):boolean { return PROPERTY_EXTRACTION_SOURCE_FAMILIES.has(String(family||'')); }
 // Bump to reprocess already-captured text from newly eligible historic source families.
-const PROPERTY_EXTRACTION_PARSER_VERSION = 20;
+const PROPERTY_EXTRACTION_PARSER_VERSION = 21;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
   if(!localities.length)return [];
@@ -756,17 +756,19 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       const quote=documentTitle+' — '+contextLines.join(' — ');
       if(quote.length>1800||!/(?:wohnung|zimmer|apartment|appartement|haus|chalet|ferienwohnung|ferienhaus|mietobjekt|studio|holiday rentals|ferienwohnungen)/i.test(quote))continue;
       if(!hasLocalitySignal(locality.id,quote))continue;
-      const postalMatches=[...contextLines.join(' ').matchAll(/\b\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]+/g)];
+      const postalMatches=[...contextLines.join(' ').matchAll(/\b\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß/-]+/g)];
       const localPostalMatch=postalMatches.find((match:any)=>{
         const town=String(match[0]||'');const inferred=inferLocalityFromText(town);
         return inferred?inferred===locality.id:hasLocalitySignal(locality.id,town);
       });
       if(postalMatches.length&&!localPostalMatch)continue;
       const contextText=contextLines.join(' ');
-      const street=contextText.match(/[A-ZÄÖÜ][A-Za-zÄÖÜäöüß'’.-]*(?:strasse|straße|str\.|weg|gasse|platz)\s+\d+[A-Za-z]?(?:,\s*\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]+)?/i);
+      const streetMatches=[...contextText.matchAll(/((?:Via\s+)?[A-ZÄÖÜ][A-Za-zÄÖÜäöüß'’.-]*(?:\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß'’.-]+){0,2}(?:\s+\d+[A-Za-z]?)?,\s*\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß/-]+)/gi)];
+      const street=streetMatches.find((match:any)=>! /^(?:CHF|EUR|USD|GBP)\s/i.test(String(match[0]||'')));
       const address=street?.[0]||localPostalMatch?.[0]||'';
       const room=quote.match(/\b\d+(?:[.,]\d+)?\s*(?:zimmer|rooms?)\b/i);
-      const area=quote.match(/\b\d+(?:[.,]\d+)?\s*m²\b/i);
+      const areaLine=contextLines.find((line:string)=>/(?:zimmer|wohnung|penthouse|maisonette|studio|apartment)/i.test(line)&&/\b\d+(?:[.,]\d+)?\s*m²\b/i.test(line));
+      const area=areaLine?.match(/\b\d+(?:[.,]\d+)?\s*m²\b/i)||null;
       const detailLine=[...contextLines].reverse().find((line:string)=>/^mehr erfahren über:/i.test(line));
       const detailName=detailLine?detailLine.replace(/^mehr erfahren über:\s*/i,'').trim():'';
       if(!detailName&&!street&&!(localPostalMatch&&room))continue;
@@ -868,7 +870,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
     const addressParts=detailQuote.split(/[,;—–|]/).map(value=>value.trim()).filter(Boolean);
     const localityPartIndex=addressParts.reduce((found,value,index)=>value.toLowerCase().includes(locality.name.toLowerCase())?index:found,-1);
     const addressPartPattern=/^[\p{L}][\p{L}\p{N}.'’/-]*(?:\s+[\p{L}][\p{L}\p{N}.'’/-]*){0,3}\s+\d{1,4}[A-Za-z]?$/u;
-    const isAddressPart=(value:string)=>addressPartPattern.test(value)&&! /^(?:rooms?|zimmer|beds?|betten|guests?|persons?|people|sleeping|capacity|places|plätze|contact|address|adresse|kontakt|tel|telephone|phone|fax|map|karte)\b/i.test(value);
+    const isAddressPart=(value:string)=>addressPartPattern.test(value)&&! /^(?:CHF|EUR|USD|GBP)\s|^(?:rooms?|zimmer|beds?|betten|guests?|persons?|people|sleeping|capacity|places|plätze|contact|address|adresse|kontakt|tel|telephone|phone|fax|map|karte)\b/i.test(value);
     const samePartAddress=localityPartIndex>=0&&isAddressPart(addressParts[localityPartIndex])?addressParts[localityPartIndex]:null;
     const addressBefore=localityPartIndex>=0?addressParts.slice(0,localityPartIndex).reverse().find(isAddressPart):null;
     const addressAfter=localityPartIndex>=0?addressParts.slice(localityPartIndex+1).find(isAddressPart):null;
@@ -888,8 +890,8 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       const digits=value.replace(/\D/g,'');
       if(!contacts.some(item=>(item.type==='phone'||item.type==='telephone')&&String(item.value||'').replace(/\D/g,'')===digits))contacts.push({type:'phone',value,role:contactRole,directness});
     }
-    // The mission targets independent residential units, not hotel rooms or beds.
-    if(unitType==='room')return [];
+    // The mission targets independent residential units, not hotel rooms, beds, or shared WG rooms.
+    if(unitType==='room'||/\bwg[-\s]?zimmer\b|zimmer in einer wohngemeinschaft|wg[-\s]?room/i.test(detailQuote))return [];
     const propertyId='rental-'+createHash('sha256').update([locality.id,doc.documentId||doc.url,normalizePropertyIdentity(title),map?map[1]:'',rooms?(rooms[1]||rooms[2]).replace(',','.'): '',area?(area[1]||area[2]):''].join('|')).digest('hex').slice(0,18);
     return [{propertyId,localityId:locality.id,displayName:title,unitType,address,aliases:[],
       description:'Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.',
