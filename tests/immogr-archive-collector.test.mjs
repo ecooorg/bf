@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parsePublicPropertySearchResults } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 
 test('historic newspaper and archive document families are eligible for rental-card extraction',()=>{
@@ -688,4 +688,25 @@ test('new in-memory candidates are validated as parser-generated before insertio
 test('generic mention of a holiday home is not a named property card',()=>{
  const narrative={displayName:'fachfrau aus dem Aargau mit Ferienhaus in Tschiertschen',unitType:'house',address:null,extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:'local_associations_and_directories'},evidence:[{title:'Pro Tschiertschen-Praden Mitteilungen 27/2024',url:'https://pro-tschiertschen-praden.ch/wp-content/uploads/2024/12/ProTsch_27-Web.pdf',quote:'fachfrau aus dem Aargau mit Ferienhaus in Tschiertschen — schreibt eine Kolumne zu den zukünftigen Chancen eines kleinen Ortes'}]};
  assert.equal(isValidCurrentTourismPropertyRecord(narrative,'praden'),false);
+});
+
+
+test('public property search parser keeps only locality-specific trusted rental portal pages',()=>{
+ const html=[
+  '<a class="result__a" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.home.ch%2Fde%2Fmieten%2Fwohnung%2Fin-bonaduz">Wohnung mieten: Bonaduz</a>',
+  '<a class="result__a" href="https://example.org/bonaduz-ortsplan">Ortsplan Bonaduz</a>',
+  '<a class="result__a" href="https://www.immoscout24.ch/de/wohnung/mieten/ort-igis">Wohnungen mieten in Igis</a>'
+ ].join('');
+ const leads=parsePublicPropertySearchResults(html,'https://html.duckduckgo.com/html/?q=Bonaduz','bonaduz');
+ assert.equal(leads.length,1);
+ assert.equal(leads[0].family,'rental_portals');
+ assert.equal(leads[0].locality,'bonaduz');
+ assert.equal(leads[0].url,'https://www.home.ch/de/mieten/wohnung/in-bonaduz');
+});
+test('rental portal listing text becomes a locality-scoped property candidate',()=>{
+ const doc={localityId:'bonaduz',sourceFamily:'rental_portals',title:'Wohnung mieten in Bonaduz'};
+ const text="CHF 2'400 Month 4.5 Zimmer Wohnung 72 m² Via Crusch 5, 7402 Bonaduz — frisch renovierte Wohnung zu vermieten";
+ const candidates=extractArchivedRentalCandidates(doc,{id:'bonaduz',name:'Bonaduz'},text,'2026-12-03T00:00:00.000Z');
+ assert.equal(candidates.length,1);
+ assert.equal(isValidCurrentTourismPropertyRecord({...candidates[0],extraction:{...(candidates[0].extraction||{}),method:'scheduled_archive_catalogue_parser'}},'bonaduz'),true);
 });
