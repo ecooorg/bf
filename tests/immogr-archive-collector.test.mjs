@@ -2,6 +2,24 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, buildManualDownloadQueue, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, shouldExpandArchiveChildren, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parsePublicPropertySearchResults, parseSwissNewspaperSearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
+import { IMMOGR_LOCALITIES } from '../server/immogr/localities.ts';
+import { buildAllLocalityArchiveCards } from '../server/immogr/locality-archive.ts';
+
+test('all-localities register includes saved archive cards from all 45 localities, including Chur',()=>{
+ assert.equal(IMMOGR_LOCALITIES.length,45);
+ assert.ok(IMMOGR_LOCALITIES.some(item=>item.id==='chur'));
+ assert.ok(IMMOGR_LOCALITIES.some(item=>item.id==='tschiertschen'));
+ const archives=IMMOGR_LOCALITIES.map(locality=>({
+  localityId:locality.id,localityName:locality.name,
+  properties:locality.id==='chur'?[{propertyId:'chur-property-1',localityId:'chur',displayName:'Haus am Bahnhof',unitType:'house',
+   evidence:[{sourceId:'chur-source',url:'https://example.org/chur-house'}]}]:[]
+ }));
+ const saved=[{id:'legacy-tsch',localityId:'tschiertschen',locality:'Tschiertschen',title:'Altes Walserhaus',url:'https://example.org/tsch-house',excerpt:'Saved card'}];
+ const cards=buildAllLocalityArchiveCards(archives,saved);
+ assert.equal(cards.length,2);
+ assert.deepEqual(cards.map(card=>card.localityId).sort(),['chur','tschiertschen']);
+ assert.ok(cards.every(card=>card.id.startsWith(card.localityId+':')));
+});
 
 test('Veridian result parser accepts article links without DuckDuckGo-specific classes and rejects catalogues',()=>{
  const query='https://www.e-newspaperarchives.ch/?a=q&hs=1&txf=txIN&txq=Chur';
