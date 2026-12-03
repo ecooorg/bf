@@ -855,6 +855,7 @@ test('slash localities, listing area, and WG room exclusion are handled correctl
 
 
 test('ImmoGR locality selector uses all 45 canonical names in alphabetic order',async()=>{
+ const {readFile}=await import('node:fs/promises');
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  const block=ui.match(/const LOCALITIES = \[([\s\S]*?)\] as const;/)?.[1]||'';
  const names=[...block.matchAll(/\['[^']+','([^']+)'\]/g)].map(match=>match[1]);
@@ -863,6 +864,7 @@ test('ImmoGR locality selector uses all 45 canonical names in alphabetic order',
  assert.deepEqual(names,['Araschgen','Bonaduz','Cazis','Chur','Churwalden','Domat/Ems','Domleschg','Felsberg','Fläsch','Flims','Grüsch','Haldenstein','Igis','Jenins','Laax','Landquart','Lenzerheide','Maienfeld','Maladers','Malans','Malix','Mastrils','Parpan','Passugg','Praden','Pratval','Reichenau','Rhäzüns','Rodels','Rothenbrunnen','Says','Scharans','Sils im Domleschg','St. Peter','Summaprada','Tamins','Thusis','Trimmis','Trin','Trin Digg','Trin Mulin','Tschiertschen','Untervaz','Valbella','Zizers']);
 });
 test('locality rental discovery seeds Switzerland Tourism and Flims official catalogue without search engine',async()=>{
+ const {readFile}=await import('node:fs/promises');
  const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
  assert.match(collector,/deterministic_switzerland_tourism_locality_catalogue/);
  assert.match(collector,/chalet\.myswitzerland\.com\/ferienwohnung\/'\+locality\.id/);
