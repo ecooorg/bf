@@ -152,11 +152,13 @@ export function prepareArchiveQueue(records:Lead[]):{records:Lead[];rejectedJunk
 export function buildManualDownloadQueue(records:Lead[],generatedAt=new Date().toISOString()):string {
  const manual=(records||[]).filter(row=>row.fullCaptureStatus==='manual_review').map(row=>{
   const reason=String(row.manualReviewReason||row.lastError||row.captureReason||row.failureClass||'Manual review required');
-  const manualDownloadRequired=!row.originalPath&&/PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED|EPERIODICA_FULLTEXT_OR_OCR_REQUIRED|SOURCE_HTTP_403|ACCESS_CHALLENGE|MANUAL_DOWNLOAD_REQUIRED/i.test(reason);
-  return {locality:String(row.locality||''),title:String(row.title||''),url:String(row.url||''),sourceFamily:String(row.family||''),reason,attempts:Number(row.attempts||0),lastAttemptAt:row.lastAttemptAt||null,manualDownloadRequired,originalAlreadyArchived:Boolean(row.originalPath)};
+  const manualDownloadRequired=!row.originalPath&&/PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED|EPERIODICA_FULLTEXT_OR_OCR_REQUIRED|MANUAL_DOWNLOAD_REQUIRED/i.test(reason);
+  const manualAccessCheckRequired=!row.originalPath&&/SOURCE_HTTP_403|ACCESS_CHALLENGE/i.test(reason);
+  return {locality:String(row.locality||''),title:String(row.title||''),url:String(row.url||''),sourceFamily:String(row.family||''),reason,attempts:Number(row.attempts||0),lastAttemptAt:row.lastAttemptAt||null,manualDownloadRequired,manualAccessCheckRequired,originalAlreadyArchived:Boolean(row.originalPath)};
  }).sort((a,b)=>a.locality.localeCompare(b.locality)||a.title.localeCompare(b.title));
  const candidates=manual.filter(row=>row.manualDownloadRequired);
- return JSON.stringify({schemaVersion:1,generatedAt,totalManualReview:manual.length,manualDownloadCandidates:candidates.length,manualReviewItems:manual},null,2)+'\n';
+ const accessChecks=manual.filter(row=>row.manualAccessCheckRequired);
+ return JSON.stringify({schemaVersion:1,generatedAt,totalManualReview:manual.length,manualDownloadCandidates:candidates.length,manualAccessCheckCandidates:accessChecks.length,manualReviewItems:manual},null,2)+'\n';
 }
 
 export function mayExpandArchiveQueue(records:Lead[],currentLead:Lead):boolean {
