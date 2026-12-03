@@ -727,7 +727,7 @@ test('locality archive reads current GitHub files instead of relying on stale Re
   ['properties.jsonl',JSON.stringify(property)]
  ]);
  global.fetch=async(input,init)=>{
-  assert.match(String(input),/api\\.github\\.com\\/repos\\/ecooorg\\/bf\\/contents\\/data\\/immogr\\/archive\\/chur\\//);
+  assert.match(String(input),/api\.github\.com\/repos\/ecooorg\/bf\/contents\/data\/immogr\/archive\/chur\//);
   assert.equal(init.headers.Authorization,'Bearer unit-test-token');
   const file=String(input).split('/').pop().split('?')[0];
   return new Response(files.get(file)||'',{status:200,headers:{'content-type':'application/vnd.github.raw; charset=utf-8'}});
