@@ -16164,11 +16164,17 @@
       "title": "Wohnung mieten in Zizers (7205) - 13 Angebote - RealAdvisor",
       "url": "https://realadvisor.ch/de/mieten/7205-zizers/wohnung",
       "period": "Current rental/accommodation listing result for zizers; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Zizers%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-28ab1c43dfe41716",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T08:05:13.594Z",
+      "finalUrl": "https://realadvisor.ch/de/mieten/7205-zizers/wohnung",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T08:05:13.594Z"
     },
     {
       "recordId": "src-f1786118c94c5519",
@@ -16326,8 +16332,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "haldenstein",
-  "lastCollectionAt": "2026-12-03T08:05:08.006Z",
+  "collectionCursorLocality": "zizers",
+  "lastCollectionAt": "2026-12-03T08:05:13.594Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

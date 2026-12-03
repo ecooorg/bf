@@ -107,6 +107,18 @@
       "lastCheckedAt": "2026-12-03T07:55:59.121Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-28ab1c43dfe41716",
+      "localityId": "zizers",
+      "name": "Wohnung mieten in Zizers (7205) - 13 Angebote - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7205-zizers/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T08:05:13.594Z",
+      "lastCheckedAt": "2026-12-03T08:05:13.594Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
