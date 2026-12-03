@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-03T09:13:10.390Z",
+  "updatedAt": "2026-12-03T11:51:48.250Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -242,7 +242,7 @@
     "documents": 3,
     "pages": 0,
     "entries": 0,
-    "propertyRecords": 8
+    "propertyRecords": 12
   },
   "completeness": {
     "assessedAt": null,
@@ -282,33 +282,33 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-03T09:13:10.390Z",
+    "lastProcessedAt": "2026-12-03T11:51:48.250Z",
     "documentsScanned": 3,
-    "extractedCandidates": 6,
-    "newCards": 0,
+    "extractedCandidates": 7,
+    "newCards": 4,
     "updatedCards": 0,
     "deduplicatedCards": 0,
     "removedJunkDocuments": 0,
     "manualDocuments": 0,
-    "reviewRequired": 8,
+    "reviewRequired": 12,
     "documentExtraction": {
       "doc-792b186bb1b5a1a8": {
-        "parserVersion": 24,
+        "parserVersion": 25,
         "textSha256": "83e778a5d8a646312e45666b86b84df7c910d6de87848e9eca4d1734d009ce98",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T09:13:10.390Z"
+        "processedAt": "2026-12-03T11:51:48.250Z"
       },
       "doc-954b926d7b022ac1": {
-        "parserVersion": 24,
+        "parserVersion": 25,
         "textSha256": "ae51f4233cfc6f12a721074ff425cf547333ec1407165f3c3efc2da2850bfe84",
-        "candidateCount": 7,
-        "processedAt": "2026-12-03T09:13:10.390Z"
+        "candidateCount": 8,
+        "processedAt": "2026-12-03T11:51:48.250Z"
       },
       "doc-1088d983723a306e": {
-        "parserVersion": 24,
+        "parserVersion": 25,
         "textSha256": "cdc1ee716c19a806defeb6b9952103cdff7a082f5dfde92ce39c96b8dc01da94",
         "candidateCount": 1,
-        "processedAt": "2026-12-03T09:13:10.390Z"
+        "processedAt": "2026-12-03T11:51:48.250Z"
       }
     }
   },
@@ -416,7 +416,7 @@
     "2026": {
       "sourcePeriodClaims": 0,
       "publishedDocuments": 0,
-      "propertyCandidates": 8
+      "propertyCandidates": 12
     }
   }
 }
