@@ -179,6 +179,18 @@
       "lastCheckedAt": "2026-12-03T11:57:02.768Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d68df54e00cfd183",
+      "localityId": "laax",
+      "name": "Morschach",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/morschach",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:57:08.501Z",
+      "lastCheckedAt": "2026-12-03T11:57:08.501Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
