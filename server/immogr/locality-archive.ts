@@ -151,7 +151,7 @@ async function documentText(localityId: string, document: ArchiveDocument): Prom
   if (!document.textPath) return '';
   const localityRoot = path.resolve(ARCHIVE_ROOT, safeLocality(localityId).id);
   const repositoryPrefix='data/immogr/archive/'+safeLocality(localityId).id+'/';
-  const repositoryPath=document.textPath.startsWith('data/immogr/archive/')?document.textPath:repositoryPrefix+document.textPath.replace(/^\\/+/, '');
+  const repositoryPath=document.textPath.startsWith('data/immogr/archive/')?document.textPath:repositoryPrefix+document.textPath.replace(/^\/+/, '');
   if(!repositoryPath.startsWith(repositoryPrefix))return '';
   const resolved=path.resolve(localityRoot,repositoryPath.slice(repositoryPrefix.length));
   if(!resolved.startsWith(localityRoot+path.sep))return '';
