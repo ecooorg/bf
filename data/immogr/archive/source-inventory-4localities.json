@@ -15397,11 +15397,17 @@
       "title": "Wohnung mieten in Rhäzüns (7403) - 3 Angebote - RealAdvisor",
       "url": "https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung",
       "period": "Current rental/accommodation listing result for rhazuns; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Rh%C3%A4z%C3%BCns%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-0201e4a04c298ac9",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:53:22.261Z",
+      "finalUrl": "https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:53:22.261Z"
     },
     {
       "recordId": "src-2279af66ad8a96b6",
@@ -15547,8 +15553,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin-digg",
-  "lastCollectionAt": "2026-12-03T07:53:17.987Z",
+  "collectionCursorLocality": "rhazuns",
+  "lastCollectionAt": "2026-12-03T07:53:22.261Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

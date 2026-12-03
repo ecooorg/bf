@@ -71,6 +71,18 @@
       "lastCheckedAt": "2026-12-02T21:52:41.848Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0201e4a04c298ac9",
+      "localityId": "rhazuns",
+      "name": "Wohnung mieten in Rhäzüns (7403) - 3 Angebote - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:53:22.261Z",
+      "lastCheckedAt": "2026-12-03T07:53:22.261Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
