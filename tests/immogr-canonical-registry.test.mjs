@@ -15,13 +15,13 @@ const property = (id, overrides = {}) => ({
 
 test('merges same residential unit and retains all distinct evidence and contacts',()=>{
  const rows=canonicalizeResidentialProperties([
-  property('one'),
-  property('two',{displayName:'Loft mieten Stationsstrasse 12',evidence:[{sourceId:'two',url:'https://another.test/flat',quote:'4.5 Zimmer 95 m²'}]})
+  property('one',{displayName:'4.5 Zimmer Wohnung TOP A301 Stationsstrasse 12'}),
+  property('two',{displayName:'Loft TOP A301 mieten Stationsstrasse 12',evidence:[{sourceId:'two',url:'https://another.test/flat',quote:'4.5 Zimmer 95 m²'}]})
  ]);
  assert.equal(rows.length,1);
  assert.equal(rows[0].evidence.length,2);
  assert.equal(rows[0].contacts.length,2);
- assert.equal(rows[0].aliases.includes('Loft mieten Stationsstrasse 12'),true);
+ assert.equal(rows[0].aliases.includes('Loft TOP A301 mieten Stationsstrasse 12'),true);
 });
 
 test('does not merge separate apartments at the same building address',()=>{
@@ -32,6 +32,21 @@ test('does not merge separate apartments at the same building address',()=>{
  assert.equal(rows.length,2);
 });
 
+test('does not merge separate dwellings based on agency pages, building EGID or matching floorplans',()=>{
+ const sharedContactPage='https://agency.example/impressum/';
+ const rows=canonicalizeResidentialProperties([
+  property('a',{address:'Stationsstrasse 12, 7206 Igis',displayName:'4.5 Zimmer TOP A301',officialGwr:{identity:{EGID:'123',EGAID:'456'}} ,evidence:[{url:sharedContactPage}]}),
+  property('b',{address:'Stationsstrasse 12, 7206 Igis',displayName:'4.5 Zimmer TOP A302',officialGwr:{identity:{EGID:'123',EGAID:'456'}},evidence:[{url:sharedContactPage}]})
+ ]);
+ assert.equal(rows.length,2);
+});
+test('does not merge same-address same-size apartments without a unit identifier',()=>{
+ const rows=canonicalizeResidentialProperties([
+  property('a',{displayName:'4.5 Zimmer Wohnung Stationsstrasse 12'}),
+  property('b',{displayName:'4.5 Zimmer Wohnung Stationsstrasse 12'})
+ ]);
+ assert.equal(rows.length,2);
+});
 test('filters non-residential objects',()=>{
  const rows=canonicalizeResidentialProperties([
   property('flat'),
