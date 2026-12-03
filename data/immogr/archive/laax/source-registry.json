@@ -215,6 +215,18 @@
       "lastCheckedAt": "2026-12-03T11:57:20.226Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-66820b28886b767d",
+      "localityId": "laax",
+      "name": "Ascona",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/ascona",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:57:26.294Z",
+      "lastCheckedAt": "2026-12-03T11:57:26.294Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

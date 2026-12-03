@@ -17004,10 +17004,15 @@
       "title": "Ascona",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/ascona",
       "period": "Discovered as a linked public archive/document from Ferienwohnungen in Laax | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/laax/"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/laax/",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T11:57:26.294Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/ascona/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T11:57:26.294Z"
     },
     {
       "recordId": "src-73857fa7997c28fe",
@@ -17094,11 +17099,11 @@
       "family": "rental_portals",
       "title": "Minusio",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/minusio",
-      "period": "Discovered as a linked public archive/document from Lenk i.S.",
+      "period": "Discovered as a linked public archive/document from Ascona",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/ascona"
     },
     {
       "recordId": "src-2f641838d69b5fb5",
@@ -17107,11 +17112,11 @@
       "family": "rental_portals",
       "title": "Gstaad",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/gstaad",
-      "period": "Discovered as a linked public archive/document from Lenk i.S.",
+      "period": "Discovered as a linked public archive/document from Ascona",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/ascona"
     },
     {
       "recordId": "src-7964286930eea422",
@@ -17120,11 +17125,11 @@
       "family": "rental_portals",
       "title": "Bettmeralp",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/bettmeralp",
-      "period": "Discovered as a linked public archive/document from Lenk i.S.",
+      "period": "Discovered as a linked public archive/document from Ascona",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/ascona"
     },
     {
       "recordId": "src-8e609ab1165fa2cc",
@@ -17133,11 +17138,11 @@
       "family": "rental_portals",
       "title": "Blatten-Belalp",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/blatten-belalp",
-      "period": "Discovered as a linked public archive/document from Lenk i.S.",
+      "period": "Discovered as a linked public archive/document from Ascona",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/ascona"
     },
     {
       "recordId": "src-52ed0400fc9ae34e",
@@ -17146,11 +17151,11 @@
       "family": "rental_portals",
       "title": "Celerina",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/celerina",
-      "period": "Discovered as a linked public archive/document from Lenk i.S.",
+      "period": "Discovered as a linked public archive/document from Ascona",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/ascona"
     },
     {
       "recordId": "src-f7fb98944d673505",
@@ -17159,11 +17164,11 @@
       "family": "rental_portals",
       "title": "Grächen",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/graechen",
-      "period": "Discovered as a linked public archive/document from Lenk i.S.",
+      "period": "Discovered as a linked public archive/document from Ascona",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/ascona"
     },
     {
       "recordId": "src-1ee77e575e4e843c",
@@ -17172,11 +17177,11 @@
       "family": "rental_portals",
       "title": "Montreux",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/montreux",
-      "period": "Discovered as a linked public archive/document from Lenk i.S.",
+      "period": "Discovered as a linked public archive/document from Ascona",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/ascona"
     },
     {
       "recordId": "src-33f4c7093a814407",
@@ -17185,11 +17190,11 @@
       "family": "rental_portals",
       "title": "Cham",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/cham",
-      "period": "Discovered as a linked public archive/document from Lenk i.S.",
+      "period": "Discovered as a linked public archive/document from Ascona",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/ascona"
     },
     {
       "recordId": "src-4708c5dde9446b39",
@@ -17198,11 +17203,11 @@
       "family": "rental_portals",
       "title": "Aletsch Arena",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/aletsch-arena",
-      "period": "Discovered as a linked public archive/document from Lenk i.S.",
+      "period": "Discovered as a linked public archive/document from Ascona",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/ascona"
     },
     {
       "recordId": "src-6309eccf75e12ab0",
@@ -17211,11 +17216,11 @@
       "family": "rental_portals",
       "title": "Jungfrau Region",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/jungfrau-region",
-      "period": "Discovered as a linked public archive/document from Lenk i.S.",
+      "period": "Discovered as a linked public archive/document from Ascona",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/ascona"
     },
     {
       "recordId": "src-e6bebaccc8e48fa9",
@@ -17224,11 +17229,11 @@
       "family": "rental_portals",
       "title": "Engadin",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/engadin",
-      "period": "Discovered as a linked public archive/document from Lenk i.S.",
+      "period": "Discovered as a linked public archive/document from Ascona",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/ascona"
     },
     {
       "recordId": "src-b4ca634c9b2ee53c",
@@ -17237,11 +17242,11 @@
       "family": "rental_portals",
       "title": "Toggenburg",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/toggenburg",
-      "period": "Discovered as a linked public archive/document from Lenk i.S.",
+      "period": "Discovered as a linked public archive/document from Ascona",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/ascona"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -17270,7 +17275,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "laax",
-  "lastCollectionAt": "2026-12-03T11:57:20.226Z",
+  "lastCollectionAt": "2026-12-03T11:57:26.294Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
