@@ -16497,19 +16497,6 @@
       "capturedAt": "2026-12-03T09:59:52.592Z"
     },
     {
-      "recordId": "src-6ae43ee553a352e7",
-      "sourceId": "src-6ae43ee553a352e7",
-      "locality": "igis",
-      "family": "rental_portals",
-      "title": "Urnäsch",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/urnaesch",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Igis | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/igis/"
-    },
-    {
       "recordId": "src-330787b659483b7a",
       "sourceId": "src-330787b659483b7a",
       "locality": "igis",
@@ -16783,7 +16770,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "igis",
-  "lastCollectionAt": "2026-12-03T10:02:13.441Z",
+  "lastCollectionAt": "2026-12-03T10:02:19.112Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
