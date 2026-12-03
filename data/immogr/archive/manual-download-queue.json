@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T10:52:08.125Z",
-  "totalManualReview": 95,
+  "generatedAt": "2026-12-03T10:52:13.717Z",
+  "totalManualReview": 96,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 43,
-  "manualActionRequiredCandidates": 3,
+  "manualActionRequiredCandidates": 4,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -563,6 +563,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "domleschg",
+      "title": "Ferienwohnung im Domleschg | Graubünden Tourism",
+      "url": "https://www.graubuenden.ch/en/lodging/ferienwohnung-domleschg",
+      "sourceFamily": "rental_portals",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T10:52:13.717Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {

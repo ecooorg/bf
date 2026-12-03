@@ -16678,11 +16678,16 @@
       "title": "Ferienwohnung im Domleschg | Graubünden Tourism",
       "url": "https://www.graubuenden.ch/en/lodging/ferienwohnung-domleschg",
       "period": "Current rental/accommodation listing result for domleschg; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Domleschg%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T10:52:13.717Z",
+      "lastError": "SOURCE_HTTP_404",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-494f43c60f0f0537",
@@ -16736,8 +16741,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T10:35:14.463Z",
+  "collectionCursorLocality": "domleschg",
+  "lastCollectionAt": "2026-12-03T10:52:13.717Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
