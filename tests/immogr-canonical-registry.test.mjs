@@ -35,16 +35,19 @@ test('does not merge separate apartments at the same building address',()=>{
 test('filters non-residential objects',()=>{
  const rows=canonicalizeResidentialProperties([
   property('flat'),
+  property('inferred',{unitType:'unknown',displayName:'Wohnung Bahnhofstrasse 2',address:'Bahnhofstrasse 2, 7206 Igis'}),
   property('lift',{displayName:'Liftzugang zum Studio',unitType:'other',address:null,rooms:null,areaSqm:392}),
   property('hotel',{displayName:'Hotelzimmer mit Balkon',unitType:'other',address:null})
  ]);
- assert.deepEqual(rows.map(x=>x.propertyId),['flat']);
+ assert.deepEqual(rows.map(x=>x.propertyId),['flat','inferred']);
+ assert.equal(rows.find(x=>x.propertyId==='inferred').unitType,'apartment');
 });
 
 test('imports legacy cards only when a residential unit is identifiable and extracts public contacts',()=>{
  const rows=legacyCardsToResidentialProperties([
   {title:'Ferienwohnung Caluori',url:'https://tourism.test/flat',localityId:'tschiertschen',locality:'Tschiertschen',excerpt:'Kontakt info@example.test +41 81 252 18 18'},
-  {title:'Hotelzimmer Deluxe',url:'https://tourism.test/hotel',localityId:'tschiertschen',excerpt:'Hotel room'}
+  {title:'Hotelzimmer Deluxe',url:'https://tourism.test/hotel',localityId:'tschiertschen',excerpt:'Hotel room'},
+  {title:'Tschiertschen Unterkunft privat at DuckDuckGo',url:'https://html.duckduckgo.com/html/?q=tschiertschen',localityId:'tschiertschen',excerpt:'Unterkunft privat'}
  ],new Map([['tschiertschen','Tschiertschen']]));
  assert.equal(rows.length,1);
  assert.equal(rows[0].contacts.length,2);
