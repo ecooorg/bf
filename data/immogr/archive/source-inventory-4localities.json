@@ -14731,6 +14731,45 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-628642afc6bf6635",
+      "locality": "felsberg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Felsberg: Totentafel",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1995/37/185",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-8e7f75646f61c5b5",
+      "locality": "felsberg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Felsberg: /view/bjb-002/1995/37/186",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1995/37/186",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-20995c8ac038bd69",
+      "locality": "felsberg",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Felsberg: /view/bjb-002/1995/37/187",
+      "url": "https://www.e-periodica.ch/view/bjb-002/1995/37/187",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Felsberg%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14939,26 +14978,26 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T21:25:10.395Z",
-      "leadsAdded": 24,
+      "lastProbedAt": "2026-12-03T06:46:41.239Z",
+      "leadsAdded": 27,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_local_matches"
       },
       "lastErrorProviders": [
         [
-          "openalex",
-          "http_429"
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:42:14.534Z"
@@ -16368,7 +16407,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "domat-ems",
-  "lastDiscoveryAt": "2026-12-03T06:22:58.141Z",
+  "discoveryCursorLocality": "felsberg",
+  "lastDiscoveryAt": "2026-12-03T06:46:41.239Z",
   "propertyProcessingCursorLocality": "malans"
 }
