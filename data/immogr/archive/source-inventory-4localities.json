@@ -15778,11 +15778,17 @@
       "title": "Ferienwohnungen in Maienfeld | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/maienfeld/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "sourceId": "src-d717cbd0b65b1eec",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:57:27.446Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/maienfeld/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:57:27.446Z"
     },
     {
       "recordId": "src-d861a8fa3d92f039",
@@ -16112,8 +16118,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "laax",
-  "lastCollectionAt": "2026-12-03T07:57:11.530Z",
+  "collectionCursorLocality": "maienfeld",
+  "lastCollectionAt": "2026-12-03T07:57:27.446Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

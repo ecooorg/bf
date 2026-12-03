@@ -83,6 +83,18 @@
       "lastCheckedAt": "2026-12-02T20:22:37.812Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d717cbd0b65b1eec",
+      "localityId": "maienfeld",
+      "name": "Ferienwohnungen in Maienfeld | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/maienfeld/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:57:27.446Z",
+      "lastCheckedAt": "2026-12-03T07:57:27.446Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
