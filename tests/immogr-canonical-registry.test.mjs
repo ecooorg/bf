@@ -95,6 +95,17 @@ test('canonical registry builder writes parseable JSONL with one record per line
   assert.equal(rows.length, 2);
   assert.ok(rows.some(row => row.propertyId === 'staged'));
   assert.ok(rows.some(row => row.contacts.some(contact => contact.value === 'legacy@example.test')));
+  await rm(path.join(root, 'data/immogr/saved-cards.json'), { force:true });
+  await writeFile(path.join(root, 'data/immogr/archive/chur/properties.jsonl'), [
+   JSON.stringify(property('staged', { localityId:'chur', address:'Bahnhofstrasse 1, 7000 Chur' })),
+   JSON.stringify(property('staged-2', { localityId:'chur', address:'Bahnhofstrasse 2, 7000 Chur' }))
+  ].join('\\n') + '\\n');
+  const secondSummary = await buildCanonicalRegistryFromCheckout(root);
+  const secondContent = await readFile(path.join(root, 'data/immogr/registry/properties.jsonl'), 'utf8');
+  const secondRows = secondContent.trim().split(/\\r?\\n/).map(line => JSON.parse(line));
+  assert.equal(secondSummary.legacyCardsRead, 1);
+  assert.ok(secondRows.some(row => row.contacts.some(contact => contact.value === 'legacy@example.test')));
+  assert.ok(secondRows.some(row => row.propertyId === 'staged-2'));
  } finally {
   await rm(root, { recursive:true, force:true });
  }
