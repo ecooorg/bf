@@ -1455,7 +1455,7 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
         const latestProperties=parseJsonl(await readExistingBlobFromTree(entries,propertyPath)||'');
         updates[propertyPath]=jsonl(mergeArchiveRecords(latestProperties,parseJsonl(String(updates[propertyPath]||'')),['propertyId']));
         const propertyManifestPath=propertyPath.replace(/properties\.jsonl$/,'manifest.json');
-        if(updates[propertyManifestPath]){const manifest=JSON.parse(String(updates[propertyManifestPath]));manifest.totals={...(manifest.totals||{}),propertyRecords:parseJsonl(String(updates[propertyPath]||'')).length};updates[propertyManifestPath]=JSON.stringify(manifest,null,2)+'\n';}
+        if(updates[propertyManifestPath]){const raw=String(updates[propertyManifestPath]||'');let manifest:any;try{manifest=JSON.parse(raw);}catch{try{manifest=JSON.parse(await readExistingBlobFromTree(entries,propertyManifestPath)||'{}');}catch{manifest={};}}manifest.totals={...(manifest.totals||{}),propertyRecords:parseJsonl(String(updates[propertyPath]||'')).length};updates[propertyManifestPath]=JSON.stringify(manifest,null,2)+'\n';}
       }
       if(Object.keys(updates).some(path=>path.endsWith('/properties.jsonl')))await refreshCanonicalRegistry(entries,updates);
       continue;
@@ -1486,7 +1486,8 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
         updates[propertyPath]=jsonl(mergeArchiveRecords(latestProperties,parseJsonl(String(updates[propertyPath]||'')),['propertyId']));
         const manifestPath=propertyPath.replace(/properties\.jsonl$/,'manifest.json');
         if(updates[manifestPath]){
-          const manifest=JSON.parse(String(updates[manifestPath]));
+          const raw=String(updates[manifestPath]||'');let manifest:any;
+          try{manifest=JSON.parse(raw);}catch{try{manifest=JSON.parse(await readExistingBlobFromTree(entries,manifestPath)||'{}');}catch{manifest={};}}
           manifest.totals={...(manifest.totals||{}),propertyRecords:parseJsonl(String(updates[propertyPath]||'')).length};
           updates[manifestPath]=JSON.stringify(manifest,null,2)+'\n';
         }
