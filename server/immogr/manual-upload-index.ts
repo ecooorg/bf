@@ -29,6 +29,8 @@ const MAX_FILES_PER_LOCALITY = 100;
 const CACHE = new Map<string, { mtimeMs: number; size: number; document: ManualUploadDocument }>();
 
 export function localityForFilename(name: string): string | null {
+  // In this owner-supplied folder, an explicit filename prefix is an intentional locality assignment.
+  if (/^says(?:[_\\s-]|$)/i.test(String(name || ''))) return 'says';
   return inferLocalityFromText(name);
 }
 
