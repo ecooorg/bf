@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:27:58.358Z",
+  "generatedAt": "2026-12-03T07:28:03.281Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -5869,8 +5869,8 @@
     "rothenbrunnen": {
       "queue": {
         "total": 15,
-        "pending": 1,
-        "captured": 13,
+        "pending": 0,
+        "captured": 14,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -5905,8 +5905,8 @@
           "total": 12
         },
         "rental_portals": {
-          "pending": 1,
-          "captured": 0,
+          "pending": 0,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -5914,7 +5914,7 @@
           "total": 1
         }
       },
-      "documents": 5,
+      "documents": 6,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {

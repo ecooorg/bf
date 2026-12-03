@@ -14939,11 +14939,17 @@
       "title": "Wohnung mieten in Rothenbrunnen (7405) - RealAdvisor",
       "url": "https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung",
       "period": "Current rental/accommodation listing result for rothenbrunnen; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Rothenbrunnen%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-5a37a6f2d7db9ae3",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:28:03.281Z",
+      "finalUrl": "https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:28:03.281Z"
     },
     {
       "recordId": "src-97b3167ba1f1e897",
@@ -15036,8 +15042,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rodels",
-  "lastCollectionAt": "2026-12-03T07:27:58.358Z",
+  "collectionCursorLocality": "rothenbrunnen",
+  "lastCollectionAt": "2026-12-03T07:28:03.281Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

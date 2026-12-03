@@ -83,6 +83,18 @@
       "lastCheckedAt": "2026-12-02T23:23:53.946Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5a37a6f2d7db9ae3",
+      "localityId": "rothenbrunnen",
+      "name": "Wohnung mieten in Rothenbrunnen (7405) - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:28:03.281Z",
+      "lastCheckedAt": "2026-12-03T07:28:03.281Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
