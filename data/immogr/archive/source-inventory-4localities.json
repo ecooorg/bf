@@ -16601,19 +16601,6 @@
       "failureClass": "access_restricted_or_not_found"
     },
     {
-      "recordId": "src-0b6a2e31bc69301d",
-      "sourceId": "src-0b6a2e31bc69301d",
-      "locality": "cazis",
-      "family": "rental_portals",
-      "title": "Moléson-sur-Gruyères",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/moleson-sur-gruyeres",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Cazis | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/cazis/"
-    },
-    {
       "recordId": "src-8fb3bf79ba516bbb",
       "sourceId": "src-8fb3bf79ba516bbb",
       "locality": "cazis",
@@ -16705,7 +16692,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "cazis",
-  "lastCollectionAt": "2026-12-03T11:48:53.390Z",
+  "lastCollectionAt": "2026-12-03T11:48:58.044Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
