@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "datasetId": "immogr-public-gwr-locality-enrichment",
-  "generatedAt": "2026-12-03T13:21:29Z",
+  "generatedAt": "2026-12-03T13:27:51Z",
   "scope": "Only the 45 localities listed in data/immogr/archive/locality-index.json; exact locality-name queries.",
   "source": {
     "publisher": "Swiss Federal Statistical Office (BFS)",
@@ -22,8 +22,10 @@
     "warning": "A locality with no returned records is not evidence that no buildings or properties exist. Verify spelling, administrative boundaries, and MADD query coverage."
   },
   "recordCount": 75288,
-  "sha256": "d31b14290c9a1def76a3e78b1993ac6efd245e6a7f60451af919f42f9c3f3a1d",
-  "file": "gwr-units.jsonl",
+  "compression": "gzip",
+  "compressedBytes": 2319540,
+  "sha256": "91e6c8c7386a58700e6db98451ae49327d0fd094b57a2ba412f9d8587e5cad38",
+  "file": "gwr-units.jsonl.gz",
   "localities": [
     {
       "localityId": "chur",
@@ -35,7 +37,7 @@
       "localityId": "araschgen",
       "localityName": "Araschgen",
       "records": 0,
-      "status": "error"
+      "status": "no_matching_public_records"
     },
     {
       "localityId": "bonaduz",
@@ -107,7 +109,7 @@
       "localityId": "reichenau",
       "localityName": "Reichenau",
       "records": 0,
-      "status": "error"
+      "status": "no_matching_public_records"
     },
     {
       "localityId": "rhazuns",
@@ -137,7 +139,7 @@
       "localityId": "trin-digg",
       "localityName": "Trin Digg",
       "records": 0,
-      "status": "error"
+      "status": "no_matching_public_records"
     },
     {
       "localityId": "trin-mulin",
@@ -173,7 +175,7 @@
       "localityId": "domleschg",
       "localityName": "Domleschg",
       "records": 0,
-      "status": "error"
+      "status": "no_matching_public_records"
     },
     {
       "localityId": "flasch",
@@ -185,7 +187,7 @@
       "localityId": "flims",
       "localityName": "Flims",
       "records": 0,
-      "status": "error"
+      "status": "no_matching_public_records"
     },
     {
       "localityId": "grusch",
@@ -203,13 +205,13 @@
       "localityId": "laax",
       "localityName": "Laax",
       "records": 0,
-      "status": "error"
+      "status": "no_matching_public_records"
     },
     {
       "localityId": "lenzerheide",
       "localityName": "Lenzerheide",
       "records": 0,
-      "status": "error"
+      "status": "no_matching_public_records"
     },
     {
       "localityId": "maienfeld",
@@ -221,7 +223,7 @@
       "localityId": "malans",
       "localityName": "Malans",
       "records": 0,
-      "status": "error"
+      "status": "no_matching_public_records"
     },
     {
       "localityId": "mastrils",
@@ -296,46 +298,5 @@
       "status": "ok"
     }
   ],
-  "errors": [
-    {
-      "localityId": "araschgen",
-      "localityName": "Araschgen",
-      "error": "MADD status 101: No matching objects found"
-    },
-    {
-      "localityId": "reichenau",
-      "localityName": "Reichenau",
-      "error": "MADD status 101: No matching objects found"
-    },
-    {
-      "localityId": "trin-digg",
-      "localityName": "Trin Digg",
-      "error": "MADD status 101: No matching objects found"
-    },
-    {
-      "localityId": "domleschg",
-      "localityName": "Domleschg",
-      "error": "MADD status 101: No matching objects found"
-    },
-    {
-      "localityId": "flims",
-      "localityName": "Flims",
-      "error": "MADD status 101: No matching objects found"
-    },
-    {
-      "localityId": "laax",
-      "localityName": "Laax",
-      "error": "MADD status 101: No matching objects found"
-    },
-    {
-      "localityId": "lenzerheide",
-      "localityName": "Lenzerheide",
-      "error": "MADD status 101: No matching objects found"
-    },
-    {
-      "localityId": "malans",
-      "localityName": "Malans",
-      "error": "MADD status 101: No matching objects found"
-    }
-  ]
+  "errors": []
 }
