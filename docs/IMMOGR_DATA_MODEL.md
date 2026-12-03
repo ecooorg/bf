@@ -2,7 +2,7 @@
 
 **Purpose:** persist a direct-to-owner rental prospect register. This is the target conceptual model; implementation/schema status must be verified separately.
 
-## 1. Principles
+## 1. Principles\n- A property contact person is not required to be the legal owner. Capture all property-linked public contacts, including hosts, landlords, managers, management companies, agencies, brokers and tourism-office representatives.\n- Every contact retains its role, directness, source URL/document/page and review status; intermediary-only contacts remain valuable even when ownership is unknown.
 - Property, rental offer, person/organisation, contact point, source record, and evidence are distinct entities.
 - One property represents one independent self-contained residential unit.
 - One property may have many historical/current rental offers and source records.

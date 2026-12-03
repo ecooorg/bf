@@ -101,11 +101,12 @@ def mark(card, key, source, confidence, note):
 PHONE_RE = re.compile(r"(?<!\w)(?:\+41\s*(?:\(0\)\s*)?\d{2}\s*\d{3}\s*\d{2}\s*\d{2}|0\d{2}\s*\d{3}\s*\d{2}\s*\d{2}|\+49\s*\d{2,4}[\s/-][\d\s/-]{5,}|\+423\s*\d{3}\s*\d{2}\s*\d{2})(?!\w)")
 EMAIL_RE = re.compile(r"(?<![\w.+-])[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}(?![\w.-])", re.I)
 
-def source_contexts(card, locality):
+def source_contexts(card, locality, documents_by_id):
     anchors=[]
     for value in [card.get("displayName"), card.get("address"), *(card.get("aliases") or [])]:
         if value and len(str(value).strip())>=4: anchors.append(str(value).strip())
     contexts=[]
+    seen=set()
     for ev in card.get("evidence") or []:
         quote=str(ev.get("quote") or "")
         entry=str(ev.get("entry") or "")
@@ -113,15 +114,61 @@ def source_contexts(card, locality):
             if not anchor: continue
             at=norm(quote).find(norm(anchor))
             if at>=0:
-                # Keep a narrow window around the exact property/listing label.
-                contexts.append((quote[max(0,at-100):min(len(quote),at+len(anchor)+260)], ev, "property_quote"))
+                snippet=quote[max(0,at-180):min(len(quote),at+len(anchor)+420)]
+                key=(ev.get("documentId"),norm(snippet))
+                if key not in seen:
+                    contexts.append((snippet,ev,"property_quote")); seen.add(key)
                 break
-        # The direct-listing segment is an explicit property-level context.
-        for m in re.finditer(r"Current public listing:\s*([^|]+)",quote,re.I):
+        for m in re.finditer(r"Current public listing:\\s*([^|]+)",quote,re.I):
             segment=m.group(1)
             if any(norm(a) in norm(segment) for a in anchors if len(a)>4):
                 contexts.append((segment,ev,"current_public_listing"))
+        # Read the full archived document linked to this property's own evidence.
+        # Contact extraction is bounded to the matching entry, not unrelated page footers.
+        document=documents_by_id.get(str(ev.get("documentId") or ""))
+        if document:
+            full_text=str(document.get("extractedText") or document.get("text") or "")
+            if not full_text and document.get("textPath"):
+                try: full_text=(ROOT/str(document["textPath"])).read_text(encoding="utf-8")
+                except (OSError,UnicodeError): full_text=""
+            found=0
+            for anchor in [entry,*anchors]:
+                if len(anchor)<4: continue
+                pos=0
+                while found<6:
+                    at=full_text.casefold().find(anchor.casefold(),pos)
+                    if at<0: break
+                    snippet=full_text[max(0,at-420):min(len(full_text),at+len(anchor)+650)]
+                    key=(ev.get("documentId"),norm(snippet))
+                    if key not in seen:
+                        contexts.append((snippet,ev,"archived_document_property_context")); seen.add(key)
+                    found+=1; pos=at+len(anchor)
+                if found>=6: break
     return contexts
+
+
+def classify_contact_context(text):
+    if re.search(r"hausverwaltung|liegenschaftsverwaltung|property.?management|verwaltung|bewirtschaftung|facility.?management",text,re.I):
+        role,directness="property_manager","intermediary_contact"
+    elif re.search(r"immobilienagentur|immobilienmakler|agentur|agency|broker|vermittlung|makler",text,re.I):
+        role,directness="agency","intermediary_contact"
+    elif re.search(r"tourismusbüro|tourist.?office|guest.?information|verkehrsverein|tourismus.?information",text,re.I):
+        role,directness="tourism_office","intermediary_contact"
+    elif re.search(r"gastgeber|host|ferienwohnungsbesitzer",text,re.I):
+        role,directness="host","direct_host_contact"
+    elif re.search(r"eigentümer|owner|landlord|vermieter(?:in)?|verpächter",text,re.I):
+        role,directness="owner_landlord","direct_owner_contact"
+    else:
+        role,directness="public_contact_role_unverified","public_contact_role_unverified"
+    name=None
+    pattern=r"(?:Ansprechpartner(?:in)?|Kontaktperson|Gastgeber(?:in)?|Vermieter(?:in)?|Eigentümer(?:in)?|Hausverwaltung|Liegenschaftsverwaltung|Verwaltung|Agentur|Immobilienagentur)\\s*[:：-]\\s*([A-ZÀ-Þ][\\wÀ-ÿ&.'’ -]{2,75})"
+    match=re.search(pattern,text,re.I)
+    if match:
+        candidate=re.split(r"\\s{2,}|[|;•]|·",match.group(1))[0].strip(" ,.-")
+        candidate=re.sub(r"\\s+(?:Tel\\.?|Telefon|Phone|E-?Mail|Email|www\\.).*$","",candidate,flags=re.I).strip()
+        if len(candidate)>=3 and re.search(r"[A-Za-zÀ-ÿ]",candidate) and not re.match(r"^(?:https?://|www\\.)",candidate,re.I):
+            name=candidate
+    return {"role":role,"directness":directness,"name":name}
 
 def clean_address_from_text(text, locality, postcodes):
     # Address must include a street/house number and the exact locality. Contact postal
@@ -145,11 +192,13 @@ for target in INDEX.get("targets",[]):
     pfile=ARCHIVE/lid/"properties.jsonl"
     if not pfile.exists(): continue
     cards=jsonl(pfile); changed=False
+    documents=jsonl(ARCHIVE/lid/"documents.jsonl")
+    documents_by_id={str(doc.get("documentId") or ""):doc for doc in documents if doc.get("documentId")}
     postcodes=[str(x) for x in target.get("postcodes",[]) if str(x)]
     for card in cards:
         REPORT["cards"]+=1
         before_counts=(len(card.get("contacts") or []),bool(card.get("address")))
-        contexts=source_contexts(card,locality)
+        contexts=source_contexts(card,locality,documents_by_id)
         evidence_sources=[]
         for _,ev,_ in contexts:
             evidence_sources.append({"url":ev.get("url"),"title":ev.get("title"),"documentId":ev.get("documentId")})
@@ -188,15 +237,23 @@ for target in INDEX.get("targets",[]):
             return True
         for context,ev,kind in contexts:
             src={"url":ev.get("url"),"title":ev.get("title"),"documentId":ev.get("documentId")}
-            # If the text is a property-specific catalogue row, capture only numbers/emails
-            # close to the listing anchor; do not collect site footer or unrelated listings.
-            phones=list(dict.fromkeys(re.sub(r"\s+"," ",m.group(0)).strip() for m in PHONE_RE.finditer(context)))
+            attribution=classify_contact_context(context)
+            contact_role=attribution["role"]
+            contact_directness=attribution["directness"]
+            if attribution.get("name"):
+                roles=card.setdefault("roles",[])
+                if not any(str(item.get("name") or "").casefold()==attribution["name"].casefold() and item.get("role")==contact_role for item in roles):
+                    roles.append({"name":attribution["name"],"role":contact_role,"confidence":"medium",
+                                  "sourceUrl":src.get("url"),
+                                  "note":"Named contact/organisation extracted from property-anchored archived source context; role is not proof of legal ownership."})
+                    changed=True
+            phones=list(dict.fromkeys(re.sub(r"\\s+"," ",m.group(0)).strip() for m in PHONE_RE.finditer(context)))
             emails=list(dict.fromkeys(m.group(0).lower() for m in EMAIL_RE.finditer(context)))
             for value in phones:
-                if add_contact("phone",value,"Публичный контакт из объявления/каталога; роль и актуальность требуют подтверждения","property_specific_public_listing",src):
+                if add_contact("phone",value,contact_role,contact_directness,src,"medium"):
                     REPORT["propertyPhonesAdded"]+=1; changed=True
             for value in emails:
-                if add_contact("email",value,"Публичный контакт из объявления/каталога; роль и актуальность требуют подтверждения","property_specific_public_listing",src):
+                if add_contact("email",value,contact_role,contact_directness,src,"medium"):
                     REPORT["propertyEmailsAdded"]+=1; changed=True
         # Agency contact details are attached only when the exact agency name is stated in
         # the source quote for this property. They remain explicitly intermediary contacts.
