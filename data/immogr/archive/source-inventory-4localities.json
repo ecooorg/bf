@@ -17493,19 +17493,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/"
     },
     {
-      "recordId": "src-54ef25d2bb9cbf3f",
-      "sourceId": "src-54ef25d2bb9cbf3f",
-      "locality": "rothenbrunnen",
-      "family": "rental_portals",
-      "title": "teilweise Rollstuhlgängig",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_obstacle_reduced=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rothenbrunnen | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/"
-    },
-    {
       "recordId": "src-eaa279ab4eecc23b",
       "sourceId": "src-eaa279ab4eecc23b",
       "locality": "rothenbrunnen",
@@ -17545,7 +17532,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "rothenbrunnen",
-  "lastCollectionAt": "2026-12-03T12:27:18.841Z",
+  "lastCollectionAt": "2026-12-03T12:27:24.044Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
