@@ -16,7 +16,7 @@ permissions:
 
 concurrency:
   group: immogr-archive-main-writer
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   process:
