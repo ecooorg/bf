@@ -1,5 +1,5 @@
 import { mergeSavedImmoGRCardsIntoArchiveResults, readLocalityArchiveStatus, searchLocalityArchive } from './locality-archive.ts';
-import { runArchiveCollectionCycle, runArchivePropertyProcessingCycle } from './archive-collector.ts';
+import { runArchiveCollectionCycle, runArchivePropertyProcessingCycle, runArchiveSearchCycle } from './archive-collector.ts';
 import type { Express } from 'express';
 import { randomUUID } from 'node:crypto';
 import { timingSafeEqual } from 'node:crypto';
@@ -298,7 +298,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const startedAt = Date.now();
     console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'property-card-processor', event: 'button_processing_started', requestId, localityId }));
     try {
-      const result = await runArchivePropertyProcessingCycle(localityId);
+      const result = await runArchiveSearchCycle(localityId);
       console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'property-card-processor', event: 'button_processing_completed', requestId, localityId, durationMs: Date.now() - startedAt, ...result }));
       if (result.status === 'error' && result.reason === 'UNKNOWN_LOCALITY') {
         return res.status(400).json({ success: false, code: 'UNKNOWN_LOCALITY', error: 'Unknown locality.' });
@@ -309,7 +309,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       if (result.status === 'blocked' || result.status === 'rate_limited') {
         return res.status(503).json({ success: false, code: 'IMMOGR_PROCESSOR_UNAVAILABLE', error: 'Обработчик архива временно недоступен.', ...result });
       }
-      return res.json({ success: true, mode: 'selected_locality_archive_extraction', externalSearchProvidersInvoked: false, ...result });
+      return res.json({ success: true, mode: 'selected_locality_source_discovery_and_extraction', externalSearchProvidersInvoked: true, ...result });
     } catch (error) {
       const code = String((error as Error)?.message || error);
       console.error('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'property-card-processor', event: 'button_processing_failed', requestId, localityId, durationMs: Date.now() - startedAt, errorCode: code.slice(0, 180) }));

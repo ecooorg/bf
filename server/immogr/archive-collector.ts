@@ -88,7 +88,8 @@ export function classifyArchiveCaptureFailure(error:string):{permanent:boolean;f
   return {permanent:false,failureClass:'transient'};
 }
 export function archiveLocalityPriority(id:string):number { const i=LOCALITIES.indexOf(id); return i<0?999:i; }
-export function selectNextArchiveLead(records:Lead[],cursorLocality?:string,skipUrls:string[]=[]):Lead|null {
+export function selectNextArchiveLead(records:Lead[],cursorLocality?:string,skipUrls:string[]=[],requestedLocalityId?:string):Lead|null {
+  if(requestedLocalityId){return records.find(x=>x.locality===requestedLocalityId&&!skipUrls.includes(String(x.url||''))&&(x.fullCaptureStatus==='pending'||!x.fullCaptureStatus)&&(!x.nextAttemptAt||Date.parse(String(x.nextAttemptAt))<=Date.now()))||null;}
   const start=LOCALITIES.indexOf(cursorLocality as typeof LOCALITIES[number]);
   for(let offset=1;offset<=LOCALITIES.length;offset++){
     const locality=LOCALITIES[(Math.max(-1,start)+offset)%LOCALITIES.length];
@@ -374,7 +375,7 @@ async function buildArchiveQueueSummary(inventory:any,entries:any[],now:string,u
 }
 
 function emptyManifest(id:string,name:string,now:string):any{const period=archivePeriodForLocality(id);return {schemaVersion:1,archiveType:'immogr-locality-historical-archive',localityId:id,localityName:name,canton:'GR',researchPeriod:period,createdAt:now,updatedAt:now,status:'collecting',sourceFamilies:ARCHIVE_SOURCE_FAMILIES.map(([family,label,priority])=>({id:family,label,priority,status:'not_started',sourceCount:0,documentCount:0})),totals:{sources:0,documents:0,pages:0,entries:0,propertyRecords:0},completeness:{assessedAt:null,complete:false,unresolvedFamilies:ARCHIVE_SOURCE_FAMILIES.map(([family])=>family),notes:['Locality workspace initialized. Source coverage and rental-property completeness are not asserted until evidence is independently discovered and captured.']}};}
-async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untracked'):Promise<Record<string,unknown>>{
+async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untracked',requestedLocalityId?:string):Promise<Record<string,unknown>>{
    let activeLead:Lead|undefined;
   try{
     if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
@@ -394,7 +395,7 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untra
     const rejectedIrrelevant=preparedQueue.rejectedIrrelevant;
     const manualReviewCount=preparedQueue.manualReviewCount;
     inventory.records=records;
-    const lead=selectNextArchiveLead(records,String(inventory.collectionCursorLocality||''),skipUrls);
+    const lead=selectNextArchiveLead(records,String(inventory.collectionCursorLocality||''),skipUrls,requestedLocalityId);
     activeLead=lead||undefined;
     if(!lead){if(rejectedRecords||rejectedIrrelevant||manualReviewCount){const cleaned=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now:new Date().toISOString(),leadUrl:'immogr-relevance-cleanup'});return {status:'queue_cleaned',rejectedRecords,rejectedIrrelevant,manualReviewCount,commitSha:cleaned.commitSha};}return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES};}
     const locality=String(lead.locality);
@@ -571,7 +572,7 @@ export function parseInternetArchiveSearchResponse(payload:string):Array<{identi
 }
 function waybackSlug(value:string):string{return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 function escapeArchiveRegex(value:string):string{return [...value].map(char=>'.*+?^${}()|[]\\'.includes(char)?'\\'+char:char).join('');}
-async function discoverNextArchiveSources():Promise<Record<string,unknown>>{
+async function discoverNextArchiveSources(requestedLocalityId?:string):Promise<Record<string,unknown>>{
   if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
   const ref=await apiRequest('/git/ref/heads/main');const parentSha=String(ref?.object?.sha||'');
   if(!/^[a-f0-9]{40}$/i.test(parentSha))throw new Error('INVALID_MAIN_REF');
@@ -580,10 +581,11 @@ async function discoverNextArchiveSources():Promise<Record<string,unknown>>{
   const entries=tree.tree||[];(entries as any).__refSha=parentSha;const inventoryItem=entries.find((item:any)=>item.path===INVENTORY_PATH);
   if(!inventoryItem)return {status:'blocked',reason:'SOURCE_INVENTORY_MISSING'};
   const inventory=JSON.parse(await readExistingBlobFromTree(entries,INVENTORY_PATH));
-  const targets=ARCHIVE_LOCALITIES.filter(item=>Array.isArray(item.sourceDomains)&&item.sourceDomains.length>0);
-  if(!targets.length)return {status:'idle',reason:'NO_VERIFIED_SOURCE_DOMAINS'};
+  const allTargets=ARCHIVE_LOCALITIES.filter(item=>Array.isArray(item.sourceDomains)&&item.sourceDomains.length>0);
+  const targets=requestedLocalityId?allTargets.filter(item=>item.id===requestedLocalityId):allTargets;
+  if(!targets.length)return {status:'error',reason:requestedLocalityId?'UNKNOWN_LOCALITY_OR_NO_SOURCE_DOMAIN':'NO_VERIFIED_SOURCE_DOMAINS'};
   const cursor=String(inventory.discoveryCursorLocality||'');
-  const nextLocality=selectNextDiscoveryLocality(targets,cursor);
+  const nextLocality=requestedLocalityId?targets[0]:selectNextDiscoveryLocality(targets,cursor);
   if(!nextLocality)return {status:'idle',reason:'NO_VERIFIED_SOURCE_DOMAINS'};
   const batch=[nextLocality];
   const known=new Set<string>((inventory.records||[]).map((row:any)=>String(row.url||'')));
@@ -618,7 +620,7 @@ async function discoverNextArchiveSources():Promise<Record<string,unknown>>{
   return {status:added.length?'leads_added':'probed_no_candidates',localitiesProbed:outcomes.map(x=>x.locality),leadsAdded:added.length,perLocality:outcomes.map(x=>({locality:x.locality,leads:x.leads.length,providers:x.providers})),commitSha:saved.commitSha};
 }
 
-export async function runArchiveCollectionCycle():Promise<Record<string,unknown>>{
+export async function runArchiveCollectionCycle(requestedLocalityId?:string):Promise<Record<string,unknown>>{
   if(Date.now()<githubRateLimitUntil)return {status:'rate_limited',retryAt:new Date(githubRateLimitUntil).toISOString()};
   if(batchInFlight||propertyProcessingInFlight)return {status:'skipped',reason:batchInFlight?'batch_already_in_flight':'property_processing_in_flight'};
   batchInFlight=true;const started=Date.now();const runId=randomUUID();const results:Record<string,unknown>[]=[];const skipUrls:string[]=[];
@@ -626,9 +628,9 @@ export async function runArchiveCollectionCycle():Promise<Record<string,unknown>
   console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'archive-collector',event:'collection_cycle_started',runId,at:new Date(started).toISOString(),localityCount:LOCALITIES.length,batchSize:ARCHIVE_BATCH_SIZE,budgetMs:ARCHIVE_BATCH_BUDGET_MS,memory:memory()}));
   try{
     let discovery:Record<string,unknown>={status:'not_run'};
-    try{discovery=await discoverNextArchiveSources();}catch(error){discovery={status:'error',reason:String((error as Error)?.message||error).slice(0,180)};console.warn('[ImmoGRArchive] archive source discovery failed',discovery.reason);}
+    try{discovery=await discoverNextArchiveSources(requestedLocalityId);}catch(error){discovery={status:'error',reason:String((error as Error)?.message||error).slice(0,180)};console.warn('[ImmoGRArchive] archive source discovery failed',discovery.reason);}
     for(let i=0;i<ARCHIVE_BATCH_SIZE&&Date.now()-started<ARCHIVE_BATCH_BUDGET_MS;i++){
-      const result=await runArchiveCollectionSingleCycle(skipUrls,runId);results.push(result);
+      const result=await runArchiveCollectionSingleCycle(skipUrls,runId,requestedLocalityId);results.push(result);
       const status=String(result.status||'');
       if(status==='error'){const failedUrl=String(result.url||'');if(failedUrl){skipUrls.push(failedUrl);continue;}break;}if(status==='idle'||status==='blocked'||status==='skipped')break;
     }
@@ -812,6 +814,14 @@ export function isValidCurrentTourismPropertyRecord(property:any,localityId:stri
 }
 
 /** Process already captured locality documents into evidence-linked rental candidates. */
+/** Owner-triggered search: discover sources for this locality, capture queued documents, then extract property evidence. */
+export async function runArchiveSearchCycle(localityId:string):Promise<Record<string,unknown>> {
+ if(!PROPERTY_LOCALITIES.some(item=>item.id===localityId))return {status:'error',reason:'UNKNOWN_LOCALITY',localityId};
+ const sourceCollection=await runArchiveCollectionCycle(localityId);
+ if(sourceCollection.status==='rate_limited'||sourceCollection.status==='skipped'||sourceCollection.status==='blocked')return {status:String(sourceCollection.status),reason:String(sourceCollection.reason||''),localityId,sourceCollection};
+ const processing=await runArchivePropertyProcessingCycle(localityId);
+ return {...processing,mode:'locality_source_discovery_capture_and_extraction',sourceCollection};
+}
 export async function runArchivePropertyProcessingCycle(requestedLocalityId?:string):Promise<Record<string,unknown>> {
   if(requestedLocalityId&&!PROPERTY_LOCALITIES.some(item=>item.id===requestedLocalityId))return {status:'error',reason:'UNKNOWN_LOCALITY',localityId:requestedLocalityId};
   if(Date.now()<githubRateLimitUntil)return {status:'rate_limited',retryAt:new Date(githubRateLimitUntil).toISOString()};
