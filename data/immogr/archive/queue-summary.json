@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:18:18.348Z",
+  "generatedAt": "2026-12-03T07:18:46.414Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4050,8 +4050,8 @@
     },
     "flasch": {
       "queue": {
-        "total": 10,
-        "pending": 0,
+        "total": 12,
+        "pending": 2,
         "captured": 9,
         "metadata_only": 0,
         "manual_review": 1,
@@ -4103,6 +4103,15 @@
           "error": 0,
           "other": 0,
           "total": 3
+        },
+        "rental_portals": {
+          "pending": 2,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 2
         }
       },
       "documents": 9,
@@ -4368,8 +4377,8 @@
     },
     "grusch": {
       "queue": {
-        "total": 2,
-        "pending": 0,
+        "total": 3,
+        "pending": 1,
         "captured": 1,
         "metadata_only": 0,
         "manual_review": 1,
@@ -4391,6 +4400,15 @@
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 1,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "rental_portals": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -4509,8 +4527,8 @@
     },
     "jenins": {
       "queue": {
-        "total": 2,
-        "pending": 0,
+        "total": 5,
+        "pending": 3,
         "captured": 1,
         "metadata_only": 0,
         "manual_review": 1,
@@ -4535,6 +4553,15 @@
           "error": 0,
           "other": 0,
           "total": 1
+        },
+        "rental_portals": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 1,

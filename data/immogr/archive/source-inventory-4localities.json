@@ -14755,6 +14755,84 @@
       "finalUrl": "https://swisscollections.ch/Record/991147805959705501?sid=268753547",
       "captureReason": null,
       "capturedAt": "2026-12-03T06:56:35.919Z"
+    },
+    {
+      "recordId": "src-e1e0a8b64b577398",
+      "locality": "flasch",
+      "family": "rental_portals",
+      "title": "- Wohnung mieten in Fläsch - newhome.ch",
+      "url": "https://www.newhome.ch/de/mieten/suchen/wohnung/ort-flaesch/liste",
+      "period": "Current rental/accommodation listing result for flasch; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Fl%C3%A4sch%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-4c61f8a9e150a3c2",
+      "locality": "flasch",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Fläsch - Homegate",
+      "url": "https://www.homegate.ch/mieten/wohnung/ort-flaesch/trefferliste",
+      "period": "Current rental/accommodation listing result for flasch; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Fl%C3%A4sch%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-cac8774e07e13c63",
+      "locality": "grusch",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Grüsch - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/gemeinde-grusch/wohnung",
+      "period": "Current rental/accommodation listing result for grusch; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Gr%C3%BCsch%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-909381424d66a0e8",
+      "locality": "jenins",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Jenins (7307) - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/7307-jenins/wohnung",
+      "period": "Current rental/accommodation listing result for jenins; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Jenins%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-12163adf106f458b",
+      "locality": "jenins",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Jenins - Homegate",
+      "url": "https://www.homegate.ch/mieten/wohnung/ort-jenins/trefferliste",
+      "period": "Current rental/accommodation listing result for jenins; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Jenins%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-2a4fb5a8385a8e4f",
+      "locality": "jenins",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in 7307 (Jenins) - Homegate",
+      "url": "https://www.homegate.ch/mieten/wohnung/plz-7307/trefferliste",
+      "period": "Current rental/accommodation listing result for jenins; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Jenins%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15653,26 +15731,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T22:25:29.207Z",
-      "leadsAdded": 26,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:18:46.414Z",
+      "leadsAdded": 28,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "http_429"
+        "openalex": "no_results",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:53:43.259Z"
@@ -15689,26 +15763,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T22:29:09.983Z",
+      "lastProbedAt": "2026-12-03T07:18:46.414Z",
       "leadsAdded": 27,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "http_429"
+        "openalex": "no_local_matches",
+        "public_property_search": "no_results"
       },
-      "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
+      "lastStatus": "probed_no_candidates",
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:54:50.143Z"
@@ -15725,26 +15795,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T22:32:33.017Z",
-      "leadsAdded": 21,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:18:46.414Z",
+      "leadsAdded": 22,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_results",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:58:20.889Z"
@@ -15761,26 +15827,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T22:35:59.514Z",
-      "leadsAdded": 21,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:18:46.414Z",
+      "leadsAdded": 24,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_results",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:59:15.081Z"
@@ -15797,26 +15859,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T22:39:19.344Z",
+      "lastProbedAt": "2026-12-03T07:18:46.414Z",
       "leadsAdded": 26,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "http_429"
+        "openalex": "no_local_matches",
+        "public_property_search": "no_results"
       },
-      "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
+      "lastStatus": "probed_no_candidates",
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:02:11.409Z"
@@ -16362,7 +16420,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "domleschg",
-  "lastDiscoveryAt": "2026-12-03T07:14:06.528Z",
+  "discoveryCursorLocality": "laax",
+  "lastDiscoveryAt": "2026-12-03T07:18:46.414Z",
   "propertyProcessingCursorLocality": "malans"
 }
