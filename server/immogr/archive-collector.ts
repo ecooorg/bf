@@ -160,7 +160,7 @@ export function buildManualDownloadQueue(records:Lead[],generatedAt=new Date().t
  const candidates=manual.filter(row=>row.manualDownloadRequired);
  const accessChecks=manual.filter(row=>row.manualAccessCheckRequired);
  const actionRequired=manual.filter(row=>row.manualActionRequired);
- return JSON.stringify({schemaVersion:1,generatedAt,totalManualReview:manual.length,manualDownloadCandidates:candidates.length,manualAccessCheckCandidates:accessChecks.length,manualActionRequiredCandidates:actionRequired.length,manualReviewItems:manual},null,2)+'\\n';
+ return JSON.stringify({schemaVersion:1,generatedAt,totalManualReview:manual.length,manualDownloadCandidates:candidates.length,manualAccessCheckCandidates:accessChecks.length,manualActionRequiredCandidates:actionRequired.length,manualReviewItems:manual},null,2)+'\n';
 }
 
 export function mayExpandArchiveQueue(records:Lead[],currentLead:Lead):boolean {
