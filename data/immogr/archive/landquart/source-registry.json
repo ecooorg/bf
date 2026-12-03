@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-02T21:30:57.145Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6753d4e58a4ecdc7",
+      "localityId": "landquart",
+      "name": "Ferienwohnungen in Landquart | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/landquart/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:49:21.291Z",
+      "lastCheckedAt": "2026-12-03T07:49:21.291Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

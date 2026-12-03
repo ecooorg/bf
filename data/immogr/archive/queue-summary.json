@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:49:15.398Z",
+  "generatedAt": "2026-12-03T07:49:21.291Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -2023,8 +2023,8 @@
     "landquart": {
       "queue": {
         "total": 10,
-        "pending": 2,
-        "captured": 7,
+        "pending": 1,
+        "captured": 8,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -2077,8 +2077,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 2,
-          "captured": 0,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -2086,7 +2086,7 @@
           "total": 2
         }
       },
-      "documents": 5,
+      "documents": 6,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {
