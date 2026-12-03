@@ -1,3 +1,5 @@
+> **Historical snapshot — superseded 2026-12-03.** The current deduplicated archive-only register is [PROPERTY_CARDS_ARCHIVE_401.md](PROPERTY_CARDS_ARCHIVE_401.md); coverage and processing details are in [PROPERTY_ENRICHMENT_REPORT_2026-12-03.md](PROPERTY_ENRICHMENT_REPORT_2026-12-03.md). This older file retains 431 historical rows, including legacy saved-card records.
+
 # 431 property cards
 
 ## 1. 1.5 Zimmer — Wohnung Dorfstrasse 34, 7402 Bonaduz
