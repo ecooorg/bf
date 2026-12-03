@@ -14763,11 +14763,15 @@
       "title": "Wohnung mieten in Fläsch - Homegate",
       "url": "https://www.homegate.ch/mieten/wohnung/ort-flaesch/trefferliste",
       "period": "Current rental/accommodation listing result for flasch; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Fl%C3%A4sch%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T07:19:12.648Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-cac8774e07e13c63",
@@ -14859,8 +14863,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "jenins",
-  "lastCollectionAt": "2026-12-03T07:19:04.595Z",
+  "collectionCursorLocality": "flasch",
+  "lastCollectionAt": "2026-12-03T07:19:12.648Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
