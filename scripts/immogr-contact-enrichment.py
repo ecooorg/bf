@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Third-pass ImmoGR contact enrichment v1.5 from property-specific evidence and verified agency contacts."""
+"""Third-pass ImmoGR contact enrichment v1.6 from property-specific evidence and verified agency contacts."""
 from __future__ import annotations
 import json, re, unicodedata
 from pathlib import Path
@@ -61,7 +61,15 @@ PROPERTY_CONTACTS = {
     "Arcula": {"address":"Via La Quadra 6, 7017 Flims Dorf","phone":"+41 81 927 77 11","email":"reservation@flimslaax.com","url":"https://chalet.myswitzerland.com/holiday-rentals/flims/arcula-57cbc085d93c477fb6bcad28cad60592/","confidence":"high","note":"Objektbezogener Tourismus-Eintrag; Kontakt der Buchungsstelle, nicht zwingend Eigentümer."},
     "Mandola": {"address":"Via Nova 16, 7017 Flims Dorf","phone":"+41 81 927 77 11","email":"reservation@flimslaax.com","url":"https://chalet.myswitzerland.com/holiday-rentals/flims/mandola-695463c5bca44561890eb6f47f0a19d8/","confidence":"high","note":"Objektbezogener Tourismus-Eintrag; Kontakt der Buchungsstelle, nicht zwingend Eigentümer."},
     "Holzerheim": {"address":"Via Conn 573, 7017 Flims Dorf","phone":"+41 79 433 67 49","email":"casty@conn.ch","url":"https://www.holzerheim.ch/","confidence":"high","note":"Официальный сайт объекта; прямой контакт хозяина/бронирования."},
-    "Casa Daida": {"address":"Via Prau Curtgin 1, 7017 Flims Dorf","phone":None,"email":None,"url":"https://www.graubuenden.ch/de/beherbergung/casa-daida","confidence":"high","note":"Адрес указан в официальном туристическом каталоге; телефон и email на странице не опубликованы."}
+    "Casa Daida": {"address":"Via Prau Curtgin 1, 7017 Flims Dorf","phone":None,"email":None,"url":"https://www.graubuenden.ch/de/beherbergung/casa-daida","confidence":"high","note":"Адрес указан в официальном туристическом каталоге; телефон и email на странице не опубликованы."},
+    "Peaks Place": {"address":"Via Uletsch 1, 7031 Laax","phone":"+41 81 927 14 14","email":"reception@peaks-place.com","url":"https://www.peaks-place.com/kontakt/","confidence":"high","note":"Официальный контакт отеля/апарт-отеля; для отдельных апартаментов проверить, относится ли запрос к ресепшену."},
+    "BlackSummit Wohnungen": {"address":"Via Cons 2-6, 7031 Laax","phone":"+41 81 927 77 11","email":"reservation@flimslaax.com","url":"https://chalet.myswitzerland.com/mieszkania/laax/blacksummit-wohnungen-0750910f2d5c4d2892abf74c63d1edbc/","confidence":"high","note":"Объектовый туристический листинг; контакт бронирования Flims Laax."},
+    "Alp Resort Ski In/Ski Out": {"address":"Cuolm Liung 30, 7032 Laax Murschetg","phone":None,"email":None,"url":"https://www.graubuenden.ch/en/lodging/alp-resort-ski-inski-out","confidence":"high","note":"Адрес указан в официальном туристическом каталоге; публичный email/телефон на карточке не указан."},
+    "Signinablick": {"address":"Via Val 10a, 7031 Laax Dorf","phone":None,"email":None,"url":"https://www.graubuenden.ch/en/lodging/signinablick","confidence":"high","note":"Адрес указан в официальном туристическом каталоге; публичный email/телефон на карточке не указан."},
+    "Baumann Laax Riva": {"address":"Via Principala 67, 7031 Laax GR","phone":"+41 81 927 77 11","email":"reservation@flimslaax.com","url":"https://chalet.myswitzerland.com/apartamento/laax/baumann-laax-riva-26a84a92df154bf1a8213dd0bcae8a09/","confidence":"high","note":"Объектовый туристический листинг; контакт бронирования Flims Laax."},
+    "Casa Ual / Capaul": {"address":"Via Fraissen 2a, 7031 Laax Dorf","phone":"+41 81 927 77 11","email":"reservation@flimslaax.com","url":"https://chalet.myswitzerland.com/ferienwohnung/laax/casa-ual-capaul-11582ab97fbc497bb967f2a35303ac42/","confidence":"high","note":"Объектовый туристический листинг; контакт бронирования Flims Laax."},
+    "Curnera I/6": {"address":"Via Prada 15, 7032 Laax Murschetg","phone":"+41 81 927 77 11","email":"reservation@flimslaax.com","url":"https://chalet.myswitzerland.com/ferienwohnung/laax/curnera-i6-8f7fd6ecc98b465b99c50eefc2fae80d/","confidence":"high","note":"Объектовый туристический листинг; контакт бронирования Flims Laax."},
+    "Casa Zappaterra": {"address":"Via Maghers 13, 7032 Laax Murschetg","phone":"+41 81 927 77 11","email":"reservation@flimslaax.com","url":"https://chalet.myswitzerland.com/ferienwohnung/laax/casa-zappaterra-e3654b1f2a0d47a8b7359a812ca6eee6/","confidence":"high","note":"Объектовый туристический листинг; контакт бронирования Flims Laax."}
 }
 
 def jsonl(path):
