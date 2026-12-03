@@ -119,7 +119,7 @@ def source_contexts(card, locality, documents_by_id):
                 if key not in seen:
                     contexts.append((snippet,ev,"property_quote")); seen.add(key)
                 break
-        for m in re.finditer(r"Current public listing:\\s*([^|]+)",quote,re.I):
+        for m in re.finditer(r"Current public listing:\s*([^|]+)",quote,re.I):
             segment=m.group(1)
             if any(norm(a) in norm(segment) for a in anchors if len(a)>4):
                 contexts.append((segment,ev,"current_public_listing"))
@@ -161,12 +161,12 @@ def classify_contact_context(text):
     else:
         role,directness="public_contact_role_unverified","public_contact_role_unverified"
     name=None
-    pattern=r"(?:Ansprechpartner(?:in)?|Kontaktperson|Gastgeber(?:in)?|Vermieter(?:in)?|Eigentümer(?:in)?|Hausverwaltung|Liegenschaftsverwaltung|Verwaltung|Agentur|Immobilienagentur)\\s*[:：-]\\s*([A-ZÀ-Þ][\\wÀ-ÿ&.'’ -]{2,75})"
+    pattern=r"(?:Ansprechpartner(?:in)?|Kontaktperson|Gastgeber(?:in)?|Vermieter(?:in)?|Eigentümer(?:in)?|Hausverwaltung|Liegenschaftsverwaltung|Verwaltung|Agentur|Immobilienagentur)\s*[:：-]\s*([A-ZÀ-Þ][\wÀ-ÿ&.'’ -]{2,75})"
     match=re.search(pattern,text,re.I)
     if match:
-        candidate=re.split(r"\\s{2,}|[|;•]|·",match.group(1))[0].strip(" ,.-")
-        candidate=re.sub(r"\\s+(?:Tel\\.?|Telefon|Phone|E-?Mail|Email|www\\.).*$","",candidate,flags=re.I).strip()
-        if len(candidate)>=3 and re.search(r"[A-Za-zÀ-ÿ]",candidate) and not re.match(r"^(?:https?://|www\\.)",candidate,re.I):
+        candidate=re.split(r"\s{2,}|[|;•]|·",match.group(1))[0].strip(" ,.-")
+        candidate=re.sub(r"\s+(?:Tel\.?|Telefon|Phone|E-?Mail|Email|www\.).*$","",candidate,flags=re.I).strip()
+        if len(candidate)>=3 and re.search(r"[A-Za-zÀ-ÿ]",candidate) and not re.match(r"^(?:https?://|www\.)",candidate,re.I):
             name=candidate
     return {"role":role,"directness":directness,"name":name}
 
@@ -247,7 +247,7 @@ for target in INDEX.get("targets",[]):
                                   "sourceUrl":src.get("url"),
                                   "note":"Named contact/organisation extracted from property-anchored archived source context; role is not proof of legal ownership."})
                     changed=True
-            phones=list(dict.fromkeys(re.sub(r"\\s+"," ",m.group(0)).strip() for m in PHONE_RE.finditer(context)))
+            phones=list(dict.fromkeys(re.sub(r"\s+"," ",m.group(0)).strip() for m in PHONE_RE.finditer(context)))
             emails=list(dict.fromkeys(m.group(0).lower() for m in EMAIL_RE.finditer(context)))
             for value in phones:
                 if add_contact("phone",value,contact_role,contact_directness,src,"medium"):
@@ -334,5 +334,5 @@ for target in INDEX.get("targets",[]):
         coverage["cardsWithPropertySpecificContact"] += int(any(x.get("directness")!="listing_agency" for x in contacts))
 REPORT.update(coverage)
 report_path=ARCHIVE/"contact-enrichment-report.json"
-report_path.write_text(json.dumps(REPORT,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+report_path.write_text(json.dumps(REPORT,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print(json.dumps(REPORT,ensure_ascii=False))
