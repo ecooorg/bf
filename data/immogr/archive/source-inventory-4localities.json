@@ -15514,11 +15514,17 @@
       "title": "Ferienwohnungen in Trin | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/trin/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "sourceId": "src-625115486b503349",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:53:35.218Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/trin/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:53:35.218Z"
     },
     {
       "recordId": "src-0e030777f5c760dc",
@@ -15563,8 +15569,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trimmis",
-  "lastCollectionAt": "2026-12-03T07:53:31.167Z",
+  "collectionCursorLocality": "trin",
+  "lastCollectionAt": "2026-12-03T07:53:35.218Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

@@ -71,6 +71,18 @@
       "lastCheckedAt": "2026-12-03T06:56:35.919Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-625115486b503349",
+      "localityId": "trin",
+      "name": "Ferienwohnungen in Trin | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/trin/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:53:35.218Z",
+      "lastCheckedAt": "2026-12-03T07:53:35.218Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
