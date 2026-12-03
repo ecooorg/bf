@@ -159,6 +159,10 @@ test('Provider-free Core CI and scoped ImmoGR archive regression run on main pus
       assert.ok(source.includes("'*/10 * * * *'"));
       assert.match(source, /contents: write/);
       assert.match(source, /github\.token/);
-    } else if (name === 'immogr-gwr-enrichment.yml') {\n      assert.deepEqual(events, ['workflow_dispatch', 'schedule', 'push'], 'official public GWR enrichment is scheduled and updates only its data snapshot');\n      assert.match(source, /contents: write/);\n      assert.match(source, /madd\\.bfs\\.admin\\.ch|immogr-gwr-enrichment/);\n    } else assert.deepEqual(events, ['workflow_dispatch'], name + ' must remain manual-only');
+    } else if (name === 'immogr-gwr-enrichment.yml') {
+      assert.deepEqual(events, ['workflow_dispatch', 'schedule', 'push'], 'official public GWR enrichment is scheduled and updates only its data snapshot');
+      assert.match(source, /contents: write/);
+      assert.match(source, /madd\\.bfs\\.admin\\.ch/);
+    } else assert.deepEqual(events, ['workflow_dispatch'], name + ' must remain manual-only');
   }
 });

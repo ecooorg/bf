@@ -516,7 +516,7 @@ test('historical catalogue parser preserves named contact and off-locality posta
  assert.ok(candidates[0].evidence[0].quote.includes('contact address Bahnhofstrasse 2, 7000 Chur'));
 });
 
-test('ImmoGR property cards display contact postal addresses separately from property addresses',async()=>{
+test('ImmoGR property cards retain contact postal-address data while hiding the globally empty owner-address field',async()=>{
  const {readFile}=await import('node:fs/promises');
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  const model=await readFile(new URL('../src/immogr/property-display-model.ts',import.meta.url),'utf8');
