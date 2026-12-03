@@ -1116,7 +1116,15 @@ export function reconcileUnitType(existing:string,candidate:string):string { ret
 
 
 export function dedupeRentalPortalPropertyRecords(records:any[]):any[] {
- return canonicalizeResidentialProperties(Array.isArray(records)?records:[]);
+ const normalized=(Array.isArray(records)?records:[]).map((raw:any)=>{
+  const property={...raw};
+  const quotes=(property.evidence||[]).map((item:any)=>String(item.quote||'')).filter(Boolean);
+  const evidencedArea=reliableAreaSqmFromQuote(quotes.join(' — '));
+  if(evidencedArea!=null)property.areaSqm=evidencedArea;
+  else if(/(?:CHF|EUR|USD|GBP)\\s*\\d[\\d'’.,]*\\s*m²\\s*\\/\\s*(?:jahr|year)/i.test(quotes.join(' ')))property.areaSqm=null;
+  return property;
+ });
+ return canonicalizeResidentialProperties(normalized);
 }
 
 export function isValidCurrentTourismPropertyRecord(property:any,localityId:string):boolean {
