@@ -9,6 +9,7 @@ on:
       - 'scripts/immogr-manual-zip-import.py'
       - 'scripts/immogr-extract-manual-zips.py'
       - 'scripts/immogr-second-pass-enrichment.py'
+      - 'scripts/immogr-contact-enrichment.py'
       - 'data/immogr/archive/manual_uploads/*.zip'
   schedule:
     - cron: '*/10 * * * *'
@@ -69,12 +70,13 @@ jobs:
       - name: Second-pass evidence enrichment with review flags
         run: |
           python3 scripts/immogr-second-pass-enrichment.py
+          python3 scripts/immogr-contact-enrichment.py
           node --import tsx scripts/immogr-property-card-export.mjs
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/immogr/archive data/PROPERTY_CARDS_ARCHIVE_401.md
           if ! git diff --cached --quiet; then
-            git commit -m "ImmoGR: second-pass enrichment marked for confirmation"
+            git commit -m "ImmoGR: second and third pass contact enrichment with review flags"
             git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
             git pull --rebase origin main
             git push
