@@ -130,17 +130,21 @@ test('manual-download queue exposes actionable URLs without mislabeling unavaila
  const queue=JSON.parse(buildManualDownloadQueue([
   {locality:'chur',title:'OCR PDF',url:'https://example.org/ocr.pdf',family:'public_documents_and_maps',fullCaptureStatus:'manual_review',captureReason:'PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED'},
   {locality:'chur',title:'Blocked page',url:'https://example.org/blocked',family:'municipal_and_tourism_archives',fullCaptureStatus:'manual_review',lastError:'SOURCE_HTTP_403'},
-  {locality:'chur',title:'Missing page',url:'https://example.org/missing',family:'public_documents_and_maps',fullCaptureStatus:'manual_review',lastError:'SOURCE_HTTP_404'}
+  {locality:'chur',title:'Missing page',url:'https://example.org/missing',family:'public_documents_and_maps',fullCaptureStatus:'manual_review',lastError:'SOURCE_HTTP_404'},
+  {locality:'chur',title:'Timed out source',url:'https://example.org/timeout',family:'public_documents_and_maps',fullCaptureStatus:'manual_review',manualReviewReason:'AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: TimeoutError'}
  ],'2026-12-03T00:00:00.000Z'));
- assert.equal(queue.totalManualReview,3);
+ assert.equal(queue.totalManualReview,4);
  assert.equal(queue.manualDownloadCandidates,1);
  assert.equal(queue.manualAccessCheckCandidates,1);
+ assert.equal(queue.manualActionRequiredCandidates,1);
  const blocked=queue.manualReviewItems.find(row=>row.url==='https://example.org/blocked');
  const ocr=queue.manualReviewItems.find(row=>row.url==='https://example.org/ocr.pdf');
  assert.equal(blocked.manualDownloadRequired,false);
  assert.equal(blocked.manualAccessCheckRequired,true);
  assert.equal(ocr.manualDownloadRequired,true);
  assert.equal(ocr.manualAccessCheckRequired,false);
+ const timeout=queue.manualReviewItems.find(row=>row.url==='https://example.org/timeout');
+ assert.equal(timeout.manualActionRequired,true);
 });
 
 test('archive collector prioritizes localities according to the locality profile',()=>{
