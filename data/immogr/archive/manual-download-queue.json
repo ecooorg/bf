@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:44:47.681Z",
-  "totalManualReview": 94,
+  "generatedAt": "2026-12-03T11:44:53.257Z",
+  "totalManualReview": 95,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 43,
-  "manualActionRequiredCandidates": 2,
+  "manualActionRequiredCandidates": 3,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1226,6 +1226,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "untervaz",
+      "title": "Riederalp",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/riederalp",
+      "sourceFamily": "rental_portals",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T11:44:53.257Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     }
   ]
