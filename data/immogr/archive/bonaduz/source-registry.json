@@ -95,6 +95,18 @@
       "lastCheckedAt": "2026-12-03T09:56:39.345Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-68d092166e76fc21",
+      "localityId": "bonaduz",
+      "name": "Wohnung mieten in Bonaduz (7402) - 7 Angebote - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T10:55:30.394Z",
+      "lastCheckedAt": "2026-12-03T10:55:30.394Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

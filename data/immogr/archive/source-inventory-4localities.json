@@ -16336,11 +16336,17 @@
       "title": "Wohnung mieten in Bonaduz (7402) - 7 Angebote - RealAdvisor",
       "url": "https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung",
       "period": "Current rental/accommodation listing result for bonaduz; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Bonaduz%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-68d092166e76fc21",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T10:55:30.394Z",
+      "finalUrl": "https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T10:55:30.394Z"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -16368,8 +16374,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "igis",
-  "lastCollectionAt": "2026-12-03T10:53:11.591Z",
+  "collectionCursorLocality": "bonaduz",
+  "lastCollectionAt": "2026-12-03T10:55:30.394Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
