@@ -1115,3 +1115,44 @@ test('locality archive search returns saved cards for Flims and Lenzerheide',asy
  assert.ok(flims.cards.every(card=>card.locality==='Flims'));
  assert.ok(lenzerheide.cards.every(card=>card.locality==='Lenzerheide'));
 });
+
+
+test('P133.1 screen and Markdown exports share one display model and never infer owners from arbitrary roles',async()=>{
+ const {toPropertyDisplayModel,renderPropertyCardsMarkdown}=await import('../src/immogr/property-display-model.ts');
+ const card={
+  id:'internal-property-1',title:'Ferienwohnung Bergblick',locality:'Chur',address:'Examplegasse 4',
+  unitType:'apartment',rooms:3.5,areaSqm:74,priceText:'CHF 1,800 / month',status:'needs_review',
+  roles:[
+   {name:'Unverified owner label',role:'owner',confidence:'medium',contactAddress:'Postfach 9'},
+   {name:'Confirmed Landlord',role:'landlord',confidence:'high',contactAddress:'Bahnhofstrasse 2'},
+   {name:'Tourism Office',role:'tourism_office',confidence:'high'}
+  ],
+  contacts:[{type:'email',value:'host@example.org',role:'host',directness:'intermediary'}],
+  rentalEpisodes:[{from:'2018',to:'2020',format:'seasonal rental'}],
+  evidence:[{url:'https://example.org/property',title:'Property evidence',retrievedAt:'2026-12-03T10:00:00.000Z'}]
+ };
+ const model=toPropertyDisplayModel(card);
+ assert.deepEqual(model.ownerOrLandlord,['Confirmed Landlord']);
+ assert.equal(model.address,'Examplegasse 4');
+ assert.ok(model.otherParties.some(item=>item.name==='Tourism Office'&&item.role==='tourism office'));
+ assert.ok(model.otherParties.some(item=>item.name==='Unverified owner label'));
+ assert.equal(model.otherParties.find(item=>item.name==='Confirmed Landlord').postalAddress,'Bahnhofstrasse 2');
+ assert.equal(model.contacts[0].directness,'intermediary');
+ assert.equal(model.price,'CHF 1,800 / month');
+ assert.match(model.rentalHistory[0],/2018–2020/);
+ const markdown=renderPropertyCardsMarkdown([card]);
+ assert.match(markdown,/Owner \/ landlord:\*\* Confirmed Landlord/);
+ assert.match(markdown,/host@example.org/);
+ assert.doesNotMatch(markdown,/internal-property-1|Property ID|Aliases|Map reference|sha256/i);
+});
+
+test('P133.1 ImmoGR UI uses the shared display model and English presentation labels',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
+ const exporter=await readFile(new URL('../scripts/immogr-property-card-export.mjs',import.meta.url),'utf8');
+ assert.match(ui,/toPropertyDisplayModel\(card\)/);
+ assert.doesNotMatch(ui,/card\.roles\.map\(role=>role\.name\)/);
+ assert.match(ui,/Property address:/);
+ assert.match(ui,/Owner \/ landlord:/);
+ assert.match(exporter,/renderPropertyCardsMarkdown\(cards\)/);
+});
