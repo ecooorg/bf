@@ -777,7 +777,7 @@ const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
 ]);
 export function isPropertyExtractionSourceFamily(family:string):boolean { return PROPERTY_EXTRACTION_SOURCE_FAMILIES.has(String(family||'')); }
 // Bump to reprocess already-captured text from newly eligible historic source families.
-const PROPERTY_EXTRACTION_PARSER_VERSION = 23;
+const PROPERTY_EXTRACTION_PARSER_VERSION = 24;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
   if(!localities.length)return [];
@@ -966,7 +966,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
     return [{propertyId,localityId:locality.id,displayName:title,unitType,address,aliases:[],roles,
       description:'Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.',
       rentalEpisodes:year?[{from:String(year),to:null,format:'catalogue publication; exact rental dates unverified',evidenceIds:[doc.documentId].filter(Boolean)}]:[],
-      roles:[],contacts,mapReference:map?map[1]:null,rooms:rooms?Number((rooms[1]||rooms[2]).replace(',','.')):null,areaSqm:area?Number(area[1]||area[2]):null,
+      contacts,mapReference:map?map[1]:null,rooms:rooms?Number((rooms[1]||rooms[2]).replace(',','.')):null,areaSqm:area?Number(area[1]||area[2]):null,
       evidence:[{sourceId:doc.sourceId||'',documentId:doc.documentId||'',url:doc.url||'',title:doc.title||'',entry:title,quote:detailQuote.slice(0,500),publishedAt:doc.publishedAt||null,retrievedAt:doc.retrievedAt||now,confidence:'medium'}],
       status:'needs_review',updatedAt:now,extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:family,publicationYear:year}}];
   });

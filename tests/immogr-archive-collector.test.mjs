@@ -895,7 +895,7 @@ test('locality rental discovery seeds Switzerland Tourism and Flims official cat
  assert.match(collector,/deterministic_switzerland_tourism_locality_catalogue/);
  assert.match(collector,/chalet\.myswitzerland\.com\/ferienwohnung\/'\+locality\.id/);
  assert.match(collector,/shop\.flimslaax\.com\/FlimsLaax\/ukv\?lang=de/);
- assert.match(collector,/PROPERTY_EXTRACTION_PARSER_VERSION = 22/);
+ assert.match(collector,/PROPERTY_EXTRACTION_PARSER_VERSION = 24/);
 });
 
 
