@@ -16558,19 +16558,6 @@
       "sourceType": "public_archive_catalogue_record"
     },
     {
-      "recordId": "src-a4b4cc079c7f4e8d",
-      "sourceId": "src-a4b4cc079c7f4e8d",
-      "locality": "bonaduz",
-      "family": "rental_portals",
-      "title": "Leukerbad",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/leukerbad",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Bonaduz | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/bonaduz/"
-    },
-    {
       "recordId": "src-f9c8ff6fedd58140",
       "sourceId": "src-f9c8ff6fedd58140",
       "locality": "bonaduz",
@@ -16740,7 +16727,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "bonaduz",
-  "lastCollectionAt": "2026-12-03T09:56:39.345Z",
+  "lastCollectionAt": "2026-12-03T09:56:45.649Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
