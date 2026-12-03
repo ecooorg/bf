@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T09:40:11.749Z",
+  "generatedAt": "2026-12-03T09:46:33.852Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -13,8 +13,8 @@
     "tschiertschen": {
       "queue": {
         "total": 127,
-        "pending": 0,
-        "captured": 110,
+        "pending": 1,
+        "captured": 109,
         "metadata_only": 7,
         "manual_review": 10,
         "error": 0,
@@ -166,8 +166,8 @@
           "total": 14
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -1141,8 +1141,8 @@
     "bonaduz": {
       "queue": {
         "total": 9,
-        "pending": 0,
-        "captured": 7,
+        "pending": 1,
+        "captured": 6,
         "metadata_only": 0,
         "manual_review": 2,
         "error": 0,
@@ -1177,8 +1177,8 @@
           "total": 5
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
@@ -1300,8 +1300,8 @@
     "churwalden": {
       "queue": {
         "total": 15,
-        "pending": 0,
-        "captured": 12,
+        "pending": 1,
+        "captured": 11,
         "metadata_only": 0,
         "manual_review": 3,
         "error": 0,
@@ -1336,8 +1336,8 @@
           "total": 12
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -1627,8 +1627,8 @@
     "felsberg": {
       "queue": {
         "total": 4,
-        "pending": 0,
-        "captured": 3,
+        "pending": 1,
+        "captured": 2,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -1654,8 +1654,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -1777,8 +1777,8 @@
     "haldenstein": {
       "queue": {
         "total": 8,
-        "pending": 0,
-        "captured": 6,
+        "pending": 1,
+        "captured": 5,
         "metadata_only": 0,
         "manual_review": 2,
         "error": 0,
@@ -1804,8 +1804,8 @@
           "total": 5
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -1927,8 +1927,8 @@
     "igis": {
       "queue": {
         "total": 3,
-        "pending": 0,
-        "captured": 2,
+        "pending": 1,
+        "captured": 1,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -1954,8 +1954,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -2077,8 +2077,8 @@
     "landquart": {
       "queue": {
         "total": 10,
-        "pending": 0,
-        "captured": 9,
+        "pending": 1,
+        "captured": 8,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -2131,8 +2131,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -2254,8 +2254,8 @@
     "maladers": {
       "queue": {
         "total": 11,
-        "pending": 0,
-        "captured": 10,
+        "pending": 1,
+        "captured": 9,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -2281,8 +2281,8 @@
           "total": 8
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -2404,8 +2404,8 @@
     "malix": {
       "queue": {
         "total": 3,
-        "pending": 0,
-        "captured": 2,
+        "pending": 1,
+        "captured": 1,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -2422,8 +2422,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -3022,8 +3022,8 @@
     "trimmis": {
       "queue": {
         "total": 6,
-        "pending": 0,
-        "captured": 3,
+        "pending": 1,
+        "captured": 2,
         "metadata_only": 0,
         "manual_review": 3,
         "error": 0,
@@ -3049,8 +3049,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 2,
           "error": 0,
@@ -3172,8 +3172,8 @@
     "trin": {
       "queue": {
         "total": 8,
-        "pending": 0,
-        "captured": 6,
+        "pending": 1,
+        "captured": 5,
         "metadata_only": 0,
         "manual_review": 2,
         "error": 0,
@@ -3208,8 +3208,8 @@
           "total": 5
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -3631,8 +3631,8 @@
     "untervaz": {
       "queue": {
         "total": 9,
-        "pending": 0,
-        "captured": 8,
+        "pending": 1,
+        "captured": 7,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -3667,8 +3667,8 @@
           "total": 6
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -3790,8 +3790,8 @@
     "zizers": {
       "queue": {
         "total": 11,
-        "pending": 0,
-        "captured": 10,
+        "pending": 1,
+        "captured": 9,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -3835,8 +3835,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -3958,8 +3958,8 @@
     "cazis": {
       "queue": {
         "total": 8,
-        "pending": 0,
-        "captured": 6,
+        "pending": 1,
+        "captured": 5,
         "metadata_only": 0,
         "manual_review": 2,
         "error": 0,
@@ -3994,8 +3994,8 @@
           "total": 3
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
@@ -4453,8 +4453,8 @@
     "flims": {
       "queue": {
         "total": 8,
-        "pending": 0,
-        "captured": 7,
+        "pending": 1,
+        "captured": 6,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -4489,8 +4489,8 @@
           "total": 3
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -4771,8 +4771,8 @@
     "jenins": {
       "queue": {
         "total": 7,
-        "pending": 0,
-        "captured": 3,
+        "pending": 1,
+        "captured": 2,
         "metadata_only": 0,
         "manual_review": 4,
         "error": 0,
@@ -4798,8 +4798,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 3,
           "error": 0,
@@ -4921,8 +4921,8 @@
     "laax": {
       "queue": {
         "total": 15,
-        "pending": 1,
-        "captured": 13,
+        "pending": 2,
+        "captured": 12,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -4975,8 +4975,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 1,
-          "captured": 1,
+          "pending": 2,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -5098,8 +5098,8 @@
     "lenzerheide": {
       "queue": {
         "total": 7,
-        "pending": 0,
-        "captured": 6,
+        "pending": 1,
+        "captured": 5,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -5125,8 +5125,8 @@
           "total": 5
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -5248,8 +5248,8 @@
     "maienfeld": {
       "queue": {
         "total": 8,
-        "pending": 0,
-        "captured": 7,
+        "pending": 1,
+        "captured": 6,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -5293,8 +5293,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -5575,8 +5575,8 @@
     "mastrils": {
       "queue": {
         "total": 2,
-        "pending": 0,
-        "captured": 1,
+        "pending": 1,
+        "captured": 0,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -5593,8 +5593,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -5716,8 +5716,8 @@
     "parpan": {
       "queue": {
         "total": 2,
-        "pending": 0,
-        "captured": 1,
+        "pending": 1,
+        "captured": 0,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -5734,8 +5734,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -5857,8 +5857,8 @@
     "pratval": {
       "queue": {
         "total": 11,
-        "pending": 0,
-        "captured": 9,
+        "pending": 1,
+        "captured": 8,
         "metadata_only": 0,
         "manual_review": 2,
         "error": 0,
@@ -5884,8 +5884,8 @@
           "total": 8
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
@@ -6007,8 +6007,8 @@
     "rodels": {
       "queue": {
         "total": 7,
-        "pending": 0,
-        "captured": 6,
+        "pending": 1,
+        "captured": 5,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -6034,8 +6034,8 @@
           "total": 4
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -6157,8 +6157,8 @@
     "rothenbrunnen": {
       "queue": {
         "total": 16,
-        "pending": 0,
-        "captured": 15,
+        "pending": 1,
+        "captured": 14,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -6193,8 +6193,8 @@
           "total": 12
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -6316,8 +6316,8 @@
     "says": {
       "queue": {
         "total": 24,
-        "pending": 12,
-        "captured": 11,
+        "pending": 13,
+        "captured": 10,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -6343,8 +6343,8 @@
           "total": 22
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -6466,8 +6466,8 @@
     "scharans": {
       "queue": {
         "total": 12,
-        "pending": 0,
-        "captured": 11,
+        "pending": 1,
+        "captured": 10,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -6502,8 +6502,8 @@
           "total": 8
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -6625,8 +6625,8 @@
     "sils-im-domleschg": {
       "queue": {
         "total": 15,
-        "pending": 0,
-        "captured": 14,
+        "pending": 1,
+        "captured": 13,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -6661,8 +6661,8 @@
           "total": 12
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -6784,8 +6784,8 @@
     "st-peter": {
       "queue": {
         "total": 8,
-        "pending": 0,
-        "captured": 6,
+        "pending": 1,
+        "captured": 5,
         "metadata_only": 0,
         "manual_review": 2,
         "error": 0,
@@ -6811,8 +6811,8 @@
           "total": 6
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -6934,8 +6934,8 @@
     "summaprada": {
       "queue": {
         "total": 3,
-        "pending": 0,
-        "captured": 2,
+        "pending": 1,
+        "captured": 1,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -6952,8 +6952,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -7075,8 +7075,8 @@
     "thusis": {
       "queue": {
         "total": 15,
-        "pending": 0,
-        "captured": 14,
+        "pending": 1,
+        "captured": 13,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -7120,8 +7120,8 @@
           "total": 2
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -7243,8 +7243,8 @@
     "valbella": {
       "queue": {
         "total": 2,
-        "pending": 0,
-        "captured": 1,
+        "pending": 1,
+        "captured": 0,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -7261,8 +7261,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 1,
+          "pending": 1,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
