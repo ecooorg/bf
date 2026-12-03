@@ -36,10 +36,22 @@ function addressKey(p: CanonicalProperty): string {
   const a = fold(p.address);
   return a.length >= 8 ? p.localityId + '|' + a : '';
 }
-function egidKey(p: CanonicalProperty): string {
-  const id = p.officialGwr?.identity || {};
-  const egid = String(id.EGID || '').trim(), egaid = String(id.EGAID || '').trim();
-  return egid && egaid ? p.localityId + '|gwr|' + egid + '|' + egaid : '';
+function dwellingIdentityKey(p: CanonicalProperty): string {
+  const identity = p.officialGwr?.identity || {};
+  const dwelling = p.officialGwr?.dwelling || {};
+  const ewid = String(dwelling.EWID || identity.EWID || '').trim();
+  const egid = String(identity.EGID || '').trim();
+  return ewid ? p.localityId + '|gwr-dwelling|' + (egid || 'unknown-building') + '|' + ewid : '';
+}
+function listingIdentityUrl(value: unknown): string {
+  const url = canonicalUrl(value);
+  if (!url) return '';
+  try {
+    const parsed = new URL(url);
+    const path = parsed.pathname.toLowerCase();
+    if (!path || path === '/' || /\\/(impressum|kontakt|contact|about|ueber-uns|über-uns|team|unternehmen|company|agency)(\\/|$)/i.test(path)) return '';
+    return url;
+  } catch { return ''; }
 }
 function unitFingerprint(p: CanonicalProperty): string {
   const rooms = p.rooms == null ? '' : String(Number(p.rooms).toFixed(1));
@@ -49,23 +61,18 @@ function unitFingerprint(p: CanonicalProperty): string {
 }
 function sameUnit(a: CanonicalProperty, b: CanonicalProperty): boolean {
   if (a.localityId !== b.localityId) return false;
-  const au = new Set((a.evidence || []).map(e => canonicalUrl(e.url)).filter(Boolean));
-  if ((b.evidence || []).some(e => { const u = canonicalUrl(e.url); return u && au.has(u); })) return true;
-  const ga = egidKey(a), gb = egidKey(b);
-  if (ga && ga === gb) {
-    const [ar, aaSqm, an] = unitFingerprint(a).split('|');
-    const [br, baSqm, bn] = unitFingerprint(b).split('|');
-    if ((ar && br && ar === br && aaSqm && baSqm && aaSqm === baSqm) || (an && bn && an === bn)) return true;
-  }
-  const aa = addressKey(a), ab = addressKey(b);
-  if (!aa || aa !== ab) return false;
+  const au = new Set((a.evidence || []).map(e => listingIdentityUrl(e.url)).filter(Boolean));
+  if ((b.evidence || []).some(e => { const u = listingIdentityUrl(e.url); return u && au.has(u); })) return true;
+  const ga = dwellingIdentityKey(a), gb = dwellingIdentityKey(b);
   const fa = unitFingerprint(a), fb = unitFingerprint(b);
   const [ar, aaSqm, an] = fa.split('|'), [br, baSqm, bn] = fb.split('|');
-  if (an && bn && an !== bn) return false;
-  if (ar && br && ar !== br) return false;
-  if (aaSqm && baSqm && aaSqm !== baSqm) return false;
-  // Address alone is not enough: multiple apartments can share a building address.
-  return Boolean((ar && br && ar === br && aaSqm && baSqm && aaSqm === baSqm) || (an && bn && an === bn));
+  const compatibleSize = (!ar || !br || ar === br) && (!aaSqm || !baSqm || aaSqm === baSqm);
+  if (ga && ga === gb && compatibleSize && (!an || !bn || an === bn)) return true;
+  const aa = addressKey(a), ab = addressKey(b);
+  if (!aa || aa !== ab) return false;
+  // A shared street address/EGID and matching floorplan are not enough to prove one dwelling.
+  // Merge by address only when both records carry the same explicit unit identifier.
+  return Boolean(an && bn && an === bn && compatibleSize);
 }
 function mergeUnique<T>(a: T[] = [], b: T[] = [], key: (v: T) => string): T[] {
   const out = [...a], seen = new Set(out.map(key));
