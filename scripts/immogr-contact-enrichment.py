@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Third-pass ImmoGR contact enrichment v1.4 from property-specific evidence and verified agency contacts."""
+"""Third-pass ImmoGR contact enrichment v1.5 from property-specific evidence and verified agency contacts."""
 from __future__ import annotations
 import json, re, unicodedata
 from pathlib import Path
@@ -50,7 +50,18 @@ PROPERTY_CONTACTS = {
     "Haus Montana 1/9": {"address":"Fadail 3, 7078 Lenzerheide","phone":"+41 77 466 93 60","email":"haus-montana@bluewin.ch","url":"https://www.graubuenden.ch/de/beherbergung/haus-montana-19","confidence":"high","note":"Öffentliche Objektkontaktangaben im Tourismus-Eintrag; Objektadresse/Verwaltungsadresse bitte vor Ort bestätigen."},
     "Tgesa La Roiva 30": {"address":"Voa Davos Lai 15, 7078 Lenzerheide","phone":"+41 81 385 01 01","email":"info@tgesalaroiva.ch","url":"https://www.graubuenden.ch/de/beherbergung/tgesa-la-roiva-30","confidence":"high","note":"Öffentlicher Kontakt und Adresse im objektbezogenen Tourismus-Eintrag."},
     "Casa Admisa": {"address":"Via Cangina 8B, 7017 Flims","phone":"+41 79 337 07 23","email":"casa.admisa@gmail.com","url":"https://www.allbiz.ch/casa-admisa-ferienwohnung-079-337-07-23","confidence":"medium","note":"Öffentlicher Verzeichniseintrag für Casa Admisa; Kontaktdaten und Objektzuordnung bestätigen."},
-    "Hapimag Resort Flims": {"address":"Via Gutveina 8A, 7018 Flims Waldhaus","phone":"+41 81 928 11 11","email":"flims@hapimag.com","url":"https://www.local.ch/en/d/flims-waldhaus/7018/hapimag-resort-flims-BbLd3pUzeFxq-3XyRlaVQw","confidence":"high","note":"Öffentlicher Resort-Kontakt; Zuordnung zu einer einzelnen Wohnung im Resort bestätigen."}
+    "Hapimag Resort Flims": {"address":"Via Gutveina 8A, 7018 Flims Waldhaus","phone":"+41 81 928 11 11","email":"flims@hapimag.com","url":"https://www.local.ch/en/d/flims-waldhaus/7018/hapimag-resort-flims-BbLd3pUzeFxq-3XyRlaVQw","confidence":"high","note":"Öffentlicher Resort-Kontakt; Zuordnung zu einer einzelnen Wohnung im Resort bestätigen."},
+    "Haus Montana 1/1": {"address":"Fadail 1, 7078 Lenzerheide","phone":None,"email":"haus-montana@bluewin.ch","url":"https://www.graubuenden.ch/en/lodging/haus-montana-11-0","confidence":"high","note":"Objektbezogener Tourismus-Eintrag; E-Mail ist Kontakt des Objekts."},
+    "Haus Montana 3/7": {"address":"Fadail 3, 7078 Lenzerheide","phone":None,"email":"haus-montana@bluewin.ch","url":"https://chalet.myswitzerland.com/location-vacances/lenzerheide/haus-montana-37-a128c16d541242e88a2909ec7c49edb9/","confidence":"high","note":"Objektbezogener Tourismus-Eintrag; E-Mail ist Kontakt des Objekts."},
+    "Tgesa La Roiva 27": {"address":"Voa Davos Lai 15, 7078 Lenzerheide","phone":"+41 81 385 01 01","email":"info@tgesalaroiva.ch","url":"https://www.graubuenden.ch/en/lodging/tgesa-la-roiva-27","confidence":"high","note":"Objektbezogener Tourismus-Eintrag mit Adresse und direktem Unterkunftskontakt."},
+    "Soleval Tavanera 174 Hongler": {"address":"Ferienzentrum Soleval, 7078 Lenzerheide","phone":"+41 79 473 91 49","email":"soleval174@gmail.com","url":"https://www.graubuenden.ch/de/beherbergung/soleval-tavanera-174-hongler","confidence":"high","note":"Objektbezogener Tourismus-Eintrag; Gebäude-/Ferienzentrumadresse, Wohnungszuordnung bestätigen."},
+    "A301": {"address":"Voa Davos Lai 1, 7078 Lenzerheide","phone":"+41 81 356 29 92","email":"ferien@bosshard-fewo.ch","url":"https://www.graubuenden.ch/de/beherbergung/a301","confidence":"high","note":"Objektbezogener Tourismus-Eintrag; Kontakt der Ferienwohnungsverwaltung."},
+    "Casa Jettli": {"address":"Via Davos 14, 7017 Flims Dorf","phone":"+41 81 927 77 11","email":"reservation@flimslaax.com","url":"https://chalet.myswitzerland.com/ferienwohnung/flims/casa-jettli-37f1b330e16e442baf1d2c0b7e0c21b2/","confidence":"high","note":"Objektbezogener Tourismus-Eintrag; Kontakt der Buchungsstelle, nicht zwingend Eigentümer."},
+    "Casa Ariana": {"address":"Via las Pleuncas 7, 7017 Flims Dorf","phone":"+41 81 927 77 11","email":"reservation@flimslaax.com","url":"https://chalet.myswitzerland.com/holiday-rentals/flims/casa-ariana-03682272918b45218ad4a2ac163dccc3/","confidence":"high","note":"Objektbezogener Tourismus-Eintrag; Kontakt der Buchungsstelle, nicht zwingend Eigentümer."},
+    "Arcula": {"address":"Via La Quadra 6, 7017 Flims Dorf","phone":"+41 81 927 77 11","email":"reservation@flimslaax.com","url":"https://chalet.myswitzerland.com/holiday-rentals/flims/arcula-57cbc085d93c477fb6bcad28cad60592/","confidence":"high","note":"Objektbezogener Tourismus-Eintrag; Kontakt der Buchungsstelle, nicht zwingend Eigentümer."},
+    "Mandola": {"address":"Via Nova 16, 7017 Flims Dorf","phone":"+41 81 927 77 11","email":"reservation@flimslaax.com","url":"https://chalet.myswitzerland.com/holiday-rentals/flims/mandola-695463c5bca44561890eb6f47f0a19d8/","confidence":"high","note":"Objektbezogener Tourismus-Eintrag; Kontakt der Buchungsstelle, nicht zwingend Eigentümer."},
+    "Holzerheim": {"address":"Via Conn 573, 7017 Flims Dorf","phone":"+41 79 433 67 49","email":"casty@conn.ch","url":"https://www.holzerheim.ch/","confidence":"high","note":"Официальный сайт объекта; прямой контакт хозяина/бронирования."},
+    "Casa Daida": {"address":"Via Prau Curtgin 1, 7017 Flims Dorf","phone":None,"email":None,"url":"https://www.graubuenden.ch/de/beherbergung/casa-daida","confidence":"high","note":"Адрес указан в официальном туристическом каталоге; телефон и email на странице не опубликованы."}
 }
 
 def jsonl(path):
@@ -208,10 +219,15 @@ for target in INDEX.get("targets",[]):
         for property_name,details in PROPERTY_CONTACTS.items():
             if norm(card.get("displayName")) != norm(property_name): continue
             src={"url":details["url"],"title":property_name+" — property-specific public listing"}
-            if details.get("address") and not clean_address_from_text(str(card.get("address") or ""),locality,postcodes):
+            if details.get("address") and str(card.get("address") or "") != details["address"]:
+                had_address=bool(card.get("address"))
                 card["address"]=details["address"]
                 mark(card,"address",src,details["confidence"],details["note"])
-                REPORT["cardsWithAddressAdded"]+=1; changed=True
+                if had_address:
+                    REPORT["cardsAddressCorrected"]=REPORT.get("cardsAddressCorrected",0)+1
+                else:
+                    REPORT["cardsWithAddressAdded"]+=1
+                changed=True
             role="Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения."
             if add_contact("phone",details.get("phone"),role,"property_specific_public_listing",src,details["confidence"]):
                 REPORT["propertyPhonesAdded"]+=1; changed=True
