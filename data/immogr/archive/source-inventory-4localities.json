@@ -14731,25 +14731,6 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
       "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-3b18b5cd1a2dbd6b",
-      "locality": "bonaduz",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Bonaduz: Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] 2011 5 Pläne auf 1 Blatt 1:12 500 ; E 9°21'-E 9°28'/N 46°50'-N 46°40' Zürich, ZB, Kartensammlung , 16 Jh 09: 46",
-      "url": "https://swisscollections.ch/Record/991037386339705501?sid=268753530",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Bonaduz%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
-      "sourceType": "public_catalogue_record",
-      "sourceId": "src-3b18b5cd1a2dbd6b",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-03T06:55:31.813Z",
-      "finalUrl": "https://swisscollections.ch/Record/991037386339705501?sid=268753530",
-      "captureReason": null,
-      "capturedAt": "2026-12-03T06:55:31.813Z"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14777,8 +14758,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "bonaduz",
-  "lastCollectionAt": "2026-12-03T06:55:31.813Z",
+  "collectionCursorLocality": "churwalden",
+  "lastCollectionAt": "2026-12-03T06:23:10.238Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
@@ -14860,8 +14841,8 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T06:55:26.912Z",
-      "leadsAdded": 36,
+      "lastProbedAt": "2026-12-03T06:11:22.511Z",
+      "leadsAdded": 30,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
@@ -14872,9 +14853,9 @@
         "openalex": "no_local_matches"
       },
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:30:19.098Z"
@@ -16382,7 +16363,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "bonaduz",
-  "lastDiscoveryAt": "2026-12-03T06:55:26.912Z",
+  "discoveryCursorLocality": "cazis",
+  "lastDiscoveryAt": "2026-12-03T06:51:06.467Z",
   "propertyProcessingCursorLocality": "maienfeld"
 }
