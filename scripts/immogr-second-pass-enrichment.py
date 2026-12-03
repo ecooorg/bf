@@ -185,6 +185,41 @@ for target in INDEX.get("targets",[]):
     REPORT["cardsChanged"] += changed
     propfile.write_text("\n".join(json.dumps(x,ensure_ascii=False,separators=(",",":")) for x in cards)+"\n",encoding="utf-8")
 
+# Recompute durable coverage from saved cards so idempotent reruns report cumulative state.
+coverage = {
+    "cardsWithReviewFlag": 0, "cardsWithFieldEvidence": 0, "fieldsMarkedForConfirmation": 0,
+    "cardsWithGwr": 0, "cardsWithExactGwr": 0, "cardsWithApproximateGwr": 0,
+    "cardsMissingAddress": 0, "cardsMissingRooms": 0, "cardsMissingArea": 0,
+    "cardsMissingRoles": 0, "cardsMissingContacts": 0, "cardsStillSparse": 0
+}
+total_cards = total_localities = 0
+for target in INDEX.get("targets", []):
+    pfile = ARCHIVE/target["id"]/"properties.jsonl"
+    if not pfile.exists(): continue
+    total_localities += 1
+    for card in jsonl(pfile):
+        total_cards += 1
+        flags = card.get("reviewFlags") or []
+        fields = card.get("fieldEvidence") or {}
+        gwr = card.get("officialGwr") or {}
+        coverage["cardsWithReviewFlag"] += int("требует подтверждение" in flags)
+        coverage["cardsWithFieldEvidence"] += int(bool(fields))
+        coverage["fieldsMarkedForConfirmation"] += len(fields)
+        coverage["cardsWithGwr"] += int(bool(gwr))
+        method = str(gwr.get("matchMethod") or "")
+        coverage["cardsWithExactGwr"] += int(method == "exact_unique_full_address")
+        coverage["cardsWithApproximateGwr"] += int(bool(gwr) and method != "exact_unique_full_address")
+        coverage["cardsMissingAddress"] += int(not card.get("address"))
+        coverage["cardsMissingRooms"] += int(card.get("rooms") in (None, ""))
+        coverage["cardsMissingArea"] += int(card.get("areaSqm") in (None, ""))
+        coverage["cardsMissingRoles"] += int(not card.get("roles"))
+        coverage["cardsMissingContacts"] += int(not card.get("contacts"))
+        coverage["cardsStillSparse"] += int(not card.get("address") and card.get("rooms") in (None, "")
+                                             and card.get("areaSqm") in (None, "")
+                                             and not card.get("roles") and not card.get("contacts"))
+REPORT.update(coverage)
+REPORT["cards"] = total_cards
+REPORT["localities"] = total_localities
 report_path=ARCHIVE/"second-pass-enrichment-report.json"
-report_path.write_text(json.dumps(REPORT,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+report_path.write_text(json.dumps(REPORT,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
 print(json.dumps(REPORT,ensure_ascii=False))
