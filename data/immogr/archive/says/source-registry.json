@@ -251,6 +251,18 @@
       "lastCheckedAt": "2026-12-03T10:52:21.474Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-551adc8e2baafc9e",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: CIA Reading Room cia-rdp82-00850r000200020049-4: JPRS ID: 8785 WEST EUROPE REPORT SCIENCE AND TECHNOLOGY",
+      "canonicalUrl": "https://archive.org/details/cia-readingroom-document-cia-rdp82-00850r000200020049-4",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T10:52:27.801Z",
+      "lastCheckedAt": "2026-12-03T10:52:27.801Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
