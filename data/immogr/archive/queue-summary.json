@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T08:06:11.546Z",
+  "generatedAt": "2026-12-03T08:08:09.321Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3846,7 +3846,7 @@
       },
       "documents": 10,
       "manualDocuments": 0,
-      "propertyCandidates": 0,
+      "propertyCandidates": 19,
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
@@ -3951,7 +3951,7 @@
         "2026": {
           "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
-          "propertyCandidates": 0
+          "propertyCandidates": 19
         }
       }
     },
@@ -4005,7 +4005,7 @@
       },
       "documents": 6,
       "manualDocuments": 0,
-      "propertyCandidates": 0,
+      "propertyCandidates": 11,
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
@@ -4110,7 +4110,7 @@
         "2026": {
           "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
-          "propertyCandidates": 0
+          "propertyCandidates": 11
         }
       }
     },
@@ -4341,7 +4341,7 @@
       },
       "documents": 10,
       "manualDocuments": 0,
-      "propertyCandidates": 0,
+      "propertyCandidates": 16,
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
@@ -4446,7 +4446,7 @@
         "2026": {
           "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
-          "propertyCandidates": 0
+          "propertyCandidates": 16
         }
       }
     },
@@ -6672,7 +6672,7 @@
       },
       "documents": 14,
       "manualDocuments": 0,
-      "propertyCandidates": 0,
+      "propertyCandidates": 1,
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
@@ -6822,7 +6822,7 @@
       },
       "documents": 6,
       "manualDocuments": 0,
-      "propertyCandidates": 0,
+      "propertyCandidates": 1,
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
@@ -7131,7 +7131,7 @@
       },
       "documents": 12,
       "manualDocuments": 0,
-      "propertyCandidates": 0,
+      "propertyCandidates": 4,
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
@@ -7272,7 +7272,7 @@
       },
       "documents": 1,
       "manualDocuments": 0,
-      "propertyCandidates": 0,
+      "propertyCandidates": 26,
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
