@@ -16558,19 +16558,6 @@
       "sourceType": "public_archive_catalogue_record"
     },
     {
-      "recordId": "src-8a8bf109d0809efb",
-      "sourceId": "src-8a8bf109d0809efb",
-      "locality": "bonaduz",
-      "family": "rental_portals",
-      "title": "Brissago / Isole di Brissago",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/brissago-isole-di-brissago",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Bonaduz | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/bonaduz/"
-    },
-    {
       "recordId": "src-7ca458d6232e8c2f",
       "sourceId": "src-7ca458d6232e8c2f",
       "locality": "bonaduz",
@@ -16701,7 +16688,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "bonaduz",
-  "lastCollectionAt": "2026-12-03T09:56:58.316Z",
+  "lastCollectionAt": "2026-12-03T09:57:04.549Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
