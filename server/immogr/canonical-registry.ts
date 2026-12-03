@@ -236,7 +236,7 @@ export function propertyCardsArchiveMarkdownToResidentialProperties(markdown: st
       : /listing_agency|agency|agentur|makler|broker/i.test(contactText) ? 'agency'
       : /tourismusbüro|tourist.?office|guest.?information|verkehrsverein/i.test(contactText) ? 'tourism_office'
       : /gastgeber|host/i.test(contactText) ? 'host'
-      : /eigentümer|eigentumer|\\bowner\\b|\\blandlord\\b|vermieter/i.test(contactText) ? 'owner_landlord'
+      : /eigentümer|eigentumer|(?:^|[^a-z])owner(?:$|[^a-z])|(?:^|[^a-z])landlord(?:$|[^a-z])|vermieter/i.test(contactText) ? 'owner_landlord'
       : 'public_contact_role_unverified';
     const contactDirectness = ['property_manager','agency','tourism_office'].includes(contactRole) ? 'intermediary_contact'
       : contactRole === 'host' ? 'direct_host_contact'
@@ -431,7 +431,7 @@ async function enrichArchivedPropertyContacts(properties: CanonicalProperty[], r
               : /immobilienagentur|agentur|agency|makler|broker|vermittlung/i.test(context) ? 'agency'
               : /tourismusbüro|tourist.?office|guest.?information|verkehrsverein/i.test(context) ? 'tourism_office'
               : /gastgeber|host/i.test(context) ? 'host'
-              : /eigentümer|eigentumer|\\bowner\\b|\\blandlord\\b|vermieter/i.test(context) ? 'owner_landlord'
+              : /eigentümer|eigentumer|(?:^|[^a-z])owner(?:$|[^a-z])|(?:^|[^a-z])landlord(?:$|[^a-z])|vermieter/i.test(context) ? 'owner_landlord'
               : 'public_contact_role_unverified';
             const directness = ['property_manager','agency','tourism_office'].includes(role) ? 'intermediary_contact'
               : role === 'host' ? 'direct_host_contact'
