@@ -17175,6 +17175,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
+    },
+    {
+      "recordId": "src-78fc764441cd4d9f",
+      "sourceId": "src-78fc764441cd4d9f",
+      "locality": "scharans",
+      "family": "rental_portals",
+      "title": "Rollstuhlgängig",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_obstacle_free=true&noidx=1",
+      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Scharans - Schweiz Tourismus",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/scharans/"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -17203,7 +17216,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "scharans",
-  "lastCollectionAt": "2026-12-03T17:53:02.605Z",
+  "lastCollectionAt": "2026-12-03T17:53:17.041Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
