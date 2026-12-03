@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-03T07:53:08.587Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c7b4c40b9c927161",
+      "localityId": "trimmis",
+      "name": "Wohnung mieten in Trimmis - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:53:43.758Z",
+      "lastCheckedAt": "2026-12-03T07:53:43.758Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
