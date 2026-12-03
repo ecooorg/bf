@@ -775,3 +775,27 @@ test('tourism rental portal pages yield named property cards without confusing n
  assert.ok(candidates.some(candidate=>candidate.displayName==='Schweizerhof 501 Mü'));
  assert.ok(candidates.some(candidate=>candidate.displayName==='Soleval Tavanera 174 Hongler'));
 });
+
+
+test('New Search invalidates the selected locality remote archive cache before UI refresh',async()=>{
+ const {readArchiveRepositoryText,invalidateLocalityArchiveCache}=await import('../server/immogr/locality-archive.ts');
+ const previousFetch=global.fetch;
+ const previousToken=process.env.IMMOGR_GITHUB_TOKEN;
+ const previousRepo=process.env.IMMOGR_GITHUB_REPOSITORY;
+ delete process.env.IMMOGR_GITHUB_TOKEN;
+ process.env.IMMOGR_GITHUB_REPOSITORY='ecooorg/bf';
+ const unique='cache-invalidation-'+Date.now()+'.txt';
+ let reads=0;
+ global.fetch=async()=>new Response('archive-v'+(++reads),{status:200,headers:{'content-type':'text/plain'}});
+ try{
+  const file='data/immogr/archive/chur/'+unique;
+  assert.equal(await readArchiveRepositoryText(file),'archive-v1');
+  invalidateLocalityArchiveCache('chur');
+  assert.equal(await readArchiveRepositoryText(file),'archive-v2');
+  assert.equal(reads,2);
+ }finally{
+  global.fetch=previousFetch;
+  if(previousToken===undefined)delete process.env.IMMOGR_GITHUB_TOKEN;else process.env.IMMOGR_GITHUB_TOKEN=previousToken;
+  if(previousRepo===undefined)delete process.env.IMMOGR_GITHUB_REPOSITORY;else process.env.IMMOGR_GITHUB_REPOSITORY=previousRepo;
+ }
+});
