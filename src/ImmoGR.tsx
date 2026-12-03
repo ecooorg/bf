@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { toPropertyDisplayModel, type PropertyCardInput } from './immogr/property-display-model';
 type ArchiveCard = PropertyCardInput & {
+  supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt?: string; sourceFamily?: string; pageCount?: number; sha256?: string }>;
   id: string; url: string; host: string; sourceId: string; excerpt: string;
   evidence: NonNullable<PropertyCardInput['evidence']>;
   rentalEpisodes: NonNullable<PropertyCardInput['rentalEpisodes']>;
