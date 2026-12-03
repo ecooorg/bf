@@ -14668,6 +14668,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
       "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-787e8ac022add974",
+      "locality": "bonaduz",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Bonaduz: Die Sammlung in den Pfarreien",
+      "url": "https://www.e-periodica.ch/view/ims-005/1951/88/84",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Bonaduz%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-d82cb5633befbf9b",
+      "locality": "bonaduz",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Bonaduz: /view/ims-005/1951/88/85",
+      "url": "https://www.e-periodica.ch/view/ims-005/1951/88/85",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Bonaduz%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-c8343e412f866c67",
+      "locality": "bonaduz",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Bonaduz: /view/ims-005/1951/88/104",
+      "url": "https://www.e-periodica.ch/view/ims-005/1951/88/104",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Bonaduz%20Graub%C3%BCnden&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b2baa4dbf116e79f",
+      "locality": "bonaduz",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Bonaduz: [Zementwarenfabrik Bonaduz (Zementfabrik)] [Dokumentensammlung] 1914-1928 Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bc 5",
+      "url": "https://swisscollections.ch/Record/991098494649705501?sid=268753181",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Bonaduz%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2645d66a41cc9c6c",
+      "locality": "bonaduz",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Bonaduz: [Hamilton Bonaduz AG - Bonaduz/Domat/Ems] [Dokumentensammlung] 1982- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I F 203",
+      "url": "https://swisscollections.ch/Record/991011206359705501?sid=268753181",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Bonaduz%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-2c89008e372f804e",
+      "locality": "bonaduz",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Bonaduz: Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] 2011 5 Pläne auf 1 Blatt 1:12 500 ; E 9°21'-E 9°28'/N 46°50'-N 46°40' Zürich, ZB, Kartensammlung , 16 Jh 09: 46",
+      "url": "https://swisscollections.ch/Record/991037386339705501?sid=268753181",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Bonaduz%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14778,8 +14856,8 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T21:19:02.348Z",
-      "leadsAdded": 24,
+      "lastProbedAt": "2026-12-03T06:11:22.511Z",
+      "leadsAdded": 30,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
@@ -14787,17 +14865,12 @@
         "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_local_matches"
       },
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:30:19.098Z"
@@ -16315,7 +16388,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "araschgen",
-  "lastDiscoveryAt": "2026-12-03T06:08:17.602Z",
+  "discoveryCursorLocality": "bonaduz",
+  "lastDiscoveryAt": "2026-12-03T06:11:22.511Z",
   "propertyProcessingCursorLocality": "flims"
 }
