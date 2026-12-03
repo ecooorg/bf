@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-02T17:15:40.762Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-40560accf166c86e",
+      "localityId": "domleschg",
+      "name": "Wohnung mieten in Domleschg - 3 Angebote - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/gemeinde-domleschg/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T08:05:23.223Z",
+      "lastCheckedAt": "2026-12-03T08:05:23.223Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

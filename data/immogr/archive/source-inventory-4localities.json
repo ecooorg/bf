@@ -16215,11 +16215,17 @@
       "title": "Wohnung mieten in Domleschg - 3 Angebote - RealAdvisor",
       "url": "https://realadvisor.ch/de/mieten/gemeinde-domleschg/wohnung",
       "period": "Current rental/accommodation listing result for domleschg; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Domleschg%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-40560accf166c86e",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T08:05:23.223Z",
+      "finalUrl": "https://realadvisor.ch/de/mieten/gemeinde-domleschg/wohnung",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T08:05:23.223Z"
     },
     {
       "recordId": "src-964b3bf451674399",
@@ -16338,8 +16344,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "cazis",
-  "lastCollectionAt": "2026-12-03T08:05:18.583Z",
+  "collectionCursorLocality": "domleschg",
+  "lastCollectionAt": "2026-12-03T08:05:23.223Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
