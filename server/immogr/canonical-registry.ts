@@ -45,7 +45,11 @@ function sameUnit(a: CanonicalProperty, b: CanonicalProperty): boolean {
   const au = new Set((a.evidence || []).map(e => canonicalUrl(e.url)).filter(Boolean));
   if ((b.evidence || []).some(e => { const u = canonicalUrl(e.url); return u && au.has(u); })) return true;
   const ga = egidKey(a), gb = egidKey(b);
-  if (ga && ga === gb) return true;
+  if (ga && ga === gb) {
+    const [ar, aaSqm, an] = unitFingerprint(a).split('|');
+    const [br, baSqm, bn] = unitFingerprint(b).split('|');
+    if ((ar && br && ar === br && aaSqm && baSqm && aaSqm === baSqm) || (an && bn && an === bn)) return true;
+  }
   const aa = addressKey(a), ab = addressKey(b);
   if (!aa || aa !== ab) return false;
   const fa = unitFingerprint(a), fb = unitFingerprint(b);
