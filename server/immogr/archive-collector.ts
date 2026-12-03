@@ -968,7 +968,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       const address=street?.[0]||localPostalMatch?.[0]||'';
       const room=quote.match(/\b\d+(?:[.,]\d+)?\s*(?:zimmer|rooms?)\b/i);
       const areaLine=contextLines.find((line:string)=>/(?:zimmer|wohnung|penthouse|maisonette|studio|apartment)/i.test(line)&&/\b\d+(?:[.,]\d+)?\s*m²\b/i.test(line));
-      const area=areaLine?.match(/\b\d+(?:[.,]\d+)?\s*m²\b/i)||null;
+      const areaSqm=areaLine?reliableAreaSqmFromQuote(areaLine):null;
       const detailLine=[...contextLines].reverse().find((line:string)=>/^mehr erfahren über:/i.test(line));
       const detailName=detailLine?detailLine.replace(/^mehr erfahren über:\s*/i,'').trim():'';
       if(!detailName&&!street&&!(localPostalMatch&&room))continue;
