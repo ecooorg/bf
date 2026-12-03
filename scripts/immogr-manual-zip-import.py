@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Import owner-supplied ImmoGR ZIP exports into locality-scoped evidence files.
 
-Raw ZIPs stay in manual_uploads. SQLite/GeoJSON are parsed on the runner; only
+Raw ZIPs stay in manual_uploads. SQLite/GeoJSON are parsed on the runner; locality exports only
 matched public-register facts and extracted PDF source files are committed.
 """
 from __future__ import annotations
