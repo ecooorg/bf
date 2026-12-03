@@ -1,3 +1,7 @@
+## 2026-12-03 — follow through rental portal detail links
+
+The scheduled collector now expands per-property detail links from public rental catalogue landing pages immediately, rather than waiting for every other locality lead to be exhausted. These detail pages are where street addresses and listing contact details may be published. Existing HTTPS, same-host, locality-relevance and archive-hint gates remain in force. Regression coverage verifies the portal-specific queue behavior. The recurring contact audit also reports the count of cards that still have no captured contact fields.
+
 ## 2026-12-03 — contact coverage audit on every collector cycle
 
 The five-minute archive collector now audits all saved property cards against their linked captured source text before each collection cycle. Potential omissions (published phone, email, explicitly labelled postal/contact address, or named contact near a matching listing) are recorded in the Actions step summary and surfaced as workflow warnings. The audit is evidence-only and does not invent contact data or treat global page-footer contacts as listing contacts. Regression tests cover both positive detection and footer false-positive rejection.
