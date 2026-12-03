@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-03T07:27:58.358Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-19a952737eda107e",
+      "localityId": "rodels",
+      "name": "Wohnung mieten in Rodels (7415) - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7415-rodels/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:28:17.636Z",
+      "lastCheckedAt": "2026-12-03T07:28:17.636Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
