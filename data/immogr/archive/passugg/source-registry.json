@@ -479,6 +479,18 @@
       "lastCheckedAt": "2026-12-03T06:54:54.012Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3698cf3fbf47f094",
+      "localityId": "passugg",
+      "name": "Wohnung mieten in Passugg (7062) - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7062-passugg/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:34:43.702Z",
+      "lastCheckedAt": "2026-12-03T07:34:43.702Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
