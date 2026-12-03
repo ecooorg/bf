@@ -40,7 +40,7 @@ Use lawful public retrieval only. Respect robots, authentication, paywalls, CAPT
 
 | Capability | Status | Evidence / boundary |
 |---|---|---|
-| Saved-card-first locality view | IMPLEMENTED | Selecting a locality immediately loads saved cards; the API merges legacy durable saved-run cards with canonical `properties.jsonl` records without duplicating matching source URLs. |
+| Saved-card-first locality view | IMPLEMENTED | Application startup loads a combined register from all 45 locality `properties.jsonl` archives plus the durable saved-card register, labels cards by locality, and displays them together. The locality selector filters the same view to one locality; New search remains scoped to that locality. |
 | 45 locality profiles | IMPLEMENTED | The locality index contains the four calibration localities plus 41 additional targets; every target has a dedicated archive workspace. |
 | Scheduled source collection | IMPLEMENTED / PARTIAL | GitHub Actions runs every five minutes; each cycle selects five localities sequentially, prioritizes empty-card archives, probes registered providers and captures up to one pending source per locality within a 240-second budget. Nine successful cycles cover the 45-locality target set in approximately 45 minutes. Render KeepAlive remains liveness-only. Coverage and source-family completeness are not yet achieved. |
 | Admission/relevance filtering | IMPLEMENTED | Whole-phrase locality signal, date-window checks, junk-title and search-index rejection run before queue admission; current-tourism links are restricted to accommodation-related sources; non-accommodation tourism pages and IIIF stubs are excluded; captured content is checked before archiving. |
