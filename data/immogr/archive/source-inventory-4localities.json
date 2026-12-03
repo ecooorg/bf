@@ -16907,19 +16907,6 @@
       "capturedAt": "2026-12-03T11:54:04.123Z"
     },
     {
-      "recordId": "src-e1055c04b7bc9595",
-      "sourceId": "src-e1055c04b7bc9595",
-      "locality": "jenins",
-      "family": "rental_portals",
-      "title": "La Chaux-de-Fonds",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/la-chaux-de-fonds",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Jenins | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/jenins/"
-    },
-    {
       "recordId": "src-208d90501d17df93",
       "sourceId": "src-208d90501d17df93",
       "locality": "jenins",
@@ -16998,7 +16985,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "jenins",
-  "lastCollectionAt": "2026-12-03T11:54:51.381Z",
+  "lastCollectionAt": "2026-12-03T11:54:56.984Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
