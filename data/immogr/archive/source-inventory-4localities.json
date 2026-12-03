@@ -15890,15 +15890,14 @@
       "url": "https://chalet.myswitzerland.com/ferienwohnung/passugg/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
       "sourceType": "public_property_portal_seed",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-03T08:01:56.441Z",
-      "lastError": "fetch failed",
-      "nextAttemptAt": "2026-12-03T08:07:16.425Z",
-      "failureClass": "transient"
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-03T08:41:39.406Z",
+      "lastError": "SOURCE_HTTP_404",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-860af2afd2514688",
@@ -16381,8 +16380,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T08:41:34.094Z",
+  "collectionCursorLocality": "passugg",
+  "lastCollectionAt": "2026-12-03T08:41:39.406Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
