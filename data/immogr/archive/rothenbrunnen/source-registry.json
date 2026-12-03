@@ -95,6 +95,18 @@
       "lastCheckedAt": "2026-12-03T07:28:03.281Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-529d5d3de249367e",
+      "localityId": "rothenbrunnen",
+      "name": "Ferienwohnungen in Rothenbrunnen | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T08:00:29.523Z",
+      "lastCheckedAt": "2026-12-03T08:00:29.523Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

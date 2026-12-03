@@ -15897,11 +15897,17 @@
       "title": "Ferienwohnungen in Rothenbrunnen | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "sourceId": "src-529d5d3de249367e",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T08:00:29.523Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T08:00:29.523Z"
     },
     {
       "recordId": "src-22c6f12acb26ac46",
@@ -16231,8 +16237,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "pratval",
-  "lastCollectionAt": "2026-12-03T07:58:11.058Z",
+  "collectionCursorLocality": "rothenbrunnen",
+  "lastCollectionAt": "2026-12-03T08:00:29.523Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
