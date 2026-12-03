@@ -937,7 +937,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 130 m² · Building year: 1986 · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2760610.313, 1192029.413
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: atelier@david-barandun.ch: historic_public_listing: source_contact; phone: +41 81 353 11 44: historic_public_listing: source_contact; email: atelier@david-barandun.ch: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 353 11 44: public_contact_role_unverified: public_contact_role_unverified; email: atelier@david-barandun.ch: public_contact_role_unverified: historical_public_contact; phone: +41 81 353 11 44: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** email: atelier@david-barandun.ch: historic_public_listing: source_contact; phone: +41 81 353 11 44: historic_public_listing: source_contact; email: atelier@david-barandun.ch: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 353 11 44: public_contact_role_unverified: public_contact_role_unverified; email: atelier@david-barandun.ch: public_contact_role_unverified: historical_public_contact; phone: +41 81 353 11 44: public_contact_role_unverified: historical_public_contact; email: atelier@david-barandun.ch: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 353 11 44: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2023 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:45:45.109Z
@@ -6137,7 +6137,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** phone: +41 (0)76 380 06 58: public_contact_role_unverified: public_contact_role_unverified; phone: +41 (0)76 380 06 58: public_contact_role_unverified: public_contact_role_unverified
+- **Public contacts:** phone: +41 (0)76 380 06 58: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:45:35.217Z
@@ -6153,7 +6153,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** phone: +41 (0)79 411 47 28: public_contact_role_unverified: public_contact_role_unverified; phone: +41 (0)79 411 47 28: public_contact_role_unverified: public_contact_role_unverified
+- **Public contacts:** phone: +41 (0)79 411 47 28: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:45:35.217Z
@@ -6169,7 +6169,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** house · 6 rooms · 120 m² · Building area: 93 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2763517.841, 1188143.454
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** phone: +41 78 794 42 81: public_contact_role_unverified: source_contact; phone: +41 78 794 42 81: public_contact_role_unverified: public_contact_role_unverified; phone: +41 (0)78 794 42 81: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 794 42 81: public_contact_role_unverified: public_contact_role_unverified; phone: +41 (0)78 794 42 81: public_contact_role_unverified: public_contact_role_unverified
+- **Public contacts:** phone: +41 78 794 42 81: public_contact_role_unverified: source_contact; phone: +41 78 794 42 81: public_contact_role_unverified: public_contact_role_unverified; phone: +41 (0)78 794 42 81: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:45:35.217Z
