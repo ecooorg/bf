@@ -1,14 +1,15 @@
 {
-  "generatedAt": "2026-12-03T18:42:43Z",
+  "generatedAt": "2026-12-03T19:57:54Z",
   "cards": 42,
   "cardsWithAddressAdded": 0,
-  "propertyPhonesAdded": 0,
-  "propertyEmailsAdded": 0,
+  "propertyPhonesAdded": 22,
+  "propertyEmailsAdded": 16,
   "agencyPhonesAdded": 0,
   "agencyEmailsAdded": 0,
-  "cardsWithAnyContactAdded": 0,
+  "cardsWithAnyContactAdded": 3,
   "errors": [],
   "agencyCompaniesApplied": {},
+  "cardsAddressCorrected": 1,
   "cardsWithAddress": 31,
   "cardsMissingAddress": 11,
   "cardsWithPhone": 17,
@@ -17,7 +18,7 @@
   "cardsMissingEmail": 26,
   "cardsWithAnyContact": 17,
   "agencyContactRecords": 54,
-  "propertySpecificContactRecords": 66,
+  "propertySpecificContactRecords": 104,
   "cardsWithPropertySpecificContact": 6,
   "cardsWithAgencyContact": 11
 }\n
