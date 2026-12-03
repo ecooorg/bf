@@ -33,6 +33,7 @@ for (const [localityId, locality] of localities) {
       buildingClassText: property.buildingClassText || null,
       dwellingFloorText: property.dwellingFloorText || null,
       dwellingStatusText: property.dwellingStatusText || null,
+      mapReference: property.mapReference || null,
       reviewFlags: property.reviewFlags || [],
       excerpt: property.description,
       status: property.status,
