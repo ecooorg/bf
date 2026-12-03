@@ -4172,7 +4172,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4188,7 +4188,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4204,7 +4204,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4220,7 +4220,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4236,7 +4236,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4252,7 +4252,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4268,7 +4268,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4284,7 +4284,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4300,7 +4300,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4316,7 +4316,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4332,7 +4332,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4348,7 +4348,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4364,7 +4364,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4380,7 +4380,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4396,7 +4396,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4412,7 +4412,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4428,7 +4428,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4444,7 +4444,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4460,7 +4460,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4476,7 +4476,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4492,7 +4492,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4508,7 +4508,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** 2014 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
@@ -4524,7 +4524,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:57:55.308Z
+- **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
 
