@@ -924,3 +924,18 @@ test('regional Flims-Laax rental catalogue does not assign Laax listings to Flim
  assert.equal(candidates.length,1);
  assert.match(candidates[0].displayName,/7017 Flims/);
 });
+
+
+test('locality archive search returns saved cards for Flims and Lenzerheide',async()=>{
+ const {searchLocalityArchive}=await import('../server/immogr/locality-archive.ts');
+ const [flims,lenzerheide]=await Promise.all([
+  searchLocalityArchive('flims'),
+  searchLocalityArchive('lenzerheide')
+ ]);
+ assert.ok(flims.summary.propertyRecords>=36);
+ assert.ok(flims.cards.length>=36);
+ assert.ok(lenzerheide.summary.propertyRecords>=32);
+ assert.ok(lenzerheide.cards.length>=32);
+ assert.ok(flims.cards.every(card=>card.locality==='Flims'));
+ assert.ok(lenzerheide.cards.every(card=>card.locality==='Lenzerheide'));
+});
