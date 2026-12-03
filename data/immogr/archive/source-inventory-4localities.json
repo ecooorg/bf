@@ -14644,19 +14644,6 @@
       "capturedAt": "2026-12-03T06:08:26.253Z"
     },
     {
-      "recordId": "src-59f373dbd724d582",
-      "locality": "chur",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Chur: Sect. 181. Theil von Baiern = Partie de la Baviere. Weimar, im Verlage des Geographischen Institut. (to accompany) Topographisch-militairische Charte von Teutschland : in 204 Sectionen ... 1807. = Carte topographique et militaire de L'Allemagne ... 1807-1813.",
-      "url": "https://archive.org/details/dr_sect-181-theil-von-baiern--partie-de-la-baviere-weimar-im-verlage-des-11803194",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
-    },
-    {
       "recordId": "src-795782bb3dccc392",
       "locality": "chur",
       "family": "internet_archive_discovery",
@@ -14668,71 +14655,6 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
       "sourceType": "public_archive_catalogue_record"
-    },
-    {
-      "recordId": "src-787e8ac022add974",
-      "locality": "bonaduz",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Bonaduz: Die Sammlung in den Pfarreien",
-      "url": "https://www.e-periodica.ch/view/ims-005/1951/88/84",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Bonaduz%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-d82cb5633befbf9b",
-      "locality": "bonaduz",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Bonaduz: /view/ims-005/1951/88/85",
-      "url": "https://www.e-periodica.ch/view/ims-005/1951/88/85",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Bonaduz%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-c8343e412f866c67",
-      "locality": "bonaduz",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Bonaduz: /view/ims-005/1951/88/104",
-      "url": "https://www.e-periodica.ch/view/ims-005/1951/88/104",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Bonaduz%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-b2baa4dbf116e79f",
-      "locality": "bonaduz",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Bonaduz: [Zementwarenfabrik Bonaduz (Zementfabrik)] [Dokumentensammlung] 1914-1928 Basel, Schweiz. Wirtschaftsarchiv , SWA H + I Bc 5",
-      "url": "https://swisscollections.ch/Record/991098494649705501?sid=268753181",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Bonaduz%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-2645d66a41cc9c6c",
-      "locality": "bonaduz",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Bonaduz: [Hamilton Bonaduz AG - Bonaduz/Domat/Ems] [Dokumentensammlung] 1982- Basel, Schweiz. Wirtschaftsarchiv , SWA H + I F 203",
-      "url": "https://swisscollections.ch/Record/991011206359705501?sid=268753181",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Bonaduz%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
     },
     {
       "recordId": "src-2c89008e372f804e",
@@ -14773,8 +14695,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-03T06:08:35.252Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-03T06:11:26.951Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
