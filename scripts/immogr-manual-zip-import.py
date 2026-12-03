@@ -41,20 +41,36 @@ def query_many(db, table, columns, key, value):
         return []
     return (dict(zip(columns, row)) for row in db.execute(f'SELECT * FROM "{table}" WHERE "{key}"=?', (value,)))
 
+def phrase(s):
+    return re.sub(r"[^a-z0-9]+", " ", str(s or "").casefold().replace("ä","ae").replace("ö","oe").replace("ü","ue").replace("ß","ss")).strip()
+
 def identify_locality(record):
-    # Search all text attributes, since the official GeoJSON export uses
-    # different language-dependent property names across layers.
-    text = " ".join(str(v) for v in record.values() if isinstance(v, (str, int, float)))
-    n = norm(text)
-    matches = []
-    for lid, meta in TARGETS.items():
-        names = [lid, meta.get("canonicalName","")] + meta.get("aliases",[])
-        if any(norm(x) and norm(x) in n for x in names):
-            matches.append(lid)
-    if len(matches) == 1:
-        return matches[0]
-    # Postal-code-only fallback is safe only when a postcode belongs to one target.
-    digits = re.findall(r"(?<!\d)(\d{4})(?!\d)", text)
+    def match_text(text):
+        normalized = " " + phrase(text) + " "
+        hits = []
+        for lid, meta in TARGETS.items():
+            names = [lid, meta.get("canonicalName","")] + meta.get("aliases",[])
+            for name in names:
+                candidate = phrase(name)
+                if candidate and (" " + candidate + " ") in normalized:
+                    hits.append((len(candidate), lid))
+        if not hits:
+            return None
+        longest = max(length for length, _ in hits)
+        best = {lid for length, lid in hits if length == longest}
+        return next(iter(best)) if len(best) == 1 else None
+
+    preferred_keys = {"dplzname","placename","locality","localityname","ort","plzname"}
+    preferred = [str(v) for k,v in record.items() if str(k).casefold() in preferred_keys and v not in (None,"")]
+    if preferred:
+        found = match_text(" ".join(preferred))
+        if found:
+            return found
+    all_text = " ".join(str(v) for v in record.values() if isinstance(v, (str,int,float)))
+    found = match_text(all_text)
+    if found:
+        return found
+    digits = re.findall(r"(?<!\\d)(\\d{4})(?!\\d)", all_text)
     postcode_hits = [lid for lid, meta in TARGETS.items()
                      if any(code in digits for code in meta.get("postcodes", []))]
     return postcode_hits[0] if len(postcode_hits) == 1 else None
@@ -112,20 +128,53 @@ def main():
                         dwelling_cols = table_columns(db,"dwelling")
                         if not entrance_cols:
                             raise RuntimeError("SQLite export has no entrance table or expected schema")
-                        for raw in db.execute('SELECT * FROM "entrance"'):
-                            e = dict(zip(entrance_cols, raw))
-                            egid = str(get(e,"EGID") or "")
-                            lid = identify_locality(e)
+                        # Push locality filtering into SQLite to avoid Python-scanning unrelated Swiss municipalities.
+                        locality_names = sorted({str(v).casefold() for meta in TARGETS.values() for v in ([meta.get("canonicalName","")] + meta.get("aliases",[])) if v})
+                        postcodes = sorted({str(v) for meta in TARGETS.values() for v in meta.get("postcodes",[]) if v})
+                        clauses, params = [], []
+                        if "DPLZNAME" in entrance_cols and locality_names:
+                            clauses.append('lower("DPLZNAME") IN (' + ",".join("?" for _ in locality_names) + ")")
+                            params.extend(locality_names)
+                        if "DPLZ4" in entrance_cols and postcodes:
+                            clauses.append('CAST("DPLZ4" AS TEXT) IN (' + ",".join("?" for _ in postcodes) + ")")
+                            params.extend(postcodes)
+                        sql = 'SELECT * FROM "entrance"' + ((" WHERE " + " OR ".join(clauses)) if clauses else "")
+                        selected_entrances = []
+                        matched_egids = set()
+                        for raw in db.execute(sql, params):
+                            entrance = dict(zip(entrance_cols, raw))
+                            lid = identify_locality(entrance)
                             if not lid:
                                 continue
-                            row = {**e, **query_one(db,"building",building_cols,egid)}
-                            linked = list(query_many(db,"dwelling",dwelling_cols,"EGID",egid)) or [None]
+                            egid = str(get(entrance,"EGID") or "")
+                            selected_entrances.append((entrance,lid))
+                            if egid:
+                                matched_egids.add(egid)
+                        # One sequential pass per related table avoids N+1 scans of a national register.
+                        building_by_egid = {}
+                        if building_cols and matched_egids:
+                            for raw in db.execute('SELECT * FROM "building"'):
+                                building = dict(zip(building_cols, raw))
+                                egid = str(get(building,"EGID") or "")
+                                if egid in matched_egids:
+                                    building_by_egid[egid] = building
+                        dwellings_by_egid = {}
+                        if dwelling_cols and matched_egids:
+                            for raw in db.execute('SELECT * FROM "dwelling"'):
+                                dwelling = dict(zip(dwelling_cols, raw))
+                                egid = str(get(dwelling,"EGID") or "")
+                                if egid in matched_egids:
+                                    dwellings_by_egid.setdefault(egid,[]).append(dwelling)
+                        for e,lid in selected_entrances:
+                            egid = str(get(e,"EGID") or "")
+                            row = {**e, **building_by_egid.get(egid,{})}
+                            linked = dwellings_by_egid.get(egid) or [None]
                             for d in linked:
                                 rec = {
                                   "recordType":"official_gwr_public_register",
                                   "localityId":lid,
                                   "identity":{"EGID":egid or None,"EGAID":get(e,"EGAID"),"EWID":get(d or {},"EWID"),"EGRID":get(row,"EGRID")},
-                                  "address":{"street":get(e,"STRNAME","streetName","street"),"houseNumber":get(e,"DEINR","houseNumber","buildingEntranceNo"),"postcode":get(e,"DPLZ4","postcode","swissZipCode"),"locality":get(e,"DPLZNAME","placeName","locality")},
+                                  "address":{"street":get(e,"STRNAME","streetName","street"),"houseNumber":get(e,"DEINR","houseNumber","buildingEntranceNo"),"postcode":get(e,"DPLZ4","postcode","swissZipCode"),"locality":get(e,"DPLZNAME","placeName","locality"),"eastLV95":get(e,"GKODE","eastLV95","EAST"),"northLV95":get(e,"GKODN","northLV95","NORTH")},
                                   "building":{"category":get(row,"GKAT","buildingCategory"),"class":get(row,"GKLAS","buildingClass"),"yearOfConstruction":get(row,"GBAUJ","yearOfConstruction"),"areaM2":get(row,"GAREA","surfaceAreaOfBuilding"),"floors":get(row,"GASTW","numberOfFloors")},
                                   "dwelling":{"rooms":get(d or {},"WAZIM","noOfHabitableRooms"),"areaM2":get(d or {},"WFL","surfaceAreaOfDwelling"),"floor":get(d or {},"WSTWK","floor"),"status":get(d or {},"WSTAT","dwellingStatus")},
                                   "source":{"publisher":"Swiss Federal Statistical Office (BFS)","dataset":"Federal Register of Buildings and Dwellings (GWR), public access level A","sourceUrl":SOURCE_URL,"archive":zp.name,"sha256":archive_sha},
