@@ -42,7 +42,7 @@ export type PropertyDisplayModel = {
 const clean = (value: unknown): string | null => {
   if (typeof value !== 'string') return null;
   const result = value.trim();
-  return result && !/^(none recorded|unknown|n\\/?a|null|undefined)$/i.test(result) ? result : null;
+  return result && !/^(none recorded|unknown|n\/?a|null|undefined)$/i.test(result) ? result : null;
 };
 const roleLabel = (role: string): string => role.trim().toLowerCase().replace(/[_-]+/g, ' ');
 const confirmedOwnerRole = (role: string): boolean =>
@@ -73,11 +73,11 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
   const sourceMap = new Map<string, { title: string; url: string }>();
   for (const source of card.evidence || []) {
     const url = clean(source.url);
-    if (url && /^https?:\\/\\//i.test(url)) sourceMap.set(url, { title: clean(source.title) || clean(source.entry) || 'Source', url });
+    if (url && /^https?:\/\//i.test(url)) sourceMap.set(url, { title: clean(source.title) || clean(source.entry) || 'Source', url });
   }
   for (const source of card.supportingDocuments || []) {
     const url = clean(source.url);
-    if (url && /^https?:\\/\\//i.test(url)) sourceMap.set(url, { title: clean(source.title) || 'Supporting document', url });
+    if (url && /^https?:\/\//i.test(url)) sourceMap.set(url, { title: clean(source.title) || 'Supporting document', url });
   }
   const lastCheckedValues = (card.evidence || []).map(item => clean(item.retrievedAt)).filter((value): value is string => Boolean(value)).sort();
   const status = clean(card.status) || 'unknown';
@@ -114,13 +114,13 @@ export function renderPropertyCardMarkdown(model: PropertyDisplayModel): string 
     '- **Marketing status:** ' + model.marketingStatus,
     '- **Last checked:** ' + (model.lastChecked || 'Not recorded'),
     '- **Description:** ' + (model.description || 'Not recorded'),
-    '- **Sources:** ' + (model.sources.map(item => '[' + item.title.replace(/[\\[\\]]/g, '') + '](' + item.url + ')').join('; ') || 'Not recorded')
+    '- **Sources:** ' + (model.sources.map(item => '[' + item.title.replace(/[\[\]]/g, '') + '](' + item.url + ')').join('; ') || 'Not recorded')
   ];
-  return lines.join('\\n');
+  return lines.join('\n');
 }
 
 export function renderPropertyCardsMarkdown(cards: PropertyCardInput[]): string {
-  return '# ImmoGR property cards\\n\\n' +
-    'User-facing export generated from the same display model as the application. Internal IDs, aliases, raw role payloads, map references and extraction metadata are intentionally omitted.\\n\\n' +
-    cards.map(card => renderPropertyCardMarkdown(toPropertyDisplayModel(card))).join('\\n\\n---\\n\\n') + '\\n';
+  return '# ImmoGR property cards\n\n' +
+    'User-facing export generated from the same display model as the application. Internal IDs, aliases, raw role payloads, map references and extraction metadata are intentionally omitted.\n\n' +
+    cards.map(card => renderPropertyCardMarkdown(toPropertyDisplayModel(card))).join('\n\n---\n\n') + '\n';
 }
