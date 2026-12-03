@@ -239,6 +239,18 @@
       "lastCheckedAt": "2026-12-03T11:57:32.354Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e1055c04b7bc9595",
+      "localityId": "laax",
+      "name": "La Chaux-de-Fonds",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/la-chaux-de-fonds",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:57:38.710Z",
+      "lastCheckedAt": "2026-12-03T11:57:38.710Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
