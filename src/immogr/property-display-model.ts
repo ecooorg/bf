@@ -34,6 +34,7 @@ export type PropertyDisplayModel = {
   contacts: DisplayContact[];
   rentalHistory: string[];
   marketingStatus: string;
+  reviewStatus: string;
   lastChecked: string | null;
   description: string | null;
   sources: Array<{ title: string; url: string }>;
@@ -45,17 +46,19 @@ const clean = (value: unknown): string | null => {
   return result && !/^(none recorded|unknown|n\/?a|null|undefined)$/i.test(result) ? result : null;
 };
 const roleLabel = (role: string): string => role.trim().toLowerCase().replace(/[_-]+/g, ' ');
-const confirmedOwnerRole = (role: string): boolean =>
+const ownerRole = (role: string): boolean =>
   /^(owner|property owner|landlord|lessor)$/.test(roleLabel(role));
+const confirmedOwner = (item: { role: string; confidence?: string | null; name?: string | null }): boolean =>
+  ownerRole(item.role) && Boolean(clean(item.name)) && ['high', 'confirmed', 'verified'].includes(String(item.confidence || '').toLowerCase());
 
 export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplayModel {
   const roles = card.roles || [];
   const ownerOrLandlord = [...new Set(roles
-    .filter(item => confirmedOwnerRole(item.role) && clean(item.name) && ['high', 'confirmed', 'verified'].includes(String(item.confidence || '').toLowerCase()))
+    .filter(confirmedOwner)
     .map(item => clean(item.name) as string))];
   const otherParties = roles
-    .filter(item => clean(item.name) && !confirmedOwnerRole(item.role))
-    .map(item => ({ name: clean(item.name) as string, role: roleLabel(item.role) || 'unclassified contact', postalAddress: clean(item.contactAddress) }));
+    .filter(item => clean(item.name) && !confirmedOwner(item))
+    .map(item => ({ name: clean(item.name) as string, role: ownerRole(item.role) ? 'unverified owner / landlord' : (roleLabel(item.role) || 'unclassified contact'), postalAddress: clean(item.contactAddress) }));
   const contacts = (card.contacts || []).filter(item => clean(item.value)).map(item => ({
     type: roleLabel(item.type), value: item.value.trim(), role: clean(item.role) || 'unspecified',
     directness: clean(item.directness) || 'unknown'
@@ -80,7 +83,9 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     if (url && /^https?:\/\//i.test(url)) sourceMap.set(url, { title: clean(source.title) || 'Supporting document', url });
   }
   const lastCheckedValues = (card.evidence || []).map(item => clean(item.retrievedAt)).filter((value): value is string => Boolean(value)).sort();
-  const status = clean(card.status) || 'unknown';
+  const reviewStatus = clean(card.status) || 'unknown';
+  const knownMarketingStatuses = new Set(['CURRENT_PUBLIC_OFFER_FOUND', 'HISTORICAL_ONLY_IN_SEARCHED_SOURCES', 'CURRENT_STATUS_UNKNOWN']);
+  const marketingStatus = knownMarketingStatuses.has(reviewStatus) ? reviewStatus : 'Not assessed in the available source set';
   return {
     title: clean(card.title) || 'Untitled property',
     locality: clean(card.locality) || 'Unknown locality',
@@ -92,7 +97,8 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     otherParties,
     contacts,
     rentalHistory,
-    marketingStatus: status,
+    marketingStatus,
+    reviewStatus,
     lastChecked: lastCheckedValues.at(-1) || null,
     description: clean(card.excerpt),
     sources: [...sourceMap.values()]
@@ -111,7 +117,8 @@ export function renderPropertyCardMarkdown(model: PropertyDisplayModel): string 
     '- **Other parties:** ' + (model.otherParties.map(item => [item.name, item.role, item.postalAddress].filter(Boolean).join(' — ')).join('; ') || 'Not recorded'),
     '- **Public contacts:** ' + (model.contacts.map(item => [item.type, item.value, item.role, item.directness].join(': ')).join('; ') || 'Not recorded'),
     '- **Rental history:** ' + (model.rentalHistory.join('; ') || 'Not recorded'),
-    '- **Marketing status:** ' + model.marketingStatus,
+    '- **Current marketing status:** ' + model.marketingStatus,
+    '- **Research review status:** ' + model.reviewStatus,
     '- **Last checked:** ' + (model.lastChecked || 'Not recorded'),
     '- **Description:** ' + (model.description || 'Not recorded'),
     '- **Sources:** ' + (model.sources.map(item => '[' + item.title.replace(/[\[\]]/g, '') + '](' + item.url + ')').join('; ') || 'Not recorded')
