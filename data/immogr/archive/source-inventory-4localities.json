@@ -15651,11 +15651,16 @@
       "title": "Ferienwohnungen in Domat/Ems | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/domat-ems/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T08:04:04.920Z",
+      "lastError": "fetch failed",
+      "nextAttemptAt": "2026-12-03T08:09:24.887Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-1f2cbcfe2b9b2d78",
@@ -16270,8 +16275,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "churwalden",
-  "lastCollectionAt": "2026-12-03T08:03:39.773Z",
+  "collectionCursorLocality": "domat-ems",
+  "lastCollectionAt": "2026-12-03T08:04:04.920Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
