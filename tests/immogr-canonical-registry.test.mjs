@@ -148,7 +148,7 @@ test('canonical registry builder writes parseable JSONL with one record per line
    '- **Characteristics:** apartment · 2.5 rooms · 55 m²',
    '- **Public contacts:** legacy-backup@example.test',
    '- **Sources:** [Archive listing](https://catalogue.example/search/chur/wohnung)'
-  ].join('\\n') + '\\n');
+  ].join('\n') + '\n');
   await writeFile(path.join(root, 'data/immogr/saved-cards.json'), JSON.stringify({ cards:[
    { title:'Ferienwohnung Legacy', url:'https://legacy.example/flat', localityId:'tschiertschen', excerpt:'Ferienwohnung mit Kontakt legacy@example.test' }
   ] }));
