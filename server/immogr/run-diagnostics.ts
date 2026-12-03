@@ -20,11 +20,31 @@ export const IMMOGR_ARCHIVE_POLICY = Object.freeze({
  maxObservationsPerRun:160,
  maxDiagnosticLogBytes:128*1024,
  maxArchiveJsonBytes:2*1024*1024,
+ maxCardExcerptChars:520,
+ maxCardSourceUrls:20,
 });
 const RETAIN_RUNS=IMMOGR_ARCHIVE_POLICY.retainRuns;
 function dataDir(){return path.resolve(process.env.IMMOGR_DATA_DIR||path.join(process.cwd(),'data','immogr'));}
 async function atomicWrite(file:string,data:string){const tmp=file+'.tmp-'+process.pid+'-'+Date.now();await writeFile(tmp,data,{encoding:'utf8',mode:0o600});await rename(tmp,file);}
 function boundedString(value:unknown,max:number){return String(value??'').slice(0,max);}
+function compactCard(value:any){
+ if(!value||typeof value!=='object')return value;
+ return {
+  id:boundedString(value.id,2048),title:boundedString(value.title,300),url:boundedString(value.url,2048),
+  host:boundedString(value.host,255),locality:value.locality==null?null:boundedString(value.locality,120),
+  priceText:value.priceText==null?null:boundedString(value.priceText,160),
+  priceAmount:Number.isFinite(value.priceAmount)?value.priceAmount:null,
+  currency:value.currency==null?null:boundedString(value.currency,8),
+  pricePeriod:value.pricePeriod==null?null:boundedString(value.pricePeriod,24),
+  rooms:Number.isFinite(value.rooms)?value.rooms:null,
+  excerpt:boundedString(value.excerpt,IMMOGR_ARCHIVE_POLICY.maxCardExcerptChars),
+  sourceId:boundedString(value.sourceId,120),httpStatus:Number.isFinite(value.httpStatus)?value.httpStatus:0,
+  fetchedAt:boundedString(value.fetchedAt,40),
+  sourceUrls:[...new Set((Array.isArray(value.sourceUrls)?value.sourceUrls:[]).filter((v:any)=>typeof v==='string').map((v:string)=>v.slice(0,2048)))].slice(-IMMOGR_ARCHIVE_POLICY.maxCardSourceUrls),
+  qualification:value.qualification==='evidence_qualified'?'evidence_qualified':undefined,
+  evidenceType:['live_detail','historical_catalogue_entry'].includes(value.evidenceType)?value.evidenceType:undefined
+ };
+}
 function compactUnknown(value:any,depth=0):any{
  if(value==null||typeof value==='boolean'||typeof value==='number')return value;
  if(typeof value==='string')return value.slice(0,1000);
