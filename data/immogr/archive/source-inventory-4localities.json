@@ -16734,11 +16734,17 @@
       "title": "Wohnung mieten in Igis (7206) - 3 Angebote - RealAdvisor",
       "url": "https://realadvisor.ch/de/mieten/7206-igis/wohnung",
       "period": "Current rental/accommodation listing result for igis; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Igis%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-5c31e4ebae2de8c4",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T10:53:11.591Z",
+      "finalUrl": "https://realadvisor.ch/de/mieten/7206-igis/wohnung",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T10:53:11.591Z"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -16766,8 +16772,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T10:52:27.801Z",
+  "collectionCursorLocality": "igis",
+  "lastCollectionAt": "2026-12-03T10:53:11.591Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-03T09:58:07.663Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5c31e4ebae2de8c4",
+      "localityId": "igis",
+      "name": "Wohnung mieten in Igis (7206) - 3 Angebote - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7206-igis/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T10:53:11.591Z",
+      "lastCheckedAt": "2026-12-03T10:53:11.591Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
