@@ -215,30 +215,19 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
   archiveIds.add(currentFolder);
   const keepIds=[...archiveIds].sort().reverse().slice(0,RETAIN_RUNS),keepSet=new Set(keepIds);
   const resultByFolder=new Map<string,any>();
-  let savedRegistry:any[]=[];
-  const savedRegistryItem=treeItems.find((entry:any)=>entry.path==='data/immogr/saved-cards.json');
-  if(savedRegistryItem){try{const blob=await request(api+'/git/blobs/'+savedRegistryItem.sha);const parsed=JSON.parse(Buffer.from(String(blob.content||''),'base64').toString('utf8'));if(Array.isArray(parsed.cards))savedRegistry=parsed.cards;}catch{/* rebuild from retained run results if the saved-card index is unreadable */}}
   for(const folder of keepIds.filter(id=>id!==currentFolder)){
    const item=treeItems.find((entry:any)=>entry.path===basePath+'/'+folder+'/result.json');
    if(!item)continue;
    try{const blob=await request(api+'/git/blobs/'+item.sha),old=compactSnapshot(JSON.parse(Buffer.from(String(blob.content||''),'base64').toString('utf8')) as ImmoGRRunSnapshot);resultByFolder.set(folder,old);}catch{/* invalid old archive is omitted rather than copied forward */}
   }
-  for(const old of resultByFolder.values()){
-   const merged=mergeImmoGRSavedCardBatch(savedRegistry,old.cards||[],{localityId:old.localityId,runId:old.runId,completedAt:old.completedAt});
-   savedRegistry=merged.cards;
-  }
-  const savedMerge=mergeImmoGRSavedCardBatch(savedRegistry,compact.cards||[],{localityId:compact.localityId,runId:compact.runId,completedAt:compact.completedAt});
-  savedRegistry=savedMerge.cards;
-  const savedRegistryJson=JSON.stringify({schemaVersion:1,updatedAt:compact.completedAt,count:savedRegistry.length,limitReached:savedMerge.limitReached,cards:savedRegistry},null,2)+'\n';
   const writes:Array<{path:string;content:string}>=[
    {path:currentPath+'/result.json',content:JSON.stringify(compact,null,2)+'\n'},
    {path:currentPath+'/diagnostic.log',content:diagnosticLog(compact)},
-   {path:'data/immogr/saved-cards.json',content:savedRegistryJson},
    ...[...resultByFolder.entries()].flatMap(([folder,old])=>[{path:basePath+'/'+folder+'/result.json',content:JSON.stringify(old,null,2)+'\n'},{path:basePath+'/'+folder+'/diagnostic.log',content:diagnosticLog(old)}]),
   ];
   const blobs=await Promise.all(writes.map(file=>request(api+'/git/blobs','POST',{content:file.content,encoding:'utf-8'})));
   const treeEntries:any[]=writes.map((file,i)=>({path:file.path,mode:'100644',type:'blob',sha:blobs[i].sha}));
-  // Prune only expired ImmoGR run folders; retain all application files and saved cards.
+  // Prune only expired ImmoGR run folders; retain the legacy saved-card file untouched for one-time canonical migration.
   const expiredFolders=new Set<string>();
   for(const item of treeItems){
    const match=String(item.path||'').match(/^data\/immogr\/runs\/([^/]+)\//);
@@ -252,7 +241,7 @@ export async function persistImmoGRRunToGitHub(snapshot:ImmoGRRunSnapshot,option
   const commit=await request(api+'/git/commits','POST',{message:'ImmoGR: save compact search archives on main',tree:tree.sha,parents:[parentSha]});
   // Non-force update: if main moved concurrently GitHub rejects this write instead of overwriting newer work.
   await request(api+'/git/refs/heads/main','PATCH',{sha:commit.sha,force:false});
-  return {saved:true,commitSha:commit.sha,branch,paths:writes.map(file=>file.path),savedCardCount:savedRegistry.length,savedCardsAdded:savedMerge.added,savedCardsUpdated:savedMerge.updated,savedCardsLimitReached:savedMerge.limitReached};
+  return {saved:true,commitSha:commit.sha,branch,paths:writes.map(file=>file.path)};
  }catch(error){return {saved:false,reason:String((error as Error)?.message||error).slice(0,240)};}
 }
 export async function readLatestImmoGRRun(root=dataDir()):Promise<ImmoGRRunSnapshot|null>{
