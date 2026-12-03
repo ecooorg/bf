@@ -16907,19 +16907,6 @@
       "capturedAt": "2026-12-03T11:54:04.123Z"
     },
     {
-      "recordId": "src-60a6dccdcbf19728",
-      "sourceId": "src-60a6dccdcbf19728",
-      "locality": "jenins",
-      "family": "rental_portals",
-      "title": "Nendaz",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/nendaz",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Jenins | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/jenins/"
-    },
-    {
       "recordId": "src-81624dcb5e60bbde",
       "sourceId": "src-81624dcb5e60bbde",
       "locality": "jenins",
@@ -17089,7 +17076,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "jenins",
-  "lastCollectionAt": "2026-12-03T11:54:14.765Z",
+  "lastCollectionAt": "2026-12-03T11:54:19.730Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
