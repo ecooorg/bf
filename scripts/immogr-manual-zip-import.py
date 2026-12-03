@@ -235,9 +235,9 @@ def main():
                 # Import GeoJSON feature properties; keep locality-scoped source facts.
                 for gj in list(dest.rglob("*.geojson")) + list(dest.rglob("*.json")):
                     if gj.name.lower() in ("manifest.json","metadata.json") or gj.stat().st_size > 500_000_000: continue
+                    if gj.stat().st_size > 50_000_000: continue
                     try: data = json.loads(gj.read_text(encoding="utf-8"))
                     except (UnicodeDecodeError, json.JSONDecodeError): continue
-                    if gj.stat().st_size > 50_000_000: continue
                     if not isinstance(data, dict) or not isinstance(data.get("features"), list): continue
                     for feature in data.get("features",[]):
                         props = feature.get("properties") or {}
@@ -283,12 +283,23 @@ def main():
                 # Require all four address components in both source and card string.
                 components=[norm(a.get(k)) for k in ("street","houseNumber","postcode","locality")]
                 if all(components) and all(c in cn for c in components): candidates.append(rec)
-            uniq={json.dumps(x.get("identity"),sort_keys=True) for x in candidates}
-            if len(candidates)==1 and len(uniq)==1:
-                rec=candidates[0]
-                card["officialGwr"]={"identity":rec["identity"],"building":rec["building"],"dwelling":rec["dwelling"],"source":rec["source"],"matchMethod":"exact_unique_full_address"}
-                if not card.get("rooms") and rec["dwelling"].get("rooms") is not None: card["rooms"]=rec["dwelling"]["rooms"]
-                if not card.get("areaSqm") and rec["dwelling"].get("areaM2") is not None: card["areaSqm"]=rec["dwelling"]["areaM2"]
+            # Multiple dwellings may share one entrance address. Match the unique EGID/EGAID
+            # building entrance, but copy room/area values only when exactly one dwelling exists.
+            by_entrance={}
+            for rec in candidates:
+                ident=rec.get("identity") or {}
+                entrance_key=(ident.get("EGID"),ident.get("EGAID"))
+                by_entrance.setdefault(entrance_key,[]).append(rec)
+            if len(by_entrance)==1:
+                entrance_rows=next(iter(by_entrance.values()))
+                rec=entrance_rows[0]
+                dwelling_by_id={str((x.get("identity") or {}).get("EWID")):x for x in entrance_rows if (x.get("identity") or {}).get("EWID") is not None}
+                unique_dwelling=next(iter(dwelling_by_id.values())) if len(dwelling_by_id)==1 else None
+                card["officialGwr"]={"identity":{"EGID":rec["identity"].get("EGID"),"EGAID":rec["identity"].get("EGAID"),"EGRID":rec["identity"].get("EGRID")},"building":rec["building"],"dwelling":(unique_dwelling or {}).get("dwelling"),"dwellingCount":len(dwelling_by_id),"source":rec["source"],"matchMethod":"exact_unique_full_address"}
+                if unique_dwelling:
+                    dw=unique_dwelling.get("dwelling") or {}
+                    if not card.get("rooms") and dw.get("rooms") is not None: card["rooms"]=dw["rooms"]
+                    if not card.get("areaSqm") and dw.get("areaM2") is not None: card["areaSqm"]=dw["areaM2"]
                 stats["matched_cards"] += 1
         propfile.write_text("\n".join(json.dumps(x,ensure_ascii=False,separators=(",",":")) for x in cards)+"\n",encoding="utf-8")
     report = ARCHIVE / "manual-zip-import-report.json"
