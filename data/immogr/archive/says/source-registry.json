@@ -239,6 +239,18 @@
       "lastCheckedAt": "2026-12-03T10:35:14.463Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-494f43c60f0f0537",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: CIA Reading Room cia-rdp91-00403r000201340018-8: FR:MOS KO G TO:MUELLER J",
+      "canonicalUrl": "https://archive.org/details/cia-readingroom-document-cia-rdp91-00403r000201340018-8",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T10:52:21.474Z",
+      "lastCheckedAt": "2026-12-03T10:52:21.474Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
