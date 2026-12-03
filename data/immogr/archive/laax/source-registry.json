@@ -275,6 +275,18 @@
       "lastCheckedAt": "2026-12-03T11:57:50.483Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-523f8992c2691de6",
+      "localityId": "laax",
+      "name": "Saas-Fee",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/saas-fee",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:57:56.256Z",
+      "lastCheckedAt": "2026-12-03T11:57:56.256Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
