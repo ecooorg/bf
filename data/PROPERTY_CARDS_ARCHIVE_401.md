@@ -8,8 +8,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1.5 rooms · 31 m² · Building year: 2025 · Building area: 231 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749344.959, 1186336.695
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Conrad + Magnin AG — agency
+- **Public contacts:** phone: +41 81 533 05 05: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@cmimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T10:55:30.394Z
@@ -56,8 +56,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 102 m² · Building year: 2021 · Building area: 598 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Wohngebäude für Gemeinschaften · LV95 entrance coordinates: 2749298.363, 1186260.096
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Conrad + Magnin AG — agency
+- **Public contacts:** phone: +41 81 533 05 05: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@cmimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T10:55:30.394Z
@@ -120,8 +120,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 95 m² · Building area: 227 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749187.776, 1186335.307
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** ADDISSA AG — agency
+- **Public contacts:** phone: +41 81 925 33 55: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@addissa.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T10:55:30.394Z
@@ -152,8 +152,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 72 m² · Building year: 1976 · Building area: 189 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749573.638, 1185925.018
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** ADDISSA AG — agency
+- **Public contacts:** phone: +41 81 925 33 55: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@addissa.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T10:55:30.394Z
@@ -232,8 +232,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · Building year: 2025 · Building area: 287 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752411.212, 1176195.742
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** DEFLORIN AG — agency
+- **Public contacts:** phone: +41 81 377 70 12: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@deflorin-ag.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T08:05:18.583Z
@@ -248,8 +248,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 131 m² · Building year: 2025 · Building area: 396 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752048.644, 1176513.037
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Berger Immobilien Treuhand AG — agency
+- **Public contacts:** phone: +41 81 257 00 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@bergerimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T08:05:18.583Z
@@ -856,8 +856,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 105 m² · Building year: 1989 · Building area: 260 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752884.137, 1189142.606
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Privera AG — agency
+- **Public contacts:** phone: +41 81 258 30 80: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: chur@privera.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
@@ -904,8 +904,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 109 m² · Building year: 1961 · Building area: 799 m² (not dwelling area) · Building floors: 5 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753730.549, 1189292.069
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Wincasa AG — agency
+- **Public contacts:** phone: +41 58 455 77 77: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@wincasa.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
@@ -920,8 +920,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 69 m² · Building year: 1983 · Building area: 456 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752738.086, 1189018.084
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Montana AG Liegenschaften — agency
+- **Public contacts:** phone: +41 81 255 16 77: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@montana.ag: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
@@ -984,8 +984,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 109 m² · Building year: 1961 · Building area: 799 m² (not dwelling area) · Building floors: 5 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753730.549, 1189292.069
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** H.I.T. Untervaz GmbH — agency
+- **Public contacts:** phone: +41 79 953 51 75: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@hit-untervaz.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
@@ -1000,8 +1000,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 69 m² · Building year: 1983 · Building area: 456 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752738.086, 1189018.084
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Wincasa AG — agency
+- **Public contacts:** phone: +41 58 455 77 77: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@wincasa.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
@@ -1032,8 +1032,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 105 m² · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Privera AG — agency
+- **Public contacts:** phone: +41 81 258 30 80: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: chur@privera.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
@@ -1048,10 +1048,10 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 118 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Vontobel Rageth Immobilien — agency
+- **Public contacts:** phone: +41 81 633 40 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@vr-immobilien.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
@@ -1096,10 +1096,10 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 105 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Berger Immobilien Treuhand AG — agency
+- **Public contacts:** phone: +41 81 257 00 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@bergerimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
@@ -1160,8 +1160,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 105 m² · Building year: 1996 · Building area: 300 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753410.535, 1189126.963
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Montana AG Liegenschaften — agency
+- **Public contacts:** phone: +41 81 255 16 77: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@montana.ag: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
@@ -1192,8 +1192,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 278 m² · Building year: 1974 · Building area: 225 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753385.903, 1188916.771
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Vontobel Rageth Immobilien — agency
+- **Public contacts:** phone: +41 81 633 40 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@vr-immobilien.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
@@ -1208,8 +1208,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 120.5 m² · Building year: 1900 · Building area: 92 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753461.319, 1189003.073
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Berger Immobilien Treuhand AG — agency
+- **Public contacts:** phone: +41 81 257 00 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@bergerimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
@@ -1224,8 +1224,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 5.5 rooms · 162 m² · Building year: 1962 · Building area: 153 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit einer Wohnung · Dwelling floor: Parterre inkl. Hochparterre · Dwelling register status: Wohnung bestehend · LV95 entrance coordinates: 2752777.542, 1188779.262
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** DEFLORIN AG — agency
+- **Public contacts:** phone: +41 81 377 70 12: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@deflorin-ag.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
@@ -1240,8 +1240,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 5.5 rooms · 115 m² · Building year: 1976 · Building area: 160 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2753477.159, 1189144.277
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** H.I.T. Untervaz GmbH — agency
+- **Public contacts:** phone: +41 79 953 51 75: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@hit-untervaz.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
@@ -1432,8 +1432,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 149 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757559.335, 1210283.258
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** BHP Immobilien AG — agency
+- **Public contacts:** phone: +41 81 552 80 80: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@bhp-immo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T08:05:28.046Z
@@ -1480,8 +1480,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 56.8 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757585.984, 1210506.693
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** BHP Immobilien AG — agency
+- **Public contacts:** phone: +41 81 552 80 80: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@bhp-immo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T08:05:28.046Z
@@ -1496,8 +1496,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 56.8 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757585.984, 1210506.693
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** BHP Immobilien AG — agency
+- **Public contacts:** phone: +41 81 552 80 80: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@bhp-immo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T08:05:28.046Z
@@ -1512,8 +1512,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 96 m² · Building area: 211 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2757681.778, 1210535.663
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** BHP Immobilien AG — agency
+- **Public contacts:** phone: +41 81 552 80 80: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@bhp-immo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T08:05:28.046Z
@@ -1544,8 +1544,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 73.6 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757585.984, 1210506.693
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** BHP Immobilien AG — agency
+- **Public contacts:** phone: +41 81 552 80 80: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@bhp-immo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T08:05:28.046Z
@@ -1592,8 +1592,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 124 m² · Building year: 2019 · Building area: 195 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757968.274, 1210235.31
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** RIVAG Immobilien AG — agency
+- **Public contacts:** phone: +41 71 595 11 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: vermietung@rivag.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T08:05:28.046Z
@@ -1640,8 +1640,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 6.5 rooms · 149 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757585.984, 1210506.693
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** BHP Immobilien AG — agency
+- **Public contacts:** phone: +41 81 552 80 80: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@bhp-immo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T08:05:28.046Z
@@ -2328,8 +2328,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761928.52, 1202051.517
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Livit AG — agency
+- **Public contacts:** phone: +41 58 360 33 33: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@livit.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T10:53:11.591Z
@@ -2360,8 +2360,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761928.52, 1202051.517
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Livit AG — agency
+- **Public contacts:** phone: +41 58 360 33 33: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@livit.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T10:53:11.591Z
@@ -2376,8 +2376,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761928.52, 1202051.517
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Livit AG — agency
+- **Public contacts:** phone: +41 58 360 33 33: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@livit.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T10:53:11.591Z
@@ -3064,8 +3064,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1.5 rooms · 37 m² · Building year: 1944 · Building area: 95 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761392.314, 1204000.324
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — agency
+- **Public contacts:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:49:42.636Z
@@ -3128,8 +3128,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 105 m² · Building area: 375 m² (not dwelling area) · Building floors: 6 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761107.119, 1204107.371
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Th. Coray AG — agency
+- **Public contacts:** phone: +41 81 925 22 22: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@thcoray.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:49:42.636Z
@@ -3144,10 +3144,10 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 110 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Th. Coray AG — agency
+- **Public contacts:** phone: +41 81 925 22 22: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@thcoray.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:49:42.636Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung)
@@ -3160,8 +3160,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 110 m² · Building year: 1996 · Building area: 482 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761433.296, 1203795.557
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — agency
+- **Public contacts:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:49:42.636Z
@@ -3832,8 +3832,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762380.577, 1205547.998
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Thöny-Treuhand — agency
+- **Public contacts:** phone: +41 81 330 64 91: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: thoeny.treuhand@bluewin.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:21:59.000Z
@@ -3864,8 +3864,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762380.577, 1205547.998
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Thöny-Treuhand — agency
+- **Public contacts:** phone: +41 81 330 64 91: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: thoeny.treuhand@bluewin.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:21:59.000Z
@@ -3944,10 +3944,10 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 90 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Nobilis-Estate AG — agency
+- **Public contacts:** phone: +41 81 632 30 20: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: desk@nobilis-estate.com: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:21:59.000Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung)
@@ -3960,10 +3960,10 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 5.5 rooms · 204 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Nobilis-Estate AG — agency; Thöny-Treuhand — agency
+- **Public contacts:** phone: +41 81 632 30 20: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: desk@nobilis-estate.com: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 330 64 91: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: thoeny.treuhand@bluewin.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:21:59.000Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung)
@@ -4664,8 +4664,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753222.938, 1178253.433
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Nocasa Partner AG — agency
+- **Public contacts:** phone: +41 81 252 90 62: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@nocasa.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:28:17.636Z
@@ -4680,8 +4680,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753222.938, 1178253.433
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Nocasa Partner AG — agency
+- **Public contacts:** phone: +41 81 252 90 62: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@nocasa.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:28:17.636Z
@@ -4888,8 +4888,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3 rooms · 86 m² · Building year: 1900 · Building area: 269 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2750118.688, 1188370.923
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** City Tower GmbH — agency
+- **Public contacts:** phone: +41 43 234 91 61: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@c-tower.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:53:26.995Z
@@ -4904,8 +4904,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3 rooms · 86 m² · Building year: 1900 · Building area: 269 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2750118.688, 1188370.923
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** UMS AG — agency
+- **Public contacts:** phone: +41 31 381 00 01: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: service@ums.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:53:26.995Z
@@ -4920,10 +4920,10 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 120 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** UMS AG — agency
+- **Public contacts:** phone: +41 31 381 00 01: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: service@ums.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:53:26.995Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Tamins (7015)](https://realadvisor.ch/de/mieten/7015-tamins/wohnung)
@@ -5188,14 +5188,14 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Bazar
 - **Locality:** Tschiertschen
-- **Property address:** Not recorded
+- **Property address:** contact address Bächli 34, 7064 Tschiertschen
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 77 m² · 5 (column ambiguous) · E6
 - **Price / rate:** Not recorded
 - **Other parties:** Kathrin & Silvio Brüesch — historical catalogue contact/proprietor label; legal ownership unverified — Bächli 34, 7064 Tschiertschen
 - **Public contacts:** phone: +41 81 356 10 36: historical brochure contact (current status unverified): historic_public_listing
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-01T15:35:00Z
 - **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
 - **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre)
@@ -5380,14 +5380,14 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Luzi Sprecher
 - **Locality:** Tschiertschen
-- **Property address:** Not recorded
+- **Property address:** contact address 7064, 7064 Tschiertschen
 - **Property type:** apartment
 - **Characteristics:** apartment · 3 rooms · 5–6 (OCR sequence) · F3
 - **Price / rate:** Not recorded
 - **Other parties:** Luzi Sprecher — historical catalogue contact/proprietor label; legal ownership unverified — 7064 Tschiertschen
 - **Public contacts:** phone: +41 81 373 11 62: historical brochure contact (current status unverified): historic_public_listing
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-01T15:35:00Z
 - **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
 - **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre)
@@ -5688,10 +5688,10 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 104 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Conrad + Magnin AG — agency
+- **Public contacts:** phone: +41 81 533 05 05: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@cmimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T11:44:03.340Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Untervaz (7204) - 5 Angebote](https://realadvisor.ch/de/mieten/7204-untervaz/wohnung)
@@ -5752,8 +5752,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 104 m² · Building year: 2020 · Building area: 320 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759970.972, 1199559.159
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Conrad + Magnin AG — agency
+- **Public contacts:** phone: +41 81 533 05 05: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@cmimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T11:44:03.340Z
@@ -6248,8 +6248,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2 rooms · 121 m²
 - **Price / rate:** 980 CHF (period unknown; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** UMS AG — agency
+- **Public contacts:** phone: +41 31 381 00 01: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: service@ums.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T08:05:13.594Z
@@ -6328,10 +6328,10 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 121 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** UMS AG — agency
+- **Public contacts:** phone: +41 31 381 00 01: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: service@ums.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T08:05:13.594Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung)
@@ -6344,8 +6344,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 347 m² · Building area: 113 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762152.585, 1201073.938
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Auwiesen Immobilien AG — agency
+- **Public contacts:** phone: +41 52 260 33 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@auwiesen.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T08:05:13.594Z
@@ -6408,8 +6408,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 5.5 rooms · 121 m² · Building year: 2026 · Building area: 414 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761546.131, 1200165.363
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** UMS AG — agency
+- **Public contacts:** phone: +41 31 381 00 01: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: service@ums.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T08:05:13.594Z
