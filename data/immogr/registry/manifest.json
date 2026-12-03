@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-03T17:29:11.459Z",
+  "generatedAt": "2026-12-03T17:34:58.782Z",
   "localities": 45,
   "stagedPropertyRecords": 42,
   "legacyCardsRead": 28,
-  "legacyResidentialRecordsImported": 24,
-  "canonicalResidentialUnits": 58,
-  "excludedNonResidentialOrUnidentifiedLegacyCards": 4,
+  "legacyResidentialRecordsImported": 20,
+  "canonicalResidentialUnits": 55,
+  "excludedNonResidentialOrUnidentifiedLegacyCards": 8,
   "deduplication": "source URL or verified unit identity; address alone never merges separate dwellings",
   "contactPolicy": "union of unique public contacts, preserving role, source and review status"
 }
