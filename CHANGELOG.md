@@ -9,7 +9,7 @@ Historical directory entries with a named host and a separately labelled contact
 - **Parser/UI:** Extract named catalogue contacts, labelled postal/contact addresses, and published phone/email points; merge role/contact evidence into existing cards without overwriting property addresses. Show the contact person's postal address as a separate field on the property card.
 - **Reprocessing:** Bump `PROPERTY_EXTRACTION_PARSER_VERSION` to 24 so already archived documents are reconsidered once.
 - **Regression:** Cover an off-locality host address, phone number, and the rule that this address must not be assigned as the property's location.
-- **Verification:** CI, archive backfill and Render deployment pending.
+- **Verification:** Archive regression run 47074009838, archive self-test 47074009822, and Core CI run 47074009847 passed. Scheduled extraction run 47073568664 reprocessed all 45 localities successfully; in the Tschiertschen archive, 8 existing cards were enriched, and the resulting 33-card set contains a named contact on 32 cards, a contact postal address on 32, and a published phone on 31. Render deployment `dep-dc8j5odg1s2s73e79e30` is LIVE for the UI change.
 
 ## 2026-12-03 — P132.41 — five-locality sequential archive collection and direct locality dropdown
 
