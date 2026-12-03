@@ -1,0 +1,17 @@
+{
+  "pass": 2,
+  "generatedAt": "2026-12-03T15:44:02Z",
+  "engine": "second-pass-2.1",
+  "localities": 45,
+  "cards": 401,
+  "cardsChanged": 141,
+  "addressSuggestions": 0,
+  "roomsFilled": 0,
+  "areaFilled": 13,
+  "rentSuggestions": 2,
+  "gwrExact": 125,
+  "gwrReviewMatches": 13,
+  "cardsStillSparse": 169,
+  "fieldSuggestions": 341,
+  "errors": []
+}
