@@ -55,13 +55,13 @@ test('canonical registry builder writes parseable JSONL with one record per line
  const root = await mkdtemp(path.join(tmpdir(), 'immogr-registry-'));
  try {
   await mkdir(path.join(root, 'data/immogr/archive/chur'), { recursive: true });
-  await writeFile(path.join(root, 'data/immogr/archive/chur/properties.jsonl'), JSON.stringify(property('staged', { localityId:'chur', address:'Bahnhofstrasse 1, 7000 Chur' })) + '\\n');
+  await writeFile(path.join(root, 'data/immogr/archive/chur/properties.jsonl'), JSON.stringify(property('staged', { localityId:'chur', address:'Bahnhofstrasse 1, 7000 Chur' })) + '\n');
   await writeFile(path.join(root, 'data/immogr/saved-cards.json'), JSON.stringify({ cards:[
    { title:'Ferienwohnung Legacy', url:'https://legacy.example/flat', localityId:'tschiertschen', excerpt:'Ferienwohnung mit Kontakt legacy@example.test' }
   ] }));
   const summary = await buildCanonicalRegistryFromCheckout(root);
   const content = await readFile(path.join(root, 'data/immogr/registry/properties.jsonl'), 'utf8');
-  const lines = content.trim().split(/\\r?\\n/);
+  const lines = content.trim().split(/\r?\n/);
   const rows = lines.map(line => JSON.parse(line));
   assert.equal(summary.stagedPropertyRecords, 1);
   assert.equal(summary.legacyResidentialRecordsImported, 1);
