@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Import owner-supplied ImmoGR ZIP exports into locality-scoped evidence files.
 
-Processing note: archive SHA-256 is cached once per ZIP before record iteration.
+Processing note: archive SHA-256 is cached once per ZIP before record iteration; SQLite rows are streamed.
 
 Raw ZIPs stay in manual_uploads. SQLite/GeoJSON are parsed on the runner; locality exports only
 matched public-register facts and extracted PDF source files are committed.
