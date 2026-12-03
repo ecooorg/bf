@@ -1139,6 +1139,8 @@ test('P133.1 screen and Markdown exports share one display model and never infer
  assert.equal(model.otherParties.find(item=>item.name==='Confirmed Landlord').postalAddress,'Bahnhofstrasse 2');
  assert.equal(model.contacts[0].directness,'intermediary');
  assert.equal(model.price,'CHF 1,800 / month');
+ assert.equal(model.marketingStatus,'Not assessed in the available source set');
+ assert.equal(model.reviewStatus,'needs_review');
  assert.match(model.rentalHistory[0],/2018–2020/);
  const markdown=renderPropertyCardsMarkdown([card]);
  assert.match(markdown,/Owner \/ landlord:\*\* Confirmed Landlord/);
@@ -1154,5 +1156,6 @@ test('P133.1 ImmoGR UI uses the shared display model and English presentation la
  assert.doesNotMatch(ui,/card\.roles\.map\(role=>role\.name\)/);
  assert.match(ui,/Property address:/);
  assert.match(ui,/Owner \/ landlord:/);
+ assert.match(ui,/Research review status:/);
  assert.match(exporter,/renderPropertyCardsMarkdown\(cards\)/);
 });
