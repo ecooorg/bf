@@ -902,7 +902,7 @@ const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
 ]);
 export function isPropertyExtractionSourceFamily(family:string):boolean { return PROPERTY_EXTRACTION_SOURCE_FAMILIES.has(String(family||'')); }
 // Bump to reprocess already-captured text from newly eligible historic source families.
-const PROPERTY_EXTRACTION_PARSER_VERSION = 24;
+const PROPERTY_EXTRACTION_PARSER_VERSION = 25;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
   if(!localities.length)return [];
@@ -913,6 +913,19 @@ export function selectPropertyProcessingBatch<T extends {id:string}>(localities:
 export function selectPropertyProcessingLocalities<T extends {id:string}>(localities:T[],cursor:string,requestedLocalityId?:string):T[] {
   if(requestedLocalityId){const selected=localities.find(item=>item.id===requestedLocalityId);return selected?[selected]:[];}
   return selectPropertyProcessingBatch(localities,cursor,PROPERTY_LOCALITIES_PER_CYCLE);
+}
+function reliableAreaSqmFromQuote(value:string):number|null {
+  const quote=String(value||'');
+  const matches=[...quote.matchAll(/\b(\d{1,4}(?:[.,]\d+)?)\s*(?:m²|m2|qm)\b/giu)];
+  for(const match of matches){
+    const index=Number(match.index||0);
+    const before=quote.slice(Math.max(0,index-28),index);
+    const after=quote.slice(index+String(match[0]).length,index+String(match[0]).length+32);
+    if(/(?:CHF|EUR|USD|GBP)\s*$/i.test(before))continue;
+    if(/^\s*(?:\/\s*(?:jahr|year|monat|month)|per\s*m²|pro\s*m²)/i.test(after))continue;
+    return Number(String(match[1]).replace(',','.'));
+  }
+  return null;
 }
 function normalizePropertyIdentity(value:string):string {
   return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
@@ -959,7 +972,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       const detailLine=[...contextLines].reverse().find((line:string)=>/^mehr erfahren über:/i.test(line));
       const detailName=detailLine?detailLine.replace(/^mehr erfahren über:\s*/i,'').trim():'';
       if(!detailName&&!street&&!(localPostalMatch&&room))continue;
-      const title=detailName&&!address?detailName:address?(room?.[0]||'Wohnung')+(area?' · '+area[0]:'')+' — '+address:detailName;
+      const title=detailName&&!address?detailName:address?(room?.[0]||'Wohnung')+(areaSqm!=null?' · '+areaSqm+' m²':'')+' — '+address:detailName;
       if(!title)continue;
       const key=normalizePropertyIdentity(title);if(seenRentalRows.has(key))continue;
       rows.push([null,null,title,quote]);seenRentalRows.add(key);
@@ -1035,7 +1048,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
     if(family==='owner_supplied_public_exports'&&!years.length)return [];
     const year=years[0]||null;
     const rooms=quote.match(/(?:\b(\d+(?:[.,]\d+)?)\s*(?:zimmer|rooms?|pièces?|pieces?|camere)\b|\b(?:zimmer|rooms?|pièces?|pieces?|camere)\s*(\d+(?:[.,]\d+)?))/i);
-    const area=quote.match(/(?:\b(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$)|\b(?:area|fläche)\s*(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$))/i);
+    const areaSqm=reliableAreaSqmFromQuote(quote);
     const map=quote.match(/\bmap\s*([A-Z]\d{1,2})\b/i);
     const unitType=/wohnung|apartment|appartement|studio/i.test(quote)?'apartment':/chalet/i.test(quote)?'chalet':/walserhaus|haus|house/i.test(quote)?'house':/hotel\\s*(?:zimmer|room)|(?:einzel|doppel|gäste)zimmer|guest\s+room|single\s+room|double\s+room|room\s+only/i.test(quote)?'room':'unknown';
     // Restrict contact/address extraction to this listing, stopping before the next accommodation entry.
@@ -1087,11 +1100,11 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
     }
     // The mission targets independent residential units, not hotel rooms, beds, or shared WG rooms.
     if(unitType==='room'||/\bwg[-\s]?zimmer\b|zimmer in einer wohngemeinschaft|wg[-\s]?room/i.test(detailQuote))return [];
-    const propertyId='rental-'+createHash('sha256').update([locality.id,doc.documentId||doc.url,normalizePropertyIdentity(title),map?map[1]:'',rooms?(rooms[1]||rooms[2]).replace(',','.'): '',area?(area[1]||area[2]):''].join('|')).digest('hex').slice(0,18);
+    const propertyId='rental-'+createHash('sha256').update([locality.id,doc.documentId||doc.url,normalizePropertyIdentity(title),map?map[1]:'',rooms?(rooms[1]||rooms[2]).replace(',','.'): '',areaSqm??''].join('|')).digest('hex').slice(0,18);
     return [{propertyId,localityId:locality.id,displayName:title,unitType,address,aliases:[],roles,
       description:'Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.',
       rentalEpisodes:year?[{from:String(year),to:null,format:'catalogue publication; exact rental dates unverified',evidenceIds:[doc.documentId].filter(Boolean)}]:[],
-      contacts,mapReference:map?map[1]:null,rooms:rooms?Number((rooms[1]||rooms[2]).replace(',','.')):null,areaSqm:area?Number(area[1]||area[2]):null,
+      contacts,mapReference:map?map[1]:null,rooms:rooms?Number((rooms[1]||rooms[2]).replace(',','.')):null,areaSqm,
       evidence:[{sourceId:doc.sourceId||'',documentId:doc.documentId||'',url:doc.url||'',title:doc.title||'',entry:title,quote:detailQuote.slice(0,500),publishedAt:doc.publishedAt||null,retrievedAt:doc.retrievedAt||now,confidence:'medium'}],
       status:'needs_review',updatedAt:now,extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:family,publicationYear:year}}];
   });
@@ -1103,8 +1116,14 @@ export function dedupeRentalPortalPropertyRecords(records:any[]):any[] {
  const output:any[]=[];const byIdentity=new Map<string,any>();
  const mergeUnique=(left:any[],right:any[],keyOf:(value:any)=>string)=>{const map=new Map<string,any>();for(const value of [...(Array.isArray(left)?left:[]),...(Array.isArray(right)?right:[])]){const key=keyOf(value);if(!map.has(key))map.set(key,value);}return [...map.values()];};
  const statusRank=(status:string)=>status==='verified'?0:status==='cross_checked_historical_current'?1:status==='provisional_historical_candidate'?2:status==='needs_review'?3:4;
- for(const property of records||[]){
-  if(String(property?.extraction?.sourceFamily||'')!=='rental_portals'){output.push(property);continue;}
+ for(const rawProperty of records||[]){
+  if(String(rawProperty?.extraction?.sourceFamily||'')!=='rental_portals'){output.push(rawProperty);continue;}
+  const property={...rawProperty};
+  const sourceQuotes=(property.evidence||[]).map((item:any)=>String(item.quote||'')).filter(Boolean);
+  const sourceText=sourceQuotes.join(' — ');
+  const evidencedArea=reliableAreaSqmFromQuote(sourceText);
+  if(evidencedArea!=null)property.areaSqm=evidencedArea;
+  else if(/(?:CHF|EUR|USD|GBP)\s*\d[\d'’.,]*\s*m²\s*\/\s*(?:jahr|year)/i.test(sourceText))property.areaSqm=null;
   const identity=normalizePropertyIdentity([property.displayName||'',property.unitType||'',property.rooms??'',property.areaSqm??''].join(' '));
   if(!identity){output.push(property);continue;}
   const existing=byIdentity.get(identity);
