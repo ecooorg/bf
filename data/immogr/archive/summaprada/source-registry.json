@@ -1,3 +1,16 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "sourceId": "src-1c28f159819f4eab",
+      "localityId": "summaprada",
+      "name": "Wohnung mieten in Summaprada (7421) - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7421-summaprada/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:31:25.850Z",
+      "lastCheckedAt": "2026-12-03T07:31:25.850Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
+    }
+  ]
 }

@@ -15098,11 +15098,17 @@
       "title": "Wohnung mieten in Summaprada (7421) - RealAdvisor",
       "url": "https://realadvisor.ch/de/mieten/7421-summaprada/wohnung",
       "period": "Current rental/accommodation listing result for summaprada; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Summaprada%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-1c28f159819f4eab",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:31:25.850Z",
+      "finalUrl": "https://realadvisor.ch/de/mieten/7421-summaprada/wohnung",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:31:25.850Z"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15130,8 +15136,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-03T07:31:21.093Z",
+  "collectionCursorLocality": "summaprada",
+  "lastCollectionAt": "2026-12-03T07:31:25.850Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
