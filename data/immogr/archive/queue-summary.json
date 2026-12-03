@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:57:38.710Z",
+  "generatedAt": "2026-12-03T11:57:44.729Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4921,8 +4921,8 @@
     "laax": {
       "queue": {
         "total": 39,
-        "pending": 16,
-        "captured": 21,
+        "pending": 15,
+        "captured": 22,
         "metadata_only": 1,
         "manual_review": 1,
         "error": 0,
@@ -4975,8 +4975,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 16,
-          "captured": 9,
+          "pending": 15,
+          "captured": 10,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
@@ -4984,7 +4984,7 @@
           "total": 26
         }
       },
-      "documents": 21,
+      "documents": 22,
       "manualDocuments": 0,
       "propertyCandidates": 30,
       "yearCoverage": {

@@ -251,6 +251,18 @@
       "lastCheckedAt": "2026-12-03T11:57:38.710Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-208d90501d17df93",
+      "localityId": "laax",
+      "name": "Engelberg",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/engelberg",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:57:44.729Z",
+      "lastCheckedAt": "2026-12-03T11:57:44.729Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
