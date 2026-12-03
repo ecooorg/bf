@@ -1,3 +1,16 @@
+## 2026-12-03 — P133.2 — import owner-supplied rental candidates
+
+### Change record
+
+Import 96 additional residential rental candidates from two owner-supplied files into the canonical ImmoGR registry, retaining locality, source provenance, rental context and review status. One group-retreat accommodation entry is retained in the immutable source files but excluded from the residential register because it is not evidenced as an independent dwelling.
+
+### Technical record
+
+- **BACKUP:** Preserve the pre-import 453-record canonical registry at `data/immogr/backups/properties-2026-12-03-pre-import.jsonl` before changing the live registry.
+- **DATA:** Archive both original input files; add 96 `needs_review` residential candidates; retain same-address candidates separately and flag identity review; refresh the canonical export and registry manifest.
+- **VERSION:** version 133, patch 133.2; root lockfile metadata synchronized.
+- **VERIFICATION:** JSONL parse, record-ID uniqueness, locality membership, source provenance, export count and backup byte/record preservation checked in the import operation; CI/build and live UI checks remain NOT_RUN until the resulting commit is verified.
+
 ## 2026-12-03 — P133.1 — standardize ImmoGR property cards
 
 ### Change record
