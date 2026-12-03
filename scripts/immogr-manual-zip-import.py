@@ -121,6 +121,10 @@ def main():
                         stats["pdfs_extracted"] += 1
                 # Read GWR SQLite databases regardless of archive filename.
                 for dbpath in dest.rglob("*.sqlite"):
+                    # The supplied tab-separated GWR tables cover the same entities and are
+                    # already locality-joinable; avoid a full national SQLite scan when present.
+                    if (UPLOADS / "other" / "eingang_entree_entrata.csv").is_file():
+                        continue
                     db = sqlite3.connect(f"file:{dbpath}?mode=ro", uri=True)
                     try:
                         building_cols = table_columns(db,"building")
@@ -227,6 +231,7 @@ def main():
                                 }
                                 out[lid].append(rec)
                                 stats["register_records"] += 1
+                                stats["csv_join_records"] += 1
                 # Import GeoJSON feature properties; keep locality-scoped source facts.
                 for gj in list(dest.rglob("*.geojson")) + list(dest.rglob("*.json")):
                     if gj.name.lower() in ("manifest.json","metadata.json") or gj.stat().st_size > 500_000_000: continue
