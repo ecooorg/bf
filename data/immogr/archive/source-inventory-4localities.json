@@ -14731,6 +14731,84 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
       "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-8558244487b288d1",
+      "locality": "domat-ems",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domat/Ems: Lebendige Verbindung zwischen Schule und neuzeitlichen Berufen in Graubünden : Vortrag von Direktor Werner Grob anlässlich der kantonalen Lehrerkonferenz in Domat / Ems am 19. November 1960",
+      "url": "https://www.e-periodica.ch/view/jbl-002/1960/20/118",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domat%2FEms%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-b8534eb5b6e1e50e",
+      "locality": "domat-ems",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domat/Ems: /view/jbl-002/1960/20/122",
+      "url": "https://www.e-periodica.ch/view/jbl-002/1960/20/122",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domat%2FEms%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-75faaf91ca165939",
+      "locality": "domat-ems",
+      "family": "e_periodica_discovery",
+      "title": "E-Periodica record for Domat/Ems: /view/jbl-002/1960/20/123",
+      "url": "https://www.e-periodica.ch/view/jbl-002/1960/20/123",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://www.e-periodica.ch/search?q=Domat%2FEms%20Graub%C3%BCnden&page=1",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-750fcd44598c3a86",
+      "locality": "domat-ems",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domat/Ems: Domat / Ems, Felsberg, Tamins : Ortsplan mit Strassenverzeichnis [2006] 1 Plan 1:11 000 ; E 9°24'-E 9°29'/N 46°51'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 22",
+      "url": "https://swisscollections.ch/Record/991009221999705501?sid=268753540",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-f0548f98d9c5c55e",
+      "locality": "domat-ems",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domat/Ems: [Ems-Chemie Holding - Domat-Ems] [Dokumentensammlung] 1962- Basel, Schweiz. Wirtschaftsarchiv , SWA Banken 1763",
+      "url": "https://swisscollections.ch/Record/991056234889705501?sid=268753540",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
+    },
+    {
+      "recordId": "src-3e49b8602bb271ea",
+      "locality": "domat-ems",
+      "family": "swisscollections_bibliographic_discovery",
+      "title": "SwissCollections record for Domat/Ems: Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:12 500] ; E 9°25'-E 9°34'/N 46°53'-N 46°49' Zürich, ZB, Kartensammlung , 16 Jh 09: 26",
+      "url": "https://swisscollections.ch/Record/991057426449705501?sid=268753540",
+      "period": "Public archival catalogue record; locality relevance requires capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Domat%2FEms%20Graub%C3%BCnden&type=AllFields&limit=50&page=3",
+      "sourceType": "public_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14903,26 +14981,21 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T06:22:58.141Z",
-      "leadsAdded": 33,
+      "lastProbedAt": "2026-12-03T06:55:55.801Z",
+      "leadsAdded": 39,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "http_404",
+        "e_periodica": "leads_added",
         "swisscollections": "leads_added",
         "internet_archive": "no_results",
         "openalex": "no_local_matches"
       },
-      "lastErrorProviders": [
-        [
-          "e_periodica",
-          "http_404"
-        ]
-      ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:35:37.994Z"
@@ -16363,7 +16436,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "cazis",
-  "lastDiscoveryAt": "2026-12-03T06:51:06.467Z",
+  "discoveryCursorLocality": "domat-ems",
+  "lastDiscoveryAt": "2026-12-03T06:55:55.801Z",
   "propertyProcessingCursorLocality": "maienfeld"
 }
