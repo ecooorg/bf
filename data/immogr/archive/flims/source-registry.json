@@ -107,6 +107,18 @@
       "lastCheckedAt": "2026-12-03T11:53:08.535Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-931ddd7cc20cc5de",
+      "localityId": "flims",
+      "name": "Montfaucon",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/montfaucon",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:53:14.142Z",
+      "lastCheckedAt": "2026-12-03T11:53:14.142Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
