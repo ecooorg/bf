@@ -15440,11 +15440,17 @@
       "title": "Ferienwohnungen in Trimmis | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/trimmis/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "sourceId": "src-31ff2720d8c54905",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:53:08.587Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/trimmis/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:53:08.587Z"
     },
     {
       "recordId": "src-5d519ffbd16aa3cf",
@@ -15550,8 +15556,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "tamins",
-  "lastCollectionAt": "2026-12-03T07:53:03.774Z",
+  "collectionCursorLocality": "trimmis",
+  "lastCollectionAt": "2026-12-03T07:53:08.587Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

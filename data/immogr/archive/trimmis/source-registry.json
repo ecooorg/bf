@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-02T16:41:44.503Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-31ff2720d8c54905",
+      "localityId": "trimmis",
+      "name": "Ferienwohnungen in Trimmis | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/trimmis/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:53:08.587Z",
+      "lastCheckedAt": "2026-12-03T07:53:08.587Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
