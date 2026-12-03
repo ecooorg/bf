@@ -7,7 +7,7 @@ Historical directory entries with a named host and a separately labelled contact
 ### Technical record
 
 - **Parser:** Extract named catalogue contacts, labelled postal/contact addresses, and published phone/email points; merge role/contact evidence into existing cards without overwriting property addresses.
-- **Reprocessing:** Bump `PROPERTY_EXTRACTION_PARSER_VERSION` to 23 so already archived documents are reconsidered once.
+- **Reprocessing:** Bump `PROPERTY_EXTRACTION_PARSER_VERSION` to 24 so already archived documents are reconsidered once.
 - **Regression:** Cover an off-locality host address, phone number, and the rule that this address must not be assigned as the property's location.
 - **Verification:** CI, archive backfill and Render deployment pending.
 
