@@ -16510,19 +16510,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/igis/"
     },
     {
-      "recordId": "src-91e23ee66d432371",
-      "sourceId": "src-91e23ee66d432371",
-      "locality": "mastrils",
-      "family": "rental_portals",
-      "title": "Sörenberg",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/soerenberg",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Mastrils | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/mastrils/"
-    },
-    {
       "recordId": "src-0b6a2e31bc69301d",
       "sourceId": "src-0b6a2e31bc69301d",
       "locality": "mastrils",
@@ -16601,7 +16588,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "mastrils",
-  "lastCollectionAt": "2026-12-03T10:21:51.614Z",
+  "lastCollectionAt": "2026-12-03T10:21:57.084Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
