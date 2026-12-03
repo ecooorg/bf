@@ -1,16 +1,3 @@
 {
-  "sources": [
-    {
-      "sourceId": "src-22c6f12acb26ac46",
-      "localityId": "says",
-      "name": "Ferienwohnungen in Says | Schweiz Tourismus",
-      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/says/",
-      "canonicalDomain": "chalet.myswitzerland.com",
-      "sourceFamily": "rental_portals",
-      "firstSeenAt": "2026-12-03T09:59:01.457Z",
-      "lastCheckedAt": "2026-12-03T09:59:01.457Z",
-      "rightsStatus": "pending",
-      "status": "captured_text"
-    }
-  ]
+  "sources": []
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T10:59:25.450Z",
+  "generatedAt": "2026-12-03T11:04:56.950Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1188,7 +1188,7 @@
       },
       "documents": 9,
       "manualDocuments": 0,
-      "propertyCandidates": 0,
+      "propertyCandidates": 14,
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
@@ -1293,7 +1293,7 @@
         "2026": {
           "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
-          "propertyCandidates": 0
+          "propertyCandidates": 14
         }
       }
     },
@@ -1965,7 +1965,7 @@
       },
       "documents": 3,
       "manualDocuments": 0,
-      "propertyCandidates": 0,
+      "propertyCandidates": 6,
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
@@ -2070,7 +2070,7 @@
         "2026": {
           "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
-          "propertyCandidates": 0
+          "propertyCandidates": 6
         }
       }
     },
@@ -6324,7 +6324,7 @@
         "other": 0
       },
       "byFamily": {},
-      "documents": 1,
+      "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {
@@ -6350,7 +6350,7 @@
         },
         "2010": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 1,
+          "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2011": {
@@ -6375,7 +6375,7 @@
         },
         "2015": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 1,
+          "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2016": {
@@ -6395,7 +6395,7 @@
         },
         "2019": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 1,
+          "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2020": {
@@ -6425,12 +6425,12 @@
         },
         "2025": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 1,
+          "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2026": {
           "sourcePeriodClaims": 0,
-          "publishedDocuments": 1,
+          "publishedDocuments": 0,
           "propertyCandidates": 0
         }
       }
