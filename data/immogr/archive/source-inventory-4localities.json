@@ -14542,10 +14542,10 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/details/clementi-piano-concerto-c-major-els-biesemans-fortepiano-la-cetra-conducted-by-andrea-marcon",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-03T06:08:35.252Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-03T06:15:30.057Z",
       "lastError": "SOURCE_TOO_LARGE",
-      "nextAttemptAt": "2026-12-03T06:13:38.130Z",
+      "nextAttemptAt": "2026-12-03T06:25:31.028Z",
       "failureClass": "transient"
     },
     {
@@ -14733,8 +14733,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "churwalden",
-  "lastCollectionAt": "2026-12-03T06:15:25.348Z",
+  "collectionCursorLocality": "st-peter",
+  "lastCollectionAt": "2026-12-03T06:15:30.057Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
