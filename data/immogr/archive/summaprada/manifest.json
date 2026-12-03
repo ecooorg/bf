@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-03T07:31:25.850Z",
+  "updatedAt": "2026-12-03T07:32:28.153Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -242,7 +242,7 @@
     "documents": 1,
     "pages": 0,
     "entries": 0,
-    "propertyRecords": 0
+    "propertyRecords": 1
   },
   "completeness": {
     "assessedAt": null,
@@ -282,15 +282,23 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-02T16:42:56.605Z",
-    "documentsScanned": 0,
-    "extractedCandidates": 0,
-    "newCards": 0,
+    "lastProcessedAt": "2026-12-03T07:32:28.153Z",
+    "documentsScanned": 1,
+    "extractedCandidates": 1,
+    "newCards": 1,
     "updatedCards": 0,
     "deduplicatedCards": 0,
     "removedJunkDocuments": 0,
     "manualDocuments": 0,
-    "reviewRequired": 0
+    "reviewRequired": 1,
+    "documentExtraction": {
+      "doc-1c28f159819f4eab": {
+        "parserVersion": 18,
+        "textSha256": "9ab60166a3c8216b3e3beb4cd6dc1f151f91f49d866b014eb5c5b341a0df5f7a",
+        "candidateCount": 2,
+        "processedAt": "2026-12-03T07:32:28.153Z"
+      }
+    }
   },
   "yearCoverage": {
     "2006": {
@@ -396,7 +404,7 @@
     "2026": {
       "sourcePeriodClaims": 0,
       "publishedDocuments": 0,
-      "propertyCandidates": 0
+      "propertyCandidates": 1
     }
   }
 }
