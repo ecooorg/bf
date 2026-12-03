@@ -37,7 +37,7 @@ function egidKey(p: CanonicalProperty): string {
 function unitFingerprint(p: CanonicalProperty): string {
   const rooms = p.rooms == null ? '' : String(Number(p.rooms).toFixed(1));
   const area = p.areaSqm == null ? '' : String(Math.round(Number(p.areaSqm)));
-  const unit = fold([p.displayName, ...(p.aliases || [])].join(' ')).match(/\b(?:wohnung|apartment|appartement|studio|top|whg|apt|nr)\s*[a-z0-9-]+\b/);
+  const unit = fold([p.displayName, ...(p.aliases || [])].join(' ')).match(/\b(?:top|whg|apt|nr)\s*[a-z0-9-]+\b/);
   return [rooms, area, unit?.[0] || ''].join('|');
 }
 function sameUnit(a: CanonicalProperty, b: CanonicalProperty): boolean {
