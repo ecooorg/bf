@@ -1,4 +1,4 @@
-// Scheduled and rollout-triggered worker; processes all 45 localities in one bounded archive commit.
+// Scheduled and capture-triggered worker; processes all 45 localities after new rental-portal documents arrive.
 import { runArchivePropertyProcessingCycle } from '../server/immogr/archive-collector.ts';
 
 const result = await runArchivePropertyProcessingCycle();
