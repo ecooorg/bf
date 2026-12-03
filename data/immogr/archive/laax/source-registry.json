@@ -287,6 +287,18 @@
       "lastCheckedAt": "2026-12-03T11:57:56.256Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-447d88e69fda654d",
+      "localityId": "laax",
+      "name": "Interlaken",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/interlaken",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:58:03.009Z",
+      "lastCheckedAt": "2026-12-03T11:58:03.009Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
