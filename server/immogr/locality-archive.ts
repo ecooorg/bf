@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { IMMOGR_LOCALITIES } from './localities.ts';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
-import { canonicalizeResidentialProperties, legacyCardsToResidentialProperties } from './canonical-registry.ts';
+import { canonicalizeResidentialProperties } from './canonical-registry.ts';
 export type ArchiveCoverageStatus = 'not_started' | 'sources_discovered' | 'partially_collected' | 'collected' | 'unavailable' | 'manual_review';
 export type ArchiveSourceFamily = { id: string; label: string; priority: number; status: ArchiveCoverageStatus; sourceCount: number; documentCount: number; note?: string };
 export type LocalityArchiveManifest = {
@@ -201,14 +201,11 @@ export function mergeSavedImmoGRCardsIntoArchiveResults(archiveCards:any[],saved
 
 /** Build the single-page register from every locality archive plus the durable legacy card register. */
 export function buildAllLocalityArchiveCards(
- localityArchives:Array<{localityId:string;localityName:string;properties:ArchiveProperty[]}>,
- savedCards:any[]=[]
+ localityArchives:Array<{localityId:string;localityName:string;properties:ArchiveProperty[]}>
 ):any[] {
  const result:any[]=[];
- const localityNames = new Map(localityArchives.map(item => [item.localityId, item.localityName]));
- const legacy = legacyCardsToResidentialProperties(savedCards, localityNames as Map<string,string>);
  const canonicalByLocality = new Map<string, ArchiveProperty[]>();
- for (const item of localityArchives) canonicalByLocality.set(item.localityId, canonicalizeResidentialProperties([...item.properties, ...legacy.filter(p => p.localityId === item.localityId)] as any) as ArchiveProperty[]);
+ for (const item of localityArchives) canonicalByLocality.set(item.localityId, canonicalizeResidentialProperties(item.properties as any) as ArchiveProperty[]);
  for(const localityArchive of localityArchives){
   const archiveCards=(canonicalByLocality.get(localityArchive.localityId)||[]).map(property=>{
    const evidence=property.evidence.filter(item=>item&&typeof item.url==='string'&&typeof item.sourceId==='string');
@@ -231,7 +228,7 @@ export function buildAllLocalityArchiveCards(
  result.sort((a,b)=>String(a.locality).localeCompare(String(b.locality),'de-CH')||String(a.title).localeCompare(String(b.title),'de-CH'));
  return result;
 }
-export async function searchAllLocalitiesArchive(savedCards:any[]=[]):Promise<{localityId:string;localityName:string;cards:any[];summary:Record<string,number>}> {
+export async function searchAllLocalitiesArchive():Promise<{localityId:string;localityName:string;cards:any[];summary:Record<string,number>}> {
  const localityArchives:Array<{localityId:string;localityName:string;properties:ArchiveProperty[]}>=[];
  // The canonical registry is the only property-card read path. Locality archives are ingestion staging only.
  const registryText=await readArchiveRepositoryText('data/immogr/registry/properties.jsonl');
@@ -239,12 +236,12 @@ export async function searchAllLocalitiesArchive(savedCards:any[]=[]):Promise<{l
  for(const locality of IMMOGR_LOCALITIES){
   localityArchives.push({localityId:locality.id,localityName:locality.name,properties:canonical.filter(item=>item.localityId===locality.id)});
  }
- const cards=buildAllLocalityArchiveCards(localityArchives,savedCards);
+ const cards=buildAllLocalityArchiveCards(localityArchives);
  return {localityId:'all',localityName:'Все 45 населённых пунктов',cards,summary:{
   localitiesTotal:IMMOGR_LOCALITIES.length,
   localitiesWithCards:new Set(cards.map(card=>card.localityId)).size,
   archivePropertyRecords:localityArchives.reduce((sum,item)=>sum+item.properties.length,0),
-  legacyImportedResidentialCards:legacy.length, excludedNonResidentialLegacyCards:Math.max(0,savedCards.length-legacy.length), totalCards:cards.length
+  totalCards:cards.length
  }};
 }
 export async function searchLocalityArchive(localityId: string, query = '', limit = 100) {
