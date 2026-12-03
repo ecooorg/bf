@@ -678,7 +678,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
   if(!isPropertyExtractionSourceFamily(family))return [];
   if(String(doc.localityId||'')!==locality.id&&!normalizePropertyIdentity(text.slice(0,18000)).includes(normalizePropertyIdentity(locality.name)))return [];
   const documentTitle=String(doc.title||'');
-  if(/budget|steuer|finanz|jahresrechnung|finanzplan|gemeindeversammlung|ortsplan|landkarte|\\bmap\\b|reglement|gesetz/i.test(documentTitle))return [];
+  if(/budget|steuer|finanz|jahresrechnung|finanzplan|gemeindeversammlung|ortsplan|landkarte|\bmap\b|reglement|gesetz/i.test(documentTitle))return [];
   const documentLocalityContext=hasLocalitySignal(locality.id,[doc.title,doc.publisherTitle,doc.url,text.slice(0,2500)].filter(Boolean).join(' '));
   const regionalManual=family==='owner_supplied_public_exports'?/guide|sommer|winter|region|brosch|sales[_ -]?manual/i.test(documentTitle):family==='historical_accommodation_catalogues'?!documentLocalityContext:family==='current_tourism_catalogues'&&(inferLocalityFromText([doc.title,doc.url,text.slice(0,18000)].filter(Boolean).join(' '))!==locality.id||/guide|sommer|winter|regional|directory|unterkunftsverzeichnis|gastgeberverzeichnis/i.test(documentTitle));
   const rows:any[]=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
@@ -754,7 +754,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
     const rooms=quote.match(/(?:\b(\d+(?:[.,]\d+)?)\s*(?:zimmer|rooms?|pièces?|pieces?|camere)\b|\b(?:zimmer|rooms?|pièces?|pieces?|camere)\s*(\d+(?:[.,]\d+)?))/i);
     const area=quote.match(/(?:\b(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$)|\b(?:area|fläche)\s*(\d{1,4})\s*(?:m²|m2|qm)(?=\s|[;,.)]|$))/i);
     const map=quote.match(/\bmap\s*([A-Z]\d{1,2})\b/i);
-    const unitType=/wohnung|apartment|appartement|studio/i.test(quote)?'apartment':/chalet/i.test(quote)?'chalet':/walserhaus|haus|house/i.test(quote)?'house':/hotel\\s*(?:zimmer|room)|(?:einzel|doppel|gäste)zimmer|guest\\s+room|single\\s+room|double\\s+room|room\\s+only/i.test(quote)?'room':'unknown';
+    const unitType=/wohnung|apartment|appartement|studio/i.test(quote)?'apartment':/chalet/i.test(quote)?'chalet':/walserhaus|haus|house/i.test(quote)?'house':/hotel\\s*(?:zimmer|room)|(?:einzel|doppel|gäste)zimmer|guest\s+room|single\s+room|double\s+room|room\s+only/i.test(quote)?'room':'unknown';
     // Restrict contact/address extraction to this listing, stopping before the next accommodation entry.
     const titleOffset=quote.toLowerCase().indexOf(title.toLowerCase());
     const rawAfterTitle=titleOffset>=0?quote.slice(titleOffset+title.length):quote;
@@ -814,12 +814,12 @@ export function isValidCurrentTourismPropertyRecord(property:any,localityId:stri
   const title=String(property.displayName||'');
   const evidence=Array.isArray(property.evidence)?property.evidence:[];
   const explicitTitle=/ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|chalet|studio|walserhaus/i.test(title);
-  const explicitSelfContained=evidence.some((item:any)=>/(?:ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|chalet|studio|walserhaus)\\s+[A-ZÄÖÜ]/i.test(String(item.quote||''))||/self[- ]contained\\s+(?:ferienwohnung|apartment|appartement|studio)/i.test(String(item.quote||'')));
-  const generic=/mögliche belegung|zimmer\\/wohnung|zum erreichen|kategorien\\s+1\\s+bis\\s+5|musskriterien|info@|^café$|^(?:hotels?|ferienwohnungen?|ferienhäuser?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus)$/i.test(title);
+  const explicitSelfContained=evidence.some((item:any)=>/(?:ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|chalet|studio|walserhaus)\s+[A-ZÄÖÜ]/i.test(String(item.quote||''))||/self[- ]contained\s+(?:ferienwohnung|apartment|appartement|studio)/i.test(String(item.quote||'')));
+  const generic=/mögliche belegung|zimmer\/wohnung|zum erreichen|kategorien\s+1\s+bis\s+5|musskriterien|info@|^café$|^(?:hotels?|ferienwohnungen?|ferienhäuser?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus)$/i.test(title);
   const groupTitle=/hotel|guest\\s*house|guesthouse|pension|gasthof|gasthaus|hostel|camping|café|restaurant|bar/i.test(title);
   const localityEvidence=evidence.some((item:any)=>hasLocalitySignal(localityId,[item.title,item.url,item.quote].filter(Boolean).join(' ')));
   const residentialEvidence=evidence.some((item:any)=>/(?:ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|chalet|studio|walserhaus|mietwohnung|mietobjekt|zu vermieten|vermietung|rental)/i.test(String(item.quote||'')+' '+String(item.title||'')));
-  const addressOrContact=Boolean(property.address)||evidence.some((item:any)=>/(?:\\+41|\\b\\d{4}\\s+[A-ZÄÖÜ]|strasse|straße|str\\.|weg\\s+\\d|gasse|platz)/i.test(String(item.quote||'')));
+  const addressOrContact=Boolean(property.address)||evidence.some((item:any)=>/(?:\+41|\b\d{4}\s+[A-ZÄÖÜ]|strasse|straße|str\.|weg\s+\d|gasse|platz)/i.test(String(item.quote||'')));
   if(generated&&(!localityEvidence||!residentialEvidence||(!explicitTitle&&!explicitSelfContained&&!addressOrContact)))return false;
   return property.unitType!=='room'&&!generic&&(explicitTitle||explicitSelfContained||generated&&addressOrContact)&&(!groupTitle||explicitTitle||explicitSelfContained)&&localityEvidence;
 }
