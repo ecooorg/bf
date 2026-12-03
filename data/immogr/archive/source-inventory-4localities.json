@@ -14852,11 +14852,17 @@
       "title": "Ferienwohnungen in Lenzerheide - Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/",
       "period": "Current rental/accommodation listing result for lenzerheide; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Lenzerheide%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-455335d107d1c217",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:21:50.406Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:21:50.406Z"
     },
     {
       "recordId": "src-a63e6cd2c7e7fe9d",
@@ -14910,8 +14916,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "jenins",
-  "lastCollectionAt": "2026-12-03T07:19:20.628Z",
+  "collectionCursorLocality": "lenzerheide",
+  "lastCollectionAt": "2026-12-03T07:21:50.406Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
