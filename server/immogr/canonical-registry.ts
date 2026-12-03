@@ -49,7 +49,7 @@ function listingIdentityUrl(value: unknown): string {
   try {
     const parsed = new URL(url);
     const path = parsed.pathname.toLowerCase();
-    if (!path || path === '/' || /\\/(impressum|kontakt|contact|about|ueber-uns|über-uns|team|unternehmen|company|agency)(\\/|$)/i.test(path)) return '';
+    if (!path || path === '/' || /\/(impressum|kontakt|contact|about|ueber-uns|über-uns|team|unternehmen|company|agency)(\/|$)/i.test(path)) return '';
     return url;
   } catch { return ''; }
 }
