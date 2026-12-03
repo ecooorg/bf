@@ -16,8 +16,8 @@ const LOCALITIES = ARCHIVE_LOCALITY_IDS;
 const MAX_RESPONSE_BYTES = 15 * 1024 * 1024;
 const MAX_TEXT_CHARS = 100_000;
 const MAX_UNLICENSED_EXTRACT_CHARS = MAX_TEXT_CHARS; // Owner-directed personal archive; original binary rights gate remains in force
-const ARCHIVE_BATCH_SIZE = 2;
-const ARCHIVE_BATCH_BUDGET_MS = 150_000;
+const ARCHIVE_BATCH_SIZE = 10;
+const ARCHIVE_BATCH_BUDGET_MS = 240_000;
 const MAX_PDF_PAGES = 250;
 const MAX_TOTAL_BYTES = 500_000_000;
 const ARCHIVE_SOURCE_FAMILIES = [
@@ -154,7 +154,7 @@ export function mayExpandArchiveQueue(records:Lead[],currentLead:Lead):boolean {
 export function isIrrelevantCurrentTourismSource(family:string,title:string,url=''):boolean {
   if(String(family||'')!=='current_tourism_catalogues')return false;
   const evidence=String(title||'')+' '+String(url||'');
-  const residentialHint=/ferienwohnung|ferienhaus|holiday apartment|holiday home|unterkunft|accommodation|gastgeber|rental|apartment|appartement|chalet|studio|walserhaus|ukv/i.test(evidence);
+  const residentialHint=/ferienwohnung|ferienhaus|holiday apartment|holiday home|unterkunft|accommodation|gastgeber|rental|apartment|appartement|chalet|studio|walserhaus|ukv|wohnung mieten|mietwohnung|mietobjekt|immobilien mieten|zu vermieten/i.test(evidence);
   const nonResidential=/klettern|bouldern|stadtplan|touren|museen?|museum|cultural|guided[ -]?city|day[ -]?trips?|culinary|rail[ -]?travel|newsletter|anmelden|hotels?|restaurant|caf[eé]|bar|active[ -]?offers|sports?/i.test(evidence);
   return !residentialHint||nonResidential;
 }
@@ -205,7 +205,7 @@ export function normalizeArchiveDiscoveredLinks(links:Array<{url:string;label:st
   return result;
 }
 const EXPANSION_ALLOWED_FAMILIES=new Set([
-  'historical_accommodation_catalogues','current_tourism_catalogues','local_associations_and_directories',
+  'historical_accommodation_catalogues','current_tourism_catalogues','rental_portals','local_associations_and_directories',
   'municipal_and_tourism_archives','public_documents_and_maps','historical_local_history',
   'historical_newspapers_and_classifieds','historical_municipal_documents','historical_municipal_archives',
   'historical_geography_and_topography','historical_cartography','municipal_reorganization',
@@ -519,7 +519,65 @@ export function extractArchiveCatalogueLinks(html:string,baseUrl:string,pathMark
   return output;
 }
 export function isAccommodationCatalogueRecordTitle(title:string):boolean {
-  return /ferienwohnung|ferienhaus|unterkunftsverzeichnis|gastgeber|vermiet|mietwohnung|apartment|appartement|chalet|holiday home|holiday apartment|accommodation|rental|liegenschaft|wohnhaus|immobilienangebot/i.test(String(title||''));
+  return /ferienwohnung|ferienhaus|unterkunft|gastgeber|vermiet|mietwohnung|mietobjekt|wohnung mieten|wohnungen mieten|immobilien mieten|wohnungen zur miete|apartment|appartement|chalet|holiday home|holiday apartment|holiday rentals|accommodation|rental|rentals|liegenschaft|wohnhaus|immobilienangebot|unterkünfte/i.test(String(title||''));
+}
+
+
+const PUBLIC_PROPERTY_PORTAL_DOMAINS=[
+  'homegate.ch','immoscout24.ch','comparis.ch','home.ch','newhome.ch','flatfox.ch',
+  'immomax.ch','realadvisor.ch','graubuenden.ch','churtourismus.ch','myswitzerland.com',
+  'ferienwohnung-valbella.ch','casa-valbella.ch','ferienwohnungen-parpan.ch'
+];
+function decodePublicPropertySearchText(value:string):string {
+  return decodeArchiveHtmlAttribute(String(value||'').replace(/<[^>]+>/g,' '))
+    .replace(/&quot;/gi,'"').replace(/&#0*39;|&apos;/gi,"'")
+    .replace(/&nbsp;/gi,' ').replace(/&lt;/gi,'<').replace(/&gt;/gi,'>')
+    .replace(/\s+/g,' ').trim();
+}
+export function parsePublicPropertySearchResults(html:string,queryUrl:string,localityId:string,knownUrls:string[]=[]):Lead[] {
+  const seen=new Set(knownUrls);const leads:Lead[]=[];
+  const anchors=[...String(html||'').matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)];
+  for(const match of anchors){
+    const attrs=String(match[1]||'');
+    if(!/class\s*=\s*["'][^"']*result__a[^"']*["']/i.test(attrs))continue;
+    const href=attrs.match(/href\s*=\s*["']([^"']+)["']/i)?.[1];if(!href)continue;
+    let target:URL;
+    try{
+      target=new URL(decodeArchiveHtmlAttribute(href),queryUrl);
+      if(target.hostname.toLowerCase().endsWith('duckduckgo.com')){
+        const unwrapped=target.searchParams.get('uddg');if(!unwrapped)continue;
+        target=new URL(unwrapped);
+      }
+      target.hash='';
+    }catch{continue;}
+    if(!['http:','https:'].includes(target.protocol))continue;
+    const host=target.hostname.toLowerCase();
+    if(!PUBLIC_PROPERTY_PORTAL_DOMAINS.some(domain=>host===domain||host.endsWith('.'+domain)))continue;
+    const url=target.toString();
+    if(seen.has(url)||isArchiveSearchListingUrl(url))continue;
+    const title=decodePublicPropertySearchText(String(match[2]||''));
+    if(!isAccommodationCatalogueRecordTitle(title)||!hasLocalitySignal(localityId,title+' '+url))continue;
+    leads.push({
+      recordId:stableArchiveId(localityId+'|'+url),locality:localityId,family:'rental_portals',
+      title,url,period:'Current rental/accommodation listing result for '+localityId+'; verify the exact unit from captured page text.',
+      discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',
+      discoveredFrom:queryUrl,sourceType:'public_property_portal_search_result'
+    } as Lead);
+    seen.add(url);if(leads.length>=3)break;
+  }
+  return leads;
+}
+async function fetchPublicPropertySearchBatch(locality:any,knownUrls:Set<string>):Promise<{leads:Lead[];status:string;queryUrl:string}> {
+  const query=locality.canonicalName+' Graubünden Wohnung mieten Ferienwohnung Unterkunft';
+  const queryUrl='https://html.duckduckgo.com/html/?q='+encodeURIComponent(query);
+  try{
+    const response=await fetch(queryUrl,{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public property listing discovery)','Accept':'text/html,application/xhtml+xml','Accept-Language':'de-CH,de;q=0.9,en;q=0.7'},signal:AbortSignal.timeout(10000),redirect:'follow'});
+    if(!response.ok)return {leads:[],status:'http_'+response.status,queryUrl};
+    if(new URL(response.url).hostname!=='html.duckduckgo.com')return {leads:[],status:'redirect_outside_search',queryUrl};
+    const html=await response.text();if(Buffer.byteLength(html,'utf8')>5_000_000)return {leads:[],status:'response_too_large',queryUrl};
+    const leads=parsePublicPropertySearchResults(html,queryUrl,locality.id,[...knownUrls]);
+    return {leads,status:leads.length?'leads_added':'no_results',queryUrl};
+  }catch(error){return {leads:[],status:'error:'+String((error as Error)?.message||error).slice(0,100),queryUrl};}
 }
 
 async function fetchCatalogueLeadBatch(locality:any,provider:'e_periodica'|'swisscollections',page:number,known:Set<string>):Promise<{leads:any[];status:string;nextPage:number;queryUrl:string}>{
@@ -592,7 +650,7 @@ async function discoverNextArchiveSources(requestedLocalityId?:string):Promise<R
   const cursor=String(inventory.discoveryCursorLocality||'');
   const nextLocality=requestedLocalityId?targets[0]:selectNextDiscoveryLocality(targets,cursor);
   if(!nextLocality)return {status:'idle',reason:'NO_VERIFIED_SOURCE_DOMAINS'};
-  const batch=[nextLocality];
+  const batch=requestedLocalityId?[nextLocality]:selectPropertyProcessingBatch(targets,cursor,5);
   const known=new Set<string>((inventory.records||[]).map((row:any)=>String(row.url||'')));
   const outcomes=await Promise.all(batch.map(async locality=>{
     const domainProfile=locality.sourceDomains?.[0];if(!domainProfile)return {locality:locality.id,domain:'',leads:[],providers:{},ePage:1,sPage:1,iaPage:1,openAlexCursor:'*',openAlexPages:0};
@@ -602,22 +660,24 @@ async function discoverNextArchiveSources(requestedLocalityId?:string):Promise<R
     query.searchParams.set('url',domain+'/*');query.searchParams.set('output','json');query.searchParams.set('fl','original,timestamp,statuscode,mimetype,digest');query.searchParams.append('filter','statuscode:200');query.searchParams.append('filter','mimetype:text/html|application/pdf');query.searchParams.append('filter','original:.*('+urlPattern+').*');query.searchParams.set('collapse','urlkey');query.searchParams.set('limit','80');
     const task=inventory.discoveryTasks?.find((item:any)=>item.locality===locality.id);
     const ePage=Math.max(1,Math.min(3,Number(task?.ePeriodicaNextPage||1)));const sPage=Math.max(1,Math.min(3,Number(task?.swissCollectionsNextPage||1)));const iaPage=Math.max(1,Math.min(3,Number(task?.internetArchiveNextPage||1)));const oaCursor=String(task?.openAlexCursor||'*');const oaPages=Number(task?.openAlexPages||0);
-    const [wayback,ePeriodica,swissCollections,internetArchive,openAlex]=await Promise.all([
+    const knownLocalityUrls=new Set<string>((inventory.records||[]).filter((row:any)=>row.locality===locality.id).map((row:any)=>String(row.url||'')));
+    const [wayback,ePeriodica,swissCollections,internetArchive,openAlex,publicPropertySearch]=await Promise.all([
       (async()=>{try{if(task?.lastWaybackProbedAt&&Date.now()-Date.parse(String(task.lastWaybackProbedAt))<24*60*60_000)return {leads:[],status:'cooldown_24h'};const response=await fetch(query.toString(),{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public archival index research)','Accept':'application/json'},signal:AbortSignal.timeout(12000)});if(!response.ok)return {leads:[],status:'http_'+response.status};const cdx=parseWaybackCdxResponse(await response.text());const leads:any[]=[];const period=archivePeriodForLocality(locality.id);for(const row of cdx){if(leads.length>=3)break;const year=Number(String(row.timestamp).slice(0,4));if(!Number.isInteger(year)||year<period.from||year>period.to)continue;let original:URL;try{original=new URL(row.original);}catch{continue;}if(original.hostname!==domain&&!original.hostname.endsWith('.'+domain))continue;if(!domainProfile.localitySpecific&&!waybackSlug(original.pathname).includes(slug))continue;const mime=String(row.mimetype||'').toLowerCase();if(!['text/html','application/pdf','application/xhtml+xml'].includes(mime))continue;const snapshot='https://web.archive.org/web/'+row.timestamp+'id_/'+row.original;if(known.has(snapshot)||isArchiveSearchListingUrl(snapshot))continue;leads.push({recordId:stableArchiveId(snapshot),locality:locality.id,family:'wayback_discovery',title:'Wayback snapshot candidate for '+locality.canonicalName+': '+original.pathname.slice(0,180),url:snapshot,period:'Wayback CDX capture '+year,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:'Official municipal domain '+domain,sourceType:'public_archive_snapshot'});known.add(snapshot);}return {leads,status:leads.length?'leads_added':'no_candidates'};}catch(error){return {leads:[],status:'error:'+String((error as Error)?.message||error).slice(0,100)};}})(),
       fetchCatalogueLeadBatch(locality,'e_periodica',ePage,known),
       fetchCatalogueLeadBatch(locality,'swisscollections',sPage,known),
       fetchInternetArchiveLeadBatch(locality,iaPage,known),
-      fetchOpenAlexLeadBatch(locality,oaCursor,oaPages,known)
+      fetchOpenAlexLeadBatch(locality,oaCursor,oaPages,known),
+      fetchPublicPropertySearchBatch(locality,knownLocalityUrls)
     ]);
-    return {locality:locality.id,domain,leads:[...wayback.leads,...ePeriodica.leads,...swissCollections.leads,...internetArchive.leads,...openAlex.leads],providers:{wayback:wayback.status,e_periodica:ePeriodica.status,swisscollections:swissCollections.status,internet_archive:internetArchive.status,openalex:openAlex.status},ePage:ePeriodica.nextPage,sPage:swissCollections.nextPage,iaPage:internetArchive.nextPage,openAlexCursor:openAlex.nextCursor,openAlexPages:openAlex.nextPages};
+    return {locality:locality.id,domain,leads:[...wayback.leads,...ePeriodica.leads,...swissCollections.leads,...internetArchive.leads,...openAlex.leads,...publicPropertySearch.leads],providers:{wayback:wayback.status,e_periodica:ePeriodica.status,swisscollections:swissCollections.status,internet_archive:internetArchive.status,openalex:openAlex.status,public_property_search:publicPropertySearch.status},ePage:ePeriodica.nextPage,sPage:swissCollections.nextPage,iaPage:internetArchive.nextPage,openAlexCursor:openAlex.nextCursor,openAlexPages:openAlex.nextPages};
   }));
   const now=new Date().toISOString();inventory.discoveryCursorLocality=batch[batch.length-1].id;inventory.lastDiscoveryAt=now;inventory.discoveryTasks=Array.isArray(inventory.discoveryTasks)?inventory.discoveryTasks:[];
   const added:any[]=[];
   for(const outcome of outcomes){
     const task=inventory.discoveryTasks.find((item:any)=>item.locality===outcome.locality);
     const providerErrors=Object.entries(outcome.providers).filter(([,status]:any)=>String(status).startsWith('error')||String(status).startsWith('http_'));
-    if(task){task.lastProbedAt=now;if(outcome.providers.wayback!=='cooldown_24h')task.lastWaybackProbedAt=now;task.lastProvider='wayback_e_periodica_swisscollections_internet_archive_openalex';task.lastProviderStatuses=outcome.providers;task.lastStatus=outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates';task.lastErrorProviders=providerErrors;task.ePeriodicaNextPage=outcome.ePage;task.swissCollectionsNextPage=outcome.sPage;task.internetArchiveNextPage=outcome.iaPage;task.openAlexCursor=outcome.openAlexCursor;task.openAlexPages=outcome.openAlexPages;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
-    else inventory.discoveryTasks.push({locality:outcome.locality,lastProbedAt:now,lastWaybackProbedAt:now,lastProvider:'wayback_e_periodica_swisscollections_internet_archive_openalex',lastProviderStatuses:outcome.providers,lastStatus:outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates',lastErrorProviders:providerErrors,ePeriodicaNextPage:outcome.ePage,swissCollectionsNextPage:outcome.sPage,internetArchiveNextPage:outcome.iaPage,openAlexCursor:outcome.openAlexCursor,openAlexPages:outcome.openAlexPages,leadsAdded:outcome.leads.length});
+    if(task){task.lastProbedAt=now;if(outcome.providers.wayback!=='cooldown_24h')task.lastWaybackProbedAt=now;task.lastProvider='wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search';task.lastProviderStatuses=outcome.providers;task.lastStatus=outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates';task.lastErrorProviders=providerErrors;task.ePeriodicaNextPage=outcome.ePage;task.swissCollectionsNextPage=outcome.sPage;task.internetArchiveNextPage=outcome.iaPage;task.openAlexCursor=outcome.openAlexCursor;task.openAlexPages=outcome.openAlexPages;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
+    else inventory.discoveryTasks.push({locality:outcome.locality,lastProbedAt:now,lastWaybackProbedAt:now,lastProvider:'wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search',lastProviderStatuses:outcome.providers,lastStatus:outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates',lastErrorProviders:providerErrors,ePeriodicaNextPage:outcome.ePage,swissCollectionsNextPage:outcome.sPage,internetArchiveNextPage:outcome.iaPage,openAlexCursor:outcome.openAlexCursor,openAlexPages:outcome.openAlexPages,leadsAdded:outcome.leads.length});
     for(const lead of outcome.leads){if(!inventory.records.some((row:any)=>row.url===lead.url&&row.locality===lead.locality))added.push(lead);}
   }
   if(added.length)inventory.records=[...(inventory.records||[]),...added];
@@ -634,7 +694,8 @@ export async function runArchiveCollectionCycle(requestedLocalityId?:string):Pro
   try{
     let discovery:Record<string,unknown>={status:'not_run'};
     try{discovery=await discoverNextArchiveSources(requestedLocalityId);}catch(error){discovery={status:'error',reason:String((error as Error)?.message||error).slice(0,180)};console.warn('[ImmoGRArchive] archive source discovery failed',discovery.reason);}
-    for(let i=0;i<ARCHIVE_BATCH_SIZE&&Date.now()-started<ARCHIVE_BATCH_BUDGET_MS;i++){
+    const captureLimit=requestedLocalityId?2:ARCHIVE_BATCH_SIZE;
+    for(let i=0;i<captureLimit&&Date.now()-started<ARCHIVE_BATCH_BUDGET_MS;i++){
       const result=await runArchiveCollectionSingleCycle(skipUrls,runId,requestedLocalityId);results.push(result);
       const status=String(result.status||'');
       if(status==='error'){const failedUrl=String(result.url||'');if(failedUrl){skipUrls.push(failedUrl);continue;}break;}if(status==='idle'||status==='blocked'||status==='skipped')break;
@@ -680,12 +741,29 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
   const documentTitle=String(doc.title||'');
   if(/budget|steuer|finanz|jahresrechnung|finanzplan|gemeindeversammlung|ortsplan|landkarte|\bmap\b|reglement|gesetz/i.test(documentTitle))return [];
   const documentLocalityContext=hasLocalitySignal(locality.id,[doc.title,doc.publisherTitle,doc.url,text.slice(0,2500)].filter(Boolean).join(' '));
-  const regionalManual=family==='owner_supplied_public_exports'?/guide|sommer|winter|region|brosch|sales[_ -]?manual/i.test(documentTitle):family==='historical_accommodation_catalogues'?!documentLocalityContext:family==='current_tourism_catalogues'&&(inferLocalityFromText([doc.title,doc.url,text.slice(0,18000)].filter(Boolean).join(' '))!==locality.id||/guide|sommer|winter|regional|directory|unterkunftsverzeichnis|gastgeberverzeichnis/i.test(documentTitle));
+  const regionalManual=family==='owner_supplied_public_exports'?/guide|sommer|winter|region|brosch|sales[_ -]?manual/i.test(documentTitle):family==='historical_accommodation_catalogues'?!documentLocalityContext:family==='rental_portals'||family==='current_tourism_catalogues'&&(inferLocalityFromText([doc.title,doc.url,text.slice(0,18000)].filter(Boolean).join(' '))!==locality.id||/guide|sommer|winter|regional|directory|unterkunftsverzeichnis|gastgeberverzeichnis/i.test(documentTitle));
   const rows:any[]=[...text.matchAll(/(?:^|\n)\s*(\d{1,3})[.)]\s*([^\n—–-]{2,90}?)\s*[—–-]\s*([^\n]{8,600})/g)];
+  if(family==='rental_portals'){
+    const seenRentalRows=new Set(rows.map((match:any)=>normalizePropertyIdentity(String(match[2]||''))));
+    const lines=text.split(/\r?\n/).map(value=>value.trim()).filter(Boolean);
+    for(const line of lines){
+      if(line.length<20||line.length>900||!hasLocalitySignal(locality.id,line))continue;
+      if(!/(?:CHF\s*[\d'’.,]+|zu vermieten|mietpreis|miete\s+(?:pro|per)|per\s+week|pro\s+woche|per\s+month|pro\s+monat)/i.test(line))continue;
+      if(!/(?:wohnung|zimmer|apartment|appartement|haus|chalet|ferienwohnung|ferienhaus|mietobjekt|studio)/i.test(line))continue;
+      const street=line.match(/[A-ZÄÖÜ][A-Za-zÄÖÜäöüß'’.-]*(?:strasse|straße|str\.|weg|gasse|platz)\s+\d+[A-Za-z]?(?:,\s*\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]+)?/i);
+      const postcode=line.match(/\b\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]+/i);
+      const room=line.match(/\b\d+(?:[.,]\d+)?\s*(?:zimmer|rooms?)\b/i);
+      const address=street?.[0]||postcode?.[0]||'';
+      let title=address?(room?.[0]||'Wohnung')+' — '+address:line.replace(/CHF\s*[\d'’.,]+[.–-]?/ig,' ').trim().slice(0,80);
+      if(title.length<3)title=(room?.[0]||'Mietobjekt')+' in '+locality.name;
+      const key=normalizePropertyIdentity(title);if(seenRentalRows.has(key))continue;
+      rows.push([null,null,title,line]);seenRentalRows.add(key);
+    }
+  }
   // Historic accommodation directories are not consistently OCR'd: some use a numbered
   // title line followed by owner/address/specification lines instead of "Name — details".
   // Restrict this fallback to directory-like sources, never generic bibliographic records.
-  const directoryLike=family==='historical_accommodation_catalogues'||/unterkunft|ferienwohnung|ferienhaus|accommodation|gastgeber|holiday[- ]?(?:home|apartment)/i.test(documentTitle);
+  const directoryLike=family==='historical_accommodation_catalogues'||family==='rental_portals'||/unterkunft|ferienwohnung|ferienhaus|accommodation|gastgeber|holiday[- ]?(?:home|apartment)/i.test(documentTitle);
   if(directoryLike){
     const seenLines=new Set(rows.map((match:any)=>String(match[2]||'').trim().toLowerCase()));
     const lines=text.split(/(?:\\n|\r?\n)/).map(value=>value.trim()).filter(Boolean);
@@ -818,8 +896,9 @@ export function isValidCurrentTourismPropertyRecord(property:any,localityId:stri
   const generic=/mögliche belegung|zimmer\/wohnung|zum erreichen|kategorien\s+1\s+bis\s+5|musskriterien|info@|^café$|^(?:hotels?|ferienwohnungen?|ferienhäuser?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus)$/i.test(title);
   const groupTitle=/hotel|guest\s*house|guesthouse|pension|gasthof|gasthaus|hostel|camping|café|restaurant|bar/i.test(title);
   const localityEvidence=evidence.some((item:any)=>hasLocalitySignal(localityId,[item.title,item.url,item.quote].filter(Boolean).join(' ')));
-  const residentialEvidence=evidence.some((item:any)=>/(?:ferienwohnung|ferienhaus|ferienstudio|holiday apartment|holiday home|apartment|appartement|chalet|walserhaus|mietwohnung|mietobjekt|zu vermieten|vermietung|rental|unterkunft|gastgeberverzeichnis|accommodation directory|studio apartment)/i.test(String(item.quote||'')+' '+String(item.title||'')));
-  const addressOrContact=Boolean(property.address)||evidence.some((item:any)=>/(?:\+41|\b\d{4}\s+[A-ZÄÖÜ]|strasse|straße|str\.|weg\s+\d|gasse|platz)/i.test(String(item.quote||'')));
+  const residentialEvidence=evidence.some((item:any)=>/(?:ferienwohnung|ferienhaus|ferienstudio|holiday apartment|holiday home|apartment|appartement|wohnung|wohnhaus|chalet|walserhaus|mietwohnung|mietobjekt|zu vermieten|vermietung|rental|unterkunft|gastgeberverzeichnis|accommodation directory|studio apartment)/i.test(String(item.quote||'')+' '+String(item.title||'')));
+  const rentalPriceEvidence=evidence.some((item:any)=>/(?:CHF\s*[\d'’.,]+|pro\s+woche|per\s+week|pro\s+nacht|per\s+night|pro\s+monat|per\s+month|verfügbarkeit|availability)/i.test(String(item.quote||'')));
+  const addressOrContact=Boolean(property.address)||rentalPriceEvidence||evidence.some((item:any)=>/(?:\+41|\b\d{4}\s+[A-ZÄÖÜ]|strasse|straße|str\.|weg\s+\d|gasse|platz)/i.test(String(item.quote||'')));
   if(generated&&(!localityEvidence||!residentialEvidence||(!explicitTitle&&!explicitSelfContained&&!addressOrContact)))return false;
   return property.unitType!=='room'&&!generic&&(explicitTitle||explicitSelfContained||generated&&addressOrContact)&&(!groupTitle||explicitTitle||explicitSelfContained)&&localityEvidence;
 }
