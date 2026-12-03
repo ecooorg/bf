@@ -33,7 +33,9 @@ jobs:
           cache-dependency-path: package-lock.json
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
-      - name: Audit archived source-to-card contact coverage\n        run: node --import tsx scripts/immogr-contact-audit.mjs\n      - name: Probe and capture five localities sequentially
+      - name: Audit archived source-to-card contact coverage
+        run: node --import tsx scripts/immogr-contact-audit.mjs
+      - name: Probe and capture five localities sequentially
         env:
           IMMOGR_GITHUB_TOKEN: ${{ github.token }}
           IMMOGR_GITHUB_REPOSITORY: ${{ github.repository }}
