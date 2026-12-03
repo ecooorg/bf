@@ -664,3 +664,15 @@ test('scheduled property extraction batch covers all 45 localities in one pass',
  const localities=ARCHIVE_LOCALITIES.map(item=>({id:item.id}));
  assert.equal(selectPropertyProcessingBatch(localities,'').length,45);
 });
+
+
+test('generated archive candidates require locality-linked residential evidence and reject budget-text false positives',()=>{
+ const falseBudget={displayName:'Januar 2026 in Kraft tritt und die Abschaffung des Eigen',unitType:'unknown',extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:'wayback_discovery'},evidence:[{title:'Wayback snapshot candidate for Domat/Ems: Budgetbroschuere',url:'https://web.archive.org/web/20260610id_/https://www.domat-ems.ch/budget.pdf',quote:'Januar 2026 in Kraft tritt und die Abschaffung des Eigenmietwertes werden Auswirkungen auf die Einnahmen'}]};
+ const unrelatedCompany={displayName:'Public records indicate that Hampden Realty owns the property',unitType:'apartment',extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:'internet_archive_discovery'},evidence:[{title:'WIA News 2025-07-06',url:'https://archive.org/details/wia-news_2025-07-06',quote:'Public records indicate that Hampden Realty owns the property, classified as a walk-up apartment'}]};
+ const genericHotels={displayName:'Hotels',unitType:'apartment',extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:'municipal_and_tourism_archives'},evidence:[{title:'Maienfeld',url:'https://www.maienfeld.ch/',quote:'Hotels — Ferienwohnungen — Restaurants — Tourismus'}]};
+ assert.equal(isValidCurrentTourismPropertyRecord(falseBudget,'domat-ems'),false);
+ assert.equal(isValidCurrentTourismPropertyRecord(unrelatedCompany,'st-peter'),false);
+ assert.equal(isValidCurrentTourismPropertyRecord(genericHotels,'maienfeld'),false);
+ const valid={displayName:'Ferienwohnung Steinbachhaus',unitType:'apartment',address:'Steinbach 1, Praden',extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:'current_tourism_catalogues'},evidence:[{title:'Tschiertschen Unterkünfte',url:'https://shop.churtourismus.ch/Tschiertschen/ukv',quote:'Ferienwohnung Steinbachhaus — Praden — Steinbach 1'}]};
+ assert.equal(isValidCurrentTourismPropertyRecord(valid,'praden'),true);
+});
