@@ -87,7 +87,7 @@ test('New search runs selected-locality extraction before refreshing the cards',
  const routes=await readFile(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
  const processor=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
  assert.match(routes,/app\.post\('\/api\/immogr\/process'/);
- assert.match(routes,/runArchivePropertyProcessingCycle\(localityId\)/);
+ assert.match(routes,/runArchiveSearchCycle\(localityId\)/);
  assert.match(ui,/fetch\('\/api\/immogr\/process'/);
  assert.ok(ui.indexOf("fetch('/api/immogr/process'")<ui.indexOf("fetch('/api/immogr/search'",ui.indexOf('async function runSearch')));
  assert.match(ui,/processed\.status===409&&processing\.retryable/);
