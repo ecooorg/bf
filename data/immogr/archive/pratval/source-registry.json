@@ -95,6 +95,18 @@
       "lastCheckedAt": "2026-12-02T23:06:18.947Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3203d0608e76d341",
+      "localityId": "pratval",
+      "name": "Ferienwohnungen in Pratval | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/pratval/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:58:11.058Z",
+      "lastCheckedAt": "2026-12-03T07:58:11.058Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
