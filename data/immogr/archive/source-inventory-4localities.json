@@ -16497,19 +16497,6 @@
       "capturedAt": "2026-12-03T09:59:52.592Z"
     },
     {
-      "recordId": "src-1011928ee72d8ac4",
-      "sourceId": "src-1011928ee72d8ac4",
-      "locality": "igis",
-      "family": "rental_portals",
-      "title": "St. Moritz",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/st-moritz",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Igis | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/igis/"
-    },
-    {
       "recordId": "src-680a779aa6a0774b",
       "sourceId": "src-680a779aa6a0774b",
       "locality": "igis",
@@ -16731,7 +16718,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "igis",
-  "lastCollectionAt": "2026-12-03T10:02:34.312Z",
+  "lastCollectionAt": "2026-12-03T10:02:39.828Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
