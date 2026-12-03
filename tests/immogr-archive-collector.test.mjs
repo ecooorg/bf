@@ -77,7 +77,7 @@ test('manual archive processing targets exactly the selected locality without ad
  const localities=[{id:'chur'},{id:'tschiertschen'},{id:'valbella'}];
  assert.deepEqual(selectPropertyProcessingLocalities(localities,'chur','valbella'),[{id:'valbella'}]);
  assert.deepEqual(selectPropertyProcessingLocalities(localities,'chur','chur'),[{id:'chur'}]);
- assert.deepEqual(selectPropertyProcessingLocalities(localities,'chur'),[{id:'tschiertschen'}]);
+ assert.deepEqual(selectPropertyProcessingLocalities(localities,'chur'),[{id:'tschiertschen'},{id:'valbella'},{id:'chur'}]);
  assert.deepEqual(selectPropertyProcessingLocalities(localities,'chur','unknown'),[]);
 });
 
