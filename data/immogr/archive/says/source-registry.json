@@ -227,6 +227,18 @@
       "lastCheckedAt": "2026-12-03T10:35:01.848Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-46d760675eec418d",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: Broadcast The Web : Abunimah in prison in Switzerland 1 : PRESSTV : February 7, 2025 11:02pm-11:31pm IRST",
+      "canonicalUrl": "https://archive.org/details/PRESSTV_20250207_193200_Broadcast_The_Web__Abunimah_in_prison_in_Switzerland_1",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T10:35:14.463Z",
+      "lastCheckedAt": "2026-12-03T10:35:14.463Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
