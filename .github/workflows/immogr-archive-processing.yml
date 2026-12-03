@@ -40,7 +40,7 @@ jobs:
           python3 scripts/immogr-manual-zip-import.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/immogr/archive/manual_uploads
+          git add data/immogr/archive
           if ! git diff --cached --quiet; then
             git commit -m "ImmoGR: unpack and index supplied archives"
             git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
