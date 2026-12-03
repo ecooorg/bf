@@ -3,16 +3,29 @@ import assert from 'node:assert/strict';
 import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, buildManualDownloadQueue, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, shouldExpandArchiveChildren, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parsePublicPropertySearchResults, parseSwissNewspaperSearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 
-test('Swiss newspaper discovery returns only individual article permalinks, never collection/search pages',()=>{
- const html='<a class="result__a" href="https://www.e-newspaperarchives.ch/?a=d&amp;d=LBP18881103-01.2.1">Hotel Chur: Neues Kurhaus eröffnet</a>'+
- '<a class="result__a" href="https://www.e-newspaperarchives.ch/?a=q&amp;txq=Chur">Search all newspapers</a>'+
- '<a class="result__a" href="https://www.e-newspaperarchives.ch/">Über die Sammlung</a>';
- const leads=parseSwissNewspaperSearchResults(html,'https://html.duckduckgo.com/html/?q=Chur','chur');
- assert.equal(leads.length,1);
+test('Veridian result parser accepts article links without DuckDuckGo-specific classes and rejects catalogues',()=>{
+ const query='https://www.e-newspaperarchives.ch/?a=q&hs=1&txf=txIN&txq=Chur';
+ const html='<a href="?a=d&amp;d=LBP18881103-01.2.1"><span>Hotel Chur: Neues Kurhaus eröffnet</span></a>'+
+ '<a class="browse-title" href="?a=d&amp;d=LBP18881103-01.2.2">Wohnungen in Chur</a>'+
+ '<a href="?a=q&amp;txq=Chur">Search all newspapers</a>'+
+ '<a href="/">Über die Sammlung</a>'+
+ '<a href="?a=d&amp;d=LBP18881103-01">Issue-level record, not an article</a>';
+ const leads=parseSwissNewspaperSearchResults(html,query,'chur');
+ assert.equal(leads.length,2);
  assert.equal(leads[0].url,'https://www.e-newspaperarchives.ch/?a=d&d=LBP18881103-01.2.1');
  assert.equal(leads[0].family,'historical_newspapers_and_classifieds');
  assert.match(leads[0].title,/Chur/);
+ assert.ok(leads.every(lead=>lead.sourceType==='veridian_article_permalink'));
  assert.equal(isArchiveSearchListingUrl('https://www.e-newspaperarchives.ch/?a=q&txq=Chur'),true);
+});
+
+test('Veridian article parser deduplicates www/non-www links and skips known article permalinks',()=>{
+ const query='https://www.e-newspaperarchives.ch/?a=q&txq=Chur';
+ const html='<a href="https://www.e-newspaperarchives.ch/?a=d&amp;d=LBP18881103-01.2.1">Duplicate article</a>'+
+ '<a href="https://e-newspaperarchives.ch/?a=d&amp;d=LBP18881103-01.2.2">New article</a>';
+ const leads=parseSwissNewspaperSearchResults(html,query,'chur',['https://e-newspaperarchives.ch/?a=d&d=LBP18881103-01.2.1']);
+ assert.equal(leads.length,1);
+ assert.match(leads[0].url,/LBP18881103-01.2.2/);
 });
 test('historic newspaper and archive document families are eligible for rental-card extraction',()=>{
  const locality=ARCHIVE_LOCALITIES.find(item=>item.id==='chur');
