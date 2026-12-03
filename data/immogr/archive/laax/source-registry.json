@@ -167,6 +167,18 @@
       "lastCheckedAt": "2026-12-03T11:56:57.369Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-81624dcb5e60bbde",
+      "localityId": "laax",
+      "name": "Fiesch",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/fiesch",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:57:02.768Z",
+      "lastCheckedAt": "2026-12-03T11:57:02.768Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
