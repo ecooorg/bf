@@ -16571,19 +16571,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/bonaduz/"
     },
     {
-      "recordId": "src-ebe2ebe09c784173",
-      "sourceId": "src-ebe2ebe09c784173",
-      "locality": "bonaduz",
-      "family": "rental_portals",
-      "title": "Davos",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/davos",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Bonaduz | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/bonaduz/"
-    },
-    {
       "recordId": "src-13247d3410f3f282",
       "sourceId": "src-13247d3410f3f282",
       "locality": "bonaduz",
@@ -16649,7 +16636,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "bonaduz",
-  "lastCollectionAt": "2026-12-03T09:57:37.726Z",
+  "lastCollectionAt": "2026-12-03T09:57:43.743Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

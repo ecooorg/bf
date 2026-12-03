@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T09:57:37.726Z",
+  "generatedAt": "2026-12-03T09:57:43.743Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1140,8 +1140,8 @@
     },
     "bonaduz": {
       "queue": {
-        "total": 14,
-        "pending": 5,
+        "total": 13,
+        "pending": 4,
         "captured": 7,
         "metadata_only": 0,
         "manual_review": 2,
@@ -1177,13 +1177,13 @@
           "total": 5
         },
         "rental_portals": {
-          "pending": 5,
+          "pending": 4,
           "captured": 1,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 7
+          "total": 6
         }
       },
       "documents": 8,
