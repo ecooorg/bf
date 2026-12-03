@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-02T16:06:49.111Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-954b926d7b022ac1",
+      "localityId": "felsberg",
+      "name": "Wohnung mieten in Felsberg (7012) - 4 Angebote - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7012-felsberg/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:37:34.444Z",
+      "lastCheckedAt": "2026-12-03T07:37:34.444Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
