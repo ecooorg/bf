@@ -224,11 +224,11 @@ export function propertyCardsArchiveMarkdownToResidentialProperties(markdown: st
         class: (characteristics.match(/Building class:\s*([^·]+)/i) || [])[1]?.trim() || null
       },
       mapReference: coordMatch ? 'LV95 entrance coordinates: ' + coordMatch[1] + ', ' + coordMatch[2] : null,
-      buildingYear: (characteristics.match(/Building year:\\s*([^·]+)/i) || [])[1]?.trim() || null,
-      buildingAreaSqm: parseMarkdownNumber((characteristics.match(/Building area:\\s*(\\d+(?:[.,]\\d+)?)/i) || [])[1]),
-      buildingFloors: (characteristics.match(/Building floors:\\s*([^·]+)/i) || [])[1]?.trim() || null,
-      buildingCategoryText: (characteristics.match(/Building category:\\s*([^·]+)/i) || [])[1]?.trim() || null,
-      buildingClassText: (characteristics.match(/Building class:\\s*([^·]+)/i) || [])[1]?.trim() || null,
+      buildingYear: (characteristics.match(/Building year:\s*([^·]+)/i) || [])[1]?.trim() || null,
+      buildingAreaSqm: parseMarkdownNumber((characteristics.match(/Building area:\s*(\\d+(?:[.,]\\d+)?)/i) || [])[1]),
+      buildingFloors: (characteristics.match(/Building floors:\s*([^·]+)/i) || [])[1]?.trim() || null,
+      buildingCategoryText: (characteristics.match(/Building category:\s*([^·]+)/i) || [])[1]?.trim() || null,
+      buildingClassText: (characteristics.match(/Building class:\s*([^·]+)/i) || [])[1]?.trim() || null,
       recoverySources: [{ path: 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md', sectionIndex: index + 1, title: displayName }],
       reviewFlags: [
         ...(!address ? ['recovered_without_property_address'] : []),
