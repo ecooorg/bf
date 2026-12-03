@@ -1,15 +1,25 @@
 {
-  "generatedAt": "2026-12-03T16:10:00Z",
+  "generatedAt": "2026-12-03T16:11:30Z",
   "cards": 401,
   "cardsWithAddressAdded": 0,
   "propertyPhonesAdded": 0,
   "propertyEmailsAdded": 0,
-  "agencyPhonesAdded": 4,
-  "agencyEmailsAdded": 4,
-  "cardsWithAnyContactAdded": 4,
+  "agencyPhonesAdded": 6,
+  "agencyEmailsAdded": 6,
+  "cardsWithAnyContactAdded": 6,
   "errors": [],
   "agencyCompaniesApplied": {
-    "RE/MAX Immobilien in Zizers": 2,
-    "Blaues Kreuz Chur Graubünden": 2
-  }
-}
+    "Hagenbuch Immobilien & Treuhand GmbH": 4,
+    "Properti AG": 2
+  },
+  "cardsAddressCorrected": 41,
+  "cardsWithAddress": 186,
+  "cardsMissingAddress": 215,
+  "cardsWithPhone": 95,
+  "cardsMissingPhone": 306,
+  "cardsWithEmail": 62,
+  "cardsMissingEmail": 339,
+  "cardsWithAnyContact": 95,
+  "agencyContactRecords": 118,
+  "propertySpecificContactRecords": 0
+}\n
