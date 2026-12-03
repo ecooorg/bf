@@ -364,6 +364,96 @@ export function legacyCardsToResidentialProperties(cards: any[], localityIds: Ma
 
 
 /** Rebuild the persisted, single-source-of-truth registry from ingestion staging archives. */
+async function enrichArchivedPropertyContacts(properties: CanonicalProperty[], root: string) {
+  const documentsByLocality = new Map<string, any[]>();
+  for (const locality of IMMOGR_LOCALITIES) {
+    const file = path.join(root, 'data/immogr/archive', locality.id, 'documents.jsonl');
+    let content = '';
+    try { content = await readFile(file, 'utf8'); } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error;
+    }
+    const docs: any[] = [];
+    for (const line of content.split(/\\r?\\n/)) {
+      if (!line.trim()) continue;
+      try { const doc = JSON.parse(line); if (doc?.documentId) docs.push(doc); } catch {}
+    }
+    documentsByLocality.set(locality.id, docs);
+  }
+
+  const phonePattern = /(?:\\+|00)\\s*\\d{1,3}\\s*(?:\\(0\\)\\s*)?\\d[\\d\\s()./-]{5,}\\d|(?<!\\d)0\\d{1,3}[\\d\\s()./-]{5,}\\d/g;
+  const emailPattern = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}/gi;
+  for (const property of properties) {
+    const docs = documentsByLocality.get(property.localityId) || [];
+    const anchors = [...new Set([
+      property.displayName, ...(property.aliases || []), property.address,
+      String(property.address || '').split(',')[0]
+    ].map(value => String(value || '').trim()).filter(value => value.length >= 8))];
+    if (!anchors.length || !docs.length) continue;
+    const contacts = property.contacts || (property.contacts = []);
+    const existing = new Set(contacts.map(contact => [String(contact.type || '').toLowerCase(), String(contact.value || '').toLowerCase()].join('|')));
+    const evidence = property.evidence || (property.evidence = []);
+    for (const doc of docs) {
+      let fullText = String(doc.extractedText || doc.text || '');
+      if (!fullText && doc.textPath) {
+        try { fullText = await readFile(path.join(root, String(doc.textPath)), 'utf8'); } catch {}
+      }
+      if (!fullText) continue;
+      let matchedContexts = 0;
+      for (const anchor of anchors) {
+        let pos = 0;
+        while (matchedContexts < 5) {
+          const at = fullText.toLocaleLowerCase('de-CH').indexOf(anchor.toLocaleLowerCase('de-CH'), pos);
+          if (at < 0) break;
+          const context = fullText.slice(Math.max(0, at - 300), Math.min(fullText.length, at + anchor.length + 500));
+          const phones = [...new Set(context.match(phonePattern) || [])];
+          const emails = [...new Set(context.match(emailPattern) || [])];
+          if (phones.length || emails.length) {
+            const role = /hausverwaltung|liegenschaftsverwaltung|property.?management|bewirtschaftung|verwaltung/i.test(context) ? 'property_manager'
+              : /immobilienagentur|agentur|agency|makler|broker|vermittlung/i.test(context) ? 'agency'
+              : /tourismusbüro|tourist.?office|guest.?information|verkehrsverein/i.test(context) ? 'tourism_office'
+              : /gastgeber|host/i.test(context) ? 'host'
+              : /eigentümer|owner|landlord|vermieter/i.test(context) ? 'owner_landlord'
+              : 'public_contact_role_unverified';
+            const directness = ['property_manager','agency','tourism_office'].includes(role) ? 'intermediary_contact'
+              : role === 'host' ? 'direct_host_contact'
+              : role === 'owner_landlord' ? 'direct_owner_contact'
+              : 'public_contact_role_unverified';
+            const source = { url: doc.url || null, title: doc.title || 'Archived locality document', documentId: doc.documentId };
+            let added = false;
+            for (const value of phones) {
+              const key = ['phone', value.replace(/\\s+/g, ' ').trim().toLowerCase()].join('|');
+              if (existing.has(key)) continue;
+              contacts.push({ type:'phone', value:value.replace(/\\s+/g, ' ').trim().replace(/[.,;:]+$/, ''),
+                role, directness, source, confidence:'medium', reviewStatus:'requires_confirmation' });
+              existing.add(key); added = true;
+            }
+            for (const value of emails) {
+              const key = ['email', value.toLowerCase()].join('|');
+              if (existing.has(key)) continue;
+              contacts.push({ type:'email', value:value.toLowerCase(), role, directness, source,
+                confidence:'medium', reviewStatus:'requires_confirmation' });
+              existing.add(key); added = true;
+            }
+            if (added) {
+              const alreadyEvidenced = evidence.some(item => item.documentId === doc.documentId || (doc.url && item.url === doc.url));
+              if (!alreadyEvidenced) evidence.push({
+                sourceId: doc.sourceId || doc.documentId, documentId: doc.documentId, url: doc.url || null,
+                title: doc.title || 'Archived locality document', entry: anchor,
+                quote: context.slice(0, 1400), publishedAt: doc.publishedAt || null,
+                retrievedAt: doc.retrievedAt || null, confidence:'medium',
+                sourceType:'archived_property_contact_context', identityEligible:false
+              });
+            }
+            matchedContexts++;
+          }
+          pos = at + anchor.length;
+        }
+        if (matchedContexts >= 5) break;
+      }
+    }
+  }
+}
+
 export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
   const localityNames = new Map(IMMOGR_LOCALITIES.map(item => [item.id, item.name]));
   const directory = path.join(root, 'data/immogr/registry');
@@ -401,6 +491,7 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
   let backupMarkdown = ''; try { backupMarkdown = await readFile(path.join(root, 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md'), 'utf8'); } catch {}
   const backupRecovery = propertyCardsArchiveMarkdownToResidentialProperties(backupMarkdown, localityNames);
   const properties = canonicalizeResidentialProperties([...existingCanonical, ...staged, ...importedLegacy, ...backupRecovery.properties]);
+  await enrichArchivedPropertyContacts(properties, root);
   await mkdir(directory, { recursive: true });
   const jsonl = properties.map(property => JSON.stringify(property)).join('\n') + (properties.length ? '\n' : '');
   await writeFile(path.join(directory, 'properties.jsonl'), jsonl, 'utf8');
