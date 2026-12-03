@@ -765,3 +765,13 @@ test('public locality archives remain readable from raw GitHub when Render has n
   if(previousRepo===undefined)delete process.env.IMMOGR_GITHUB_REPOSITORY;else process.env.IMMOGR_GITHUB_REPOSITORY=previousRepo;
  }
 });
+
+
+test('tourism rental portal pages yield named property cards without confusing neighboring localities',()=>{
+ const doc={localityId:'lenzerheide',sourceFamily:'rental_portals',title:'Ferienwohnungen in Lenzerheide | Schweiz Tourismus'};
+ const text="Schweizerhof 501 Mü\\nLenzerheide\\n1 Woche\\nab CHF 1185.–\\nMehr erfahren über: Schweizerhof 501 Mü\\n\\nSoleval Tavanera 174 Hongler\\nLenzerheide\\n1 Woche\\nab CHF 1302.–\\nMehr erfahren über: Soleval Tavanera 174 Hongler";
+ const candidates=extractArchivedRentalCandidates(doc,{id:'lenzerheide',name:'Lenzerheide',canonicalName:'Lenzerheide'},text,'2026-12-03T00:00:00.000Z');
+ assert.equal(candidates.length,2);
+ assert.ok(candidates.some(candidate=>candidate.displayName==='Schweizerhof 501 Mü'));
+ assert.ok(candidates.some(candidate=>candidate.displayName==='Soleval Tavanera 174 Hongler'));
+});
