@@ -16809,19 +16809,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/mastrils/"
     },
     {
-      "recordId": "src-8fb3bf79ba516bbb",
-      "sourceId": "src-8fb3bf79ba516bbb",
-      "locality": "says",
-      "family": "rental_portals",
-      "title": "Verbier",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/verbier",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Says | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/says/"
-    },
-    {
       "recordId": "src-8d3e280cdb81e81d",
       "sourceId": "src-8d3e280cdb81e81d",
       "locality": "says",
@@ -16991,7 +16978,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T10:00:12.276Z",
+  "lastCollectionAt": "2026-12-03T10:00:17.896Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
