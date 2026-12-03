@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: immogr-archive-main-writer
+  group: immogr-manual-uploads-extraction
   cancel-in-progress: true
 
 jobs:
