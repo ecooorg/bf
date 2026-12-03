@@ -144,12 +144,22 @@ export function legacyCardsToResidentialProperties(cards: any[], localityIds: Ma
 /** Rebuild the persisted, single-source-of-truth registry from ingestion staging archives. */
 export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
   const localityNames = new Map(IMMOGR_LOCALITIES.map(item => [item.id, item.name]));
+  const directory = path.join(root, 'data/immogr/registry');
+  let previousManifest: any = null;
+  try { previousManifest = JSON.parse(await readFile(path.join(directory, 'manifest.json'), 'utf8')); } catch {}
+  let existingText = '';
+  try { existingText = await readFile(path.join(directory, 'properties.jsonl'), 'utf8'); } catch {}
+  const existingCanonical: CanonicalProperty[] = [];
+  for (const line of existingText.split(/\\r?\\n/)) {
+    if (!line.trim()) continue;
+    try { const row = JSON.parse(line); if (row?.propertyId && Array.isArray(row.evidence)) existingCanonical.push(row); } catch {}
+  }
   const staged: CanonicalProperty[] = [];
   for (const locality of IMMOGR_LOCALITIES) {
     const file = path.join(root, 'data/immogr/archive', locality.id, 'properties.jsonl');
     let text = '';
     try { text = await readFile(file, 'utf8'); } catch (error) { if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error; }
-    for (const line of text.split(/\r?\n/)) {
+    for (const line of text.split(/\\r?\\n/)) {
       if (!line.trim()) continue;
       try {
         const row = JSON.parse(line);
@@ -158,26 +168,29 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     }
   }
   let legacy: any[] = [];
-  try {
-    const payload = JSON.parse(await readFile(path.join(root, 'data/immogr/saved-cards.json'), 'utf8'));
-    legacy = Array.isArray(payload.cards) ? payload.cards : [];
-  } catch { /* old register may already have been retired */ }
+  const migrationAlreadyCompleted = previousManifest?.registryType === 'immogr-canonical-residential-property-registry';
+  if (!migrationAlreadyCompleted) {
+    try {
+      const payload = JSON.parse(await readFile(path.join(root, 'data/immogr/saved-cards.json'), 'utf8'));
+      legacy = Array.isArray(payload.cards) ? payload.cards : [];
+    } catch { /* old register may already have been retired */ }
+  }
   const importedLegacy = legacyCardsToResidentialProperties(legacy, localityNames);
-  const properties = canonicalizeResidentialProperties([...staged, ...importedLegacy]);
-  const directory = path.join(root, 'data/immogr/registry');
+  const properties = canonicalizeResidentialProperties([...existingCanonical, ...staged, ...importedLegacy]);
   await mkdir(directory, { recursive: true });
-  const jsonl = properties.map(property => JSON.stringify(property)).join('\n') + (properties.length ? '\n' : '');
+  const jsonl = properties.map(property => JSON.stringify(property)).join('\\n') + (properties.length ? '\\n' : '');
   await writeFile(path.join(directory, 'properties.jsonl'), jsonl, 'utf8');
   const summary = {
     schemaVersion: 1, registryType: 'immogr-canonical-residential-property-registry',
     generatedAt: new Date().toISOString(), localities: IMMOGR_LOCALITIES.length,
-    stagedPropertyRecords: staged.length, legacyCardsRead: legacy.length,
-    legacyResidentialRecordsImported: importedLegacy.length,
+    stagedPropertyRecords: staged.length,
+    legacyCardsRead: previousManifest?.legacyCardsRead ?? legacy.length,
+    legacyResidentialRecordsImported: previousManifest?.legacyResidentialRecordsImported ?? importedLegacy.length,
     canonicalResidentialUnits: properties.length,
-    excludedNonResidentialOrUnidentifiedLegacyCards: Math.max(0, legacy.length - importedLegacy.length),
-    deduplication: 'source URL or verified unit identity; address alone never merges separate dwellings',
+    excludedNonResidentialOrUnidentifiedLegacyCards: previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards ?? Math.max(0, legacy.length - importedLegacy.length),
+    deduplication: 'true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings',
     contactPolicy: 'union of unique public contacts, preserving role, source and review status'
   };
-  await writeFile(path.join(directory, 'manifest.json'), JSON.stringify(summary, null, 2) + '\n', 'utf8');
+  await writeFile(path.join(directory, 'manifest.json'), JSON.stringify(summary, null, 2) + '\\n', 'utf8');
   return summary;
 }
