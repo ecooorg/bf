@@ -7202,38 +7202,6 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
-## Excerpt
-- **Locality:** Tschiertschen
-- **Property address:** Not recorded
-- **Property type:** apartment
-- **Characteristics:** apartment
-- **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
-- **Rental history:** 2019 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-01T15:40:00Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Business Modell Tschiertschen](https://tschiertschen-praden.ch/wp-content/uploads/2019/06/Business-Modell-Tschiertschen_V1-7_public.pdf)
-
----
-
-## Excerpt
-- **Locality:** Tschiertschen
-- **Property address:** Not recorded
-- **Property type:** apartment
-- **Characteristics:** apartment
-- **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
-- **Rental history:** 2019 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-01T15:40:00Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Business Modell Tschiertschen](https://tschiertschen-praden.ch/wp-content/uploads/2019/06/Business-Modell-Tschiertschen_V1-7_public.pdf)
-
----
-
 ## Ferienhaus Aux Losanges
 - **Locality:** Tschiertschen
 - **Property address:** Not recorded
