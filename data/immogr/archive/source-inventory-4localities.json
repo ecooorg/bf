@@ -14888,11 +14888,17 @@
       "title": "Wohnung mieten in Malans GR (7208) - 5 Angebote - RealAdvisor",
       "url": "https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung",
       "period": "Current rental/accommodation listing result for malans; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Malans%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-73db62998f0975a0",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:21:59.000Z",
+      "finalUrl": "https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:21:59.000Z"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -14921,7 +14927,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "malans",
-  "lastCollectionAt": "2026-12-03T07:21:55.278Z",
+  "lastCollectionAt": "2026-12-03T07:21:59.000Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
