@@ -16601,19 +16601,6 @@
       "failureClass": "access_restricted_or_not_found"
     },
     {
-      "recordId": "src-4446d00237ed6210",
-      "sourceId": "src-4446d00237ed6210",
-      "locality": "cazis",
-      "family": "rental_portals",
-      "title": "Wildhaus",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/wildhaus",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Cazis | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/cazis/"
-    },
-    {
       "recordId": "src-91e23ee66d432371",
       "sourceId": "src-91e23ee66d432371",
       "locality": "cazis",
@@ -16731,7 +16718,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "cazis",
-  "lastCollectionAt": "2026-12-03T11:48:44.388Z",
+  "lastCollectionAt": "2026-12-03T11:48:49.061Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
