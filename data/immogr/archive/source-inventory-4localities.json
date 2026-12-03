@@ -17573,19 +17573,6 @@
       "capturedAt": "2026-12-03T18:23:02.839Z"
     },
     {
-      "recordId": "src-7964286930eea422",
-      "sourceId": "src-7964286930eea422",
-      "locality": "chur",
-      "family": "rental_portals",
-      "title": "Bettmeralp",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/bettmeralp",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Chur | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/chur/"
-    },
-    {
       "recordId": "src-8e609ab1165fa2cc",
       "sourceId": "src-8e609ab1165fa2cc",
       "locality": "chur",
@@ -17703,7 +17690,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-03T18:23:10.944Z",
+  "lastCollectionAt": "2026-12-03T18:23:17.235Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
