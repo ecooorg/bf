@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Extract each supplied ImmoGR ZIP into a persistent subdirectory of manual_uploads."""
-# The workflow commits these expanded files back into the repository.
+# The workflow commits these expanded files back into the repository.\n# Dedicated concurrency group ensures this extraction is not blocked by legacy indexing.
 from pathlib import Path, PurePosixPath
 import json, zipfile
 
