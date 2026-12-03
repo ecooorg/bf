@@ -64,7 +64,8 @@ function PropertyCard({card}:{card:ArchiveCard}) {
  const characteristics=[card.unitType&&({apartment:'квартира для отдыха',house:'дом целиком',chalet:'шале',room:'комната',other:'жилой объект',unknown:''} as Record<string,string>)[card.unitType],card.rooms!=null?card.rooms+' комнаты':null,card.areaSqm!=null?card.areaSqm+' м²':null,card.bedsText].filter(Boolean).join(', ');
  const sources=[...new Map(card.evidence.filter(item=>item.url).map(item=>[item.url,item])).values()];
  return <article data-testid="immogr-property-card" style={{border:'1px solid #d6dce3',borderRadius:8,background:'#fff',color:'#202124',padding:'15px 17px',minWidth:0,boxShadow:'0 1px 3px rgba(0,0,0,.08)'}}>
-  <p style={{...rowStyle,marginTop:0,marginBottom:5,fontWeight:700,color:'#526b83'}}>Населённый пункт: {card.locality}</p>\n  <h3 style={{fontSize:18,fontWeight:700,margin:'0 0 11px',lineHeight:1.3}}>{card.title}</h3>
+  <p style={{...rowStyle,marginTop:0,marginBottom:5,fontWeight:700,color:'#526b83'}}>Населённый пункт: {card.locality}</p>
+  <h3 style={{fontSize:18,fontWeight:700,margin:'0 0 11px',lineHeight:1.3}}>{card.title}</h3>
   <p style={rowStyle}><strong>Адрес:</strong> {card.address?<Value>{card.address}</Value>:<Missing>не указан</Missing>}</p>
   <p style={rowStyle}><strong>Владелец:</strong> {ownerNames.length?<Value>{ownerNames.join('; ')}</Value>:<Missing>имя владельца/контактного лица не указано</Missing>}</p>
   <p style={rowStyle}><strong>Почтовый адрес контактного лица:</strong> {contactAddresses.length?<Value>{contactAddresses.map((item,i)=><span key={item.address}>{i?'; ':''}{item.name?item.name+': ':''}{item.address}</span>)}</Value>:<Missing>не указан в источнике</Missing>}</p>
@@ -82,7 +83,8 @@ export default function ImmoGR() {
  useEffect(()=>{
   let active=true;const localityId=selected,sequence=++requestSequence.current;
   setReport(reportCache.current.get(localityId)||null);setError('');setProcessingReport(null);setBusy(false);setLoadingSaved(true);
-  const endpoint=localityId==='all'?'/api/immogr/search-all':'/api/immogr/search';\n  void fetch(endpoint,{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify(localityId==='all'?{}:{localityId})})
+  const endpoint=localityId==='all'?'/api/immogr/search-all':'/api/immogr/search';
+  void fetch(endpoint,{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify(localityId==='all'?{}:{localityId})})
    .then(async response=>{const body=await response.json().catch(()=>({}));if(!response.ok||!body.success)throw new Error(body.error||('Archive load failed ('+response.status+')'));return body as ArchiveReport;})
    .then(body=>{if(active&&sequence===requestSequence.current){reportCache.current.set(localityId,body);setReport(body);}})
    .catch(reason=>{if(active&&sequence===requestSequence.current)setError(reason instanceof Error?reason.message:'Не удалось загрузить сохранённые карточки');})
@@ -125,7 +127,8 @@ export default function ImmoGR() {
    {processingReport.status==='idle'?' Новых карточек не найдено.':''}
   </p>}
   {error&&<div role="alert" style={{padding:10,marginBottom:12,borderRadius:8,background:'#38271f',border:'1px solid #79523c',color:'#ffd0bd'}}>{error}</div>}
-  {report?.localityId==='all'&&<p data-testid="immogr-all-localities-summary" style={{margin:'8px 0 14px',fontWeight:700,color:'#dce9f5'}}>Сохранённые карточки: {cards.length}. Населённых пунктов с карточками: {Number(report.summary.localitiesWithCards||0)} из 45.</p>}\n  <section aria-label="Карточки объектов" aria-live="polite">
+  {report?.localityId==='all'&&<p data-testid="immogr-all-localities-summary" style={{margin:'8px 0 14px',fontWeight:700,color:'#dce9f5'}}>Сохранённые карточки: {cards.length}. Населённых пунктов с карточками: {Number(report.summary.localitiesWithCards||0)} из 45.</p>}
+  <section aria-label="Карточки объектов" aria-live="polite">
    {loadingSaved&&cards.length===0&&<p role="status" data-testid="immogr-saved-cards-loading">Загружаю ранее сохранённые карточки…</p>}
    {!loadingSaved&&!error&&cards.length===0&&<p data-testid="immogr-empty-archive">{selected==='all'?'В архивах 45 населённых пунктов пока нет сохранённых карточек.':'Для этого населённого пункта пока нет сохранённых карточек.'}</p>}
    {cards.length>0&&<div data-testid="immogr-candidate-cards" style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,380px),1fr))',gap:12,alignItems:'start'}}>
