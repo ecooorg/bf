@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:54:09.269Z",
+  "generatedAt": "2026-12-03T11:54:14.765Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4770,9 +4770,9 @@
     },
     "jenins": {
       "queue": {
-        "total": 7,
-        "pending": 1,
-        "captured": 2,
+        "total": 19,
+        "pending": 12,
+        "captured": 3,
         "metadata_only": 1,
         "manual_review": 3,
         "error": 0,
@@ -4798,13 +4798,13 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 1,
-          "captured": 1,
+          "pending": 12,
+          "captured": 2,
           "metadata_only": 0,
           "manual_review": 3,
           "error": 0,
           "other": 0,
-          "total": 5
+          "total": 17
         }
       },
       "documents": 3,
