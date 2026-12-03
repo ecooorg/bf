@@ -22,7 +22,7 @@ const ALLOW = new Set([
   'docs-integrity.mjs', 'docs-reference-integrity.mjs', 'docsCheckInventories.mjs', 'docsGenerateInventories.mjs',
   'evidence-collect.mjs', 'evidence-to-markdown.mjs', 'evidenceLib.mjs',
   'fix-agents-contract.mjs', 'fix-ci-scripts.mjs', 'gate-eval.mjs', 'golden-eval.mjs', 'golden-tasks.json',
-  'immogr-local-page-fetch.mjs', 'immogr-local-probe-batch.mjs',
+  'immogr-local-page-fetch.mjs', 'immogr-local-probe-batch.mjs', 'immogr-property-card-export.mjs',
   'restore-verify-test.mjs',
   'lint-copy.mjs', 'migrate.mjs', 'monitor-connections.mjs', 'pack-simple.mjs', 'patch-pack.mjs',
   'patch-quality-report.mjs', 'patch-tools.mjs', 'project-user-value-eval.mjs', 'project-user-value-live.mjs',
