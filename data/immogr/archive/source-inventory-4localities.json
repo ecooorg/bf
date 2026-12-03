@@ -15053,19 +15053,6 @@
       "capturedAt": "2026-12-03T07:28:25.777Z"
     },
     {
-      "recordId": "src-d78d68fbf9956166",
-      "sourceId": "src-d78d68fbf9956166",
-      "locality": "says",
-      "family": "internet_archive_discovery",
-      "title": "download 1 file",
-      "url": "https://archive.org/download/iuma-joe_stanton/__ia_thumb.jpg",
-      "period": "Discovered as a linked public archive/document from Internet Archive record for Says: IUMA: Joe Stanton",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/details/iuma-joe_stanton"
-    },
-    {
       "recordId": "src-23647c2b03cdeb41",
       "sourceId": "src-23647c2b03cdeb41",
       "locality": "says",
@@ -15136,8 +15123,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "summaprada",
-  "lastCollectionAt": "2026-12-03T07:31:25.850Z",
+  "collectionCursorLocality": "says",
+  "lastCollectionAt": "2026-12-03T07:31:30.423Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
