@@ -135,7 +135,8 @@ export async function readLocalityArchive(localityId: string) {
  const storedDocuments=parseJsonlContent<ArchiveDocument>(documentsText||'');
  const manualDocuments=await readManualUploadDocuments(localityId);
  const documents:ArchiveDocument[]=[...storedDocuments,...manualDocuments];
- const properties=canonicalizeResidentialProperties(parseJsonlContent<ArchiveProperty>(propertiesText||'').filter(item=>item.localityId===localityId) as any) as ArchiveProperty[];
+ const propertySourceText=propertiesText??await readArchiveRepositoryText(base+'/properties.jsonl');
+ const properties=canonicalizeResidentialProperties(parseJsonlContent<ArchiveProperty>(propertySourceText||'').filter(item=>item.localityId===localityId) as any) as ArchiveProperty[];
  return {
   manifest, sources: [...sources.filter(item => item && item.localityId === localityId && typeof item.sourceId === 'string'),
    ...manualDocuments.map(document => ({ sourceId: document.sourceId, localityId, sourceFamily: document.sourceFamily,
@@ -232,7 +233,15 @@ export async function searchAllLocalitiesArchive():Promise<{localityId:string;lo
  const localityArchives:Array<{localityId:string;localityName:string;properties:ArchiveProperty[]}>=[];
  // The canonical registry is the only property-card read path. Locality archives are ingestion staging only.
  const registryText=await readArchiveRepositoryText('data/immogr/registry/properties.jsonl');
- const canonical=parseJsonlContent<ArchiveProperty>(registryText||'').filter(item=>item&&typeof item.propertyId==='string'&&typeof item.displayName==='string'&&Array.isArray(item.evidence));
+ let canonical=parseJsonlContent<ArchiveProperty>(registryText||'').filter(item=>item&&typeof item.propertyId==='string'&&typeof item.displayName==='string'&&Array.isArray(item.evidence));
+ if(registryText===null){
+  // Bootstrap only: canonicalize staging records in memory until the first persisted registry build completes.
+  for(const locality of IMMOGR_LOCALITIES){
+   const stagedText=await readArchiveRepositoryText('data/immogr/archive/'+locality.id+'/properties.jsonl');
+   canonical.push(...parseJsonlContent<ArchiveProperty>(stagedText||'').filter(item=>item&&item.localityId===locality.id&&typeof item.propertyId==='string'&&Array.isArray(item.evidence)));
+  }
+  canonical=canonicalizeResidentialProperties(canonical as any) as ArchiveProperty[];
+ }
  for(const locality of IMMOGR_LOCALITIES){
   localityArchives.push({localityId:locality.id,localityName:locality.name,properties:canonical.filter(item=>item.localityId===locality.id)});
  }
