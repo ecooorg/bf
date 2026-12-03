@@ -683,3 +683,9 @@ test('new in-memory candidates are validated as parser-generated before insertio
  const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
  assert.match(collector,/isValidCurrentTourismPropertyRecord\(\{\.\.\.candidate,extraction:\{\.\.\.\(candidate\.extraction\|\|\{\}\),method:'scheduled_archive_catalogue_parser'\}\},locality\.id\)\)continue/);
 });
+
+
+test('generic mention of a holiday home is not a named property card',()=>{
+ const narrative={displayName:'fachfrau aus dem Aargau mit Ferienhaus in Tschiertschen',unitType:'house',address:null,extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:'local_associations_and_directories'},evidence:[{title:'Pro Tschiertschen-Praden Mitteilungen 27/2024',url:'https://pro-tschiertschen-praden.ch/wp-content/uploads/2024/12/ProTsch_27-Web.pdf',quote:'fachfrau aus dem Aargau mit Ferienhaus in Tschiertschen — schreibt eine Kolumne zu den zukünftigen Chancen eines kleinen Ortes'}]};
+ assert.equal(isValidCurrentTourismPropertyRecord(narrative,'praden'),false);
+});
