@@ -180,17 +180,17 @@ test('canonical builder searches archived locality documents around exact proper
  try {
   await mkdir(path.join(root, 'data/immogr/archive/chur'), { recursive:true });
   const row=property('archive-contact',{localityId:'chur',address:'Bahnhofstrasse 1, 7000 Chur',evidence:[{url:'https://catalogue.example/chur'}]});
-  await writeFile(path.join(root,'data/immogr/archive/chur/properties.jsonl'),JSON.stringify(row)+'\\n');
-  const extractedText='Unrelated listing +41 81 999 99 99\\n'.repeat(30)
-   +'Wohnung Bahnhofstrasse 1, 7000 Chur\\nHausverwaltung Beispiel AG\\nTelefon +41 81 555 12 34\\nE-Mail verwaltung@example.test\\n';
+  await writeFile(path.join(root,'data/immogr/archive/chur/properties.jsonl'),JSON.stringify(row)+'\n');
+  const extractedText='Unrelated listing +41 81 999 99 99\n'.repeat(30)
+   +'Wohnung Bahnhofstrasse 1, 7000 Chur\nHausverwaltung Beispiel AG\nTelefon +41 81 555 12 34\nE-Mail verwaltung@example.test\n';
   await writeFile(path.join(root,'data/immogr/archive/chur/documents.jsonl'),JSON.stringify({
    documentId:'doc-chur-contact',sourceId:'src-chur-contact',localityId:'chur',
    title:'Archived Chur accommodation guide',url:'https://archive.example/chur-guide',
    extractedText,retrievedAt:'2026-12-03T00:00:00Z'
-  })+'\\n');
+  })+'\n');
   const summary=await buildCanonicalRegistryFromCheckout(root);
   const content=await readFile(path.join(root,'data/immogr/registry/properties.jsonl'),'utf8');
-  const rows=content.trim().split(/\\r?\\n/).map(line=>JSON.parse(line));
+  const rows=content.trim().split(/\r?\n/).map(line=>JSON.parse(line));
   const found=rows.find(item=>item.propertyId==='archive-contact');
   assert.ok(found.contacts.some(contact=>contact.value.includes('+41 81 555 12 34') && contact.role==='property_manager'));
   assert.ok(found.contacts.some(contact=>contact.value==='verwaltung@example.test'));

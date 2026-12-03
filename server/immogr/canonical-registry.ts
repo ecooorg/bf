@@ -373,15 +373,15 @@ async function enrichArchivedPropertyContacts(properties: CanonicalProperty[], r
       if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error;
     }
     const docs: any[] = [];
-    for (const line of content.split(/\\r?\\n/)) {
+    for (const line of content.split(/\r?\n/)) {
       if (!line.trim()) continue;
       try { const doc = JSON.parse(line); if (doc?.documentId) docs.push(doc); } catch {}
     }
     documentsByLocality.set(locality.id, docs);
   }
 
-  const phonePattern = /(?:\\+|00)\\s*\\d{1,3}\\s*(?:\\(0\\)\\s*)?\\d[\\d\\s()./-]{5,}\\d|(?<!\\d)0\\d{1,3}[\\d\\s()./-]{5,}\\d/g;
-  const emailPattern = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}/gi;
+  const phonePattern = /(?:\+|00)\s*\d{1,3}\s*(?:\(0\)\s*)?\d[\d\s()./-]{5,}\d|(?<!\d)0\d{1,3}[\d\s()./-]{5,}\d/g;
+  const emailPattern = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi;
   for (const property of properties) {
     const docs = documentsByLocality.get(property.localityId) || [];
     const anchors = [...new Set([
@@ -421,9 +421,9 @@ async function enrichArchivedPropertyContacts(properties: CanonicalProperty[], r
             const source = { url: doc.url || null, title: doc.title || 'Archived locality document', documentId: doc.documentId };
             let added = false;
             for (const value of phones) {
-              const key = ['phone', value.replace(/\\s+/g, ' ').trim().toLowerCase()].join('|');
+              const key = ['phone', value.replace(/\s+/g, ' ').trim().toLowerCase()].join('|');
               if (existing.has(key)) continue;
-              contacts.push({ type:'phone', value:value.replace(/\\s+/g, ' ').trim().replace(/[.,;:]+$/, ''),
+              contacts.push({ type:'phone', value:value.replace(/\s+/g, ' ').trim().replace(/[.,;:]+$/, ''),
                 role, directness, source, confidence:'medium', reviewStatus:'requires_confirmation' });
               existing.add(key); added = true;
             }
