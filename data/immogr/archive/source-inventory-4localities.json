@@ -16675,7 +16675,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "bonaduz",
-  "lastCollectionAt": "2026-12-03T09:57:11.116Z",
+  "lastCollectionAt": "2026-12-03T09:57:17.430Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
