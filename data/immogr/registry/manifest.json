@@ -215,5 +215,24 @@
       }
     ],
     "sourceBatchContactEntries": 2
+  },
+  "verification": {
+    "coreCi": {
+      "run": 1824,
+      "commit": "3936ef24afbd48572f6d80205c8c1d070b674555",
+      "status": "success",
+      "scope": "Core CI tests, typecheck and production build; ran before the final two data-only excerpt exclusions."
+    },
+    "render": {
+      "service": "forge",
+      "deployId": "dep-dc8scacipgvc73d5ltqg",
+      "deployedCommit": "0e13c80dbd8122454b21fe563ad14eef4628a067",
+      "status": "live",
+      "build": "success"
+    },
+    "immogrSelfTest": {
+      "status": "NOT_RUN",
+      "reason": "No workflow-dispatch action was available in the connected GitHub toolset; final registry JSONL and export counts were validated directly."
+    }
   }
 }
