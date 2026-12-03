@@ -2,14 +2,14 @@
 
 ### Change record
 
-Correct source-backed ImmoGR address, room-count and listing-title errors; remove building-footprint values incorrectly represented as dwelling area; and exclude four records that identify hotels, collective accommodation or resort complexes rather than independent dwellings. Preserve all excluded records and the pre-remediation 549-card registry. The 96-candidate contact audit found one already-recorded public phone and no additional archive-backed owner or landlord contacts.
+Correct source-backed ImmoGR address, room-count and listing-title errors; remove building-footprint values incorrectly represented as dwelling area; and exclude six records that identify hotels, collective accommodation, resort complexes or non-property document excerpts rather than independent dwellings. Preserve all excluded records and the pre-remediation 549-card registry. The 96-candidate contact audit found one already-recorded public phone and no additional archive-backed owner or landlord contacts.
 
 ### Technical record
 
 - **BACKUP:** `data/immogr/backups/properties-2026-12-03-pre-remediation-549.jsonl`, 549 records; commit `a647c30e1a48727d269dabce2807b7f03341f793`.
 - **DATA:** Runtime registry reduced from 549 to 543; six excluded records preserved in `data/immogr/registry/excluded-properties.jsonl`. Normalized 40 addresses, cleared 25 building-area misreads, cleared 2 price-as-address fields, corrected 8 source-backed field mismatches, and excluded two document excerpts.
 - **CONTACTS:** 96 candidates checked across 15 localities and 420 archived documents; one existing public phone retained, 95 cards still lack contact data, zero additional contacts added, zero confirmed owners.
-- **DUPLICATES:** 15 residential exact card-field-match groups remain after excluding one non-property excerpt pair; the supplied audit claimed 18 groups; no merges performed because the required dwelling-identity evidence was not established. All 15 residential groups flagged for review; no groups merged.
+- **DUPLICATES:** 15 residential exact card-field-match groups remain after excluding one non-property excerpt pair; the supplied audit claimed 18 groups. No groups were merged because the required dwelling-identity evidence was not established; all 15 groups remain flagged for review.
 - **REPORT / EXPORT:** Contact and remediation report saved at `data/immogr/reports/remediation-2026-12-03.md`; canonical Markdown export regenerated from the updated registry (543 cards).
 - **VERSION:** version 133, patch 133.3; package lock metadata synchronized.
 - **VERIFICATION:** JSONL parsing, unique record IDs and registry/export count verified. CI and Render deployment verification pending.
